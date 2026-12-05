@@ -68,16 +68,20 @@ jobs:
           EOF
       - id: release
         name: Draft release without files
+        # the id comes straight from the API answer: drafts do not show up reliably when looked up by tag
         run: |
-          if gh release view "$TAG" >/dev/null 2>&1; then
-            # rebuilding a tag: start from an empty draft so only the new installers are attached
-            gh release edit "$TAG" --draft --title "Open Password $TAG" --notes-file notes.md
-            for a in $(gh release view "$TAG" --json assets --jq '.assets[].name'); do gh release delete-asset "$TAG" "$a" --yes; done
+          pre=false; case "$TAG" in *-*) pre=true;; esac
+          id=$(gh api "repos/$GH_REPO/releases?per_page=100" --jq "map(select(.tag_name == \"$TAG\"))[0].id // empty")
+          if [ -n "$id" ]; then
+            # rebuilding a release (draft or published): back to an empty draft so only the new installers are attached
+            gh api -X PATCH "repos/$GH_REPO/releases/$id" -F draft=true -f name="Open Password $TAG" -F body=@notes.md --jq .id
+            for a in $(gh api "repos/$GH_REPO/releases/$id/assets" --jq '.[].id'); do gh api -X DELETE "repos/$GH_REPO/releases/assets/$a"; done
           else
-            flags="--draft"; case "$TAG" in *-*) flags="$flags --prerelease";; esac
-            gh release create "$TAG" $flags --verify-tag --title "Open Password $TAG" --notes-file notes.md
+            id=$(gh api -X POST "repos/$GH_REPO/releases" -f tag_name="$TAG" -f name="Open Password $TAG" -F body=@notes.md -F draft=true -F prerelease=$pre --jq .id)
           fi
-          echo "id=$(gh api "repos/$GH_REPO/releases" --jq ".[] | select(.tag_name == \"$TAG\") | .id" | head -1)" >> "$GITHUB_OUTPUT"
+          [ -n "$id" ] || { echo "::error::Could not create the draft release"; exit 1; }
+          echo "Draft release $id"
+          echo "id=$id" >> "$GITHUB_OUTPUT"
 
   desktop:
     needs: prepare
@@ -109,6 +113,8 @@ jobs:
       - name: Both macOS architectures
         if: runner.os == 'macOS'
         run: rustup target add aarch64-apple-darwin x86_64-apple-darwin
+      - name: Release to attach to
+        run: test -n "${{ needs.prepare.outputs.release_id }}" || { echo "::error::No release id from prepare"; exit 1; }
       - run: npm ci
       - run: npm --prefix apps/desktop ci
       - uses: tauri-apps/tauri-action@v0
@@ -129,7 +135,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # by id: a draft cannot be looked up by its tag
-      - run: gh api -X PATCH "repos/$GH_REPO/releases/${{ needs.prepare.outputs.release_id }}" -F draft=false -f make_latest=true --jq .html_url
+      - run: |
+          id="${{ needs.prepare.outputs.release_id }}"
+          [ -n "$id" ] || id=$(gh api "repos/$GH_REPO/releases?per_page=100" --jq "map(select(.tag_name == \"$TAG\"))[0].id // empty")
+          [ -n "$id" ] || { echo "::error::No release found for $TAG"; exit 1; }
+          echo "Release $id:"; gh api "repos/$GH_REPO/releases/$id" --jq '{draft, tag_name, assets: [.assets[].name]}'
+          count=$(gh api "repos/$GH_REPO/releases/$id/assets" --jq 'length')
+          [ "$count" -gt 0 ] || { echo "::error::No assets attached to release $id"; exit 1; }
+          gh api -X PATCH "repos/$GH_REPO/releases/$id" -F draft=false -f make_latest=true --jq .html_url
 
   # the command line goes to npm as @voilabs/open-password; skipped until an NPM_TOKEN secret exists
   npm:
