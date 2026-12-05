@@ -13,8 +13,10 @@ import { emptyEntryInput } from '../../../src/core/vault';
 import type { StorageConfig, VaultEntry, VaultEntryInput } from '../../../src/core/types';
 import {
   LocalStore, autoLockMinutes, autostart, copyText, inTauri, native, nativeFetch, newToken, onViewMode, onLockRequested, pickVaultFolder,
-  serverStatus, setServerEnabled, setAutoLockMinutes, setCloseToTray, setDesktopSession, setServerToken, windowAction, type ServerStatus, type ViewMode,
+  appVersion, serverStatus, setServerEnabled, setAutoLockMinutes, setCloseToTray, setDesktopSession, setServerToken, windowAction, type ServerStatus, type ViewMode,
 } from './platform';
+import { useT, useI18n, tNow, LANGS, I18nProvider, type Lang, type LangPref, type T } from './i18n';
+import { checkForUpdate, dismiss, installUpdate, isDismissed, startUpdateChecks, useUpdate } from './update';
 import { IBack, IClock, ICopy, IEdit, IExpand, IEye, IFolder, IGear, IGlobe, IKey, ILock, IPlus, IPower, ISearch, IShield, IStar, ISync, ITrash, IWand } from './icons';
 
 type Filter = 'all' | 'favorites' | 'totp' | 'trash';
@@ -23,7 +25,7 @@ type Filter = 'all' | 'favorites' | 'totp' | 'trash';
 const byFilter = (list: VaultEntry[], f: Filter) => (f === 'favorites' ? list.filter((e) => e.favorite) : f === 'totp' ? list.filter((e) => e.totp) : list);
 type Pane = { kind: 'view'; id: string } | { kind: 'edit'; id: string | null } | { kind: 'generator' } | { kind: 'health' } | { kind: 'settings' } | { kind: 'none' };
 
-const errText = (e: unknown): string => ((e as Error)?.name === 'WrongPasswordError' ? 'Wrong master password.' : (e as Error)?.message ?? String(e));
+const errText = (e: unknown): string => ((e as Error)?.name === 'WrongPasswordError' ? tNow('wrongPassword') : (e as Error)?.message ?? String(e));
 
 /* ================================================================ shell */
 
@@ -50,12 +52,18 @@ export function App() {
     window.addEventListener('blur', blur);
     return () => { window.removeEventListener('blur', blur); window.removeEventListener('keydown', escape); };
   }, [mode]);
+  useEffect(() => { startUpdateChecks(); }, []);
   return (
-    <div ref={shell} className={`shell ${mode}`}>
-      <div className="shell-body"><Screens mode={mode} /></div>
-    </div>
+    <I18nProvider onLang={trayLabels}>
+      <div ref={shell} className={`shell ${mode}`}>
+        <div className="shell-body"><Screens mode={mode} /></div>
+      </div>
+    </I18nProvider>
   );
 }
+
+/* the tray menu speaks the app's language too */
+const trayLabels = (_: Lang, t: T) => { if (inTauri) void native('set_tray_labels', { labels: [t('trayQuick'), t('traySave'), t('trayLock'), t('trayQuit')] }).catch(() => {}); };
 
 function TitleBar() {
   if (!inTauri) return null;
@@ -128,7 +136,7 @@ function Screens({ mode }: { mode: ViewMode }) {
     return () => { cancelled = true; };
   }, [session]);
 
-  if (!engine) return <div className="center muted">Loading…</div>;
+  if (!engine) return <div className="center muted">{tNow('loading')}</div>;
   if (adding || !records.length) {
     return <AddVault engine={engine} canCancel={records.length > 0} onCancel={() => setAdding(false)} onDone={async (s) => { setRecords(await engine.list()); setAdding(false); setSession(s); }} />;
   }
@@ -136,7 +144,7 @@ function Screens({ mode }: { mode: ViewMode }) {
   if (mode === 'save') return <QuickSave syncState={session.config.kind === 'local' ? undefined : syncState} vault={session.vault} name={session.record.name} />;
   const onShare = session.config.kind === 'local' && inTauri ? async () => {
     const status = await serverStatus();
-    if (!status?.url) throw new Error('The desktop sync server is not running.');
+    if (!status?.url) throw new Error(tNow('syncServerNotRunning'));
     const next = await engine.shareLocal(session, { kind: 'desktop', url: status.url, token: status.token });
     session.vault.lock();
     setSession(next);
@@ -159,6 +167,7 @@ function Unlock({ engine, records, mini, onOpen, onAdd }: { engine: Engine; reco
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState('');
   const rec = records.find((r) => r.id === id)!;
+  const t = useT();
   const submit = async (e: FormEvent) => {
     e.preventDefault();
     setBusy(true); setErr('');
@@ -170,7 +179,7 @@ function Unlock({ engine, records, mini, onOpen, onAdd }: { engine: Engine; reco
     <div className={`center lockbg ${mini ? 'is-mini' : ''}`}>
       <form className="lock" onSubmit={(e) => void submit(e)}>
         <div className="lock-mark"><Logo size={mini ? 44 : 64} /></div>
-        <h1>{mini ? 'Unlock' : 'Welcome back'}</h1>
+        <h1>{t('unlock')}</h1>
         {records.length > 1 ? (
           <div className="chips">
             {records.map((r, i) => (
@@ -182,28 +191,29 @@ function Unlock({ engine, records, mini, onOpen, onAdd }: { engine: Engine; reco
         ) : <p className="muted">{rec.name} · {rec.label}</p>}
         <div className="pwfield">
           <ILock size={16} />
-          <input type="password" autoFocus placeholder="Master password" value={pw} onChange={(e) => setPw(e.target.value)} />
-          <button className="go" disabled={!pw || busy} aria-label="Unlock">{busy ? <span className="spin" /> : '→'}</button>
+          <input type="password" autoFocus placeholder={t('masterPassword')} value={pw} onChange={(e) => setPw(e.target.value)} />
+          <button className="go" disabled={!pw || busy} aria-label={t('unlock')}>{busy ? <span className="spin" /> : '→'}</button>
         </div>
         {err && <p className="err">{err}</p>}
-        <button type="button" className="link" onClick={onAdd}>Add another vault</button>
+        <button type="button" className="link" onClick={onAdd}>{t('addAnotherVault')}</button>
       </form>
     </div>
   );
 }
 
-const KINDS: { kind: StorageConfig['kind']; title: string; sub: string; icon: ReactNode }[] = [
-  { kind: 'desktop', title: 'A folder', sub: 'On this PC or a USB stick. The browser extension can open it too.', icon: <IFolder size={20} /> },
-  { kind: 'github', title: 'GitHub', sub: 'A private repository you own.', icon: <IGlobe size={20} /> },
-  { kind: 'gitlab', title: 'GitLab', sub: 'gitlab.com or your own server.', icon: <IGlobe size={20} /> },
-  { kind: 'webdav', title: 'WebDAV', sub: 'Nextcloud, Synology and others.', icon: <IGlobe size={20} /> },
-  { kind: 'local', title: 'Inside this app', sub: 'Not shared with the extension or other devices.', icon: <ILock size={20} /> },
+const kindsFor = (t: ReturnType<typeof useT>): { kind: StorageConfig['kind']; title: string; sub: string; icon: ReactNode }[] => [
+  { kind: 'desktop', title: t('kindFolder'), sub: t('kindFolderSub'), icon: <IFolder size={20} /> },
+  { kind: 'github', title: 'GitHub', sub: t('kindGithubSub'), icon: <IGlobe size={20} /> },
+  { kind: 'gitlab', title: 'GitLab', sub: t('kindGitlabSub'), icon: <IGlobe size={20} /> },
+  { kind: 'webdav', title: 'WebDAV', sub: t('kindWebdavSub'), icon: <IGlobe size={20} /> },
+  { kind: 'local', title: t('kindLocal'), sub: t('kindLocalSub'), icon: <ILock size={20} /> },
 ];
 
 function AddVault({ engine, canCancel, onCancel, onDone }: { engine: Engine; canCancel: boolean; onCancel: () => void; onDone: (s: OpenVault) => void }) {
+  const t = useT();
   const [mode, setMode] = useState<'create' | 'connect'>('create');
   const [kind, setKind] = useState<StorageConfig['kind']>(inTauri ? 'desktop' : 'local');
-  const [f, setF] = useState<Record<string, string>>({ name: 'Personal', branch: 'main', baseUrl: 'https://gitlab.com' });
+  const [f, setF] = useState<Record<string, string>>({ name: t('defaultVaultName'), branch: 'main', baseUrl: 'https://gitlab.com' });
   const [pw, setPw] = useState('');
   const [pw2, setPw2] = useState('');
   const [busy, setBusy] = useState(false);
@@ -229,7 +239,7 @@ function AddVault({ engine, canCancel, onCancel, onDone }: { engine: Engine; can
   const submit = async (e: FormEvent) => {
     e.preventDefault();
     setErr('');
-    if (mode === 'create' && pw !== pw2) { setErr('The passwords do not match.'); return; }
+    if (mode === 'create' && pw !== pw2) { setErr(t('passwordsDontMatch')); return; }
     setBusy(true);
     try {
       let currentFolder = folder;
@@ -245,26 +255,26 @@ function AddVault({ engine, canCancel, onCancel, onDone }: { engine: Engine; can
     catch (x) { setErr(errText(x)); }
     finally { setBusy(false); }
   };
-  const kinds = KINDS.filter((k) => (mode === 'create' || k.kind !== 'local') && (inTauri || k.kind !== 'desktop'));
+  const kinds = kindsFor(t).filter((k) => (mode === 'create' || k.kind !== 'local') && (inTauri || k.kind !== 'desktop'));
   return (
     <div className="setup">
       <div className="setup-head">
         <div className="setup-brand">
           <Logo size={34} />
           <div className="grow">
-            <h1>{mode === 'create' ? 'Create your vault' : 'Connect a vault'}</h1>
-            <small>Encrypted on this device before saving.</small>
+            <h1>{mode === 'create' ? t('createYourVault') : t('connectAVault')}</h1>
+            <small>{t('encryptedBeforeSaving')}</small>
           </div>
-          {canCancel && <button type="button" className="iconbtn" aria-label="Back" onClick={onCancel}><IBack size={18} /></button>}
+          {canCancel && <button type="button" className="iconbtn" aria-label={t('back')} onClick={onCancel}><IBack size={18} /></button>}
         </div>
         <div className="seg">
-          <button type="button" className={mode === 'create' ? 'on' : ''} onClick={() => setMode('create')}>New vault</button>
-          <button type="button" className={mode === 'connect' ? 'on' : ''} onClick={() => setMode('connect')}>Existing vault</button>
+          <button type="button" className={mode === 'create' ? 'on' : ''} onClick={() => setMode('create')}>{t('newVault')}</button>
+          <button type="button" className={mode === 'connect' ? 'on' : ''} onClick={() => setMode('connect')}>{t('existingVault')}</button>
         </div>
       </div>
       <form className="setup-form" onSubmit={(e) => void submit(e)}>
-        <label className="lbl">Name<input className="field" value={f.name} onChange={set('name')} /></label>
-        <div className="lbl">Where it lives</div>
+        <label className="lbl">{t('name')}<input className="field" value={f.name} onChange={set('name')} /></label>
+        <div className="lbl">{t('whereItLives')}</div>
         <div className="kinds">
           {kinds.map((k) => (
             <button type="button" key={k.kind} className={`kind ${kind === k.kind ? 'on' : ''}`} onClick={() => setKind(k.kind)}>
@@ -278,24 +288,24 @@ function AddVault({ engine, canCancel, onCancel, onDone }: { engine: Engine; can
             <IFolder size={20} />
             <div className="grow">
               <b>{folder?.dir ?? '…'}</b>
-              <small className="muted">{folder?.has_vault ? 'A vault is already here: connect to it with its master password.' : 'Empty folder: a new vault will be created here.'}</small>
+              <small className="muted">{folder?.has_vault ? t('folderHasVault') : t('folderEmpty')}</small>
             </div>
-            <button type="button" className="btn ghost sm" onClick={() => void chooseFolder()}>Change…</button>
+            <button type="button" className="btn ghost sm" onClick={() => void chooseFolder()}>{t('change')}</button>
           </div>
         )}
-        {kind === 'github' && <><Field label="Repository" ph="user/vault" v={f.repo} on={set('repo')} /><Field label="Access token" ph="github_pat_…" secret v={f.token} on={set('token')} /><Field label="Branch" v={f.branch} on={set('branch')} /></>}
-        {kind === 'gitlab' && <><Field label="Server" v={f.baseUrl} on={set('baseUrl')} /><Field label="Project" ph="group/vault" v={f.project} on={set('project')} /><Field label="Access token" secret v={f.token} on={set('token')} /><Field label="Branch" v={f.branch} on={set('branch')} /></>}
-        {kind === 'webdav' && <><Field label="Folder URL" ph="https://cloud.example.com/remote.php/dav/files/me/OpenPassword/" v={f.url} on={set('url')} /><Field label="Username" v={f.user} on={set('user')} /><Field label="Password" secret v={f.pass} on={set('pass')} /></>}
-        <label className="lbl">Master password<SecretInput value={pw} onChange={setPw} /></label>
+        {kind === 'github' && <><Field label={t('repository')} ph="user/vault" v={f.repo} on={set('repo')} /><Field label={t('accessToken')} ph="github_pat_…" secret v={f.token} on={set('token')} /><Field label={t('branch')} v={f.branch} on={set('branch')} /></>}
+        {kind === 'gitlab' && <><Field label={t('server')} v={f.baseUrl} on={set('baseUrl')} /><Field label={t('project')} ph="group/vault" v={f.project} on={set('project')} /><Field label={t('accessToken')} secret v={f.token} on={set('token')} /><Field label={t('branch')} v={f.branch} on={set('branch')} /></>}
+        {kind === 'webdav' && <><Field label={t('folderUrl')} ph="https://cloud.example.com/remote.php/dav/files/me/OpenPassword/" v={f.url} on={set('url')} /><Field label={t('username')} v={f.user} on={set('user')} /><Field label={t('password')} secret v={f.pass} on={set('pass')} /></>}
+        <label className="lbl">{t('masterPassword')}<SecretInput value={pw} onChange={setPw} /></label>
         {mode === 'create' && (
           <>
             <div className={`meter s${strength.score}`}><i /><i /><i /><i /></div>
-            <label className="lbl">Repeat master password<SecretInput value={pw2} onChange={setPw2} /></label>
-            <p className="muted small">Nobody can recover this password, including us. Keep it somewhere safe.</p>
+            <label className="lbl">{t('repeatMasterPassword')}<SecretInput value={pw2} onChange={setPw2} /></label>
+            <p className="muted small">{t('cannotRecover')}</p>
           </>
         )}
         {err && <p className="err">{err}</p>}
-        <button className="btn primary lg" disabled={busy || !pw}>{busy ? 'Working…' : mode === 'create' ? 'Create vault' : 'Connect'}</button>
+        <button className="btn primary lg" disabled={busy || !pw}>{busy ? t('working') : mode === 'create' ? t('createVault') : t('connect')}</button>
       </form>
     </div>
   );
@@ -309,10 +319,11 @@ function Field({ label, v, on, ph, secret }: { label: string; v?: string; on: (e
 /** Pill field with the show/hide button inside, as in the phone app. */
 function SecretInput({ value, onChange, placeholder }: { value: string; onChange: (v: string) => void; placeholder?: string }) {
   const [show, setShow] = useState(false);
+  const t = useT();
   return (
     <div className="fbox">
       <input type={show ? 'text' : 'password'} placeholder={placeholder} value={value} onChange={(e) => onChange(e.target.value)} spellCheck={false} autoComplete="off" />
-      <button type="button" className="fbtn" onClick={() => setShow((x) => !x)} title={show ? 'Hide' : 'Show'}><IEye size={18} off={show} /></button>
+      <button type="button" className="fbtn" onClick={() => setShow((x) => !x)} title={show ? t('hide') : t('show')}><IEye size={18} off={show} /></button>
     </div>
   );
 }
@@ -473,6 +484,7 @@ function Detail({ entry, trashed, onEdit, onCopy, onFav, onTrash, onRestore, onP
   const [show, setShow] = useState(false);
   useEffect(() => setShow(false), [entry.id]);
   const strength = passwordStrength(entry.password);
+  const t = useT();
   return (
     <div className={`pane ${compact ? 'compact' : ''}`}>
       {!compact && (
@@ -480,33 +492,33 @@ function Detail({ entry, trashed, onEdit, onCopy, onFav, onTrash, onRestore, onP
           <Avatar title={entry.title} big />
           <div className="grow">
             <h2>{entry.title}</h2>
-            <p className="muted small">{entry.urls[0] ? hostOf(entry.urls[0]) : 'No website'}</p>
+            <p className="muted small">{entry.urls[0] ? hostOf(entry.urls[0]) : t('noWebsite')}</p>
           </div>
-          {!trashed && onFav && <button className={`iconbtn ${entry.favorite ? 'fav' : ''}`} onClick={onFav} title="Favorite"><IStar size={18} filled={entry.favorite} /></button>}
-          {!trashed && onEdit && <button className="btn primary sm" onClick={onEdit}><IEdit size={15} />Edit</button>}
+          {!trashed && onFav && <button className={`iconbtn ${entry.favorite ? 'fav' : ''}`} onClick={onFav} title={t('favorite')}><IStar size={18} filled={entry.favorite} /></button>}
+          {!trashed && onEdit && <button className="btn primary sm" onClick={onEdit}><IEdit size={15} />{t('edit')}</button>}
         </div>
       )}
       <div className="group">
-        {entry.username && <Row k="Username" v={entry.username} onCopy={() => onCopy(entry.username, 'Username')} />}
-        {entry.email && <Row k="Email" v={entry.email} onCopy={() => onCopy(entry.email!, 'Email')} />}
+        {entry.username && <Row k={t('username')} v={entry.username} onCopy={() => onCopy(entry.username, t('username'))} />}
+        {entry.email && <Row k={t('email')} v={entry.email} onCopy={() => onCopy(entry.email!, t('email'))} />}
         {entry.password && (
-          <Row k="Password" v={show ? entry.password : '••••••••••••'} mono onCopy={() => onCopy(entry.password, 'Password')}>
+          <Row k={t('password')} v={show ? entry.password : '••••••••••••'} mono onCopy={() => onCopy(entry.password, t('password'))}>
             <span className={`dotstr s${strength.score}`} title={strength.label} />
-            <button className="iconbtn sm" onClick={() => setShow((s) => !s)} title={show ? 'Hide' : 'Show'}><IEye size={16} off={show} /></button>
+            <button className="iconbtn sm" onClick={() => setShow((s) => !s)} title={show ? t('hide') : t('show')}><IEye size={16} off={show} /></button>
           </Row>
         )}
-        {entry.totp && <Totp entry={entry} onCopy={(c) => onCopy(c, '2FA code')} />}
+        {entry.totp && <Totp entry={entry} onCopy={(c) => onCopy(c, t('twoFaCode'))} />}
       </div>
       {entry.totp && <TotpQr key={entry.id} config={entry.totp} />}
-      {entry.urls.length > 0 && <div className="group">{entry.urls.map((u) => <Row key={u} k="Website" v={u} onCopy={() => onCopy(u, 'Address')} />)}</div>}
-      {!!entry.passkeys?.length && <div className="group"><Row k="Passkeys" v={`${entry.passkeys.length} saved`} /></div>}
+      {entry.urls.length > 0 && <div className="group">{entry.urls.map((u) => <Row key={u} k={t('website')} v={u} onCopy={() => onCopy(u, t('address'))} />)}</div>}
+      {!!entry.passkeys?.length && <div className="group"><Row k={t('passkeys')} v={t('passkeysSaved', { n: entry.passkeys.length })} /></div>}
       {entry.notes && <div className="group"><div className="notes">{entry.notes}</div></div>}
       {entry.tags.length > 0 && <div className="tags">{entry.tags.map((t) => <span key={t} className="tag">{t}</span>)}</div>}
       {!compact && (
         <div className="pane-foot">
-          <span className="muted small grow">Updated {new Date(entry.updatedAt).toLocaleString()}</span>
-          {trashed ? (<><button className="btn ghost sm" onClick={onRestore}>Restore</button><button className="btn danger sm" onClick={onPurge}>Delete forever</button></>)
-            : <button className="btn danger-ghost sm" onClick={onTrash}><ITrash size={15} />Move to trash</button>}
+          <span className="muted small grow">{t('updated', { date: new Date(entry.updatedAt).toLocaleString() })}</span>
+          {trashed ? (<><button className="btn ghost sm" onClick={onRestore}>{t('restore')}</button><button className="btn danger sm" onClick={onPurge}>{t('deleteForever')}</button></>)
+            : <button className="btn danger-ghost sm" onClick={onTrash}><ITrash size={15} />{t('moveToTrash')}</button>}
         </div>
       )}
     </div>
@@ -514,12 +526,13 @@ function Detail({ entry, trashed, onEdit, onCopy, onFav, onTrash, onRestore, onP
 }
 
 function Row({ k, v, mono, onCopy, children }: { k: string; v: string; mono?: boolean; onCopy?: () => void; children?: ReactNode }) {
+  const t = useT();
   return (
     <div className="kv">
       <span className="k">{k}</span>
       <span className={`v ${mono ? 'mono' : ''}`}>{v}</span>
       {children}
-      {onCopy && <button className="iconbtn sm" onClick={onCopy} title="Copy"><ICopy size={16} /></button>}
+      {onCopy && <button className="iconbtn sm" onClick={onCopy} title={t('copy')}><ICopy size={16} /></button>}
     </div>
   );
 }
@@ -527,7 +540,8 @@ function Row({ k, v, mono, onCopy, children }: { k: string; v: string; mono?: bo
 /* the live code beside a login in a list: click copies it, without opening the login */
 function TotpChip({ entry, onCopy }: { entry: VaultEntry; onCopy: (code: string) => void }) {
   const [now, setNow] = useState(Date.now());
-  useEffect(() => { const t = window.setInterval(() => setNow(Date.now()), 1000); return () => window.clearInterval(t); }, []);
+  const t = useT();
+  useEffect(() => { const i = window.setInterval(() => setNow(Date.now()), 1000); return () => window.clearInterval(i); }, []);
   let c: ReturnType<typeof generateTotp>;
   try { c = generateTotp(entry.totp!, now); } catch { return null; }
   const period = entry.totp!.period ?? 30;
@@ -535,7 +549,7 @@ function TotpChip({ entry, onCopy }: { entry: VaultEntry; onCopy: (code: string)
   const half = Math.ceil(c.code.length / 2);
   const copyCode = (e: { stopPropagation: () => void; preventDefault: () => void }) => { e.stopPropagation(); e.preventDefault(); onCopy(c.code); };
   return (
-    <span role="button" tabIndex={0} className={`totpchip ${c.remaining <= 5 ? 'urgent' : ''}`} title="Copy 2FA code" aria-label={`Copy 2FA code for ${entry.title}`}
+    <span role="button" tabIndex={0} className={`totpchip ${c.remaining <= 5 ? 'urgent' : ''}`} title={t('copyTotp')} aria-label={t('copyTotpFor', { title: entry.title })}
       onClick={copyCode} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') copyCode(e); }}>
       <span className="mono">{c.code.slice(0, half)} {c.code.slice(half)}</span>
       <svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true">
@@ -550,19 +564,20 @@ function Totp({ entry, onCopy }: { entry: VaultEntry; onCopy: (code: string) => 
   const [now, setNow] = useState(Date.now());
   useEffect(() => { const t = window.setInterval(() => setNow(Date.now()), 1000); return () => window.clearInterval(t); }, []);
   const c = generateTotp(entry.totp!, now);
+  const t = useT();
   const period = entry.totp!.period ?? 30;
   const C = 2 * Math.PI * 9;
   const half = Math.ceil(c.code.length / 2);
   return (
     <div className="kv">
-      <span className="k">2FA code</span>
+      <span className="k">{t('twoFaCode')}</span>
       <span className="v mono code">{c.code.slice(0, half)} {c.code.slice(half)}</span>
       <svg width="26" height="26" viewBox="0 0 24 24" className={c.remaining <= 5 ? 'urgent' : ''}>
         <circle cx="12" cy="12" r="9" className="ring-bg" />
         <circle cx="12" cy="12" r="9" className="ring" strokeDasharray={C} strokeDashoffset={C * (1 - c.remaining / period)} transform="rotate(-90 12 12)" />
         <text x="12" y="15.5" textAnchor="middle" className="ring-t">{c.remaining}</text>
       </svg>
-      <button className="iconbtn sm" onClick={() => onCopy(c.code)} title="Copy"><ICopy size={16} /></button>
+      <button className="iconbtn sm" onClick={() => onCopy(c.code)} title={t('copy')}><ICopy size={16} /></button>
     </div>
   );
 }
@@ -582,47 +597,48 @@ function Editor({ entry, onCancel, onSave }: { entry?: VaultEntry; onCancel: () 
   const [tags, setTags] = useState(base.tags.join(', '));
   const [err, setErr] = useState('');
   const [busy, setBusy] = useState(false);
+  const t = useT();
   const strength = passwordStrength(password);
   const submit = async (e: FormEvent) => {
     e.preventDefault();
     setErr('');
     try {
-      const t = totp.trim() ? (totp.trim() === base.totp?.secret ? base.totp : parseTotpInput(totp.trim())) : undefined;
+      const code = totp.trim() ? (totp.trim() === base.totp?.secret ? base.totp : parseTotpInput(totp.trim())) : undefined;
       const { totp: _drop, ...rest } = base;
       setBusy(true);
-      await onSave({ ...rest, title: title.trim() || 'Untitled', username, email, password, urls: urls.split('\n').map((u) => u.trim()).filter(Boolean), notes, tags: tags.split(',').map((x) => x.trim()).filter(Boolean), ...(t ? { totp: t } : {}) });
+      await onSave({ ...rest, title: title.trim() || t('untitled'), username, email, password, urls: urls.split('\n').map((u) => u.trim()).filter(Boolean), notes, tags: tags.split(',').map((x) => x.trim()).filter(Boolean), ...(code ? { totp: code } : {}) });
     } catch (x) { setErr(errText(x)); setBusy(false); }
   };
   return (
     <form className="pane" onSubmit={(e) => void submit(e)}>
       <div className="hero">
         <Avatar title={title || '?'} big />
-        <input className="titleinput grow" autoFocus placeholder="Title" value={title} onChange={(e) => setTitle(e.target.value)} />
-        <button type="button" className="btn ghost sm" onClick={onCancel}>Cancel</button>
-        <button className="btn primary sm" disabled={busy}>{busy ? 'Saving…' : 'Save'}</button>
+        <input className="titleinput grow" autoFocus placeholder={t('title')} value={title} onChange={(e) => setTitle(e.target.value)} />
+        <button type="button" className="btn ghost sm" onClick={onCancel}>{t('cancel')}</button>
+        <button className="btn primary sm" disabled={busy}>{busy ? t('saving') : t('save')}</button>
       </div>
       <div className="card2">
         <div className="two">
-          <label className="lbl">Username<input className="field" value={username} onChange={(e) => setUsername(e.target.value)} autoComplete="off" /></label>
-          <label className="lbl">Email<input className="field" value={email} onChange={(e) => setEmail(e.target.value)} autoComplete="off" /></label>
+          <label className="lbl">{t('username')}<input className="field" value={username} onChange={(e) => setUsername(e.target.value)} autoComplete="off" /></label>
+          <label className="lbl">{t('email')}<input className="field" value={email} onChange={(e) => setEmail(e.target.value)} autoComplete="off" /></label>
         </div>
-        <label className="lbl">Password
+        <label className="lbl">{t('password')}
           <div className="fbox">
             <input className="mono" type={show ? 'text' : 'password'} value={password} onChange={(e) => setPassword(e.target.value)} autoComplete="off" />
-            <button type="button" className="fbtn" onClick={() => setShow((s) => !s)} title={show ? 'Hide' : 'Show'}><IEye size={18} off={show} /></button>
-            <button type="button" className="fbtn" onClick={() => { setPassword(generatePassword(DEFAULT_PASSWORD_OPTIONS)); setShow(true); }} title="Generate"><IWand size={18} /></button>
+            <button type="button" className="fbtn" onClick={() => setShow((s) => !s)} title={show ? t('hide') : t('show')}><IEye size={18} off={show} /></button>
+            <button type="button" className="fbtn" onClick={() => { setPassword(generatePassword(DEFAULT_PASSWORD_OPTIONS)); setShow(true); }} title={t('generate')}><IWand size={18} /></button>
           </div>
         </label>
         {password && <div className={`meter s${strength.score}`}><i /><i /><i /><i /></div>}
       </div>
       <div className="card2">
-        <label className="lbl">Websites<textarea className="field" rows={2} placeholder="One address per line" value={urls} onChange={(e) => setUrls(e.target.value)} /></label>
+        <label className="lbl">{t('websites')}<textarea className="field" rows={2} placeholder={t('onePerLine')} value={urls} onChange={(e) => setUrls(e.target.value)} /></label>
         <ScreenQrCapture onValue={setTotp} onError={setErr} />
-        <label className="lbl">2FA secret<input className="field mono" placeholder="Base32 secret or otpauth:// link" type="password" value={totp} onChange={(e) => setTotp(e.target.value)} autoComplete="off" /></label>
+        <label className="lbl">{t('twoFaSecret')}<input className="field mono" placeholder={t('twoFaSecretPh')} type="password" value={totp} onChange={(e) => setTotp(e.target.value)} autoComplete="off" /></label>
       </div>
       <div className="card2">
-        <label className="lbl">Notes<textarea className="field" rows={4} value={notes} onChange={(e) => setNotes(e.target.value)} /></label>
-        <label className="lbl">Tags<input className="field" placeholder="Comma separated" value={tags} onChange={(e) => setTags(e.target.value)} /></label>
+        <label className="lbl">{t('notes')}<textarea className="field" rows={4} value={notes} onChange={(e) => setNotes(e.target.value)} /></label>
+        <label className="lbl">{t('tags')}<input className="field" placeholder={t('commaSeparated')} value={tags} onChange={(e) => setTags(e.target.value)} /></label>
       </div>
       {err && <p className="err">{err}</p>}
     </form>
@@ -636,20 +652,21 @@ function Generator({ onCopy }: { onCopy: (t: string) => void }) {
   const [pw, setPw] = useState(() => generatePassword(o));
   const regen = (next: PasswordOptions) => { setO(next); setPw(generatePassword(next)); };
   const s = passwordStrength(pw);
-  const opts: [keyof PasswordOptions, string][] = [['uppercase', 'Uppercase (A-Z)'], ['lowercase', 'Lowercase (a-z)'], ['digits', 'Digits (0-9)'], ['symbols', 'Symbols (!@#)']];
+  const t = useT();
+  const opts: [keyof PasswordOptions, string][] = [['uppercase', t('uppercase')], ['lowercase', t('lowercase')], ['digits', t('digits')], ['symbols', t('symbols')]];
   return (
     <div className="pane">
-      <div className="hero"><h2 className="grow">Password generator</h2></div>
+      <div className="hero"><h2 className="grow">{t('passwordGenerator')}</h2></div>
       <div className="gencard">
         <div className="genout mono">{pw}</div>
         <div className={`meter s${s.score}`}><i /><i /><i /><i /></div>
         <div className="genbtns">
-          <button className="btn primary" onClick={() => onCopy(pw)}><ICopy size={16} />Copy</button>
-          <button className="btn ghost" onClick={() => regen(o)}><ISync size={16} />Regenerate</button>
+          <button className="btn primary" onClick={() => onCopy(pw)}><ICopy size={16} />{t('copy')}</button>
+          <button className="btn ghost" onClick={() => regen(o)}><ISync size={16} />{t('regenerate')}</button>
         </div>
       </div>
       <div className="group">
-        <div className="kv"><span className="grow kvt">Length</span><b className="num lenval">{o.length}</b></div>
+        <div className="kv"><span className="grow kvt">{t('length')}</span><b className="num lenval">{o.length}</b></div>
         <div className="kv"><input type="range" min={8} max={64} value={o.length} onChange={(e) => regen({ ...o, length: Number(e.target.value) })} /></div>
       </div>
       <div className="group">
@@ -663,6 +680,7 @@ function Generator({ onCopy }: { onCopy: (t: string) => void }) {
 
 function Health({ entries, onOpen }: { entries: VaultEntry[]; onOpen: (id: string) => void }) {
   const h = useMemo(() => analyzeVaultHealth(entries), [entries]);
+  const t = useT();
   const list = (title: string, items: VaultEntry[]) => items.length > 0 && (
     <div className="group"><div className="ghead">{title} <em>{items.length}</em></div>
       {items.map((e) => <button key={e.id} className="item flat" onClick={() => onOpen(e.id)}><Avatar title={e.title} /><span className="item-text"><b>{e.title}</b><small>{e.username || e.email}</small></span></button>)}
@@ -670,11 +688,11 @@ function Health({ entries, onOpen }: { entries: VaultEntry[]; onOpen: (id: strin
   );
   return (
     <div className="pane">
-      <div className="hero"><span className="heroico"><IShield size={22} /></span><h2 className="grow">Password health</h2><span className="score num">{h.score}<small>/100</small></span></div>
-      {list('Weak', h.weak.map((w) => w.entry))}
-      {list('Reused', h.reused.flatMap((g) => g.entries))}
-      {list('Missing 2FA', [...h.missingTotp])}
-      {!h.weak.length && !h.reused.length && !h.missingTotp.length && <p className="muted">Everything looks good.</p>}
+      <div className="hero"><span className="heroico"><IShield size={22} /></span><h2 className="grow">{t('passwordHealth')}</h2><span className="score num">{h.score}<small>/100</small></span></div>
+      {list(t('weak'), h.weak.map((w) => w.entry))}
+      {list(t('reused'), h.reused.flatMap((g) => g.entries))}
+      {list(t('missingTotp'), [...h.missingTotp])}
+      {!h.weak.length && !h.reused.length && !h.missingTotp.length && <p className="muted">{t('allGood')}</p>}
     </div>
   );
 }
@@ -682,6 +700,7 @@ function Health({ entries, onOpen }: { entries: VaultEntry[]; onOpen: (id: strin
 /* ================================================================ settings */
 
 function Settings({ onCopy, onRemoveVault, vaultName, onShare }: { onShare?: () => Promise<void>; onCopy: (t: string) => void; onRemoveVault: () => void; vaultName: string }) {
+  const { t, pref, setPref } = useI18n();
   const [st, setSt] = useState<ServerStatus | null>(null);
   const [auto, setAuto] = useState(false);
   const [lockMin, setLockMin] = useState(autoLockMinutes());
@@ -689,28 +708,40 @@ function Settings({ onCopy, onRemoveVault, vaultName, onShare }: { onShare?: () 
   const [sharing, setSharing] = useState(false);
   const [serverBusy, setServerBusy] = useState(false);
   const [err, setErr] = useState('');
-  useEffect(() => { void serverStatus().then(setSt); void autostart().then(setAuto); }, []);
+  const [version, setVersion] = useState('');
+  useEffect(() => { void serverStatus().then(setSt); void autostart().then(setAuto); void appVersion().then(setVersion); }, []);
   const run = async (f: () => Promise<void>) => { setErr(''); try { await f(); } catch (x) { setErr(errText(x)); } };
+  const keys = <kbd>Ctrl / ⌘ + Shift + S</kbd>;
+  const [before, after] = t('quickSaveHelp').split('{keys}');
   return (
     <div className="pane">
-      <div className="hero"><span className="heroico"><IGear size={22} /></span><h2 className="grow">Settings</h2></div>
+      <div className="hero"><span className="heroico"><IGear size={22} /></span><h2 className="grow">{t('settings')}</h2></div>
 
-      {onShare && <div className="share-vault-card"><b>Connect this vault to the extension</b><p className="muted small">Enable the sync server below, then share this vault with the extension. Its name and identity stay the same; encrypted files are stored in the selected folder, with an offline cache in the app.</p><button className="btn primary" disabled={sharing || !st?.url} onClick={() => void run(async () => { setSharing(true); try { await onShare(); setSt(await serverStatus()); } finally { setSharing(false); } })}>{sharing ? 'Enabling…' : 'Share this vault'}</button></div>}
-      <div className="quick-save-help"><b>Quick save from any app</b><p className="muted small">Use <kbd>Ctrl / ⌘ + Shift + S</kbd> to open the save panel at the bottom right. Enter the login and save it to this vault.</p>{st?.quick_save_shortcut === false && <p className="err small">The global shortcut is unavailable. Open quick save here or from the tray menu.</p>}<button className="btn ghost sm" onClick={() => void native('open_quick_save')}>Open quick save</button></div>
-      <div className="ghead2">App</div>
+      {onShare && <div className="share-vault-card"><b>{t('connectToExtension')}</b><p className="muted small">{t('connectToExtensionSub')}</p><button className="btn primary" disabled={sharing || !st?.url} onClick={() => void run(async () => { setSharing(true); try { await onShare(); setSt(await serverStatus()); } finally { setSharing(false); } })}>{sharing ? t('enabling') : t('shareVault')}</button></div>}
+      <div className="quick-save-help"><b>{t('quickSaveTitle')}</b><p className="muted small">{before}{keys}{after}</p>{st?.quick_save_shortcut === false && <p className="err small">{t('shortcutUnavailable')}</p>}<button className="btn ghost sm" onClick={() => void native('open_quick_save')}>{t('openQuickSave')}</button></div>
+
+      <UpdateCard version={version} />
+
+      <div className="ghead2">{t('app')}</div>
       <div className="group">
-        <SetRow tile={['t-green', <IPower />]} title={`Start with ${navigator.userAgent.includes('Windows') ? 'Windows' : 'the system'}`} sub="Starts in the tray. The sync server follows your sharing setting.">
+        <SetRow tile={['t-blue', <IGlobe />]} title={t('language')} sub={t('languageSub')}>
+          <select className="field sel" aria-label={t('language')} value={pref} onChange={(e) => setPref(e.target.value as LangPref)}>
+            <option value="auto">{t('languageAuto')}</option>
+            {(Object.keys(LANGS) as (keyof typeof LANGS)[]).map((l) => <option key={l} value={l}>{LANGS[l].label}</option>)}
+          </select>
+        </SetRow>
+        <SetRow tile={['t-green', <IPower />]} title={navigator.userAgent.includes('Windows') ? t('startWithWindows') : t('startWithSystem')} sub={t('startSub')}>
           <Toggle on={auto} disabled={!inTauri} onChange={(val) => void run(async () => setAuto(await autostart(val)))} />
         </SetRow>
-        <SetRow tile={['t-indigo', <IExpand />]} title="Keep running in the tray" sub="Closing the window hides it. Right-click the tray icon for the mobile view. Left-click opens the full app.">
+        <SetRow tile={['t-indigo', <IExpand />]} title={t('keepInTray')} sub={t('keepInTraySub')}>
           <Toggle on={st?.close_to_tray ?? true} disabled={!st} onChange={(val) => void run(async () => setSt(await setCloseToTray(val)))} />
         </SetRow>
-        <SetRow tile={['t-orange', <ILock />]} title="Auto-lock vault" sub={lockMin === 0 ? 'Off — stays unlocked while running.' : `Locks after ${lockMin} min without keyboard or mouse input.`}>
+        <SetRow tile={['t-orange', <ILock />]} title={t('autoLock')} sub={lockMin === 0 ? t('autoLockOff') : t('autoLockOn', { n: lockMin })}>
           <div className="row gap">
             <Toggle on={lockMin > 0} onChange={(on) => { const m = on ? 5 : 0; setLockMin(m); setAutoLockMinutes(m); }} />
             {lockMin > 0 && (
               <select className="field sel" value={lockMin} onChange={(e) => { const m = Number(e.target.value); setLockMin(m); setAutoLockMinutes(m); }}>
-                {[1, 5, 15, 30, 60].map((m) => <option key={m} value={m}>{m} min</option>)}
+                {[1, 5, 15, 30, 60].map((m) => <option key={m} value={m}>{t('minutes', { n: m })}</option>)}
               </select>
             )}
           </div>
@@ -719,42 +750,89 @@ function Settings({ onCopy, onRemoveVault, vaultName, onShare }: { onShare?: () 
 
       {st && (
         <>
-          <div className="ghead2">Sync server for the browser extension</div>
+          <div className="ghead2">{t('syncServerHead')}</div>
           <div className="group">
-            <SetRow tile={['t-blue', <ISync />]} title="Extension sharing server" sub={st.url ? 'Running at ' + st.url : 'Off. The extension uses its encrypted offline cache until you turn this on.'}>
+            <SetRow tile={['t-blue', <ISync />]} title={t('syncServer')} sub={st.url ? t('runningAt', { url: st.url }) : t('serverOff')}>
               <Toggle on={!!st.url} disabled={serverBusy || sharing} onChange={on => void run(async () => { setServerBusy(true); try { setSt(await setServerEnabled(on)); } finally { setServerBusy(false); } })} />
             </SetRow>
-            {st.url && <SetRow title="Server address" sub={st.url}><button className="btn ghost xs" onClick={() => onCopy(st.url!)}><ICopy size={14} />Copy</button></SetRow>}
-            <SetRow tile={['t-teal', <IFolder />]} title="Vault folder" sub={st.dir}>
-              <button className="btn ghost xs" onClick={() => void run(async () => { const n = await pickVaultFolder(); if (n) setSt(n); })}><IFolder size={14} />Change…</button>
+            {st.url && <SetRow title={t('serverAddress')} sub={st.url}><button className="btn ghost xs" onClick={() => onCopy(st.url!)}><ICopy size={14} />{t('copy')}</button></SetRow>}
+            <SetRow tile={['t-teal', <IFolder />]} title={t('vaultFolder')} sub={st.dir}>
+              <button className="btn ghost xs" onClick={() => void run(async () => { const n = await pickVaultFolder(); if (n) setSt(n); })}><IFolder size={14} />{t('change')}</button>
             </SetRow>
-            <SetRow tile={['t-violet', <IKey />]} title="Pairing token" sub={st.token ? 'The extension must send this token: paste it into its Desktop app storage.' : 'Off: any program on this computer can reach the server.'}>
+            <SetRow tile={['t-violet', <IKey />]} title={t('pairingToken')} sub={st.token ? t('pairingTokenOn') : t('pairingTokenOff')}>
               {st.token ? (
                 <div className="col">
-                  <button className="btn ghost xs" onClick={() => setShowTok((s) => !s)}>{showTok ? 'Hide' : 'Show'}</button>
-                  <button className="btn ghost xs" onClick={() => onCopy(st.token)}>Copy</button>
-                  <button className="btn ghost xs" onClick={() => void run(async () => { if (confirm('Create a new token? The extension stops syncing until you paste the new one.')) setSt(await setServerToken(newToken())); })}>New</button>
-                  <button className="btn danger-ghost xs" onClick={() => void run(async () => setSt(await setServerToken('')))}>Off</button>
+                  <button className="btn ghost xs" onClick={() => setShowTok((s) => !s)}>{showTok ? t('hide') : t('show')}</button>
+                  <button className="btn ghost xs" onClick={() => onCopy(st.token)}>{t('copy')}</button>
+                  <button className="btn ghost xs" onClick={() => void run(async () => { if (confirm(t('newTokenConfirm'))) setSt(await setServerToken(newToken())); })}>{t('new')}</button>
+                  <button className="btn danger-ghost xs" onClick={() => void run(async () => setSt(await setServerToken('')))}>{t('off')}</button>
                 </div>
-              ) : <button className="btn primary xs" onClick={() => void run(async () => { setSt(await setServerToken(newToken())); setShowTok(true); })}>Create token</button>}
+              ) : <button className="btn primary xs" onClick={() => void run(async () => { setSt(await setServerToken(newToken())); setShowTok(true); })}>{t('createToken')}</button>}
             </SetRow>
             {st.token && <div className="kv"><code className="token">{showTok ? st.token : '•'.repeat(32)}</code></div>}
           </div>
-          <p className="muted small">In the extension: Settings, Vaults, add a vault, choose Desktop app and Existing vault, then the address and token above.</p>
+          <p className="muted small">{t('extensionHelp')}</p>
         </>
       )}
 
-      <div className="ghead2">This vault</div>
+      <div className="ghead2">{t('thisVault')}</div>
       <div className="group">
-        <SetRow tile={['t-red', <ITrash />]} title={`Remove "${vaultName}" from this app`} sub="Its encrypted files in storage are not touched.">
-          <button className="btn danger-ghost xs" onClick={onRemoveVault}>Remove</button>
+        <SetRow tile={['t-red', <ITrash />]} title={t('removeVaultTitle', { name: vaultName })} sub={t('removeVaultSub')}>
+          <button className="btn danger-ghost xs" onClick={onRemoveVault}>{t('remove')}</button>
         </SetRow>
       </div>
       {err && <p className="err">{err}</p>}
       <div className="row gap">
-        <span className="muted small grow">Open Password 0.2.0 · MIT</span>
-        {inTauri && <button className="btn ghost sm" onClick={() => void native('quit')}><IPower size={15} />Quit</button>}
+        <span className="muted small grow">Open Password {version} · MIT</span>
+        {inTauri && <button className="btn ghost sm" onClick={() => void native('quit')}><IPower size={15} />{t('quit')}</button>}
       </div>
+    </div>
+  );
+}
+
+/* the version, a check button, and the update when there is one; installs only on click */
+function UpdateCard({ version }: { version: string }) {
+  const t = useT();
+  const u = useUpdate();
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg] = useState('');
+  const [err, setErr] = useState('');
+  const install = async (url: string) => {
+    setBusy(true); setErr(''); setMsg('');
+    try { const r = await installUpdate(url); setMsg(r === 'restart' ? '' : t('installStarted')); }
+    catch (x) { setErr(errText(x)); }
+    finally { setBusy(false); }
+  };
+  return (
+    <>
+      <div className="ghead2">{t('updates')}</div>
+      <div className="group">
+        <SetRow tile={['t-violet', <ISync />]} title={t('version', { v: version })}
+          sub={u.info ? t('updateAvailable', { v: u.info.version }) : u.checked ? t('upToDate') : ''}>
+          {u.info?.url
+            ? <button className="btn primary xs" disabled={busy} onClick={() => void install(u.info!.url!)}>{busy ? t('installing') : t('installUpdate')}</button>
+            : <button className="btn ghost xs" disabled={u.checking || !inTauri} onClick={() => void checkForUpdate()}>{u.checking ? t('checking') : t('checkForUpdates')}</button>}
+        </SetRow>
+        {u.info && !u.info.url && <div className="kv"><span className="muted small">{t('noInstaller')}</span></div>}
+      </div>
+      {(msg || err || u.error) && <p className={err || u.error ? 'err small' : 'muted small'}>{err || u.error || msg}</p>}
+    </>
+  );
+}
+
+/* shown above the tray panel when a newer version is out; it only points to Settings */
+function UpdateBanner({ onOpen }: { onOpen: () => void }) {
+  const t = useT();
+  const u = useUpdate();
+  const [, force] = useState(0);
+  if (!u.info || isDismissed(u.info.version)) return null;
+  const v = u.info.version;
+  return (
+    <div className="update-banner" role="status">
+      <ISync size={16} />
+      <span className="grow"><b>{t('updateBanner', { v })}</b></span>
+      <button className="btn primary xs" onClick={onOpen}>{t('updateBannerAction')}</button>
+      <button className="iconbtn sm" aria-label={t('dismiss')} title={t('dismiss')} onClick={() => { dismiss(v); force((n) => n + 1); }}>×</button>
     </div>
   );
 }
@@ -781,14 +859,15 @@ function Mini({ session, onLock, onShare, onRemoveVault, syncState }: { syncStat
   const [rev, setRev] = useState(0);
   const [toast, say] = useToast();
   const vault = session.vault;
+  const t = useT();
   const all = vault.list();
   const trashedList = vault.listTrash();
   const base = filter === 'trash' ? trashedList : query ? vault.search(query) : all;
   const entries = byFilter(base, filter).slice().sort((a, b) => a.title.localeCompare(b.title));
   const detailEntry = sub?.kind === 'detail' ? vault.get(sub.id as never) : undefined;
   const editEntry = sub?.kind === 'edit' && sub.id ? vault.get(sub.id as never) : undefined;
-  const copy = async (text: string, label: string) => { try { await copyText(text); say(label + ' copied'); } catch (error) { say(errText(error)); } };
-  const tabs = [['vault', 'Vault', <IKey size={21} />], ['generator', 'Generate', <IWand size={21} />], ['security', 'Security', <IShield size={21} />], ['settings', 'Settings', <IGear size={21} />]] as const;
+  const copy = async (text: string, label: string) => { try { await copyText(text); say(t('copied', { what: label })); } catch (error) { say(errText(error)); } };
+  const tabs = [['vault', t('vault'), <IKey size={21} />], ['generator', t('generate'), <IWand size={21} />], ['security', t('security'), <IShield size={21} />], ['settings', t('settings'), <IGear size={21} />]] as const;
   const switchTab = (next: typeof tab) => {
     const order = ['vault', 'generator', 'security', 'settings'];
     setDir(order.indexOf(next) >= order.indexOf(tab) ? 'fwd' : 'back');
@@ -805,47 +884,48 @@ function Mini({ session, onLock, onShare, onRemoveVault, syncState }: { syncStat
   const viewKey = `${tab}:${sub ? `${sub.kind}:${sub.id ?? 'new'}` : 'root'}`;
   return <div className="phone brand-phone">
     {syncState && <SyncBadge state={syncState} />}
-    <div className="phone-top"><div><small className="mobile-kicker"><Logo size={22} /><span>OPEN PASSWORD / {session.record.name}</span></small><h1>{sub?.kind === 'edit' ? (sub.id ? 'Edit' : 'New login') : tabs.find(t => t[0] === tab)![1]}</h1></div><div className="row gap"><button className="iconbtn" aria-label="Add login" title="Add login" onClick={() => openEdit(null)}><IPlus size={18}/></button><button className="iconbtn" title="Lock vault" aria-label="Lock vault" onClick={onLock}><ILock size={18}/></button></div></div>
-    {tab === 'vault' && !sub && <div className="phone-head"><label className="search"><ISearch size={17}/><input autoFocus aria-label="Search vault" placeholder="Search your vault…" value={query} onChange={e => setQuery(e.target.value)}/></label><div className="chips"><button className={'chip ' + (filter === 'all' ? 'on' : '')} onClick={() => setFilter('all')}>All · {all.length}</button><button className={'chip ' + (filter === 'favorites' ? 'on' : '')} onClick={() => setFilter('favorites')}>Favorites</button>{all.some(e => e.totp) && <button className={'chip ' + (filter === 'totp' ? 'on' : '')} onClick={() => setFilter('totp')}>2FA</button>}{trashedList.length > 0 && <button className={'chip ' + (filter === 'trash' ? 'on' : '')} onClick={() => setFilter('trash')}>Trash · {trashedList.length}</button>}</div></div>}
+    <div className="phone-top"><div><small className="mobile-kicker"><Logo size={22} /><span>OPEN PASSWORD / {session.record.name}</span></small><h1>{sub?.kind === 'edit' ? (sub.id ? t('editTitle') : t('newLogin')) : tabs.find(t => t[0] === tab)![1]}</h1></div><div className="row gap"><button className="iconbtn" aria-label={t('addLogin')} title={t('addLogin')} onClick={() => openEdit(null)}><IPlus size={18}/></button><button className="iconbtn" title={t('lockVault')} aria-label={t('lockVault')} onClick={onLock}><ILock size={18}/></button></div></div>
+    {tab === 'vault' && !sub && <div className="phone-head"><label className="search"><ISearch size={17}/><input autoFocus aria-label={t('searchVault')} placeholder={t('searchVaultPh')} value={query} onChange={e => setQuery(e.target.value)}/></label><div className="chips"><button className={'chip ' + (filter === 'all' ? 'on' : '')} onClick={() => setFilter('all')}>{t('all')} · {all.length}</button><button className={'chip ' + (filter === 'favorites' ? 'on' : '')} onClick={() => setFilter('favorites')}>{t('favorites')}</button>{all.some(e => e.totp) && <button className={'chip ' + (filter === 'totp' ? 'on' : '')} onClick={() => setFilter('totp')}>2FA</button>}{trashedList.length > 0 && <button className={'chip ' + (filter === 'trash' ? 'on' : '')} onClick={() => setFilter('trash')}>{t('trash')} · {trashedList.length}</button>}</div></div>}
+    {!sub && tab !== 'settings' && <UpdateBanner onOpen={() => switchTab('settings')} />}
     <div className={`phone-body slide-${dir}`} key={viewKey}>
       {tab === 'vault' && (sub?.kind === 'edit' ? (
         <>
-          <button className="mobile-back" onClick={goBack}><IBack size={16}/>Back</button>
+          <button className="mobile-back" onClick={goBack}><IBack size={16}/>{t('back')}</button>
           <Editor entry={editEntry} onCancel={goBack} onSave={async (input) => {
             const saved = editEntry ? await vault.update(editEntry.id, input) : await vault.add(input);
             setRev(n => n + 1);
             setDir('back');
             setSub({ kind: 'detail', id: saved.id });
-            say(editEntry ? 'Saved' : 'Added');
+            say(editEntry ? t('saved') : t('added'));
           }} />
         </>
       ) : detailEntry ? (
         <>
-          <button className="mobile-back" onClick={goBack}><IBack size={16}/>All items</button>
+          <button className="mobile-back" onClick={goBack}><IBack size={16}/>{t('allItems')}</button>
           <div className="entryhead"><Avatar title={detailEntry.title} big/><b>{detailEntry.title}</b></div>
           <Detail entry={detailEntry} trashed={filter === 'trash'} compact onCopy={(text,label) => void copy(text,label)}/>
           <div className="mini-actions">
             {filter === 'trash' ? (
               <>
-                <button className="btn primary sm" onClick={async () => { await vault.restore(detailEntry.id); setRev(n => n + 1); goBack(); say('Restored'); }}>Restore</button>
-                <button className="btn danger sm" onClick={async () => { await vault.remove(detailEntry.id); setRev(n => n + 1); goBack(); say('Deleted permanently'); }}>Delete forever</button>
+                <button className="btn primary sm" onClick={async () => { await vault.restore(detailEntry.id); setRev(n => n + 1); goBack(); say(t('restored')); }}>{t('restore')}</button>
+                <button className="btn danger sm" onClick={async () => { await vault.remove(detailEntry.id); setRev(n => n + 1); goBack(); say(t('deletedPermanently')); }}>{t('deleteForever')}</button>
               </>
             ) : (
               <>
-                <button className="btn primary sm" onClick={() => openEdit(detailEntry.id)}><IEdit size={15}/>Edit</button>
-                <button className="btn ghost sm" onClick={async () => { await vault.trash(detailEntry.id); setRev(n => n + 1); goBack(); say('Moved to trash'); }}><ITrash size={15}/>Trash</button>
+                <button className="btn primary sm" onClick={() => openEdit(detailEntry.id)}><IEdit size={15}/>{t('edit')}</button>
+                <button className="btn ghost sm" onClick={async () => { await vault.trash(detailEntry.id); setRev(n => n + 1); goBack(); say(t('movedToTrash')); }}><ITrash size={15}/>{t('trash')}</button>
               </>
             )}
           </div>
         </>
       ) : (
-        <div className="rows" data-rev={rev}>{entries.map(e => <div className="quick-item" key={e.id}><button className="quick-item-open" onClick={() => openDetail(e.id)}><Avatar title={e.title}/><span><b>{e.title}</b><small>{e.username || e.email || e.urls[0] || 'Login'}</small></span></button>{e.totp && filter !== 'trash' && <TotpChip entry={e} onCopy={(c) => void copy(c, '2FA code')} />}{e.password && filter !== 'trash' && !(filter === 'totp' && e.totp) && <button className="iconbtn" aria-label={'Copy password for ' + e.title} onClick={() => void copy(e.password,'Password')}><ICopy size={17}/></button>}</div>)}{!entries.length && <p className="center-text muted">{query ? 'No matches found.' : filter === 'trash' ? 'Trash is empty.' : 'No items yet.'}</p>}</div>
+        <div className="rows" data-rev={rev}>{entries.map(e => <div className="quick-item" key={e.id}><button className="quick-item-open" onClick={() => openDetail(e.id)}><Avatar title={e.title}/><span><b>{e.title}</b><small>{e.username || e.email || e.urls[0] || t('login')}</small></span></button>{e.totp && filter !== 'trash' && <TotpChip entry={e} onCopy={(c) => void copy(c, t('twoFaCode'))} />}{e.password && filter !== 'trash' && !(filter === 'totp' && e.totp) && <button className="iconbtn" aria-label={t('copyPasswordFor', { title: e.title })} onClick={() => void copy(e.password, t('password'))}><ICopy size={17}/></button>}</div>)}{!entries.length && <p className="center-text muted">{query ? t('noMatches') : filter === 'trash' ? t('trashEmpty') : t('noItems')}</p>}</div>
       ))}
-      {tab === 'generator' && <Generator onCopy={text => void copy(text,'Password')}/>}
+      {tab === 'generator' && <Generator onCopy={text => void copy(text, t('password'))}/>}
       {tab === 'security' && <Health entries={all} onOpen={id => { setTab('vault'); openDetail(id); }}/>}
-      {tab === 'settings' && <Settings onShare={onShare} onCopy={(text) => void copy(text,'Value')} onRemoveVault={() => void onRemoveVault()} vaultName={session.record.name}/>}
+      {tab === 'settings' && <Settings onShare={onShare} onCopy={(text) => void copy(text, t('value'))} onRemoveVault={() => void onRemoveVault()} vaultName={session.record.name}/>}
     </div>
-    <nav className="tabbar" aria-label="Quick access navigation">{tabs.map(([id,label,icon]) => <button key={id} className={'tab ' + (tab === id ? 'on' : '')} aria-current={tab === id ? 'page' : undefined} onClick={() => switchTab(id)}>{icon}<span>{label}</span></button>)}</nav>
+    <nav className="tabbar" aria-label={t('quickNav')}>{tabs.map(([id,label,icon]) => <button key={id} className={'tab ' + (tab === id ? 'on' : '')} aria-current={tab === id ? 'page' : undefined} onClick={() => switchTab(id)}>{icon}<span>{label}</span></button>)}</nav>
     {toast && <div className="toast" role="status">{toast}</div>}
   </div>;
 }
@@ -853,7 +933,8 @@ function Mini({ session, onLock, onShare, onRemoveVault, syncState }: { syncStat
 /* ================================================================ bits */
 
 function SyncBadge({ state }: { state: SyncState }) {
-  return <span className={'sync-badge ' + state} role="status">{state === 'syncing' ? 'Syncing…' : state === 'retrying' ? 'Saved locally · retrying sync' : 'Automatically synced'}</span>;
+  const t = useT();
+  return <span className={'sync-badge ' + state} role="status">{state === 'syncing' ? t('syncing') : state === 'retrying' ? t('syncRetrying') : t('synced')}</span>;
 }
 
 function Toggle({ on, onChange, disabled }: { on: boolean; onChange: (v: boolean) => void; disabled?: boolean }) {
