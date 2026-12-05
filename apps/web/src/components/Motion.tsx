@@ -160,7 +160,7 @@ export function NavLink({
 
 /* the square buttons: the arrow nudges on hover, the block gives on press */
 // [solid, quiet] per surface the button sits on
-const SQ = {
+export const SQ = {
   light: ["bg-accent text-accent-ink hover:bg-accent-hi", "bg-paper-2 text-ink hover:bg-paper-3"],
   dark: ["bg-accent text-accent-ink hover:bg-accent-hi", "bg-paper/10 text-paper hover:bg-paper/20"],
   accent: ["bg-paper text-accent hover:bg-paper-2", "bg-accent-ink/15 text-accent-ink hover:bg-accent-ink/25"],

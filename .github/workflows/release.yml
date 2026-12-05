@@ -114,9 +114,12 @@ jobs:
       - uses: tauri-apps/tauri-action@v0
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          # linuxdeploy's bundled strip cannot read Ubuntu 24.04 libraries
+          NO_STRIP: 'true'
         with:
           projectPath: apps/desktop
-          tauriScript: npm run tauri --
+          # tauri-action adds the `--` npm needs; one here would send --target to cargo instead of tauri
+          tauriScript: npm run tauri
           releaseId: ${{ needs.prepare.outputs.release_id }}
           args: ${{ matrix.args }}
 

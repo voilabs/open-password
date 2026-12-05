@@ -1,4 +1,4 @@
-import { DownloadLinks } from './DownloadLinks';
+import { DownloadLinks, PlatformDownload, PlatformDownloadNote } from './DownloadLinks';
 import { MotionConfig, motion } from "motion/react";
 import type { ReactNode } from "react";
 import { EYE, Halftone, KEY, PHONE, RACK, SHIELD } from "@/components/Halftone";
@@ -92,7 +92,8 @@ function Crumbs({ crumbs, tone, center = false }: { crumbs: Crumb[]; tone: NavTo
 
 /* ---------- heroes ---------- */
 
-export function PageHero({ crumbs, h1, lead, art, variant }: { crumbs: Crumb[]; h1: string; lead: string; art: Art; variant: Layout["hero"] }) {
+/* platform pages pass `download`: their main button downloads that app instead of opening the platforms list */
+export function PageHero({ crumbs, h1, lead, art, variant, download }: { crumbs: Crumb[]; h1: string; lead: string; art: Art; variant: Layout["hero"]; download?: string }) {
   const ui = useUi();
   const lp = useLp();
   const a = ART[art];
@@ -114,9 +115,10 @@ export function PageHero({ crumbs, h1, lead, art, variant }: { crumbs: Crumb[]; 
         {lead}
       </motion.p>
       <motion.div className={`mt-10 flex max-w-[460px] flex-col gap-3 sm:flex-row ${center ? "mx-auto" : ""}`} {...enter(0.4)}>
-        <Sq href={lp("/platforms")} solid tone={tone}>{ui.common.download}</Sq>
+        {download ? <PlatformDownload slug={download} tone={tone} /> : <Sq href={lp("/platforms")} solid tone={tone}>{ui.common.download}</Sq>}
         <Sq href={lp("/security")} tone={tone}>{ui.common.howProtected}</Sq>
       </motion.div>
+      {download && <motion.div className={center ? "flex justify-center" : ""} {...enter(0.45)}><PlatformDownloadNote slug={download} tone={tone} /></motion.div>}
     </>
   );
 
