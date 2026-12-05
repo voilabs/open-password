@@ -104,5 +104,6 @@
   "autofillStepsIos": "Instellingen → Algemeen → Automatisch invullen en wachtwoorden → zet Open Password aan",
   "autofillStepsAndroid": "Instellingen → Wachtwoorden en accounts → Service voor automatisch invullen → Open Password",
   "autofillUnavailable": "Niet beschikbaar in deze build. Installeer de app via de store of een ontwikkelbuild.",
-  "autofillNeedsAndroid12": "Vereist Android 12 of hoger."
+  "autofillNeedsAndroid12": "Vereist Android 12 of hoger.",
+  "privacyPolicy": "Privacybeleid"
 }

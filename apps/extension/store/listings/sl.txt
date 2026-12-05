@@ -1,0 +1,14 @@
+Open Password shranjuje gesla, ključe in dvofaktorske kode v trezor, šifriran v vaši napravi. Račun Open Password ni potreben.
+
+Izberite svoj prostor za shranjevanje: ta brskalnik, vaš zasebni repozitorij GitHub, vaš projekt GitLab, vaš strežnik WebDAV ali namizna aplikacija Open Password v istem računalniku.
+
+Izpolnite prijave; shranjevanje in posodabljanje računov; ustvarjanje močnih gesel; uporabite geslo; zajemanje 2FA QR kod z zaslona; iskanje po več trezorjih; pregled stanja gesla; uvoz, izvoz in sinhronizacija šifriranih podatkov.
+
+Vaš trezor je v vaši napravi šifriran z AES-256-GCM in ključem, pridobljenim iz vašega glavnega gesla s pomočjo PBKDF2-SHA256. Ponudniki prostora za shranjevanje prejmejo samo šifrirane datoteke trezorja. Razvijalec ne more obnoviti vašega glavnega gesla. Izvozi navadnega besedila vsebujejo občutljive informacije.
+
+Razširitev uporablja dostop do spletnega mesta za samodejno izpolnjevanje in shranjevanje predlogov. Sprožite zajem QR, ki se obdela lokalno. Ni baze podatkov trezorja ali analitike, ki bi jo upravljal razvijalec. Skupna raba namizja deluje na istem računalniku; uporabite svojega ponudnika pomnilnika za sinhronizacijo med napravami.
+
+Politika zasebnosti in izvorna koda sta na voljo na spodnjih povezavah. Open Password je odprtokoden pod licenco MIT in ni bil neodvisno varnostno revidiran.
+
+https://www.open-password.com/privacy
+https://github.com/voilabs/open-password

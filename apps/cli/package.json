@@ -1,10 +1,16 @@
 {
-  "name": "open-password-cli",
+  "name": "@voilabs/open-password",
   "version": "0.2.0",
   "description": "Open Password on the command line: zero-knowledge password vaults in your terminal",
+  "keywords": ["password-manager", "passwords", "vault", "2fa", "totp", "cli", "tui", "zero-knowledge", "encryption"],
+  "homepage": "https://www.open-password.com",
+  "repository": { "type": "git", "url": "git+https://github.com/voilabs/open-password.git", "directory": "apps/cli" },
+  "bugs": { "url": "https://github.com/voilabs/open-password/issues" },
   "license": "MIT",
   "type": "module",
-  "bin": { "open-password": "dist/open-password.mjs", "opw": "dist/open-password.mjs" },
-  "files": ["dist"],
-  "engines": { "node": ">=22" }
+  "bin": { "open-password": "dist/open-password.mjs", "opw": "dist/opw.mjs" },
+  "files": ["dist", "README.md"],
+  "engines": { "node": ">=22" },
+  "publishConfig": { "access": "public" },
+  "scripts": { "prepublishOnly": "node build.mjs" }
 }

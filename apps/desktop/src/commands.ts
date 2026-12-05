@@ -40,7 +40,8 @@ export async function secret(label: string): Promise<string> {
 
 const HELP = `Open Password ${VERSION}, command line (Node.js 22+; Linux, macOS, Windows)
 
-usage: open-password <command> [options]
+usage: opw <command> [options]
+       open-password                   full-screen interface (the same vaults)
 
 vaults
   vaults                          list vaults on this device
@@ -179,7 +180,8 @@ async function readInput(path: string): Promise<unknown> {
   return JSON.parse(text);
 }
 
-export async function main(args = process.argv.slice(2)): Promise<void> {
+// ui: with no command, open the full-screen interface (open-password); opw prints help instead
+export async function main(args = process.argv.slice(2), { ui = true }: { ui?: boolean } = {}): Promise<void> {
   const { values, positionals } = parseArgs({ args, allowPositionals: true, options: OPTIONS });
   if (values.version) { console.log(VERSION); return; }
   const [command, ...rest] = positionals;
@@ -188,7 +190,7 @@ export async function main(args = process.argv.slice(2)): Promise<void> {
   const out = (data: unknown, text: () => string): void => console.log(values.json ? JSON.stringify(data, null, 2) : text());
   const engine = new Engine(new JsonFileStore(join(dataDir, 'vaults.json')));
   if (!command) {
-    if (process.stdin.isTTY && process.stdout.isTTY) {
+    if (ui && process.stdin.isTTY && process.stdout.isTTY) {
       await runTui({ dataDir, version: VERSION, engine, secret, copyToClipboard });
       return;
     }
@@ -237,7 +239,7 @@ export async function main(args = process.argv.slice(2)): Promise<void> {
 
   if (command === 'vaults') {
     const list = await engine.list();
-    out(list, () => (list.length ? list.map((v, i) => `${i === 0 ? '*' : ' '} ${v.name}\t${v.label}`).join('\n') : 'No vaults. Create one: open-password vault add <name> --storage local'));
+    out(list, () => (list.length ? list.map((v, i) => `${i === 0 ? '*' : ' '} ${v.name}\t${v.label}`).join('\n') : 'No vaults. Create one: opw vault add <name> --storage local'));
     return;
   }
   if (command === 'vault') {

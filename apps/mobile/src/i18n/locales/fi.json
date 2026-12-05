@@ -104,5 +104,6 @@
   "autofillStepsIos": "Asetukset → Yleiset → Automaattinen täyttö ja salasanat → laita Open Password päälle",
   "autofillStepsAndroid": "Asetukset → Salasanat ja tilit → Automaattisen täytön palvelu → Open Password",
   "autofillUnavailable": "Ei saatavilla tässä versiossa. Asenna sovellus kaupasta tai kehitysversiona.",
-  "autofillNeedsAndroid12": "Vaatii Android 12:n tai uudemman."
+  "autofillNeedsAndroid12": "Vaatii Android 12:n tai uudemman.",
+  "privacyPolicy": "Tietosuojakäytäntö"
 }

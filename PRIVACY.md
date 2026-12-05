@@ -2,7 +2,7 @@
 
 Last updated: December 5, 2026
 
-Open Password is a client-side, zero-knowledge password manager. This policy explains what the browser extension (and its companion apps) does with your data.
+Open Password is a client-side, zero-knowledge password manager. This policy explains what the browser extension (and its companion apps) does with your data. It is published at https://www.open-password.com/privacy.
 
 ## Summary
 
@@ -56,8 +56,8 @@ Open Password is not directed at children and does not knowingly collect any dat
 
 ## Changes
 
-If this policy changes, the updated version will be published at this address with a new date.
+If this policy changes, the updated version will be published at https://www.open-password.com/privacy with a new date.
 
 ## Contact
 
-Questions about this policy: open an issue in this project's repository.
+Questions about this policy: open an issue at https://github.com/voilabs/open-password/issues. More about the project: https://www.open-password.com.

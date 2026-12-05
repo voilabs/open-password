@@ -1,0 +1,14 @@
+Open Wachtwoord slaat wachtwoorden, toegangscodes en tweefactorcodes op in een gecodeerde kluis op uw apparaat. Er is geen Open Wachtwoord-account vereist.
+
+Kies uw opslag: deze browser, uw privé GitHub-repository, uw GitLab-project, uw WebDAV-server of de Open Wachtwoord-desktopapp op dezelfde computer.
+
+Vul logins in; accounts opslaan en bijwerken; sterke wachtwoorden genereren; gebruik sleutels; leg 2FA QR-codes vast van het scherm; doorzoek meerdere kluizen; controleer de gezondheid van het wachtwoord; versleutelde gegevens importeren, exporteren en synchroniseren.
+
+Uw kluis is op uw apparaat gecodeerd met AES-256-GCM en een sleutel die is afgeleid van uw hoofdwachtwoord met behulp van PBKDF2-SHA256. Opslagproviders ontvangen alleen gecodeerde kluisbestanden. De ontwikkelaar kan uw hoofdwachtwoord niet herstellen. Export in platte tekst bevat gevoelige informatie.
+
+De extensie maakt gebruik van sitetoegang voor automatisch aanvullen en opslaan van suggesties. U activeert QR-opname, die lokaal wordt verwerkt. Er is geen door ontwikkelaars beheerde kluisdatabase of analyse. Bureaublad delen werkt op dezelfde computer; gebruik uw opslagprovider voor synchronisatie tussen verschillende apparaten.
+
+Het privacybeleid en de broncode zijn beschikbaar via de onderstaande links. Open Password is open source onder de MIT-licentie en is niet onafhankelijk gecontroleerd op beveiliging.
+
+https://www.open-password.com/privacy
+https://github.com/voilabs/open-password

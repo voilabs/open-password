@@ -104,5 +104,6 @@
   "autofillStepsIos": "Cài đặt → Cài đặt chung → Tự động điền & mật khẩu → bật Open Password",
   "autofillStepsAndroid": "Cài đặt → Mật khẩu và tài khoản → Dịch vụ tự động điền → Open Password",
   "autofillUnavailable": "Không có trong bản dựng này. Cài ứng dụng từ cửa hàng hoặc bản dựng phát triển.",
-  "autofillNeedsAndroid12": "Yêu cầu Android 12 trở lên."
+  "autofillNeedsAndroid12": "Yêu cầu Android 12 trở lên.",
+  "privacyPolicy": "Chính sách quyền riêng tư"
 }

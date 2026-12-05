@@ -186,5 +186,6 @@
   "autofillStepsAndroid": "Ayarlar → Parolalar ve hesaplar → Otomatik doldurma hizmeti → Open Password",
   "autofillSecurity": "Parolalar bu cihazda şifreli kalır. Her doldurmada Face ID veya parmak izi istenir (cihaz kodu değil) ve yalnızca seçilen kayıt çözülür.",
   "autofillUnavailable": "Bu derlemede yok. Uygulamayı mağazadan ya da geliştirme derlemesinden kur.",
-  "autofillNeedsAndroid12": "Android 12 veya üstü gerekir."
+  "autofillNeedsAndroid12": "Android 12 veya üstü gerekir.",
+  "privacyPolicy": "Gizlilik politikası"
 }

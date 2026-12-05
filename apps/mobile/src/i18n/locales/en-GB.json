@@ -104,5 +104,6 @@
   "autofillStepsIos": "Settings → General → AutoFill & Passwords → turn on Open Password",
   "autofillStepsAndroid": "Settings → Passwords & accounts → Autofill service → Open Password",
   "autofillUnavailable": "Not available in this build. Install the app from the store or a development build.",
-  "autofillNeedsAndroid12": "Requires Android 12 or later."
+  "autofillNeedsAndroid12": "Requires Android 12 or later.",
+  "privacyPolicy": "Privacy policy"
 }

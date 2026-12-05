@@ -104,5 +104,6 @@
   "autofillStepsIos": "அமைப்புகள் → பொது → தானாக நிரப்புதல் & கடவுச்சொற்கள் → Open Password ஐ இயக்கு",
   "autofillStepsAndroid": "அமைப்புகள் → கடவுச்சொற்கள் & கணக்குகள் → தானாக நிரப்பும் சேவை → Open Password",
   "autofillUnavailable": "இந்த பில்டில் கிடைக்காது. ஸ்டோரிலிருந்து அல்லது டெவலப்மெண்ட் பில்டை நிறுவவும்.",
-  "autofillNeedsAndroid12": "Android 12 அல்லது புதியது தேவை."
+  "autofillNeedsAndroid12": "Android 12 அல்லது புதியது தேவை.",
+  "privacyPolicy": "தனியுரிமைக் கொள்கை"
 }

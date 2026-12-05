@@ -104,5 +104,6 @@
   "autofillStepsIos": "تنظیمات ← عمومی ← پرکردن خودکار و گذرواژه‌ها ← Open Password را روشن کنید",
   "autofillStepsAndroid": "تنظیمات ← گذرواژه‌ها و حساب‌ها ← سرویس پرکردن خودکار ← Open Password",
   "autofillUnavailable": "در این نسخه در دسترس نیست. برنامه را از فروشگاه یا نسخه توسعه نصب کنید.",
-  "autofillNeedsAndroid12": "به Android 12 یا جدیدتر نیاز دارد."
+  "autofillNeedsAndroid12": "به Android 12 یا جدیدتر نیاز دارد.",
+  "privacyPolicy": "سیاست حریم خصوصی"
 }

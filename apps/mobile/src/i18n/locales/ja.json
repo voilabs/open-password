@@ -104,5 +104,6 @@
   "autofillStepsIos": "設定 → 一般 → 自動入力とパスワード → Open Passwordをオン",
   "autofillStepsAndroid": "設定 → パスワードとアカウント → 自動入力サービス → Open Password",
   "autofillUnavailable": "このビルドでは利用できません。ストア版または開発ビルドをインストールしてください。",
-  "autofillNeedsAndroid12": "Android 12以降が必要です。"
+  "autofillNeedsAndroid12": "Android 12以降が必要です。",
+  "privacyPolicy": "プライバシーポリシー"
 }

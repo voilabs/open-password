@@ -1,0 +1,14 @@
+Open Password stochează parolele, cheile de acces și codurile cu doi factori într-un seif criptat pe dispozitivul dvs. Nu este necesar un cont Open Password.
+
+Alegeți spațiul de stocare: acest browser, depozitul dumneavoastră GitHub privat, proiectul GitLab, serverul WebDAV sau aplicația desktop Open Password de pe același computer.
+
+Completați datele de conectare; salvează și actualizează conturile; generați parole puternice; folosiți cheile de acces; captura coduri QR 2FA de pe ecran; caută mai multe seifuri; revizuiți starea parolei; importați, exportați și sincronizați date criptate.
+
+Seiful dvs. este criptat pe dispozitiv cu AES-256-GCM și o cheie derivată din parola dvs. principală folosind PBKDF2-SHA256. Furnizorii de stocare primesc numai fișiere seif criptate. Dezvoltatorul nu poate recupera parola dvs. principală. Exporturile de text simplu conțin informații sensibile.
+
+Extensia folosește accesul la site pentru completarea automată și pentru salvarea sugestiilor. Declanșați captura QR, care este procesată local. Nu există nicio bază de date de seif operată de dezvoltator sau analize. Partajarea desktopului funcționează pe același computer; utilizați furnizorul dvs. de stocare pentru sincronizarea între dispozitive.
+
+Politica de confidențialitate și codul sursă sunt disponibile la linkurile de mai jos. Open Password este open source sub licența MIT și nu a fost auditat independent de securitate.
+
+https://www.open-password.com/privacy
+https://github.com/voilabs/open-password

@@ -1,0 +1,14 @@
+Open Password tallentaa salasanat, tunnusavaimet ja kaksivaiheiset koodit holviin, joka on salattu laitteellesi. Open Password -tiliä ei vaadita.
+
+Valitse tallennustila: tämä selain, yksityinen GitHub-tietovarasto, GitLab-projekti, WebDAV-palvelin tai Open Password -työpöytäsovellus samassa tietokoneessa.
+
+Täytä kirjautumistiedot; tallentaa ja päivittää tilejä; luoda vahvoja salasanoja; käytä salasanoja; kaappaa 2FA QR-koodit näytöltä; etsiä useita varastoja; tarkista salasanan kunto; tuoda, viedä ja synkronoida salattuja tietoja.
+
+Holvisi on salattu laitteellasi AES-256-GCM:llä ja pääsalasanaasi johdetulla avaimella PBKDF2-SHA256:lla. Tallennuksen tarjoajat saavat vain salattuja varastotiedostoja. Kehittäjä ei voi palauttaa pääsalasanaasi. Pelkän tekstin vienti sisältää arkaluontoisia tietoja.
+
+Laajennus käyttää sivuston käyttöä automaattiseen täyttöön ja ehdotusten tallentamiseen. Käynnistät QR-kaappauksen, joka käsitellään paikallisesti. Ei ole kehittäjien ylläpitämää holvitietokantaa tai analytiikkaa. Työpöydän jakaminen toimii samassa tietokoneessa; käytä tallennuspalveluntarjoajaasi laitteiden väliseen synkronointiin.
+
+Tietosuojakäytäntö ja lähdekoodi ovat saatavilla alla olevista linkeistä. Avoin salasana on avoimen lähdekoodin MIT-lisenssillä, eikä sitä ole valvottu itsenäisesti.
+
+https://www.open-password.com/privacy
+https://github.com/voilabs/open-password

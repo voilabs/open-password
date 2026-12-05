@@ -104,5 +104,6 @@
   "autofillStepsIos": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು → ಸಾಮಾನ್ಯ → ಸ್ವಯಂ ಭರ್ತಿ ಮತ್ತು ಪಾಸ್‌ವರ್ಡ್‌ಗಳು → Open Password ಆನ್ ಮಾಡಿ",
   "autofillStepsAndroid": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು → ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ಮತ್ತು ಖಾತೆಗಳು → ಸ್ವಯಂ ಭರ್ತಿ ಸೇವೆ → Open Password",
   "autofillUnavailable": "ಈ ಬಿಲ್ಡ್‌ನಲ್ಲಿ ಲಭ್ಯವಿಲ್ಲ. ಸ್ಟೋರ್‌ನಿಂದ ಅಥವಾ ಡೆವಲಪ್‌ಮೆಂಟ್ ಬಿಲ್ಡ್ ಸ್ಥಾಪಿಸಿ.",
-  "autofillNeedsAndroid12": "Android 12 ಅಥವಾ ಹೊಸದು ಅಗತ್ಯವಿದೆ."
+  "autofillNeedsAndroid12": "Android 12 ಅಥವಾ ಹೊಸದು ಅಗತ್ಯವಿದೆ.",
+  "privacyPolicy": "ಗೌಪ್ಯತಾ ನೀತಿ"
 }

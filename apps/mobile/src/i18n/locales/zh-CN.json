@@ -104,5 +104,6 @@
   "autofillStepsIos": "设置 → 通用 → 自动填充与密码 → 打开 Open Password",
   "autofillStepsAndroid": "设置 → 密码和帐号 → 自动填充服务 → Open Password",
   "autofillUnavailable": "此版本不可用。请从应用商店或开发版本安装应用。",
-  "autofillNeedsAndroid12": "需要 Android 12 或更高版本。"
+  "autofillNeedsAndroid12": "需要 Android 12 或更高版本。",
+  "privacyPolicy": "隐私政策"
 }

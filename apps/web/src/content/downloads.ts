@@ -19,8 +19,8 @@ export const DOWNLOADS = {
     live: process.env.NEXT_PUBLIC_RELEASES_LIVE === "true",
   },
   cli: {
-    label: "CLI downloads",
-    url: `${REPOSITORY_URL}/releases`,
-    live: process.env.NEXT_PUBLIC_RELEASES_LIVE === "true",
+    label: "npm",
+    url: "https://www.npmjs.com/package/@voilabs/open-password",
+    live: process.env.NEXT_PUBLIC_NPM_LIVE === "true",
   },
 } as const;

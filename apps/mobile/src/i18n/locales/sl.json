@@ -104,5 +104,6 @@
   "autofillStepsIos": "Nastavitve → Splošno → Samodejno izpolnjevanje in gesla → vklopi Open Password",
   "autofillStepsAndroid": "Nastavitve → Gesla in računi → Storitev samodejnega izpolnjevanja → Open Password",
   "autofillUnavailable": "V tej različici ni na voljo. Namesti aplikacijo iz trgovine ali razvojno različico.",
-  "autofillNeedsAndroid12": "Zahteva Android 12 ali novejši."
+  "autofillNeedsAndroid12": "Zahteva Android 12 ali novejši.",
+  "privacyPolicy": "Pravilnik o zasebnosti"
 }

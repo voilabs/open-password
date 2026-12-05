@@ -1,0 +1,14 @@
+Atidarytas slaptažodis saugo slaptažodžius, prieigos raktus ir dviejų veiksnių kodus saugykloje, užšifruotoje jūsų įrenginyje. Nereikia atidaryti slaptažodžio paskyros.
+
+Pasirinkite saugyklą: šią naršyklę, privačią „GitHub“ saugyklą, „GitLab“ projektą, „WebDAV“ serverį arba „Open Password“ darbalaukio programą tame pačiame kompiuteryje.
+
+Užpildykite prisijungimo duomenis; išsaugoti ir atnaujinti paskyras; generuoti stiprius slaptažodžius; naudoti prieigos raktus; užfiksuoti 2FA QR kodus iš ekrano; ieškoti kelių saugyklų; peržiūrėti slaptažodžio būklę; importuoti, eksportuoti ir sinchronizuoti užšifruotus duomenis.
+
+Jūsų saugykla yra užšifruota jūsų įrenginyje naudojant AES-256-GCM ir raktą, gautą iš pagrindinio slaptažodžio naudojant PBKDF2-SHA256. Saugyklos teikėjai gauna tik užšifruotus saugyklos failus. Kūrėjas negali atkurti pagrindinio slaptažodžio. Eksportuojant paprastą tekstą yra neskelbtinos informacijos.
+
+Plėtinys naudoja svetainės prieigą automatiniam pildymui ir pasiūlymų išsaugojimui. Suaktyvinate QR fiksavimą, kuris apdorojamas vietoje. Nėra kūrėjų valdomos saugyklos duomenų bazės ar analizės. Darbalaukio bendrinimas veikia tame pačiame kompiuteryje; naudokite saugyklos teikėją kelių įrenginių sinchronizavimui.
+
+Privatumo politika ir šaltinio kodas pateikiami toliau pateiktose nuorodose. Atvirasis slaptažodis yra atvirojo kodo pagal MIT licenciją ir nebuvo atliktas nepriklausomas saugumo auditas.
+
+https://www.open-password.com/privacy
+https://github.com/voilabs/open-password

@@ -1,5 +1,13 @@
 /* Open Password desktop, in the website's language: paper, ink, one violet; rounded controls,
    hairline rules, Bricolage Grotesque display over Instrument Sans. Fonts are bundled (offline). */
+@font-face { font-family: 'Instrument Sans'; src: url('./fonts/InstrumentSans-400.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Instrument Sans'; src: url('./fonts/InstrumentSans-500.ttf') format('truetype'); font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Instrument Sans'; src: url('./fonts/InstrumentSans-600.ttf') format('truetype'); font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Bricolage Grotesque'; src: url('./fonts/BricolageGrotesque-500.ttf') format('truetype'); font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Bricolage Grotesque'; src: url('./fonts/BricolageGrotesque-600.ttf') format('truetype'); font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Bricolage Grotesque'; src: url('./fonts/BricolageGrotesque-700.ttf') format('truetype'); font-weight: 700; font-display: swap; }
+@font-face { font-family: 'JetBrains Mono'; src: url('./fonts/JetBrainsMono-400.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'JetBrains Mono'; src: url('./fonts/JetBrainsMono-500.ttf') format('truetype'); font-weight: 500; font-display: swap; }
 :root {
   --paper: oklch(90.5% 0.004 286);
   --paper-2: oklch(84% 0.006 286);

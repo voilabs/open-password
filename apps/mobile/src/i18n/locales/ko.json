@@ -104,5 +104,6 @@
   "autofillStepsIos": "설정 → 일반 → 자동 완성 및 암호 → Open Password 켜기",
   "autofillStepsAndroid": "설정 → 비밀번호 및 계정 → 자동 완성 서비스 → Open Password",
   "autofillUnavailable": "이 빌드에서는 사용할 수 없습니다. 스토어 또는 개발 빌드로 앱을 설치하세요.",
-  "autofillNeedsAndroid12": "Android 12 이상이 필요합니다."
+  "autofillNeedsAndroid12": "Android 12 이상이 필요합니다.",
+  "privacyPolicy": "개인정보 처리방침"
 }

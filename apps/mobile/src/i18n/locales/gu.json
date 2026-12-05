@@ -104,5 +104,6 @@
   "autofillStepsIos": "સેટિંગ્સ → સામાન્ય → ઑટોફિલ અને પાસવર્ડ → Open Password ચાલુ કરો",
   "autofillStepsAndroid": "સેટિંગ્સ → પાસવર્ડ અને એકાઉન્ટ → ઑટોફિલ સેવા → Open Password",
   "autofillUnavailable": "આ બિલ્ડમાં ઉપલબ્ધ નથી. સ્ટોરમાંથી અથવા ડેવલપમેન્ટ બિલ્ડ ઇન્સ્ટોલ કરો.",
-  "autofillNeedsAndroid12": "Android 12 અથવા નવું જરૂરી છે."
+  "autofillNeedsAndroid12": "Android 12 અથવા નવું જરૂરી છે.",
+  "privacyPolicy": "ગોપનીયતા નીતિ"
 }

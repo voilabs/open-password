@@ -1,0 +1,14 @@
+Open Password gemmer adgangskoder, adgangsnøgler og tofaktorkoder i en boks, der er krypteret på din enhed. Der kræves ingen Open Password-konto.
+
+Vælg dit lager: denne browser, dit private GitHub-lager, dit GitLab-projekt, din WebDAV-server eller Open Password desktop-appen på den samme computer.
+
+Udfyld logins; gemme og opdatere konti; generere stærke adgangskoder; brug adgangsnøgler; fange 2FA QR-koder fra skærmen; søg i flere hvælvinger; gennemgå adgangskode sundhed; importere, eksportere og synkronisere krypterede data.
+
+Din boks er krypteret på din enhed med AES-256-GCM og en nøgle afledt af din hovedadgangskode ved hjælp af PBKDF2-SHA256. Lagerudbydere modtager kun krypterede vault-filer. Udvikleren kan ikke gendanne din hovedadgangskode. Eksport i almindelig tekst indeholder følsomme oplysninger.
+
+Udvidelsen bruger webstedsadgang til autofyld og gemme forslag. Du udløser QR-optagelse, som behandles lokalt. Der er ingen udviklerdrevet vault-database eller analyse. Skrivebordsdeling fungerer på den samme computer; brug din lagerudbyder til synkronisering på tværs af enheder.
+
+Privatlivspolitik og kildekode er tilgængelige på nedenstående links. Open Password er open source under MIT-licensen og er ikke uafhængigt sikkerhedsrevideret.
+
+https://www.open-password.com/privacy
+https://github.com/voilabs/open-password

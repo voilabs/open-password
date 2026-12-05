@@ -104,5 +104,6 @@
   "autofillStepsIos": "Mipangilio → Jumla → Kujaza Kiotomatiki na Manenosiri → washa Open Password",
   "autofillStepsAndroid": "Mipangilio → Manenosiri na akaunti → Huduma ya kujaza kiotomatiki → Open Password",
   "autofillUnavailable": "Haipatikani katika toleo hili. Sakinisha programu kutoka dukani au toleo la usanidi.",
-  "autofillNeedsAndroid12": "Inahitaji Android 12 au jipya zaidi."
+  "autofillNeedsAndroid12": "Inahitaji Android 12 au jipya zaidi.",
+  "privacyPolicy": "Sera ya faragha"
 }

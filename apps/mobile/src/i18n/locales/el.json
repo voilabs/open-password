@@ -104,5 +104,6 @@
   "autofillStepsIos": "Ρυθμίσεις → Γενικά → Αυτόματη συμπλήρωση και συνθηματικά → ενεργοποιήστε το Open Password",
   "autofillStepsAndroid": "Ρυθμίσεις → Κωδικοί πρόσβασης και λογαριασμοί → Υπηρεσία αυτόματης συμπλήρωσης → Open Password",
   "autofillUnavailable": "Μη διαθέσιμο σε αυτή την έκδοση. Εγκαταστήστε την εφαρμογή από το κατάστημα ή μια έκδοση ανάπτυξης.",
-  "autofillNeedsAndroid12": "Απαιτείται Android 12 ή νεότερο."
+  "autofillNeedsAndroid12": "Απαιτείται Android 12 ή νεότερο.",
+  "privacyPolicy": "Πολιτική απορρήτου"
 }

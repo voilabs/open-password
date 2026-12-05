@@ -104,5 +104,6 @@
   "autofillStepsIos": "Indstillinger → Generelt → Autoudfyld og adgangskoder → slå Open Password til",
   "autofillStepsAndroid": "Indstillinger → Adgangskoder og konti → Autofyld-tjeneste → Open Password",
   "autofillUnavailable": "Ikke tilgængelig i denne build. Installer appen fra butikken eller en udviklingsbuild.",
-  "autofillNeedsAndroid12": "Kræver Android 12 eller nyere."
+  "autofillNeedsAndroid12": "Kræver Android 12 eller nyere.",
+  "privacyPolicy": "Privatlivspolitik"
 }

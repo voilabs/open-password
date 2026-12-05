@@ -104,5 +104,6 @@
   "autofillStepsIos": "Definições → Geral → Preenchimento automático e palavras-passe → ative o Open Password",
   "autofillStepsAndroid": "Definições → Palavras-passe e contas → Serviço de preenchimento automático → Open Password",
   "autofillUnavailable": "Indisponível nesta versão. Instale a app pela loja ou por uma versão de desenvolvimento.",
-  "autofillNeedsAndroid12": "Requer Android 12 ou superior."
+  "autofillNeedsAndroid12": "Requer Android 12 ou superior.",
+  "privacyPolicy": "Política de privacidade"
 }

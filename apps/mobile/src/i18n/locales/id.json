@@ -104,5 +104,6 @@
   "autofillStepsIos": "Pengaturan → Umum → IsiOtomatis & Kata Sandi → aktifkan Open Password",
   "autofillStepsAndroid": "Setelan → Sandi & akun → Layanan isi otomatis → Open Password",
   "autofillUnavailable": "Tidak tersedia di build ini. Pasang aplikasi dari toko atau build pengembangan.",
-  "autofillNeedsAndroid12": "Memerlukan Android 12 atau lebih baru."
+  "autofillNeedsAndroid12": "Memerlukan Android 12 atau lebih baru.",
+  "privacyPolicy": "Kebijakan privasi"
 }

@@ -104,5 +104,6 @@
   "autofillStepsIos": "การตั้งค่า → ทั่วไป → ป้อนอัตโนมัติและรหัสผ่าน → เปิด Open Password",
   "autofillStepsAndroid": "การตั้งค่า → รหัสผ่านและบัญชี → บริการป้อนข้อความอัตโนมัติ → Open Password",
   "autofillUnavailable": "ไม่มีในบิลด์นี้ ติดตั้งแอปจากสโตร์หรือบิลด์สำหรับพัฒนา",
-  "autofillNeedsAndroid12": "ต้องใช้ Android 12 ขึ้นไป"
+  "autofillNeedsAndroid12": "ต้องใช้ Android 12 ขึ้นไป",
+  "privacyPolicy": "นโยบายความเป็นส่วนตัว"
 }

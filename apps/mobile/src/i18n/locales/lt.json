@@ -104,5 +104,6 @@
   "autofillStepsIos": "Nustatymai → Bendra → Automatinis pildymas ir slaptažodžiai → įjunkite Open Password",
   "autofillStepsAndroid": "Nustatymai → Slaptažodžiai ir paskyros → Automatinio pildymo paslauga → Open Password",
   "autofillUnavailable": "Šioje versijoje nepasiekiama. Įdiekite programą iš parduotuvės arba kūrimo versiją.",
-  "autofillNeedsAndroid12": "Reikia Android 12 ar naujesnės."
+  "autofillNeedsAndroid12": "Reikia Android 12 ar naujesnės.",
+  "privacyPolicy": "Privatumo politika"
 }

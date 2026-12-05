@@ -18,7 +18,6 @@ if (process.platform === 'win32') {
 } else {
   execFileSync('zip', ['-q', '-r', extension, '.'], { cwd: join(root, 'apps/extension/dist'), stdio: 'inherit' });
 }
-await copyFile(join(root, 'apps/cli/dist/open-password.mjs'), join(output, `open-password-cli-${version}.mjs`));
 for (const name of ['README.md', 'LICENSE', 'PRIVACY.md']) await copyFile(join(root, name), join(output, name));
 const desktopDir = join(root, 'apps/desktop/src-tauri/target/release/bundle');
 const frontend = await stat(join(root, 'apps/desktop/dist/index.html')).catch(() => null);

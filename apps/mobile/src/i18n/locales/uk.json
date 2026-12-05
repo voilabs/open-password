@@ -104,5 +104,6 @@
   "autofillStepsIos": "Параметри → Загальні → Автозаповнення і паролі → увімкніть Open Password",
   "autofillStepsAndroid": "Налаштування → Паролі й облікові записи → Служба автозаповнення → Open Password",
   "autofillUnavailable": "Недоступно в цій збірці. Встановіть застосунок з магазину або збірку для розробки.",
-  "autofillNeedsAndroid12": "Потрібен Android 12 або новіший."
+  "autofillNeedsAndroid12": "Потрібен Android 12 або новіший.",
+  "privacyPolicy": "Політика конфіденційності"
 }

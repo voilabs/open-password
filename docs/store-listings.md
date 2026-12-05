@@ -27,7 +27,7 @@ The iOS App Store release is coming soon. The project has not been independently
 ### Console review notes
 
 - Use actual screenshots from the current native build.
-- Public privacy-policy URL: deploy the website's `/privacy` page before submitting.
+- Public privacy-policy URL: https://www.open-password.com/privacy (deploy the website before submitting).
 - No app-managed login is required. Reviewers can create a local test vault with their own password; do not supply a personal vault or storage token.
 - Complete Data safety, content rating, target audience and app-access forms from the application's actual behavior. Do not blindly copy browser-extension permission declarations into Play's forms.
 
@@ -37,8 +37,9 @@ The iOS App Store release is coming soon. The project has not been independently
 - Name: **Open Password**
 - Intended listing: https://chromewebstore.google.com/detail/open-password/mgmohjcfpddioogaenbjpcicamopomgi
 - Current state: Draft. Do not create another listing or ID.
-- Homepage: https://github.com/voilabs/open-password
-- Support: https://github.com/voilabs/open-password/issues
+- Homepage: https://www.open-password.com
+- Support: https://www.open-password.com/faq
+- Privacy policy: https://www.open-password.com/privacy
 
 ### Description
 

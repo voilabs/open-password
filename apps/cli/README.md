@@ -1,23 +1,15 @@
 # Open Password CLI
 
-Use your encrypted vault from a terminal on Linux, macOS, Windows or WSL. Requires Node.js 22+.
-
-Build from the repository root:
+Zero-knowledge password vaults in your terminal, on Linux, macOS, Windows and WSL. Requires Node.js 22+.
 
 ```sh
-npm ci
-npm run build:cli
-node apps/cli/dist/open-password.mjs --help
+npm install -g @voilabs/open-password
 ```
 
-For a local PATH installation:
+Two commands come with it:
 
-```sh
-npm install -g ./apps/cli
-opw --help
-```
-
-Example commands:
+- `open-password` opens the full-screen interface: unlock a vault, browse and copy passwords and 2FA codes, run the sync server.
+- `opw` runs one command and exits, for quick use and scripts. `opw` on its own prints every command.
 
 ```sh
 opw vault add personal --storage local
@@ -32,8 +24,21 @@ opw sync
 opw serve
 ```
 
-The interactive prompts collect your master password; it is not accepted as a command-line argument. For automation, use a restricted `--password-file`. Avoid sharing shell output containing secrets. Plaintext exports contain sensitive data.
+Both use the same vaults, in `~/.open-password` by default (`--dir` or `OPEN_PW_DIR` to change it).
 
-`serve` exposes the encrypted desktop sync protocol on loopback. Configure `OPEN_PW_PORT`, `OPEN_PW_DIR` and `OPEN_PW_TOKEN` as needed. On Linux, clipboard operations require `wl-clipboard` or `xclip`.
+Your master password is asked for at a prompt and is never accepted as a command-line argument. For automation, use a restricted `--password-file`. Avoid sharing shell output that contains secrets; plaintext exports contain sensitive data.
 
-The distributable bundle is `dist/open-password.mjs`. The npm package includes this file and exposes both `open-password` and `opw`. See the root [README](../../README.md) and [release guide](../../RELEASING.md).
+`serve` exposes the encrypted desktop sync protocol on loopback for the browser extension. Configure `OPEN_PW_PORT`, `OPEN_PW_DIR` and `OPEN_PW_TOKEN` as needed. On Linux, clipboard operations need `wl-clipboard` or `xclip`.
+
+## From source
+
+From the repository root:
+
+```sh
+npm ci
+npm run build:cli
+node apps/cli/dist/open-password.mjs
+node apps/cli/dist/opw.mjs --help
+```
+
+Website: https://www.open-password.com · Source: https://github.com/voilabs/open-password

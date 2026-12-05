@@ -1,0 +1,14 @@
+Open Password przechowuje hasła, klucze i kody dwuskładnikowe w skarbcu zaszyfrowanym na Twoim urządzeniu. Nie jest wymagane konto Open Password.
+
+Wybierz swoją pamięć: tę przeglądarkę, prywatne repozytorium GitHub, projekt GitLab, serwer WebDAV lub aplikację komputerową Open Password na tym samym komputerze.
+
+Wypełnij dane logowania; zapisywać i aktualizować konta; generuj silne hasła; używaj kluczy; przechwytuj kody QR 2FA z ekranu; przeszukaj wiele skarbców; sprawdź stan hasła; importuj, eksportuj i synchronizuj zaszyfrowane dane.
+
+Twój skarbiec jest szyfrowany na Twoim urządzeniu za pomocą AES-256-GCM i klucza pochodzącego z Twojego hasła głównego za pomocą PBKDF2-SHA256. Dostawcy pamięci masowej otrzymują wyłącznie zaszyfrowane pliki skarbca. Programista nie może odzyskać Twojego hasła głównego. Eksporty w postaci zwykłego tekstu zawierają poufne informacje.
+
+Rozszerzenie korzysta z dostępu do witryny w celu automatycznego wypełniania i zapisywania sugestii. Uruchamiasz przechwytywanie kodu QR, które jest przetwarzane lokalnie. Nie ma bazy danych ani analiz skarbca obsługiwanej przez programistę. Udostępnianie pulpitu działa na tym samym komputerze; użyj swojego dostawcy pamięci masowej do synchronizacji między urządzeniami.
+
+Polityka prywatności oraz kod źródłowy dostępne są pod linkami poniżej. Open Password jest oprogramowaniem typu open source objętym licencją MIT i nie zostało poddane niezależnemu audytowi bezpieczeństwa.
+
+https://www.open-password.com/privacy
+https://github.com/voilabs/open-password

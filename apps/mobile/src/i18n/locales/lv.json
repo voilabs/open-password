@@ -104,5 +104,6 @@
   "autofillStepsIos": "Iestatījumi → Vispārīgi → Automātiskā aizpilde un paroles → ieslēdziet Open Password",
   "autofillStepsAndroid": "Iestatījumi → Paroles un konti → Automātiskās aizpildes pakalpojums → Open Password",
   "autofillUnavailable": "Šajā versijā nav pieejams. Instalējiet lietotni no veikala vai izstrādes versiju.",
-  "autofillNeedsAndroid12": "Nepieciešams Android 12 vai jaunāka versija."
+  "autofillNeedsAndroid12": "Nepieciešams Android 12 vai jaunāka versija.",
+  "privacyPolicy": "Privātuma politika"
 }

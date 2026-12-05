@@ -104,5 +104,6 @@
   "autofillStepsIos": "Settings → General → AutoFill & Passwords → i-on ang Open Password",
   "autofillStepsAndroid": "Settings → Mga password at account → Autofill service → Open Password",
   "autofillUnavailable": "Hindi available sa build na ito. I-install ang app mula sa store o isang development build.",
-  "autofillNeedsAndroid12": "Kailangan ang Android 12 o mas bago."
+  "autofillNeedsAndroid12": "Kailangan ang Android 12 o mas bago.",
+  "privacyPolicy": "Patakaran sa privacy"
 }

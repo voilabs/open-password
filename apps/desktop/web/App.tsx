@@ -850,16 +850,6 @@ function Mini({ session, onLock, onShare, onRemoveVault, syncState }: { syncStat
   </div>;
 }
 
-function MiniEmpty() {
-  return (
-    <div className="center lockbg is-mini">
-      <div className="lock"><Logo size={44} /><h1>No vault yet</h1>
-        <button className="btn primary" onClick={() => void native('open_full')}>Open the app to set one up</button>
-      </div>
-    </div>
-  );
-}
-
 /* ================================================================ bits */
 
 function SyncBadge({ state }: { state: SyncState }) {

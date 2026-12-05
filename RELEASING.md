@@ -21,11 +21,36 @@ npm run build:desktop
 npm run package:release
 ```
 
-The packaging script creates `release/v<extension-version>/`, an extension ZIP with `manifest.json` at its root, a standalone CLI bundle, available current desktop installers and `SHA256SUMS.txt`. Outdated desktop installers are skipped. It does not sign installers, push Git tags or publish anything.
+The packaging script creates `release/v<extension-version>/`, an extension ZIP with `manifest.json` at its root, available current desktop installers and `SHA256SUMS.txt`. Outdated desktop installers are skipped. It does not sign installers, push Git tags or publish anything.
 
 Desktop output is in `apps/desktop/src-tauri/target/release/bundle`. Build each operating system on its own runner. Windows can produce `.exe`/`.msi`; Linux `.AppImage`/`.deb`/`.rpm`; macOS `.app`/`.dmg`. Signing/notarization requires separately configured credentials. Never label an unsigned build as signed.
 
 The manual **Desktop artifacts** workflow prepares cross-platform build artifacts without publishing a release. Review runner usage before starting it in a private repository.
+
+## GitHub releases
+
+The **Release** workflow (`.github/workflows/release.yml`) runs when a `v*` tag is pushed, or by hand for an existing tag:
+
+1. Set the same version in `package.json`, `apps/extension/package.json`, `apps/extension/src/manifest.json`, `apps/desktop/package.json`, `apps/desktop/src-tauri/tauri.conf.json`, `apps/cli/package.json` and `VERSION` in `apps/desktop/src/commands.ts`. The workflow stops if the tag and these differ.
+2. Commit, then `git tag v0.2.0 && git push origin v0.2.0`.
+3. The workflow tests and builds the extension ZIP, creates a **draft** release with them and `SHA256SUMS.txt`, then adds the Windows (`.exe`, `.msi`), Linux (`.AppImage`, `.deb`, `.rpm`) and macOS (Apple silicon and Intel `.dmg`) installers.
+4. Review the draft on GitHub and publish it by hand. Tags with a hyphen (`v0.3.0-beta.1`) are marked as pre-releases.
+5. The CLI is published to npm as `@voilabs/open-password` when the repository has an `NPM_TOKEN` secret (an npm automation token with publish rights to the `@voilabs` scope). Pre-release tags go to the `next` dist-tag. Without the secret the step is skipped.
+
+Windows installers include the WebView2 bootstrapper (`webviewInstallMode: embedBootstrapper`): on a machine without WebView2 or Edge the installer installs the runtime first, which needs an internet connection. For offline machines switch to `offlineInstaller`, which adds about 180 MB to each installer. macOS uses the system WebKit; Linux packages depend on `webkit2gtk`, and the AppImage bundles it.
+
+## npm (CLI)
+
+To publish by hand from the repository root:
+
+```sh
+npm run build:cli
+npm pack ./apps/cli --dry-run
+npm login
+npm publish ./apps/cli --access public
+```
+
+The package has two commands: `open-password` opens the full-screen interface and `opw` runs single commands (`opw` alone prints help).
 
 ## GitHub preview
 
@@ -53,4 +78,4 @@ The initial store copy is in [docs/store-listings.md](docs/store-listings.md).
 
 ## Website links
 
-Known listing addresses are centralized in `apps/web/src/content/downloads.ts`. The Google Play and Chrome Web Store buttons remain pending until their `NEXT_PUBLIC_*_LIVE` flags are set after verifying availability. App Store always displays Coming soon for this launch. Configure `NEXT_PUBLIC_SITE_URL` before deployment and serve `/privacy` publicly; a policy in a private GitHub repository is not accessible to store reviewers.
+Known listing addresses are centralized in `apps/web/src/content/downloads.ts`. The desktop and CLI buttons link to GitHub Releases once `NEXT_PUBLIC_RELEASES_LIVE=true`. The Google Play and Chrome Web Store buttons remain pending until their `NEXT_PUBLIC_*_LIVE` flags are set after verifying availability. App Store always displays Coming soon for this launch. The site's address is https://www.open-password.com (`NEXT_PUBLIC_SITE_URL` overrides it for previews); serve `/privacy` publicly there; a policy in a private GitHub repository is not accessible to store reviewers.
