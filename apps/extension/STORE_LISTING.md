@@ -104,7 +104,7 @@ This data is encrypted on the user's device and stored only in the storage the u
 - ☑ Kullanıcı verilerini kredi itibarını belirlemek veya borç vermek amacıyla kullanmıyorum veya aktarmıyorum
 
 ### Gizlilik politikası URL'si
-Şifre yöneticisi olduğu için zorunlu. Aşağıdaki metni herkese açık bir sayfada yayınla (örneğin GitHub deposunda `PRIVACY.md`) ve linkini gir.
+Şifre yöneticisi olduğu için zorunlu. Aşağıdaki metni herkese açık bir sayfada yayınla ve linkini gir: https://www.open-password.com/privacy (sitedeki metin `apps/web/content/privacy.md`).
 
 > **Open Password Privacy Policy**
 >

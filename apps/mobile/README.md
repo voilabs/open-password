@@ -29,7 +29,7 @@ Passwords, notes, TOTP secrets and passkey records use the same encrypted format
 
 Encrypted files are cached in AsyncStorage. Storage credentials and biometric unlocking material use the platform's protected storage. Supported storage providers are local, GitHub, GitLab and WebDAV. The desktop companion's current server binds to loopback: a phone cannot reach it through its own localhost. Use a shared remote storage provider for phone/computer sync.
 
-Camera access is used for user-triggered 2FA QR scanning. Biometric and autofill availability depend on the device and native build. Read [the privacy policy](../../PRIVACY.md).
+Camera access is used for user-triggered 2FA QR scanning. Biometric and autofill availability depend on the device and native build. Read [the privacy policy](https://www.open-password.com/privacy).
 
 ## Checks
 

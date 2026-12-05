@@ -26,4 +26,4 @@ Shortcuts: `Ctrl+Shift+U` opens the extension and `Ctrl+Shift+L` requests autofi
 
 The store listing is pending. See [../../RELEASING.md](../../RELEASING.md) and [../../docs/store-listings.md](../../docs/store-listings.md). Chrome Web Store and other stores have separate submission and review processes. The current release artifacts target Chromium; a Firefox submission needs a separately verified Firefox build and manifest.
 
-Read [the privacy policy](../../PRIVACY.md) and [security notes](../../SECURITY.md).
+Read [the privacy policy](https://www.open-password.com/privacy) and [security notes](../../SECURITY.md).
