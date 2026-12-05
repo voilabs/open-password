@@ -1149,5 +1149,8 @@
   },
   "settingsLanguageAuto": {
     "message": "ಸ್ವಯಂ (ಬ್ರೌಸರ್ ಭಾಷೆ)"
+  },
+  "errNoVaultHere": {
+    "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
   }
 }
