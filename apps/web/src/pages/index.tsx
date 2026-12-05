@@ -6,6 +6,7 @@ import { Arrow, Lines, Reveal, Rule, Sq } from "@/components/Motion";
 import { PlatformShot } from "@/components/ProductShots";
 import { AutofillDemo, Faq, ImportBand } from "@/components/Sections";
 import { Seo } from "@/components/Seo";
+import { REPOSITORY_URL } from "@/content/downloads";
 import { SiteFooter } from "@/components/SiteFooter";
 import type { Faq as FaqItem } from "@/content/site";
 import { type I18n, siteAlternates, useLp, useUi } from "@/lib/i18n";
@@ -185,7 +186,7 @@ export default function Home() {
               </p>
               <div className="flex w-full max-w-[480px] flex-col gap-3 sm:flex-row">
                 <Sq href={lp("/platforms")} solid>{ui.common.download}</Sq>
-                <Sq href="#">{ui.common.sourceCode}</Sq>
+                <Sq href={REPOSITORY_URL}>{ui.common.sourceCode}</Sq>
               </div>
             </Reveal>
           </div>

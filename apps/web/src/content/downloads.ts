@@ -1,8 +1,9 @@
 export const REPOSITORY_URL = "https://github.com/voilabs/open-password";
+export const REPOSITORY_API = "https://api.github.com/repos/voilabs/open-password";
 
 /* The desktop installers. The page asks GitHub for the latest release when it opens, so new
    releases need no change here; these values are only the fallback until that answer arrives. */
-export const DESKTOP_VERSION = "0.2.0";
+export const DESKTOP_VERSION = "0.2.1";
 export const LATEST_RELEASE_API = "https://api.github.com/repos/voilabs/open-password/releases/latest";
 const asset = (file: string) => `${REPOSITORY_URL}/releases/download/v${DESKTOP_VERSION}/${file}`;
 

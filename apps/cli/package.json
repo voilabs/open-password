@@ -1,6 +1,6 @@
 {
   "name": "@voilabs/open-password",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Open Password on the command line: zero-knowledge password vaults in your terminal",
   "keywords": ["password-manager", "passwords", "vault", "2fa", "totp", "cli", "tui", "zero-knowledge", "encryption"],
   "homepage": "https://www.open-password.com",

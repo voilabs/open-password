@@ -125,10 +125,11 @@ jobs:
 
   # publishes the draft once every installer is attached
   publish:
-    needs: desktop
+    needs: [prepare, desktop]
     runs-on: ubuntu-latest
     steps:
-      - run: gh release edit "$TAG" --draft=false --latest
+      # by id: a draft cannot be looked up by its tag
+      - run: gh api -X PATCH "repos/$GH_REPO/releases/${{ needs.prepare.outputs.release_id }}" -F draft=false -f make_latest=true --jq .html_url
 
   # the command line goes to npm as @voilabs/open-password; skipped until an NPM_TOKEN secret exists
   npm:
