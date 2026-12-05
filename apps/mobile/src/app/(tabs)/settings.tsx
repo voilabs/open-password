@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Pressable, Text, View, Platform } from 'react-native';
+import { Linking, Pressable, Text, View, Platform } from 'react-native';
 import { appAlert } from '../../ui/AppAlert';
 import { router } from 'expo-router';
 import { biometricAvailable, getLockFallback, setLockFallback } from '../../lib/bioKeys';
@@ -164,6 +164,11 @@ export default function Settings() {
             ])
           }
         />
+      </Group>
+      <Label>{t('about')}</Label>
+      <Group>
+        <NavItem Icon={IconGlobe} tint={P.teal} label={t('website')} value="open-password.com" onPress={() => void Linking.openURL('https://www.open-password.com')} />
+        <NavItem Icon={IconLock} tint={P.gray} label={t('privacyPolicy')} onPress={() => void Linking.openURL('https://www.open-password.com/privacy')} />
       </Group>
       <Muted style={{ textAlign: 'center', marginTop: 4 }}>Open Password {Constants.expoConfig?.version}</Muted>
     </Screen>

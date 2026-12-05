@@ -104,5 +104,6 @@
   "autofillStepsIos": "הגדרות ← כללי ← מילוי אוטומטי וסיסמאות ← הפעל את Open Password",
   "autofillStepsAndroid": "הגדרות ← סיסמאות וחשבונות ← שירות מילוי אוטומטי ← Open Password",
   "autofillUnavailable": "לא זמין בגרסה הזו. התקן את האפליקציה מהחנות או גרסת פיתוח.",
-  "autofillNeedsAndroid12": "נדרש Android 12 ואילך."
+  "autofillNeedsAndroid12": "נדרש Android 12 ואילך.",
+  "privacyPolicy": "מדיניות פרטיות"
 }

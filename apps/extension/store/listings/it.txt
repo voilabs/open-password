@@ -1,0 +1,14 @@
+Open Password memorizza password, passkey e codici a due fattori in un deposito crittografato sul tuo dispositivo. Non è richiesto alcun account Open Password.
+
+Scegli il tuo spazio di archiviazione: questo browser, il tuo repository GitHub privato, il tuo progetto GitLab, il tuo server WebDAV o l'app desktop Open Password sullo stesso computer.
+
+Compila gli accessi; salvare e aggiornare gli account; generare password complesse; utilizzare le chiavi di accesso; acquisire codici QR 2FA dallo schermo; cercare più depositi; rivedere lo stato della password; importare, esportare e sincronizzare dati crittografati.
+
+Il tuo vault è crittografato sul tuo dispositivo con AES-256-GCM e una chiave derivata dalla tua password principale utilizzando PBKDF2-SHA256. I provider di archiviazione ricevono solo file del vault crittografati. Lo sviluppatore non può recuperare la tua password principale. Le esportazioni di testo normale contengono informazioni riservate.
+
+L'estensione utilizza l'accesso al sito per la compilazione automatica e il salvataggio dei suggerimenti. Si attiva l'acquisizione QR, che viene elaborata localmente. Non sono presenti database o analisi del vault gestiti dagli sviluppatori. La condivisione del desktop funziona sullo stesso computer; utilizza il tuo provider di archiviazione per la sincronizzazione tra dispositivi.
+
+L'informativa sulla privacy e il codice sorgente sono disponibili ai collegamenti seguenti. Open Password è open source con licenza MIT e non è stato sottoposto a controlli di sicurezza indipendenti.
+
+https://www.open-password.com/privacy
+https://github.com/voilabs/open-password

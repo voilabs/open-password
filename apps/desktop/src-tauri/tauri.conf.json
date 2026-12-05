@@ -45,6 +45,17 @@
       "deb": {
         "section": "utils"
       }
+    },
+    "publisher": "Open Password",
+    "homepage": "https://www.open-password.com",
+    "windows": {
+      "webviewInstallMode": {
+        "type": "embedBootstrapper",
+        "silent": true
+      },
+      "nsis": {
+        "installMode": "currentUser"
+      }
     }
   }
 }

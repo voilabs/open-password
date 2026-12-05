@@ -104,5 +104,6 @@
   "autofillStepsIos": "الإعدادات ← عام ← الملء التلقائي وكلمات السر ← فعّل Open Password",
   "autofillStepsAndroid": "الإعدادات ← كلمات المرور والحسابات ← خدمة الملء التلقائي ← Open Password",
   "autofillUnavailable": "غير متاح في هذا الإصدار. ثبّت التطبيق من المتجر أو إصدار تطوير.",
-  "autofillNeedsAndroid12": "يتطلب Android 12 أو أحدث."
+  "autofillNeedsAndroid12": "يتطلب Android 12 أو أحدث.",
+  "privacyPolicy": "سياسة الخصوصية"
 }

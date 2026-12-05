@@ -104,5 +104,6 @@
   "autofillStepsIos": "Inställningar → Allmänt → Autofyll och lösenord → slå på Open Password",
   "autofillStepsAndroid": "Inställningar → Lösenord och konton → Tjänst för autofyll → Open Password",
   "autofillUnavailable": "Inte tillgängligt i den här versionen. Installera appen från butiken eller en utvecklingsversion.",
-  "autofillNeedsAndroid12": "Kräver Android 12 eller senare."
+  "autofillNeedsAndroid12": "Kräver Android 12 eller senare.",
+  "privacyPolicy": "Integritetspolicy"
 }

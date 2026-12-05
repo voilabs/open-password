@@ -104,5 +104,6 @@
   "autofillStepsIos": "Configurări → General → Completare automată și parole → activează Open Password",
   "autofillStepsAndroid": "Setări → Parole și conturi → Serviciu de completare automată → Open Password",
   "autofillUnavailable": "Indisponibil în această versiune. Instalează aplicația din magazin sau o versiune de dezvoltare.",
-  "autofillNeedsAndroid12": "Necesită Android 12 sau mai nou."
+  "autofillNeedsAndroid12": "Necesită Android 12 sau mai nou.",
+  "privacyPolicy": "Politica de confidențialitate"
 }

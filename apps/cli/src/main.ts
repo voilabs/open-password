@@ -1,7 +1,4 @@
-import { main } from '../../desktop/src/commands';
+// open-password: the full-screen interface; commands still work when given
+import { run } from './run';
 
-main().catch((error: Error) => {
-  const msg = error.name === 'WrongPasswordError' ? 'Wrong master password.' : error.message;
-  console.error(`open-password: ${msg}`);
-  process.exitCode = 1;
-});
+run('open-password', true);

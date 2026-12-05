@@ -1,18 +1,37 @@
 <!doctype html>
 <html><head><meta charset="utf-8">
 <style>
+@font-face{font-family:'Instrument Sans';font-style:normal;font-weight:400;src:url('./fonts/InstrumentSans-400.ttf') format('truetype');font-display:block}
+@font-face{font-family:'Instrument Sans';font-style:normal;font-weight:500;src:url('./fonts/InstrumentSans-500.ttf') format('truetype');font-display:block}
+@font-face{font-family:'Instrument Sans';font-style:normal;font-weight:600;src:url('./fonts/InstrumentSans-600.ttf') format('truetype');font-display:block}
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:500;src:url('./fonts/BricolageGrotesque-500.ttf') format('truetype');font-display:block}
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:600;src:url('./fonts/BricolageGrotesque-600.ttf') format('truetype');font-display:block}
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:700;src:url('./fonts/BricolageGrotesque-700.ttf') format('truetype');font-display:block}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url('./fonts/JetBrainsMono-400.ttf') format('truetype');font-display:block}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:500;src:url('./fonts/JetBrainsMono-500.ttf') format('truetype');font-display:block}
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--bg:#101114;--surf:#18191d;--el:#212227;--el2:#2a2b31;--line:rgba(255,255,255,.08);--fg:#e8e9ee;--mut:#8c8f9a;--acc:#7c4dff;--ok:#40c88c}
-html,body{width:1280px;height:800px;overflow:hidden;background:var(--bg);color:var(--fg);font-family:'Instrument Sans','Segoe UI Variable','Segoe UI',Inter,system-ui,sans-serif}
+html,body{width:1280px;height:800px;overflow:hidden;background:var(--bg);color:var(--fg);font-family:'Instrument Sans','Segoe UI Variable','Segoe UI',Inter,Arial,sans-serif;font-synthesis:none}
 .stage{display:grid;grid-template-columns:440px 1fr;height:800px;padding:0 72px;gap:56px;align-items:center}
 .copy .logo{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:500;color:var(--mut);margin-bottom:40px}
 .copy .logo img{width:28px;height:28px}
-h1{font-family:'Bricolage Grotesque','Instrument Sans','Segoe UI',sans-serif;font-size:46px;line-height:1.05;font-weight:600;letter-spacing:-.045em;color:#f6f6fa}
+h1{font-family:'Bricolage Grotesque','Instrument Sans','Segoe UI Variable','Segoe UI',Arial,sans-serif;font-size:46px;line-height:1.05;font-weight:600;letter-spacing:-.045em;color:#f6f6fa}
 .copy p{margin-top:20px;font-size:19px;line-height:1.5;color:var(--mut)}
 .pts{margin-top:28px;display:grid;gap:10px;font-size:16px;color:var(--fg)}
 .pts div{display:flex;gap:10px;align-items:center}
 .pts div:before{content:'';width:6px;height:6px;border-radius:9px;background:var(--acc)}
-.vis{position:relative;height:640px;border-radius:28px;background:var(--surf);border:1px solid var(--line);overflow:hidden;animation:rise .7s cubic-bezier(.23,1,.32,1) both}
+.vis{position:relative;height:640px;border-radius:28px;background:var(--surf);border:1px solid var(--line);overflow:hidden;animation:none!important;opacity:1!important;transform:none!important}
+[dir=rtl] .stage{direction:rtl}
+[dir=rtl] .copy{text-align:right}
+[dir=rtl] .copy .logo{justify-content:flex-start}
+[dir=rtl] .vis{direction:rtl;text-align:right}
+[dir=rtl] .url{margin-left:0;margin-right:14px}
+[dir=rtl] .site,[dir=rtl] .popup,[dir=rtl] .card{text-align:right}
+[dir=rtl] .tag{margin-left:0;margin-right:auto}
+[dir=rtl] .popup{right:auto;left:28px}
+[dir=rtl] .card[style*="right:24px"]{right:auto!important;left:24px!important}
+[dir=rtl] .site[style*="margin-left:40px"]{margin-left:auto!important;margin-right:40px!important}
+[dir=rtl] .ch .x{margin-left:0;margin-right:auto}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
 /* browser chrome */
 .bar{height:48px;display:flex;align-items:center;gap:8px;padding:0 18px;border-bottom:1px solid var(--line)}
@@ -53,6 +72,7 @@ h1{font-family:'Bricolage Grotesque','Instrument Sans','Segoe UI',sans-serif;fon
 .blur{position:absolute;inset:48px 0 0 0;background:linear-gradient(180deg,#1d1e23,#141518)}
 </style></head><body>
 <div id="root"></div>
+<script src="translations.js"></script>
 <script>
 const s = +(new URLSearchParams(location.search).get('s')||1);
 const locale = new URLSearchParams(location.search).get('locale') || 'en';
@@ -130,8 +150,24 @@ if(locale === 'tr') {
   'Your vault, your storage':'Kasanız, depolamanız', 'Encrypted on your device before it goes anywhere. Keep it in the browser or sync to storage you own.':'Her yere gitmeden önce cihazınızda şifrelenir. Tarayıcıda tutun veya sahip olduğunuz depolamayla senkronize edin.', 'AES-GCM, PBKDF2 with 600,000 rounds':'AES-GCM, 600.000 turlu PBKDF2', 'No developer server, no tracking':'Geliştirici sunucusu yok, takip yok', 'Master password never leaves your device':'Ana parolanız cihazınızdan çıkmaz',
   'Search':'Ara','All':'Tümü','Personal':'Kişisel','Work':'İş','Family':'Aile','Fill login':'Girişi doldur','Save login?':'Giriş kaydedilsin mi?','Not now':'Şimdi değil','Save':'Kaydet','Title':'Başlık','Username':'Kullanıcı adı','Email':'E-posta','Password':'Parola','Vault':'Kasa','Sign in':'Giriş yap','Email or username':'E-posta veya kullanıcı adı','Two-step verification':'İki adımlı doğrulama','Enter the 6-digit code':'6 haneli kodu girin','Verify':'Doğrula','2FA code':'2FA kodu','Fill code':'Kodu doldur','Sign in with a passkey':'Passkey ile giriş yap','Use passkey':'Passkey kullan','Storage for “Work”':'“İş” kasasının depolaması','This browser':'Bu tarayıcı','Local, encrypted storage':'Yerel, şifreli depolama','Private repository':'Özel depo','Project or self-hosted':'Proje veya kendi sunucunuz','Nextcloud, Synology…':'Nextcloud, Synology…','Desktop app':'Masaüstü uygulaması','Open Password on this computer':'Bu bilgisayardaki Open Password','Connected':'Bağlı','Only this file ever leaves your device.':'Cihazınızdan yalnızca bu dosya çıkar.'
  };
- let html=document.getElementById('root').innerHTML;
- for(const [en,trText] of Object.entries(tr)) html=html.split(en).join(trText);
- document.getElementById('root').innerHTML=html;
+ const walker=document.createTreeWalker(document.getElementById('root'),NodeFilter.SHOW_TEXT);
+ while(walker.nextNode()) {
+  const node=walker.currentNode;
+  let value=node.nodeValue.replaceAll('Open Password','__OPEN_PASSWORD_BRAND__');
+  for(const [en,trText] of Object.entries(tr)) value=value.split(en).join(trText);
+  node.nodeValue=value.replaceAll('__OPEN_PASSWORD_BRAND__','Open Password');
+ }
 }
+if(locale !== 'tr' && locale !== 'en' && window.STORE_TRANSLATIONS?.[locale]) {
+ const root=document.getElementById('root');
+ const brandToken='__OPEN_PASSWORD_BRAND__';
+ const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
+ while(walker.nextNode()) {
+  const node=walker.currentNode;
+  let value=node.nodeValue.replaceAll('Open Password',brandToken);
+  for(const [en,translated] of Object.entries(window.STORE_TRANSLATIONS[locale])) value=value.split(en).join(translated);
+  node.nodeValue=value.replaceAll(brandToken,'Open Password');
+ }
+}
+if(['ar','fa','he'].includes(locale)) document.documentElement.dir='rtl';
 </script></body></html>

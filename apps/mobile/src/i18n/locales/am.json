@@ -104,5 +104,6 @@
   "autofillStepsIos": "ቅንብሮች → አጠቃላይ → ራስ-ሙላ እና የይለፍ ቃሎች → Open Passwordን አብራ",
   "autofillStepsAndroid": "ቅንብሮች → የይለፍ ቃሎች እና መለያዎች → የራስ-ሙላ አገልግሎት → Open Password",
   "autofillUnavailable": "በዚህ ስሪት ውስጥ አይገኝም። መተግበሪያውን ከመደብሩ ወይም የልማት ስሪት ይጫኑ።",
-  "autofillNeedsAndroid12": "Android 12 ወይም ከዚያ በላይ ያስፈልጋል።"
+  "autofillNeedsAndroid12": "Android 12 ወይም ከዚያ በላይ ያስፈልጋል።",
+  "privacyPolicy": "የግላዊነት መመሪያ"
 }

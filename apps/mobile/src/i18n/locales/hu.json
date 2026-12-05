@@ -104,5 +104,6 @@
   "autofillStepsIos": "Beállítások → Általános → Automatikus kitöltés és jelszavak → kapcsold be az Open Password-öt",
   "autofillStepsAndroid": "Beállítások → Jelszavak és fiókok → Automatikus kitöltés szolgáltatás → Open Password",
   "autofillUnavailable": "Ebben a buildben nem érhető el. Telepítsd az alkalmazást az áruházból vagy fejlesztői buildből.",
-  "autofillNeedsAndroid12": "Android 12 vagy újabb szükséges."
+  "autofillNeedsAndroid12": "Android 12 vagy újabb szükséges.",
+  "privacyPolicy": "Adatvédelmi irányelvek"
 }

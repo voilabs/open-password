@@ -1,0 +1,14 @@
+Atvērtā parole saglabā paroles, piekļuves atslēgas un divu faktoru kodus jūsu ierīcē šifrētā glabātuvē. Atvērtās paroles konts nav nepieciešams.
+
+Izvēlieties savu krātuvi: šo pārlūkprogrammu, savu privāto GitHub repozitoriju, GitLab projektu, WebDAV serveri vai Open Password darbvirsmas lietotni tajā pašā datorā.
+
+Aizpildiet logins; saglabāt un atjaunināt kontus; ģenerēt spēcīgas paroles; izmantot piekļuves atslēgas; uztvert 2FA QR kodus no ekrāna; meklēt vairākas glabātuves; pārskatīt paroles stāvokli; importēt, eksportēt un sinhronizēt šifrētus datus.
+
+Jūsu glabātuve ir šifrēta jūsu ierīcē, izmantojot AES-256-GCM un atslēgu, kas iegūta no jūsu galvenās paroles, izmantojot PBKDF2-SHA256. Krātuves nodrošinātāji saņem tikai šifrētus glabātuves failus. Izstrādātājs nevar atgūt jūsu galveno paroli. Vienkārša teksta eksportēšana satur sensitīvu informāciju.
+
+Paplašinājums izmanto piekļuvi vietnei automātiskai aizpildīšanai un ieteikumu saglabāšanai. Jūs aktivizējat QR tveršanu, kas tiek apstrādāta lokāli. Nav izstrādātāju vadītas glabātuves datu bāzes vai analītikas. Darbvirsmas koplietošana darbojas tajā pašā datorā; izmantojiet krātuves nodrošinātāju vairāku ierīču sinhronizēšanai.
+
+Privātuma politika un pirmkods ir pieejami tālāk norādītajās saitēs. Atvērtā parole ir atvērtā koda saskaņā ar MIT licenci, un tai nav veikta neatkarīga drošības pārbaude.
+
+https://www.open-password.com/privacy
+https://github.com/voilabs/open-password

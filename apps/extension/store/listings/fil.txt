@@ -1,0 +1,14 @@
+Ang Open Password ay nag-iimbak ng mga password, passkey at two-factor code sa isang vault na naka-encrypt sa iyong device. Walang Open Password account ang kailangan.
+
+Piliin ang iyong storage: ang browser na ito, ang iyong pribadong GitHub repository, ang iyong proyekto sa GitLab, ang iyong WebDAV server, o ang Open Password desktop app sa parehong computer.
+
+Punan ang mga pag-login; i-save at i-update ang mga account; bumuo ng malakas na mga password; gumamit ng mga passkey; kumuha ng 2FA QR code mula sa screen; maghanap ng maramihang mga vault; suriin ang kalusugan ng password; mag-import, mag-export at mag-synchronize ng naka-encrypt na data.
+
+Ang iyong vault ay naka-encrypt sa iyong device gamit ang AES-256-GCM at isang key na nakuha mula sa iyong master password gamit ang PBKDF2-SHA256. Ang mga provider ng storage ay tumatanggap lamang ng mga naka-encrypt na vault file. Hindi mabawi ng developer ang iyong master password. Ang mga pag-export ng plaintext ay naglalaman ng sensitibong impormasyon.
+
+Gumagamit ang extension ng access sa site para sa autofill at mag-save ng mga mungkahi. Na-trigger mo ang QR capture, na lokal na pinoproseso. Walang database ng vault o analytics na pinapatakbo ng developer. Gumagana ang pagbabahagi ng desktop sa parehong computer; gamitin ang iyong storage provider para sa cross-device synchronization.
+
+Ang patakaran sa privacy at source code ay magagamit sa mga link sa ibaba. Ang Open Password ay open source sa ilalim ng lisensya ng MIT at hindi pa nakapag-iisa na na-audit ang seguridad.
+
+https://www.open-password.com/privacy
+https://github.com/voilabs/open-password

@@ -1,0 +1,14 @@
+Open Password speichert Passwörter, Passkeys und Zwei-Faktor-Codes in einem verschlüsselten Tresor auf Ihrem Gerät. Es ist kein Open Password-Konto erforderlich.
+
+Wählen Sie Ihren Speicher: diesen Browser, Ihr privates GitHub-Repository, Ihr GitLab-Projekt, Ihren WebDAV-Server oder die Open Password-Desktop-App auf demselben Computer.
+
+Anmeldungen ausfüllen; Konten speichern und aktualisieren; starke Passwörter generieren; Passschlüssel verwenden; Erfassen Sie 2FA-QR-Codes vom Bildschirm. Durchsuchen Sie mehrere Tresore. Überprüfen Sie den Zustand des Passworts. Verschlüsselte Daten importieren, exportieren und synchronisieren.
+
+Ihr Tresor wird auf Ihrem Gerät mit AES-256-GCM und einem von Ihrem Master-Passwort abgeleiteten Schlüssel mit PBKDF2-SHA256 verschlüsselt. Speicheranbieter erhalten nur verschlüsselte Tresordateien. Der Entwickler kann Ihr Master-Passwort nicht wiederherstellen. Klartextexporte enthalten vertrauliche Informationen.
+
+Die Erweiterung nutzt den Site-Zugriff zum automatischen Ausfüllen und Speichern von Vorschlägen. Sie lösen die QR-Erfassung aus, die lokal verarbeitet wird. Es gibt keine vom Entwickler betriebene Tresordatenbank oder Analyse. Die Desktopfreigabe funktioniert auf demselben Computer. Nutzen Sie Ihren Speicheranbieter für die geräteübergreifende Synchronisierung.
+
+Datenschutzbestimmungen und Quellcode finden Sie unter den folgenden Links. Open Password ist Open Source unter der MIT-Lizenz und wurde keiner unabhängigen Sicherheitsüberprüfung unterzogen.
+
+https://www.open-password.com/privacy
+https://github.com/voilabs/open-password

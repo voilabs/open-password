@@ -104,5 +104,6 @@
   "autofillStepsIos": "Einstellungen → Allgemein → Automatisch ausfüllen & Passwörter → Open Password aktivieren",
   "autofillStepsAndroid": "Einstellungen → Passwörter & Konten → Autofill-Dienst → Open Password",
   "autofillUnavailable": "In diesem Build nicht verfügbar. Installiere die App aus dem Store oder einen Entwicklungs-Build.",
-  "autofillNeedsAndroid12": "Erfordert Android 12 oder neuer."
+  "autofillNeedsAndroid12": "Erfordert Android 12 oder neuer.",
+  "privacyPolicy": "Datenschutzerklärung"
 }

@@ -27,7 +27,14 @@ const nextConfig: NextConfig = {
   async redirects() {
     // keep a single address per language page
     return [
-      { source: "/lang/:locale", destination: "/:locale", permanent: true },
+      // the bare domain goes to www, the one public address
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "open-password.com" }],
+        destination: "https://www.open-password.com/:path*",
+        permanent: true,
+      },
+      { source: "/lang/:locale",destination: "/:locale", permanent: true },
       { source: "/lang/:locale/:path*", destination: "/:locale/:path*", permanent: true },
     ];
   },

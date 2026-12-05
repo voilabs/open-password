@@ -104,5 +104,6 @@
   "autofillStepsIos": "Ustawienia → Ogólne → Autouzupełnianie i hasła → włącz Open Password",
   "autofillStepsAndroid": "Ustawienia → Hasła i konta → Usługa autouzupełniania → Open Password",
   "autofillUnavailable": "Niedostępne w tej wersji. Zainstaluj aplikację ze sklepu lub wersję deweloperską.",
-  "autofillNeedsAndroid12": "Wymaga Androida 12 lub nowszego."
+  "autofillNeedsAndroid12": "Wymaga Androida 12 lub nowszego.",
+  "privacyPolicy": "Polityka prywatności"
 }

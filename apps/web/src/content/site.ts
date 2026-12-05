@@ -34,8 +34,8 @@ export type Group = {
 
 export const SITE = {
   name: "Open Password",
-  // set NEXT_PUBLIC_SITE_URL to the real domain before going live
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, ""),
+  // the public address; NEXT_PUBLIC_SITE_URL overrides it for previews
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://www.open-password.com").replace(/\/$/, ""),
   description:
     "Open Password ücretsiz ve açık kaynak bir şifre yöneticisi. Şifreleri, passkey'leri ve 2FA kodlarını cihazında şifreler; arkasında sunucu ya da hesap sistemi yoktur.",
 };

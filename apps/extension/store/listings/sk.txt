@@ -1,0 +1,14 @@
+Otvoriť heslo ukladá heslá, prístupové kľúče a dvojfaktorové kódy v trezore zašifrovanom vo vašom zariadení. Nevyžaduje sa žiadny účet Open Password.
+
+Vyberte si úložisko: tento prehliadač, svoje súkromné ​​úložisko GitHub, projekt GitLab, server WebDAV alebo počítačovú aplikáciu Open Password na rovnakom počítači.
+
+Vyplňte prihlasovacie údaje; ukladať a aktualizovať účty; vytvárať silné heslá; používať prístupové kľúče; zachytiť 2FA QR kódy z obrazovky; prehľadávať viacero trezorov; skontrolujte stav hesla; importovať, exportovať a synchronizovať zašifrované dáta.
+
+Váš trezor je na vašom zariadení zašifrovaný pomocou AES-256-GCM a kľúča odvodeného z vášho hlavného hesla pomocou PBKDF2-SHA256. Poskytovatelia úložiska dostávajú iba zašifrované súbory trezorov. Vývojár nemôže obnoviť vaše hlavné heslo. Exporty v otvorenom texte obsahujú citlivé informácie.
+
+Rozšírenie používa prístup na web na automatické dopĺňanie a ukladanie návrhov. Spustíte zachytenie QR kódu, ktorý sa spracuje lokálne. Neexistuje žiadna vývojárom prevádzkovaná databáza trezora ani analytika. Zdieľanie pracovnej plochy funguje na rovnakom počítači; použite svojho poskytovateľa úložiska na synchronizáciu medzi zariadeniami.
+
+Zásady ochrany osobných údajov a zdrojový kód sú k dispozícii na nižšie uvedených odkazoch. Open Password je open source pod licenciou MIT a neprešiel nezávislým bezpečnostným auditom.
+
+https://www.open-password.com/privacy
+https://github.com/voilabs/open-password

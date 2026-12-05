@@ -1,0 +1,14 @@
+Mở Mật khẩu lưu trữ mật khẩu, mật mã và mã hai yếu tố trong kho được mã hóa trên thiết bị của bạn. Không cần có tài khoản Mật khẩu mở.
+
+Chọn bộ nhớ của bạn: trình duyệt này, kho lưu trữ GitHub riêng tư của bạn, dự án GitLab, máy chủ WebDAV của bạn hoặc ứng dụng máy tính để bàn Mật khẩu mở trên cùng một máy tính.
+
+Điền thông tin đăng nhập; lưu và cập nhật tài khoản; tạo mật khẩu mạnh; sử dụng mật mã; chụp mã QR 2FA từ màn hình; tìm kiếm nhiều kho tiền; xem xét tình trạng mật khẩu; nhập, xuất và đồng bộ hóa dữ liệu được mã hóa.
+
+Vault của bạn được mã hóa trên thiết bị của bạn bằng AES-256-GCM và khóa lấy từ mật khẩu chính của bạn bằng PBKDF2-SHA256. Nhà cung cấp dịch vụ lưu trữ chỉ nhận được các tệp vault được mã hóa. Nhà phát triển không thể khôi phục mật khẩu chính của bạn. Xuất bản rõ chứa thông tin nhạy cảm.
+
+Tiện ích mở rộng sử dụng quyền truy cập trang web để tự động điền và lưu đề xuất. Bạn kích hoạt chụp QR, được xử lý cục bộ. Không có cơ sở dữ liệu hoặc phân tích vault do nhà phát triển vận hành. Chia sẻ màn hình hoạt động trên cùng một máy tính; sử dụng nhà cung cấp bộ nhớ của bạn để đồng bộ hóa trên nhiều thiết bị.
+
+Chính sách bảo mật và mã nguồn có sẵn tại các liên kết bên dưới. Mật khẩu mở là nguồn mở theo giấy phép MIT và chưa được kiểm tra bảo mật độc lập.
+
+https://www.open-password.com/privacy
+https://github.com/voilabs/open-password

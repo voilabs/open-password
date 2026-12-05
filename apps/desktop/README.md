@@ -10,6 +10,12 @@ A small native window (Rust + the system webview), not Electron. Encryption runs
 the same core as the extension; Rust only opens the window and gives the page an HTTP client that is
 not blocked by CORS, so WebDAV and self-hosted GitLab servers work.
 
+On Windows the page runs in Microsoft's WebView2. The Windows installers carry the WebView2 bootstrapper
+(`webviewInstallMode: embedBootstrapper` in `tauri.conf.json`): on a machine without Edge or
+WebView2 the installer sets up the runtime first (online). `offlineInstaller` works without a
+connection but adds about 180 MB. macOS uses the built-in WebKit, and the Linux
+packages pull in `webkit2gtk` (the AppImage carries it).
+
 Needs Node 22+ and Rust. On Linux also the webview libraries:
 
 ```sh

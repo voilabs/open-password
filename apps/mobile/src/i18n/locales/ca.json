@@ -104,5 +104,6 @@
   "autofillStepsIos": "Configuració → General → Emplenament automàtic i contrasenyes → activa Open Password",
   "autofillStepsAndroid": "Configuració → Contrasenyes i comptes → Servei d'emplenament automàtic → Open Password",
   "autofillUnavailable": "No disponible en aquesta versió. Instal·la l'app des de la botiga o una versió de desenvolupament.",
-  "autofillNeedsAndroid12": "Cal Android 12 o posterior."
+  "autofillNeedsAndroid12": "Cal Android 12 o posterior.",
+  "privacyPolicy": "Política de privadesa"
 }

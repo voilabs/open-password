@@ -104,5 +104,6 @@
   "autofillStepsIos": "Seaded → Üldine → Automaatne täitmine ja paroolid → lülita Open Password sisse",
   "autofillStepsAndroid": "Seaded → Paroolid ja kontod → Automaatse täitmise teenus → Open Password",
   "autofillUnavailable": "Selles versioonis pole saadaval. Paigalda rakendus poest või arendusversioonina.",
-  "autofillNeedsAndroid12": "Nõuab Android 12 või uuemat."
+  "autofillNeedsAndroid12": "Nõuab Android 12 või uuemat.",
+  "privacyPolicy": "Privaatsuspoliitika"
 }

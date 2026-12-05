@@ -104,5 +104,6 @@
   "autofillStepsIos": "Postavke → Općenito → Automatsko popunjavanje i lozinke → uključi Open Password",
   "autofillStepsAndroid": "Postavke → Zaporke i računi → Usluga automatskog popunjavanja → Open Password",
   "autofillUnavailable": "Nije dostupno u ovoj verziji. Instaliraj aplikaciju iz trgovine ili razvojnu verziju.",
-  "autofillNeedsAndroid12": "Potreban je Android 12 ili noviji."
+  "autofillNeedsAndroid12": "Potreban je Android 12 ili noviji.",
+  "privacyPolicy": "Pravila o privatnosti"
 }

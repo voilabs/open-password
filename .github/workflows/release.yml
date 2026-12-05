@@ -1,0 +1,140 @@
+name: Release
+# Push a tag like v0.2.0 (it must match the versions in the manifests) to build every
+# platform and collect the files in one draft release. Nothing is published until the
+# draft is reviewed and published by hand on GitHub.
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing tag to build, for example v0.2.0
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: release-${{ github.event.inputs.tag || github.ref_name }}
+env:
+  TAG: ${{ github.event.inputs.tag || github.ref_name }}
+
+jobs:
+  # extension ZIP and checksums; also creates the draft release the other jobs add to
+  extension-cli:
+    runs-on: ubuntu-latest
+    outputs:
+      release_id: ${{ steps.release.outputs.id }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ env.TAG }}
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - name: Tag matches the app versions
+        run: |
+          want="${TAG#v}"
+          for f in package.json apps/extension/src/manifest.json apps/desktop/package.json apps/desktop/src-tauri/tauri.conf.json apps/cli/package.json; do
+            got=$(node -p "require('./$f').version")
+            if [ "$got" != "$want" ]; then echo "::error file=$f::version $got does not match tag $TAG"; exit 1; fi
+          done
+          grep -q "VERSION = '$want'" apps/desktop/src/commands.ts || { echo "::error::CLI VERSION does not match tag $TAG"; exit 1; }
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+      - run: npm run build:cli
+      - run: npm run package:release
+      - name: Release notes
+        run: |
+          v="${TAG#v}"
+          cat > notes.md <<EOF
+          Open Password ${v}
+
+          | Platform | File |
+          | --- | --- |
+          | Windows | \`Open.Password_${v}_x64-setup.exe\` or \`.msi\` (installs WebView2 if it is missing) |
+          | macOS (Apple silicon) | \`Open.Password_${v}_aarch64.dmg\` |
+          | macOS (Intel) | \`Open.Password_${v}_x64.dmg\` |
+          | Linux | \`.AppImage\`, \`.deb\` or \`.rpm\` |
+          | Browser extension | \`open-password-extension-${v}.zip\` (load unpacked, or install from the Chrome Web Store) |
+          | Command line | \`npm install -g @voilabs/open-password\` (Node.js 22+), then \`open-password\` for the interface or \`opw --help\` for commands |
+
+          Desktop installers are not code-signed yet, so Windows SmartScreen and macOS Gatekeeper may warn on first launch.
+          The extension ZIP is listed in \`SHA256SUMS.txt\`.
+
+          Website: https://www.open-password.com
+          EOF
+      - id: release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ env.TAG }}
+          name: Open Password ${{ env.TAG }}
+          body_path: notes.md
+          draft: true
+          prerelease: ${{ contains(env.TAG, '-') }}
+          files: release/v*/*
+
+  desktop:
+    needs: extension-cli
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            args: ''
+          - os: ubuntu-24.04
+            args: ''
+          - os: macos-latest
+            args: --target aarch64-apple-darwin
+          - os: macos-latest
+            args: --target x86_64-apple-darwin
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ env.TAG }}
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: apps/desktop/package-lock.json
+      - name: Linux native dependencies
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y libwebkit2gtk-4.1-dev build-essential libssl-dev libayatana-appindicator3-dev librsvg2-dev pkg-config libclang-dev libxcb1-dev libxrandr-dev libdbus-1-dev libpipewire-0.3-dev libwayland-dev libegl-dev patchelf
+      - run: rustup update stable --no-self-update && rustup default stable
+      - name: Both macOS architectures
+        if: runner.os == 'macOS'
+        run: rustup target add aarch64-apple-darwin x86_64-apple-darwin
+      - run: npm --prefix apps/desktop ci
+      - uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          projectPath: apps/desktop
+          tauriScript: npm run tauri --
+          releaseId: ${{ needs.extension-cli.outputs.release_id }}
+          args: ${{ matrix.args }}
+
+  # the command line goes to npm as @voilabs/open-password; skipped until an NPM_TOKEN secret exists
+  npm:
+    needs: extension-cli
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ env.TAG }}
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          registry-url: https://registry.npmjs.org
+      - run: npm ci
+      - name: Publish
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          if [ -z "$NODE_AUTH_TOKEN" ]; then echo "::warning::NPM_TOKEN is not set, the CLI was not published"; exit 0; fi
+          if npm view "@voilabs/open-password@${TAG#v}" version >/dev/null 2>&1; then echo "Already on npm"; exit 0; fi
+          dist=latest; case "$TAG" in *-*) dist=next;; esac
+          npm publish ./apps/cli --access public --tag "$dist"

@@ -1,0 +1,14 @@
+O Open Password armazena palavras-passe, chaves de acesso e códigos de dois fatores num cofre encriptado no seu dispositivo. Nenhuma conta de palavra-passe aberta é necessária.
+
+Escolha o seu armazenamento: este browser, o seu repositório GitHub privado, o seu projeto GitLab, o seu servidor WebDAV ou a aplicação de desktop Open Password no mesmo computador.
+
+Preencher logins; guardar e atualizar contas; gerar passwords fortes; utilizar chaves de acesso; capturar códigos QR 2FA do ecrã; pesquise vários cofres; rever a integridade da palavra-passe; importar, exportar e sincronizar dados encriptados.
+
+O seu cofre é encriptado no seu dispositivo com AES-256-GCM e uma chave derivada da sua palavra-passe mestra utilizando PBKDF2-SHA256. Os fornecedores de armazenamento recebem apenas ficheiros encriptados do cofre. O programador não pode recuperar a sua senha mestra. As exportações de texto simples contêm informações confidenciais.
+
+A extensão utiliza o acesso ao site para preencher automaticamente e guardar sugestões. Aciona a captura QR, que é processada localmente. Não há qualquer base de dados ou análise de cofre operada pelo desenvolvedor. A partilha da área de trabalho funciona no mesmo computador; utilize o seu fornecedor de armazenamento para sincronização entre dispositivos.
+
+A política de privacidade e o código-fonte estão disponíveis nos links abaixo. O Open Password é de código aberto sob a licença MIT e não foi auditado de forma independente em termos de segurança.
+
+https://www.open-password.com/privacy
+https://github.com/voilabs/open-password

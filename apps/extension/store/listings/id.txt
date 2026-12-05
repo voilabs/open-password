@@ -1,0 +1,14 @@
+Open Password menyimpan kata sandi, kunci sandi, dan kode dua faktor dalam brankas yang dienkripsi pada perangkat Anda. Tidak diperlukan akun Kata Sandi Terbuka.
+
+Pilih penyimpanan Anda: browser ini, repositori GitHub pribadi Anda, proyek GitLab Anda, server WebDAV Anda, atau aplikasi desktop Open Password di komputer yang sama.
+
+Isi login; menyimpan dan memperbarui akun; menghasilkan kata sandi yang kuat; gunakan kunci sandi; menangkap kode QR 2FA dari layar; cari beberapa brankas; meninjau kesehatan kata sandi; mengimpor, mengekspor, dan menyinkronkan data terenkripsi.
+
+Gudang Anda dienkripsi di perangkat Anda dengan AES-256-GCM dan kunci yang berasal dari kata sandi utama Anda menggunakan PBKDF2-SHA256. Penyedia penyimpanan hanya menerima file brankas terenkripsi. Pengembang tidak dapat memulihkan kata sandi utama Anda. Ekspor teks biasa berisi informasi sensitif.
+
+Ekstensi ini menggunakan akses situs untuk isi otomatis dan simpan saran. Anda memicu penangkapan QR, yang diproses secara lokal. Tidak ada database atau analitik vault yang dioperasikan pengembang. Berbagi desktop berfungsi di komputer yang sama; gunakan penyedia penyimpanan Anda untuk sinkronisasi lintas perangkat.
+
+Kebijakan privasi dan kode sumber tersedia di tautan di bawah. Open Password adalah sumber terbuka di bawah lisensi MIT dan belum diaudit keamanannya secara independen.
+
+https://www.open-password.com/privacy
+https://github.com/voilabs/open-password

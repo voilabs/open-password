@@ -15,7 +15,7 @@ No Open Password account is required. There is no developer-operated vault datab
 | Android | [Mobile app](apps/mobile/README.md) | Google Play listing pending |
 | iPhone and iPad | [Mobile app](apps/mobile/README.md) | **App Store: Coming soon** |
 | Command line | [CLI](apps/cli/README.md) | Node.js 22+, including Linux and WSL |
-| Website | [Web app](apps/web/README.md) | Deployment-specific |
+| Website | [Web app](apps/web/README.md) | https://www.open-password.com |
 
 Store links will be added after their listings are created and verified. An unpublished store URL is not a download.
 
@@ -52,7 +52,7 @@ npm --prefix apps/desktop ci
 npm run desktop
 
 npm run build:cli
-node apps/cli/dist/open-password.mjs --help
+node apps/cli/dist/opw.mjs --help
 ```
 
 Desktop development also requires Rust and the platform prerequisites described in [the desktop README](apps/desktop/README.md). Start the website with `bun install` and `bun run dev` in `apps/web`. Use a native Expo build for mobile autofill.
@@ -75,7 +75,7 @@ Desktop remote vaults sync after edits, periodically while unlocked, and on reco
 src/core/         Shared encryption, vault, TOTP and storage code
 apps/extension/  Browser extension
 apps/desktop/    Tauri desktop app and shared desktop/CLI engine
-apps/cli/        Bundled Node.js command-line client
+apps/cli/        Command-line client, on npm as @voilabs/open-password
 apps/mobile/     Expo / React Native app
 apps/web/        Next.js website
 tests/           Shared core and desktop integration tests

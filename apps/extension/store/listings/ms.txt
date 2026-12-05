@@ -1,0 +1,14 @@
+Kata Laluan Terbuka menyimpan kata laluan, kunci laluan dan kod dua faktor dalam peti besi yang disulitkan pada peranti anda. Tiada akaun Kata Laluan Terbuka diperlukan.
+
+Pilih storan anda: penyemak imbas ini, repositori GitHub peribadi anda, projek GitLab anda, pelayan WebDAV anda atau apl desktop Open Password pada komputer yang sama.
+
+Isi log masuk; simpan dan kemas kini akaun; menjana kata laluan yang kukuh; gunakan kekunci laluan; tangkap kod QR 2FA dari skrin; cari berbilang peti besi; semak kesihatan kata laluan; mengimport, mengeksport dan menyegerakkan data yang disulitkan.
+
+Bilik kebal anda disulitkan pada peranti anda dengan AES-256-GCM dan kunci yang diperoleh daripada kata laluan induk anda menggunakan PBKDF2-SHA256. Pembekal storan hanya menerima fail bilik kebal yang disulitkan. Pembangun tidak dapat memulihkan kata laluan induk anda. Eksport teks biasa mengandungi maklumat sensitif.
+
+Sambungan menggunakan akses tapak untuk autolengkap dan menyimpan cadangan. Anda mencetuskan tangkapan QR, yang diproses secara setempat. Tiada pangkalan data bilik kebal atau analitis yang dikendalikan oleh pembangun. Perkongsian desktop berfungsi pada komputer yang sama; gunakan pembekal storan anda untuk penyegerakan merentas peranti.
+
+Dasar privasi dan kod sumber tersedia di pautan di bawah. Kata Laluan Terbuka ialah sumber terbuka di bawah lesen MIT dan belum diaudit keselamatan secara bebas.
+
+https://www.open-password.com/privacy
+https://github.com/voilabs/open-password

@@ -1,0 +1,14 @@
+L'Open Password emmagatzema contrasenyes, claus de pas i codis de dos factors en una volta encriptada al dispositiu. No es requereix cap compte d'Open Password.
+
+Trieu el vostre emmagatzematge: aquest navegador, el vostre repositori privat de GitHub, el vostre projecte GitLab, el vostre servidor WebDAV o l'aplicació d'escriptori Open Password al mateix ordinador.
+
+Omplir els inicis de sessió; desar i actualitzar els comptes; generar contrasenyes fortes; utilitzar claus de pas; captura codis QR 2FA de la pantalla; cerca diverses voltes; revisar l'estat de la contrasenya; importar, exportar i sincronitzar dades xifrades.
+
+La vostra caixa forta està xifrada al vostre dispositiu amb AES-256-GCM i una clau derivada de la vostra contrasenya mestra mitjançant PBKDF2-SHA256. Els proveïdors d'emmagatzematge només reben fitxers de volta xifrats. El desenvolupador no pot recuperar la vostra contrasenya mestra. Les exportacions de text pla contenen informació sensible.
+
+L'extensió utilitza l'accés al lloc per a l'emplenament automàtic i desar suggeriments. Activa la captura QR, que es processa localment. No hi ha cap base de dades de volta operada pel desenvolupador ni analítiques. La compartició d'escriptori funciona al mateix ordinador; utilitzeu el vostre proveïdor d'emmagatzematge per a la sincronització entre dispositius.
+
+La política de privadesa i el codi font estan disponibles als enllaços següents. Open Password és de codi obert sota la llicència MIT i no ha estat auditat de seguretat de manera independent.
+
+https://www.open-password.com/privacy
+https://github.com/voilabs/open-password

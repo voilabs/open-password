@@ -104,5 +104,6 @@
   "autofillStepsIos": "Impostazioni → Generali → Riempimento automatico e password → attiva Open Password",
   "autofillStepsAndroid": "Impostazioni → Password e account → Servizio di compilazione automatica → Open Password",
   "autofillUnavailable": "Non disponibile in questa build. Installa l'app dallo store o da una build di sviluppo.",
-  "autofillNeedsAndroid12": "Richiede Android 12 o successivo."
+  "autofillNeedsAndroid12": "Richiede Android 12 o successivo.",
+  "privacyPolicy": "Informativa sulla privacy"
 }

@@ -1,0 +1,14 @@
+Open Password almacena contraseñas, claves de acceso y códigos de dos factores en una bóveda cifrada en su dispositivo. No se requiere una cuenta Open Password.
+
+Elija su almacenamiento: este navegador, su repositorio privado de GitHub, su proyecto GitLab, su servidor WebDAV o la aplicación de escritorio Open Password en la misma computadora.
+
+Complete los inicios de sesión; guardar y actualizar cuentas; generar contraseñas seguras; utilizar claves de acceso; capturar códigos QR 2FA desde la pantalla; buscar múltiples bóvedas; revisar el estado de la contraseña; importar, exportar y sincronizar datos cifrados.
+
+Su bóveda está cifrada en su dispositivo con AES-256-GCM y una clave derivada de su contraseña maestra usando PBKDF2-SHA256. Los proveedores de almacenamiento solo reciben archivos de bóveda cifrados. El desarrollador no puede recuperar su contraseña maestra. Las exportaciones de texto sin formato contienen información confidencial.
+
+La extensión utiliza el acceso al sitio para autocompletar y guardar sugerencias. Activa la captura de QR, que se procesa localmente. No existe una base de datos ni análisis de bóveda operados por desarrolladores. El uso compartido de escritorio funciona en la misma computadora; utilice su proveedor de almacenamiento para la sincronización entre dispositivos.
+
+La política de privacidad y el código fuente están disponibles en los enlaces siguientes. Open Password es de código abierto bajo la licencia MIT y no ha sido auditado de seguridad de forma independiente.
+
+https://www.open-password.com/privacy
+https://github.com/voilabs/open-password

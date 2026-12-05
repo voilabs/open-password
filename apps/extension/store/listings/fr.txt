@@ -1,0 +1,14 @@
+Open Password stocke les mots de passe, les clés d'accès et les codes à deux facteurs dans un coffre-fort crypté sur votre appareil. Aucun compte Open Password n’est requis.
+
+Choisissez votre stockage : ce navigateur, votre référentiel GitHub privé, votre projet GitLab, votre serveur WebDAV ou l'application de bureau Open Password sur le même ordinateur.
+
+Remplissez les connexions ; enregistrer et mettre à jour les comptes ; générer des mots de passe forts ; utiliser des mots de passe ; capturer les codes QR 2FA à partir de l'écran ; rechercher plusieurs coffres-forts ; examiner l'état du mot de passe ; importer, exporter et synchroniser des données cryptées.
+
+Votre coffre-fort est crypté sur votre appareil avec AES-256-GCM et une clé dérivée de votre mot de passe principal à l'aide de PBKDF2-SHA256. Les fournisseurs de stockage reçoivent uniquement des fichiers de coffre-fort chiffrés. Le développeur ne peut pas récupérer votre mot de passe principal. Les exportations en texte brut contiennent des informations sensibles.
+
+L'extension utilise l'accès au site pour le remplissage automatique et l'enregistrement des suggestions. Vous déclenchez la capture QR, qui est traitée localement. Il n’existe pas de base de données ou d’analyses de coffre-fort exploitées par les développeurs. Le partage de bureau fonctionne sur le même ordinateur ; utilisez votre fournisseur de stockage pour la synchronisation entre appareils.
+
+La politique de confidentialité et le code source sont disponibles sur les liens ci-dessous. Open Password est open source sous licence MIT et n’a pas fait l’objet d’un audit de sécurité indépendant.
+
+https://www.open-password.com/privacy
+https://github.com/voilabs/open-password

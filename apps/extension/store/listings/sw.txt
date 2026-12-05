@@ -1,0 +1,14 @@
+Fungua Nenosiri huhifadhi manenosiri, funguo za siri na misimbo ya vipengele viwili kwenye vault iliyosimbwa kwa njia fiche kwenye kifaa chako. Hakuna Fungua akaunti ya Nenosiri inayohitajika.
+
+Chagua hifadhi yako: kivinjari hiki, hazina yako ya faragha ya GitHub, mradi wako wa GitLab, seva yako ya WebDAV, au programu ya eneo-kazi la Nenosiri kwenye kompyuta sawa.
+
+Jaza kuingia; kuokoa na kusasisha akaunti; kuzalisha nywila zenye nguvu; tumia funguo za siri; kukamata misimbo ya 2FA QR kutoka skrini; tafuta vaults nyingi; kagua afya ya nenosiri; kuagiza, kuuza nje na kusawazisha data iliyosimbwa.
+
+Vault yako imesimbwa kwa njia fiche kwenye kifaa chako kwa kutumia AES-256-GCM na ufunguo unaotokana na nenosiri lako kuu kwa kutumia PBKDF2-SHA256. Watoa huduma za hifadhi hupokea faili za kuba zilizosimbwa kwa njia fiche pekee. Msanidi programu hawezi kurejesha nenosiri lako kuu. Usafirishaji wa maandishi wazi huwa na habari nyeti.
+
+Kiendelezi hutumia ufikiaji wa tovuti kwa kujaza kiotomatiki na kuhifadhi mapendekezo. Unaanzisha upigaji picha wa QR, ambao unachakatwa ndani ya nchi. Hakuna hifadhidata ya vault inayoendeshwa na msanidi programu au uchanganuzi. Kushiriki eneo-kazi hufanya kazi kwenye kompyuta sawa; tumia mtoa huduma wako wa hifadhi kwa ulandanishi wa vifaa tofauti.
+
+Sera ya faragha na msimbo wa chanzo zinapatikana kwenye viungo vilivyo hapa chini. Nenosiri Huria ni chanzo wazi chini ya leseni ya MIT na haijakaguliwa kwa usalama.
+
+https://www.open-password.com/privacy
+https://github.com/voilabs/open-password

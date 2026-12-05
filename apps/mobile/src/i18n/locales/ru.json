@@ -104,5 +104,6 @@
   "autofillStepsIos": "Настройки → Основные → Автозаполнение и пароли → включите Open Password",
   "autofillStepsAndroid": "Настройки → Пароли и аккаунты → Сервис автозаполнения → Open Password",
   "autofillUnavailable": "Недоступно в этой сборке. Установите приложение из магазина или сборку для разработки.",
-  "autofillNeedsAndroid12": "Требуется Android 12 или новее."
+  "autofillNeedsAndroid12": "Требуется Android 12 или новее.",
+  "privacyPolicy": "Политика конфиденциальности"
 }

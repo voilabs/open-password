@@ -104,5 +104,6 @@
   "autofillStepsIos": "Nastavení → Obecné → Automatické vyplňování a hesla → zapněte Open Password",
   "autofillStepsAndroid": "Nastavení → Hesla a účty → Služba automatického vyplňování → Open Password",
   "autofillUnavailable": "V tomto sestavení není k dispozici. Nainstalujte aplikaci z obchodu nebo vývojové sestavení.",
-  "autofillNeedsAndroid12": "Vyžaduje Android 12 nebo novější."
+  "autofillNeedsAndroid12": "Vyžaduje Android 12 nebo novější.",
+  "privacyPolicy": "Zásady ochrany soukromí"
 }

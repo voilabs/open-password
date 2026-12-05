@@ -1,0 +1,14 @@
+Open Password lagrer passord, passord og tofaktorkoder i et hvelv kryptert på enheten din. Ingen Open Password-konto er nødvendig.
+
+Velg lagringsplassen din: denne nettleseren, ditt private GitHub-lager, ditt GitLab-prosjekt, din WebDAV-server eller Open Password-skrivebordsappen på samme datamaskin.
+
+Fyll inn pålogginger; lagre og oppdater kontoer; generere sterke passord; bruk passord; ta opp 2FA QR-koder fra skjermen; søk i flere hvelv; gjennomgå passordhelse; importere, eksportere og synkronisere krypterte data.
+
+Hvelvet ditt er kryptert på enheten din med AES-256-GCM og en nøkkel hentet fra hovedpassordet ditt ved å bruke PBKDF2-SHA256. Lagringsleverandører mottar kun krypterte hvelvfiler. Utvikleren kan ikke gjenopprette hovedpassordet ditt. Eksport av ren tekst inneholder sensitiv informasjon.
+
+Utvidelsen bruker nettstedstilgang for autofyll og lagre forslag. Du utløser QR-opptak, som behandles lokalt. Det er ingen utviklerdrevet hvelvdatabase eller analyse. Skrivebordsdeling fungerer på samme datamaskin; bruk lagringsleverandøren din for synkronisering på tvers av enheter.
+
+Personvernerklæring og kildekode er tilgjengelig på lenkene nedenfor. Open Password er åpen kildekode under MIT-lisensen og har ikke blitt uavhengig sikkerhetsrevidert.
+
+https://www.open-password.com/privacy
+https://github.com/voilabs/open-password

@@ -104,5 +104,6 @@
   "autofillStepsIos": "Tetapan → Umum → Isi Auto & Kata Laluan → hidupkan Open Password",
   "autofillStepsAndroid": "Tetapan → Kata laluan & akaun → Perkhidmatan autoisi → Open Password",
   "autofillUnavailable": "Tidak tersedia dalam binaan ini. Pasang apl dari kedai atau binaan pembangunan.",
-  "autofillNeedsAndroid12": "Memerlukan Android 12 atau lebih baharu."
+  "autofillNeedsAndroid12": "Memerlukan Android 12 atau lebih baharu.",
+  "privacyPolicy": "Dasar privasi"
 }
