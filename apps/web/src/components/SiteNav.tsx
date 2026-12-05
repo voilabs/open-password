@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useRef, useState } from "react";
 import { EYE, Halftone, KEY, PHONE, RACK, SHIELD } from "@/components/Halftone";
 import { Arrow, EASE } from "@/components/Motion";
+import { GitHubStars } from "@/components/GitHubStars";
 import { findLocale, hreflang, localeHome, SITE_LOCALES } from "@/content/locales";
 import { NAV_GROUPS, pagePath } from "@/content/site";
 import { fmt, type NavGroup, useI18n, useLp, useUi } from "@/lib/i18n";
@@ -373,9 +374,10 @@ export function SiteNav({ tone = "light", locale: propLocale, links }: { tone?: 
               href={REPOSITORY_URL}
               whileTap={{ scale: 0.95 }}
               aria-label="GitHub"
-              className={`hidden size-11 place-items-center rounded-xl transition-colors sm:grid ${c.ghost}`}
+              className={`hidden h-11 min-w-11 items-center justify-center gap-2 rounded-xl px-3 no-underline transition-colors sm:flex ${c.ghost}`}
             >
               <GitHub />
+              <GitHubStars locale={locale} />
             </motion.a>
             <LangSwitch ghost={c.ghost} locale={locale} links={links} />
             <motion.a
@@ -512,7 +514,7 @@ export function SiteNav({ tone = "light", locale: propLocale, links }: { tone?: 
                 {[
                   [lp("/blog"), ui.common.blog],
                   [lp("/faq"), ui.common.faqAbbr],
-                  ["#", "GitHub"],
+                  [REPOSITORY_URL, "GitHub"],
                 ].map(([href, label]) => (
                   <a
                     key={label}

@@ -12,12 +12,12 @@ import { analyzeVaultHealth } from '../../../src/core/health';
 import { emptyEntryInput } from '../../../src/core/vault';
 import type { StorageConfig, VaultEntry, VaultEntryInput } from '../../../src/core/types';
 import {
-  LocalStore, autoLockMinutes, autostart, copyText, inTauri, native, nativeFetch, newToken, onViewMode, onLockRequested, pickVaultFolder,
-  appVersion, serverStatus, setServerEnabled, setAutoLockMinutes, setCloseToTray, setDesktopSession, setServerToken, windowAction, type ServerStatus, type ViewMode,
+  LocalStore, autoLockMinutes, autostart, copyText, inTauri, native, nativeFetch, onViewMode, onLockRequested, pickVaultFolder,
+  appVersion, serverStatus, setServerEnabled, setAutoLockMinutes, setDesktopSession, windowAction, type ServerStatus, type ViewMode,
 } from './platform';
 import { useT, useI18n, tNow, LANGS, I18nProvider, type Lang, type LangPref, type T } from './i18n';
 import { checkForUpdate, dismiss, installUpdate, isDismissed, startUpdateChecks, useUpdate } from './update';
-import { IBack, IClock, ICopy, IEdit, IExpand, IEye, IFolder, IGear, IGlobe, IKey, ILock, IPlus, IPower, ISearch, IShield, IStar, ISync, ITrash, IWand } from './icons';
+import { IBack, IClock, ICopy, IEdit, IEye, IFolder, IGear, IGlobe, IKey, ILock, IPlus, IPower, ISearch, IShield, IStar, ISync, ITrash, IWand } from './icons';
 
 type Filter = 'all' | 'favorites' | 'totp' | 'trash';
 
@@ -99,6 +99,7 @@ function Screens({ mode }: { mode: ViewMode }) {
     return () => { task.stop(); window.removeEventListener('online', task.request); window.removeEventListener('focus', task.request); };
   }, [session]);
   const [adding, setAdding] = useState(false);
+  const [pick, setPick] = useState<string | undefined>();
 
   useEffect(() => {
     void nativeFetch().then((f) => {
@@ -140,7 +141,7 @@ function Screens({ mode }: { mode: ViewMode }) {
   if (adding || !records.length) {
     return <AddVault engine={engine} canCancel={records.length > 0} onCancel={() => setAdding(false)} onDone={async (s) => { setRecords(await engine.list()); setAdding(false); setSession(s); }} />;
   }
-  if (!session) return <Unlock engine={engine} records={records} mini onOpen={setSession} onAdd={() => setAdding(true)} />;
+  if (!session) return <Unlock key={pick} engine={engine} records={records} initialId={pick} mini onOpen={setSession} onAdd={() => setAdding(true)} />;
   if (mode === 'save') return <QuickSave syncState={session.config.kind === 'local' ? undefined : syncState} vault={session.vault} name={session.record.name} />;
   const onShare = session.config.kind === 'local' && inTauri ? async () => {
     const status = await serverStatus();
@@ -156,13 +157,14 @@ function Screens({ mode }: { mode: ViewMode }) {
     setSession(null);
     setRecords(await engine.list());
   };
-  return <Mini syncState={session.config.kind === 'local' ? undefined : syncState} session={session} onLock={lock} onShare={onShare} onRemoveVault={onRemoveVault} />;
+  const vaults = { records, onAdd: () => { lock(); setAdding(true); }, onSwitch: (id: string) => { setPick(id); lock(); } };
+  return <Mini syncState={session.config.kind === 'local' ? undefined : syncState} session={session} vaults={vaults} onLock={lock} onShare={onShare} onRemoveVault={onRemoveVault} />;
 }
 
 /* ================================================================ lock & setup */
 
-function Unlock({ engine, records, mini, onOpen, onAdd }: { engine: Engine; records: VaultRecord[]; mini: boolean; onOpen: (s: OpenVault) => void; onAdd: () => void }) {
-  const [id, setId] = useState(records[0]!.id);
+function Unlock({ engine, records, initialId, mini, onOpen, onAdd }: { engine: Engine; records: VaultRecord[]; initialId?: string; mini: boolean; onOpen: (s: OpenVault) => void; onAdd: () => void }) {
+  const [id, setId] = useState(records.some((r) => r.id === initialId) ? initialId! : records[0]!.id);
   const [pw, setPw] = useState('');
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState('');
@@ -459,7 +461,8 @@ function Workspace({ engine, session, records, onLock, onRecords, onShare, syncR
             onCopy={async (t) => { await copyText(t, 120_000); say('Copied'); }}
             onRemoveVault={async () => { if (confirm(`Remove "${session.record.name}" from this app? Its files in storage stay.`)) { await engine.remove(session.record.id); onLock(); await onRecords(); } }}
             onShare={onShare}
-            vaultName={session.record.name}
+            current={session.record}
+            vaults={{ records, onAdd: onLock, onSwitch: onLock }}
           />
         )}
       </section>
@@ -699,17 +702,21 @@ function Health({ entries, onOpen }: { entries: VaultEntry[]; onOpen: (id: strin
 
 /* ================================================================ settings */
 
-function Settings({ onCopy, onRemoveVault, vaultName, onShare }: { onShare?: () => Promise<void>; onCopy: (t: string) => void; onRemoveVault: () => void; vaultName: string }) {
+type Vaults = { records: VaultRecord[]; onAdd: () => void; onSwitch: (id: string) => void };
+
+function Settings({ onCopy, onRemoveVault, current, vaults, onShare }: { onShare?: () => Promise<void>; onCopy: (t: string) => void; onRemoveVault: () => void; current: VaultRecord; vaults: Vaults }) {
   const { t, pref, setPref } = useI18n();
   const [st, setSt] = useState<ServerStatus | null>(null);
   const [auto, setAuto] = useState(false);
   const [lockMin, setLockMin] = useState(autoLockMinutes());
-  const [showTok, setShowTok] = useState(false);
   const [sharing, setSharing] = useState(false);
   const [serverBusy, setServerBusy] = useState(false);
   const [err, setErr] = useState('');
   const [version, setVersion] = useState('');
   useEffect(() => { void serverStatus().then(setSt); void autostart().then(setAuto); void appVersion().then(setVersion); }, []);
+  // the folder and the sync server only matter for vaults kept on this computer
+  const hasFolder = vaults.records.some((r) => r.kind === 'desktop');
+  const hasLocal = vaults.records.some((r) => r.kind === 'local');
   const run = async (f: () => Promise<void>) => { setErr(''); try { await f(); } catch (x) { setErr(errText(x)); } };
   const keys = <kbd>Ctrl / ⌘ + Shift + S</kbd>;
   const [before, after] = t('quickSaveHelp').split('{keys}');
@@ -733,9 +740,6 @@ function Settings({ onCopy, onRemoveVault, vaultName, onShare }: { onShare?: () 
         <SetRow tile={['t-green', <IPower />]} title={navigator.userAgent.includes('Windows') ? t('startWithWindows') : t('startWithSystem')} sub={t('startSub')}>
           <Toggle on={auto} disabled={!inTauri} onChange={(val) => void run(async () => setAuto(await autostart(val)))} />
         </SetRow>
-        <SetRow tile={['t-indigo', <IExpand />]} title={t('keepInTray')} sub={t('keepInTraySub')}>
-          <Toggle on={st?.close_to_tray ?? true} disabled={!st} onChange={(val) => void run(async () => setSt(await setCloseToTray(val)))} />
-        </SetRow>
         <SetRow tile={['t-orange', <ILock />]} title={t('autoLock')} sub={lockMin === 0 ? t('autoLockOff') : t('autoLockOn', { n: lockMin })}>
           <div className="row gap">
             <Toggle on={lockMin > 0} onChange={(on) => { const m = on ? 5 : 0; setLockMin(m); setAutoLockMinutes(m); }} />
@@ -748,7 +752,7 @@ function Settings({ onCopy, onRemoveVault, vaultName, onShare }: { onShare?: () 
         </SetRow>
       </div>
 
-      {st && (
+      {st && (hasFolder || hasLocal) && (
         <>
           <div className="ghead2">{t('syncServerHead')}</div>
           <div className="group">
@@ -756,28 +760,27 @@ function Settings({ onCopy, onRemoveVault, vaultName, onShare }: { onShare?: () 
               <Toggle on={!!st.url} disabled={serverBusy || sharing} onChange={on => void run(async () => { setServerBusy(true); try { setSt(await setServerEnabled(on)); } finally { setServerBusy(false); } })} />
             </SetRow>
             {st.url && <SetRow title={t('serverAddress')} sub={st.url}><button className="btn ghost xs" onClick={() => onCopy(st.url!)}><ICopy size={14} />{t('copy')}</button></SetRow>}
-            <SetRow tile={['t-teal', <IFolder />]} title={t('vaultFolder')} sub={st.dir}>
+            {hasFolder && <SetRow tile={['t-teal', <IFolder />]} title={t('vaultFolder')} sub={st.dir}>
               <button className="btn ghost xs" onClick={() => void run(async () => { const n = await pickVaultFolder(); if (n) setSt(n); })}><IFolder size={14} />{t('change')}</button>
-            </SetRow>
-            <SetRow tile={['t-violet', <IKey />]} title={t('pairingToken')} sub={st.token ? t('pairingTokenOn') : t('pairingTokenOff')}>
-              {st.token ? (
-                <div className="col">
-                  <button className="btn ghost xs" onClick={() => setShowTok((s) => !s)}>{showTok ? t('hide') : t('show')}</button>
-                  <button className="btn ghost xs" onClick={() => onCopy(st.token)}>{t('copy')}</button>
-                  <button className="btn ghost xs" onClick={() => void run(async () => { if (confirm(t('newTokenConfirm'))) setSt(await setServerToken(newToken())); })}>{t('new')}</button>
-                  <button className="btn danger-ghost xs" onClick={() => void run(async () => setSt(await setServerToken('')))}>{t('off')}</button>
-                </div>
-              ) : <button className="btn primary xs" onClick={() => void run(async () => { setSt(await setServerToken(newToken())); setShowTok(true); })}>{t('createToken')}</button>}
-            </SetRow>
-            {st.token && <div className="kv"><code className="token">{showTok ? st.token : '•'.repeat(32)}</code></div>}
+            </SetRow>}
           </div>
           <p className="muted small">{t('extensionHelp')}</p>
         </>
       )}
 
+      <div className="ghead2">{t('vaults')}</div>
+      <div className="group">
+        {vaults.records.map((r, i) => (
+          <SetRow key={r.id} tile={['t-violet', <i className={`vdot v${i % 6}`} />]} title={r.name} sub={r.label}>
+            {r.id === current.id ? <span className="muted small">{t('openNow')}</span> : <button className="btn ghost xs" onClick={() => vaults.onSwitch(r.id)}>{t('switchVault')}</button>}
+          </SetRow>
+        ))}
+        <div className="kv"><button className="btn ghost sm" onClick={vaults.onAdd}><IPlus size={15} />{t('addVault')}</button></div>
+      </div>
+
       <div className="ghead2">{t('thisVault')}</div>
       <div className="group">
-        <SetRow tile={['t-red', <ITrash />]} title={t('removeVaultTitle', { name: vaultName })} sub={t('removeVaultSub')}>
+        <SetRow tile={['t-red', <ITrash />]} title={t('removeVaultTitle', { name: current.name })} sub={t('removeVaultSub')}>
           <button className="btn danger-ghost xs" onClick={onRemoveVault}>{t('remove')}</button>
         </SetRow>
       </div>
@@ -850,7 +853,7 @@ function SetRow({ title, sub, led, tile, children }: { title: string; sub: strin
 
 /* ================================================================ quick view (tray) */
 
-function Mini({ session, onLock, onShare, onRemoveVault, syncState }: { syncState?: SyncState; session: OpenVault; onLock: () => void; onShare?: () => Promise<void>; onRemoveVault: () => Promise<void> }) {
+function Mini({ session, vaults, onLock, onShare, onRemoveVault, syncState }: { syncState?: SyncState; session: OpenVault; vaults: Vaults; onLock: () => void; onShare?: () => Promise<void>; onRemoveVault: () => Promise<void> }) {
   const [tab, setTab] = useState<'vault' | 'generator' | 'security' | 'settings'>('vault');
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState<Filter>('all');
@@ -923,7 +926,7 @@ function Mini({ session, onLock, onShare, onRemoveVault, syncState }: { syncStat
       ))}
       {tab === 'generator' && <Generator onCopy={text => void copy(text, t('password'))}/>}
       {tab === 'security' && <Health entries={all} onOpen={id => { setTab('vault'); openDetail(id); }}/>}
-      {tab === 'settings' && <Settings onShare={onShare} onCopy={(text) => void copy(text, t('value'))} onRemoveVault={() => void onRemoveVault()} vaultName={session.record.name}/>}
+      {tab === 'settings' && <Settings onShare={onShare} onCopy={(text) => void copy(text, t('value'))} onRemoveVault={() => void onRemoveVault()} current={session.record} vaults={vaults}/>}
     </div>
     <nav className="tabbar" aria-label={t('quickNav')}>{tabs.map(([id,label,icon]) => <button key={id} className={'tab ' + (tab === id ? 'on' : '')} aria-current={tab === id ? 'page' : undefined} onClick={() => switchTab(id)}>{icon}<span>{label}</span></button>)}</nav>
     {toast && <div className="toast" role="status">{toast}</div>}
