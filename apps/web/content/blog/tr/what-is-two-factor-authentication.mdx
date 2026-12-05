@@ -1,0 +1,36 @@
+---
+title: "İki adımlı doğrulama (2FA) nedir? Neden hemen açmalısın?"
+description: "2FA, şifren ele geçse bile hesabını korur. Doğrulama kodlarının nasıl çalıştığını, SMS ile uygulama arasındaki farkı ve kurtarma kodlarını anlatıyoruz."
+date: 2026-11-19
+tags: [2fa, güvenlik, rehber]
+---
+
+Şifreler sızar. Bir sitenin veritabanı çalınabilir, sen sahte bir sayfaya şifreni yazabilirsin. İki adımlı doğrulama (2FA), bu durumda devreye giren ikinci kilittir: şifren ele geçse bile, ikinci adım olmadan hesabına girilemez.
+
+## 2FA nasıl çalışır?
+
+Giriş yaparken şifrenin yanında ikinci bir kanıt istenir. En yaygın biçimi, her 30 saniyede bir değişen **6 haneli bir koddur**. Bu kodlar TOTP adlı bir standartla üretilir: kurulum sırasında site ile uygulaman arasında gizli bir anahtar paylaşılır (genellikle bir QR kodla). Ardından her iki taraf da bu anahtarı ve o anki zamanı kullanarak aynı kodu hesaplar.
+
+## SMS mi, doğrulama uygulaması mı?
+
+- **SMS kodları** hiç yoktan iyidir, ama telefon numaran SIM kart değiştirme dolandırıcılığıyla başkasına geçirilebilir.
+- **Doğrulama uygulaması** (TOTP) kodları telefonunda ya da şifre yöneticinde üretir, ağ üzerinden gönderilmez. Bu yüzden daha güvenlidir.
+- **Passkey ve güvenlik anahtarları** ise oltalamaya karşı en dayanıklı seçeneklerdir.
+
+<Callout>
+Mümkünse SMS yerine doğrulama uygulaması ya da passkey kullan.
+</Callout>
+
+## Kurtarma kodlarını unutma
+
+2FA'yı açarken siteler genellikle bir dizi **kurtarma kodu** verir. Telefonunu kaybedersen hesabına bu kodlarla dönersin. Bunları güvenli bir yerde sakla; şifre yöneticinin güvenli notları iyi bir yerdir.
+
+## Open Password ile 2FA
+
+Open Password 2FA kodlarını saklar ve sayfadaki QR koddan bile ekleyebilir; telefonu çıkarıp ayrı bir uygulamayla taratmana gerek kalmaz. Kodların ilgili hesabın yanında, aynı şifrelemeyle durur. Şifre denetimi de 2FA'sı kapalı hesapları senin için bulur.
+
+## Özet
+
+1. Önemli hesaplarında (e-posta, banka, iş) 2FA'yı hemen aç.
+2. SMS yerine doğrulama uygulamasını ya da passkey'i tercih et.
+3. Kurtarma kodlarını güvenli bir yerde sakla.

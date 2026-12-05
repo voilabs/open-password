@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Säkerhet",
+  "menuIntro": "Ditt huvudlösenord lämnar aldrig din enhet.",
+  "metaTitle": "Säkerhet och kryptering | Open Password",
+  "metaDescription": "Open Password krypterar ditt valv med AES-256-GCM och härleder nyckeln med PBKDF2 i 600 000 rundor. Ingen server, inget konto. Ingen utom du kan öppna det.",
+  "h1": "Du har nyckeln, valvet förblir låst.",
+  "lead": "Ditt valv krypteras på din enhet med en nyckel som härleds från ditt huvudlösenord. Först därefter sparas det någonstans.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Kryptering",
+      "short": "AES-256-GCM och PBKDF2 med 600 000 rundor.",
+      "metaTitle": "AES-256-GCM-kryptering och PBKDF2 | Open Password",
+      "metaDescription": "Open Password krypterar ditt valv med AES-256-GCM. Nyckeln härleds från ditt huvudlösenord med PBKDF2 i 600 000 rundor, på din enhet innan den sparas.",
+      "h1": "Kryptera först, spara sedan.",
+      "lead": "Ditt valv krypteras på din enhet med en nyckel som härleds från ditt huvudlösenord. Först därefter sparas det någonstans.",
+      "sections": [
+        {
+          "h": "Nyckeln: PBKDF2, 600 000 rundor",
+          "p": "Ditt huvudlösenord används inte direkt som nyckel. En nyckel härleds från det med PBKDF2 i 600 000 rundor. De här rundorna gör varje gissning långsam och dyr för den som försöker räkna ut ditt huvudlösenord."
+        },
+        {
+          "h": "Valvet: AES-256-GCM",
+          "p": "Valvet krypteras med den här nyckeln med AES-256-GCM. GCM-läget kontrollerar dessutom om de krypterade data har ändrats, så ett manipulerat valv upptäcks."
+        },
+        {
+          "h": "Krypteringen sker på din enhet",
+          "p": "Allt detta sker på din enhet. Bara krypterade filer skickas till lagringen, oavsett om det är en webbläsare eller din egen server."
+        }
+      ],
+      "faq": [
+        [
+          "Sparas mitt huvudlösenord någonstans?",
+          "Nej. Ditt huvudlösenord lämnar aldrig din enhet och sparas ingenstans."
+        ],
+        [
+          "Vad gör de 600 000 PBKDF2-rundorna?",
+          "De gör nyckelhärledningen medvetet långsam, vilket gör det mycket svårare att hitta huvudlösenordet genom att pröva sig fram."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Utan server",
+      "short": "Ingen server, inget konto, ingen kan öppna det.",
+      "metaTitle": "Lösenordshanterare utan server | Open Password",
+      "metaDescription": "Det finns ingen server eller något kontosystem bakom Open Password. Ditt huvudlösenord lämnar inte din enhet, och ingen utom du kan öppna ditt valv, inte ens utvecklaren.",
+      "h1": "Ingen server. Inget konto. Bara du.",
+      "lead": "Det finns ingen server eller något kontosystem bakom Open Password. Därför kan ingen utom du öppna ditt valv, inte ens utvecklaren.",
+      "sections": [
+        {
+          "h": "Du skapar inget konto",
+          "p": "Du registrerar inget konto för att använda Open Password. Du väljer ett huvudlösenord, och ditt valv öppnas med det."
+        },
+        {
+          "h": "Utvecklaren kan inte heller öppna det",
+          "p": "Ditt huvudlösenord lämnar aldrig din enhet och sparas ingenstans, så nyckeln till ditt valv finns bara hos dig. Utvecklaren har inget valv att öppna."
+        },
+        {
+          "h": "Det har ett pris",
+          "p": "Om du glömmer ditt huvudlösenord finns det inget sätt att få tillbaka valvet. Det finns ingen återställning via e-post och ingen supportlinje, så vi rekommenderar att du skriver ner huvudlösenordet på en säker plats."
+        }
+      ],
+      "faq": [
+        [
+          "Vad händer om jag glömmer mitt huvudlösenord?",
+          "Det finns inget sätt att få tillbaka valvet. Ditt huvudlösenord sparas ingenstans, så ingen kan återställa det."
+        ],
+        [
+          "Måste jag skapa ett konto?",
+          "Nej. Det finns ingen server eller något kontosystem bakom."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Öppen källkod",
+      "short": "MIT-licens. Inga annonser, ingen spårning, ingen datainsamling.",
+      "metaTitle": "Lösenordshanterare med öppen källkod (MIT) | Open Password",
+      "metaDescription": "Open Password är en lösenordshanterare med öppen källkod under MIT-licensen. Inga annonser, ingen spårning, ingen datainsamling. Vem som helst kan granska koden.",
+      "h1": "Öppen källkod. Inga annonser. Ingen spårning.",
+      "lead": "Open Password har öppen källkod under MIT-licensen: inga annonser, ingen spårning, ingen datainsamling.",
+      "sections": [
+        {
+          "h": "Vem som helst kan se koden",
+          "p": "Att källkoden är öppen innebär att vem som helst kan granska hur Open Password fungerar. Du, eller någon du litar på, kan kontrollera att krypteringen gör det som utlovas."
+        },
+        {
+          "h": "MIT-licensen",
+          "p": "MIT är en av de mest tillåtande licenserna för öppen källkod. Du får använda, ändra och distribuera koden."
+        },
+        {
+          "h": "Inga annonser, ingen spårning, ingen datainsamling",
+          "p": "Open Password spårar dig inte, samlar inte in användningsdata och visar inga annonser. Det är gratis."
+        }
+      ],
+      "faq": [
+        [
+          "Är Open Password verkligen gratis?",
+          "Ja. Det är ett projekt med öppen källkod under MIT-licensen, utan annonser, spårning eller datainsamling."
+        ],
+        [
+          "Var kan jag se källkoden?",
+          "Källkoden är öppen. Du når den via GitHub-länken på webbplatsen."
+        ]
+      ]
+    }
+  ]
+}

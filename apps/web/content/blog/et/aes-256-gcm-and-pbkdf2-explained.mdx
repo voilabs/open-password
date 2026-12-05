@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM ja PBKDF2: kuidas töötab teie hoidlat kaitsev krüpteerimine"
+description: "Kuidas teie peaparoolist saab võti, milleks on vaja 600 000 vooru ja kuidas AES-256-GCM teie hoidlat kaitseb – selgitatud lihtsas keeles."
+date: 2026-11-03
+tags: [krüpteerimine, turvalisus, tehniline]
+---
+
+Paroolihaldureid reklaamitakse sageli väljenditega nagu „sõjaväetasemel krüpteerimine“, selgitamata kuigi palju, mida see tegelikult tähendab. Nii kaitseb Open Password teie hoidlat kahes etapis: esmalt tuletatakse võti ja seejärel krüpteeritakse hoidla.
+
+## 1. etapp: peaparooli muutmine võtmeks (PBKDF2)
+
+Teie peaparooli ei kasutata otse krüpteerimisvõtmena. Esmalt muudetakse see võtmeks algoritmiga nimega PBKDF2. PBKDF2 kordab seda arvutust meelega **palju kordi**; Open Passwordis on selleks arvuks **600 000 vooru**.
+
+Miks nii palju? Kui ründaja saab teie hoidlafaili enda kätte, saab ta ainult proovida teie peaparooli ära arvata. Kui iga oletuse peale kulub 600 000 vooru tööd, langeb sekundis tehtavate oletuste arv järsult. Teie jaoks on see hoidla avamisel nii lühike viivitus, et seda pole märgatagi.
+
+<Callout>
+OWASP soovitab PBKDF2-HMAC-SHA256 jaoks vähemalt 600 000 vooru. Voorud aeglustavad rünnakut, kuid ei päästa iseenesest nõrka peaparooli; teie peaparool peab siiski olema pikk.
+</Callout>
+
+## 2. etapp: hoidla krüpteerimine (AES-256-GCM)
+
+Tuletatud võtmega krüpteeritakse hoidla algoritmiga **AES-256-GCM**:
+
+- **AES** on maailmas kõige laialdasemalt kasutatav krüpteerimisstandard.
+- **256** on võtme pikkus (256 bitti). Praeguste teadmiste juures ei ole selle toore jõuga murdmine praktiliselt võimalik.
+- **GCM**-režiim kontrollib lisaks andmete krüpteerimisele ka seda, **kas neid on muudetud**. Kui keegi on krüpteeritud hoidlat rikkunud või muutnud, märgatakse seda avamisel.
+
+## Kõik toimub teie seadmes
+
+Mõlemad etapid toimuvad teie seadmes. Salvestuskohta – olgu selleks teie brauser, GitHub või teie enda server – liiguvad ainult krüpteeritud failid. Teie peaparool ei lahku kunagi teie seadmest ja seda ei salvestata kuhugi.
+
+## Kokkuvõte
+
+PBKDF2 muudab teie peaparooli äraarvamise aeglaseks ning AES-256-GCM muudab teie hoidla loetamatuks ja muutmiskindlaks. Koos tagavad need, et peale teie ei saa seda keegi avada.

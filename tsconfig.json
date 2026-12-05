@@ -1,0 +1,9 @@
+{
+  "//": "Kök: paylaşılan çekirdek (src/core) testleri + masaüstü sunucusu. Eklenti kendi tsconfig'ini kullanır (apps/extension).",
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2022", "DOM"],
+    "types": ["node"]
+  },
+  "include": ["src", "tests", "apps/desktop/src", "vitest.config.ts"]
+}

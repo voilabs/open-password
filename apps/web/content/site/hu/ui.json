@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "Az Open Password ingyenes, nyílt forráskódú jelszókezelő. A jelszavakat, hozzáférési kulcsokat és 2FA-kódokat az Ön eszközén titkosítja; mögötte nincs szerver és nincs fiókrendszer."
+  },
+  "common": {
+    "download": "Ingyenes letöltés",
+    "downloadShort": "Letöltés",
+    "howProtected": "Hogyan védett",
+    "readMore": "Tovább olvasom",
+    "seeAll": "Mind megtekintése",
+    "home": "Főoldal",
+    "faq": "Gyakori kérdések",
+    "faqLines": ["Gyakori", "kérdések."],
+    "faqAbbr": "GYIK",
+    "faqLong": "Gyakran ismételt kérdések",
+    "otherTopics": "{group}: további témák",
+    "freeOpen": "Ingyenes és nyílt forráskódú",
+    "ctaLine": "Ingyenes. Nyílt forráskódú.",
+    "ctaYours": "Öné.",
+    "sourceCode": "Forráskód",
+    "blog": "Blog",
+    "language": "Nyelv",
+    "languages": "{n} nyelv",
+    "mainMenu": "Főmenü",
+    "mobileMenu": "Mobilmenü",
+    "openMenu": "Menü megnyitása",
+    "closeMenu": "Menü bezárása",
+    "breadcrumb": "Útvonal"
+  },
+  "footer": {
+    "tagline": "Ingyenes, nyílt forráskódú, szerver nélküli jelszókezelő. A jelszavai csak az Öné.",
+    "license": "MIT licenc alatt. Nincs reklám, nyomkövető és adatgyűjtés."
+  },
+  "home": {
+    "metaTitle": "Open Password: ingyenes, nyílt forráskódú jelszókezelő",
+    "metaDescription": "Jelszavak, hozzáférési kulcsok és 2FA-kódok egy széfben. A széf az eszközén AES-256-GCM-mel titkosított; nincs szerver, fiók és reklám.",
+    "heroLines": ["A széfet", "Ön nyitja."],
+    "heroLead": "Jelszavak, hozzáférési kulcsok és 2FA-kódok egyetlen széfben, az eszközén titkosítva. Nincs szerver, nincs fiók, ingyenes és nyílt forráskódú.",
+    "facts": ["GCM-titkosítás", "PBKDF2-kör", "nyelven érhető el"],
+    "featuresLines": ["Egy széf,", "minden benne."],
+    "featuresLead": "Jelszavak, hozzáférési kulcsok és 2FA-kódok. Mind egy helyen, ugyanazzal a titkosítással.",
+    "features": [
+      ["Automatikus kitöltés", "A bejelentkezési oldalakon egy kis kártyával kitölti a fiókot, és új bejelentkezések mentését ajánlja fel."],
+      ["Erős jelszót javasol", "A regisztrációs űrlapokon kitalálhatatlan jelszavakat generál."],
+      ["Hozzáférési kulcsok", "Hozzáférési kulcsokat hoz létre, és azokkal jelentkezik be."],
+      ["2FA-kódok", "Tárolja a kódokat, és az oldalon látható QR-kódból is hozzáadhatja őket."],
+      ["Több széf", "Személyes széf, csapatszéf: mindegyik a saját tárhelyén van."],
+      ["Jelszóellenőrzés", "Megtalálja a gyenge, újrahasznált vagy 2FA nélküli jelszavakat."]
+    ],
+    "securityLines": ["A mesterjelszó", "soha nem hagyja", "el az eszközt."],
+    "securityLead": "Ezért a széfet Önön kívül senki sem nyithatja ki, a fejlesztő sem. Ennek ára van: ha elfelejti a mesterjelszót, nincs mód a helyreállításra.",
+    "steps": [
+      ["Mesterjelszó", "Az eszközén marad, sehol sincs eltárolva."],
+      ["PBKDF2", "A kulcs 600 000 körben jön létre."],
+      ["Kulcs", "Csak az adott munkamenetben, a memóriában él."],
+      ["AES-256-GCM", "A széf ezzel a kulccsal titkosított."],
+      ["Titkosított fájl", "Csak ezután kerül mentésre."]
+    ],
+    "storageLines": ["Ön dönti el,", "hol legyen a széf."],
+    "storage": [
+      ["Ebben a böngészőben", "Sehová sem kerül, a széf csak ebben a böngészőben van."],
+      ["Saját tárolóban", "Privát GitHub- vagy GitLab-tárolóban."],
+      ["Saját szerveren", "Nextcloud, Synology vagy más WebDAV-szerveren."],
+      ["Az asztalon", "A számítógépén futó Open Password alkalmazásban."]
+    ],
+    "storageNote": "Bármelyiket választja, oda csak titkosított fájlok kerülnek.",
+    "platformsLines": ["Mindenhol", "Ön mellett."],
+    "platforms": [
+      ["Böngészőbővítmény", "Chrome-hoz, Edge-hez és Brave-hez."],
+      ["Android és iOS", "Face ID-val vagy ujjlenyomattal nyílik, és kapcsolódik a telefon automatikus kitöltéséhez."],
+      ["Asztali alkalmazás", "A széf a számítógépén marad."]
+    ],
+    "closeLines": ["Ingyenes.", "Nyílt forráskódú.", "Öné."],
+    "closeText": "Nyílt forráskódú, MIT licenc alatt. Nincs reklám, nyomkövető és adatgyűjtés. Importál Bitwardenből, Proton Passból, Chrome-ból és Edge-ből."
+  },
+  "autofill": {
+    "lines": ["A bejelentkezési", "oldalon is Ön mellett."],
+    "lead": "Megjelenik egy kis kártya, kiválasztja a fiókot, a többit elvégzi helyette. Új bejelentkezésnél a mentését is felajánlja.",
+    "replay": "Újralejátszás",
+    "formTitle": "Bejelentkezés a github.com oldalra",
+    "email": "E-mail",
+    "password": "Jelszó",
+    "signIn": "Bejelentkezés",
+    "signedIn": "Bejelentkezve",
+    "fill": "Kitöltés",
+    "filled": "Kitöltve",
+    "account": "felhasznalo@pelda.hu"
+  },
+  "import": {
+    "lines": ["Az átállás", "egy perc."],
+    "lead": "Importál Bitwardenből, Proton Passból, Chrome-ból és Edge-ből; exportál CSV vagy JSON formátumban.",
+    "label": "Importálható: {list}"
+  },
+  "homeFaq": [
+    ["Mi történik, ha elfelejtem a mesterjelszót?", "A széf helyreállítására nincs mód. Mivel a mesterjelszó sehol sincs eltárolva, sem a fejlesztő, sem más nem tudja visszaállítani."],
+    ["Hol vannak az adataim?", "Ahol Ön szeretné: ebben a böngészőben, privát GitHub- vagy GitLab-tárolóban, saját WebDAV-szerveren vagy az asztali alkalmazásban. Oda csak titkosított fájlok kerülnek."],
+    ["Kell fiókot létrehoznom?", "Nem. Mögötte nincs szerver és nincs fiókrendszer; csak egy mesterjelszót kell megadnia."],
+    ["Tényleg ingyenes?", "Igen. Az Open Password MIT licenc alatt álló, nyílt forráskódú projekt; nincs reklám, nyomkövető és adatgyűjtés."],
+    ["Milyen eszközökön működik?", "Van bővítmény Chrome-hoz, Edge-hez és Brave-hez, alkalmazás Androidra és iOS-re, valamint asztali alkalmazás. 52 nyelven érhető el."]
+  ],
+  "faqPage": {
+    "metaTitle": "Gyakori kérdések | Open Password",
+    "metaDescription": "Gyakori kérdések az Open Passwordről: elfelejtett mesterjelszó, titkosítás, tárolás, platformok, hozzáférési kulcsok, 2FA és átállás.",
+    "h1": "Gyakori kérdések.",
+    "lead": "Minden, ami eszébe juthat a mesterjelszóról, a titkosításról, a tárolásról, a platformokról és az átállásról."
+  },
+  "blog": {
+    "title": "Blog",
+    "metaTitle": "Blog: útmutatók a jelszóbiztonságról | Open Password",
+    "lead": "Egyszerű, megvalósítható írások a jelszavakról, hozzáférési kulcsokról, kétlépcsős azonosításról és titkosításról.",
+    "latest": "Legújabb írás",
+    "all": "Minden írás",
+    "read": "Olvasás",
+    "min": "perc olvasás",
+    "more": "További írások",
+    "cta": "Tartsa jelszavait a saját széfjében.",
+    "note": "Megjegyzés"
+  },
+  "generator": {
+    "title": "Jelszógenerátor",
+    "note": "A jelszó a böngészőjében készül, kriptográfiai véletlenszámokkal, és sehová sem kerül elküldésre.",
+    "length": "Hossz",
+    "ambiguous": "Összetéveszthető karakterek nélkül",
+    "copy": "Másolás",
+    "copied": "Másolva",
+    "again": "Újragenerálás",
+    "bits": "~$1 bit",
+    "strength": ["Nagyon gyenge", "Gyenge", "Közepes", "Erős", "Nagyon erős"],
+    "crack": {
+      "label": "Feltörési idő másodpercenként 10 milliárd próbálkozással",
+      "units": ["másodperc", "perc", "óra", "nap", "év", "millió év"],
+      "forever": "hosszabb, mint a világegyetem kora"
+    }
+  }
+}

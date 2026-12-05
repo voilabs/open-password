@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Özellikler",
+  "menuIntro": "Şifre, passkey ve 2FA kodu tek kasada.",
+  "metaTitle": "Özellikler | Open Password şifre yöneticisi",
+  "metaDescription": "Otomatik doldurma, passkey, 2FA kodları, şifre üretici, şifre denetimi ve birden fazla kasa. Open Password'ün tüm özellikleri tek sayfada.",
+  "h1": "Bir kasada hepsi.",
+  "lead": "Open Password şifrelerini, passkey'lerini ve 2FA kodlarını tek bir kasada saklar ve sitelere girerken bunları senin yerine doldurur.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Otomatik doldurma",
+      "short": "Giriş sayfalarında hesabını tek dokunuşla doldurur.",
+      "metaTitle": "Otomatik şifre doldurma | Open Password",
+      "metaDescription": "Open Password giriş sayfalarında küçük bir kartla hesabını doldurur ve yeni girişleri kaydetmeyi önerir. Chrome, Edge, Brave, Android ve iOS'ta çalışır.",
+      "h1": "Girişler kendiliğinden dolsun.",
+      "lead": "Giriş sayfasına geldiğinde küçük bir kart açılır, hesabını seçersin, gerisini Open Password halleder.",
+      "sections": [
+        {
+          "h": "Giriş sayfalarında küçük bir kart",
+          "p": "Bir siteye girmek istediğinde Open Password kasandaki uygun hesapları küçük bir kartta gösterir. Hesabı seçtiğinde kullanıcı adı ve şifre alanları senin yerine doldurulur, şifreyi kopyalayıp yapıştırmana gerek kalmaz."
+        },
+        {
+          "h": "Yeni girişleri kaydetmeyi önerir",
+          "p": "Kasanda olmayan bir siteye giriş yaptığında Open Password bu girişi kaydetmeyi önerir. Böylece kasan sen kullandıkça kendiliğinden dolar."
+        },
+        {
+          "h": "Tarayıcıda ve telefonda",
+          "p": "Otomatik doldurma Chrome, Edge ve Brave eklentisinde çalışır. Android ve iOS uygulaması ise telefonun kendi otomatik doldurma özelliğine bağlanır, uygulamalarda da aynı kasayı kullanırsın."
+        }
+      ],
+      "faq": [
+        [
+          "Otomatik doldurma hangi tarayıcılarda çalışır?",
+          "Chrome, Edge ve Brave için tarayıcı eklentisi var."
+        ],
+        [
+          "Telefonda da otomatik doldurur mu?",
+          "Evet. Android ve iOS uygulaması telefonun otomatik doldurma özelliğine bağlanır."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Passkey",
+      "short": "Passkey oluşturur ve onlarla giriş yapar.",
+      "metaTitle": "Passkey yöneticisi | Open Password",
+      "metaDescription": "Open Password passkey oluşturur ve onlarla giriş yapar. Passkey'lerin şifrelerinle aynı kasada, cihazında şifrelenmiş olarak durur.",
+      "h1": "Şifresiz giriş, aynı kasada.",
+      "lead": "Open Password passkey oluşturur ve onlarla giriş yapar. Passkey'lerin şifrelerinin yanında, aynı şifrelemeyle durur.",
+      "sections": [
+        {
+          "h": "Passkey nedir?",
+          "p": "Passkey, şifre yazmadan giriş yapmanı sağlayan bir anahtardır. Siteye bir şifre yerine cihazında tutulan bir anahtarla kim olduğunu kanıtlarsın, bu yüzden tahmin edilemez ve başka bir sitede yeniden kullanılamaz."
+        },
+        {
+          "h": "Oluştur, sakla, giriş yap",
+          "p": "Passkey destekleyen bir sitede Open Password yeni bir passkey oluşturabilir ve sonraki girişlerde onu kullanır. Passkey'in kasana kaydedilir, böylece bir cihaza bağlı kalmaz."
+        },
+        {
+          "h": "Kasanın geri kalanıyla aynı şifreleme",
+          "p": "Passkey'ler de şifreler gibi cihazında şifrelenir. Kasanı nerede saklarsan sakla, oraya sadece şifreli dosyalar gider."
+        }
+      ],
+      "faq": [
+        [
+          "Passkey'lerim nerede saklanır?",
+          "Seçtiğin kasada, cihazında şifrelenmiş olarak: tarayıcıda, özel bir depoda, kendi sunucunda ya da masaüstü uygulamasında."
+        ],
+        [
+          "Passkey kullanmak için şifremi silmem gerekir mi?",
+          "Hayır. Aynı kasada hem şifre hem passkey tutabilirsin."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "2FA kodları",
+      "short": "İki adımlı doğrulama kodlarını saklar, QR'dan ekler.",
+      "metaTitle": "2FA kod yöneticisi ve doğrulayıcı | Open Password",
+      "metaDescription": "Open Password iki adımlı doğrulama (2FA) kodlarını saklar ve sayfadaki QR koddan bile ekleyebilir. Kodların şifrelerinle aynı kasada durur.",
+      "h1": "Bütün 2FA kodların tek kasada.",
+      "lead": "Open Password iki adımlı doğrulama kodlarını saklar, sayfadaki QR koddan bile ekleyebilir.",
+      "sections": [
+        {
+          "h": "İki adımlı doğrulama nedir?",
+          "p": "İki adımlı doğrulama (2FA), şifrenin yanında ikinci bir kanıt ister: genellikle her 30 saniyede bir değişen altı haneli bir kod. Şifren ele geçse bile bu kod olmadan hesabına girilemez."
+        },
+        {
+          "h": "QR koddan tek adımda ekle",
+          "p": "Bir site 2FA kurulumunda QR kod gösterdiğinde Open Password bu kodu sayfadan okuyarak ekleyebilir. Telefonunu çıkarıp ayrı bir uygulamayla taratman gerekmez."
+        },
+        {
+          "h": "Şifrenle aynı yerde",
+          "p": "2FA kodların ilgili hesabın yanında durur ve aynı şifrelemeyle korunur. Şifre denetimi de 2FA'sı olmayan hesapları senin için bulur."
+        }
+      ],
+      "faq": [
+        [
+          "2FA kodlarını şifrelerle aynı yerde tutmak güvenli mi?",
+          "Kasa ana parolandan türetilen bir anahtarla AES-256-GCM ile şifrelenir ve ana parolan cihazından hiç çıkmaz."
+        ],
+        [
+          "QR kodu nasıl eklerim?",
+          "2FA kurulumunda sayfada görünen QR kodu Open Password doğrudan sayfadan okuyabilir."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Şifre üretici",
+      "short": "Kayıt formlarında güçlü şifreler önerir.",
+      "metaTitle": "Güçlü şifre üretici | Open Password",
+      "metaDescription": "Open Password kayıt formlarında güçlü ve tahmin edilemez şifreler önerir ve bunları kasana kaydeder. Her site için ayrı şifre kullanmak kolaylaşır.",
+      "h1": "Her site için yeni bir şifre.",
+      "lead": "Kayıt formlarında Open Password güçlü bir şifre önerir. Sen hatırlamak zorunda kalmazsın, kasan hatırlar.",
+      "sections": [
+        {
+          "h": "Neden her site için ayrı şifre?",
+          "p": "Aynı şifreyi birden fazla sitede kullanırsan bir sitedeki sızıntı diğer hesaplarını da açık eder. Her site için ayrı ve rastgele bir şifre bu zinciri koparır."
+        },
+        {
+          "h": "Kayıt sırasında öneri",
+          "p": "Bir sitede yeni hesap açarken Open Password şifre alanına güçlü bir şifre önerir. Kabul ettiğinde şifre hem forma yazılır hem kasana kaydedilir."
+        },
+        {
+          "h": "Hatırlaman gereken tek şifre",
+          "p": "Bütün o rastgele şifreler kasanda durur. Senin aklında tutman gereken tek şey ana parolandır."
+        }
+      ],
+      "faq": [
+        [
+          "Önerilen şifreyi değiştirebilir miyim?",
+          "Evet, öneriyi kullanmak zorunda değilsin; istediğin şifreyi kaydedebilirsin."
+        ],
+        [
+          "Ana parolamı da üretici mi belirler?",
+          "Hayır. Ana parolanı sen belirlersin ve hiçbir yerde saklanmaz."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Şifre denetimi",
+      "short": "Zayıf, tekrar kullanılmış ya da 2FA'sız şifreleri bulur.",
+      "metaTitle": "Şifre güvenlik denetimi | Open Password",
+      "metaDescription": "Open Password kasandaki zayıf, tekrar kullanılmış ya da 2FA'sı olmayan şifreleri bulur. Hangi hesabını önce güçlendirmen gerektiğini gösterir.",
+      "h1": "Zayıf halkaları bul.",
+      "lead": "Open Password kasandaki zayıf, tekrar kullanılmış ya da 2FA'sı olmayan şifreleri bulur.",
+      "sections": [
+        {
+          "h": "Zayıf şifreler",
+          "p": "Kısa ya da tahmin edilmesi kolay şifreler ilk denenenlerdir. Denetim bunları listeler, şifre üretici ile yerine güçlüsünü koyabilirsin."
+        },
+        {
+          "h": "Tekrar kullanılan şifreler",
+          "p": "Aynı şifreyi birden fazla hesapta kullanmak tek bir sızıntıyı birçok hesaba yayar. Denetim aynı şifreyi paylaşan hesapları bir arada gösterir."
+        },
+        {
+          "h": "2FA'sı olmayan hesaplar",
+          "p": "İki adımlı doğrulaması kapalı hesaplar şifre ele geçtiğinde savunmasız kalır. Denetim bu hesapları da işaretler."
+        }
+      ],
+      "faq": [
+        [
+          "Denetim şifrelerimi bir sunucuya gönderir mi?",
+          "Open Password'ün arkasında bir sunucu yok; kasan cihazında şifrelenir."
+        ],
+        [
+          "Denetimden sonra ne yapmalıyım?",
+          "Listelenen hesaplarda şifreyi değiştirip mümkünse 2FA'yı açmak en iyi başlangıçtır."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Birden fazla kasa",
+      "short": "Kişisel ve ekip kasasını yan yana tut.",
+      "metaTitle": "Kişisel ve ekip kasası | Open Password",
+      "metaDescription": "Open Password kişisel kasa ve ekip kasası gibi birden fazla kasayı yan yana tutar. Her kasa kendi depolamasında durur.",
+      "h1": "Kişisel kasa, ekip kasası.",
+      "lead": "Birden fazla kasayı yan yana tut. Her biri kendi depolamasında, birbirinden ayrı durur.",
+      "sections": [
+        {
+          "h": "Ayrı tut, birlikte kullan",
+          "p": "İş hesaplarını kişisel hesaplarından ayırmak için ayrı bir kasa aç. Hepsini aynı uygulamadan kullanırsın ama birbirine karışmazlar."
+        },
+        {
+          "h": "Her kasa kendi depolamasında",
+          "p": "Kişisel kasan bu tarayıcıda dururken ekip kasan ortak bir GitHub deposunda ya da WebDAV sunucusunda durabilir. Nerede duracağına her kasa için ayrı karar verirsin."
+        },
+        {
+          "h": "Aynı şifreleme",
+          "p": "Hangi kasa olursa olsun, depolamaya giden her şey önce cihazında şifrelenir."
+        }
+      ],
+      "faq": [
+        [
+          "Kaç kasa açabilirim?",
+          "Birden fazla kasayı yan yana tutabilirsin; her biri kendi depolamasında durur."
+        ],
+        [
+          "Ekip kasasını nasıl paylaşırım?",
+          "Ekip kasasını ekibin erişebildiği bir depolamada tutabilirsin, örneğin özel bir GitHub ya da GitLab deposunda."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "İçe ve dışa aktarma",
+      "short": "Bitwarden, Proton Pass, Chrome ve Edge'den taşı.",
+      "metaTitle": "Şifreleri içe ve dışa aktarma | Open Password",
+      "metaDescription": "Open Password Bitwarden, Proton Pass, Chrome ve Edge'den içe aktarır; CSV veya JSON olarak dışa aktarır. Şifre yöneticini değiştirmek dakikalar sürer.",
+      "h1": "Taşınması bir dakika.",
+      "lead": "Open Password Bitwarden, Proton Pass, Chrome ve Edge'den içe aktarır; CSV veya JSON olarak dışa aktarır.",
+      "sections": [
+        {
+          "h": "Desteklenen kaynaklar",
+          "p": "Bitwarden, Proton Pass, Chrome ve Edge'den dışa aktardığın dosyayı Open Password'e alabilirsin. Her kaynak için ayrı bir geçiş rehberi hazırladık."
+        },
+        {
+          "h": "Kilitli değilsin",
+          "p": "Kasanı istediğin zaman CSV veya JSON olarak dışa aktarabilirsin. Verin her zaman senin elinde."
+        },
+        {
+          "h": "Dışa aktarılan dosyaya dikkat",
+          "p": "Dışa aktarılan dosyalar genellikle şifrelenmemiştir. İçe aktarma bittikten sonra bu dosyayı silmeyi unutma."
+        }
+      ],
+      "faq": [
+        [
+          "Hangi uygulamalardan içe aktarabilirim?",
+          "Bitwarden, Proton Pass, Chrome ve Edge."
+        ],
+        [
+          "Hangi biçimlerde dışa aktarabilirim?",
+          "CSV veya JSON."
+        ]
+      ]
+    }
+  ]
+}

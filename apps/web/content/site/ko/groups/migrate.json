@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "이전 가이드",
+  "menuIntro": "기존 비밀번호 관리자에서 몇 분 만에 옮겨 오세요.",
+  "metaTitle": "비밀번호 관리자 이전 가이드 | Open Password",
+  "metaDescription": "Bitwarden, Proton Pass, Chrome 또는 Edge에서 Open Password로 어떻게 옮길 수 있을까요? 단계별 이전 가이드를 확인하세요.",
+  "h1": "기존 비밀번호 관리자에서 옮겨 오세요.",
+  "lead": "Open Password는 Bitwarden, Proton Pass, Chrome, Edge에서 가져오기를 지원합니다. 각 서비스별 단계별 가이드입니다.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Bitwarden에서 옮기기",
+      "short": "Bitwarden 항목을 Open Password로 옮깁니다.",
+      "metaTitle": "Bitwarden 대안: Bitwarden에서 Open Password로 옮기기",
+      "metaDescription": "저장된 Bitwarden 비밀번호를 Open Password로 어떻게 옮길 수 있을까요? 내보내기, 가져오기, 그리고 내보낸 파일 삭제까지. 무료 오픈 소스 서버리스 비밀번호 관리자.",
+      "h1": "Bitwarden에서 Open Password로 옮기기.",
+      "lead": "Open Password는 Bitwarden 항목을 가져올 수 있습니다. 이전은 세 단계로 끝납니다.",
+      "sections": [
+        {
+          "h": "1. Bitwarden에서 내보내기",
+          "p": "Bitwarden의 내보내기 기능을 사용해 비밀번호를 파일로 저장하세요. 이 파일은 보통 암호화되어 있지 않으므로 안전한 곳에 두세요."
+        },
+        {
+          "h": "2. Open Password로 가져오기",
+          "p": "Open Password의 가져오기 메뉴에서 원본으로 Bitwarden을 선택하고 내보낸 파일을 고르세요. 항목들이 보관함에 추가되며 기기에서 암호화됩니다."
+        },
+        {
+          "h": "3. 내보낸 파일 삭제하기",
+          "p": "가져오기가 끝나면 암호화되지 않은 내보내기 파일을 컴퓨터에서 반드시 삭제하세요."
+        }
+      ],
+      "faq": [
+        [
+          "Bitwarden의 모든 항목이 옮겨지나요?",
+          "Open Password는 Bitwarden에서 가져오기를 지원합니다. 가져온 뒤 몇 가지 항목이 제대로 들어왔는지 확인하는 것을 권장합니다."
+        ],
+        [
+          "옮긴 뒤 기존 앱은 삭제해도 되나요?",
+          "항목들이 Open Password에 제대로 들어온 것을 확인했다면 기존 앱의 데이터를 삭제해도 됩니다."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Proton Pass에서 옮기기",
+      "short": "Proton Pass 항목을 Open Password로 옮깁니다.",
+      "metaTitle": "Proton Pass 대안: Proton Pass에서 Open Password로 옮기기",
+      "metaDescription": "저장된 Proton Pass 비밀번호를 Open Password로 어떻게 옮길 수 있을까요? 내보내기, 가져오기, 그리고 내보낸 파일 삭제까지. 무료 오픈 소스 서버리스 비밀번호 관리자.",
+      "h1": "Proton Pass에서 Open Password로 옮기기.",
+      "lead": "Open Password는 Proton Pass 항목을 가져올 수 있습니다. 이전은 세 단계로 끝납니다.",
+      "sections": [
+        {
+          "h": "1. Proton Pass에서 내보내기",
+          "p": "Proton Pass의 내보내기 기능을 사용해 비밀번호를 파일로 저장하세요. 이 파일은 보통 암호화되어 있지 않으므로 안전한 곳에 두세요."
+        },
+        {
+          "h": "2. Open Password로 가져오기",
+          "p": "Open Password의 가져오기 메뉴에서 원본으로 Proton Pass를 선택하고 내보낸 파일을 고르세요. 항목들이 보관함에 추가되며 기기에서 암호화됩니다."
+        },
+        {
+          "h": "3. 내보낸 파일 삭제하기",
+          "p": "가져오기가 끝나면 암호화되지 않은 내보내기 파일을 컴퓨터에서 반드시 삭제하세요."
+        }
+      ],
+      "faq": [
+        [
+          "Proton Pass의 모든 항목이 옮겨지나요?",
+          "Open Password는 Proton Pass에서 가져오기를 지원합니다. 가져온 뒤 몇 가지 항목이 제대로 들어왔는지 확인하는 것을 권장합니다."
+        ],
+        [
+          "옮긴 뒤 기존 앱은 삭제해도 되나요?",
+          "항목들이 Open Password에 제대로 들어온 것을 확인했다면 기존 앱의 데이터를 삭제해도 됩니다."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Chrome에서 옮기기",
+      "short": "Chrome 항목을 Open Password로 옮깁니다.",
+      "metaTitle": "Chrome 대안: Chrome에서 Open Password로 옮기기",
+      "metaDescription": "저장된 Chrome 비밀번호를 Open Password로 어떻게 옮길 수 있을까요? 내보내기, 가져오기, 그리고 내보낸 파일 삭제까지. 무료 오픈 소스 서버리스 비밀번호 관리자.",
+      "h1": "Chrome에서 Open Password로 옮기기.",
+      "lead": "Open Password는 Chrome 항목을 가져올 수 있습니다. 이전은 세 단계로 끝납니다.",
+      "sections": [
+        {
+          "h": "1. Chrome에서 내보내기",
+          "p": "Chrome의 내보내기 기능을 사용해 비밀번호를 파일로 저장하세요. 이 파일은 보통 암호화되어 있지 않으므로 안전한 곳에 두세요."
+        },
+        {
+          "h": "2. Open Password로 가져오기",
+          "p": "Open Password의 가져오기 메뉴에서 원본으로 Chrome을 선택하고 내보낸 파일을 고르세요. 항목들이 보관함에 추가되며 기기에서 암호화됩니다."
+        },
+        {
+          "h": "3. 내보낸 파일 삭제하기",
+          "p": "가져오기가 끝나면 암호화되지 않은 내보내기 파일을 컴퓨터에서 반드시 삭제하세요."
+        }
+      ],
+      "faq": [
+        [
+          "Chrome의 모든 항목이 옮겨지나요?",
+          "Open Password는 Chrome에서 가져오기를 지원합니다. 가져온 뒤 몇 가지 항목이 제대로 들어왔는지 확인하는 것을 권장합니다."
+        ],
+        [
+          "옮긴 뒤 기존 앱은 삭제해도 되나요?",
+          "항목들이 Open Password에 제대로 들어온 것을 확인했다면 기존 앱의 데이터를 삭제해도 됩니다."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Edge에서 옮기기",
+      "short": "Edge 항목을 Open Password로 옮깁니다.",
+      "metaTitle": "Edge 대안: Edge에서 Open Password로 옮기기",
+      "metaDescription": "저장된 Edge 비밀번호를 Open Password로 어떻게 옮길 수 있을까요? 내보내기, 가져오기, 그리고 내보낸 파일 삭제까지. 무료 오픈 소스 서버리스 비밀번호 관리자.",
+      "h1": "Edge에서 Open Password로 옮기기.",
+      "lead": "Open Password는 Edge 항목을 가져올 수 있습니다. 이전은 세 단계로 끝납니다.",
+      "sections": [
+        {
+          "h": "1. Edge에서 내보내기",
+          "p": "Edge의 내보내기 기능을 사용해 비밀번호를 파일로 저장하세요. 이 파일은 보통 암호화되어 있지 않으므로 안전한 곳에 두세요."
+        },
+        {
+          "h": "2. Open Password로 가져오기",
+          "p": "Open Password의 가져오기 메뉴에서 원본으로 Edge를 선택하고 내보낸 파일을 고르세요. 항목들이 보관함에 추가되며 기기에서 암호화됩니다."
+        },
+        {
+          "h": "3. 내보낸 파일 삭제하기",
+          "p": "가져오기가 끝나면 암호화되지 않은 내보내기 파일을 컴퓨터에서 반드시 삭제하세요."
+        }
+      ],
+      "faq": [
+        [
+          "Edge의 모든 항목이 옮겨지나요?",
+          "Open Password는 Edge에서 가져오기를 지원합니다. 가져온 뒤 몇 가지 항목이 제대로 들어왔는지 확인하는 것을 권장합니다."
+        ],
+        [
+          "옮긴 뒤 기존 앱은 삭제해도 되나요?",
+          "항목들이 Open Password에 제대로 들어온 것을 확인했다면 기존 앱의 데이터를 삭제해도 됩니다."
+        ]
+      ]
+    }
+  ]
+}

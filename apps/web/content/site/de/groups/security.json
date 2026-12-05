@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Sicherheit",
+  "menuIntro": "Ihr Master-Passwort verlässt Ihr Gerät nie.",
+  "metaTitle": "Sicherheit und Verschlüsselung | Open Password",
+  "metaDescription": "Open Password verschlüsselt Ihren Tresor mit AES-256-GCM und leitet den Schlüssel per PBKDF2 in 600.000 Runden ab. Kein Server, kein Konto: Nur Sie öffnen den Tresor.",
+  "h1": "Der Schlüssel gehört Ihnen, der Tresor bleibt verschlossen.",
+  "lead": "Ihr Tresor wird auf Ihrem Gerät mit einem aus Ihrem Master-Passwort abgeleiteten Schlüssel verschlüsselt. Erst danach wird er irgendwo gespeichert.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Verschlüsselung",
+      "short": "AES-256-GCM und PBKDF2 mit 600.000 Runden.",
+      "metaTitle": "AES-256-GCM-Verschlüsselung und PBKDF2 | Open Password",
+      "metaDescription": "Open Password verschlüsselt Ihren Tresor mit AES-256-GCM. Der Schlüssel wird per PBKDF2 in 600.000 Runden aus Ihrem Master-Passwort abgeleitet, vor dem Speichern.",
+      "h1": "Erst verschlüsseln, dann speichern.",
+      "lead": "Ihr Tresor wird auf Ihrem Gerät mit einem aus Ihrem Master-Passwort abgeleiteten Schlüssel verschlüsselt. Erst danach wird er irgendwo gespeichert.",
+      "sections": [
+        {
+          "h": "Der Schlüssel: PBKDF2, 600.000 Runden",
+          "p": "Ihr Master-Passwort wird nicht direkt als Schlüssel verwendet. Per PBKDF2 wird in 600.000 Runden ein Schlüssel abgeleitet. Diese Runden machen jeden Versuch, Ihr Master-Passwort zu erraten, teuer und langsam."
+        },
+        {
+          "h": "Der Tresor: AES-256-GCM",
+          "p": "Der Tresor wird mit diesem Schlüssel per AES-256-GCM verschlüsselt. Der GCM-Modus prüft außerdem, ob die verschlüsselten Daten verändert wurden. Ein manipulierter Tresor fällt also auf."
+        },
+        {
+          "h": "Verschlüsselt wird auf Ihrem Gerät",
+          "p": "Der gesamte Vorgang läuft auf Ihrem Gerät. In den Speicher, egal ob Browser oder eigener Server, gelangen nur verschlüsselte Dateien."
+        }
+      ],
+      "faq": [
+        [
+          "Wird mein Master-Passwort irgendwo gespeichert?",
+          "Nein. Ihr Master-Passwort verlässt Ihr Gerät nie und wird nirgends gespeichert."
+        ],
+        [
+          "Wozu dienen die 600.000 Runden bei PBKDF2?",
+          "Sie verlangsamen die Schlüsselableitung absichtlich. Das macht es sehr schwer, das Master-Passwort durch Ausprobieren zu finden."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Serverlose Architektur",
+      "short": "Kein Server, kein Konto, niemand kann ihn öffnen.",
+      "metaTitle": "Passwort-Manager ohne Server | Open Password",
+      "metaDescription": "Hinter Open Password steht kein Server und kein Kontosystem. Ihr Master-Passwort verlässt Ihr Gerät nie. Außer Ihnen kann niemand den Tresor öffnen, auch der Entwickler nicht.",
+      "h1": "Kein Server. Kein Konto. Nur Sie.",
+      "lead": "Hinter Open Password steht kein Server und kein Kontosystem. Deshalb kann niemand außer Ihnen Ihren Tresor öffnen, auch der Entwickler nicht.",
+      "sections": [
+        {
+          "h": "Sie legen kein Konto an",
+          "p": "Um Open Password zu nutzen, müssen Sie sich nicht registrieren. Sie legen ein Master-Passwort fest, und Ihr Tresor öffnet sich damit."
+        },
+        {
+          "h": "Auch der Entwickler kann ihn nicht öffnen",
+          "p": "Ihr Master-Passwort verlässt Ihr Gerät nie und wird nirgends gespeichert. Der Schlüssel zu Ihrem Tresor existiert deshalb nur bei Ihnen. Der Entwickler hat keinen Tresor, den er öffnen könnte."
+        },
+        {
+          "h": "Das hat einen Preis",
+          "p": "Wenn Sie Ihr Master-Passwort vergessen, gibt es keinen Weg, den Tresor zu retten. Es gibt keine Reset-E-Mail und keine Support-Hotline. Wir empfehlen, das Master-Passwort an einem sicheren Ort zu notieren."
+        }
+      ],
+      "faq": [
+        [
+          "Was passiert, wenn ich mein Master-Passwort vergesse?",
+          "Es gibt keinen Weg, den Tresor wiederherzustellen. Da Ihr Master-Passwort nirgends gespeichert wird, kann es niemand zurücksetzen."
+        ],
+        [
+          "Muss ich ein Konto anlegen?",
+          "Nein. Es gibt keinen Server und kein Kontosystem."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Quelloffen",
+      "short": "MIT-Lizenz; keine Werbung, keine Tracker, keine Datensammlung.",
+      "metaTitle": "Quelloffener Passwort-Manager (MIT) | Open Password",
+      "metaDescription": "Open Password ist ein quelloffener Passwort-Manager unter der MIT-Lizenz. Keine Werbung, keine Tracker, keine Datensammlung. Jeder kann den Code prüfen.",
+      "h1": "Quelloffen. Keine Werbung. Keine Tracker.",
+      "lead": "Open Password ist quelloffen unter der MIT-Lizenz: keine Werbung, keine Tracker, keine Datensammlung.",
+      "sections": [
+        {
+          "h": "Jeder kann den Code sehen",
+          "p": "Quelloffen heißt: Jeder kann prüfen, wie Open Password funktioniert. Ob die Verschlüsselung wirklich so arbeitet wie angegeben, können Sie selbst oder jemand, dem Sie vertrauen, nachprüfen."
+        },
+        {
+          "h": "MIT-Lizenz",
+          "p": "MIT gehört zu den freizügigsten Open-Source-Lizenzen. Sie dürfen den Code nutzen, verändern und weitergeben."
+        },
+        {
+          "h": "Keine Werbung, keine Tracker, keine Datensammlung",
+          "p": "Open Password verfolgt Sie nicht, sammelt keine Nutzungsdaten und zeigt keine Werbung. Es ist kostenlos."
+        }
+      ],
+      "faq": [
+        [
+          "Ist Open Password wirklich kostenlos?",
+          "Ja. Es ist ein quelloffenes Projekt unter der MIT-Lizenz, ohne Werbung, Tracker oder Datensammlung."
+        ],
+        [
+          "Wo finde ich den Quellcode?",
+          "Der Quellcode ist offen. Sie erreichen ihn über den GitHub-Link auf der Website."
+        ]
+      ]
+    }
+  ]
+}

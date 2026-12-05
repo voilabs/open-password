@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "Platformy",
+  "menuIntro": "W przeglądarce, w telefonie, na komputerze.",
+  "metaTitle": "Platformy: przeglądarka, Android, iOS, komputer | Open Password",
+  "metaDescription": "Open Password działa jako rozszerzenie do Chrome, Edge i Brave, aplikacja na Androida i iOS oraz aplikacja desktopowa. Dostępny w 52 językach.",
+  "h1": "Wszędzie przy Tobie.",
+  "lead": "Rozszerzenie do Chrome, Edge i Brave, aplikacja na Androida i iOS, aplikacja desktopowa. W 52 językach.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "Rozszerzenie przeglądarki",
+      "short": "Dla Chrome, Edge i Brave.",
+      "metaTitle": "Rozszerzenie menedżera haseł do Chrome, Edge i Brave | Open Password",
+      "metaDescription": "Rozszerzenie Open Password działa w Chrome, Edge i Brave. Wypełnia konto na stronach logowania i proponuje silne hasło w formularzach rejestracji.",
+      "h1": "W Twojej przeglądarce, przy każdym logowaniu.",
+      "lead": "Rozszerzenie Open Password działa w Chrome, Edge i Brave.",
+      "sections": [
+        {
+          "h": "Na stronach logowania i rejestracji",
+          "p": "Rozszerzenie wypełnia konto małą kartą na stronach logowania, proponuje zapis nowych danych logowania i silne hasło w formularzach rejestracji."
+        },
+        {
+          "h": "Klucze dostępu i 2FA",
+          "p": "Rozszerzenie tworzy klucze dostępu i loguje się nimi. Kody 2FA może dodać nawet z kodu QR na stronie."
+        },
+        {
+          "h": "Gdzie ma leżeć sejf",
+          "p": "Z rozszerzeniem możesz trzymać sejf tylko w tej przeglądarce, w prywatnym repozytorium lub na własnym serwerze WebDAV."
+        }
+      ],
+      "faq": [
+        [
+          "Czy jest wsparcie dla Firefox?",
+          "Na razie rozszerzenie jest dostępne dla Chrome, Edge i Brave."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "Odblokowanie odciskiem palca, współpraca z autouzupełnianiem.",
+      "metaTitle": "Menedżer haseł na Androida | Open Password",
+      "metaDescription": "Aplikacja Open Password na Androida odblokowuje się odciskiem palca i łączy z autouzupełnianiem telefonu. Darmowa i open source.",
+      "h1": "Na Androidzie jedno dotknięcie.",
+      "lead": "Aplikacja na Androida odblokowuje się odciskiem palca i łączy z autouzupełnianiem telefonu.",
+      "sections": [
+        {
+          "h": "Odblokuj odciskiem palca",
+          "p": "Otwierasz sejf odciskiem palca, bez wpisywania hasła głównego za każdym razem."
+        },
+        {
+          "h": "Autouzupełnianie w aplikacjach",
+          "p": "Open Password łączy się z autouzupełnianiem telefonu. Na ekranach logowania w aplikacjach korzystasz z tego samego sejfu."
+        },
+        {
+          "h": "Ten sam sejf na każdym urządzeniu",
+          "p": "Jeśli trzymasz sejf w repozytorium lub na serwerze WebDAV, możesz używać tego samego sejfu na komputerze i w telefonie."
+        }
+      ],
+      "faq": [
+        [
+          "Czy aplikacja na Androida jest płatna?",
+          "Nie, jest darmowa i open source."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "Odblokowanie Face ID, współpraca z autouzupełnianiem.",
+      "metaTitle": "Menedżer haseł na iPhone'a | Open Password",
+      "metaDescription": "Aplikacja Open Password na iOS odblokowuje się Face ID i łączy z autouzupełnianiem iPhone'a. Darmowa i open source.",
+      "h1": "Na iPhonie odblokuj Face ID.",
+      "lead": "Aplikacja na iOS odblokowuje się Face ID i łączy z autouzupełnianiem telefonu.",
+      "sections": [
+        {
+          "h": "Odblokuj Face ID",
+          "p": "Otwierasz sejf Face ID, bez wpisywania hasła głównego za każdym razem."
+        },
+        {
+          "h": "Autouzupełnianie w aplikacjach",
+          "p": "Open Password łączy się z autouzupełnianiem iPhone'a. W Safari i w aplikacjach korzystasz z tego samego sejfu."
+        },
+        {
+          "h": "Ten sam sejf na każdym urządzeniu",
+          "p": "Jeśli trzymasz sejf w repozytorium lub na serwerze WebDAV, możesz używać tego samego sejfu na komputerze i w telefonie."
+        }
+      ],
+      "faq": [
+        [
+          "Czy aplikacja na iOS jest płatna?",
+          "Nie, jest darmowa i open source."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "Aplikacja desktopowa",
+      "short": "Trzymaj sejf na swoim komputerze.",
+      "metaTitle": "Desktopowy menedżer haseł | Open Password",
+      "metaDescription": "Aplikacja desktopowa Open Password trzyma sejf na Twoim komputerze. Darmowa, open source i bez serwera.",
+      "h1": "Na Twoim komputerze, Twój własny sejf.",
+      "lead": "Aplikacja desktopowa trzyma sejf na Twoim komputerze.",
+      "sections": [
+        {
+          "h": "Leży na Twoim komputerze",
+          "p": "Aplikacja desktopowa to jedna z opcji przechowywania sejfu: sejf leży na Twoim komputerze, zaszyfrowany."
+        },
+        {
+          "h": "Razem z innymi sejfami",
+          "p": "Sejfu z komputera możesz używać obok sejfów leżących w repozytorium lub na serwerze WebDAV."
+        },
+        {
+          "h": "Darmowa i open source",
+          "p": "Aplikacja desktopowa też jest na licencji MIT. Bez reklam, śledzenia i zbierania danych."
+        }
+      ],
+      "faq": [
+        [
+          "Czy aplikacja desktopowa jest płatna?",
+          "Nie, jest darmowa i open source."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

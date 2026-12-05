@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Recursos",
+  "menuIntro": "Senhas, chaves de acesso e códigos 2FA em um só cofre.",
+  "metaTitle": "Recursos | Gerenciador de senhas Open Password",
+  "metaDescription": "Preenchimento automático, chaves de acesso, códigos 2FA, gerador de senhas, saúde das senhas e vários cofres. Todos os recursos do Open Password em uma página.",
+  "h1": "Tudo em um só cofre.",
+  "lead": "O Open Password guarda suas senhas, chaves de acesso e códigos 2FA em um único cofre e os preenche por você quando você entra nos sites.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Preenchimento automático",
+      "short": "Preenche sua conta nas páginas de login com um toque.",
+      "metaTitle": "Preenchimento automático de senhas | Open Password",
+      "metaDescription": "O Open Password preenche sua conta nas páginas de login com um cartão discreto e sugere salvar os novos acessos. Funciona no Chrome, Edge, Brave, Android e iOS.",
+      "h1": "Logins que se preenchem sozinhos.",
+      "lead": "Quando você chega a uma página de login, um pequeno cartão aparece. Você escolhe a conta e o Open Password cuida do resto.",
+      "sections": [
+        {
+          "h": "Um pequeno cartão nas páginas de login",
+          "p": "Quando você quer entrar em um site, o Open Password mostra em um pequeno cartão as contas do cofre que combinam com ele. Ao escolher uma conta, os campos de usuário e senha são preenchidos por você, sem precisar copiar e colar a senha."
+        },
+        {
+          "h": "Sugere salvar novos logins",
+          "p": "Quando você entra em um site que não está no cofre, o Open Password sugere salvar esse login. Assim o cofre vai se enchendo conforme você usa."
+        },
+        {
+          "h": "No navegador e no celular",
+          "p": "O preenchimento automático funciona na extensão para Chrome, Edge e Brave. O aplicativo para Android e iOS se conecta ao preenchimento automático do próprio celular, e você usa o mesmo cofre nos aplicativos."
+        }
+      ],
+      "faq": [
+        [
+          "Em quais navegadores o preenchimento automático funciona?",
+          "Há extensão para Chrome, Edge e Brave."
+        ],
+        [
+          "Ele também preenche no celular?",
+          "Sim. O aplicativo para Android e iOS se conecta ao preenchimento automático do celular."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Chaves de acesso",
+      "short": "Cria chaves de acesso e entra com elas.",
+      "metaTitle": "Gerenciador de chaves de acesso | Open Password",
+      "metaDescription": "O Open Password cria chaves de acesso (passkeys) e entra com elas. Elas ficam no mesmo cofre das suas senhas, criptografadas no seu dispositivo.",
+      "h1": "Login sem senha, no mesmo cofre.",
+      "lead": "O Open Password cria chaves de acesso e entra com elas. Elas ficam ao lado das suas senhas, com a mesma criptografia.",
+      "sections": [
+        {
+          "h": "O que é uma chave de acesso?",
+          "p": "Uma chave de acesso permite entrar sem digitar senha. Em vez de uma senha, você prova quem é ao site com uma chave guardada no seu dispositivo. Por isso ela não pode ser adivinhada nem reutilizada em outro site."
+        },
+        {
+          "h": "Crie, guarde, entre",
+          "p": "Em um site que aceita chaves de acesso, o Open Password pode criar uma nova e usá-la nos logins seguintes. A chave é salva no seu cofre e não fica presa a um único dispositivo."
+        },
+        {
+          "h": "A mesma criptografia do resto do cofre",
+          "p": "As chaves de acesso, como as senhas, são criptografadas no seu dispositivo. Seja onde for que você guarde o cofre, só arquivos criptografados chegam lá."
+        }
+      ],
+      "faq": [
+        [
+          "Onde minhas chaves de acesso ficam guardadas?",
+          "No cofre que você escolher, criptografadas no seu dispositivo: no navegador, em um repositório privado, no seu servidor ou no aplicativo de desktop."
+        ],
+        [
+          "Preciso apagar minha senha para usar uma chave de acesso?",
+          "Não. Você pode manter senha e chave de acesso no mesmo cofre."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "Códigos 2FA",
+      "short": "Guarda códigos de verificação em duas etapas e os adiciona pelo QR.",
+      "metaTitle": "Gerenciador de códigos 2FA e autenticador | Open Password",
+      "metaDescription": "O Open Password guarda códigos de verificação em duas etapas (2FA) e até os adiciona a partir do QR code da página. Os códigos ficam no mesmo cofre das senhas.",
+      "h1": "Todos os seus códigos 2FA em um só cofre.",
+      "lead": "O Open Password guarda os códigos de verificação em duas etapas e até os adiciona a partir do QR code da página.",
+      "sections": [
+        {
+          "h": "O que é verificação em duas etapas?",
+          "p": "A verificação em duas etapas (2FA) pede uma segunda prova além da senha: em geral, um código de seis dígitos que muda a cada 30 segundos. Mesmo que sua senha vaze, ninguém entra na conta sem esse código."
+        },
+        {
+          "h": "Adicione pelo QR code em um passo",
+          "p": "Quando um site mostra um QR code ao configurar o 2FA, o Open Password pode ler esse código direto da página e adicioná-lo. Você não precisa pegar o celular nem escanear com outro aplicativo."
+        },
+        {
+          "h": "No mesmo lugar da senha",
+          "p": "Seus códigos 2FA ficam junto da conta correspondente e são protegidos pela mesma criptografia. A saúde das senhas também encontra para você as contas sem 2FA."
+        }
+      ],
+      "faq": [
+        [
+          "É seguro guardar os códigos 2FA no mesmo lugar das senhas?",
+          "O cofre é criptografado com AES-256-GCM, com uma chave derivada da sua senha mestra, e a senha mestra nunca sai do seu dispositivo."
+        ],
+        [
+          "Como adiciono o QR code?",
+          "Ao configurar o 2FA, o Open Password pode ler direto da página o QR code exibido."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Gerador de senhas",
+      "short": "Sugere senhas fortes nos formulários de cadastro.",
+      "metaTitle": "Gerador de senhas fortes | Open Password",
+      "metaDescription": "O Open Password sugere senhas fortes e imprevisíveis nos formulários de cadastro e as salva no seu cofre. Fica fácil usar uma senha diferente em cada site.",
+      "h1": "Uma senha nova para cada site.",
+      "lead": "Nos formulários de cadastro, o Open Password sugere uma senha forte. Você não precisa lembrar: quem lembra é o cofre.",
+      "sections": [
+        {
+          "h": "Por que uma senha para cada site?",
+          "p": "Se você usa a mesma senha em vários sites, o vazamento de um deles expõe as outras contas. Uma senha aleatória e diferente para cada site quebra essa cadeia."
+        },
+        {
+          "h": "Sugestão na hora do cadastro",
+          "p": "Quando você cria uma conta em um site, o Open Password sugere uma senha forte no campo de senha. Ao aceitar, ela é digitada no formulário e salva no cofre."
+        },
+        {
+          "h": "A única senha que você precisa lembrar",
+          "p": "Todas essas senhas aleatórias ficam no cofre. A única que você precisa guardar na cabeça é a senha mestra."
+        }
+      ],
+      "faq": [
+        [
+          "Posso mudar a senha sugerida?",
+          "Sim. Você não é obrigado a usar a sugestão e pode salvar a senha que quiser."
+        ],
+        [
+          "O gerador também define minha senha mestra?",
+          "Não. Você mesmo define a senha mestra, e ela não é guardada em lugar nenhum."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Saúde das senhas",
+      "short": "Encontra senhas fracas, repetidas ou sem 2FA.",
+      "metaTitle": "Verificação de segurança das senhas | Open Password",
+      "metaDescription": "O Open Password encontra no cofre as senhas fracas, repetidas ou sem 2FA e mostra qual conta você deve reforçar primeiro.",
+      "h1": "Encontre os elos fracos.",
+      "lead": "O Open Password encontra no seu cofre as senhas fracas, repetidas ou sem 2FA.",
+      "sections": [
+        {
+          "h": "Senhas fracas",
+          "p": "Senhas curtas ou fáceis de adivinhar são as primeiras que um atacante tenta. A verificação lista essas senhas, e você pode trocá-las por uma forte com o gerador de senhas."
+        },
+        {
+          "h": "Senhas repetidas",
+          "p": "Usar a mesma senha em várias contas espalha um único vazamento por todas elas. A verificação mostra juntas as contas que compartilham a mesma senha."
+        },
+        {
+          "h": "Contas sem 2FA",
+          "p": "Contas sem verificação em duas etapas ficam vulneráveis quando a senha vaza. A verificação também aponta essas contas."
+        }
+      ],
+      "faq": [
+        [
+          "A verificação envia minhas senhas a um servidor?",
+          "Não há servidor por trás do Open Password; o cofre é criptografado no seu dispositivo."
+        ],
+        [
+          "O que devo fazer depois da verificação?",
+          "O melhor começo é trocar a senha das contas listadas e, se possível, ativar o 2FA."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Vários cofres",
+      "short": "Mantenha o cofre pessoal e o da equipe lado a lado.",
+      "metaTitle": "Cofre pessoal e cofre de equipe | Open Password",
+      "metaDescription": "O Open Password mantém vários cofres lado a lado, como um cofre pessoal e um de equipe. Cada cofre fica no seu próprio armazenamento.",
+      "h1": "Cofre pessoal, cofre de equipe.",
+      "lead": "Mantenha vários cofres lado a lado. Cada um fica no seu próprio armazenamento, separado dos outros.",
+      "sections": [
+        {
+          "h": "Separados, mas usados juntos",
+          "p": "Crie um cofre à parte para separar as contas de trabalho das pessoais. Você usa todos no mesmo aplicativo, e eles não se misturam."
+        },
+        {
+          "h": "Cada cofre no seu armazenamento",
+          "p": "Seu cofre pessoal pode ficar neste navegador, enquanto o da equipe fica em um repositório compartilhado do GitHub ou em um servidor WebDAV. Você decide onde cada cofre fica."
+        },
+        {
+          "h": "A mesma criptografia",
+          "p": "Seja qual for o cofre, tudo o que vai para o armazenamento é antes criptografado no seu dispositivo."
+        }
+      ],
+      "faq": [
+        [
+          "Quantos cofres posso ter?",
+          "Você pode manter vários cofres lado a lado, cada um no seu próprio armazenamento."
+        ],
+        [
+          "Como compartilho o cofre da equipe?",
+          "Você pode guardar o cofre da equipe em um armazenamento ao qual a equipe tenha acesso, por exemplo um repositório privado do GitHub ou do GitLab."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Importar e exportar",
+      "short": "Migre do Bitwarden, Proton Pass, Chrome e Edge.",
+      "metaTitle": "Importar e exportar senhas | Open Password",
+      "metaDescription": "O Open Password importa do Bitwarden, Proton Pass, Chrome e Edge e exporta em CSV ou JSON. Trocar de gerenciador de senhas leva minutos.",
+      "h1": "Mudar leva um minuto.",
+      "lead": "O Open Password importa do Bitwarden, Proton Pass, Chrome e Edge e exporta em CSV ou JSON.",
+      "sections": [
+        {
+          "h": "Origens compatíveis",
+          "p": "Você pode trazer para o Open Password o arquivo exportado do Bitwarden, Proton Pass, Chrome e Edge. Preparamos um guia de migração para cada origem."
+        },
+        {
+          "h": "Você não fica preso",
+          "p": "Você pode exportar o cofre em CSV ou JSON quando quiser. Seus dados estão sempre nas suas mãos."
+        },
+        {
+          "h": "Cuidado com o arquivo exportado",
+          "p": "Os arquivos exportados costumam não ser criptografados. Não esqueça de apagar o arquivo depois de terminar a importação."
+        }
+      ],
+      "faq": [
+        [
+          "De quais aplicativos posso importar?",
+          "Bitwarden, Proton Pass, Chrome e Edge."
+        ],
+        [
+          "Em quais formatos posso exportar?",
+          "CSV ou JSON."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "Open Password és un gestor de contrasenyes gratuït i de codi obert. Xifra al teu dispositiu les contrasenyes, les claus d'accés i els codis 2FA, i no hi ha cap servidor ni sistema de comptes al darrere."
+  },
+  "common": {
+    "download": "Descarrega gratis",
+    "downloadShort": "Descarrega",
+    "howProtected": "Com es protegeix",
+    "readMore": "Llegeix-ne més",
+    "seeAll": "Mostra-ho tot",
+    "home": "Inici",
+    "faq": "Preguntes freqüents",
+    "faqLines": ["Preguntes", "freqüents."],
+    "faqAbbr": "PF",
+    "faqLong": "Preguntes freqüents",
+    "otherTopics": "{group}: altres temes",
+    "freeOpen": "Gratuït i de codi obert",
+    "ctaLine": "Gratuït. Codi obert.",
+    "ctaYours": "Teu.",
+    "sourceCode": "Codi font",
+    "blog": "Blog",
+    "language": "Idioma",
+    "languages": "{n} idiomes",
+    "mainMenu": "Menú principal",
+    "mobileMenu": "Menú per a mòbil",
+    "openMenu": "Obre el menú",
+    "closeMenu": "Tanca el menú",
+    "breadcrumb": "Ruta"
+  },
+  "footer": {
+    "tagline": "Gestor de contrasenyes gratuït, de codi obert i sense servidor. Les teves contrasenyes són només teves.",
+    "license": "Llicència MIT. Sense anuncis, rastrejadors ni recollida de dades."
+  },
+  "home": {
+    "metaTitle": "Open Password: gestor de contrasenyes gratuït i sense servidor",
+    "metaDescription": "Desa contrasenyes, claus d'accés i codis 2FA en una sola caixa forta. Es xifra al teu dispositiu amb AES-256-GCM; sense servidor, compte ni anuncis.",
+    "heroLines": ["La caixa forta", "l'obres tu."],
+    "heroLead": "Contrasenyes, claus d'accés i codis 2FA en una sola caixa forta, xifrada al teu dispositiu. Sense servidor ni compte, gratuït i de codi obert.",
+    "facts": ["xifrat GCM", "rondes de PBKDF2", "idiomes disponibles"],
+    "featuresLines": ["Tot en una", "sola caixa."],
+    "featuresLead": "Contrasenyes, claus d'accés i codis 2FA. Tot al mateix lloc, amb el mateix xifrat.",
+    "features": [
+      ["Emplena sol", "A les pàgines d'inici de sessió omple el teu compte amb una targeta petita i et proposa desar els accessos nous."],
+      ["Proposa contrasenyes fortes", "Genera contrasenyes impossibles d'endevinar als formularis de registre."],
+      ["Claus d'accés", "Crea claus d'accés i hi inicia la sessió."],
+      ["Codis 2FA", "Desa els codis i fins i tot els pot afegir des del codi QR d'una pàgina."],
+      ["Diverses caixes fortes", "Caixa personal, caixa d'equip: cadascuna roman al seu propi emmagatzematge."],
+      ["Revisió de contrasenyes", "Troba les contrasenyes febles, repetides o sense 2FA."]
+    ],
+    "securityLines": ["La contrasenya mestra", "no surt mai", "del dispositiu."],
+    "securityLead": "Per això ningú més que tu pot obrir la caixa forta, ni tan sols el desenvolupador. Té un preu: si oblides la contrasenya mestra, no hi ha manera de recuperar-la.",
+    "steps": [
+      ["Contrasenya mestra", "Es queda al dispositiu i no es desa enlloc."],
+      ["PBKDF2", "La clau es genera amb 600.000 rondes."],
+      ["Clau", "Viu només durant aquesta sessió, a la memòria."],
+      ["AES-256-GCM", "La caixa forta es xifra amb aquesta clau."],
+      ["Fitxer xifrat", "Només després es desa."]
+    ],
+    "storageLines": ["On vols la caixa forta?", "Tria tu."],
+    "storage": [
+      ["En aquest navegador", "No va enlloc: la caixa forta es queda només en aquest navegador."],
+      ["Al teu repositori", "En un repositori privat de GitHub o GitLab."],
+      ["Al teu servidor", "En un servidor WebDAV com Nextcloud o Synology."],
+      ["A l'escriptori", "A l'aplicació Open Password del teu ordinador."]
+    ],
+    "storageNote": "Triïs el que triïs, només hi arriben fitxers xifrats.",
+    "platformsLines": ["Allà on vagis,", "amb tu."],
+    "platforms": [
+      ["Extensió per al navegador", "Per a Chrome, Edge i Brave."],
+      ["Android i iOS", "S'obre amb Face ID o l'empremta digital i es connecta a l'emplenament automàtic del telèfon."],
+      ["Aplicació d'escriptori", "Desa la caixa forta al teu ordinador."]
+    ],
+    "closeLines": ["Gratuït.", "Codi obert.", "Teu."],
+    "closeText": "Codi obert amb llicència MIT. Sense anuncis, rastrejadors ni recollida de dades. Importa des de Bitwarden, Proton Pass, Chrome i Edge."
+  },
+  "autofill": {
+    "lines": ["A cada inici de sessió,", "sempre amb tu."],
+    "lead": "S'obre una targeta petita, tries el compte i la resta ho fa ell. Quan inicies una sessió nova, també et proposa desar-la.",
+    "replay": "Torna a reproduir",
+    "formTitle": "Inicia la sessió a github.com",
+    "email": "Correu electrònic",
+    "password": "Contrasenya",
+    "signIn": "Inicia la sessió",
+    "signedIn": "Sessió iniciada",
+    "fill": "Emplena",
+    "filled": "Emplenat",
+    "account": "usuari@exemple.com"
+  },
+  "import": {
+    "lines": ["Canviar-te'n", "és qüestió d'un minut."],
+    "lead": "Importa des de Bitwarden, Proton Pass, Chrome i Edge; exporta en CSV o JSON.",
+    "label": "Es pot importar des de: {list}"
+  },
+  "homeFaq": [
+    ["Què passa si oblido la contrasenya mestra?", "No hi ha manera de recuperar la caixa forta. Com que la contrasenya mestra no es desa enlloc, ni el desenvolupador ni ningú més no la pot restablir."],
+    ["On es desen les meves dades?", "On vulguis: en aquest navegador, en un repositori privat de GitHub o GitLab, en el teu servidor WebDAV o a l'aplicació d'escriptori. Només hi arriben fitxers xifrats."],
+    ["He de crear un compte?", "No. No hi ha cap servidor ni sistema de comptes al darrere; només cal definir una contrasenya mestra."],
+    ["És realment gratuït?", "Sí. Open Password és un projecte de codi obert amb llicència MIT, sense anuncis, rastrejadors ni recollida de dades."],
+    ["En quins dispositius funciona?", "Hi ha una extensió per a Chrome, Edge i Brave, una aplicació per a Android i iOS i una aplicació d'escriptori. Està disponible en 52 idiomes."]
+  ],
+  "faqPage": {
+    "metaTitle": "Preguntes freqüents | Open Password",
+    "metaDescription": "Preguntes freqüents sobre Open Password: oblidar la contrasenya mestra, xifrat, emmagatzematge, plataformes, claus d'accés, 2FA i migració.",
+    "h1": "Preguntes freqüents.",
+    "lead": "Tot el que et puguis preguntar sobre la contrasenya mestra, el xifrat, l'emmagatzematge, les plataformes i la migració."
+  },
+  "blog": {
+    "title": "Blog",
+    "metaTitle": "Blog: guies de seguretat de contrasenyes | Open Password",
+    "lead": "Textos clars i pràctics sobre contrasenyes, claus d'accés, autenticació en dos passos i xifrat.",
+    "latest": "Darrer article",
+    "all": "Tots els articles",
+    "read": "Llegeix",
+    "min": "min de lectura",
+    "more": "Més articles",
+    "cta": "Desa les teves contrasenyes a la teva caixa forta.",
+    "note": "Nota"
+  },
+  "generator": {
+    "title": "Generador de contrasenyes",
+    "note": "La contrasenya es genera al teu navegador amb nombres aleatoris criptogràfics i no s'envia enlloc.",
+    "length": "Longitud",
+    "ambiguous": "Sense caràcters ambigus",
+    "copy": "Copia",
+    "copied": "Copiat",
+    "again": "Regenera",
+    "bits": "~$1 bits",
+    "strength": ["Molt feble", "Feble", "Mitjana", "Forta", "Molt forta"],
+    "crack": {
+      "label": "Temps per desxifrar-la amb 10.000 milions d'intents per segon",
+      "units": ["segons", "minuts", "hores", "dies", "anys", "milions d'anys"],
+      "forever": "més que l'edat de l'univers"
+    }
+  }
+}

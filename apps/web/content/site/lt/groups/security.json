@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Saugumas",
+  "menuIntro": "Jūsų pagrindinis slaptažodis niekada nepalieka jūsų įrenginio.",
+  "metaTitle": "Saugumas ir šifravimas | Open Password",
+  "metaDescription": "Open Password užšifruoja jūsų saugyklą naudojant AES-256-GCM ir išveda raktą su PBKDF2 per 600 000 ciklų. Be serverio, be paskyros. Niekas, išskyrus jus, negali jos atrakinti.",
+  "h1": "Raktas pas jus, saugykla lieka užrakinta.",
+  "lead": "Jūsų saugykla užšifruojama jūsų įrenginyje raktu, išvestu iš jūsų pagrindinio slaptažodžio. Tik po to ji kur nors išsaugoma.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Šifravimas",
+      "short": "AES-256-GCM ir PBKDF2 su 600 000 ciklų.",
+      "metaTitle": "AES-256-GCM šifravimas ir PBKDF2 | Open Password",
+      "metaDescription": "Open Password užšifruoja jūsų saugyklą naudojant AES-256-GCM. Raktas išvedamas iš jūsų pagrindinio slaptažodžio su PBKDF2 per 600 000 ciklų jūsų įrenginyje prieš išsaugant.",
+      "h1": "Pirma užšifruoti, tada išsaugoti.",
+      "lead": "Jūsų saugykla užšifruojama jūsų įrenginyje raktu, išvestu iš jūsų pagrindinio slaptažodžio. Tik po to ji kur nors išsaugoma.",
+      "sections": [
+        {
+          "h": "Raktas: PBKDF2, 600 000 ciklų",
+          "p": "Jūsų pagrindinis slaptažodis nenaudojamas tiesiogiai kaip raktas. Iš jo išvedamas raktas su PBKDF2 per 600 000 ciklų. Šie ciklai kiekvieną spėjimą paverčia lėtu ir brangiu bet kam, bandančiam atspėti jūsų pagrindinį slaptažodį."
+        },
+        {
+          "h": "Saugykla: AES-256-GCM",
+          "p": "Saugykla užšifruojama šiuo raktu naudojant AES-256-GCM. GCM režimas taip pat tikrina, ar užšifruoti duomenys nebuvo pakeisti, todėl suklastota saugykla būtų iškart pastebėta."
+        },
+        {
+          "h": "Šifravimas vyksta jūsų įrenginyje",
+          "p": "Visa tai vyksta jūsų įrenginyje. Į saugojimo vietą, ar tai būtų naršyklė, ar jūsų pačių serveris, keliauja tik užšifruoti failai."
+        }
+      ],
+      "faq": [
+        [
+          "Ar mano pagrindinis slaptažodis kur nors saugomas?",
+          "Ne. Jūsų pagrindinis slaptažodis niekada nepalieka jūsų įrenginio ir niekur nesaugomas."
+        ],
+        [
+          "Kam skirti 600 000 PBKDF2 ciklų?",
+          "Jie tyčia sulėtina rakto išvedimą, todėl pagrindinio slaptažodžio paieška bandymų ir klaidų būdu tampa daug sunkesnė."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Be serverio",
+      "short": "Be serverio, be paskyros, niekas negali atrakinti.",
+      "metaTitle": "Slaptažodžių tvarkyklė be serverio | Open Password",
+      "metaDescription": "Už Open Password nėra nei serverio, nei paskyrų sistemos. Jūsų pagrindinis slaptažodis nepalieka jūsų įrenginio, o saugyklos negali atrakinti niekas, išskyrus jus, įskaitant kūrėją.",
+      "h1": "Be serverio. Be paskyros. Tik jūs.",
+      "lead": "Už Open Password nėra nei serverio, nei paskyrų sistemos. Todėl saugyklos negali atrakinti niekas, išskyrus jus, įskaitant kūrėją.",
+      "sections": [
+        {
+          "h": "Jums nereikia kurti paskyros",
+          "p": "Norėdami naudoti Open Password, nesiregistruojate. Nustatote pagrindinį slaptažodį, ir juo atsidaro jūsų saugykla."
+        },
+        {
+          "h": "Kūrėjas taip pat negali jos atrakinti",
+          "p": "Jūsų pagrindinis slaptažodis niekada nepalieka jūsų įrenginio ir niekur nesaugomas, todėl jūsų saugyklos raktas yra tik pas jus. Kūrėjas neturi jokios saugyklos, kurią galėtų atidaryti."
+        },
+        {
+          "h": "Yra ir kaina",
+          "p": "Jei pamiršite savo pagrindinį slaptažodį, atkurti saugyklos nebus jokio būdo. Nėra nei atkūrimo el. laiško, nei pagalbos linijos, todėl rekomenduojame pagrindinį slaptažodį užsirašyti saugioje vietoje."
+        }
+      ],
+      "faq": [
+        [
+          "Kas nutiks, jei pamiršiu pagrindinį slaptažodį?",
+          "Atkurti saugyklos nebus jokio būdo. Jūsų pagrindinis slaptažodis niekur nesaugomas, todėl niekas negali jo atstatyti."
+        ],
+        [
+          "Ar man reikia susikurti paskyrą?",
+          "Ne. Už programos nėra nei serverio, nei paskyrų sistemos."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Atvirojo kodo",
+      "short": "MIT licencija. Be reklamos, sekimo priemonių ir duomenų rinkimo.",
+      "metaTitle": "Atvirojo kodo slaptažodžių tvarkyklė (MIT) | Open Password",
+      "metaDescription": "Open Password yra atvirojo kodo slaptažodžių tvarkyklė su MIT licencija. Be reklamos, sekimo priemonių ir duomenų rinkimo. Kodą gali patikrinti bet kas.",
+      "h1": "Atvirojo kodo. Be reklamos. Be sekimo.",
+      "lead": "Open Password yra atvirojo kodo projektas su MIT licencija: be reklamos, sekimo priemonių ir duomenų rinkimo.",
+      "sections": [
+        {
+          "h": "Kodą gali matyti bet kas",
+          "p": "Atvirasis kodas reiškia, kad bet kas gali patikrinti, kaip veikia Open Password. Jūs arba žmogus, kuriuo pasitikite, gali įsitikinti, kad šifravimas atlieka tai, kas teigiama."
+        },
+        {
+          "h": "MIT licencija",
+          "p": "MIT yra viena laisviausių atvirojo kodo licencijų. Galite naudoti, keisti ir platinti kodą."
+        },
+        {
+          "h": "Be reklamos, sekimo priemonių ir duomenų rinkimo",
+          "p": "Open Password jūsų neseka, nerenka naudojimo duomenų ir nerodo reklamos. Ji yra nemokama."
+        }
+      ],
+      "faq": [
+        [
+          "Ar Open Password tikrai nemokama?",
+          "Taip. Tai atvirojo kodo projektas su MIT licencija, be reklamos, sekimo priemonių ir duomenų rinkimo."
+        ],
+        [
+          "Kur galiu pamatyti šaltinio kodą?",
+          "Šaltinio kodas yra atviras. Jį rasite per GitHub nuorodą svetainėje."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Úložiště",
+  "menuIntro": "Vy vybíráte, kde váš trezor leží.",
+  "metaTitle": "Vyberte, kde bude váš trezor uložen | Open Password",
+  "metaDescription": "Open Password umí trezor uchovávat v tomto prohlížeči, v soukromém repozitáři na GitHubu nebo GitLabu, na vlastním serveru WebDAV jako Nextcloud nebo Synology nebo v desktopové aplikaci.",
+  "h1": "Vy vybíráte, kde váš trezor leží.",
+  "lead": "Ať vyberete cokoli, odcházejí tam pouze šifrované soubory.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "V tomto prohlížeči",
+      "short": "Nikam neodchází. Trezor zůstává v tomto prohlížeči.",
+      "metaTitle": "Uložení trezoru v prohlížeči | Open Password",
+      "metaDescription": "Open Password dokáže uchovávat trezor pouze v tomto prohlížeči. Trezor se nikam neodesílá a zůstává zašifrovaný na vašem zařízení.",
+      "h1": "Váš trezor pouze v tomto prohlížeči.",
+      "lead": "Nejjednodušší možnost: váš trezor nikam neodchází a zůstává zašifrovaný v tomto prohlížeči.",
+      "sections": [
+        {
+          "h": "Nic není potřeba nastavovat",
+          "p": "Nepotřebujete samostatný účet, repozitář ani server. Jakmile nainstalujete rozšíření a nastavíte hlavní heslo, trezor se vytvoří v tomto prohlížeči."
+        },
+        {
+          "h": "Pro koho je to vhodné?",
+          "p": "Pokud pracujete na jednom počítači a v jednom prohlížeči, je to nejjednodušší varianta."
+        },
+        {
+          "h": "Později ho můžete přesunout",
+          "p": "Pokud budete chtít trezor později používat na dalších zařízeních, můžete ho exportovat a přejít na jiné úložiště."
+        }
+      ],
+      "faq": [
+        [
+          "Synchronizuje se trezor v prohlížeči na další zařízení?",
+          "S touto volbou zůstává trezor pouze v tomto prohlížeči. Pro více zařízení můžete zvolit repozitář nebo server WebDAV."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub nebo GitLab",
+      "short": "Uchovávejte ho ve vlastním soukromém repozitáři.",
+      "metaTitle": "Uložení trezoru hesel na GitHub nebo GitLab | Open Password",
+      "metaDescription": "Open Password dokáže uchovávat trezor ve vašem soukromém repozitáři na GitHubu nebo GitLabu. Do repozitáře se odesílají pouze šifrované soubory.",
+      "h1": "Váš trezor ve vašem vlastním repozitáři.",
+      "lead": "Uchovávejte svůj trezor ve vlastním soukromém repozitáři na GitHubu nebo GitLabu. Odcházejí tam pouze šifrované soubory.",
+      "sections": [
+        {
+          "h": "Místo, které už používáte",
+          "p": "Mnoho vývojářů už GitHub nebo GitLab používá. Uložení trezoru v soukromém repozitáři vám umožní přenášet ho mezi zařízeními, aniž byste museli důvěřovat další službě."
+        },
+        {
+          "h": "V repozitáři jsou jen šifrované soubory",
+          "p": "Vše odeslané do repozitáře se nejprve zašifruje na vašem zařízení. Obsah si nepřečte ani ten, kdo má do repozitáře přístup."
+        },
+        {
+          "h": "Ujistěte se, že je repozitář soukromý",
+          "p": "I když jsou soubory šifrované, doporučujeme držet trezor v soukromém repozitáři."
+        }
+      ],
+      "faq": [
+        [
+          "Může někdo s přístupem do repozitáře vidět moje hesla?",
+          "Ne. Do repozitáře se odesílají pouze soubory zašifrované na vašem zařízení pomocí AES-256-GCM."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "Vlastní server WebDAV",
+      "short": "Na vlastním serveru, například Nextcloud nebo Synology.",
+      "metaTitle": "Uložení trezoru hesel na Nextcloud nebo Synology | Open Password",
+      "metaDescription": "Open Password umí uchovávat trezor na vašem vlastním serveru WebDAV, například Nextcloud nebo Synology. Na server se odesílají pouze šifrované soubory.",
+      "h1": "Váš trezor na vašem vlastním serveru.",
+      "lead": "Použijte vlastní server WebDAV, například Nextcloud nebo Synology. Trezor zůstává plně pod vaší kontrolou.",
+      "sections": [
+        {
+          "h": "Co je WebDAV?",
+          "p": "WebDAV je rozšířený standard pro čtení a zápis souborů na serveru. Podporuje ho mnoho systémů včetně Nextcloudu a Synology."
+        },
+        {
+          "h": "Váš hardware, vaše pravidla",
+          "p": "Váš trezor zůstává na vašem vlastním serveru, takže nejste závislí na infrastruktuře cizí firmy."
+        },
+        {
+          "h": "Na serveru jsou jen šifrované soubory",
+          "p": "I na vlastním serveru se vše, co tam odešlete, nejprve zašifruje na vašem zařízení."
+        }
+      ],
+      "faq": [
+        [
+          "Se kterými servery WebDAV to funguje?",
+          "Se servery, které podporují WebDAV, například Nextcloud a Synology."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Desktopová aplikace",
+      "short": "Uchovávejte ho v aplikaci ve svém počítači.",
+      "metaTitle": "Trezor hesel na počítači | Open Password",
+      "metaDescription": "Open Password dokáže uchovávat trezor v desktopové aplikaci ve vašem počítači. Trezor zůstává zašifrovaný na vašem zařízení.",
+      "h1": "Váš trezor ve vašem počítači.",
+      "lead": "Uchovávejte trezor v desktopové aplikaci Open Password ve svém počítači.",
+      "sections": [
+        {
+          "h": "V počítači, zašifrovaný",
+          "p": "Desktopová aplikace ukládá váš trezor do vašeho počítače. Jako vždy je trezor šifrován na vašem zařízení."
+        },
+        {
+          "h": "Nezávislý na prohlížeči",
+          "p": "Váš trezor není vázán na jediný prohlížeč. Žije v aplikaci ve vašem počítači."
+        },
+        {
+          "h": "Vedle vašich dalších trezorů",
+          "p": "Desktopový trezor můžete používat společně s trezory uloženými v jiných úložištích."
+        }
+      ],
+      "faq": [
+        [
+          "Stojí desktopová aplikace něco?",
+          "Ne. Open Password je zdarma a open source."
+        ]
+      ]
+    }
+  ]
+}

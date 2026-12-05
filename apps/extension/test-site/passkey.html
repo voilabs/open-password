@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <title>Passkey · OP Test</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" src="common.js"></script>
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1>Passkey (WebAuthn)</h1>
+    <p class="sub">Gerçek bir site gibi davranır: oluşturulan passkey'in açık anahtarını saklar, girişte imzayı <b>bu sayfada gerçekten doğrular</b> (challenge, origin, rpId özeti, bayraklar, ECDSA imzası).</p>
+    <label for="user">Kullanıcı adı</label>
+    <div class="row">
+      <input id="user" type="text" value="passkey@optest.local" autocomplete="username webauthn" style="flex:1" />
+      <button class="primary" id="register">Passkey oluştur</button>
+    </div>
+    <div class="row mt">
+      <button class="primary" id="login">Passkey ile giriş</button>
+      <button id="loginAllow">Yalnızca kayıtlı passkey'lerle giriş</button>
+      <label style="margin:0;display:flex;gap:6px;align-items:center;color:var(--fg)">
+        <input type="checkbox" id="conditional" /> Sayfa açılınca öner (conditional)
+      </label>
+    </div>
+    <div class="result" id="r">Henüz işlem yok.</div>
+  </div>
+
+  <div class="card">
+    <h2>Bu sitede kayıtlı passkey'ler <span class="sub" style="font-weight:400">(sitenin "sunucusu" = localStorage)</span></h2>
+    <div id="list" class="mono"></div>
+    <div class="row mt"><button id="clear">Listeyi temizle</button></div>
+  </div>
+  <div class="card"><h2>Olaylar</h2><div id="log"></div></div>
+</main>
+<script type="module">
+  import { log, b64url } from './common.js';
+  const $ = (id) => document.getElementById(id);
+  const KEY = 'op-test-passkeys';
+  const load = () => JSON.parse(localStorage.getItem(KEY) || '[]');
+  const save = (l) => localStorage.setItem(KEY, JSON.stringify(l));
+  const td = new TextDecoder();
+
+  function renderList() {
+    const l = load();
+    $('list').innerHTML = l.length
+      ? l.map((c) => `<div>• <b>${c.user}</b> — id ${c.id.slice(0, 16)}… · ${c.authenticator}</div>`).join('')
+      : '<span class="sub">Henüz yok.</span>';
+  }
+  renderList();
+  const show = (obj) => ($('r').textContent = typeof obj === 'string' ? obj : JSON.stringify(obj, null, 2));
+
+  const sha256 = async (u8) => new Uint8Array(await crypto.subtle.digest('SHA-256', u8));
+  const eq = (a, b) => a.length === b.length && a.every((x, i) => x === b[i]);
+  function derToRaw(der) {
+    const out = new Uint8Array(64);
+    let o = 2;
+    for (let i = 0; i < 2; i++) {
+      const len = der[o + 1];
+      let v = der.slice(o + 2, o + 2 + len);
+      while (v.length > 32 && v[0] === 0) v = v.slice(1);
+      out.set(v, i * 32 + (32 - v.length));
+      o += 2 + len;
+    }
+    return out;
+  }
+  const flagsOf = (f) => ({ UP: !!(f & 1), UV: !!(f & 4), BE: !!(f & 8), BS: !!(f & 16), AT: !!(f & 64) });
+  const aaguidName = (b) => {
+    const s = td.decode(b);
+    return /^[\x20-\x7e]{16}$/.test(s) ? s : [...b].map((x) => x.toString(16).padStart(2, '0')).join('');
+  };
+
+  // ---- Kayıt ----
+  $('register').onclick = async () => {
+    const user = $('user').value.trim();
+    const challenge = crypto.getRandomValues(new Uint8Array(32));
+    try {
+      log('navigator.credentials.create çağrıldı');
+      const cred = await navigator.credentials.create({
+        publicKey: {
+          rp: { name: 'OP Test Sitesi' },
+          user: { id: crypto.getRandomValues(new Uint8Array(16)), name: user, displayName: user },
+          challenge,
+          pubKeyCredParams: [{ type: 'public-key', alg: -7 }, { type: 'public-key', alg: -257 }],
+          authenticatorSelection: { residentKey: 'required', userVerification: 'preferred' },
+          excludeCredentials: load().map((c) => ({ type: 'public-key', id: b64url.dec(c.id) })),
+          timeout: 120000,
+        },
+      });
+      const cd = JSON.parse(td.decode(cred.response.clientDataJSON));
+      const ad = new Uint8Array(cred.response.getAuthenticatorData());
+      const checks = {
+        'clientData.type': cd.type === 'webauthn.create',
+        'clientData.challenge': cd.challenge === b64url.enc(challenge),
+        'clientData.origin': cd.origin === location.origin,
+        'rpIdHash': eq(ad.slice(0, 32), await sha256(new TextEncoder().encode(location.hostname))),
+        'UP bayrağı': !!(ad[32] & 1),
+        'ES256 (-7)': cred.response.getPublicKeyAlgorithm() === -7,
+      };
+      const allOk = Object.values(checks).every(Boolean);
+      const entry = {
+        id: cred.id,
+        user,
+        publicKey: b64url.enc(cred.response.getPublicKey()),
+        alg: cred.response.getPublicKeyAlgorithm(),
+        authenticator: aaguidName(ad.slice(37, 53)),
+      };
+      if (allOk && entry.alg === -7) {
+        save([...load(), entry]);
+        renderList();
+      }
+      show({ sonuç: allOk ? 'Passkey kaydedildi ✅' : 'Doğrulama başarısız ❌', kontroller: checks, bayraklar: flagsOf(ad[32]), doğrulayıcı: entry.authenticator, transports: cred.response.getTransports?.() });
+      log(allOk ? `Passkey oluşturuldu (${entry.authenticator})` : 'Passkey doğrulaması başarısız', allOk);
+    } catch (e) {
+      show(`${e.name}: ${e.message}`);
+      log(`create hatası: ${e.name} — ${e.message}`, false);
+    }
+  };
+
+  // ---- Giriş ----
+  async function login({ allow = false, conditional = false } = {}) {
+    const list = load();
+    const challenge = crypto.getRandomValues(new Uint8Array(32));
+    try {
+      log(`navigator.credentials.get çağrıldı${conditional ? ' (conditional)' : ''}`);
+      const cred = await navigator.credentials.get({
+        publicKey: {
+          challenge,
+          allowCredentials: allow ? list.map((c) => ({ type: 'public-key', id: b64url.dec(c.id) })) : [],
+          userVerification: 'preferred',
+          timeout: 120000,
+        },
+        ...(conditional ? { mediation: 'conditional' } : {}),
+      });
+      const known = list.find((c) => c.id === cred.id);
+      if (!known) throw new Error('Bu passkey bu sitede kayıtlı değil (listede yok).');
+      const cdBytes = new Uint8Array(cred.response.clientDataJSON);
+      const cd = JSON.parse(td.decode(cdBytes));
+      const ad = new Uint8Array(cred.response.authenticatorData);
+      const pub = await crypto.subtle.importKey('spki', b64url.dec(known.publicKey), { name: 'ECDSA', namedCurve: 'P-256' }, false, ['verify']);
+      const signed = new Uint8Array([...ad, ...(await sha256(cdBytes))]);
+      const sigOk = await crypto.subtle.verify({ name: 'ECDSA', hash: 'SHA-256' }, pub, derToRaw(new Uint8Array(cred.response.signature)), signed);
+      const checks = {
+        'clientData.type': cd.type === 'webauthn.get',
+        'clientData.challenge': cd.challenge === b64url.enc(challenge),
+        'clientData.origin': cd.origin === location.origin,
+        'rpIdHash': eq(ad.slice(0, 32), await sha256(new TextEncoder().encode(location.hostname))),
+        'UP bayrağı': !!(ad[32] & 1),
+        'ECDSA imzası': sigOk,
+      };
+      const allOk = Object.values(checks).every(Boolean);
+      show({ sonuç: allOk ? `Giriş başarılı ✅ — ${known.user}` : 'Doğrulama başarısız ❌', kontroller: checks, bayraklar: flagsOf(ad[32]) });
+      log(allOk ? `Passkey ile giriş: ${known.user}` : 'Passkey imzası doğrulanamadı', allOk);
+    } catch (e) {
+      show(`${e.name}: ${e.message}`);
+      log(`get hatası: ${e.name} — ${e.message}`, false);
+    }
+  }
+  $('login').onclick = () => login();
+  $('loginAllow').onclick = () => login({ allow: true });
+
+  $('conditional').checked = localStorage.getItem('op-test-conditional') === '1';
+  $('conditional').onchange = () => {
+    localStorage.setItem('op-test-conditional', $('conditional').checked ? '1' : '0');
+    log('Ayar kaydedildi — sayfayı yenile');
+  };
+  if ($('conditional').checked && window.PublicKeyCredential?.isConditionalMediationAvailable) {
+    PublicKeyCredential.isConditionalMediationAvailable().then((ok) => ok && login({ conditional: true }));
+  }
+
+  $('clear').onclick = () => {
+    save([]);
+    renderList();
+    log('Site tarafındaki passkey listesi temizlendi (eklentideki kayıt durur)');
+  };
+</script>
+</body>
+</html>

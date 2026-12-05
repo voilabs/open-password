@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM ir PBKDF2: kaip veikia jūsų saugyklą saugantis šifravimas"
+description: "Kaip jūsų pagrindinis slaptažodis tampa raktu, kam skirti 600 000 ciklų ir kaip AES-256-GCM apsaugo jūsų saugyklą – paaiškinta paprastai."
+date: 2026-11-03
+tags: [šifravimas, saugumas, techninis]
+---
+
+Slaptažodžių tvarkyklės dažnai reklamuojamos frazėmis apie „karinio lygio šifravimą“, tačiau retai paaiškinama, ką tai iš tikrųjų reiškia. Štai kaip „Open Password“ apsaugo jūsų saugyklą dviem žingsniais: pirmiausia sukuriamas raktas, o tada užšifruojama saugykla.
+
+## 1 žingsnis: pagrindinio slaptažodžio pavertimas raktu (PBKDF2)
+
+Jūsų pagrindinis slaptažodis nėra naudojamas tiesiogiai kaip šifravimo raktas. Pirmiausia jis paverčiamas raktu naudojant algoritmą, vadinamą PBKDF2. PBKDF2 sąmoningai pakartoja šį darbą **daug kartų**; „Open Password“ programoje šis skaičius yra **600 000 ciklų**.
+
+Kodėl tiek daug? Jei užpuolikas gauna jūsų saugyklos failą, vienintelis dalykas, ką jis gali padaryti, – bandyti atspėti jūsų pagrindinį slaptažodį. Kadangi kiekvienam spėjimui reikia atlikti 600 000 darbo ciklų, spėjimų skaičius per sekundę smarkiai sumažėja. Jums tai – vos pastebimas delsimas atidarant saugyklą.
+
+<Callout>
+OWASP rekomenduoja naudoti bent 600 000 ciklų PBKDF2-HMAC-SHA256 algoritmui. Ciklai sulėtina ataką, tačiau vieni patys negali išgelbėti silpno pagrindinio slaptažodžio – jūsų pagrindinis slaptažodis vis tiek turi būti ilgas.
+</Callout>
+
+## 2 žingsnis: saugyklos šifravimas (AES-256-GCM)
+
+Naudojant sukurtą raktą, saugykla užšifruojama **AES-256-GCM** algoritmu:
+
+- **AES** yra plačiausiai pasaulyje naudojamas šifravimo standartas.
+- **256** yra rakto ilgis (256 bitai). Atsižvelgiant į šiandienines žinias, jį nulaužti tiesioginiu perrinkimu (brute force) praktiškai neįmanoma.
+- **GCM** režimas, be duomenų šifravimo, **taip pat tikrina, ar jie nebuvo pakeisti**. Jei kas nors pakeičia užšifruotą saugyklą, tai pastebima ją atidarant.
+
+## Viskas vyksta jūsų įrenginyje
+
+Abu žingsniai atliekami jūsų įrenginyje. Į saugojimo vietą – ar tai būtų jūsų naršyklė, „GitHub“, ar jūsų pačių serveris – keliauja tik užšifruoti failai. Jūsų pagrindinis slaptažodis niekada nepalieka jūsų įrenginio ir nėra niekur saugomas.
+
+## Santrauka
+
+PBKDF2 sulėtina pagrindinio slaptažodžio spėliojimą, o AES-256-GCM padaro jūsų saugyklą neperskaitomą ir leidžia aptikti bet kokį jos keitimą. Kartu jie užtikrina, kad niekas kitas, išskyrus jus, negalės jos atidaryti.

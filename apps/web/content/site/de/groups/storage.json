@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Speicherort",
+  "menuIntro": "Sie bestimmen, wo der Tresor liegt.",
+  "metaTitle": "Sie bestimmen, wo Ihr Tresor liegt | Open Password",
+  "metaDescription": "Open Password speichert Ihren Tresor in diesem Browser, in Ihrem privaten GitHub- oder GitLab-Repository, auf Ihrem WebDAV-Server (Nextcloud, Synology) oder in der Desktop-App.",
+  "h1": "Sie bestimmen, wo der Tresor liegt.",
+  "lead": "Wofür Sie sich auch entscheiden: Dorthin gelangen nur verschlüsselte Dateien.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "In diesem Browser",
+      "short": "Nichts wird übertragen, der Tresor bleibt in diesem Browser.",
+      "metaTitle": "Tresor im Browser speichern | Open Password",
+      "metaDescription": "Open Password kann Ihren Tresor nur in diesem Browser speichern. Der Tresor wird nirgendwohin gesendet und bleibt auf Ihrem Gerät verschlüsselt.",
+      "h1": "Ihr Tresor nur in diesem Browser.",
+      "lead": "Die einfachste Option: Ihr Tresor wird nirgendwohin gesendet und bleibt verschlüsselt in diesem Browser.",
+      "sections": [
+        {
+          "h": "Keine Einrichtung",
+          "p": "Sie brauchen kein separates Konto, kein Repository und keinen Server. Sobald Sie die Erweiterung installiert und Ihr Master-Passwort festgelegt haben, wird der Tresor in diesem Browser angelegt."
+        },
+        {
+          "h": "Für wen passt das?",
+          "p": "Wenn Sie nur auf einem Computer in einem Browser arbeiten, ist das die schlichteste Option."
+        },
+        {
+          "h": "Später umziehen",
+          "p": "Wenn Sie den Tresor später auf weiteren Geräten nutzen möchten, können Sie ihn exportieren und in einen anderen Speicher wechseln."
+        }
+      ],
+      "faq": [
+        [
+          "Wird der Tresor im Browser auf andere Geräte synchronisiert?",
+          "Bei dieser Option bleibt der Tresor nur in diesem Browser. Für mehrere Geräte können Sie ein Repository oder einen WebDAV-Server wählen."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub oder GitLab",
+      "short": "Im eigenen privaten Repository.",
+      "metaTitle": "Passwort-Tresor in GitHub oder GitLab speichern | Open Password",
+      "metaDescription": "Open Password kann Ihren Tresor in Ihrem eigenen privaten GitHub- oder GitLab-Repository speichern. Ins Repository gelangen nur verschlüsselte Dateien.",
+      "h1": "Ihr Tresor in Ihrem eigenen Repository.",
+      "lead": "Ihr Tresor liegt in Ihrem privaten GitHub- oder GitLab-Repository. Dorthin gelangen nur verschlüsselte Dateien.",
+      "sections": [
+        {
+          "h": "Ein Ort, den Sie schon nutzen",
+          "p": "Viele Entwickler nutzen ohnehin GitHub oder GitLab. Wenn Sie Ihren Tresor in einem privaten Repository ablegen, können Sie ihn zwischen Ihren Geräten bewegen, ohne einem weiteren Dienst zu vertrauen."
+        },
+        {
+          "h": "Im Repository nur verschlüsselte Dateien",
+          "p": "Alles, was ins Repository geht, wird zuerst auf Ihrem Gerät verschlüsselt. Selbst wer Zugriff auf das Repository hat, kann den Inhalt nicht lesen."
+        },
+        {
+          "h": "Achten Sie darauf, dass das Repository privat ist",
+          "p": "Auch wenn die Dateien verschlüsselt sind, empfehlen wir, den Tresor in einem privaten Repository zu führen."
+        }
+      ],
+      "faq": [
+        [
+          "Kann jemand mit Zugriff auf das Repository meine Passwörter sehen?",
+          "Nein. Ins Repository gelangen nur Dateien, die auf Ihrem Gerät mit AES-256-GCM verschlüsselt wurden."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "Ihr eigener WebDAV-Server",
+      "short": "Auf Ihrem eigenen Server, etwa Nextcloud oder Synology.",
+      "metaTitle": "Passwort-Tresor auf Nextcloud oder Synology speichern | Open Password",
+      "metaDescription": "Open Password kann Ihren Tresor auf Ihrem eigenen WebDAV-Server speichern, etwa Nextcloud oder Synology. Auf den Server gelangen nur verschlüsselte Dateien.",
+      "h1": "Ihr Tresor auf Ihrem eigenen Server.",
+      "lead": "Nutzen Sie Ihren eigenen WebDAV-Server, etwa Nextcloud oder Synology. Ihr Tresor bleibt vollständig unter Ihrer Kontrolle.",
+      "sections": [
+        {
+          "h": "Was ist WebDAV?",
+          "p": "WebDAV ist ein verbreiteter Standard, um Dateien auf einem Server zu lesen und zu schreiben. Viele Systeme unterstützen ihn, darunter Nextcloud und Synology."
+        },
+        {
+          "h": "Eigene Hardware, eigene Regeln",
+          "p": "Ihr Tresor liegt auf Ihrem eigenen Server. Sie sind nicht von der Infrastruktur eines Drittanbieters abhängig."
+        },
+        {
+          "h": "Auf dem Server nur verschlüsselte Dateien",
+          "p": "Auch wenn es Ihr eigener Server ist: Alles, was dorthin geht, wird zuerst auf Ihrem Gerät verschlüsselt."
+        }
+      ],
+      "faq": [
+        [
+          "Mit welchen WebDAV-Servern funktioniert es?",
+          "Mit Servern, die WebDAV unterstützen, etwa Nextcloud und Synology."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Desktop-App",
+      "short": "In der App auf Ihrem Computer.",
+      "metaTitle": "Passwort-Tresor auf dem Desktop | Open Password",
+      "metaDescription": "Open Password kann Ihren Tresor in der Desktop-App auf Ihrem Computer speichern. Der Tresor bleibt auf Ihrem Gerät verschlüsselt.",
+      "h1": "Ihr Tresor auf Ihrem Computer.",
+      "lead": "Halten Sie Ihren Tresor in der Open-Password-Desktop-App auf Ihrem Computer.",
+      "sections": [
+        {
+          "h": "Auf Ihrem Computer, verschlüsselt",
+          "p": "Die Desktop-App speichert Ihren Tresor auf Ihrem Computer. Wie immer wird er auf Ihrem Gerät verschlüsselt."
+        },
+        {
+          "h": "Unabhängig vom Browser",
+          "p": "Ihr Tresor ist nicht an einen einzelnen Browser gebunden. Er liegt in der App auf Ihrem Computer."
+        },
+        {
+          "h": "Neben anderen Tresoren",
+          "p": "Den Tresor auf dem Desktop können Sie zusammen mit Tresoren aus anderen Speichern nutzen."
+        }
+      ],
+      "faq": [
+        [
+          "Ist die Desktop-App kostenpflichtig?",
+          "Nein. Open Password ist kostenlos und quelloffen."
+        ]
+      ]
+    }
+  ]
+}

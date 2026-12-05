@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "編輯"
+  },
+  "genLength": {
+    "message": "長度"
+  },
+  "settingsHeading": {
+    "message": "設定"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "支援 GitHub 同步和 TOTP 的用戶端零知識密碼管理器。"
+  },
+  "cmdOpenPopup": {
+    "message": "開啟 Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "在目前分頁自動填入"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — 設定"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "ok": {
+    "message": "确定"
+  },
+  "close": {
+    "message": "關閉"
+  },
+  "closeWithEsc": {
+    "message": "關閉 (Esc)"
+  },
+  "show": {
+    "message": "顯示"
+  },
+  "hide": {
+    "message": "隱藏"
+  },
+  "copy": {
+    "message": "複製"
+  },
+  "copied": {
+    "message": "已複製"
+  },
+  "save": {
+    "message": "儲存"
+  },
+  "update": {
+    "message": "更新"
+  },
+  "edit": {
+    "message": "編輯"
+  },
+  "delete": {
+    "message": "刪除"
+  },
+  "reset": {
+    "message": "重置"
+  },
+  "unlock": {
+    "message": "解鎖"
+  },
+  "fill": {
+    "message": "填入"
+  },
+  "signIn": {
+    "message": "登入"
+  },
+  "useThisPassword": {
+    "message": "使用此密碼"
+  },
+  "regenerate": {
+    "message": "重新生成"
+  },
+  "excludeAmbiguous": {
+    "message": "排除易混淆字符"
+  },
+  "passwordStrengthAria": {
+    "message": "密码强度：$1"
+  },
+  "strengthVeryWeak": {
+    "message": "非常弱"
+  },
+  "strengthWeak": {
+    "message": "弱"
+  },
+  "strengthMedium": {
+    "message": "中等"
+  },
+  "strengthStrong": {
+    "message": "强"
+  },
+  "strengthVeryStrong": {
+    "message": "非常强"
+  },
+  "entropyBits": {
+    "message": "约 $1 位"
+  },
+  "inlineNoFields": {
+    "message": "此页面上未找到可填充的字段。"
+  },
+  "inlineFilled": {
+    "message": "已填入"
+  },
+  "inlineTotpCopied": {
+    "message": "2FA 驗證碼已複製到剪貼簿"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · 解鎖"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 個帳戶"
+  },
+  "inlineNoUsername": {
+    "message": "(无用户名)"
+  },
+  "inlineHideForSession": {
+    "message": "本次工作階段不再為 $1 顯示"
+  },
+  "inlineOtherAccounts": {
+    "message": "其他帳戶 ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "密码已更新"
+  },
+  "inlineSavedToVault": {
+    "message": "已保存到保险库"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "更新密码？"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "保存密码？"
+  },
+  "inlineMasterPwToSave": {
+    "message": "输入主密码以保存"
+  },
+  "inlineNeverOnSite": {
+    "message": "此网站永不提示"
+  },
+  "inlineNotNow": {
+    "message": "暂不"
+  },
+  "genNoPasswordField": {
+    "message": "未找到密码字段。"
+  },
+  "genTitle": {
+    "message": "强密码建议"
+  },
+  "genSubCopy": {
+    "message": "填入、複製到剪貼簿，並於註冊時儲存"
+  },
+  "genSubNoCopy": {
+    "message": "填入並於註冊時儲存"
+  },
+  "genUsePasswordTitle": {
+    "message": "使用此密碼"
+  },
+  "genFilled": {
+    "message": "已填充"
+  },
+  "genFilledAndCopied": {
+    "message": "已填充并复制"
+  },
+  "genUse": {
+    "message": "使用"
+  },
+  "otpClickToFill": {
+    "message": "点击填充"
+  },
+  "otpNoCodeField": {
+    "message": "此頁面上找不到驗證碼欄位。"
+  },
+  "otpFilled": {
+    "message": "验证码已填充"
+  },
+  "otpTitle": {
+    "message": "双因素验证码"
+  },
+  "otpMasterPwToView": {
+    "message": "輸入主密碼以檢視驗證碼"
+  },
+  "pkSavedToVault": {
+    "message": "通行密钥已保存"
+  },
+  "pkSignedIn": {
+    "message": "已使用通行密钥登录"
+  },
+  "pkSavePrompt": {
+    "message": "保存通行密钥？"
+  },
+  "pkSignInTitle": {
+    "message": "使用通行密钥登录"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · 保險庫已鎖定"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "主密碼"
+  },
+  "pkSaveDescription": {
+    "message": "通行金鑰會加密儲存到密碼庫，並在你的所有裝置間同步。"
+  },
+  "pkUseAnotherDevice": {
+    "message": "使用其他裝置"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "密碼庫中沒有此網站的通行金鑰。"
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "使用其他裝置或安全金鑰"
+  },
+  "totpSecondsLeft": {
+    "message": "剩餘 $1 秒"
+  },
+  "totpSecondsShort": {
+    "message": "$1秒"
+  },
+  "totpCopyCode": {
+    "message": "复制 2FA 验证码"
+  },
+  "storageLocalTitle": {
+    "message": "此设备"
+  },
+  "storageLocalSub": {
+    "message": "不同步"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "私人存放庫"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / 自行架設"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud、Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "桌面端"
+  },
+  "storageDesktopSub": {
+    "message": "本地服务器同步"
+  },
+  "storageLocalNotice": {
+    "message": "密碼庫只會加密儲存在此瀏覽器中，不會同步到其他裝置；清除瀏覽器資料會刪除密碼庫。"
+  },
+  "storageGithubRepoLabel": {
+    "message": "私人存放庫"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "細部權限權杖"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents：讀取與寫入"
+  },
+  "storageBranchLabel": {
+    "message": "分支"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "GitLab 網址"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "私人專案"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "專案存取權杖"
+  },
+  "storageGitlabTokenHint": {
+    "message": "api 範圍，Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "資料夾網址"
+  },
+  "storageUsernameLabel": {
+    "message": "使用者名稱"
+  },
+  "storagePasswordLabel": {
+    "message": "密碼"
+  },
+  "storageWebdavPassHint": {
+    "message": "盡量使用應用程式密碼"
+  },
+  "storageDesktopNotice": {
+    "message": "桌面應用程式關閉時會使用本機加密快取繼續運作；開啟後自動同步。"
+  },
+  "storageDesktopUrlLabel": {
+    "message": "本機伺服器網址"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "配對權杖"
+  },
+  "storageOptionalHint": {
+    "message": "選填"
+  },
+  "storageCurrentBadge": {
+    "message": "目前"
+  },
+  "storageOriginDenied": {
+    "message": "未授予 $1 的存取權限。"
+  },
+  "storageChangeTitle": {
+    "message": "更改存储"
+  },
+  "storageCurrentLabel": {
+    "message": "当前："
+  },
+  "storageMoveConfirmTitle": {
+    "message": "將保險庫移動至 $1 儲存空間？"
+  },
+  "storageMoveLocalMsg": {
+    "message": "將關閉同步，密碼庫只會保留在此裝置上。舊儲存位置中的加密副本不會被刪除。"
+  },
+  "storageMoveRemoteMsg": {
+    "message": "所有加密項目將上傳到新的儲存位置。舊位置中的副本不會被刪除；你需要將其他裝置連線到新的儲存位置。"
+  },
+  "storageMoveAction": {
+    "message": "移动"
+  },
+  "storageMasterPwHint": {
+    "message": "用於確認"
+  },
+  "storageMoving": {
+    "message": "移动中…"
+  },
+  "storageMoveButton": {
+    "message": "移动保险库"
+  },
+  "resetDeviceTitle": {
+    "message": "重置此设备？"
+  },
+  "resetDeviceMsg": {
+    "message": "將刪除此裝置上的本機快取和設定。遠端儲存中的密碼庫不受影響；你可以使用相同的設定和主密碼重新連線。"
+  },
+  "vaultLocked": {
+    "message": "保險庫已鎖定"
+  },
+  "desktopOnline": {
+    "message": "● 已連線桌面伺服器"
+  },
+  "desktopOffline": {
+    "message": "○ 桌面版離線（本機快取）"
+  },
+  "derivingKey": {
+    "message": "正在派生密钥 (600,000 次 PBKDF2 迭代)…"
+  },
+  "resetThisDevice": {
+    "message": "重置此设备"
+  },
+  "setupPasswordsMismatch": {
+    "message": "两次输入的密码不一致。"
+  },
+  "setupZeroKnowledge": {
+    "message": "零知识密码管理器"
+  },
+  "setupStorageLocation": {
+    "message": "存储位置"
+  },
+  "setupCryptoNote": {
+    "message": "所有数据均在您的设备上加密。"
+  },
+  "setupTitle": {
+    "message": "$1 設定"
+  },
+  "setupNewVault": {
+    "message": "新建保险库"
+  },
+  "setupExistingVault": {
+    "message": "现有保险库"
+  },
+  "setupMasterPwHint": {
+    "message": "至少 12 个字符"
+  },
+  "setupMasterPwConfirm": {
+    "message": "主密码（确认）"
+  },
+  "setupMasterPwWarning": {
+    "message": "主密碼不會傳送到任何地方，也無法復原。如果忘記，將無法存取你的資料。"
+  },
+  "setupDerivingKey": {
+    "message": "正在派生密钥…"
+  },
+  "setupCreateVault": {
+    "message": "创建保险库"
+  },
+  "setupConnectVault": {
+    "message": "连接到保险库"
+  },
+  "healthTitle": {
+    "message": "密碼健康度"
+  },
+  "healthAnalyzedCount": {
+    "message": "已分析 $1 個含密碼的項目"
+  },
+  "healthWeakTitle": {
+    "message": "弱密碼 ($1)"
+  },
+  "healthNoWeak": {
+    "message": "未发现弱密码。"
+  },
+  "healthReusedTitle": {
+    "message": "重複使用的密碼 ($1 組)"
+  },
+  "healthNoReused": {
+    "message": "所有密码均唯一。"
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 個帳戶使用相同密碼"
+  },
+  "healthMissing2faTitle": {
+    "message": "缺少 2FA ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "所有帳號都已啟用 2FA 或通行金鑰。"
+  },
+  "healthEditArrow": {
+    "message": "编辑 →"
+  },
+  "editorNotTotpQr": {
+    "message": "找到的 QR 碼不是 2FA（otpauth）碼。"
+  },
+  "editorNoActiveTab": {
+    "message": "找不到使用中的分頁。"
+  },
+  "editorTitlePlaceholder": {
+    "message": "标题"
+  },
+  "editorRemoveFavorite": {
+    "message": "從我的最愛移除"
+  },
+  "editorAddFavorite": {
+    "message": "加入我的最愛"
+  },
+  "editorUsernameLabel": {
+    "message": "用户名 / 邮箱"
+  },
+  "editorGeneratePassword": {
+    "message": "生成密码"
+  },
+  "editorWebsitesLabel": {
+    "message": "网站"
+  },
+  "editorWebsitesHint": {
+    "message": "每行一個網址"
+  },
+  "editorTotpLabel": {
+    "message": "雙重驗證"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// 或 Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "掃描螢幕上的 QR 碼"
+  },
+  "editorScanQrPage": {
+    "message": "掃描頁面上的 QR 碼"
+  },
+  "editorPickQrPage": {
+    "message": "或在頁面上選取 QR 碼 / 框選其周圍"
+  },
+  "editorNotesLabel": {
+    "message": "备注"
+  },
+  "editorAddToVault": {
+    "message": "添加到保险库"
+  },
+  "filterAll": {
+    "message": "所有条目"
+  },
+  "filterFav": {
+    "message": "收藏"
+  },
+  "filterTotp": {
+    "message": "雙重驗證"
+  },
+  "filterTrash": {
+    "message": "回收站"
+  },
+  "sortUpdated": {
+    "message": "最近更新"
+  },
+  "sortTitle": {
+    "message": "按名称"
+  },
+  "sortCreated": {
+    "message": "创建时间"
+  },
+  "relJustNow": {
+    "message": "刚刚"
+  },
+  "detailRestore": {
+    "message": "恢复"
+  },
+  "detailPermanentDelete": {
+    "message": "永久删除"
+  },
+  "detailMore": {
+    "message": "更多"
+  },
+  "detailCopyPassword": {
+    "message": "复制密码"
+  },
+  "detailUsername": {
+    "message": "用户名"
+  },
+  "detailPasskey": {
+    "message": "通行金鑰"
+  },
+  "detailTotp": {
+    "message": "一次性驗證碼"
+  },
+  "detailPasswordStrength": {
+    "message": "密碼強度"
+  },
+  "detailWebsite": {
+    "message": "网站"
+  },
+  "detailOpenInNewTab": {
+    "message": "在新分頁中開啟"
+  },
+  "detailPasswordHistory": {
+    "message": "密碼歷史 ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "點一下以複製"
+  },
+  "detailLastModified": {
+    "message": "上次修改"
+  },
+  "detailCreated": {
+    "message": "建立時間"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "永久刪除「$1」？"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "將「$1」移至垃圾桶？"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "項目將被永久刪除，此動作無法復原。"
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "項目將移至垃圾桶；你之後可以還原或永久刪除。"
+  },
+  "vaultMoveToTrashAction": {
+    "message": "移至垃圾桶"
+  },
+  "ctxFillPage": {
+    "message": "在頁面上填入"
+  },
+  "ctxCopyUsername": {
+    "message": "複製使用者名稱"
+  },
+  "ctxCopyTotp": {
+    "message": "複製 2FA 驗證碼"
+  },
+  "ctxOpenSite": {
+    "message": "開啟網站"
+  },
+  "vaultNewEntry": {
+    "message": "新建条目"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "搜索条目"
+  },
+  "vaultMenu": {
+    "message": "選單"
+  },
+  "vaultDesktopConnected": {
+    "message": "已連線桌面版"
+  },
+  "vaultLastSync": {
+    "message": "上次同步 $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "尚未同步"
+  },
+  "vaultSyncNow": {
+    "message": "立即同步"
+  },
+  "vaultLock": {
+    "message": "锁定"
+  },
+  "vaultSettings": {
+    "message": "设置"
+  },
+  "vaultAutoSubmit": {
+    "message": "填入後自動送出"
+  },
+  "vaultFilterAria": {
+    "message": "篩選"
+  },
+  "vaultTagsGroup": {
+    "message": "標籤"
+  },
+  "vaultSortAria": {
+    "message": "排序"
+  },
+  "vaultSortTitle": {
+    "message": "排序：$1"
+  },
+  "vaultForThisSite": {
+    "message": "适用于此网站"
+  },
+  "vaultResultsCount": {
+    "message": "結果 · $1"
+  },
+  "vaultNoMatches": {
+    "message": "没有匹配的条目"
+  },
+  "vaultNoEntries": {
+    "message": "暂无条目"
+  },
+  "vaultTabGenerator": {
+    "message": "生成密码"
+  },
+  "vaultTabSecurity": {
+    "message": "安全"
+  },
+  "vaultGenSubtitle": {
+    "message": "使用加密亂數在你的裝置上產生"
+  },
+  "vaultSelectEntry": {
+    "message": "选择一个条目"
+  },
+  "vaultOrAddNew": {
+    "message": "或点击 + 添加新条目"
+  },
+  "optionsCloseTab": {
+    "message": "关闭标签页"
+  },
+  "settingsBackToVault": {
+    "message": "← 返回保险库"
+  },
+  "settingsTabGeneral": {
+    "message": "一般"
+  },
+  "settingsTabSecurity": {
+    "message": "安全"
+  },
+  "settingsTabImport": {
+    "message": "匯入"
+  },
+  "settingsTabExport": {
+    "message": "匯出"
+  },
+  "settingsTabStorage": {
+    "message": "儲存空間"
+  },
+  "settingsTabDevice": {
+    "message": "裝置"
+  },
+  "autoLockNever": {
+    "message": "直到手動鎖定（關閉）"
+  },
+  "autoLock1m": {
+    "message": "1 分鐘"
+  },
+  "autoLock5m": {
+    "message": "5 分鐘"
+  },
+  "autoLock15m": {
+    "message": "15 分鐘"
+  },
+  "autoLock30m": {
+    "message": "30 分鐘"
+  },
+  "autoLock60m": {
+    "message": "60 分鐘"
+  },
+  "clipOff": {
+    "message": "關閉"
+  },
+  "clip15s": {
+    "message": "15 秒"
+  },
+  "clip30s": {
+    "message": "30 秒"
+  },
+  "clip60s": {
+    "message": "60 秒"
+  },
+  "settingsImportEmpty": {
+    "message": "檔案中沒有可匯入的項目。"
+  },
+  "settingsImportSuccess": {
+    "message": "成功匯入 $1 個項目。"
+  },
+  "settingsNewPwTooShort": {
+    "message": "新主密碼至少需要 12 個字元。"
+  },
+  "settingsNewPwMismatch": {
+    "message": "新密碼不一致。"
+  },
+  "settingsRekeySuccess": {
+    "message": "主密碼已更新，密碼庫已重新加密。"
+  },
+  "settingsResetMsg": {
+    "message": "將清除瀏覽器中的加密快取和工作階段。遠端儲存（GitHub、GitLab、WebDAV 或桌面版）中的密碼庫不會被刪除；如果使用本機密碼庫，項目將被永久刪除。"
+  },
+  "settingsResetConfirm": {
+    "message": "重設裝置"
+  },
+  "settingsLocalVault": {
+    "message": "本機密碼庫"
+  },
+  "settingsTheme": {
+    "message": "主题"
+  },
+  "settingsThemeAuto": {
+    "message": "自动"
+  },
+  "settingsThemeDark": {
+    "message": "深色"
+  },
+  "settingsThemeLight": {
+    "message": "浅色"
+  },
+  "settingsAutofill": {
+    "message": "自动填充"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "填入登入資訊"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "透過頁面內卡片快速填入已儲存的使用者名稱和密碼。"
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "填入 2FA（TOTP）"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "在雙重驗證欄位中自動建議一次性驗證碼。"
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "自動複製 2FA 驗證碼"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "填入登入資訊後，如有 2FA 驗證碼則複製到剪貼簿。"
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "填入使用者名稱和密碼後自動點選登入按鈕。"
+  },
+  "settingsAutoSave": {
+    "message": "自動儲存"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "顯示儲存與更新提示"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "偵測到新的登入或密碼變更時，詢問是否儲存到密碼庫。"
+  },
+  "settingsAutoSuggest": {
+    "message": "密碼建議"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "在註冊表單中建議密碼"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "在新密碼欄位上顯示強密碼產生卡片。"
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "複製產生的密碼"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "將頁面內產生器填入的密碼自動複製到剪貼簿。"
+  },
+  "settingsPasskeys": {
+    "message": "通行金鑰"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "儲存通行金鑰"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "網站要求建立新的通行金鑰時，提議儲存到密碼庫。"
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "使用通行金鑰登入"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "提供以已儲存的通行金鑰一鍵驗證。"
+  },
+  "settingsAppearance": {
+    "message": "外觀"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "顯示網站圖示（favicon）"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "從瀏覽器本機快取顯示項目的網站圖示。"
+  },
+  "settingsPauseListTitle": {
+    "message": "暫停清單"
+  },
+  "settingsPauseListSub": {
+    "message": "不執行自動填入、建議和自動儲存的網域"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "新增網域"
+  },
+  "settingsRemoveHostAria": {
+    "message": "移除 $1"
+  },
+  "settingsShortcuts": {
+    "message": "鍵盤快速鍵"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "未指定"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "設定快速鍵"
+  },
+  "settingsAutoLock": {
+    "message": "自動鎖定"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "在你鎖定之前密碼庫會保持解鎖（即使關閉瀏覽器）。"
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "在設定的閒置時間後，密碼庫會自動鎖定。"
+  },
+  "settingsAutoLockAria": {
+    "message": "自動鎖定時間"
+  },
+  "settingsClipboardClear": {
+    "message": "自動清除剪貼簿"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "複製的密碼或 TOTP 驗證碼會在逾時後從剪貼簿清除。"
+  },
+  "settingsClipboardClearAria": {
+    "message": "剪貼簿清除時間"
+  },
+  "settingsChangeMasterPw": {
+    "message": "變更主密碼"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "目前的主密碼"
+  },
+  "settingsNewMasterPw": {
+    "message": "新主密碼"
+  },
+  "settingsNewPwRepeat": {
+    "message": "新密碼（再次輸入）"
+  },
+  "settingsImportTitle": {
+    "message": "從其他密碼管理器匯入"
+  },
+  "settingsImportDesc": {
+    "message": "選取 Proton Pass（CSV 或未加密的 JSON）、Bitwarden、Chrome / Edge 或 Open Password 的匯出檔案。TOTP 驗證碼和標籤會自動匯入。"
+  },
+  "settingsChooseFile": {
+    "message": "选择文件 (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "匯出保險庫 ($1 個項目)"
+  },
+  "settingsExportDesc": {
+    "message": "所有項目將下載為未加密的 CSV 或 JSON 檔案。請將匯出的檔案存放在安全的地方。"
+  },
+  "settingsDownloadCsv": {
+    "message": "下载 CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "下载 JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "儲存與同步"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "你可以將密碼庫移轉到 GitHub、GitLab、WebDAV、桌面版或本機儲存。"
+  },
+  "settingsDangerZone": {
+    "message": "危险区域"
+  },
+  "settingsResetDesc": {
+    "message": "清除瀏覽器中的本機快取和已儲存的設定。"
+  },
+  "errMasterPwMin": {
+    "message": "主密碼至少需要 12 個字元。"
+  },
+  "errLocalOnlyNew": {
+    "message": "「此裝置」選項只能在建立新密碼庫時使用。"
+  },
+  "errNoWriteAccess": {
+    "message": "此帳號沒有儲存位置的寫入權限。"
+  },
+  "errNoWriteAccessNew": {
+    "message": "此帳號沒有新儲存位置的寫入權限。"
+  },
+  "errTargetVaultExists": {
+    "message": "所選儲存位置中已有密碼庫。請選擇空的存放庫或資料夾。"
+  },
+  "errEntryNotFound": {
+    "message": "找不到項目。"
+  },
+  "errTabUrlReadFailed": {
+    "message": "無法讀取分頁網址。請重新整理頁面後再試一次。"
+  },
+  "errEntrySiteMismatch": {
+    "message": "此項目與目前網站的網址不符。"
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "為了安全，自動填入僅適用於 HTTPS 頁面。"
+  },
+  "errPasskeyNotFound": {
+    "message": "找不到通行金鑰。"
+  },
+  "errPasskeyNotAllowed": {
+    "message": "此通行金鑰不在網站允許的清單中。"
+  },
+  "errPageNotAutofillable": {
+    "message": "無法在此頁面上填入。"
+  },
+  "errAutoLockRange": {
+    "message": "必須為 0（關閉）或 1 到 240 分鐘之間。"
+  },
+  "errClipboardRange": {
+    "message": "必須為 0（關閉）或 10 到 300 秒之間。"
+  },
+  "errInvalidDomain": {
+    "message": "請輸入有效的網域（例如 example.com）。"
+  },
+  "errEntryNoTotp": {
+    "message": "此項目沒有 2FA。"
+  },
+  "errQrNotFoundInArea": {
+    "message": "所選範圍中找不到 QR 碼。"
+  },
+  "errQrCaptureFailed": {
+    "message": "無法擷取螢幕畫面。請點選擴充功能圖示後再試一次。"
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "無法擷取此頁面（不適用於 Chrome 內部頁面）。"
+  },
+  "errQrInvalidImageData": {
+    "message": "螢幕截圖資料無效。"
+  },
+  "errBackgroundNoResponse": {
+    "message": "未收到背景服務的回應。"
+  },
+  "qrPickerTip": {
+    "message": "點擊 QR Code 或框選區域 · Esc 取消"
+  },
+  "vaultDefaultName": {
+    "message": "個人"
+  },
+  "errVaultDefaultRemove": {
+    "message": "第一個密碼庫只能透過重設裝置來移除。"
+  },
+  "vaultsTitle": {
+    "message": "密碼庫"
+  },
+  "vaultsAdd": {
+    "message": "新增密碼庫"
+  },
+  "vaultsAddHint": {
+    "message": "連線另一個密碼庫，例如共用同一儲存位置的團隊密碼庫。"
+  },
+  "vaultsNamePlaceholder": {
+    "message": "密碼庫名稱，例如：團隊"
+  },
+  "vaultsRemove": {
+    "message": "從此裝置移除"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "要從此裝置移除「$NAME$」嗎？其儲存位置中的資料不會被刪除。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "重新命名"
+  },
+  "vaultsNotSetUp": {
+    "message": "尚未設定"
+  },
+  "vaultsCancelAdd": {
+    "message": "取消"
+  },
+  "vaultsActive": {
+    "message": "目前"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "搜尋所有密碼庫"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "切換密碼庫時其他密碼庫保持解鎖，登入資訊會從所有已解鎖的密碼庫填入。"
+  },
+  "inlineSaveLogin": {
+    "message": "儲存登入資訊"
+  },
+  "inlineUpdateLogin": {
+    "message": "更新登入資訊"
+  },
+  "inlineVault": {
+    "message": "密碼庫"
+  },
+  "inlinePasswordLabel": {
+    "message": "密碼"
+  },
+  "inlineMoreOptions": {
+    "message": "更多選項"
+  },
+  "vaultsAll": {
+    "message": "全部"
+  },
+  "vaultsOpen": {
+    "message": "已解鎖"
+  },
+  "vaultsLocked": {
+    "message": "已鎖定"
+  },
+  "vaultsCount": {
+    "message": "$1 個項目"
+  },
+  "vaultsSwitchTo": {
+    "message": "切換"
+  },
+  "vaultsSettingsDesc": {
+    "message": "連線到此裝置的密碼庫。除非你選擇其他密碼庫，新項目都會存到預設密碼庫。每個密碼庫都有自己的儲存位置和主密碼；其他所有設定皆共用。"
+  },
+  "vaultsBehavior": {
+    "message": "行為"
+  },
+  "vaultsCountDevice": {
+    "message": "此裝置上有 $1 個密碼庫"
+  },
+  "vaultsDefault": {
+    "message": "預設"
+  },
+  "vaultsMakeDefault": {
+    "message": "設為預設"
+  },
+  "pkSaveTo": {
+    "message": "儲存通行金鑰"
+  },
+  "inlineAccount": {
+    "message": "帳號"
+  },
+  "inlineSite": {
+    "message": "網站"
+  },
+  "detailEmail": {
+    "message": "電子郵件"
+  },
+  "editorPasskeysLabel": {
+    "message": "通行金鑰"
+  },
+  "editorPasskeysHint": {
+    "message": "刪除會在儲存時生效。如需新增，請開啟網站並在帳號設定中建立通行金鑰；它會自動儲存到這裡。"
+  },
+  "editorPasskeysEmpty": {
+    "message": "此帳號沒有通行金鑰"
+  },
+  "editorPasskeyRemove": {
+    "message": "刪除通行金鑰"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "此通行金鑰將無法再透過 Open Password 用於 $1。請同時在該網站的帳號設定中將其刪除。"
+  },
+  "editorPasskeyAdd": {
+    "message": "開啟網站以新增通行金鑰"
+  },
+  "emptyVaultTitle": {
+    "message": "清空密碼庫"
+  },
+  "emptyVaultDesc": {
+    "message": "永久刪除密碼庫中的所有項目（包括垃圾桶）。同步的儲存位置也會被清空。"
+  },
+  "emptyVaultButton": {
+    "message": "清空…"
+  },
+  "emptyStepWarn": {
+    "message": "警告"
+  },
+  "emptyStepName": {
+    "message": "密碼庫名稱"
+  },
+  "emptyStepPassword": {
+    "message": "主密碼"
+  },
+  "emptyWarn1": {
+    "message": "此密碼庫中的所有登入資訊、備註、2FA 驗證碼和通行金鑰都將被永久刪除。"
+  },
+  "emptyWarn2": {
+    "message": "刪除會同步到密碼庫的儲存位置，因此其他裝置和團隊成員也會失去這些項目。"
+  },
+  "emptyWarn3": {
+    "message": "此動作無法復原。如果你可能需要某些內容，請先匯出備份。"
+  },
+  "emptyTypeName": {
+    "message": "如要繼續，請輸入密碼庫名稱：$1"
+  },
+  "emptyEnterPassword": {
+    "message": "請輸入 $1 的主密碼以確認。"
+  },
+  "emptyNext": {
+    "message": "下一步"
+  },
+  "emptyConfirm": {
+    "message": "清空密碼庫"
+  },
+  "emptyNameMismatch": {
+    "message": "密碼庫名稱不符。"
+  },
+  "emptyVaultDone": {
+    "message": "密碼庫已清空。"
+  },
+  "settingsRefreshFavicons": {
+    "message": "重新整理網站圖示"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "重新載入網站圖示。圖示來自 Chrome 的快取；如果仍未顯示，請造訪一次該網站。"
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "網站圖示已重新整理。"
+  },
+  "settingsLanguage": {
+    "message": "語言"
+  },
+  "settingsLanguageDesc": {
+    "message": "擴充功能介面的語言。"
+  },
+  "settingsLanguageAuto": {
+    "message": "自動（瀏覽器語言）"
+  }
+}

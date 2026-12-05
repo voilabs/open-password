@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Przechowywanie",
+  "menuIntro": "Gdzie ma leżeć sejf, wybierasz Ty.",
+  "metaTitle": "Sam wybierasz, gdzie leży sejf | Open Password",
+  "metaDescription": "Open Password trzyma sejf w tej przeglądarce, w Twoim prywatnym repozytorium GitHub lub GitLab, na własnym serwerze WebDAV (Nextcloud, Synology) lub w aplikacji desktopowej.",
+  "h1": "Gdzie ma leżeć sejf, wybierasz Ty.",
+  "lead": "Niezależnie od wyboru, trafiają tam wyłącznie zaszyfrowane pliki.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "W tej przeglądarce",
+      "short": "Nigdzie nie wychodzi, sejf zostaje w tej przeglądarce.",
+      "metaTitle": "Przechowywanie sejfu w przeglądarce | Open Password",
+      "metaDescription": "Open Password może trzymać sejf wyłącznie w tej przeglądarce. Sejf nigdzie nie jest wysyłany i leży na Twoim urządzeniu w postaci zaszyfrowanej.",
+      "h1": "Sejf tylko w tej przeglądarce.",
+      "lead": "Najprostsza opcja: sejf nigdzie nie wychodzi, leży zaszyfrowany w tej przeglądarce.",
+      "sections": [
+        {
+          "h": "Bez konfiguracji",
+          "p": "Nie potrzebujesz osobnego konta, repozytorium ani serwera. Gdy zainstalujesz rozszerzenie i ustawisz hasło główne, sejf powstaje w tej przeglądarce."
+        },
+        {
+          "h": "Dla kogo?",
+          "p": "To najprostsza opcja, jeśli pracujesz na jednym komputerze i w jednej przeglądarce."
+        },
+        {
+          "h": "Przeniesiesz go później",
+          "p": "Jeśli kiedyś zechcesz używać sejfu na innych urządzeniach, możesz go wyeksportować i przejść na inne miejsce przechowywania."
+        }
+      ],
+      "faq": [
+        [
+          "Czy sejf w przeglądarce synchronizuje się z innymi urządzeniami?",
+          "W tej opcji sejf leży tylko w tej przeglądarce. Do wielu urządzeń wybierz repozytorium lub serwer WebDAV."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub lub GitLab",
+      "short": "Niech leży w Twoim prywatnym repozytorium.",
+      "metaTitle": "Sejf haseł na GitHub lub GitLab | Open Password",
+      "metaDescription": "Open Password może trzymać sejf w Twoim prywatnym repozytorium GitHub lub GitLab. Do repozytorium trafiają wyłącznie zaszyfrowane pliki.",
+      "h1": "Sejf w Twoim repozytorium.",
+      "lead": "Niech sejf leży w Twoim prywatnym repozytorium GitHub lub GitLab. Trafiają tam tylko zaszyfrowane pliki.",
+      "sections": [
+        {
+          "h": "Miejsce, którego już używasz",
+          "p": "Wielu programistów już korzysta z GitHub lub GitLab. Sejf w prywatnym repozytorium pozwala przenosić go między urządzeniami bez zaufania osobnej usłudze."
+        },
+        {
+          "h": "W repozytorium tylko zaszyfrowane pliki",
+          "p": "Wszystko, co trafia do repozytorium, jest najpierw szyfrowane na Twoim urządzeniu. Nawet osoba z dostępem do repozytorium nie przeczyta zawartości."
+        },
+        {
+          "h": "Upewnij się, że repozytorium jest prywatne",
+          "p": "Choć pliki są zaszyfrowane, zalecamy trzymać sejf w repozytorium prywatnym (private)."
+        }
+      ],
+      "faq": [
+        [
+          "Czy ktoś z dostępem do repozytorium zobaczy moje hasła?",
+          "Nie. Do repozytorium trafiają tylko pliki zaszyfrowane na Twoim urządzeniu algorytmem AES-256-GCM."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "Własny serwer WebDAV",
+      "short": "Na własnym serwerze, np. Nextcloud lub Synology.",
+      "metaTitle": "Sejf haseł na Nextcloud lub Synology | Open Password",
+      "metaDescription": "Open Password może trzymać sejf na własnym serwerze WebDAV, takim jak Nextcloud czy Synology. Na serwer trafiają wyłącznie zaszyfrowane pliki.",
+      "h1": "Sejf na Twoim serwerze.",
+      "lead": "Użyj własnego serwera WebDAV, takiego jak Nextcloud czy Synology. Sejf pozostaje w pełni pod Twoją kontrolą.",
+      "sections": [
+        {
+          "h": "Czym jest WebDAV?",
+          "p": "WebDAV to powszechny standard odczytu i zapisu plików na serwerze. Obsługuje go wiele systemów, w tym Nextcloud i Synology."
+        },
+        {
+          "h": "Twój sprzęt, Twoje zasady",
+          "p": "Sejf leży na Twoim serwerze, więc nie zależysz od infrastruktury żadnej firmy trzeciej."
+        },
+        {
+          "h": "Na serwerze tylko zaszyfrowane pliki",
+          "p": "Nawet jeśli serwer jest Twój, wszystko, co na niego trafia, jest najpierw szyfrowane na Twoim urządzeniu."
+        }
+      ],
+      "faq": [
+        [
+          "Z jakimi serwerami WebDAV to działa?",
+          "Z serwerami obsługującymi WebDAV, takimi jak Nextcloud czy Synology."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Aplikacja desktopowa",
+      "short": "Niech leży w aplikacji na komputerze.",
+      "metaTitle": "Sejf haseł na komputerze | Open Password",
+      "metaDescription": "Open Password może trzymać sejf w aplikacji desktopowej na Twoim komputerze. Sejf leży na urządzeniu w postaci zaszyfrowanej.",
+      "h1": "Sejf na Twoim komputerze.",
+      "lead": "Trzymaj sejf w aplikacji desktopowej Open Password na swoim komputerze.",
+      "sections": [
+        {
+          "h": "Na komputerze, zaszyfrowany",
+          "p": "Aplikacja desktopowa trzyma sejf na Twoim komputerze. Jak zawsze, sejf jest szyfrowany na urządzeniu."
+        },
+        {
+          "h": "Niezależnie od przeglądarki",
+          "p": "Sejf nie jest przywiązany do jednej przeglądarki. Leży w aplikacji na Twoim komputerze."
+        },
+        {
+          "h": "Obok innych sejfów",
+          "p": "Sejfu z komputera możesz używać razem z sejfami leżącymi w innych miejscach przechowywania."
+        }
+      ],
+      "faq": [
+        [
+          "Czy aplikacja desktopowa jest płatna?",
+          "Nie. Open Password jest darmowy i open source."
+        ]
+      ]
+    }
+  ]
+}

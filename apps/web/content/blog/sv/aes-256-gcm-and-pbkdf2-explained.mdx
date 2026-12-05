@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM och PBKDF2: så fungerar krypteringen som skyddar ditt valv"
+description: "Hur ditt huvudlösenord blir till en nyckel, vad 600 000 rundor gör och hur AES-256-GCM skyddar ditt valv – förklarat på enkel svenska."
+date: 2026-11-03
+tags: [kryptering, säkerhet, teknik]
+---
+
+Lösenordshanterare säljs ofta med uttryck som "militärklassad kryptering", utan att mycket sägs om vad det faktiskt innebär. Så här skyddar Open Password ditt valv, i två steg: först skapas en nyckel och sedan krypteras valvet.
+
+## Steg 1: gör om huvudlösenordet till en nyckel (PBKDF2)
+
+Ditt huvudlösenord används inte direkt som krypteringsnyckel. Det omvandlas först till en nyckel med en algoritm som kallas PBKDF2. PBKDF2 upprepar detta arbete medvetet **många gånger**; i Open Password är antalet **600 000 rundor**.
+
+Varför så många? Om en angripare får tag på din valvfil är det enda de kan göra att försöka gissa ditt huvudlösenord. Med 600 000 rundor av arbete per gissning sjunker antalet gissningar de hinner göra per sekund kraftigt. För dig är fördröjningen för kort för att märkas när du öppnar ditt valv.
+
+<Callout>
+OWASP rekommenderar minst 600 000 rundor för PBKDF2-HMAC-SHA256. Rundorna saktar ner en attack, men de kan inte rädda ett svagt huvudlösenord på egen hand – ditt huvudlösenord måste fortfarande vara långt.
+</Callout>
+
+## Steg 2: kryptera valvet (AES-256-GCM)
+
+Med den skapade nyckeln krypteras valvet med **AES-256-GCM**:
+
+- **AES** är världens mest använda krypteringsstandard.
+- **256** är nyckellängden (256 bitar). Med dagens kunskap är det inte praktiskt möjligt att knäcka den med brute force.
+- **GCM**-läget gör att krypteringen, utöver att skydda datan, **också kontrollerar om den har ändrats**. Om någon manipulerar det krypterade valvet märks det när du öppnar det.
+
+## Allt sker på din enhet
+
+Båda stegen sker på din enhet. Endast krypterade filer skickas till lagringsplatsen, oavsett om det är din webbläsare, GitHub eller din egen server. Ditt huvudlösenord lämnar aldrig din enhet och sparas ingenstans.
+
+## Sammanfattning
+
+PBKDF2 gör det långsamt att gissa ditt huvudlösenord, och AES-256-GCM gör ditt valv oläsligt och manipulationssäkert. Tillsammans ser de till att ingen annan än du kan öppna det.

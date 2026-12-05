@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Stocare",
+  "menuIntro": "Alegi tu unde stă seiful tău.",
+  "metaTitle": "Alege unde este stocat seiful tău | Open Password",
+  "metaDescription": "Open Password îți poate păstra seiful în acest browser, în depozitul tău privat GitHub sau GitLab, pe propriul tău server WebDAV precum Nextcloud sau Synology, sau în aplicația desktop.",
+  "h1": "Alegi tu unde stă seiful tău.",
+  "lead": "Indiferent ce alegi, acolo ajung doar fișiere criptate.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "În acest browser",
+      "short": "Nu ajunge nicăieri. Seiful rămâne în acest browser.",
+      "metaTitle": "Stochează-ți seiful în browser | Open Password",
+      "metaDescription": "Open Password îți poate păstra seiful doar în acest browser. Seiful nu este trimis nicăieri și rămâne criptat pe dispozitivul tău.",
+      "h1": "Seiful tău, doar în acest browser.",
+      "lead": "Cea mai simplă opțiune: seiful tău nu ajunge nicăieri și rămâne în acest browser, criptat.",
+      "sections": [
+        {
+          "h": "Nimic de configurat",
+          "p": "Nu ai nevoie de un cont separat, un depozit sau un server. Odată ce instalezi extensia și îți setezi parola principală, seiful este creat în acest browser."
+        },
+        {
+          "h": "Pentru cine este?",
+          "p": "Dacă lucrezi pe un singur calculator, într-un singur browser, aceasta este cea mai simplă opțiune."
+        },
+        {
+          "h": "Te poți muta mai târziu",
+          "p": "Dacă vrei mai târziu să folosești seiful pe alte dispozitive, îl poți exporta și poți trece la o altă stocare."
+        }
+      ],
+      "faq": [
+        [
+          "Un seif din browser se sincronizează pe alte dispozitive?",
+          "Cu această opțiune seiful rămâne doar în acest browser. Pentru mai multe dispozitive, poți alege un depozit sau un server WebDAV."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub sau GitLab",
+      "short": "Ține-l în propriul tău depozit privat.",
+      "metaTitle": "Stochează-ți seiful de parole pe GitHub sau GitLab | Open Password",
+      "metaDescription": "Open Password îți poate păstra seiful în propriul tău depozit privat GitHub sau GitLab. În depozit sunt trimise doar fișiere criptate.",
+      "h1": "Seiful tău, în propriul tău depozit.",
+      "lead": "Ține-ți seiful în propriul tău depozit privat GitHub sau GitLab. Acolo ajung doar fișiere criptate.",
+      "sections": [
+        {
+          "h": "Un loc pe care îl folosești deja",
+          "p": "Mulți dezvoltatori folosesc deja GitHub sau GitLab. Păstrarea seifului într-un depozit privat îți permite să îl muți între dispozitive fără să ai încredere într-un serviciu separat."
+        },
+        {
+          "h": "Doar fișiere criptate în depozit",
+          "p": "Tot ce este trimis către depozit este criptat mai întâi pe dispozitivul tău. Nici măcar cineva care are acces la depozit nu poate citi conținutul."
+        },
+        {
+          "h": "Asigură-te că depozitul este privat",
+          "p": "Chiar dacă fișierele sunt criptate, îți recomandăm să îți ții seiful într-un depozit privat."
+        }
+      ],
+      "faq": [
+        [
+          "Poate cineva cu acces la depozit să îmi vadă parolele?",
+          "Nu. În depozit sunt trimise doar fișiere criptate cu AES-256-GCM pe dispozitivul tău."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "Propriul tău server WebDAV",
+      "short": "Pe propriul tău server, precum Nextcloud sau Synology.",
+      "metaTitle": "Stochează-ți seiful de parole pe Nextcloud sau Synology | Open Password",
+      "metaDescription": "Open Password îți poate păstra seiful pe propriul tău server WebDAV, precum Nextcloud sau Synology. Pe server sunt trimise doar fișiere criptate.",
+      "h1": "Seiful tău, pe propriul tău server.",
+      "lead": "Folosește propriul tău server WebDAV, precum Nextcloud sau Synology. Seiful tău rămâne în întregime sub controlul tău.",
+      "sections": [
+        {
+          "h": "Ce este WebDAV?",
+          "p": "WebDAV este un standard obișnuit pentru citirea și scrierea fișierelor pe un server. Multe sisteme, inclusiv Nextcloud și Synology, îl acceptă."
+        },
+        {
+          "h": "Hardware-ul tău, regulile tale",
+          "p": "Seiful tău rămâne pe propriul tău server, așa că nu depinzi de infrastructura unei terțe companii."
+        },
+        {
+          "h": "Doar fișiere criptate pe server",
+          "p": "Chiar și pe propriul tău server, tot ce este trimis acolo este criptat mai întâi pe dispozitivul tău."
+        }
+      ],
+      "faq": [
+        [
+          "Cu ce servere WebDAV funcționează?",
+          "Cu servere care acceptă WebDAV, precum Nextcloud și Synology."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Aplicație desktop",
+      "short": "Ține-l în aplicația de pe calculatorul tău.",
+      "metaTitle": "Seif de parole pe desktop | Open Password",
+      "metaDescription": "Open Password îți poate păstra seiful în aplicația desktop de pe calculatorul tău. Seiful rămâne criptat pe dispozitivul tău.",
+      "h1": "Seiful tău, pe calculatorul tău.",
+      "lead": "Păstrează-ți seiful în aplicația desktop Open Password de pe calculatorul tău.",
+      "sections": [
+        {
+          "h": "Pe calculatorul tău, criptat",
+          "p": "Aplicația desktop stochează seiful pe calculatorul tău. Ca întotdeauna, seiful este criptat pe dispozitivul tău."
+        },
+        {
+          "h": "Independent de browser",
+          "p": "Seiful tău nu este legat de un singur browser. Trăiește în aplicația de pe calculatorul tău."
+        },
+        {
+          "h": "Alături de celelalte seifuri ale tale",
+          "p": "Poți folosi seiful de pe desktop împreună cu seifuri păstrate în altă stocare."
+        }
+      ],
+      "faq": [
+        [
+          "Aplicația desktop costă ceva?",
+          "Nu. Open Password este gratuit și open source."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "திருத்து"
+  },
+  "genLength": {
+    "message": "நீளம்"
+  },
+  "settingsHeading": {
+    "message": "அமைப்புகள்"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "GitHub ஒத்திசைவு மற்றும் TOTP உடன் கூடிய கிளையன்ட்-சைட் ஜீரோ-நாலெட்ஜ் கடவுச்சொல் மேலாளர்."
+  },
+  "cmdOpenPopup": {
+    "message": "Open Password திறக்கவும்"
+  },
+  "cmdQuickAutofill": {
+    "message": "செயலில் உள்ள தாவலில் தானாக நிரப்பவும்"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — அமைப்புகள்"
+  },
+  "cancel": {
+    "message": "ரத்து செய்"
+  },
+  "ok": {
+    "message": "சரி"
+  },
+  "close": {
+    "message": "மூடு"
+  },
+  "closeWithEsc": {
+    "message": "மூடு (Esc)"
+  },
+  "show": {
+    "message": "காட்டு"
+  },
+  "hide": {
+    "message": "மறை"
+  },
+  "copy": {
+    "message": "நகலெடு"
+  },
+  "copied": {
+    "message": "நகலெடுக்கப்பட்டது"
+  },
+  "save": {
+    "message": "சேமி"
+  },
+  "update": {
+    "message": "புதுப்பி"
+  },
+  "edit": {
+    "message": "திருத்து"
+  },
+  "delete": {
+    "message": "நீக்கு"
+  },
+  "reset": {
+    "message": "மீட்டமை"
+  },
+  "unlock": {
+    "message": "திற"
+  },
+  "fill": {
+    "message": "நிரப்பு"
+  },
+  "signIn": {
+    "message": "உள்நுழை"
+  },
+  "useThisPassword": {
+    "message": "இந்த கடவுச்சொல்லைப் பயன்படுத்து"
+  },
+  "regenerate": {
+    "message": "மீண்டும் உருவாக்கு"
+  },
+  "excludeAmbiguous": {
+    "message": "ஒத்த எழுத்துகள் இல்லாமல்"
+  },
+  "passwordStrengthAria": {
+    "message": "கடவுச்சொல் வலிமை: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "மிக பலவீனம்"
+  },
+  "strengthWeak": {
+    "message": "பலவீனம்"
+  },
+  "strengthMedium": {
+    "message": "நடுத்தரம்"
+  },
+  "strengthStrong": {
+    "message": "வலிமை"
+  },
+  "strengthVeryStrong": {
+    "message": "மிக வலிமை"
+  },
+  "entropyBits": {
+    "message": "~$1 பிட்"
+  },
+  "inlineNoFields": {
+    "message": "இந்தப் பக்கத்தில் நிரப்பக்கூடிய புலம் எதுவும் இல்லை."
+  },
+  "inlineFilled": {
+    "message": "நிரப்பப்பட்டது"
+  },
+  "inlineTotpCopied": {
+    "message": "2FA குறியீடு கிளிப்போர்டுக்கு நகலெடுக்கப்பட்டது"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · திறக்கவும்"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 கணக்குகள்"
+  },
+  "inlineNoUsername": {
+    "message": "(பயனர்பெயர் இல்லை)"
+  },
+  "inlineHideForSession": {
+    "message": "இந்த அமர்வில் $1 க்கு காட்டாதே"
+  },
+  "inlineOtherAccounts": {
+    "message": "மற்ற கணக்குகள் ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "கடவுச்சொல் புதுப்பிக்கப்பட்டது"
+  },
+  "inlineSavedToVault": {
+    "message": "பெட்டகத்தில் சேமிக்கப்பட்டது"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "கடவுச்சொல்லைப் புதுப்பிக்கவா?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "கடவுச்சொல்லைச் சேமிக்கவா?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "சேமிக்க முதன்மைக் கடவுச்சொல்"
+  },
+  "inlineNeverOnSite": {
+    "message": "இந்தத் தளத்தில் ஒருபோதும் வேண்டாம்"
+  },
+  "inlineNotNow": {
+    "message": "இப்போது வேண்டாம்"
+  },
+  "genNoPasswordField": {
+    "message": "கடவுச்சொல் புலம் கிடைக்கவில்லை."
+  },
+  "genTitle": {
+    "message": "வலுவான கடவுச்சொல் பரிந்துரை"
+  },
+  "genSubCopy": {
+    "message": "நிரப்பி, கிளிப்போர்டுக்கு நகலெடுத்து, பதிவின்போது சேமிக்கும்"
+  },
+  "genSubNoCopy": {
+    "message": "நிரப்பி, பதிவின்போது சேமிக்கும்"
+  },
+  "genUsePasswordTitle": {
+    "message": "இந்தக் கடவுச்சொல்லைப் பயன்படுத்து"
+  },
+  "genFilled": {
+    "message": "நிரப்பப்பட்டது"
+  },
+  "genFilledAndCopied": {
+    "message": "நிரப்பி நகலெடுக்கப்பட்டது"
+  },
+  "genUse": {
+    "message": "பயன்படுத்து"
+  },
+  "otpClickToFill": {
+    "message": "நிரப்பக் கிளிக் செய்யவும்"
+  },
+  "otpNoCodeField": {
+    "message": "இந்தப் பக்கத்தில் குறியீட்டுப் புலம் கிடைக்கவில்லை."
+  },
+  "otpFilled": {
+    "message": "குறியீடு நிரப்பப்பட்டது"
+  },
+  "otpTitle": {
+    "message": "இரு-காரணி அங்கீகாரக் குறியீடு"
+  },
+  "otpMasterPwToView": {
+    "message": "குறியீட்டைக் காண முதன்மைக் கடவுச்சொல்"
+  },
+  "pkSavedToVault": {
+    "message": "கடவுவிசை பெட்டகத்தில் சேமிக்கப்பட்டது"
+  },
+  "pkSignedIn": {
+    "message": "கடவுவிசை மூலம் உள்நுழைந்தீர்கள்"
+  },
+  "pkSavePrompt": {
+    "message": "கடவுவிசையைச் சேமிக்கவா?"
+  },
+  "pkSignInTitle": {
+    "message": "கடவுவிசை மூலம் உள்நுழை"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · பெட்டகம் பூட்டப்பட்டுள்ளது"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "முதன்மை கடவுச்சொல்"
+  },
+  "pkSaveDescription": {
+    "message": "கடவுவிசை மறையாக்கப்பட்டு உங்கள் பெட்டகத்தில் சேமிக்கப்பட்டு, உங்கள் எல்லாச் சாதனங்களிலும் ஒத்திசைக்கப்படும்."
+  },
+  "pkUseAnotherDevice": {
+    "message": "வேறு சாதனத்தைப் பயன்படுத்து"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "இந்தத் தளத்திற்கான கடவுவிசை பெட்டகத்தில் இல்லை."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "வேறு சாதனம் அல்லது பாதுகாப்பு விசையைப் பயன்படுத்து"
+  },
+  "totpSecondsLeft": {
+    "message": "$1 வினாடிகள் உள்ளன"
+  },
+  "totpSecondsShort": {
+    "message": "$1 வி"
+  },
+  "totpCopyCode": {
+    "message": "2FA குறியீட்டை நகலெடு"
+  },
+  "storageLocalTitle": {
+    "message": "இந்தச் சாதனம்"
+  },
+  "storageLocalSub": {
+    "message": "ஒத்திசைவு இல்லை"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "தனிப்பட்ட களஞ்சியம்"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / சொந்தச் சேவையகம்"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "டெஸ்க்டாப்"
+  },
+  "storageDesktopSub": {
+    "message": "உள்ளூர்ச் சேவையக ஒத்திசைவு"
+  },
+  "storageLocalNotice": {
+    "message": "பெட்டகம் இந்த உலாவியில் மட்டும் மறையாக்கப்பட்டுச் சேமிக்கப்படுகிறது. இது மற்ற சாதனங்களுடன் ஒத்திசைக்கப்படாது; உலாவித் தரவை அழித்தால் பெட்டகம் நீக்கப்படும்."
+  },
+  "storageGithubRepoLabel": {
+    "message": "தனிப்பட்ட களஞ்சியம்"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "நுண்ணிய டோக்கன்"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: படித்தல் மற்றும் எழுதுதல்"
+  },
+  "storageBranchLabel": {
+    "message": "கிளை"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "GitLab URL"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "தனிப்பட்ட திட்டம்"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "திட்ட அணுகல் டோக்கன்"
+  },
+  "storageGitlabTokenHint": {
+    "message": "api வரம்பு, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "கோப்புறை URL"
+  },
+  "storageUsernameLabel": {
+    "message": "பயனர்பெயர்"
+  },
+  "storagePasswordLabel": {
+    "message": "கடவுச்சொல்"
+  },
+  "storageWebdavPassHint": {
+    "message": "முடிந்தால் ஆப் கடவுச்சொல்"
+  },
+  "storageDesktopNotice": {
+    "message": "டெஸ்க்டாப் ஆப் மூடியிருக்கும்போது உள்ளூர் மறையாக்கத் தேக்ககத்துடன் இயங்கும்; திறக்கும்போது தானாக ஒத்திசைக்கும்."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "உள்ளூர்ச் சேவையக URL"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "இணைப்பு டோக்கன்"
+  },
+  "storageOptionalHint": {
+    "message": "விருப்பத்தேர்வு"
+  },
+  "storageCurrentBadge": {
+    "message": "தற்போதைய"
+  },
+  "storageOriginDenied": {
+    "message": "$1 க்கான அணுகல் அனுமதி மறுக்கப்பட்டது."
+  },
+  "storageChangeTitle": {
+    "message": "சேமிப்பிடத்தை மாற்று"
+  },
+  "storageCurrentLabel": {
+    "message": "தற்போதைய:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "பெட்டகத்தை $1 க்கு மாற்றவா?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "ஒத்திசைவு அணைக்கப்படும்; பெட்டகம் இந்தச் சாதனத்தில் மட்டும் இருக்கும். பழைய சேமிப்பிடத்தில் உள்ள மறையாக்க நகல் நீக்கப்படாது."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "எல்லா மறையாக்க உள்ளீடுகளும் புதிய சேமிப்பிடத்தில் பதிவேற்றப்படும். பழைய நகல் நீக்கப்படாது; உங்கள் மற்ற சாதனங்களைப் புதிய சேமிப்பிடத்துடன் இணைக்க வேண்டும்."
+  },
+  "storageMoveAction": {
+    "message": "நகர்த்து"
+  },
+  "storageMasterPwHint": {
+    "message": "உறுதிப்படுத்த"
+  },
+  "storageMoving": {
+    "message": "நகர்த்துகிறது…"
+  },
+  "storageMoveButton": {
+    "message": "பெட்டகத்தை நகர்த்து"
+  },
+  "resetDeviceTitle": {
+    "message": "இந்தச் சாதனத்தை மீட்டமைக்கவா?"
+  },
+  "resetDeviceMsg": {
+    "message": "இந்தச் சாதனத்தின் உள்ளூர்த் தேக்ககமும் அமைப்புகளும் நீக்கப்படும். தொலைச் சேமிப்பிடப் பெட்டகம் பாதிக்கப்படாது; அதே அமைப்புகள் மற்றும் முதன்மைக் கடவுச்சொல்லுடன் மீண்டும் இணையலாம்."
+  },
+  "vaultLocked": {
+    "message": "பெட்டகம் பூட்டப்பட்டுள்ளது"
+  },
+  "desktopOnline": {
+    "message": "● டெஸ்க்டாப் சேவையகம் இணைந்துள்ளது"
+  },
+  "desktopOffline": {
+    "message": "○ டெஸ்க்டாப் ஆஃப்லைன் (உள்ளூர்த் தேக்ககம்)"
+  },
+  "derivingKey": {
+    "message": "விசை உருவாக்கப்படுகிறது (600,000 PBKDF2 சுற்றுகள்)…"
+  },
+  "resetThisDevice": {
+    "message": "இந்தச் சாதனத்தை மீட்டமை"
+  },
+  "setupPasswordsMismatch": {
+    "message": "கடவுச்சொற்கள் பொருந்தவில்லை."
+  },
+  "setupZeroKnowledge": {
+    "message": "பூஜ்ய-அறிவுக் கடவுச்சொல் நிர்வாகி"
+  },
+  "setupStorageLocation": {
+    "message": "சேமிப்பிட இருப்பிடம்"
+  },
+  "setupCryptoNote": {
+    "message": "எல்லாத் தரவும் உங்கள் சாதனத்தில் மறையாக்கப்படுகிறது."
+  },
+  "setupTitle": {
+    "message": "$1 அமைப்பு"
+  },
+  "setupNewVault": {
+    "message": "புதிய பெட்டகம்"
+  },
+  "setupExistingVault": {
+    "message": "ஏற்கெனவே உள்ள பெட்டகம்"
+  },
+  "setupMasterPwHint": {
+    "message": "குறைந்தது 12 எழுத்துகள்"
+  },
+  "setupMasterPwConfirm": {
+    "message": "முதன்மைக் கடவுச்சொல் (மீண்டும்)"
+  },
+  "setupMasterPwWarning": {
+    "message": "உங்கள் முதன்மைக் கடவுச்சொல் எங்கும் அனுப்பப்படாது, மீட்கவும் முடியாது. மறந்தால் உங்கள் தரவை அணுக முடியாது."
+  },
+  "setupDerivingKey": {
+    "message": "விசை உருவாக்கப்படுகிறது…"
+  },
+  "setupCreateVault": {
+    "message": "பெட்டகத்தை உருவாக்கு"
+  },
+  "setupConnectVault": {
+    "message": "பெட்டகத்துடன் இணை"
+  },
+  "healthTitle": {
+    "message": "கடவுச்சொல் பாதுகாப்பு"
+  },
+  "healthAnalyzedCount": {
+    "message": "$1 பதிவுகள் பகுப்பாய்வு செய்யப்பட்டன"
+  },
+  "healthWeakTitle": {
+    "message": "பலவீனமான கடவுச்சொற்கள் ($1)"
+  },
+  "healthNoWeak": {
+    "message": "பலவீனமான கடவுச்சொல் எதுவும் இல்லை."
+  },
+  "healthReusedTitle": {
+    "message": "மீண்டும் பயன்படுத்தப்பட்டவை ($1 குழுக்கள்)"
+  },
+  "healthNoReused": {
+    "message": "எல்லாக் கடவுச்சொற்களும் தனித்துவமானவை."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 கணக்குகள் ஒரே கடவுச்சொல்லைப் பயன்படுத்துகின்றன"
+  },
+  "healthMissing2faTitle": {
+    "message": "2FA இல்லை ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "எல்லாக் கணக்குகளிலும் 2FA அல்லது கடவுவிசை உள்ளது."
+  },
+  "healthEditArrow": {
+    "message": "திருத்து →"
+  },
+  "editorNotTotpQr": {
+    "message": "கிடைத்த QR குறியீடு 2FA (otpauth) குறியீடு அல்ல."
+  },
+  "editorNoActiveTab": {
+    "message": "செயலில் உள்ள தாவல் கிடைக்கவில்லை."
+  },
+  "editorTitlePlaceholder": {
+    "message": "தலைப்பு"
+  },
+  "editorRemoveFavorite": {
+    "message": "பிடித்தவற்றிலிருந்து அகற்று"
+  },
+  "editorAddFavorite": {
+    "message": "பிடித்தவற்றில் சேர்"
+  },
+  "editorUsernameLabel": {
+    "message": "பயனர்பெயர்"
+  },
+  "editorGeneratePassword": {
+    "message": "கடவுச்சொல்லை உருவாக்கு"
+  },
+  "editorWebsitesLabel": {
+    "message": "இணையதளங்கள்"
+  },
+  "editorWebsitesHint": {
+    "message": "ஒரு வரிக்கு ஒரு முகவரி"
+  },
+  "editorTotpLabel": {
+    "message": "இரு-காரணி அங்கீகாரம்"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// அல்லது Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "திரையிலிருந்து QR ஸ்கேன் செய்"
+  },
+  "editorScanQrPage": {
+    "message": "பக்கத்தில் உள்ள QR குறியீட்டை ஸ்கேன் செய்"
+  },
+  "editorPickQrPage": {
+    "message": "அல்லது பக்கத்தில் QR-ஐத் தேர்ந்தெடு / அதைச் சுற்றிப் பகுதியை வரை"
+  },
+  "editorNotesLabel": {
+    "message": "குறிப்புகள்"
+  },
+  "editorAddToVault": {
+    "message": "பெட்டகத்தில் சேர்"
+  },
+  "filterAll": {
+    "message": "எல்லா உள்ளீடுகளும்"
+  },
+  "filterFav": {
+    "message": "பிடித்தவை"
+  },
+  "filterTotp": {
+    "message": "இரு-காரணி அங்கீகாரம்"
+  },
+  "filterTrash": {
+    "message": "குப்பை"
+  },
+  "sortUpdated": {
+    "message": "சமீபத்தில் புதுப்பித்தது"
+  },
+  "sortTitle": {
+    "message": "பெயர்படி"
+  },
+  "sortCreated": {
+    "message": "உருவாக்கிய தேதி"
+  },
+  "relJustNow": {
+    "message": "இப்போதுதான்"
+  },
+  "detailRestore": {
+    "message": "மீட்டெடு"
+  },
+  "detailPermanentDelete": {
+    "message": "நிரந்தரமாக நீக்கு"
+  },
+  "detailMore": {
+    "message": "மேலும்"
+  },
+  "detailCopyPassword": {
+    "message": "கடவுச்சொல்லை நகலெடு"
+  },
+  "detailUsername": {
+    "message": "பயனர்பெயர்"
+  },
+  "detailPasskey": {
+    "message": "கடவுவிசை"
+  },
+  "detailTotp": {
+    "message": "ஒருமுறைக் குறியீடு"
+  },
+  "detailPasswordStrength": {
+    "message": "கடவுச்சொல் வலிமை"
+  },
+  "detailWebsite": {
+    "message": "இணையதளம்"
+  },
+  "detailOpenInNewTab": {
+    "message": "புதிய தாவலில் திற"
+  },
+  "detailPasswordHistory": {
+    "message": "கடவுச்சொல் வரலாறு ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "நகலெடுக்கக் கிளிக் செய்யவும்"
+  },
+  "detailLastModified": {
+    "message": "கடைசியாக மாற்றியது"
+  },
+  "detailCreated": {
+    "message": "உருவாக்கியது"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "\"$1\" ஐ நிரந்தரமாக நீக்கவா?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "\"$1\" ஐ குப்பைக்கு நகர்த்தவா?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "உள்ளீடு நிரந்தரமாக நீக்கப்படும். இதைத் திரும்பப் பெற முடியாது."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "உள்ளீடு குப்பைக்கு நகர்த்தப்படும்; பிறகு மீட்டெடுக்கலாம் அல்லது நிரந்தரமாக நீக்கலாம்."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "குப்பைக்கு நகர்த்து"
+  },
+  "ctxFillPage": {
+    "message": "பக்கத்தில் நிரப்பு"
+  },
+  "ctxCopyUsername": {
+    "message": "பயனர்பெயரை நகலெடு"
+  },
+  "ctxCopyTotp": {
+    "message": "2FA குறியீட்டை நகலெடு"
+  },
+  "ctxOpenSite": {
+    "message": "தளத்தைத் திற"
+  },
+  "vaultNewEntry": {
+    "message": "புதிய உள்ளீடு"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "உள்ளீடுகளைத் தேடு"
+  },
+  "vaultMenu": {
+    "message": "மெனு"
+  },
+  "vaultDesktopConnected": {
+    "message": "டெஸ்க்டாப் இணைந்துள்ளது"
+  },
+  "vaultLastSync": {
+    "message": "கடைசி ஒத்திசைவு $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "இன்னும் ஒத்திசைக்கப்படவில்லை"
+  },
+  "vaultSyncNow": {
+    "message": "இப்போது ஒத்திசை"
+  },
+  "vaultLock": {
+    "message": "பூட்டு"
+  },
+  "vaultSettings": {
+    "message": "அமைப்புகள்"
+  },
+  "vaultAutoSubmit": {
+    "message": "நிரப்பிய பின் தானாகச் சமர்ப்பி"
+  },
+  "vaultFilterAria": {
+    "message": "வடிகட்டி"
+  },
+  "vaultTagsGroup": {
+    "message": "குறிச்சொற்கள்"
+  },
+  "vaultSortAria": {
+    "message": "வரிசைப்படுத்து"
+  },
+  "vaultSortTitle": {
+    "message": "வரிசைப்படுத்து: $1"
+  },
+  "vaultForThisSite": {
+    "message": "இந்தத் தளத்திற்கு"
+  },
+  "vaultResultsCount": {
+    "message": "முடிவுகள் · $1"
+  },
+  "vaultNoMatches": {
+    "message": "பொருந்தும் உள்ளீடுகள் இல்லை"
+  },
+  "vaultNoEntries": {
+    "message": "இன்னும் உள்ளீடுகள் இல்லை"
+  },
+  "vaultTabGenerator": {
+    "message": "கடவுச்சொல்லை உருவாக்கு"
+  },
+  "vaultTabSecurity": {
+    "message": "பாதுகாப்பு"
+  },
+  "vaultGenSubtitle": {
+    "message": "உங்கள் சாதனத்தில் மறைகுறியியல் சீரற்ற தன்மையுடன் உருவாக்கப்படுகிறது"
+  },
+  "vaultSelectEntry": {
+    "message": "ஓர் உள்ளீட்டைத் தேர்ந்தெடு"
+  },
+  "vaultOrAddNew": {
+    "message": "அல்லது + மூலம் புதியதைச் சேர்"
+  },
+  "optionsCloseTab": {
+    "message": "தாவலை மூடு"
+  },
+  "settingsBackToVault": {
+    "message": "← பெட்டகத்திற்குத் திரும்பு"
+  },
+  "settingsTabGeneral": {
+    "message": "பொது"
+  },
+  "settingsTabSecurity": {
+    "message": "பாதுகாப்பு"
+  },
+  "settingsTabImport": {
+    "message": "இறக்குமதி"
+  },
+  "settingsTabExport": {
+    "message": "ஏற்றுமதி"
+  },
+  "settingsTabStorage": {
+    "message": "சேமிப்பிடம்"
+  },
+  "settingsTabDevice": {
+    "message": "சாதனம்"
+  },
+  "autoLockNever": {
+    "message": "பூட்டும் வரை (முடக்கம்)"
+  },
+  "autoLock1m": {
+    "message": "1 நிமிடம்"
+  },
+  "autoLock5m": {
+    "message": "5 நிமிடங்கள்"
+  },
+  "autoLock15m": {
+    "message": "15 நிமிடங்கள்"
+  },
+  "autoLock30m": {
+    "message": "30 நிமிடங்கள்"
+  },
+  "autoLock60m": {
+    "message": "60 நிமிடங்கள்"
+  },
+  "clipOff": {
+    "message": "முடக்கம்"
+  },
+  "clip15s": {
+    "message": "15 விநாடிகள்"
+  },
+  "clip30s": {
+    "message": "30 விநாடிகள்"
+  },
+  "clip60s": {
+    "message": "60 விநாடிகள்"
+  },
+  "settingsImportEmpty": {
+    "message": "கோப்பில் இறக்குமதி செய்ய உள்ளீடுகள் இல்லை."
+  },
+  "settingsImportSuccess": {
+    "message": "$1 பதிவுகள் வெற்றிகரமாக இறக்குமதி செய்யப்பட்டன."
+  },
+  "settingsNewPwTooShort": {
+    "message": "புதிய முதன்மைக் கடவுச்சொல் குறைந்தது 12 எழுத்துகள் இருக்க வேண்டும்."
+  },
+  "settingsNewPwMismatch": {
+    "message": "புதிய கடவுச்சொற்கள் பொருந்தவில்லை."
+  },
+  "settingsRekeySuccess": {
+    "message": "முதன்மைக் கடவுச்சொல் புதுப்பிக்கப்பட்டு பெட்டகம் மீண்டும் மறையாக்கப்பட்டது."
+  },
+  "settingsResetMsg": {
+    "message": "உலாவியின் மறையாக்கத் தேக்ககமும் அமர்வும் அழிக்கப்படும். தொலைச் சேமிப்பிடப் பெட்டகம் (GitHub, GitLab, WebDAV அல்லது டெஸ்க்டாப்) நீக்கப்படாது; உள்ளூர்ப் பெட்டகம் என்றால் உள்ளீடுகள் நிரந்தரமாக நீக்கப்படும்."
+  },
+  "settingsResetConfirm": {
+    "message": "சாதனத்தை மீட்டமை"
+  },
+  "settingsLocalVault": {
+    "message": "உள்ளூர்ப் பெட்டகம்"
+  },
+  "settingsTheme": {
+    "message": "தீம்"
+  },
+  "settingsThemeAuto": {
+    "message": "தானியங்கு"
+  },
+  "settingsThemeDark": {
+    "message": "இருண்ட"
+  },
+  "settingsThemeLight": {
+    "message": "வெளிர்"
+  },
+  "settingsAutofill": {
+    "message": "தானியங்கு நிரப்புதல்"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "உள்நுழைவு விவரங்களை நிரப்பு"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "பக்கத்தில் உள்ள அட்டை மூலம் சேமித்த பயனர்பெயர்களையும் கடவுச்சொற்களையும் விரைவாக நிரப்புங்கள்."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "2FA (TOTP) நிரப்பு"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "இரு-காரணி அங்கீகாரப் புலங்களில் ஒருமுறைக் குறியீடுகளைத் தானாகப் பரிந்துரை."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "2FA குறியீட்டைத் தானாக நகலெடு"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "உள்நுழைவை நிரப்பிய பின் 2FA குறியீடு இருந்தால் கிளிப்போர்டுக்கு நகலெடு."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "பயனர்பெயர், கடவுச்சொல் நிரப்பிய பின் உள்நுழை பொத்தானைத் தானாக அழுத்து."
+  },
+  "settingsAutoSave": {
+    "message": "தானியங்குச் சேமிப்பு"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "சேமிக்க, புதுப்பிக்கக் கேள்"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "புதிய உள்நுழைவு அல்லது கடவுச்சொல் மாற்றம் கண்டறியப்பட்டால் பெட்டகத்தில் சேமிக்கக் கேள்."
+  },
+  "settingsAutoSuggest": {
+    "message": "கடவுச்சொல் பரிந்துரைகள்"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "பதிவுப் படிவங்களில் கடவுச்சொல் பரிந்துரை"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "புதிய கடவுச்சொல் புலங்களில் வலுவான கடவுச்சொல் உருவாக்கி அட்டையைக் காட்டு."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "உருவாக்கிய கடவுச்சொல்லை நகலெடு"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "பக்க உருவாக்கி நிரப்பும் கடவுச்சொற்களைத் தானாகக் கிளிப்போர்டுக்கு நகலெடு."
+  },
+  "settingsPasskeys": {
+    "message": "கடவுவிசைகள்"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "கடவுவிசைகளைச் சேமி"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "இணையதளம் புதிய கடவுவிசையை உருவாக்க விரும்பும்போது பெட்டகத்தில் சேமிக்க வழங்கு."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "கடவுவிசை மூலம் உள்நுழை"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "சேமித்த கடவுவிசைகளுடன் ஒரே கிளிக்கில் அங்கீகாரம் வழங்கு."
+  },
+  "settingsAppearance": {
+    "message": "தோற்றம்"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "தள ஐகான்களைக் (favicon) காட்டு"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "உலாவியின் உள்ளூர்த் தேக்ககத்திலிருந்து தள ஐகான்களைக் காட்டு."
+  },
+  "settingsPauseListTitle": {
+    "message": "இடைநிறுத்தப் பட்டியல்"
+  },
+  "settingsPauseListSub": {
+    "message": "தானியங்கு நிரப்புதல், பரிந்துரைகள், தானியங்குச் சேமிப்பு இயங்காத டொமைன்கள்"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "டொமைனைச் சேர்"
+  },
+  "settingsRemoveHostAria": {
+    "message": "$1 ஐ நீக்கு"
+  },
+  "settingsShortcuts": {
+    "message": "விசைப்பலகைக் குறுக்குவழிகள்"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "ஒதுக்கப்படவில்லை"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "குறுக்குவழிகளை அமை"
+  },
+  "settingsAutoLock": {
+    "message": "தானியங்கு பூட்டு"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "நீங்கள் பூட்டும் வரை பெட்டகம் திறந்தே இருக்கும் (உலாவி மூடினாலும்)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "அமைத்த செயலற்ற நேரத்திற்குப் பின் பெட்டகம் தானாகப் பூட்டப்படும்."
+  },
+  "settingsAutoLockAria": {
+    "message": "தானியங்கு பூட்டு நேரம்"
+  },
+  "settingsClipboardClear": {
+    "message": "கிளிப்போர்டைத் தானாக அழி"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "நகலெடுத்த கடவுச்சொற்கள், TOTP குறியீடுகள் நேரம் முடிந்ததும் கிளிப்போர்டிலிருந்து அகற்றப்படும்."
+  },
+  "settingsClipboardClearAria": {
+    "message": "கிளிப்போர்டு அழிப்பு நேரம்"
+  },
+  "settingsChangeMasterPw": {
+    "message": "முதன்மைக் கடவுச்சொல்லை மாற்று"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "தற்போதைய முதன்மைக் கடவுச்சொல்"
+  },
+  "settingsNewMasterPw": {
+    "message": "புதிய முதன்மைக் கடவுச்சொல்"
+  },
+  "settingsNewPwRepeat": {
+    "message": "புதிய கடவுச்சொல் (மீண்டும்)"
+  },
+  "settingsImportTitle": {
+    "message": "வேறு கடவுச்சொல் நிர்வாகியிலிருந்து இறக்குமதி"
+  },
+  "settingsImportDesc": {
+    "message": "Proton Pass (CSV அல்லது மறையாக்கமில்லா JSON), Bitwarden, Chrome / Edge அல்லது Open Password ஏற்றுமதிக் கோப்பைத் தேர்ந்தெடுக்கவும். TOTP குறியீடுகளும் குறிச்சொற்களும் தானாக இறக்குமதியாகும்."
+  },
+  "settingsChooseFile": {
+    "message": "கோப்பைத் தேர்ந்தெடு (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "பெட்டகத்தை ஏற்றுமதி செய் ($1 பதிவுகள்)"
+  },
+  "settingsExportDesc": {
+    "message": "எல்லா உள்ளீடுகளும் மறையாக்கமில்லா CSV அல்லது JSON கோப்பாகப் பதிவிறக்கப்படும். கோப்பைப் பாதுகாப்பான இடத்தில் வைக்கவும்."
+  },
+  "settingsDownloadCsv": {
+    "message": "CSV ஆகப் பதிவிறக்கு"
+  },
+  "settingsDownloadJson": {
+    "message": "JSON ஆகப் பதிவிறக்கு"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "சேமிப்பிடம் மற்றும் ஒத்திசைவு"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "பெட்டகத்தை GitHub, GitLab, WebDAV, டெஸ்க்டாப் அல்லது உள்ளூர்ச் சேமிப்பிடத்திற்கு நகர்த்தலாம்."
+  },
+  "settingsDangerZone": {
+    "message": "ஆபத்துப் பகுதி"
+  },
+  "settingsResetDesc": {
+    "message": "உலாவியின் உள்ளூர்த் தேக்ககத்தையும் சேமித்த உள்ளமைவையும் அழிக்கும்."
+  },
+  "errMasterPwMin": {
+    "message": "முதன்மைக் கடவுச்சொல் குறைந்தது 12 எழுத்துகள் இருக்க வேண்டும்."
+  },
+  "errLocalOnlyNew": {
+    "message": "\"இந்தச் சாதனம்\" விருப்பத்தைப் புதிய பெட்டகம் உருவாக்கும்போது மட்டுமே பயன்படுத்தலாம்."
+  },
+  "errNoWriteAccess": {
+    "message": "இந்தக் கணக்கிற்குச் சேமிப்பிடத்தில் எழுத அனுமதி இல்லை."
+  },
+  "errNoWriteAccessNew": {
+    "message": "இந்தக் கணக்கிற்குப் புதிய சேமிப்பிடத்தில் எழுத அனுமதி இல்லை."
+  },
+  "errTargetVaultExists": {
+    "message": "தேர்ந்தெடுத்த சேமிப்பிடத்தில் ஏற்கெனவே பெட்டகம் உள்ளது. காலியான களஞ்சியம் அல்லது கோப்புறையைத் தேர்ந்தெடுக்கவும்."
+  },
+  "errEntryNotFound": {
+    "message": "உள்ளீடு கிடைக்கவில்லை."
+  },
+  "errTabUrlReadFailed": {
+    "message": "தாவல் URL-ஐப் படிக்க முடியவில்லை. பக்கத்தைப் புதுப்பித்து மீண்டும் முயலவும்."
+  },
+  "errEntrySiteMismatch": {
+    "message": "இந்த உள்ளீடு தற்போதைய தள முகவரியுடன் பொருந்தவில்லை."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "பாதுகாப்புக்காக, தானியங்கு நிரப்புதல் HTTPS பக்கங்களில் மட்டுமே இயங்கும்."
+  },
+  "errPasskeyNotFound": {
+    "message": "கடவுவிசை கிடைக்கவில்லை."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "இந்தக் கடவுவிசை தளத்தின் அனுமதிப் பட்டியலில் இல்லை."
+  },
+  "errPageNotAutofillable": {
+    "message": "இந்தப் பக்கத்தில் நிரப்ப முடியாது."
+  },
+  "errAutoLockRange": {
+    "message": "0 (முடக்கம்) அல்லது 1 முதல் 240 நிமிடங்களுக்குள் இருக்க வேண்டும்."
+  },
+  "errClipboardRange": {
+    "message": "0 (முடக்கம்) அல்லது 10 முதல் 300 விநாடிகளுக்குள் இருக்க வேண்டும்."
+  },
+  "errInvalidDomain": {
+    "message": "சரியான டொமைனை உள்ளிடவும் (எ.கா. example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "இந்த உள்ளீட்டில் 2FA இல்லை."
+  },
+  "errQrNotFoundInArea": {
+    "message": "தேர்ந்தெடுத்த பகுதியில் QR குறியீடு இல்லை."
+  },
+  "errQrCaptureFailed": {
+    "message": "திரைப்பிடிப்பு எடுக்க முடியவில்லை. நீட்டிப்பு ஐகானைக் கிளிக் செய்து மீண்டும் முயலவும்."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "இந்தப் பக்கத்தின் திரைப்பிடிப்பு எடுக்க முடியவில்லை. (Chrome உள் பக்கங்களில் இயங்காது.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "திரைப்பிடிப்புத் தரவு தவறானது."
+  },
+  "errBackgroundNoResponse": {
+    "message": "பின்னணிச் சேவையிலிருந்து பதில் இல்லை."
+  },
+  "qrPickerTip": {
+    "message": "QR குறியீட்டைக் கிளிக் செய்யவும் அல்லது பகுதியை வரையவும் · ரத்து செய்ய Esc"
+  },
+  "vaultDefaultName": {
+    "message": "தனிப்பட்ட"
+  },
+  "errVaultDefaultRemove": {
+    "message": "முதல் பெட்டகத்தைச் சாதனத்தை மீட்டமைப்பதன் மூலம் மட்டுமே அகற்ற முடியும்."
+  },
+  "vaultsTitle": {
+    "message": "பெட்டகங்கள்"
+  },
+  "vaultsAdd": {
+    "message": "பெட்டகத்தைச் சேர்"
+  },
+  "vaultsAddHint": {
+    "message": "இன்னொரு பெட்டகத்தை இணையுங்கள், உதாரணமாக அதே சேமிப்பிடத்தில் பகிரப்பட்ட குழுப் பெட்டகம்."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "பெட்டகப் பெயர், எ.கா. குழு"
+  },
+  "vaultsRemove": {
+    "message": "இந்தச் சாதனத்திலிருந்து அகற்று"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "“$NAME$” ஐ இந்தச் சாதனத்திலிருந்து அகற்றவா? அதன் சேமிப்பிடத் தரவு நீக்கப்படாது.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "மறுபெயரிடு"
+  },
+  "vaultsNotSetUp": {
+    "message": "அமைக்கப்படவில்லை"
+  },
+  "vaultsCancelAdd": {
+    "message": "ரத்துசெய்"
+  },
+  "vaultsActive": {
+    "message": "செயலில்"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "எல்லாப் பெட்டகங்களிலும் தேடு"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "பெட்டகத்தை மாற்றும்போது மற்றவை திறந்தே இருக்கும்; உள்நுழைவுகள் திறந்த எல்லாப் பெட்டகங்களிலிருந்தும் நிரப்பப்படும்."
+  },
+  "inlineSaveLogin": {
+    "message": "உள்நுழைவைச் சேமி"
+  },
+  "inlineUpdateLogin": {
+    "message": "உள்நுழைவைப் புதுப்பி"
+  },
+  "inlineVault": {
+    "message": "பெட்டகம்"
+  },
+  "inlinePasswordLabel": {
+    "message": "கடவுச்சொல்"
+  },
+  "inlineMoreOptions": {
+    "message": "மேலும் விருப்பங்கள்"
+  },
+  "vaultsAll": {
+    "message": "அனைத்தும்"
+  },
+  "vaultsOpen": {
+    "message": "திறந்தது"
+  },
+  "vaultsLocked": {
+    "message": "பூட்டியது"
+  },
+  "vaultsCount": {
+    "message": "$1 உருப்படிகள்"
+  },
+  "vaultsSwitchTo": {
+    "message": "மாற்று"
+  },
+  "vaultsSettingsDesc": {
+    "message": "இந்தச் சாதனத்துடன் இணைந்த பெட்டகங்கள். நீங்கள் வேறொன்றைத் தேர்ந்தெடுக்காவிட்டால் புதிய உருப்படிகள் இயல்புப் பெட்டகத்திற்குச் செல்லும். ஒவ்வொரு பெட்டகத்திற்கும் தனிச் சேமிப்பிடமும் முதன்மைக் கடவுச்சொல்லும் உண்டு; மற்ற அமைப்புகள் பொதுவானவை."
+  },
+  "vaultsBehavior": {
+    "message": "நடத்தை"
+  },
+  "vaultsCountDevice": {
+    "message": "இந்தச் சாதனத்தில் $1 பெட்டகங்கள்"
+  },
+  "vaultsDefault": {
+    "message": "இயல்பு"
+  },
+  "vaultsMakeDefault": {
+    "message": "இயல்பாக்கு"
+  },
+  "pkSaveTo": {
+    "message": "கடவுவிசையைச் சேமி"
+  },
+  "inlineAccount": {
+    "message": "கணக்கு"
+  },
+  "inlineSite": {
+    "message": "தளம்"
+  },
+  "detailEmail": {
+    "message": "மின்னஞ்சல்"
+  },
+  "editorPasskeysLabel": {
+    "message": "கடவுவிசைகள்"
+  },
+  "editorPasskeysHint": {
+    "message": "அகற்றுதல் சேமிக்கும்போது நடைமுறைக்கு வரும். சேர்க்க, தளத்தைத் திறந்து கணக்கு அமைப்புகளில் கடவுவிசையை உருவாக்குங்கள்; அது இங்கே தானாகச் சேமிக்கப்படும்."
+  },
+  "editorPasskeysEmpty": {
+    "message": "இந்தக் கணக்கில் கடவுவிசை இல்லை"
+  },
+  "editorPasskeyRemove": {
+    "message": "கடவுவிசையை அகற்று"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "இந்தக் கடவுவிசை இனி Open Password மூலம் $1 க்கு இயங்காது. தளத்தின் கணக்கு அமைப்புகளிலிருந்தும் அகற்றுங்கள்."
+  },
+  "editorPasskeyAdd": {
+    "message": "கடவுவிசை சேர்க்கத் தளத்தைத் திற"
+  },
+  "emptyVaultTitle": {
+    "message": "பெட்டகத்தைக் காலியாக்கு"
+  },
+  "emptyVaultDesc": {
+    "message": "குப்பை உட்படப் பெட்டகத்தின் எல்லா உருப்படிகளையும் நிரந்தரமாக நீக்கும். ஒத்திசைந்த சேமிப்பிடமும் காலியாக்கப்படும்."
+  },
+  "emptyVaultButton": {
+    "message": "காலியாக்கு…"
+  },
+  "emptyStepWarn": {
+    "message": "எச்சரிக்கை"
+  },
+  "emptyStepName": {
+    "message": "பெட்டகப் பெயர்"
+  },
+  "emptyStepPassword": {
+    "message": "முதன்மைக் கடவுச்சொல்"
+  },
+  "emptyWarn1": {
+    "message": "இந்தப் பெட்டகத்தின் எல்லா உள்நுழைவுகள், குறிப்புகள், 2FA குறியீடுகள், கடவுவிசைகள் நிரந்தரமாக நீக்கப்படும்."
+  },
+  "emptyWarn2": {
+    "message": "நீக்குதல் சேமிப்பிடத்துடன் ஒத்திசைக்கப்படும், எனவே மற்ற சாதனங்களும் குழு உறுப்பினர்களும் இந்த உருப்படிகளை இழப்பார்கள்."
+  },
+  "emptyWarn3": {
+    "message": "இதைத் திரும்பப் பெற முடியாது. ஏதேனும் தேவைப்படலாம் என்றால் முதலில் காப்புப்பிரதியை ஏற்றுமதி செய்யுங்கள்."
+  },
+  "emptyTypeName": {
+    "message": "தொடர, பெட்டகப் பெயரைத் தட்டச்சு செய்யுங்கள்: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "உறுதிப்படுத்த $1 இன் முதன்மைக் கடவுச்சொல்லை உள்ளிடுங்கள்."
+  },
+  "emptyNext": {
+    "message": "அடுத்து"
+  },
+  "emptyConfirm": {
+    "message": "பெட்டகத்தைக் காலியாக்கு"
+  },
+  "emptyNameMismatch": {
+    "message": "பெட்டகப் பெயர் பொருந்தவில்லை."
+  },
+  "emptyVaultDone": {
+    "message": "பெட்டகம் காலியாக்கப்பட்டது."
+  },
+  "settingsRefreshFavicons": {
+    "message": "ஃபேவிகான்களைப் புதுப்பி"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "தள ஐகான்களை மீண்டும் ஏற்றும். ஐகான்கள் Chrome தேக்ககத்திலிருந்து வருகின்றன; இன்னும் தெரியவில்லை என்றால் தளத்தை ஒருமுறை பார்வையிடுங்கள்."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "ஃபேவிகான்கள் புதுப்பிக்கப்பட்டன."
+  },
+  "settingsLanguage": {
+    "message": "மொழி"
+  },
+  "settingsLanguageDesc": {
+    "message": "நீட்டிப்பு இடைமுகத்தின் மொழி."
+  },
+  "settingsLanguageAuto": {
+    "message": "தானியங்கு (உலாவி மொழி)"
+  }
+}

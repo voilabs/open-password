@@ -1,0 +1,36 @@
+---
+title: "Wat is tweestapsverificatie (2FA)? Waarom je het vandaag nog moet aanzetten"
+description: "2FA beschermt je account zelfs wanneer je wachtwoord uitlekt. Hoe verificatiecodes werken, sms versus authenticator-apps en waarom herstelcodes belangrijk zijn."
+date: 2026-11-19
+tags: [2fa, beveiliging, gids]
+---
+
+Wachtwoorden lekken uit. De database van een website wordt gestolen, of je typt je wachtwoord op een neppagina. Tweestapsverificatie (2FA) is het tweede slot dat dan in werking treedt: zelfs als je wachtwoord op straat ligt, komt niemand je account binnen zonder de tweede stap.
+
+## Hoe werkt 2FA?
+
+Wanneer je inlogt, wordt er naast je wachtwoord om een tweede bewijs gevraagd. De meest voorkomende vorm is een **zescijferige code** die elke 30 seconden verandert. Deze codes komen uit een standaard die TOTP heet: tijdens het instellen wordt een geheime sleutel gedeeld tussen de site en je app (meestal via een QR-code). Daarna berekenen beide kanten dezelfde code op basis van die sleutel en de huidige tijd.
+
+## Sms of een authenticator-app?
+
+- **Sms-codes** zijn beter dan niets, maar je telefoonnummer kan via simswap-fraude door iemand anders worden overgenomen.
+- **Authenticator-apps** (TOTP) genereren codes op je telefoon of in je wachtwoordbeheerder; er gaat niets over het netwerk, dus ze zijn veiliger.
+- **Passkeys en beveiligingssleutels** zijn het best bestand tegen phishing.
+
+<Callout>
+Gebruik waar mogelijk een authenticator-app of een passkey in plaats van sms.
+</Callout>
+
+## Vergeet je herstelcodes niet
+
+Wanneer je 2FA aanzet, geven websites je meestal een reeks **herstelcodes**. Als je je telefoon kwijtraakt, kom je daarmee weer in je account. Bewaar ze op een veilige plek; de beveiligde notities van je wachtwoordbeheerder zijn daar geschikt voor.
+
+## 2FA met Open Password
+
+Open Password slaat je 2FA-codes op en kan ze zelfs rechtstreeks vanaf de QR-code op de pagina toevoegen, zodat je niet je telefoon hoeft te pakken om ze met een aparte app te scannen. De codes staan naast het bijbehorende account, met dezelfde versleuteling. De controle op wachtwoordgezondheid spoort ook accounts op waar 2FA nog niet is ingeschakeld.
+
+## Samenvatting
+
+1. Zet vandaag nog 2FA aan voor je belangrijkste accounts (e-mail, bank, werk).
+2. Kies liever voor een authenticator-app of een passkey dan voor sms.
+3. Bewaar je herstelcodes op een veilige plek.

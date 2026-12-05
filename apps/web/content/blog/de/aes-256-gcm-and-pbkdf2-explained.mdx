@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM und PBKDF2: So funktioniert die Verschlüsselung Ihres Tresors"
+description: "Wie aus Ihrem Master-Passwort ein Schlüssel wird, wofür 600.000 Runden gut sind und wie AES-256-GCM Ihren Tresor schützt – verständlich erklärt."
+date: 2026-11-03
+tags: [Verschlüsselung, Sicherheit, Technik]
+---
+
+Passwortmanager werden oft mit Schlagworten wie „militärischer Verschlüsselung“ beworben, ohne zu erklären, was das eigentlich bedeutet. So schützt Open Password Ihren Tresor in zwei Schritten: Zuerst wird ein Schlüssel abgeleitet, danach wird der Tresor verschlüsselt.
+
+## Schritt 1: Aus dem Master-Passwort einen Schlüssel ableiten (PBKDF2)
+
+Ihr Master-Passwort wird nicht direkt als Verschlüsselungsschlüssel verwendet. Es wird zunächst mithilfe eines Algorithmus namens PBKDF2 in einen Schlüssel umgewandelt. PBKDF2 wiederholt diesen Vorgang absichtlich **sehr oft**; bei Open Password sind es **600.000 Runden**.
+
+Warum so viele? Wenn ein Angreifer an Ihre Tresordatei gelangt, bleibt ihm nur der Versuch, Ihr Master-Passwort zu erraten. Da pro Rateversuch 600.000 Rechenrunden nötig sind, sinkt die Anzahl der möglichen Versuche pro Sekunde drastisch. Für Sie entsteht beim Öffnen des Tresors hingegen nur eine kaum spürbare Verzögerung.
+
+<Callout>
+OWASP empfiehlt mindestens 600.000 Runden für PBKDF2-HMAC-SHA256. Viele Runden verlangsamen einen Angriff, können ein schwaches Master-Passwort aber nicht allein retten – Ihr Master-Passwort muss trotzdem lang sein.
+</Callout>
+
+## Schritt 2: Den Tresor verschlüsseln (AES-256-GCM)
+
+Mit dem abgeleiteten Schlüssel wird der Tresor per **AES-256-GCM** verschlüsselt:
+
+- **AES** ist der weltweit am weitesten verbreitete Verschlüsselungsstandard.
+- **256** steht für die Schlüssellänge (256 Bit). Nach heutigem Stand der Technik ist ein Knacken per Brute-Force praktisch unmöglich.
+- Der **GCM**-Modus verschlüsselt die Daten nicht nur, sondern **prüft auch, ob sie verändert wurden**. Manipuliert jemand den verschlüsselten Tresor, fällt das beim Öffnen sofort auf.
+
+## Alles geschieht auf Ihrem Gerät
+
+Beide Schritte finden auf Ihrem Gerät statt. Im Speicher landen ausschließlich verschlüsselte Dateien – egal ob im Browser, auf GitHub oder auf Ihrem eigenen Server. Ihr Master-Passwort verlässt niemals Ihr Gerät und wird nirgendwo gespeichert.
+
+## Zusammenfassung
+
+PBKDF2 macht das Erraten Ihres Master-Passworts extrem langsam, und AES-256-GCM sorgt dafür, dass Ihr Tresor unlesbar bleibt und Manipulationen sofort erkannt werden. Zusammen stellen sie sicher, dass niemand außer Ihnen ihn öffnen kann.

@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "Platforme",
+  "menuIntro": "U pregledniku, na telefonu, na računalu.",
+  "metaTitle": "Platforme: preglednik, Android, iOS, desktop | Open Password",
+  "metaDescription": "Open Password radi kao proširenje za Chrome, Edge i Brave, aplikacija za Android i iOS te desktop aplikacija. Dostupan na 52 jezika.",
+  "h1": "Svugdje gdje ste vi.",
+  "lead": "Proširenje za Chrome, Edge i Brave, aplikacija za Android i iOS te desktop aplikacija. Na 52 jezika.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "Proširenje za preglednik",
+      "short": "Za Chrome, Edge i Brave.",
+      "metaTitle": "Proširenje upravitelja lozinki za Chrome, Edge i Brave | Open Password",
+      "metaDescription": "Proširenje za preglednik Open Password radi u Chromeu, Edgeu i Braveu. Ispunjava vaš račun na stranicama za prijavu i predlaže jake lozinke u obrascima za registraciju.",
+      "h1": "U vašem pregledniku, pri svakoj prijavi.",
+      "lead": "Proširenje Open Password radi u Chromeu, Edgeu i Braveu.",
+      "sections": [
+        {
+          "h": "Na stranicama za prijavu i registraciju",
+          "p": "Na stranicama za prijavu proširenje ispunjava vaš račun malom karticom i predlaže spremanje novih prijava. U obrascima za registraciju predlaže jaku lozinku."
+        },
+        {
+          "h": "Pristupni ključevi i 2FA",
+          "p": "Proširenje stvara pristupne ključeve i prijavljuje se njima. Može dodati i 2FA kodove izravno iz QR koda na stranici."
+        },
+        {
+          "h": "Gdje živi vaš trezor",
+          "p": "S proširenjem svoj trezor možete držati samo u ovom pregledniku, u privatnom repozitoriju ili na vlastitom WebDAV poslužitelju."
+        }
+      ],
+      "faq": [
+        [
+          "Je li Firefox podržan?",
+          "Trenutačno je proširenje namijenjeno za Chrome, Edge i Brave."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "Otključava se otiskom prsta i povezuje s automatskim ispunjavanjem.",
+      "metaTitle": "Upravitelj lozinki za Android | Open Password",
+      "metaDescription": "Aplikacija Open Password za Android otključava se otiskom prsta i povezuje s automatskim ispunjavanjem vašeg telefona. Besplatna i otvorenog koda.",
+      "h1": "Jedan dodir na Androidu.",
+      "lead": "Aplikacija za Android otključava se otiskom prsta i povezuje s automatskim ispunjavanjem vašeg telefona.",
+      "sections": [
+        {
+          "h": "Otključavanje otiskom prsta",
+          "p": "Svoj trezor otvarate otiskom prsta, bez upisivanja glavne lozinke svaki put."
+        },
+        {
+          "h": "Automatsko ispunjavanje u aplikacijama",
+          "p": "Open Password povezuje se s automatskim ispunjavanjem vašeg telefona. Isti trezor koristite i na zaslonima za prijavu svojih aplikacija."
+        },
+        {
+          "h": "Isti trezor na svakom uređaju",
+          "p": "Ako trezor čuvate u repozitoriju ili na WebDAV poslužitelju, isti trezor možete koristiti na računalu i na telefonu."
+        }
+      ],
+      "faq": [
+        [
+          "Košta li aplikacija za Android išta?",
+          "Ne, besplatna je i otvorenog koda."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "Otključava se s Face ID-jem i povezuje s automatskim ispunjavanjem.",
+      "metaTitle": "Upravitelj lozinki za iPhone | Open Password",
+      "metaDescription": "Aplikacija Open Password za iOS otključava se s Face ID-jem i povezuje s automatskim ispunjavanjem iPhonea. Besplatna i otvorenog koda.",
+      "h1": "Otključajte s Face ID-jem na iPhoneu.",
+      "lead": "Aplikacija za iOS otključava se s Face ID-jem i povezuje s automatskim ispunjavanjem vašeg telefona.",
+      "sections": [
+        {
+          "h": "Otključavanje s Face ID-jem",
+          "p": "Svoj trezor otvarate s Face ID-jem, bez upisivanja glavne lozinke svaki put."
+        },
+        {
+          "h": "Automatsko ispunjavanje u aplikacijama",
+          "p": "Open Password povezuje se s automatskim ispunjavanjem iPhonea. Isti trezor koristite u Safariju i u aplikacijama."
+        },
+        {
+          "h": "Isti trezor na svakom uređaju",
+          "p": "Ako trezor čuvate u repozitoriju ili na WebDAV poslužitelju, isti trezor možete koristiti na računalu i na telefonu."
+        }
+      ],
+      "faq": [
+        [
+          "Košta li aplikacija za iOS išta?",
+          "Ne, besplatna je i otvorenog koda."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "Desktop aplikacija",
+      "short": "Čuvajte trezor na svojem računalu.",
+      "metaTitle": "Desktop aplikacija za upravljanje lozinkama | Open Password",
+      "metaDescription": "Desktop aplikacija Open Password čuva vaš trezor na vašem računalu. Besplatna, otvorenog koda i bez poslužitelja.",
+      "h1": "Na vašem računalu, vaš vlastiti trezor.",
+      "lead": "Desktop aplikacija čuva vaš trezor na vašem računalu.",
+      "sections": [
+        {
+          "h": "Pohranjen na vašem računalu",
+          "p": "Desktop aplikacija je opcija pohrane za vaš trezor: trezor ostaje na vašem računalu, šifriran."
+        },
+        {
+          "h": "Zajedno s drugim trezorima",
+          "p": "Svoj desktop trezor možete koristiti usporedo s trezorima koji se čuvaju u repozitoriju ili na WebDAV poslužitelju."
+        },
+        {
+          "h": "Besplatno i otvorenog koda",
+          "p": "I desktop aplikacija ima MIT licencu, bez reklama, alata za praćenje i prikupljanja podataka."
+        }
+      ],
+      "faq": [
+        [
+          "Košta li desktop aplikacija išta?",
+          "Ne, besplatna je i otvorenog koda."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

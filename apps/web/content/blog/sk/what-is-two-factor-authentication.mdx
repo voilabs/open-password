@@ -1,0 +1,36 @@
+---
+title: "Čo je dvojfaktorové overenie (2FA)? Prečo by ste si ho mali zapnúť ešte dnes"
+description: "2FA chráni váš účet aj vtedy, keď unikne vaše heslo. Ako fungujú overovacie kódy, SMS verzus overovacia aplikácia a prečo záleží na záložných kódoch."
+date: 2026-11-19
+tags: [2fa, bezpečnosť, sprievodca]
+---
+
+Heslá unikajú. Ukradne sa databáza stránky alebo zadáte heslo na falošnej stránke. Dvojfaktorové overenie (2FA) je druhý zámok, ktorý nastupuje vtedy: aj keď je vaše heslo vonku, bez druhého kroku sa do vášho účtu nikto nedostane.
+
+## Ako 2FA funguje?
+
+Pri prihlasovaní sa okrem hesla vyžaduje aj druhý dôkaz. Najčastejšou formou je **šesťmiestny kód**, ktorý sa mení každých 30 sekúnd. Tieto kódy vychádzajú zo štandardu TOTP: pri nastavení sa medzi stránkou a vašou aplikáciou zdieľa tajný kľúč (zvyčajne cez QR kód). Potom obe strany počítajú rovnaký kód z tohto kľúča a aktuálneho času.
+
+## SMS alebo overovacia aplikácia?
+
+- **SMS kódy** sú lepšie než nič, ale vaše telefónne číslo môže útočník získať cez podvod s výmenou SIM karty (SIM swap).
+- **Overovacie aplikácie** (TOTP) generujú kódy v telefóne alebo v správcovi hesiel; cez sieť nič necestuje, takže sú bezpečnejšie.
+- **Prístupové kľúče a hardvérové bezpečnostné kľúče** sú najodolnejšie možnosti voči phishingu.
+
+<Callout>
+Všade, kde je to možné, použite namiesto SMS overovaciu aplikáciu alebo prístupový kľúč.
+</Callout>
+
+## Nezabudnite na záložné kódy
+
+Keď zapnete 2FA, stránky vám zvyčajne dajú sadu **záložných kódov na obnovenie**. Ak stratíte telefón, práve tie vás dostanú späť do účtu. Odložte si ich na bezpečné miesto; bezpečné poznámky v správcovi hesiel sú dobrou voľbou.
+
+## 2FA v Open Password
+
+Open Password ukladá vaše kódy 2FA a dokáže ich dokonca pridať priamo z QR kódu na stránke, takže nemusíte vyťahovať telefón a skenovať ho inou aplikáciou. Kódy sú uložené hneď pri príslušnom účte s rovnakým šifrovaním. Kontrola zdravia hesiel zároveň nájde účty, ktoré nemajú zapnuté 2FA.
+
+## Zhrnutie
+
+1. Zapnite si 2FA pri dôležitých účtoch (e-mail, banka, práca) ešte dnes.
+2. Uprednostnite overovaciu aplikáciu alebo prístupový kľúč pred SMS.
+3. Záložné kódy na obnovenie si odložte na bezpečné miesto.

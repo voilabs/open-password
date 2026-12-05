@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM en PBKDF2: hoe de versleuteling werkt die je kluis beschermt"
+description: "Hoe je hoofdwachtwoord een sleutel wordt, waar 600.000 ronden voor dienen en hoe AES-256-GCM je kluis beschermt, uitgelegd in gewone taal."
+date: 2026-11-03
+tags: [versleuteling, beveiliging, technisch]
+---
+
+Wachtwoordbeheerders worden vaak aangeprezen met termen als "versleuteling van militair niveau", zonder dat er veel wordt uitgelegd over wat dat betekent. Zo beschermt Open Password je kluis, in twee stappen: eerst wordt een sleutel afgeleid, daarna wordt de kluis versleuteld.
+
+## Stap 1: van je hoofdwachtwoord een sleutel maken (PBKDF2)
+
+Je hoofdwachtwoord wordt niet rechtstreeks als versleutelingssleutel gebruikt. Het wordt eerst omgezet in een sleutel met een algoritme dat PBKDF2 heet. PBKDF2 herhaalt deze bewerking bewust **heel vaak**; in Open Password gaat het om **600.000 ronden**.
+
+Waarom zo vaak? Als een aanvaller je kluisbestand in handen krijgt, kan die alleen proberen je hoofdwachtwoord te raden. Met 600.000 ronden werk per gok daalt het aantal pogingen dat per seconde kan worden gedaan drastisch. Voor jou is de vertraging wanneer je je kluis opent nauwelijks merkbaar.
+
+<Callout>
+OWASP raadt minstens 600.000 ronden aan voor PBKDF2-HMAC-SHA256. Ronden vertragen een aanval, maar kunnen een zwak hoofdwachtwoord niet op eigen kracht redden; je hoofdwachtwoord moet nog steeds lang zijn.
+</Callout>
+
+## Stap 2: de kluis versleutelen (AES-256-GCM)
+
+Met de afgeleide sleutel wordt de kluis versleuteld met **AES-256-GCM**:
+
+- **AES** is de meest gebruikte versleutelingsstandaard ter wereld.
+- **256** is de sleutellengte (256 bits). Met wat we vandaag weten is het kraken ervan met brute kracht praktisch onmogelijk.
+- De **GCM**-modus versleutelt de gegevens niet alleen, maar **controleert ook of ze zijn aangepast**. Als iemand met de versleutelde kluis knoeit, wordt dat opgemerkt zodra je hem opent.
+
+## Alles gebeurt op je apparaat
+
+Beide stappen vinden plaats op je apparaat. Alleen versleutelde bestanden gaan naar de opslag, of dat nu je browser, GitHub of je eigen server is. Je hoofdwachtwoord verlaat je apparaat nooit en wordt nergens opgeslagen.
+
+## Samenvatting
+
+PBKDF2 maakt het raden van je hoofdwachtwoord traag, en AES-256-GCM maakt je kluis onleesbaar en bestand tegen manipulatie. Samen zorgen ze ervoor dat niemand behalve jij hem kan openen.

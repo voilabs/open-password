@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Funkcijos",
+  "menuIntro": "Slaptažodžiai, prieigos raktai ir 2FA kodai vienoje saugykloje.",
+  "metaTitle": "Funkcijos | Open Password slaptažodžių tvarkyklė",
+  "metaDescription": "Automatinis pildymas, prieigos raktai, 2FA kodai, slaptažodžių generatorius, slaptažodžių būklė ir kelios saugyklos. Visos Open Password funkcijos viename puslapyje.",
+  "h1": "Viskas vienoje saugykloje.",
+  "lead": "Open Password saugo jūsų slaptažodžius, prieigos raktus ir 2FA kodus vienoje saugykloje ir užpildo juos prisijungiant prie svetainių.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Automatinis pildymas",
+      "short": "Užpildo jūsų paskyrą prisijungimo puslapiuose vienu spustelėjimu.",
+      "metaTitle": "Automatinis slaptažodžių pildymas | Open Password",
+      "metaDescription": "Open Password užpildo jūsų paskyrą nedidele kortele prisijungimo puslapiuose ir pasiūlo išsaugoti naujus prisijungimus. Veikia Chrome, Edge, Brave, Android ir iOS.",
+      "h1": "Tegul prisijungimai užsipildo patys.",
+      "lead": "Atėjus į prisijungimo puslapį atsidaro nedidelė kortelė. Pasirenkate paskyrą, o likusį darbą atlieka Open Password.",
+      "sections": [
+        {
+          "h": "Nedidelė kortelė prisijungimo puslapiuose",
+          "p": "Kai norite prisijungti prie svetainės, Open Password nedidelėje kortelėje parodo atitinkančias paskyras iš jūsų saugyklos. Pasirinkus vieną iš jų, naudotojo vardo ir slaptažodžio laukai užpildomi už jus, todėl slaptažodžio nereikia kopijuoti ir įklijuoti."
+        },
+        {
+          "h": "Pasiūlo išsaugoti naujus prisijungimus",
+          "p": "Kai prisijungiate prie svetainės, kurios dar nėra jūsų saugykloje, Open Password pasiūlo išsaugoti prisijungimą. Jūsų saugykla pildosi pati naudojimosi metu."
+        },
+        {
+          "h": "Naršyklėje ir telefone",
+          "p": "Automatinis pildymas veikia Chrome, Edge ir Brave plėtinyje. Android ir iOS programa susijungia su jūsų telefono automatiniu pildymu, todėl tą pačią saugyklą naudojate ir programėlėse."
+        }
+      ],
+      "faq": [
+        [
+          "Kuriose naršyklėse veikia automatinis pildymas?",
+          "Yra naršyklės plėtinys, skirtas Chrome, Edge ir Brave."
+        ],
+        [
+          "Ar automatinis pildymas veikia ir mano telefone?",
+          "Taip. Android ir iOS programa susijungia su jūsų telefono automatiniu pildymu."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Prieigos raktai",
+      "short": "Sukuria prieigos raktus ir leidžia jais prisijungti.",
+      "metaTitle": "Prieigos raktų tvarkyklė | Open Password",
+      "metaDescription": "Open Password sukuria prieigos raktus ir leidžia jais prisijungti. Jūsų prieigos raktai laikomi toje pačioje saugykloje kaip ir slaptažodžiai, užšifruoti jūsų įrenginyje.",
+      "h1": "Prisijungimas be slaptažodžio, ta pati saugykla.",
+      "lead": "Open Password sukuria prieigos raktus ir leidžia jais prisijungti. Jūsų prieigos raktai laikomi šalia slaptažodžių su tuo pačiu šifravimu.",
+      "sections": [
+        {
+          "h": "Kas yra prieigos raktas?",
+          "p": "Prieigos raktas yra raktas, leidžiantis prisijungti neįvedant slaptažodžio. Užuot vedę slaptažodį, svetainei savo tapatybę įrodote įrenginyje saugomu raktu, todėl jo neįmanoma atspėti ar panaudoti kitoje svetainėje."
+        },
+        {
+          "h": "Sukurti, išsaugoti, prisijungti",
+          "p": "Svetainėje, kuri palaiko prieigos raktus, Open Password gali sukurti naują prieigos raktą ir naudoti jį vėlesniems prisijungimams. Prieigos raktas išsaugomas jūsų saugykloje, todėl nėra pririštas prie vieno įrenginio."
+        },
+        {
+          "h": "Tas pats šifravimas kaip ir visoje saugykloje",
+          "p": "Prieigos raktai užšifruojami jūsų įrenginyje, lygiai kaip ir slaptažodžiai. Kad ir kur laikytumėte savo saugyklą, ten keliauja tik užšifruoti failai."
+        }
+      ],
+      "faq": [
+        [
+          "Kur laikomi mano prieigos raktai?",
+          "Jūsų pasirinktoje saugykloje, užšifruoti jūsų įrenginyje: naršyklėje, privačioje repozitorijoje, jūsų serveryje arba kompiuterio programoje."
+        ],
+        [
+          "Ar norint naudoti prieigos raktą būtina ištrinti slaptažodį?",
+          "Ne. Toje pačioje saugykloje galite laikyti tiek slaptažodį, tiek prieigos raktą."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "2FA kodai",
+      "short": "Saugo dviejų veiksnių kodus ir prideda juos iš QR kodo.",
+      "metaTitle": "2FA kodų tvarkyklė ir autentifikatorius | Open Password",
+      "metaDescription": "Open Password saugo dviejų veiksnių autentifikavimo (2FA) kodus ir gali juos pridėti net iš puslapyje esančio QR kodo. Jūsų kodai laikomi toje pačioje saugykloje kaip ir slaptažodžiai.",
+      "h1": "Visi jūsų 2FA kodai vienoje saugykloje.",
+      "lead": "Open Password saugo jūsų dviejų veiksnių autentifikavimo kodus ir gali juos pridėti net iš puslapyje rodomo QR kodo.",
+      "sections": [
+        {
+          "h": "Kas yra dviejų veiksnių autentifikavimas?",
+          "p": "Dviejų veiksnių autentifikavimas (2FA) be slaptažodžio prašo antro patvirtinimo: dažniausiai šešiaženklio kodo, kuris keičiasi kas 30 sekundžių. Net jei jūsų slaptažodis būtų pavogtas, be šio kodo niekas negalės patekti į jūsų paskyrą."
+        },
+        {
+          "h": "Pridėjimas iš QR kodo vienu žingsniu",
+          "p": "Kai svetainė 2FA nustatymo metu parodo QR kodą, Open Password gali jį nuskaityti tiesiai iš puslapio ir pridėti. Nereikia imti telefono ir skenuoti atskira programėle."
+        },
+        {
+          "h": "Šalia jūsų slaptažodžio",
+          "p": "Jūsų 2FA kodai laikomi šalia atitinkamos paskyros ir yra apsaugoti tuo pačiu šifravimu. Slaptažodžių būklė taip pat suranda paskyras, kurios neturi 2FA."
+        }
+      ],
+      "faq": [
+        [
+          "Ar saugu laikyti 2FA kodus toje pačioje vietoje kaip ir slaptažodžius?",
+          "Saugykla užšifruojama AES-256-GCM raktu, išvestu iš jūsų pagrindinio slaptažodžio, o pagrindinis slaptažodis niekada nepalieka jūsų įrenginio."
+        ],
+        [
+          "Kaip pridėti QR kodą?",
+          "2FA nustatymo metu Open Password gali tiesiogiai nuskaityti puslapyje rodomą QR kodą."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Slaptažodžių generatorius",
+      "short": "Registracijos formose siūlo stiprius slaptažodžius.",
+      "metaTitle": "Stiprių slaptažodžių generatorius | Open Password",
+      "metaDescription": "Open Password registracijos formose siūlo stiprius, neatspėjamus slaptažodžius ir išsaugo juos jūsų saugykloje. Naudoti skirtingą slaptažodį kiekvienai svetainei tampa paprasta.",
+      "h1": "Naujas slaptažodis kiekvienai svetainei.",
+      "lead": "Registracijos formose Open Password pasiūlo stiprų slaptažodį. Jums nereikia jo prisiminti – jį prisimena jūsų saugykla.",
+      "sections": [
+        {
+          "h": "Kodėl kiekvienai svetainei reikia skirtingo slaptažodžio?",
+          "p": "Jei keliose svetainėse naudojate tą patį slaptažodį, duomenų nutekėjimas vienoje svetainėje kelia pavojų ir kitoms jūsų paskyroms. Atskiras atsitiktinis slaptažodis kiekvienai svetainei nutraukia šią grandinę."
+        },
+        {
+          "h": "Pasiūlymas registruojantis",
+          "p": "Kai kuriate paskyrą svetainėje, Open Password slaptažodžio lauke pasiūlo stiprų slaptažodį. Kai sutinkate, jis įrašomas į formą ir išsaugomas jūsų saugykloje."
+        },
+        {
+          "h": "Vienintelis slaptažodis, kurį reikia prisiminti",
+          "p": "Visi tie atsitiktiniai slaptažodžiai lieka jūsų saugykloje. Vienintelis dalykas, kurį turite laikyti galvoje, yra jūsų pagrindinis slaptažodis."
+        }
+      ],
+      "faq": [
+        [
+          "Ar galiu pakeisti pasiūlytą slaptažodį?",
+          "Taip. Nebūtina naudoti pasiūlymo – galite išsaugoti bet kokį norimą slaptažodį."
+        ],
+        [
+          "Ar generatorius nustato ir mano pagrindinį slaptažodį?",
+          "Ne. Pagrindinį slaptažodį pasirenkate patys, ir jis niekur nesaugomas."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Slaptažodžių būklė",
+      "short": "Suranda silpnus, pakartotinai naudojamus slaptažodžius ir paskyras be 2FA.",
+      "metaTitle": "Slaptažodžių saugumo patikra | Open Password",
+      "metaDescription": "Open Password suranda silpnus ir pakartotinai naudojamus slaptažodžius jūsų saugykloje bei paskyras be 2FA. Parodo, kurią paskyrą verta sustiprinti pirmiausia.",
+      "h1": "Suraskite silpnąsias vietas.",
+      "lead": "Open Password suranda silpnus ir pakartotinai naudojamus slaptažodžius jūsų saugykloje bei paskyras, kurios neturi 2FA.",
+      "sections": [
+        {
+          "h": "Silpni slaptažodžiai",
+          "p": "Trumpus ar lengvai atspėjamus slaptažodžius užpuolikai bando pirmiausia. Slaptažodžių būklė juos išvardija, o jūs galite juos pakeisti stipriais iš slaptažodžių generatoriaus."
+        },
+        {
+          "h": "Pakartotinai naudojami slaptažodžiai",
+          "p": "Naudojant tą patį slaptažodį keliose paskyrose, vienas nutekėjimas paveikia daugelį jų. Slaptažodžių būklė kartu parodo paskyras, kurios dalijasi tuo pačiu slaptažodžiu."
+        },
+        {
+          "h": "Paskyros be 2FA",
+          "p": "Paskyros su išjungtu dviejų veiksnių autentifikavimu tampa pažeidžiamos vos pavogus slaptažodį. Slaptažodžių būklė pažymi ir šias paskyras."
+        }
+      ],
+      "faq": [
+        [
+          "Ar patikros metu mano slaptažodžiai siunčiami į serverį?",
+          "Už Open Password nėra jokio serverio. Jūsų saugykla užšifruota jūsų įrenginyje."
+        ],
+        [
+          "Ką daryti po patikros?",
+          "Geriausia pradėti nuo slaptažodžio pakeitimo išvardytose paskyrose ir, kur įmanoma, įjungti 2FA."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Kelios saugyklos",
+      "short": "Laikykite asmeninę ir komandos saugyklas vieną šalia kitos.",
+      "metaTitle": "Asmeninės ir komandos saugyklos | Open Password",
+      "metaDescription": "Open Password laiko kelias saugyklas vieną šalia kitos, pavyzdžiui, asmeninę saugyklą ir komandos saugyklą. Kiekviena saugykla laikoma savo saugojimo vietoje.",
+      "h1": "Asmeninė saugykla, komandos saugykla.",
+      "lead": "Laikykite kelias saugyklas vieną šalia kitos. Kiekviena jų gyvuoja savo saugojimo vietoje, atskirai nuo kitų.",
+      "sections": [
+        {
+          "h": "Laikykite atskirai, naudokite kartu",
+          "p": "Sukurkite atskirą saugyklą, kad darbo paskyros būtų atskirtos nuo asmeninių. Visas jas naudojate toje pačioje programoje, tačiau jos niekada nesusimaišo."
+        },
+        {
+          "h": "Kiekviena saugykla savo saugojimo vietoje",
+          "p": "Jūsų asmeninė saugykla gali likti šioje naršyklėje, o komandos saugykla – bendroje GitHub repozitorijoje arba WebDAV serveryje. Jūs sprendžiate, kur laikoma kiekviena saugykla."
+        },
+        {
+          "h": "Tas pats šifravimas",
+          "p": "Kad ir kuri tai būtų saugykla, viskas, kas siunčiama į saugojimo vietą, pirmiausia užšifruojama jūsų įrenginyje."
+        }
+      ],
+      "faq": [
+        [
+          "Kiek saugyklų galiu turėti?",
+          "Galite laikyti kelias saugyklas vieną šalia kitos, kiekvieną savo saugojimo vietoje."
+        ],
+        [
+          "Kaip bendrinti komandos saugyklą?",
+          "Laikykite komandos saugyklą saugojimo vietoje, kurią pasiekia jūsų komanda, pavyzdžiui, privačioje GitHub arba GitLab repozitorijoje."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Importavimas ir eksportavimas",
+      "short": "Persikelkite iš Bitwarden, Proton Pass, Chrome ir Edge.",
+      "metaTitle": "Slaptažodžių importavimas ir eksportavimas | Open Password",
+      "metaDescription": "Open Password importuoja iš Bitwarden, Proton Pass, Chrome ir Edge bei eksportuoja kaip CSV arba JSON. Slaptažodžių tvarkyklės pakeitimas trunka kelias minutes.",
+      "h1": "Perkėlimas užtrunka minutę.",
+      "lead": "Open Password importuoja iš Bitwarden, Proton Pass, Chrome ir Edge bei eksportuoja kaip CSV arba JSON.",
+      "sections": [
+        {
+          "h": "Palaikomi šaltiniai",
+          "p": "Į Open Password galite įkelti failą, eksportuotą iš Bitwarden, Proton Pass, Chrome arba Edge. Kiekvienam šaltiniui parengėme atskirą perkėlimo gidą."
+        },
+        {
+          "h": "Jūs nesate pririšti",
+          "p": "Savo saugyklą bet kada galite eksportuoti kaip CSV arba JSON. Jūsų duomenys visada lieka jūsų rankose."
+        },
+        {
+          "h": "Pasirūpinkite eksportuotu failu",
+          "p": "Eksportuoti failai paprastai nebūna užšifruoti. Baigę importavimą nepamirškite šio failo ištrinti."
+        }
+      ],
+      "faq": [
+        [
+          "Iš kurių programų galiu importuoti?",
+          "Bitwarden, Proton Pass, Chrome ir Edge."
+        ],
+        [
+          "Kokiais formatais galiu eksportuoti?",
+          "CSV arba JSON."
+        ]
+      ]
+    }
+  ]
+}

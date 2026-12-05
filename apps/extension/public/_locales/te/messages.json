@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "సవరించు"
+  },
+  "genLength": {
+    "message": "పొడవు"
+  },
+  "settingsHeading": {
+    "message": "సెట్టింగ్‌లు"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "GitHub సింక్ మరియు TOTPతో క్లయింట్-సైడ్ జీరో-నాలెడ్జ్ పాస్‌వర్డ్ మేనేజర్."
+  },
+  "cmdOpenPopup": {
+    "message": "Open Password తెరవండి"
+  },
+  "cmdQuickAutofill": {
+    "message": "యాక్టివ్ ట్యాబ్‌లో ఆటోఫిల్ చేయండి"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — సెట్టింగ్‌లు"
+  },
+  "cancel": {
+    "message": "రద్దు చేయి"
+  },
+  "ok": {
+    "message": "సరే"
+  },
+  "close": {
+    "message": "మూసివేయి"
+  },
+  "closeWithEsc": {
+    "message": "మూసివేయి (Esc)"
+  },
+  "show": {
+    "message": "చూపు"
+  },
+  "hide": {
+    "message": "దాచు"
+  },
+  "copy": {
+    "message": "కాపీ చేయి"
+  },
+  "copied": {
+    "message": "కాపీ చేయబడింది"
+  },
+  "save": {
+    "message": "సేవ్ చేయి"
+  },
+  "update": {
+    "message": "అప్‌డేట్ చేయి"
+  },
+  "edit": {
+    "message": "సవరించు"
+  },
+  "delete": {
+    "message": "తొలగించు"
+  },
+  "reset": {
+    "message": "రీసెట్ చేయి"
+  },
+  "unlock": {
+    "message": "అన్‌లాక్ చేయి"
+  },
+  "fill": {
+    "message": "పూరించు"
+  },
+  "signIn": {
+    "message": "సైన్ ఇన్"
+  },
+  "useThisPassword": {
+    "message": "ఈ పాస్‌వర్డ్‌ను ఉపయోగించు"
+  },
+  "regenerate": {
+    "message": "మళ్లీ రూపొందించు"
+  },
+  "excludeAmbiguous": {
+    "message": "ఒకేలా కనిపించే అక్షరాలు వద్దు"
+  },
+  "passwordStrengthAria": {
+    "message": "పాస్‌వర్డ్ బలం: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "చాలా బలహీనం"
+  },
+  "strengthWeak": {
+    "message": "బలహీనం"
+  },
+  "strengthMedium": {
+    "message": "మధ్యస్థం"
+  },
+  "strengthStrong": {
+    "message": "బలంగా"
+  },
+  "strengthVeryStrong": {
+    "message": "చాలా బలంగా"
+  },
+  "entropyBits": {
+    "message": "~$1 బిట్‌లు"
+  },
+  "inlineNoFields": {
+    "message": "ఈ పేజీలో నింపదగిన ఫీల్డ్‌లు ఏవీ కనిపించలేదు."
+  },
+  "inlineFilled": {
+    "message": "పూరించబడింది"
+  },
+  "inlineTotpCopied": {
+    "message": "2FA కోడ్ క్లిప్‌బోర్డ్‌కు కాపీ అయింది"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · అన్‌లాక్ చేయండి"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 ఖాతాలు"
+  },
+  "inlineNoUsername": {
+    "message": "(వినియోగదారు పేరు లేదు)"
+  },
+  "inlineHideForSession": {
+    "message": "ఈ సెషన్‌లో $1 కోసం చూపవద్దు"
+  },
+  "inlineOtherAccounts": {
+    "message": "ఇతర ఖాతాలు ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "పాస్‌వర్డ్ అప్‌డేట్ అయింది"
+  },
+  "inlineSavedToVault": {
+    "message": "వాల్ట్‌లో సేవ్ అయింది"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "పాస్‌వర్డ్‌ను అప్‌డేట్ చేయాలా?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "పాస్‌వర్డ్‌ను సేవ్ చేయాలా?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "సేవ్ చేయడానికి మాస్టర్ పాస్‌వర్డ్"
+  },
+  "inlineNeverOnSite": {
+    "message": "ఈ సైట్‌లో ఎప్పుడూ వద్దు"
+  },
+  "inlineNotNow": {
+    "message": "ఇప్పుడు కాదు"
+  },
+  "genNoPasswordField": {
+    "message": "పాస్‌వర్డ్ ఫీల్డ్ కనిపించలేదు."
+  },
+  "genTitle": {
+    "message": "బలమైన పాస్‌వర్డ్ సూచన"
+  },
+  "genSubCopy": {
+    "message": "నింపుతుంది, క్లిప్‌బోర్డ్‌కు కాపీ చేస్తుంది, సైన్ అప్ సమయంలో సేవ్ చేస్తుంది"
+  },
+  "genSubNoCopy": {
+    "message": "నింపుతుంది, సైన్ అప్ సమయంలో సేవ్ చేస్తుంది"
+  },
+  "genUsePasswordTitle": {
+    "message": "ఈ పాస్‌వర్డ్ ఉపయోగించు"
+  },
+  "genFilled": {
+    "message": "నింపబడింది"
+  },
+  "genFilledAndCopied": {
+    "message": "నింపి కాపీ చేయబడింది"
+  },
+  "genUse": {
+    "message": "ఉపయోగించు"
+  },
+  "otpClickToFill": {
+    "message": "నింపడానికి క్లిక్ చేయండి"
+  },
+  "otpNoCodeField": {
+    "message": "ఈ పేజీలో కోడ్ ఫీల్డ్ కనిపించలేదు."
+  },
+  "otpFilled": {
+    "message": "కోడ్ నింపబడింది"
+  },
+  "otpTitle": {
+    "message": "రెండు-దశల ధృవీకరణ కోడ్"
+  },
+  "otpMasterPwToView": {
+    "message": "కోడ్ చూడటానికి మాస్టర్ పాస్‌వర్డ్"
+  },
+  "pkSavedToVault": {
+    "message": "పాస్‌కీ వాల్ట్‌లో సేవ్ అయింది"
+  },
+  "pkSignedIn": {
+    "message": "పాస్‌కీతో సైన్ ఇన్ అయ్యారు"
+  },
+  "pkSavePrompt": {
+    "message": "పాస్‌కీని సేవ్ చేయాలా?"
+  },
+  "pkSignInTitle": {
+    "message": "పాస్‌కీతో సైన్ ఇన్ చేయండి"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · వాల్ట్ లాక్ చేయబడింది"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "మాస్టర్ పాస్‌వర్డ్"
+  },
+  "pkSaveDescription": {
+    "message": "పాస్‌కీ ఎన్‌క్రిప్ట్ చేసి మీ వాల్ట్‌లో సేవ్ చేయబడుతుంది, మీ అన్ని పరికరాల్లో సింక్ అవుతుంది."
+  },
+  "pkUseAnotherDevice": {
+    "message": "వేరే పరికరం ఉపయోగించు"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "వాల్ట్‌లో ఈ సైట్‌కు పాస్‌కీ లేదు."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "వేరే పరికరం లేదా భద్రతా కీ ఉపయోగించు"
+  },
+  "totpSecondsLeft": {
+    "message": "$1 సెకన్లు మిగిలాయి"
+  },
+  "totpSecondsShort": {
+    "message": "$1 సె"
+  },
+  "totpCopyCode": {
+    "message": "2FA కోడ్ కాపీ చేయి"
+  },
+  "storageLocalTitle": {
+    "message": "ఈ పరికరం"
+  },
+  "storageLocalSub": {
+    "message": "సింక్ లేదు"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "ప్రైవేట్ రిపోజిటరీ"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / సొంత సర్వర్"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "డెస్క్‌టాప్"
+  },
+  "storageDesktopSub": {
+    "message": "స్థానిక సర్వర్ సింక్"
+  },
+  "storageLocalNotice": {
+    "message": "వాల్ట్ ఈ బ్రౌజర్‌లో మాత్రమే ఎన్‌క్రిప్ట్ చేసి నిల్వ చేయబడుతుంది. ఇది ఇతర పరికరాలకు సింక్ కాదు; బ్రౌజర్ డేటా క్లియర్ చేస్తే వాల్ట్ తొలగిపోతుంది."
+  },
+  "storageGithubRepoLabel": {
+    "message": "ప్రైవేట్ రిపోజిటరీ"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "ఫైన్-గ్రెయిన్డ్ టోకెన్"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: చదవడం, రాయడం"
+  },
+  "storageBranchLabel": {
+    "message": "బ్రాంచ్"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "GitLab URL"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "ప్రైవేట్ ప్రాజెక్ట్"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "ప్రాజెక్ట్ యాక్సెస్ టోకెన్"
+  },
+  "storageGitlabTokenHint": {
+    "message": "api స్కోప్, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "ఫోల్డర్ URL"
+  },
+  "storageUsernameLabel": {
+    "message": "వినియోగదారు పేరు"
+  },
+  "storagePasswordLabel": {
+    "message": "పాస్‌వర్డ్"
+  },
+  "storageWebdavPassHint": {
+    "message": "వీలైతే యాప్ పాస్‌వర్డ్"
+  },
+  "storageDesktopNotice": {
+    "message": "డెస్క్‌టాప్ యాప్ మూసి ఉన్నప్పుడు స్థానిక ఎన్‌క్రిప్టెడ్ కాష్‌తో పనిచేస్తూనే ఉంటుంది; తెరిచినప్పుడు ఆటోమేటిక్‌గా సింక్ అవుతుంది."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "స్థానిక సర్వర్ URL"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "జత చేసే టోకెన్"
+  },
+  "storageOptionalHint": {
+    "message": "ఐచ్ఛికం"
+  },
+  "storageCurrentBadge": {
+    "message": "ప్రస్తుతం"
+  },
+  "storageOriginDenied": {
+    "message": "$1 కోసం యాక్సెస్ అనుమతి నిరాకరించబడింది."
+  },
+  "storageChangeTitle": {
+    "message": "స్టోరేజ్ మార్చు"
+  },
+  "storageCurrentLabel": {
+    "message": "ప్రస్తుతం:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "వాల్ట్‌ను $1కి తరలించాలా?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "సింక్ ఆఫ్ అవుతుంది; వాల్ట్ ఈ పరికరంలో మాత్రమే ఉంటుంది. పాత స్టోరేజ్‌లోని ఎన్‌క్రిప్టెడ్ కాపీ తొలగించబడదు."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "అన్ని ఎన్‌క్రిప్టెడ్ ఎంట్రీలు కొత్త స్టోరేజ్‌కు అప్‌లోడ్ అవుతాయి. పాత కాపీ తొలగించబడదు; మీ ఇతర పరికరాలను కొత్త స్టోరేజ్‌కు కనెక్ట్ చేయాలి."
+  },
+  "storageMoveAction": {
+    "message": "తరలించు"
+  },
+  "storageMasterPwHint": {
+    "message": "నిర్ధారించడానికి"
+  },
+  "storageMoving": {
+    "message": "తరలిస్తోంది…"
+  },
+  "storageMoveButton": {
+    "message": "వాల్ట్‌ను తరలించు"
+  },
+  "resetDeviceTitle": {
+    "message": "ఈ పరికరాన్ని రీసెట్ చేయాలా?"
+  },
+  "resetDeviceMsg": {
+    "message": "ఈ పరికరంలోని స్థానిక కాష్, సెట్టింగ్‌లు తొలగించబడతాయి. రిమోట్ స్టోరేజ్‌లోని వాల్ట్‌పై ప్రభావం ఉండదు; అవే సెట్టింగ్‌లు, మాస్టర్ పాస్‌వర్డ్‌తో మళ్లీ కనెక్ట్ కావచ్చు."
+  },
+  "vaultLocked": {
+    "message": "వాల్ట్ లాక్ చేయబడింది"
+  },
+  "desktopOnline": {
+    "message": "● డెస్క్‌టాప్ సర్వర్ కనెక్ట్ అయింది"
+  },
+  "desktopOffline": {
+    "message": "○ డెస్క్‌టాప్ ఆఫ్‌లైన్ (స్థానిక కాష్)"
+  },
+  "derivingKey": {
+    "message": "కీని తయారు చేస్తోంది (600,000 PBKDF2 రౌండ్లు)…"
+  },
+  "resetThisDevice": {
+    "message": "ఈ పరికరాన్ని రీసెట్ చేయి"
+  },
+  "setupPasswordsMismatch": {
+    "message": "పాస్‌వర్డ్‌లు సరిపోలలేదు."
+  },
+  "setupZeroKnowledge": {
+    "message": "జీరో-నాలెడ్జ్ పాస్‌వర్డ్ మేనేజర్"
+  },
+  "setupStorageLocation": {
+    "message": "స్టోరేజ్ స్థానం"
+  },
+  "setupCryptoNote": {
+    "message": "మొత్తం డేటా మీ పరికరంలోనే ఎన్‌క్రిప్ట్ అవుతుంది."
+  },
+  "setupTitle": {
+    "message": "$1 సెటప్"
+  },
+  "setupNewVault": {
+    "message": "కొత్త వాల్ట్"
+  },
+  "setupExistingVault": {
+    "message": "ఉన్న వాల్ట్"
+  },
+  "setupMasterPwHint": {
+    "message": "కనీసం 12 అక్షరాలు"
+  },
+  "setupMasterPwConfirm": {
+    "message": "మాస్టర్ పాస్‌వర్డ్ (మళ్లీ)"
+  },
+  "setupMasterPwWarning": {
+    "message": "మీ మాస్టర్ పాస్‌వర్డ్ ఎక్కడికీ పంపబడదు, తిరిగి పొందలేరు. మరచిపోతే మీ డేటాను యాక్సెస్ చేయలేరు."
+  },
+  "setupDerivingKey": {
+    "message": "కీని తయారు చేస్తోంది…"
+  },
+  "setupCreateVault": {
+    "message": "వాల్ట్ సృష్టించు"
+  },
+  "setupConnectVault": {
+    "message": "వాల్ట్‌కు కనెక్ట్ అవ్వు"
+  },
+  "healthTitle": {
+    "message": "పాస్‌వర్డ్ ఆరోగ్యం"
+  },
+  "healthAnalyzedCount": {
+    "message": "$1 ఎంట్రీలు విశ్లేషించబడ్డాయి"
+  },
+  "healthWeakTitle": {
+    "message": "బలహీనమైన పాస్‌వర్డ్‌లు ($1)"
+  },
+  "healthNoWeak": {
+    "message": "బలహీనమైన పాస్‌వర్డ్‌లు ఏవీ లేవు."
+  },
+  "healthReusedTitle": {
+    "message": "మళ్లీ ఉపయోగించినవి ($1 సమూహాలు)"
+  },
+  "healthNoReused": {
+    "message": "అన్ని పాస్‌వర్డ్‌లు ప్రత్యేకమైనవి."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 ఖాతాలు ఒకే పాస్‌వర్డ్‌ను ఉపయోగిస్తున్నాయి"
+  },
+  "healthMissing2faTitle": {
+    "message": "2FA లేదు ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "అన్ని ఖాతాలకు 2FA లేదా పాస్‌కీ ఉంది."
+  },
+  "healthEditArrow": {
+    "message": "సవరించు →"
+  },
+  "editorNotTotpQr": {
+    "message": "దొరికిన QR కోడ్ 2FA (otpauth) కోడ్ కాదు."
+  },
+  "editorNoActiveTab": {
+    "message": "సక్రియ ట్యాబ్ కనిపించలేదు."
+  },
+  "editorTitlePlaceholder": {
+    "message": "శీర్షిక"
+  },
+  "editorRemoveFavorite": {
+    "message": "ఇష్టమైనవి నుండి తీసివేయి"
+  },
+  "editorAddFavorite": {
+    "message": "ఇష్టమైనవికి జోడించు"
+  },
+  "editorUsernameLabel": {
+    "message": "వినియోగదారు పేరు"
+  },
+  "editorGeneratePassword": {
+    "message": "పాస్‌వర్డ్ రూపొందించు"
+  },
+  "editorWebsitesLabel": {
+    "message": "వెబ్‌సైట్‌లు"
+  },
+  "editorWebsitesHint": {
+    "message": "ఒక్కో పంక్తికి ఒక చిరునామా"
+  },
+  "editorTotpLabel": {
+    "message": "రెండు-దశల ధృవీకరణ"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// లేదా Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "స్క్రీన్ నుండి QR స్కాన్ చేయి"
+  },
+  "editorScanQrPage": {
+    "message": "పేజీలోని QR కోడ్‌ను స్కాన్ చేయి"
+  },
+  "editorPickQrPage": {
+    "message": "లేదా పేజీలో QR ఎంచుకోండి / దాని చుట్టూ ప్రాంతం గీయండి"
+  },
+  "editorNotesLabel": {
+    "message": "గమనికలు"
+  },
+  "editorAddToVault": {
+    "message": "వాల్ట్‌కు జోడించు"
+  },
+  "filterAll": {
+    "message": "అన్ని ఎంట్రీలు"
+  },
+  "filterFav": {
+    "message": "ఇష్టమైనవి"
+  },
+  "filterTotp": {
+    "message": "రెండు-దశల ధృవీకరణ"
+  },
+  "filterTrash": {
+    "message": "ట్రాష్"
+  },
+  "sortUpdated": {
+    "message": "ఇటీవల అప్‌డేట్"
+  },
+  "sortTitle": {
+    "message": "పేరు ప్రకారం"
+  },
+  "sortCreated": {
+    "message": "సృష్టించిన తేదీ"
+  },
+  "relJustNow": {
+    "message": "ఇప్పుడే"
+  },
+  "detailRestore": {
+    "message": "పునరుద్ధరించు"
+  },
+  "detailPermanentDelete": {
+    "message": "శాశ్వతంగా తొలగించు"
+  },
+  "detailMore": {
+    "message": "మరిన్ని"
+  },
+  "detailCopyPassword": {
+    "message": "పాస్‌వర్డ్ కాపీ చేయి"
+  },
+  "detailUsername": {
+    "message": "వినియోగదారు పేరు"
+  },
+  "detailPasskey": {
+    "message": "పాస్‌కీ"
+  },
+  "detailTotp": {
+    "message": "ఒకసారి కోడ్"
+  },
+  "detailPasswordStrength": {
+    "message": "పాస్‌వర్డ్ బలం"
+  },
+  "detailWebsite": {
+    "message": "వెబ్‌సైట్"
+  },
+  "detailOpenInNewTab": {
+    "message": "కొత్త ట్యాబ్‌లో తెరువు"
+  },
+  "detailPasswordHistory": {
+    "message": "పాస్‌వర్డ్ చరిత్ర ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "కాపీ చేయడానికి క్లిక్ చేయండి"
+  },
+  "detailLastModified": {
+    "message": "చివరి మార్పు"
+  },
+  "detailCreated": {
+    "message": "సృష్టించబడింది"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "\"$1\"ని శాశ్వతంగా తొలగించాలా?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "\"$1\"ని ట్రాష్‌కు తరలించాలా?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "ఎంట్రీ శాశ్వతంగా తొలగించబడుతుంది. దీన్ని రద్దు చేయలేరు."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "ఎంట్రీ ట్రాష్‌కు వెళ్తుంది; తర్వాత పునరుద్ధరించవచ్చు లేదా శాశ్వతంగా తొలగించవచ్చు."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "ట్రాష్‌కు తరలించు"
+  },
+  "ctxFillPage": {
+    "message": "పేజీలో నింపు"
+  },
+  "ctxCopyUsername": {
+    "message": "వినియోగదారు పేరు కాపీ చేయి"
+  },
+  "ctxCopyTotp": {
+    "message": "2FA కోడ్ కాపీ చేయి"
+  },
+  "ctxOpenSite": {
+    "message": "సైట్ తెరువు"
+  },
+  "vaultNewEntry": {
+    "message": "కొత్త ఎంట్రీ"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "ఎంట్రీలను శోధించు"
+  },
+  "vaultMenu": {
+    "message": "మెనూ"
+  },
+  "vaultDesktopConnected": {
+    "message": "డెస్క్‌టాప్ కనెక్ట్ అయింది"
+  },
+  "vaultLastSync": {
+    "message": "చివరి సింక్ $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "ఇంకా సింక్ కాలేదు"
+  },
+  "vaultSyncNow": {
+    "message": "ఇప్పుడు సింక్ చేయి"
+  },
+  "vaultLock": {
+    "message": "లాక్ చేయి"
+  },
+  "vaultSettings": {
+    "message": "సెట్టింగ్‌లు"
+  },
+  "vaultAutoSubmit": {
+    "message": "నింపిన తర్వాత ఆటోమేటిక్‌గా సమర్పించు"
+  },
+  "vaultFilterAria": {
+    "message": "ఫిల్టర్"
+  },
+  "vaultTagsGroup": {
+    "message": "ట్యాగ్‌లు"
+  },
+  "vaultSortAria": {
+    "message": "క్రమబద్ధీకరించు"
+  },
+  "vaultSortTitle": {
+    "message": "క్రమబద్ధీకరించు: $1"
+  },
+  "vaultForThisSite": {
+    "message": "ఈ సైట్ కోసం"
+  },
+  "vaultResultsCount": {
+    "message": "ఫలితాలు · $1"
+  },
+  "vaultNoMatches": {
+    "message": "సరిపోలే ఎంట్రీలు లేవు"
+  },
+  "vaultNoEntries": {
+    "message": "ఇంకా ఎంట్రీలు లేవు"
+  },
+  "vaultTabGenerator": {
+    "message": "పాస్‌వర్డ్ రూపొందించు"
+  },
+  "vaultTabSecurity": {
+    "message": "భద్రత"
+  },
+  "vaultGenSubtitle": {
+    "message": "మీ పరికరంలో క్రిప్టోగ్రాఫిక్ యాదృచ్ఛికతతో రూపొందించబడుతుంది"
+  },
+  "vaultSelectEntry": {
+    "message": "ఒక ఎంట్రీని ఎంచుకోండి"
+  },
+  "vaultOrAddNew": {
+    "message": "లేదా + తో కొత్తది జోడించండి"
+  },
+  "optionsCloseTab": {
+    "message": "ట్యాబ్ మూసివేయి"
+  },
+  "settingsBackToVault": {
+    "message": "← వాల్ట్‌కు తిరిగి"
+  },
+  "settingsTabGeneral": {
+    "message": "సాధారణం"
+  },
+  "settingsTabSecurity": {
+    "message": "భద్రత"
+  },
+  "settingsTabImport": {
+    "message": "దిగుమతి"
+  },
+  "settingsTabExport": {
+    "message": "ఎగుమతి"
+  },
+  "settingsTabStorage": {
+    "message": "స్టోరేజ్"
+  },
+  "settingsTabDevice": {
+    "message": "పరికరం"
+  },
+  "autoLockNever": {
+    "message": "లాక్ చేసే వరకు (ఆఫ్)"
+  },
+  "autoLock1m": {
+    "message": "1 నిమిషం"
+  },
+  "autoLock5m": {
+    "message": "5 నిమిషాలు"
+  },
+  "autoLock15m": {
+    "message": "15 నిమిషాలు"
+  },
+  "autoLock30m": {
+    "message": "30 నిమిషాలు"
+  },
+  "autoLock60m": {
+    "message": "60 నిమిషాలు"
+  },
+  "clipOff": {
+    "message": "ఆఫ్"
+  },
+  "clip15s": {
+    "message": "15 సెకన్లు"
+  },
+  "clip30s": {
+    "message": "30 సెకన్లు"
+  },
+  "clip60s": {
+    "message": "60 సెకన్లు"
+  },
+  "settingsImportEmpty": {
+    "message": "ఫైల్‌లో దిగుమతి చేయదగిన ఎంట్రీలు లేవు."
+  },
+  "settingsImportSuccess": {
+    "message": "$1 ఎంట్రీలు విజయవంతంగా దిగుమతి చేయబడ్డాయి."
+  },
+  "settingsNewPwTooShort": {
+    "message": "కొత్త మాస్టర్ పాస్‌వర్డ్ కనీసం 12 అక్షరాలు ఉండాలి."
+  },
+  "settingsNewPwMismatch": {
+    "message": "కొత్త పాస్‌వర్డ్‌లు సరిపోలలేదు."
+  },
+  "settingsRekeySuccess": {
+    "message": "మాస్టర్ పాస్‌వర్డ్ అప్‌డేట్ అయింది, వాల్ట్ మళ్లీ ఎన్‌క్రిప్ట్ అయింది."
+  },
+  "settingsResetMsg": {
+    "message": "బ్రౌజర్‌లోని ఎన్‌క్రిప్టెడ్ కాష్, సెషన్ క్లియర్ అవుతాయి. రిమోట్ స్టోరేజ్‌లోని (GitHub, GitLab, WebDAV లేదా డెస్క్‌టాప్) వాల్ట్ తొలగించబడదు; స్థానిక వాల్ట్ అయితే ఎంట్రీలు శాశ్వతంగా తొలగిపోతాయి."
+  },
+  "settingsResetConfirm": {
+    "message": "పరికరాన్ని రీసెట్ చేయి"
+  },
+  "settingsLocalVault": {
+    "message": "స్థానిక వాల్ట్"
+  },
+  "settingsTheme": {
+    "message": "థీమ్"
+  },
+  "settingsThemeAuto": {
+    "message": "ఆటో"
+  },
+  "settingsThemeDark": {
+    "message": "ముదురు"
+  },
+  "settingsThemeLight": {
+    "message": "లేత"
+  },
+  "settingsAutofill": {
+    "message": "ఆటోఫిల్"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "లాగిన్ వివరాలు నింపు"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "పేజీలోని కార్డ్‌తో సేవ్ చేసిన వినియోగదారు పేర్లు, పాస్‌వర్డ్‌లను త్వరగా నింపండి."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "2FA (TOTP) నింపు"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "రెండు-దశల ధృవీకరణ ఫీల్డ్‌లలో ఒకసారి కోడ్‌లను ఆటోమేటిక్‌గా సూచించు."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "2FA కోడ్‌ను ఆటోమేటిక్‌గా కాపీ చేయి"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "లాగిన్ నింపిన తర్వాత 2FA కోడ్ ఉంటే క్లిప్‌బోర్డ్‌కు కాపీ చేయి."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "వినియోగదారు పేరు, పాస్‌వర్డ్ నింపిన తర్వాత సైన్-ఇన్ బటన్‌ను ఆటోమేటిక్‌గా నొక్కు."
+  },
+  "settingsAutoSave": {
+    "message": "ఆటోసేవ్"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "సేవ్, అప్‌డేట్ ప్రాంప్ట్ చూపు"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "కొత్త లాగిన్ లేదా పాస్‌వర్డ్ మార్పు గుర్తిస్తే వాల్ట్‌లో సేవ్ చేయాలా అని అడుగు."
+  },
+  "settingsAutoSuggest": {
+    "message": "పాస్‌వర్డ్ సూచనలు"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "సైన్-అప్ ఫారమ్‌లలో పాస్‌వర్డ్‌లు సూచించు"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "కొత్త పాస్‌వర్డ్ ఫీల్డ్‌లలో బలమైన పాస్‌వర్డ్ జనరేటర్ కార్డ్ చూపు."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "రూపొందించిన పాస్‌వర్డ్ కాపీ చేయి"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "పేజీ జనరేటర్ నింపిన పాస్‌వర్డ్‌లను ఆటోమేటిక్‌గా క్లిప్‌బోర్డ్‌కు కాపీ చేయి."
+  },
+  "settingsPasskeys": {
+    "message": "పాస్‌కీలు"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "పాస్‌కీలను సేవ్ చేయి"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "వెబ్‌సైట్ కొత్త పాస్‌కీ సృష్టించాలనుకున్నప్పుడు వాల్ట్‌లో సేవ్ చేయమని ఆఫర్ చేయి."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "పాస్‌కీతో సైన్ ఇన్"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "సేవ్ చేసిన పాస్‌కీలతో ఒక్క క్లిక్ ధృవీకరణను ఆఫర్ చేయి."
+  },
+  "settingsAppearance": {
+    "message": "రూపం"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "సైట్ ఐకాన్‌లు (favicon) చూపు"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "బ్రౌజర్ స్థానిక కాష్ నుండి సైట్ ఐకాన్‌లు చూపు."
+  },
+  "settingsPauseListTitle": {
+    "message": "పాజ్ జాబితా"
+  },
+  "settingsPauseListSub": {
+    "message": "ఆటోఫిల్, సూచనలు, ఆటోసేవ్ పనిచేయని డొమైన్‌లు"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "డొమైన్ జోడించు"
+  },
+  "settingsRemoveHostAria": {
+    "message": "$1ని తీసివేయి"
+  },
+  "settingsShortcuts": {
+    "message": "కీబోర్డ్ షార్ట్‌కట్‌లు"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "కేటాయించలేదు"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "షార్ట్‌కట్‌లు సెట్ చేయి"
+  },
+  "settingsAutoLock": {
+    "message": "ఆటో-లాక్"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "మీరు లాక్ చేసే వరకు వాల్ట్ అన్‌లాక్‌లోనే ఉంటుంది (బ్రౌజర్ మూసినా కూడా)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "నిర్ణీత నిష్క్రియ సమయం తర్వాత వాల్ట్ ఆటోమేటిక్‌గా లాక్ అవుతుంది."
+  },
+  "settingsAutoLockAria": {
+    "message": "ఆటో-లాక్ సమయం"
+  },
+  "settingsClipboardClear": {
+    "message": "క్లిప్‌బోర్డ్‌ను ఆటోమేటిక్‌గా క్లియర్ చేయి"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "కాపీ చేసిన పాస్‌వర్డ్‌లు, TOTP కోడ్‌లు సమయం ముగిశాక క్లిప్‌బోర్డ్ నుండి తీసివేయబడతాయి."
+  },
+  "settingsClipboardClearAria": {
+    "message": "క్లిప్‌బోర్డ్ క్లియర్ సమయం"
+  },
+  "settingsChangeMasterPw": {
+    "message": "మాస్టర్ పాస్‌వర్డ్ మార్చు"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "ప్రస్తుత మాస్టర్ పాస్‌వర్డ్"
+  },
+  "settingsNewMasterPw": {
+    "message": "కొత్త మాస్టర్ పాస్‌వర్డ్"
+  },
+  "settingsNewPwRepeat": {
+    "message": "కొత్త పాస్‌వర్డ్ (మళ్లీ)"
+  },
+  "settingsImportTitle": {
+    "message": "వేరే పాస్‌వర్డ్ మేనేజర్ నుండి దిగుమతి"
+  },
+  "settingsImportDesc": {
+    "message": "Proton Pass (CSV లేదా ఎన్‌క్రిప్ట్ చేయని JSON), Bitwarden, Chrome / Edge లేదా Open Password ఎగుమతి ఫైల్‌ను ఎంచుకోండి. TOTP కోడ్‌లు, ట్యాగ్‌లు ఆటోమేటిక్‌గా దిగుమతి అవుతాయి."
+  },
+  "settingsChooseFile": {
+    "message": "ఫైల్ ఎంచుకోండి (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "వాల్ట్‌ను ఎగుమతి చేయి ($1 ఎంట్రీలు)"
+  },
+  "settingsExportDesc": {
+    "message": "అన్ని ఎంట్రీలు ఎన్‌క్రిప్ట్ చేయని CSV లేదా JSON ఫైల్‌గా డౌన్‌లోడ్ అవుతాయి. ఫైల్‌ను సురక్షిత స్థలంలో ఉంచండి."
+  },
+  "settingsDownloadCsv": {
+    "message": "CSV గా డౌన్‌లోడ్ చేయి"
+  },
+  "settingsDownloadJson": {
+    "message": "JSON గా డౌన్‌లోడ్ చేయి"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "స్టోరేజ్, సింక్"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "వాల్ట్‌ను GitHub, GitLab, WebDAV, డెస్క్‌టాప్ లేదా స్థానిక స్టోరేజ్‌కు తరలించవచ్చు."
+  },
+  "settingsDangerZone": {
+    "message": "ప్రమాదకర విభాగం"
+  },
+  "settingsResetDesc": {
+    "message": "బ్రౌజర్‌లోని స్థానిక కాష్, సేవ్ చేసిన కాన్ఫిగరేషన్‌ను క్లియర్ చేస్తుంది."
+  },
+  "errMasterPwMin": {
+    "message": "మాస్టర్ పాస్‌వర్డ్ కనీసం 12 అక్షరాలు ఉండాలి."
+  },
+  "errLocalOnlyNew": {
+    "message": "\"ఈ పరికరం\" ఎంపికను కొత్త వాల్ట్ సృష్టించేటప్పుడు మాత్రమే ఉపయోగించవచ్చు."
+  },
+  "errNoWriteAccess": {
+    "message": "ఈ ఖాతాకు స్టోరేజ్‌లో రాసే అనుమతి లేదు."
+  },
+  "errNoWriteAccessNew": {
+    "message": "ఈ ఖాతాకు కొత్త స్టోరేజ్‌లో రాసే అనుమతి లేదు."
+  },
+  "errTargetVaultExists": {
+    "message": "ఎంచుకున్న స్టోరేజ్‌లో ఇప్పటికే వాల్ట్ ఉంది. ఖాళీ రిపోజిటరీ లేదా ఫోల్డర్ ఎంచుకోండి."
+  },
+  "errEntryNotFound": {
+    "message": "ఎంట్రీ కనిపించలేదు."
+  },
+  "errTabUrlReadFailed": {
+    "message": "ట్యాబ్ URL చదవలేకపోయాం. పేజీని రిఫ్రెష్ చేసి మళ్లీ ప్రయత్నించండి."
+  },
+  "errEntrySiteMismatch": {
+    "message": "ఈ ఎంట్రీ ప్రస్తుత సైట్ చిరునామాతో సరిపోలలేదు."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "భద్రత కోసం ఆటోఫిల్ HTTPS పేజీల్లో మాత్రమే పనిచేస్తుంది."
+  },
+  "errPasskeyNotFound": {
+    "message": "పాస్‌కీ కనిపించలేదు."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "ఈ పాస్‌కీ సైట్ అనుమతించిన జాబితాలో లేదు."
+  },
+  "errPageNotAutofillable": {
+    "message": "ఈ పేజీలో నింపలేము."
+  },
+  "errAutoLockRange": {
+    "message": "0 (ఆఫ్) లేదా 1 నుండి 240 నిమిషాల మధ్య ఉండాలి."
+  },
+  "errClipboardRange": {
+    "message": "0 (ఆఫ్) లేదా 10 నుండి 300 సెకన్ల మధ్య ఉండాలి."
+  },
+  "errInvalidDomain": {
+    "message": "సరైన డొమైన్ నమోదు చేయండి (ఉదా. example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "ఈ ఎంట్రీకి 2FA లేదు."
+  },
+  "errQrNotFoundInArea": {
+    "message": "ఎంచుకున్న ప్రాంతంలో QR కోడ్ కనిపించలేదు."
+  },
+  "errQrCaptureFailed": {
+    "message": "స్క్రీన్‌షాట్ తీయలేకపోయాం. ఎక్స్‌టెన్షన్ ఐకాన్‌పై క్లిక్ చేసి మళ్లీ ప్రయత్నించండి."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "ఈ పేజీ స్క్రీన్‌షాట్ తీయలేకపోయాం. (Chrome అంతర్గత పేజీల్లో పనిచేయదు.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "స్క్రీన్‌షాట్ డేటా చెల్లదు."
+  },
+  "errBackgroundNoResponse": {
+    "message": "బ్యాక్‌గ్రౌండ్ సేవ నుండి స్పందన లేదు."
+  },
+  "qrPickerTip": {
+    "message": "QR కోడ్‌పై క్లిక్ చేయండి లేదా ప్రాంతాన్ని గీయండి · రద్దు చేయడానికి Esc"
+  },
+  "vaultDefaultName": {
+    "message": "వ్యక్తిగతం"
+  },
+  "errVaultDefaultRemove": {
+    "message": "మొదటి వాల్ట్‌ను పరికరాన్ని రీసెట్ చేయడం ద్వారా మాత్రమే తీసివేయగలరు."
+  },
+  "vaultsTitle": {
+    "message": "వాల్ట్‌లు"
+  },
+  "vaultsAdd": {
+    "message": "వాల్ట్ జోడించు"
+  },
+  "vaultsAddHint": {
+    "message": "మరో వాల్ట్‌ను కనెక్ట్ చేయండి, ఉదాహరణకు అదే స్టోరేజ్‌లో షేర్ చేసిన టీమ్ వాల్ట్."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "వాల్ట్ పేరు, ఉదా. టీమ్"
+  },
+  "vaultsRemove": {
+    "message": "ఈ పరికరం నుండి తీసివేయి"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "“$NAME$” ను ఈ పరికరం నుండి తీసివేయాలా? దాని స్టోరేజ్‌లోని డేటా తొలగించబడదు.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "పేరు మార్చు"
+  },
+  "vaultsNotSetUp": {
+    "message": "సెటప్ కాలేదు"
+  },
+  "vaultsCancelAdd": {
+    "message": "రద్దు చేయి"
+  },
+  "vaultsActive": {
+    "message": "సక్రియం"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "అన్ని వాల్ట్‌లలో శోధించు"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "వాల్ట్ మార్చినప్పుడు ఇతరవి అన్‌లాక్‌లోనే ఉంటాయి, లాగిన్‌లు అన్‌లాక్ అయిన అన్ని వాల్ట్‌ల నుండి నింపబడతాయి."
+  },
+  "inlineSaveLogin": {
+    "message": "లాగిన్ సేవ్ చేయి"
+  },
+  "inlineUpdateLogin": {
+    "message": "లాగిన్ అప్‌డేట్ చేయి"
+  },
+  "inlineVault": {
+    "message": "వాల్ట్"
+  },
+  "inlinePasswordLabel": {
+    "message": "పాస్‌వర్డ్"
+  },
+  "inlineMoreOptions": {
+    "message": "మరిన్ని ఎంపికలు"
+  },
+  "vaultsAll": {
+    "message": "అన్నీ"
+  },
+  "vaultsOpen": {
+    "message": "అన్‌లాక్"
+  },
+  "vaultsLocked": {
+    "message": "లాక్"
+  },
+  "vaultsCount": {
+    "message": "$1 అంశాలు"
+  },
+  "vaultsSwitchTo": {
+    "message": "మార్చు"
+  },
+  "vaultsSettingsDesc": {
+    "message": "ఈ పరికరానికి కనెక్ట్ అయిన వాల్ట్‌లు. మీరు వేరేది ఎంచుకోకపోతే కొత్త అంశాలు డిఫాల్ట్ వాల్ట్‌కు వెళ్తాయి. ప్రతి వాల్ట్‌కు సొంత స్టోరేజ్, మాస్టర్ పాస్‌వర్డ్ ఉంటాయి; మిగతా సెట్టింగ్‌లన్నీ ఉమ్మడి."
+  },
+  "vaultsBehavior": {
+    "message": "ప్రవర్తన"
+  },
+  "vaultsCountDevice": {
+    "message": "ఈ పరికరంలో $1 వాల్ట్‌లు"
+  },
+  "vaultsDefault": {
+    "message": "డిఫాల్ట్"
+  },
+  "vaultsMakeDefault": {
+    "message": "డిఫాల్ట్ చేయి"
+  },
+  "pkSaveTo": {
+    "message": "పాస్‌కీ సేవ్ చేయి"
+  },
+  "inlineAccount": {
+    "message": "ఖాతా"
+  },
+  "inlineSite": {
+    "message": "సైట్"
+  },
+  "detailEmail": {
+    "message": "ఇమెయిల్"
+  },
+  "editorPasskeysLabel": {
+    "message": "పాస్‌కీలు"
+  },
+  "editorPasskeysHint": {
+    "message": "తీసివేయడం సేవ్ చేసినప్పుడు అమలవుతుంది. జోడించడానికి సైట్ తెరిచి ఖాతా సెట్టింగ్‌లలో పాస్‌కీ సృష్టించండి; అది ఇక్కడ ఆటోమేటిక్‌గా సేవ్ అవుతుంది."
+  },
+  "editorPasskeysEmpty": {
+    "message": "ఈ ఖాతాకు పాస్‌కీలు లేవు"
+  },
+  "editorPasskeyRemove": {
+    "message": "పాస్‌కీ తీసివేయి"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "ఈ పాస్‌కీ ఇకపై Open Password ద్వారా $1 కు పనిచేయదు. సైట్ ఖాతా సెట్టింగ్‌ల నుండి కూడా తీసివేయండి."
+  },
+  "editorPasskeyAdd": {
+    "message": "పాస్‌కీ జోడించడానికి సైట్ తెరువు"
+  },
+  "emptyVaultTitle": {
+    "message": "వాల్ట్‌ను ఖాళీ చేయి"
+  },
+  "emptyVaultDesc": {
+    "message": "ట్రాష్‌తో సహా వాల్ట్‌లోని అన్ని అంశాలను శాశ్వతంగా తొలగిస్తుంది. సింక్ అయిన స్టోరేజ్ కూడా ఖాళీ అవుతుంది."
+  },
+  "emptyVaultButton": {
+    "message": "ఖాళీ చేయి…"
+  },
+  "emptyStepWarn": {
+    "message": "హెచ్చరిక"
+  },
+  "emptyStepName": {
+    "message": "వాల్ట్ పేరు"
+  },
+  "emptyStepPassword": {
+    "message": "మాస్టర్ పాస్‌వర్డ్"
+  },
+  "emptyWarn1": {
+    "message": "ఈ వాల్ట్‌లోని అన్ని లాగిన్‌లు, గమనికలు, 2FA కోడ్‌లు, పాస్‌కీలు శాశ్వతంగా తొలగించబడతాయి."
+  },
+  "emptyWarn2": {
+    "message": "తొలగింపు స్టోరేజ్‌కు సింక్ అవుతుంది, కాబట్టి ఇతర పరికరాలు, టీమ్ సభ్యులు కూడా ఈ అంశాలను కోల్పోతారు."
+  },
+  "emptyWarn3": {
+    "message": "దీన్ని రద్దు చేయలేరు. ఏదైనా అవసరం కావచ్చంటే ముందుగా బ్యాకప్ ఎగుమతి చేయండి."
+  },
+  "emptyTypeName": {
+    "message": "కొనసాగడానికి వాల్ట్ పేరు టైప్ చేయండి: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "నిర్ధారించడానికి $1 యొక్క మాస్టర్ పాస్‌వర్డ్ నమోదు చేయండి."
+  },
+  "emptyNext": {
+    "message": "తర్వాత"
+  },
+  "emptyConfirm": {
+    "message": "వాల్ట్‌ను ఖాళీ చేయి"
+  },
+  "emptyNameMismatch": {
+    "message": "వాల్ట్ పేరు సరిపోలలేదు."
+  },
+  "emptyVaultDone": {
+    "message": "వాల్ట్ ఖాళీ చేయబడింది."
+  },
+  "settingsRefreshFavicons": {
+    "message": "ఫేవికాన్‌లను రిఫ్రెష్ చేయి"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "సైట్ ఐకాన్‌లను మళ్లీ లోడ్ చేస్తుంది. ఐకాన్‌లు Chrome కాష్ నుండి వస్తాయి; ఇంకా కనిపించకపోతే సైట్‌ను ఒకసారి సందర్శించండి."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "ఫేవికాన్‌లు రిఫ్రెష్ అయ్యాయి."
+  },
+  "settingsLanguage": {
+    "message": "భాష"
+  },
+  "settingsLanguageDesc": {
+    "message": "ఎక్స్‌టెన్షన్ ఇంటర్‌ఫేస్ భాష."
+  },
+  "settingsLanguageAuto": {
+    "message": "ఆటో (బ్రౌజర్ భాష)"
+  }
+}

@@ -1,0 +1,39 @@
+---
+title: "What is a passkey and how does it work? A short guide to passwordless sign-in"
+description: "A passkey lets you sign in without typing a password and resists phishing. Here is how it works, why it is safer, and where it is stored."
+date: 2026-11-24
+tags: [passkeys, security, guide]
+---
+
+Passkeys are a sign-in method built to replace passwords. They are based on the WebAuthn standard, backed by the FIDO Alliance and the large technology companies, and many major sites already support them.
+
+## In short: what is a passkey?
+
+A passkey is a digital key you use for a site **instead of a password**. You don't type it, remember it or write it down. When you sign in, your device asks you to confirm with a fingerprint, face recognition or your device lock, and the key does the rest.
+
+## How does it work?
+
+A passkey uses public-key cryptography and has two parts:
+
+- **The public key** is given to the site. Even if it leaks, it is useless on its own.
+- **The private key** stays on your device or in your password manager and is never sent to the site.
+
+When you sign in, the site sends a "challenge", your device signs it with the private key, and the site checks the signature with the public key. Because there is no shared secret, an attacker who steals the site's database still cannot sign in as you.
+
+## Why is it safer than a password?
+
+1. **Phishing-resistant:** a passkey only works on the domain it was created for. You can't hand one to a fake site "by mistake".
+2. **Impossible to guess:** nothing in it was made up by a person.
+3. **Never reused:** a separate key is created for each site.
+
+<Callout>
+Passkeys are much safer than passwords, but not every site supports them yet. We will be using both side by side for a while.
+</Callout>
+
+## Where are my passkeys stored?
+
+That depends on the app you use. Open Password creates passkeys, signs in with them and keeps them next to your passwords in the same vault. The vault is encrypted on your device and lives where you choose: in your browser, in a private GitHub or GitLab repository, on your own WebDAV server or in the desktop app.
+
+## Summary
+
+A passkey is a passwordless, phishing-resistant way to sign in. Switching to passkeys on sites that support them is one of the easiest ways to make your accounts safer.

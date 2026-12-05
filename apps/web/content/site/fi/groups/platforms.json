@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "Alustat",
+  "menuIntro": "Selaimessa, puhelimessa, tietokoneella.",
+  "metaTitle": "Alustat: selain, Android, iOS, työpöytä | Open Password",
+  "metaDescription": "Open Password toimii Chrome-, Edge- ja Brave-laajennuksena, Android- ja iOS-sovelluksena sekä työpöytäsovelluksena. Käytettävissä 52 kielellä.",
+  "h1": "Missä ikinä oletkin.",
+  "lead": "Chrome-, Edge- ja Brave-laajennus, Android- ja iOS-sovellus sekä työpöytäsovellus. 52 kielellä.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "Selainlaajennus",
+      "short": "Chromelle, Edgelle ja Bravelle.",
+      "metaTitle": "Salasanojen hallinnan laajennus Chromelle, Edgelle ja Bravelle | Open Password",
+      "metaDescription": "Open Password -selainlaajennus toimii Chromessa, Edgessä ja Bravessa. Se täyttää tilisi kirjautumissivuilla ja ehdottaa vahvoja salasanoja rekisteröitymislomakkeisiin.",
+      "h1": "Selaimessasi, jokaisella kirjautumisella.",
+      "lead": "Open Password -laajennus toimii Chromessa, Edgessä ja Bravessa.",
+      "sections": [
+        {
+          "h": "Kirjautumis- ja rekisteröitymissivuilla",
+          "p": "Kirjautumissivuilla laajennus täyttää tilisi pienellä kortilla ja ehdottaa uusien kirjautumisten tallentamista. Rekisteröitymislomakkeissa se ehdottaa vahvaa salasanaa."
+        },
+        {
+          "h": "Pääsyavaimet ja 2FA",
+          "p": "Laajennus luo pääsyavaimia ja kirjautuu niillä. Se osaa myös lisätä 2FA-koodeja sivulla näkyvästä QR-koodista."
+        },
+        {
+          "h": "Missä holvisi säilyy",
+          "p": "Laajennuksella voit pitää holvisi vain tässä selaimessa, yksityisessä repossa tai omalla WebDAV-palvelimellasi."
+        }
+      ],
+      "faq": [
+        [
+          "Onko Firefox tuettu?",
+          "Tällä hetkellä laajennus on saatavilla Chromelle, Edgelle ja Bravelle."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "Avautuu sormenjäljellä ja liittyy automaattiseen täyttöön.",
+      "metaTitle": "Android-salasanojen hallinta | Open Password",
+      "metaDescription": "Open Passwordin Android-sovellus avautuu sormenjäljellä ja liittyy puhelimesi automaattiseen täyttöön. Ilmainen ja avoimen lähdekoodin.",
+      "h1": "Yksi kosketus Androidilla.",
+      "lead": "Android-sovellus avautuu sormenjäljellä ja liittyy puhelimesi automaattiseen täyttöön.",
+      "sections": [
+        {
+          "h": "Avaa sormenjäljellä",
+          "p": "Avaat holvisi sormenjäljelläsi kirjoittamatta pääsalasanaa joka kerta."
+        },
+        {
+          "h": "Automaattinen täyttö sovelluksissa",
+          "p": "Open Password liittyy puhelimesi automaattiseen täyttöön. Käytät samaa holvia sovellustesi kirjautumisnäkymissä."
+        },
+        {
+          "h": "Sama holvi joka laitteella",
+          "p": "Jos säilytät holviasi repossa tai WebDAV-palvelimella, voit käyttää samaa holvia tietokoneellasi ja puhelimellasi."
+        }
+      ],
+      "faq": [
+        [
+          "Maksaako Android-sovellus jotain?",
+          "Ei, se on ilmainen ja avoimen lähdekoodin."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "Avautuu Face ID:llä ja liittyy automaattiseen täyttöön.",
+      "metaTitle": "iPhone-salasanojen hallinta | Open Password",
+      "metaDescription": "Open Passwordin iOS-sovellus avautuu Face ID:llä ja liittyy iPhonen automaattiseen täyttöön. Ilmainen ja avoimen lähdekoodin.",
+      "h1": "Avaa Face ID:llä iPhonessa.",
+      "lead": "iOS-sovellus avautuu Face ID:llä ja liittyy puhelimesi automaattiseen täyttöön.",
+      "sections": [
+        {
+          "h": "Avaa Face ID:llä",
+          "p": "Avaat holvisi Face ID:llä kirjoittamatta pääsalasanaa joka kerta."
+        },
+        {
+          "h": "Automaattinen täyttö sovelluksissa",
+          "p": "Open Password liittyy iPhonen automaattiseen täyttöön. Käytät samaa holvia Safarissa ja sovelluksissa."
+        },
+        {
+          "h": "Sama holvi joka laitteella",
+          "p": "Jos säilytät holviasi repossa tai WebDAV-palvelimella, voit käyttää samaa holvia tietokoneellasi ja puhelimellasi."
+        }
+      ],
+      "faq": [
+        [
+          "Maksaako iOS-sovellus jotain?",
+          "Ei, se on ilmainen ja avoimen lähdekoodin."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "Työpöytäsovellus",
+      "short": "Pidä holvisi tietokoneellasi.",
+      "metaTitle": "Työpöydän salasanojen hallintasovellus | Open Password",
+      "metaDescription": "Open Passwordin työpöytäsovellus pitää holvisi tietokoneellasi. Ilmainen, avoimen lähdekoodin ja palvelimeton.",
+      "h1": "Tietokoneellasi, oma holvisi.",
+      "lead": "Työpöytäsovellus pitää holvisi tietokoneellasi.",
+      "sections": [
+        {
+          "h": "Tallennettuna tietokoneellesi",
+          "p": "Työpöytäsovellus on yksi holvisi tallennusvaihtoehdoista: holvi pysyy tietokoneellasi salattuna."
+        },
+        {
+          "h": "Yhdessä muiden holvien kanssa",
+          "p": "Voit käyttää työpöytäholviasi rinnakkain repossa tai WebDAV-palvelimella säilytettävien holvien kanssa."
+        },
+        {
+          "h": "Ilmainen ja avoimen lähdekoodin",
+          "p": "Myös työpöytäsovellus on MIT-lisensoitu, eikä siinä ole mainoksia, seurantaa eikä tietojen keräämistä."
+        }
+      ],
+      "faq": [
+        [
+          "Maksaako työpöytäsovellus jotain?",
+          "Ei, se on ilmainen ja avoimen lähdekoodin."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

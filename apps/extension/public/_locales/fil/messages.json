@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "I-edit"
+  },
+  "genLength": {
+    "message": "Haba"
+  },
+  "settingsHeading": {
+    "message": "Mga Setting"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Client-side, zero-knowledge password manager na may GitHub sync at TOTP."
+  },
+  "cmdOpenPopup": {
+    "message": "Buksan ang Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "I-autofill sa aktibong tab"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Mga Setting"
+  },
+  "cancel": {
+    "message": "Kanselahin"
+  },
+  "ok": {
+    "message": "OK"
+  },
+  "close": {
+    "message": "Isara"
+  },
+  "closeWithEsc": {
+    "message": "Isara (Esc)"
+  },
+  "show": {
+    "message": "Ipakita"
+  },
+  "hide": {
+    "message": "Itago"
+  },
+  "copy": {
+    "message": "Kopyahin"
+  },
+  "copied": {
+    "message": "Nakopya"
+  },
+  "save": {
+    "message": "I-save"
+  },
+  "update": {
+    "message": "I-update"
+  },
+  "edit": {
+    "message": "I-edit"
+  },
+  "delete": {
+    "message": "Tanggalin"
+  },
+  "reset": {
+    "message": "I-reset"
+  },
+  "unlock": {
+    "message": "I-unlock"
+  },
+  "fill": {
+    "message": "Punan"
+  },
+  "signIn": {
+    "message": "Mag-sign in"
+  },
+  "useThisPassword": {
+    "message": "Gamitin ang password na ito"
+  },
+  "regenerate": {
+    "message": "Bumuo muli"
+  },
+  "excludeAmbiguous": {
+    "message": "Walang magkakahawig na character"
+  },
+  "passwordStrengthAria": {
+    "message": "Lakas ng password: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Napakahina"
+  },
+  "strengthWeak": {
+    "message": "Mahina"
+  },
+  "strengthMedium": {
+    "message": "Katamtaman"
+  },
+  "strengthStrong": {
+    "message": "Malakas"
+  },
+  "strengthVeryStrong": {
+    "message": "Napakalakas"
+  },
+  "entropyBits": {
+    "message": "~$1 bit"
+  },
+  "inlineNoFields": {
+    "message": "Walang mapupunang field sa page na ito."
+  },
+  "inlineFilled": {
+    "message": "Napunan"
+  },
+  "inlineTotpCopied": {
+    "message": "Nakopya sa clipboard ang 2FA code"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · i-unlock"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 mga account"
+  },
+  "inlineNoUsername": {
+    "message": "(walang username)"
+  },
+  "inlineHideForSession": {
+    "message": "Huwag ipakita para sa $1 sa session na ito"
+  },
+  "inlineOtherAccounts": {
+    "message": "Iba pang account ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Na-update ang password"
+  },
+  "inlineSavedToVault": {
+    "message": "Na-save sa vault"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "I-update ang password?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "I-save ang password?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Master password para i-save"
+  },
+  "inlineNeverOnSite": {
+    "message": "Huwag kailanman sa site na ito"
+  },
+  "inlineNotNow": {
+    "message": "Hindi ngayon"
+  },
+  "genNoPasswordField": {
+    "message": "Hindi nakita ang field ng password."
+  },
+  "genTitle": {
+    "message": "Mungkahing malakas na password"
+  },
+  "genSubCopy": {
+    "message": "Pinupunan, kinokopya sa clipboard, at sine-save sa pag-sign up"
+  },
+  "genSubNoCopy": {
+    "message": "Pinupunan at sine-save sa pag-sign up"
+  },
+  "genUsePasswordTitle": {
+    "message": "Gamitin ang password na ito"
+  },
+  "genFilled": {
+    "message": "Napunan"
+  },
+  "genFilledAndCopied": {
+    "message": "Napunan at nakopya"
+  },
+  "genUse": {
+    "message": "Gamitin"
+  },
+  "otpClickToFill": {
+    "message": "I-click para punan"
+  },
+  "otpNoCodeField": {
+    "message": "Hindi nakita ang field ng code sa page na ito."
+  },
+  "otpFilled": {
+    "message": "Napunan ang code"
+  },
+  "otpTitle": {
+    "message": "Code ng two-factor authentication"
+  },
+  "otpMasterPwToView": {
+    "message": "Master password para makita ang code"
+  },
+  "pkSavedToVault": {
+    "message": "Na-save sa vault ang passkey"
+  },
+  "pkSignedIn": {
+    "message": "Naka-sign in gamit ang passkey"
+  },
+  "pkSavePrompt": {
+    "message": "I-save ang passkey?"
+  },
+  "pkSignInTitle": {
+    "message": "Mag-sign in gamit ang passkey"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · naka-lock ang vault"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Master password"
+  },
+  "pkSaveDescription": {
+    "message": "Ine-encrypt ang passkey, sine-save sa iyong vault, at sini-sync sa lahat ng iyong device."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Gumamit ng ibang device"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "Walang passkey para sa site na ito sa vault."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Gumamit ng ibang device o security key"
+  },
+  "totpSecondsLeft": {
+    "message": "$1 segundo ang natitira"
+  },
+  "totpSecondsShort": {
+    "message": "$1s"
+  },
+  "totpCopyCode": {
+    "message": "Kopyahin ang 2FA code"
+  },
+  "storageLocalTitle": {
+    "message": "Device na ito"
+  },
+  "storageLocalSub": {
+    "message": "Walang sync"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Pribadong repo"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / sariling server"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Desktop"
+  },
+  "storageDesktopSub": {
+    "message": "Sync sa lokal na server"
+  },
+  "storageLocalNotice": {
+    "message": "Naka-encrypt na nakaimbak ang vault sa browser na ito lamang. Hindi ito sini-sync sa ibang device; mabubura ang vault kapag binura ang data ng browser."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Pribadong repo"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Fine-grained token"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: read at write"
+  },
+  "storageBranchLabel": {
+    "message": "Branch"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "URL ng GitLab"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Pribadong project"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Project access token"
+  },
+  "storageGitlabTokenHint": {
+    "message": "api scope, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "URL ng folder"
+  },
+  "storageUsernameLabel": {
+    "message": "Username"
+  },
+  "storagePasswordLabel": {
+    "message": "Password"
+  },
+  "storageWebdavPassHint": {
+    "message": "app password kung maaari"
+  },
+  "storageDesktopNotice": {
+    "message": "Patuloy na gumagana gamit ang lokal na naka-encrypt na cache kapag sarado ang desktop app; awtomatikong nagsi-sync kapag binuksan."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "URL ng lokal na server"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Pairing token"
+  },
+  "storageOptionalHint": {
+    "message": "opsyonal"
+  },
+  "storageCurrentBadge": {
+    "message": "Kasalukuyan"
+  },
+  "storageOriginDenied": {
+    "message": "Hindi binigyan ng pahintulot ang $1."
+  },
+  "storageChangeTitle": {
+    "message": "Palitan ang storage"
+  },
+  "storageCurrentLabel": {
+    "message": "Kasalukuyan:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Ilipat ang vault sa $1?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "Io-off ang sync; mananatili ang vault sa device na ito lamang. Hindi mabubura ang naka-encrypt na kopya sa lumang storage."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Ia-upload sa bagong storage ang lahat ng naka-encrypt na entry. Hindi mabubura ang lumang kopya; kailangan mong ikonekta ang iba mong device sa bagong storage."
+  },
+  "storageMoveAction": {
+    "message": "Ilipat"
+  },
+  "storageMasterPwHint": {
+    "message": "para kumpirmahin"
+  },
+  "storageMoving": {
+    "message": "Inililipat…"
+  },
+  "storageMoveButton": {
+    "message": "Ilipat ang vault"
+  },
+  "resetDeviceTitle": {
+    "message": "I-reset ang device na ito?"
+  },
+  "resetDeviceMsg": {
+    "message": "Buburahin ang lokal na cache at mga setting sa device na ito. Hindi maaapektuhan ang vault sa remote storage; maaari kang muling kumonekta gamit ang parehong setting at master password."
+  },
+  "vaultLocked": {
+    "message": "Naka-lock ang vault"
+  },
+  "desktopOnline": {
+    "message": "● Nakakonekta ang desktop server"
+  },
+  "desktopOffline": {
+    "message": "○ Offline ang desktop (lokal na cache)"
+  },
+  "derivingKey": {
+    "message": "Ginagawa ang key (600,000 PBKDF2 round)…"
+  },
+  "resetThisDevice": {
+    "message": "I-reset ang device na ito"
+  },
+  "setupPasswordsMismatch": {
+    "message": "Hindi magkatugma ang mga password."
+  },
+  "setupZeroKnowledge": {
+    "message": "Zero-knowledge na password manager"
+  },
+  "setupStorageLocation": {
+    "message": "Lokasyon ng storage"
+  },
+  "setupCryptoNote": {
+    "message": "Ine-encrypt sa iyong device ang lahat ng data."
+  },
+  "setupTitle": {
+    "message": "Pag-setup ng $1"
+  },
+  "setupNewVault": {
+    "message": "Bagong vault"
+  },
+  "setupExistingVault": {
+    "message": "Kasalukuyang vault"
+  },
+  "setupMasterPwHint": {
+    "message": "hindi bababa sa 12 character"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Master password (ulitin)"
+  },
+  "setupMasterPwWarning": {
+    "message": "Hindi ipinapadala kahit saan ang iyong master password at hindi ito mababawi. Kapag nakalimutan mo ito, hindi mo maa-access ang iyong data."
+  },
+  "setupDerivingKey": {
+    "message": "Ginagawa ang key…"
+  },
+  "setupCreateVault": {
+    "message": "Gumawa ng vault"
+  },
+  "setupConnectVault": {
+    "message": "Kumonekta sa vault"
+  },
+  "healthTitle": {
+    "message": "Kalusugan ng password"
+  },
+  "healthAnalyzedCount": {
+    "message": "$1 mga entry ang nasuri"
+  },
+  "healthWeakTitle": {
+    "message": "Mahinang password ($1)"
+  },
+  "healthNoWeak": {
+    "message": "Walang nakitang mahinang password."
+  },
+  "healthReusedTitle": {
+    "message": "Inulit na password ($1 grupo)"
+  },
+  "healthNoReused": {
+    "message": "Natatangi ang lahat ng password."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 account ang gumagamit ng parehong password"
+  },
+  "healthMissing2faTitle": {
+    "message": "Walang 2FA ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "May 2FA o passkey ang lahat ng account."
+  },
+  "healthEditArrow": {
+    "message": "I-edit →"
+  },
+  "editorNotTotpQr": {
+    "message": "Hindi 2FA (otpauth) code ang nakitang QR code."
+  },
+  "editorNoActiveTab": {
+    "message": "Hindi nakita ang aktibong tab."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Pamagat"
+  },
+  "editorRemoveFavorite": {
+    "message": "Alisin sa mga paborito"
+  },
+  "editorAddFavorite": {
+    "message": "Idagdag sa mga paborito"
+  },
+  "editorUsernameLabel": {
+    "message": "Username"
+  },
+  "editorGeneratePassword": {
+    "message": "Gumawa ng password"
+  },
+  "editorWebsitesLabel": {
+    "message": "Mga website"
+  },
+  "editorWebsitesHint": {
+    "message": "isang address bawat linya"
+  },
+  "editorTotpLabel": {
+    "message": "Two-factor authentication"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// o Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "I-scan ang QR mula sa screen"
+  },
+  "editorScanQrPage": {
+    "message": "I-scan ang QR code sa page"
+  },
+  "editorPickQrPage": {
+    "message": "o piliin ang QR sa page / gumuhit ng area sa paligid nito"
+  },
+  "editorNotesLabel": {
+    "message": "Mga tala"
+  },
+  "editorAddToVault": {
+    "message": "Idagdag sa vault"
+  },
+  "filterAll": {
+    "message": "Lahat ng entry"
+  },
+  "filterFav": {
+    "message": "Mga paborito"
+  },
+  "filterTotp": {
+    "message": "Two-factor authentication"
+  },
+  "filterTrash": {
+    "message": "Basurahan"
+  },
+  "sortUpdated": {
+    "message": "Huling na-update"
+  },
+  "sortTitle": {
+    "message": "Ayon sa pangalan"
+  },
+  "sortCreated": {
+    "message": "Ginawa"
+  },
+  "relJustNow": {
+    "message": "ngayon lang"
+  },
+  "detailRestore": {
+    "message": "I-restore"
+  },
+  "detailPermanentDelete": {
+    "message": "Permanenteng burahin"
+  },
+  "detailMore": {
+    "message": "Higit pa"
+  },
+  "detailCopyPassword": {
+    "message": "Kopyahin ang password"
+  },
+  "detailUsername": {
+    "message": "Username"
+  },
+  "detailPasskey": {
+    "message": "Passkey"
+  },
+  "detailTotp": {
+    "message": "One-time code"
+  },
+  "detailPasswordStrength": {
+    "message": "Lakas ng password"
+  },
+  "detailWebsite": {
+    "message": "Website"
+  },
+  "detailOpenInNewTab": {
+    "message": "Buksan sa bagong tab"
+  },
+  "detailPasswordHistory": {
+    "message": "Kasaysayan ng password ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "I-click para kopyahin"
+  },
+  "detailLastModified": {
+    "message": "Huling binago"
+  },
+  "detailCreated": {
+    "message": "Ginawa"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "Permanenteng tanggalin ang \"$1\"?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "Ilipat ang \"$1\" sa basurahan?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "Permanenteng buburahin ang entry. Hindi na ito maaaring bawiin."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "Ililipat sa basurahan ang entry; maaari mo itong i-restore o permanenteng burahin mamaya."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "Ilipat sa basurahan"
+  },
+  "ctxFillPage": {
+    "message": "Punan sa page"
+  },
+  "ctxCopyUsername": {
+    "message": "Kopyahin ang username"
+  },
+  "ctxCopyTotp": {
+    "message": "Kopyahin ang 2FA code"
+  },
+  "ctxOpenSite": {
+    "message": "Buksan ang site"
+  },
+  "vaultNewEntry": {
+    "message": "Bagong entry"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Maghanap ng entry"
+  },
+  "vaultMenu": {
+    "message": "Menu"
+  },
+  "vaultDesktopConnected": {
+    "message": "Nakakonekta ang desktop"
+  },
+  "vaultLastSync": {
+    "message": "Huling sync $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Hindi pa naka-sync"
+  },
+  "vaultSyncNow": {
+    "message": "I-sync ngayon"
+  },
+  "vaultLock": {
+    "message": "I-lock"
+  },
+  "vaultSettings": {
+    "message": "Mga Setting"
+  },
+  "vaultAutoSubmit": {
+    "message": "Awtomatikong i-submit pagkatapos punan"
+  },
+  "vaultFilterAria": {
+    "message": "Filter"
+  },
+  "vaultTagsGroup": {
+    "message": "Mga tag"
+  },
+  "vaultSortAria": {
+    "message": "Pagbukud-bukurin"
+  },
+  "vaultSortTitle": {
+    "message": "Pagbukud-bukurin: $1"
+  },
+  "vaultForThisSite": {
+    "message": "Para sa site na ito"
+  },
+  "vaultResultsCount": {
+    "message": "Mga resulta · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Walang tumutugmang entry"
+  },
+  "vaultNoEntries": {
+    "message": "Wala pang entry"
+  },
+  "vaultTabGenerator": {
+    "message": "Gumawa ng password"
+  },
+  "vaultTabSecurity": {
+    "message": "Seguridad"
+  },
+  "vaultGenSubtitle": {
+    "message": "Ginagawa sa iyong device gamit ang cryptographic randomness"
+  },
+  "vaultSelectEntry": {
+    "message": "Pumili ng entry"
+  },
+  "vaultOrAddNew": {
+    "message": "o magdagdag ng bago gamit ang +"
+  },
+  "optionsCloseTab": {
+    "message": "Isara ang tab"
+  },
+  "settingsBackToVault": {
+    "message": "← Bumalik sa vault"
+  },
+  "settingsTabGeneral": {
+    "message": "Pangkalahatan"
+  },
+  "settingsTabSecurity": {
+    "message": "Seguridad"
+  },
+  "settingsTabImport": {
+    "message": "Import"
+  },
+  "settingsTabExport": {
+    "message": "Export"
+  },
+  "settingsTabStorage": {
+    "message": "Storage"
+  },
+  "settingsTabDevice": {
+    "message": "Device"
+  },
+  "autoLockNever": {
+    "message": "Hanggang i-lock (naka-off)"
+  },
+  "autoLock1m": {
+    "message": "1 minuto"
+  },
+  "autoLock5m": {
+    "message": "5 minuto"
+  },
+  "autoLock15m": {
+    "message": "15 minuto"
+  },
+  "autoLock30m": {
+    "message": "30 minuto"
+  },
+  "autoLock60m": {
+    "message": "60 minuto"
+  },
+  "clipOff": {
+    "message": "Naka-off"
+  },
+  "clip15s": {
+    "message": "15 segundo"
+  },
+  "clip30s": {
+    "message": "30 segundo"
+  },
+  "clip60s": {
+    "message": "60 segundo"
+  },
+  "settingsImportEmpty": {
+    "message": "Walang nakitang entry na ii-import sa file."
+  },
+  "settingsImportSuccess": {
+    "message": "$1 entry ang na-import."
+  },
+  "settingsNewPwTooShort": {
+    "message": "Dapat hindi bababa sa 12 character ang bagong master password."
+  },
+  "settingsNewPwMismatch": {
+    "message": "Hindi magkatugma ang mga bagong password."
+  },
+  "settingsRekeySuccess": {
+    "message": "Na-update ang master password at muling na-encrypt ang vault."
+  },
+  "settingsResetMsg": {
+    "message": "Buburahin ang naka-encrypt na cache at session sa browser. Hindi mabubura ang vault sa remote storage (GitHub, GitLab, WebDAV, o Desktop); kung lokal na vault ang gamit mo, permanenteng mabubura ang mga entry."
+  },
+  "settingsResetConfirm": {
+    "message": "I-reset ang device"
+  },
+  "settingsLocalVault": {
+    "message": "Lokal na vault"
+  },
+  "settingsTheme": {
+    "message": "Tema"
+  },
+  "settingsThemeAuto": {
+    "message": "Awtomatiko"
+  },
+  "settingsThemeDark": {
+    "message": "Madilim"
+  },
+  "settingsThemeLight": {
+    "message": "Maliwanag"
+  },
+  "settingsAutofill": {
+    "message": "Autofill"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Punan ang mga login credential"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Mabilis na punan ang naka-save na username at password gamit ang card sa page."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "Punan ang 2FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Awtomatikong magmungkahi ng one-time code sa mga field ng two-factor authentication."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "Awtomatikong kopyahin ang 2FA code"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "Kopyahin sa clipboard ang 2FA code pagkatapos punan ang login, kung mayroon."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Awtomatikong i-click ang button ng pag-sign in pagkatapos punan ang username at password."
+  },
+  "settingsAutoSave": {
+    "message": "Autosave"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Ipakita ang prompt para mag-save at mag-update"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Magtanong kung ise-save sa vault kapag may bagong login o pagbabago ng password."
+  },
+  "settingsAutoSuggest": {
+    "message": "Mga mungkahing password"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Magmungkahi ng password sa mga form ng sign-up"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Ipakita ang card ng generator ng malakas na password sa mga bagong field ng password."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Kopyahin ang ginawang password"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Awtomatikong kopyahin sa clipboard ang mga password na pinunan ng generator sa page."
+  },
+  "settingsPasskeys": {
+    "message": "Mga passkey"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "I-save ang mga passkey"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Mag-alok na i-save sa vault kapag gustong gumawa ng website ng bagong passkey."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Mag-sign in gamit ang passkey"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Mag-alok ng one-click na authentication gamit ang naka-save na passkey."
+  },
+  "settingsAppearance": {
+    "message": "Hitsura"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Ipakita ang mga icon ng site (favicon)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Ipakita ang mga icon ng site mula sa lokal na cache ng browser."
+  },
+  "settingsPauseListTitle": {
+    "message": "Listahan ng pag-pause"
+  },
+  "settingsPauseListSub": {
+    "message": "Mga domain kung saan hindi tatakbo ang autofill, mga mungkahi, at autosave"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "Magdagdag ng domain"
+  },
+  "settingsRemoveHostAria": {
+    "message": "Alisin ang $1"
+  },
+  "settingsShortcuts": {
+    "message": "Mga keyboard shortcut"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Hindi nakatalaga"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "I-configure ang mga shortcut"
+  },
+  "settingsAutoLock": {
+    "message": "Auto-lock"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "Mananatiling naka-unlock ang vault hanggang i-lock mo ito (kahit isara ang browser)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "Awtomatikong nala-lock ang vault pagkatapos ng itinakdang panahon ng hindi paggamit."
+  },
+  "settingsAutoLockAria": {
+    "message": "Tagal bago mag-auto-lock"
+  },
+  "settingsClipboardClear": {
+    "message": "Awtomatikong i-clear ang clipboard"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Inaalis sa clipboard ang nakopyang password o TOTP code pagkatapos ng timeout."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Tagal bago i-clear ang clipboard"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Palitan ang master password"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Kasalukuyang master password"
+  },
+  "settingsNewMasterPw": {
+    "message": "Bagong master password"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Bagong password (ulitin)"
+  },
+  "settingsImportTitle": {
+    "message": "Mag-import mula sa ibang password manager"
+  },
+  "settingsImportDesc": {
+    "message": "Piliin ang export file mula sa Proton Pass (CSV o hindi naka-encrypt na JSON), Bitwarden, Chrome / Edge, o Open Password. Awtomatikong ini-import ang mga TOTP code at tag."
+  },
+  "settingsChooseFile": {
+    "message": "Pumili ng file (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "I-export ang vault ($1 entry)"
+  },
+  "settingsExportDesc": {
+    "message": "Dina-download ang lahat ng entry bilang hindi naka-encrypt na CSV o JSON file. Itago ang file sa ligtas na lugar."
+  },
+  "settingsDownloadCsv": {
+    "message": "I-download bilang CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "I-download bilang JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Storage at sync"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "Maaari mong ilipat ang vault sa GitHub, GitLab, WebDAV, Desktop, o lokal na storage."
+  },
+  "settingsDangerZone": {
+    "message": "Mapanganib na bahagi"
+  },
+  "settingsResetDesc": {
+    "message": "Binubura ang lokal na cache at naka-save na configuration sa browser."
+  },
+  "errMasterPwMin": {
+    "message": "Dapat hindi bababa sa 12 character ang master password."
+  },
+  "errLocalOnlyNew": {
+    "message": "Magagamit lang ang opsyong \"Device na ito\" kapag gumagawa ng bagong vault."
+  },
+  "errNoWriteAccess": {
+    "message": "Walang pahintulot sa pagsulat ang account na ito sa storage."
+  },
+  "errNoWriteAccessNew": {
+    "message": "Walang pahintulot sa pagsulat ang account na ito sa bagong storage."
+  },
+  "errTargetVaultExists": {
+    "message": "May vault na sa napiling storage. Pumili ng walang lamang repo o folder."
+  },
+  "errEntryNotFound": {
+    "message": "Hindi nakita ang entry."
+  },
+  "errTabUrlReadFailed": {
+    "message": "Hindi mabasa ang URL ng tab. I-refresh ang page at subukang muli."
+  },
+  "errEntrySiteMismatch": {
+    "message": "Hindi tugma ang entry na ito sa address ng kasalukuyang site."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "Para sa seguridad, gumagana lang ang autofill sa mga HTTPS page."
+  },
+  "errPasskeyNotFound": {
+    "message": "Hindi nakita ang passkey."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "Wala sa listahang pinapayagan ng site ang passkey na ito."
+  },
+  "errPageNotAutofillable": {
+    "message": "Hindi makapupuno sa page na ito."
+  },
+  "errAutoLockRange": {
+    "message": "Dapat 0 (naka-off) o mula 1 hanggang 240 minuto."
+  },
+  "errClipboardRange": {
+    "message": "Dapat 0 (naka-off) o mula 10 hanggang 300 segundo."
+  },
+  "errInvalidDomain": {
+    "message": "Maglagay ng wastong domain (hal. example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "Walang 2FA ang entry na ito."
+  },
+  "errQrNotFoundInArea": {
+    "message": "Walang nakitang QR code sa napiling area."
+  },
+  "errQrCaptureFailed": {
+    "message": "Hindi makakuha ng screenshot. I-click ang icon ng extension at subukang muli."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "Hindi makakuha ng screenshot ng page na ito. (Hindi gumagana sa mga internal page ng Chrome.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "Hindi wastong data ng screenshot."
+  },
+  "errBackgroundNoResponse": {
+    "message": "Walang tugon mula sa background service."
+  },
+  "qrPickerTip": {
+    "message": "I-click ang QR code o gumuhit ng lugar · Esc para kanselahin"
+  },
+  "vaultDefaultName": {
+    "message": "Personal"
+  },
+  "errVaultDefaultRemove": {
+    "message": "Maaalis lang ang unang vault sa pamamagitan ng pag-reset ng device."
+  },
+  "vaultsTitle": {
+    "message": "Mga vault"
+  },
+  "vaultsAdd": {
+    "message": "Magdagdag ng vault"
+  },
+  "vaultsAddHint": {
+    "message": "Magkonekta ng ibang vault, halimbawa isang team vault na ibinabahagi sa parehong storage."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Pangalan ng vault, hal. Team"
+  },
+  "vaultsRemove": {
+    "message": "Alisin sa device na ito"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "Alisin ang “$NAME$” sa device na ito? Hindi mabubura ang data sa storage nito.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Palitan ang pangalan"
+  },
+  "vaultsNotSetUp": {
+    "message": "Hindi pa naka-set up"
+  },
+  "vaultsCancelAdd": {
+    "message": "Kanselahin"
+  },
+  "vaultsActive": {
+    "message": "Aktibo"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "Maghanap sa lahat ng vault"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "Kapag lumipat ng vault, mananatiling naka-unlock ang iba, at pinupunan ang login mula sa lahat ng naka-unlock na vault."
+  },
+  "inlineSaveLogin": {
+    "message": "I-save ang login"
+  },
+  "inlineUpdateLogin": {
+    "message": "I-update ang login"
+  },
+  "inlineVault": {
+    "message": "Vault"
+  },
+  "inlinePasswordLabel": {
+    "message": "Password"
+  },
+  "inlineMoreOptions": {
+    "message": "Higit pang opsyon"
+  },
+  "vaultsAll": {
+    "message": "Lahat"
+  },
+  "vaultsOpen": {
+    "message": "Naka-unlock"
+  },
+  "vaultsLocked": {
+    "message": "Naka-lock"
+  },
+  "vaultsCount": {
+    "message": "$1 item"
+  },
+  "vaultsSwitchTo": {
+    "message": "Lumipat"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Mga vault na nakakonekta sa device na ito. Napupunta sa default na vault ang mga bagong item maliban kung pumili ka ng iba. May sariling storage at master password ang bawat vault; pinagsasaluhan ang lahat ng iba pang setting."
+  },
+  "vaultsBehavior": {
+    "message": "Gawi"
+  },
+  "vaultsCountDevice": {
+    "message": "$1 vault sa device na ito"
+  },
+  "vaultsDefault": {
+    "message": "Default"
+  },
+  "vaultsMakeDefault": {
+    "message": "Gawing default"
+  },
+  "pkSaveTo": {
+    "message": "I-save ang passkey"
+  },
+  "inlineAccount": {
+    "message": "Account"
+  },
+  "inlineSite": {
+    "message": "Site"
+  },
+  "detailEmail": {
+    "message": "Email"
+  },
+  "editorPasskeysLabel": {
+    "message": "Mga passkey"
+  },
+  "editorPasskeysHint": {
+    "message": "Magkakabisa ang pag-alis kapag nag-save ka. Para magdagdag, buksan ang site at gumawa ng passkey sa mga setting ng account; awtomatiko itong mase-save dito."
+  },
+  "editorPasskeysEmpty": {
+    "message": "Walang passkey ang account na ito"
+  },
+  "editorPasskeyRemove": {
+    "message": "Alisin ang passkey"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "Hindi na gagana ang passkey na ito para sa $1 mula sa Open Password. Alisin din ito sa mga setting ng account ng site."
+  },
+  "editorPasskeyAdd": {
+    "message": "Buksan ang site para magdagdag ng passkey"
+  },
+  "emptyVaultTitle": {
+    "message": "Alisan ng laman ang vault"
+  },
+  "emptyVaultDesc": {
+    "message": "Permanenteng binubura ang lahat ng item sa vault, kasama ang basurahan. Inaalisan din ng laman ang naka-sync na storage."
+  },
+  "emptyVaultButton": {
+    "message": "Alisan ng laman…"
+  },
+  "emptyStepWarn": {
+    "message": "Babala"
+  },
+  "emptyStepName": {
+    "message": "Pangalan ng vault"
+  },
+  "emptyStepPassword": {
+    "message": "Master password"
+  },
+  "emptyWarn1": {
+    "message": "Permanenteng mabubura ang lahat ng login, tala, 2FA code, at passkey sa vault na ito."
+  },
+  "emptyWarn2": {
+    "message": "Sini-sync sa storage ang pagbura, kaya mawawala rin ang mga item na ito sa ibang device at miyembro ng team."
+  },
+  "emptyWarn3": {
+    "message": "Hindi na ito maaaring bawiin. Mag-export muna ng backup kung may posibleng kailanganin ka."
+  },
+  "emptyTypeName": {
+    "message": "Para magpatuloy, i-type ang pangalan ng vault: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Ilagay ang master password ng $1 para kumpirmahin."
+  },
+  "emptyNext": {
+    "message": "Susunod"
+  },
+  "emptyConfirm": {
+    "message": "Alisan ng laman ang vault"
+  },
+  "emptyNameMismatch": {
+    "message": "Hindi tugma ang pangalan ng vault."
+  },
+  "emptyVaultDone": {
+    "message": "Naalisan na ng laman ang vault."
+  },
+  "settingsRefreshFavicons": {
+    "message": "I-refresh ang mga favicon"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Nire-reload ang mga icon ng site. Galing ang mga ito sa cache ng Chrome; bisitahin ang site minsan kung wala pa rin ang icon nito."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Na-refresh ang mga favicon."
+  },
+  "settingsLanguage": {
+    "message": "Wika"
+  },
+  "settingsLanguageDesc": {
+    "message": "Wika ng interface ng extension."
+  },
+  "settingsLanguageAuto": {
+    "message": "Awtomatiko (wika ng browser)"
+  }
+}

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="tr">
+  <head><meta charset="UTF-8" /><title>Inline kart önizleme</title>
+    <style>
+      body{margin:0;min-height:100vh;background:#f2f3f5;font-family:system-ui}
+      .page{max-width:340px;margin:120px auto;background:#fff;border-radius:12px;padding:24px;box-shadow:0 2px 10px #0001}
+      .page input{display:block;width:100%;box-sizing:border-box;margin:8px 0 14px;padding:10px;border:1px solid #ccc;border-radius:6px}
+      #card{position:fixed;top:0;left:50%;transform:translateX(-50%);width:460px}
+      #card.save{left:auto;right:0;transform:none;width:392px}
+      #card.otp{left:auto;right:0;transform:none;width:360px}
+    </style>
+  </head>
+  <body>
+    <div class="page"><h2>Sahte giriş sayfası</h2><label>E-posta<input type="email" /></label><label>Şifre<input type="password" /></label></div>
+    <div id="card"><div id="root"></div></div>
+    <script>const m = new URLSearchParams(location.search).get("mode"); if (m === "save" || m === "otp") document.getElementById("card").className = m;</script>
+    <script type="module" src="./mock-chrome.ts"></script>
+    <script type="module" src="../src/inline/main.tsx"></script>
+  </body>
+</html>

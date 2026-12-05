@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Guias de migração",
+  "menuIntro": "Mude do seu gerenciador de senhas antigo em minutos.",
+  "metaTitle": "Guias para trocar de gerenciador de senhas | Open Password",
+  "metaDescription": "Como migrar do Bitwarden, Proton Pass, Chrome e Edge para o Open Password? Guias de migração passo a passo.",
+  "h1": "Mude do seu gerenciador antigo.",
+  "lead": "O Open Password importa do Bitwarden, Proton Pass, Chrome e Edge. Um guia passo a passo para cada um.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Migrar do Bitwarden",
+      "short": "Leve seus itens do Bitwarden para o Open Password.",
+      "metaTitle": "Alternativa ao Bitwarden: migrar para o Open Password",
+      "metaDescription": "Como levar as senhas salvas no Bitwarden para o Open Password? Exporte, importe e apague o arquivo exportado. Gratuito, de código aberto e sem servidor.",
+      "h1": "Migre do Bitwarden para o Open Password.",
+      "lead": "O Open Password pode importar seus itens do Bitwarden. A migração termina em três passos.",
+      "sections": [
+        {
+          "h": "1. Exporte do Bitwarden",
+          "p": "Use a opção de exportação do Bitwarden para salvar suas senhas em um arquivo. Esse arquivo costuma ser sem criptografia, então guarde-o em um lugar seguro."
+        },
+        {
+          "h": "2. Importe no Open Password",
+          "p": "Na seção de importação do Open Password, escolha o Bitwarden como origem e indique o arquivo exportado. Seus itens são adicionados ao cofre e criptografados no seu dispositivo."
+        },
+        {
+          "h": "3. Apague o arquivo exportado",
+          "p": "Quando a importação terminar, não esqueça de apagar do computador o arquivo exportado, que não é criptografado."
+        }
+      ],
+      "faq": [
+        [
+          "Meus itens do Bitwarden são migrados por completo?",
+          "O Open Password oferece suporte à importação do Bitwarden. Recomendamos conferir alguns logins depois de importar."
+        ],
+        [
+          "Devo apagar o aplicativo antigo depois da migração?",
+          "Depois de confirmar que seus itens chegaram ao Open Password, você pode apagar os dados do aplicativo antigo."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Migrar do Proton Pass",
+      "short": "Leve seus itens do Proton Pass para o Open Password.",
+      "metaTitle": "Alternativa ao Proton Pass: migrar para o Open Password",
+      "metaDescription": "Como levar as senhas salvas no Proton Pass para o Open Password? Exporte, importe e apague o arquivo exportado. Gratuito, de código aberto e sem servidor.",
+      "h1": "Migre do Proton Pass para o Open Password.",
+      "lead": "O Open Password pode importar seus itens do Proton Pass. A migração termina em três passos.",
+      "sections": [
+        {
+          "h": "1. Exporte do Proton Pass",
+          "p": "Use a opção de exportação do Proton Pass para salvar suas senhas em um arquivo. Esse arquivo costuma ser sem criptografia, então guarde-o em um lugar seguro."
+        },
+        {
+          "h": "2. Importe no Open Password",
+          "p": "Na seção de importação do Open Password, escolha o Proton Pass como origem e indique o arquivo exportado. Seus itens são adicionados ao cofre e criptografados no seu dispositivo."
+        },
+        {
+          "h": "3. Apague o arquivo exportado",
+          "p": "Quando a importação terminar, não esqueça de apagar do computador o arquivo exportado, que não é criptografado."
+        }
+      ],
+      "faq": [
+        [
+          "Meus itens do Proton Pass são migrados por completo?",
+          "O Open Password oferece suporte à importação do Proton Pass. Recomendamos conferir alguns logins depois de importar."
+        ],
+        [
+          "Devo apagar o aplicativo antigo depois da migração?",
+          "Depois de confirmar que seus itens chegaram ao Open Password, você pode apagar os dados do aplicativo antigo."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Migrar do Chrome",
+      "short": "Leve seus itens do Chrome para o Open Password.",
+      "metaTitle": "Alternativa ao Chrome: migrar para o Open Password",
+      "metaDescription": "Como levar as senhas salvas no Chrome para o Open Password? Exporte, importe e apague o arquivo exportado. Gratuito, de código aberto e sem servidor.",
+      "h1": "Migre do Chrome para o Open Password.",
+      "lead": "O Open Password pode importar seus itens do Chrome. A migração termina em três passos.",
+      "sections": [
+        {
+          "h": "1. Exporte do Chrome",
+          "p": "Use a opção de exportação do Chrome para salvar suas senhas em um arquivo. Esse arquivo costuma ser sem criptografia, então guarde-o em um lugar seguro."
+        },
+        {
+          "h": "2. Importe no Open Password",
+          "p": "Na seção de importação do Open Password, escolha o Chrome como origem e indique o arquivo exportado. Seus itens são adicionados ao cofre e criptografados no seu dispositivo."
+        },
+        {
+          "h": "3. Apague o arquivo exportado",
+          "p": "Quando a importação terminar, não esqueça de apagar do computador o arquivo exportado, que não é criptografado."
+        }
+      ],
+      "faq": [
+        [
+          "Meus itens do Chrome são migrados por completo?",
+          "O Open Password oferece suporte à importação do Chrome. Recomendamos conferir alguns logins depois de importar."
+        ],
+        [
+          "Devo apagar o aplicativo antigo depois da migração?",
+          "Depois de confirmar que seus itens chegaram ao Open Password, você pode apagar os dados do aplicativo antigo."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Migrar do Edge",
+      "short": "Leve seus itens do Edge para o Open Password.",
+      "metaTitle": "Alternativa ao Edge: migrar para o Open Password",
+      "metaDescription": "Como levar as senhas salvas no Edge para o Open Password? Exporte, importe e apague o arquivo exportado. Gratuito, de código aberto e sem servidor.",
+      "h1": "Migre do Edge para o Open Password.",
+      "lead": "O Open Password pode importar seus itens do Edge. A migração termina em três passos.",
+      "sections": [
+        {
+          "h": "1. Exporte do Edge",
+          "p": "Use a opção de exportação do Edge para salvar suas senhas em um arquivo. Esse arquivo costuma ser sem criptografia, então guarde-o em um lugar seguro."
+        },
+        {
+          "h": "2. Importe no Open Password",
+          "p": "Na seção de importação do Open Password, escolha o Edge como origem e indique o arquivo exportado. Seus itens são adicionados ao cofre e criptografados no seu dispositivo."
+        },
+        {
+          "h": "3. Apague o arquivo exportado",
+          "p": "Quando a importação terminar, não esqueça de apagar do computador o arquivo exportado, que não é criptografado."
+        }
+      ],
+      "faq": [
+        [
+          "Meus itens do Edge são migrados por completo?",
+          "O Open Password oferece suporte à importação do Edge. Recomendamos conferir alguns logins depois de importar."
+        ],
+        [
+          "Devo apagar o aplicativo antigo depois da migração?",
+          "Depois de confirmar que seus itens chegaram ao Open Password, você pode apagar os dados do aplicativo antigo."
+        ]
+      ]
+    }
+  ]
+}

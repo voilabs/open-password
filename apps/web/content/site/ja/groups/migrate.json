@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "移行ガイド",
+  "menuIntro": "お使いのパスワードマネージャーから数分で乗り換えられます。",
+  "metaTitle": "パスワードマネージャー乗り換えガイド | Open Password",
+  "metaDescription": "Bitwarden、Proton Pass、Chrome、Edge から Open Password に乗り換えるにはどうすればよいですか? ステップごとの移行ガイドを紹介します。",
+  "h1": "お使いのパスワードマネージャーから乗り換えよう。",
+  "lead": "Open Password は Bitwarden、Proton Pass、Chrome、Edge からのインポートに対応しています。それぞれの手順をステップごとに案内します。",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Bitwarden から乗り換える",
+      "short": "Bitwarden のデータを Open Password に移します。",
+      "metaTitle": "Bitwarden の代替: Bitwarden から Open Password に乗り換える",
+      "metaDescription": "Bitwarden に保存されたパスワードを Open Password に移す方法は? エクスポートしてインポートし、エクスポートしたファイルを削除します。無料、オープンソース、サーバーレスです。",
+      "h1": "Bitwarden から Open Password に乗り換える。",
+      "lead": "Open Password は Bitwarden のデータを取り込めます。乗り換えは 3 つのステップで完了します。",
+      "sections": [
+        {
+          "h": "1. Bitwarden からエクスポートする",
+          "p": "Bitwarden のエクスポート機能を使って、パスワードをファイルに保存します。このファイルは通常暗号化されていないため、安全な場所に保管してください。"
+        },
+        {
+          "h": "2. Open Password にインポートする",
+          "p": "Open Password のインポート画面で、移行元に Bitwarden を選び、エクスポートしたファイルを選択します。データは保管庫に追加され、デバイス上で暗号化されます。"
+        },
+        {
+          "h": "3. エクスポートしたファイルを削除する",
+          "p": "インポートが終わったら、暗号化されていないエクスポートファイルをパソコンから忘れずに削除してください。"
+        }
+      ],
+      "faq": [
+        [
+          "Bitwarden のデータはすべて移行されますか?",
+          "Open Password は Bitwarden からのインポートに対応しています。インポート後にいくつかの項目を確認することをおすすめします。"
+        ],
+        [
+          "乗り換えたあと、古いアプリは削除すべきですか?",
+          "Open Password にデータが移ったことを確認できたら、古いアプリのデータを削除して構いません。"
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Proton Pass から乗り換える",
+      "short": "Proton Pass のデータを Open Password に移します。",
+      "metaTitle": "Proton Pass の代替: Proton Pass から Open Password に乗り換える",
+      "metaDescription": "Proton Pass に保存されたパスワードを Open Password に移す方法は? エクスポートしてインポートし、エクスポートしたファイルを削除します。無料、オープンソース、サーバーレスです。",
+      "h1": "Proton Pass から Open Password に乗り換える。",
+      "lead": "Open Password は Proton Pass のデータを取り込めます。乗り換えは 3 つのステップで完了します。",
+      "sections": [
+        {
+          "h": "1. Proton Pass からエクスポートする",
+          "p": "Proton Pass のエクスポート機能を使って、パスワードをファイルに保存します。このファイルは通常暗号化されていないため、安全な場所に保管してください。"
+        },
+        {
+          "h": "2. Open Password にインポートする",
+          "p": "Open Password のインポート画面で、移行元に Proton Pass を選び、エクスポートしたファイルを選択します。データは保管庫に追加され、デバイス上で暗号化されます。"
+        },
+        {
+          "h": "3. エクスポートしたファイルを削除する",
+          "p": "インポートが終わったら、暗号化されていないエクスポートファイルをパソコンから忘れずに削除してください。"
+        }
+      ],
+      "faq": [
+        [
+          "Proton Pass のデータはすべて移行されますか?",
+          "Open Password は Proton Pass からのインポートに対応しています。インポート後にいくつかの項目を確認することをおすすめします。"
+        ],
+        [
+          "乗り換えたあと、古いアプリは削除すべきですか?",
+          "Open Password にデータが移ったことを確認できたら、古いアプリのデータを削除して構いません。"
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Chrome から乗り換える",
+      "short": "Chrome のデータを Open Password に移します。",
+      "metaTitle": "Chrome の代替: Chrome から Open Password に乗り換える",
+      "metaDescription": "Chrome に保存されたパスワードを Open Password に移す方法は? エクスポートしてインポートし、エクスポートしたファイルを削除します。無料、オープンソース、サーバーレスです。",
+      "h1": "Chrome から Open Password に乗り換える。",
+      "lead": "Open Password は Chrome のデータを取り込めます。乗り換えは 3 つのステップで完了します。",
+      "sections": [
+        {
+          "h": "1. Chrome からエクスポートする",
+          "p": "Chrome のエクスポート機能を使って、パスワードをファイルに保存します。このファイルは通常暗号化されていないため、安全な場所に保管してください。"
+        },
+        {
+          "h": "2. Open Password にインポートする",
+          "p": "Open Password のインポート画面で、移行元に Chrome を選び、エクスポートしたファイルを選択します。データは保管庫に追加され、デバイス上で暗号化されます。"
+        },
+        {
+          "h": "3. エクスポートしたファイルを削除する",
+          "p": "インポートが終わったら、暗号化されていないエクスポートファイルをパソコンから忘れずに削除してください。"
+        }
+      ],
+      "faq": [
+        [
+          "Chrome のデータはすべて移行されますか?",
+          "Open Password は Chrome からのインポートに対応しています。インポート後にいくつかの項目を確認することをおすすめします。"
+        ],
+        [
+          "乗り換えたあと、古いアプリは削除すべきですか?",
+          "Open Password にデータが移ったことを確認できたら、古いアプリのデータを削除して構いません。"
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Edge から乗り換える",
+      "short": "Edge のデータを Open Password に移します。",
+      "metaTitle": "Edge の代替: Edge から Open Password に乗り換える",
+      "metaDescription": "Edge に保存されたパスワードを Open Password に移す方法は? エクスポートしてインポートし、エクスポートしたファイルを削除します。無料、オープンソース、サーバーレスです。",
+      "h1": "Edge から Open Password に乗り換える。",
+      "lead": "Open Password は Edge のデータを取り込めます。乗り換えは 3 つのステップで完了します。",
+      "sections": [
+        {
+          "h": "1. Edge からエクスポートする",
+          "p": "Edge のエクスポート機能を使って、パスワードをファイルに保存します。このファイルは通常暗号化されていないため、安全な場所に保管してください。"
+        },
+        {
+          "h": "2. Open Password にインポートする",
+          "p": "Open Password のインポート画面で、移行元に Edge を選び、エクスポートしたファイルを選択します。データは保管庫に追加され、デバイス上で暗号化されます。"
+        },
+        {
+          "h": "3. エクスポートしたファイルを削除する",
+          "p": "インポートが終わったら、暗号化されていないエクスポートファイルをパソコンから忘れずに削除してください。"
+        }
+      ],
+      "faq": [
+        [
+          "Edge のデータはすべて移行されますか?",
+          "Open Password は Edge からのインポートに対応しています。インポート後にいくつかの項目を確認することをおすすめします。"
+        ],
+        [
+          "乗り換えたあと、古いアプリは削除すべきですか?",
+          "Open Password にデータが移ったことを確認できたら、古いアプリのデータを削除して構いません。"
+        ]
+      ]
+    }
+  ]
+}

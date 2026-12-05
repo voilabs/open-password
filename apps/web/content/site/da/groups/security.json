@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Sikkerhed",
+  "menuIntro": "Din hovedadgangskode forlader aldrig din enhed.",
+  "metaTitle": "Sikkerhed og kryptering | Open Password",
+  "metaDescription": "Open Password krypterer din boks med AES-256-GCM og udleder nøglen med PBKDF2 i 600.000 runder. Ingen server, ingen konto. Ingen andre end dig kan åbne den.",
+  "h1": "Du har nøglen, boksen forbliver låst.",
+  "lead": "Din boks krypteres på din enhed med en nøgle udledt af din hovedadgangskode. Først derefter gemmes den nogen steder.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Kryptering",
+      "short": "AES-256-GCM og PBKDF2 med 600.000 runder.",
+      "metaTitle": "AES-256-GCM-kryptering og PBKDF2 | Open Password",
+      "metaDescription": "Open Password krypterer din boks med AES-256-GCM. Nøglen udledes af din hovedadgangskode med PBKDF2 i 600.000 runder på din enhed, før den gemmes.",
+      "h1": "Kryptér først, gem derefter.",
+      "lead": "Din boks krypteres på din enhed med en nøgle udledt af din hovedadgangskode. Først derefter gemmes den nogen steder.",
+      "sections": [
+        {
+          "h": "Nøglen: PBKDF2, 600.000 runder",
+          "p": "Din hovedadgangskode bruges ikke direkte som nøgle. Der udledes en nøgle fra den med PBKDF2 i 600.000 runder. Disse runder gør hvert gæt langsomt og dyrt for enhver, der forsøger at finde din hovedadgangskode."
+        },
+        {
+          "h": "Boksen: AES-256-GCM",
+          "p": "Boksen krypteres med denne nøgle ved hjælp af AES-256-GCM. GCM-tilstanden tjekker også, om de krypterede data er blevet ændret, så en manipuleret boks opdages."
+        },
+        {
+          "h": "Kryptering sker på din enhed",
+          "p": "Alt dette sker på din enhed. Der sendes kun krypterede filer til lageret, uanset om det er en browser eller din egen server."
+        }
+      ],
+      "faq": [
+        [
+          "Bliver min hovedadgangskode gemt nogen steder?",
+          "Nej. Din hovedadgangskode forlader aldrig din enhed og gemmes ingen steder."
+        ],
+        [
+          "Hvad er de 600.000 PBKDF2-runder til for?",
+          "De gør med vilje nøgleudledningen langsom, hvilket gør det langt sværere at finde hovedadgangskoden ved gæt og forsøg."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Design uden server",
+      "short": "Ingen server, ingen konto, ingen kan åbne den.",
+      "metaTitle": "Adgangskodeadministrator uden server | Open Password",
+      "metaDescription": "Der er ingen server eller noget kontosystem bag Open Password. Din hovedadgangskode forlader ikke din enhed, og ingen andre end dig kan åbne din boks, heller ikke udvikleren.",
+      "h1": "Ingen server. Ingen konto. Kun dig.",
+      "lead": "Der er ingen server eller noget kontosystem bag Open Password. Derfor kan ingen andre end dig åbne din boks, heller ikke udvikleren.",
+      "sections": [
+        {
+          "h": "Du opretter ikke en konto",
+          "p": "Du tilmelder dig ikke for at bruge Open Password. Du vælger en hovedadgangskode, og din boks åbnes med den."
+        },
+        {
+          "h": "Udvikleren kan heller ikke åbne den",
+          "p": "Din hovedadgangskode forlader aldrig din enhed og gemmes ingen steder, så nøglen til din boks findes kun hos dig. Udvikleren har ingen boks, de kan åbne."
+        },
+        {
+          "h": "Der er en pris",
+          "p": "Hvis du glemmer din hovedadgangskode, er der ingen måde at gendanne din boks på. Der er ingen nulstillingsmail og ingen supportlinje, så vi anbefaler at skrive din hovedadgangskode ned et sikkert sted."
+        }
+      ],
+      "faq": [
+        [
+          "Hvad sker der, hvis jeg glemmer min hovedadgangskode?",
+          "Der er ingen måde at gendanne din boks på. Din hovedadgangskode gemmes ingen steder, så ingen kan nulstille den."
+        ],
+        [
+          "Skal jeg oprette en konto?",
+          "Nej. Der er ingen server eller noget kontosystem bag."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Åben kildekode",
+      "short": "MIT-licens. Ingen reklamer, ingen sporing, ingen dataindsamling.",
+      "metaTitle": "Adgangskodeadministrator med åben kildekode (MIT) | Open Password",
+      "metaDescription": "Open Password er en adgangskodeadministrator med åben kildekode under MIT-licens. Ingen reklamer, ingen sporing, ingen dataindsamling. Alle kan gennemgå koden.",
+      "h1": "Åben kildekode. Ingen reklamer. Ingen sporing.",
+      "lead": "Open Password har åben kildekode under MIT-licens: ingen reklamer, ingen sporing, ingen dataindsamling.",
+      "sections": [
+        {
+          "h": "Alle kan se koden",
+          "p": "At den har åben kildekode betyder, at alle kan gennemgå, hvordan Open Password virker. Du eller en, du stoler på, kan tjekke, at krypteringen gør det, der loves."
+        },
+        {
+          "h": "MIT-licensen",
+          "p": "MIT er en af de mest tilladende licenser til åben kildekode. Du kan bruge, ændre og distribuere koden."
+        },
+        {
+          "h": "Ingen reklamer, ingen sporing, ingen dataindsamling",
+          "p": "Open Password sporer dig ikke, indsamler ikke brugsdata og viser ikke reklamer. Den er gratis."
+        }
+      ],
+      "faq": [
+        [
+          "Er Open Password virkelig gratis?",
+          "Ja. Det er et projekt med åben kildekode under MIT-licens, uden reklamer, uden sporing og uden dataindsamling."
+        ],
+        [
+          "Hvor kan jeg se kildekoden?",
+          "Kildekoden er åben. Du kan finde den via GitHub-linket på siden."
+        ]
+      ]
+    }
+  ]
+}

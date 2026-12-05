@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "Open Password adalah pengelola kata sandi gratis dan sumber terbuka. Kata sandi, kunci sandi, dan kode 2FA dienkripsi di perangkat Anda; tanpa server dan tanpa sistem akun."
+  },
+  "common": {
+    "download": "Unduh gratis",
+    "downloadShort": "Unduh",
+    "howProtected": "Cara perlindungannya",
+    "readMore": "Baca selengkapnya",
+    "seeAll": "Lihat semua",
+    "home": "Beranda",
+    "faq": "Pertanyaan umum",
+    "faqLines": ["Pertanyaan", "umum."],
+    "faqAbbr": "FAQ",
+    "faqLong": "Pertanyaan yang sering diajukan",
+    "otherTopics": "{group}: topik lainnya",
+    "freeOpen": "Gratis dan sumber terbuka",
+    "ctaLine": "Gratis. Sumber terbuka.",
+    "ctaYours": "Milik Anda.",
+    "sourceCode": "Kode sumber",
+    "blog": "Blog",
+    "language": "Bahasa",
+    "languages": "{n} bahasa",
+    "mainMenu": "Menu utama",
+    "mobileMenu": "Menu seluler",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu",
+    "breadcrumb": "Jejak halaman"
+  },
+  "footer": {
+    "tagline": "Pengelola kata sandi gratis, sumber terbuka, dan tanpa server. Kata sandi Anda hanya milik Anda.",
+    "license": "Berlisensi MIT. Tanpa iklan, pelacak, atau pengumpulan data."
+  },
+  "home": {
+    "metaTitle": "Open Password: pengelola kata sandi gratis, sumber terbuka",
+    "metaDescription": "Simpan kata sandi, kunci sandi, dan kode 2FA di satu brankas. Brankas dienkripsi AES-256-GCM di perangkat Anda; tanpa server, akun, atau iklan.",
+    "heroLines": ["Hanya Anda", "yang buka brankas."],
+    "heroLead": "Kata sandi, kunci sandi, dan kode 2FA dalam satu brankas, terenkripsi di perangkat Anda. Tanpa server, tanpa akun, gratis, dan sumber terbuka.",
+    "facts": ["dengan mode GCM", "putaran PBKDF2", "bahasa didukung"],
+    "featuresLines": ["Semua dalam", "satu brankas."],
+    "featuresLead": "Kata sandi, kunci sandi, dan kode 2FA. Semuanya di satu tempat, dengan enkripsi yang sama.",
+    "features": [
+      ["Isi otomatis", "Mengisi akun Anda lewat kartu kecil di halaman masuk dan menawarkan untuk menyimpan login baru."],
+      ["Saran kata sandi kuat", "Membuat kata sandi yang tidak bisa ditebak di formulir pendaftaran."],
+      ["Kunci sandi", "Membuat kunci sandi dan masuk dengannya."],
+      ["Kode 2FA", "Menyimpan kode, bahkan bisa menambahkannya dari kode QR di halaman."],
+      ["Beberapa brankas", "Brankas pribadi, brankas tim: masing-masing tersimpan di penyimpanannya sendiri."],
+      ["Pemeriksaan kata sandi", "Menemukan kata sandi yang lemah, dipakai ulang, atau tanpa 2FA."]
+    ],
+    "securityLines": ["Kata sandi utama", "tidak pernah", "keluar dari perangkat."],
+    "securityLead": "Karena itu tidak ada orang lain yang bisa membuka brankas Anda, termasuk pengembang. Ada harganya: jika Anda lupa kata sandi utama, tidak ada cara untuk memulihkannya.",
+    "steps": [
+      ["Kata sandi utama", "Tetap di perangkat Anda, tidak disimpan di mana pun."],
+      ["PBKDF2", "Kunci diturunkan lewat 600.000 putaran."],
+      ["Kunci", "Hanya ada di memori selama sesi ini."],
+      ["AES-256-GCM", "Brankas dienkripsi dengan kunci ini."],
+      ["File terenkripsi", "Baru setelah itu disimpan."]
+    ],
+    "storageLines": ["Anda yang pilih", "di mana brankas disimpan."],
+    "storage": [
+      ["Di peramban ini", "Tidak dikirim ke mana pun, brankas hanya ada di peramban ini."],
+      ["Di repositori Anda", "Di repositori GitHub atau GitLab pribadi Anda."],
+      ["Di server Anda", "Di server WebDAV Anda sendiri, seperti Nextcloud atau Synology."],
+      ["Di desktop", "Di aplikasi Open Password pada komputer Anda."]
+    ],
+    "storageNote": "Mana pun yang Anda pilih, hanya file terenkripsi yang dikirim ke sana.",
+    "platformsLines": ["Selalu", "bersama Anda."],
+    "platforms": [
+      ["Ekstensi peramban", "Untuk Chrome, Edge, dan Brave."],
+      ["Android dan iOS", "Dibuka dengan Face ID atau sidik jari, terhubung ke isi otomatis di ponsel."],
+      ["Aplikasi desktop", "Simpan brankas di komputer Anda."]
+    ],
+    "closeLines": ["Gratis.", "Sumber terbuka.", "Milik Anda."],
+    "closeText": "Sumber terbuka berlisensi MIT. Tanpa iklan, pelacak, atau pengumpulan data. Bisa mengimpor dari Bitwarden, Proton Pass, Chrome, dan Edge."
+  },
+  "autofill": {
+    "lines": ["Di halaman masuk,", "selalu siap membantu."],
+    "lead": "Kartu kecil muncul, Anda memilih akun, dan sisanya diurus. Saat Anda masuk ke situs baru, ia juga menawarkan untuk menyimpannya.",
+    "replay": "Putar ulang",
+    "formTitle": "Masuk dengan github.com",
+    "email": "Email",
+    "password": "Kata sandi",
+    "signIn": "Masuk",
+    "signedIn": "Berhasil masuk",
+    "fill": "Isi",
+    "filled": "Terisi",
+    "account": "pengguna@contoh.com"
+  },
+  "import": {
+    "lines": ["Pindah hanya", "butuh semenit."],
+    "lead": "Impor dari Bitwarden, Proton Pass, Chrome, dan Edge; ekspor sebagai CSV atau JSON.",
+    "label": "Bisa diimpor dari: {list}"
+  },
+  "homeFaq": [
+    ["Apa yang terjadi jika saya lupa kata sandi utama?", "Tidak ada cara untuk memulihkan brankas Anda. Karena kata sandi utama tidak disimpan di mana pun, pengembang maupun pihak lain tidak bisa meresetnya."],
+    ["Di mana data saya disimpan?", "Di tempat yang Anda pilih: peramban ini, repositori GitHub atau GitLab pribadi, server WebDAV Anda sendiri, atau aplikasi desktop. Hanya file terenkripsi yang dikirim ke sana."],
+    ["Apakah saya harus membuat akun?", "Tidak. Tidak ada server atau sistem akun di baliknya; Anda cukup menetapkan satu kata sandi utama."],
+    ["Apakah benar-benar gratis?", "Ya. Open Password adalah proyek sumber terbuka berlisensi MIT, tanpa iklan, pelacak, atau pengumpulan data."],
+    ["Bisa dipakai di perangkat apa saja?", "Tersedia ekstensi untuk Chrome, Edge, dan Brave, aplikasi Android dan iOS, serta aplikasi desktop. Tersedia dalam 52 bahasa."]
+  ],
+  "faqPage": {
+    "metaTitle": "Pertanyaan umum | Open Password",
+    "metaDescription": "Pertanyaan umum tentang Open Password: lupa kata sandi utama, enkripsi, penyimpanan, platform, kunci sandi, 2FA, dan cara pindah.",
+    "h1": "Pertanyaan umum.",
+    "lead": "Semua yang mungkin Anda tanyakan tentang kata sandi utama, enkripsi, penyimpanan, platform, dan cara pindah."
+  },
+  "blog": {
+    "title": "Blog",
+    "metaTitle": "Blog: panduan keamanan kata sandi | Open Password",
+    "lead": "Tulisan yang jelas dan praktis tentang kata sandi, kunci sandi, verifikasi dua langkah, dan enkripsi.",
+    "latest": "Tulisan terbaru",
+    "all": "Semua tulisan",
+    "read": "Baca",
+    "min": "mnt baca",
+    "more": "Tulisan lainnya",
+    "cta": "Simpan kata sandi Anda di brankas milik sendiri.",
+    "note": "Catatan"
+  },
+  "generator": {
+    "title": "Pembuat kata sandi",
+    "note": "Kata sandi dibuat di peramban Anda dengan bilangan acak kriptografis dan tidak dikirim ke mana pun.",
+    "length": "Panjang",
+    "ambiguous": "Tanpa karakter yang mirip",
+    "copy": "Salin",
+    "copied": "Disalin",
+    "again": "Buat ulang",
+    "bits": "~$1 bit",
+    "strength": ["Sangat lemah", "Lemah", "Sedang", "Kuat", "Sangat kuat"],
+    "crack": {
+      "label": "Waktu untuk dibobol dengan 10 miliar percobaan per detik",
+      "units": ["detik", "menit", "jam", "hari", "tahun", "juta tahun"],
+      "forever": "lebih lama dari usia alam semesta"
+    }
+  }
+}

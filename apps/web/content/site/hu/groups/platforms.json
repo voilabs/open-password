@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "Platformok",
+  "menuIntro": "Böngészőben, telefonon és számítógépen.",
+  "metaTitle": "Platformok: böngésző, Android, iOS, asztali | Open Password",
+  "metaDescription": "Az Open Password fut Chrome-, Edge- és Brave-bővítményként, Android- és iOS-alkalmazásként, valamint asztali alkalmazásként. 52 nyelven érhető el.",
+  "h1": "Mindenhol Ön mellett.",
+  "lead": "Chrome-, Edge- és Brave-bővítmény, Android- és iOS-alkalmazás, valamint asztali alkalmazás. 52 nyelven.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "Böngészőbővítmény",
+      "short": "Chrome-hoz, Edge-hez és Brave-hez.",
+      "metaTitle": "Chrome, Edge és Brave jelszókezelő bővítmény | Open Password",
+      "metaDescription": "Az Open Password böngészőbővítmény működik Chrome-ban, Edge-ben és Brave-ben. Kitölti fiókját a bejelentkezési oldalakon, és erős jelszót javasol a regisztrációs űrlapokon.",
+      "h1": "A böngészőjében, minden bejelentkezésnél.",
+      "lead": "Az Open Password bővítmény Chrome-ban, Edge-ben és Brave-ben működik.",
+      "sections": [
+        {
+          "h": "Bejelentkezési és regisztrációs oldalakon",
+          "p": "A bejelentkezési oldalakon a bővítmény egy kis kártyával kitölti a fiókját, és felajánlja az új bejelentkezések mentését. A regisztrációs űrlapokon erős jelszót javasol."
+        },
+        {
+          "h": "Hozzáférési kulcsok és 2FA",
+          "p": "A bővítmény hozzáférési kulcsokat hoz létre, és bejelentkezik velük. A 2FA-kódokat akár az oldalon látható QR-kódból is hozzá tudja adni."
+        },
+        {
+          "h": "Hol található a széfje",
+          "p": "A bővítménnyel tárolhatja a széfjét csak ebben a böngészőben, egy privát tárolóban vagy a saját WebDAV-szerverén."
+        }
+      ],
+      "faq": [
+        [
+          "A Firefox támogatott?",
+          "Jelenleg a bővítmény Chrome-hoz, Edge-hez és Brave-hez érhető el."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "Ujjlenyomattal nyílik, és kapcsolódik az automatikus kitöltéshez.",
+      "metaTitle": "Android jelszókezelő | Open Password",
+      "metaDescription": "Az Open Password Android-alkalmazás ujjlenyomattal nyílik, és kapcsolódik a telefon automatikus kitöltéséhez. Ingyenes és nyílt forráskódú.",
+      "h1": "Egy érintés Androidon.",
+      "lead": "Az Android-alkalmazás ujjlenyomattal nyílik, és kapcsolódik a telefon automatikus kitöltéséhez.",
+      "sections": [
+        {
+          "h": "Feloldás ujjlenyomattal",
+          "p": "A széfjét az ujjlenyomatával nyithatja ki anélkül, hogy minden alkalommal be kellene írnia a mesterjelszavát."
+        },
+        {
+          "h": "Automatikus kitöltés az alkalmazásokban",
+          "p": "Az Open Password kapcsolódik a telefonja automatikus kitöltéséhez. Az alkalmazások bejelentkezési képernyőjén is ugyanazt a széfet használja."
+        },
+        {
+          "h": "Ugyanaz a széf minden eszközön",
+          "p": "Ha a széfjét egy tárolóban vagy egy WebDAV-szerveren tartja, ugyanazt a széfet használhatja a számítógépén és a telefonján is."
+        }
+      ],
+      "faq": [
+        [
+          "Kerül valamibe az Android-alkalmazás?",
+          "Nem, ingyenes és nyílt forráskódú."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "Face ID-val nyílik, és kapcsolódik az automatikus kitöltéshez.",
+      "metaTitle": "iPhone jelszókezelő | Open Password",
+      "metaDescription": "Az Open Password iOS-alkalmazás Face ID-val nyílik, és kapcsolódik az iPhone automatikus kitöltéséhez. Ingyenes és nyílt forráskódú.",
+      "h1": "Feloldás Face ID-val iPhone-on.",
+      "lead": "Az iOS-alkalmazás Face ID-val nyílik, és kapcsolódik a telefon automatikus kitöltéséhez.",
+      "sections": [
+        {
+          "h": "Feloldás Face ID-val",
+          "p": "A széfjét Face ID-val nyithatja ki anélkül, hogy minden alkalommal be kellene írnia a mesterjelszavát."
+        },
+        {
+          "h": "Automatikus kitöltés az alkalmazásokban",
+          "p": "Az Open Password kapcsolódik az iPhone automatikus kitöltéséhez. Safariban és az alkalmazásokban is ugyanazt a széfet használja."
+        },
+        {
+          "h": "Ugyanaz a széf minden eszközön",
+          "p": "Ha a széfjét egy tárolóban vagy egy WebDAV-szerveren tartja, ugyanazt a széfet használhatja a számítógépén és a telefonján is."
+        }
+      ],
+      "faq": [
+        [
+          "Kerül valamibe az iOS-alkalmazás?",
+          "Nem, ingyenes és nyílt forráskódú."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "Asztali alkalmazás",
+      "short": "Tartsa a széfjét a számítógépén.",
+      "metaTitle": "Asztali jelszókezelő alkalmazás | Open Password",
+      "metaDescription": "Az Open Password asztali alkalmazás a számítógépén tartja a széfjét. Ingyenes, nyílt forráskódú és szerver nélküli.",
+      "h1": "A számítógépén, a saját széfje.",
+      "lead": "Az asztali alkalmazás a számítógépén tartja a széfjét.",
+      "sections": [
+        {
+          "h": "A számítógépén tárolva",
+          "p": "Az asztali alkalmazás egy tárolási lehetőség a széfje számára: a széf a számítógépén marad, titkosítva."
+        },
+        {
+          "h": "Más széfekkel együtt",
+          "p": "Asztali széfjét egymás mellett használhatja a tárolóban vagy WebDAV-szerveren tartott széfekkel."
+        },
+        {
+          "h": "Ingyenes és nyílt forráskódú",
+          "p": "Az asztali alkalmazás szintén MIT licencű, reklámok, nyomkövetők és adatgyűjtés nélkül."
+        }
+      ],
+      "faq": [
+        [
+          "Kerül valamibe az asztali alkalmazás?",
+          "Nem, ingyenes és nyílt forráskódú."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

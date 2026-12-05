@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM a PBKDF2: jak funguje šifrování, které chrání váš trezor"
+description: "Jak se z vašeho hlavního hesla stane klíč, k čemu slouží 600 000 kol a jak AES-256-GCM chrání váš trezor – vysvětleno srozumitelně."
+date: 2026-11-03
+tags: [šifrování, bezpečnost, technické]
+---
+
+Správci hesel se často prodávají pomocí frází jako „vojenské šifrování“, aniž by se příliš říkalo, co to vlastně znamená. Tady je postup, jak Open Password chrání váš trezor ve dvou krocích: nejprve se odvodí klíč a poté se trezor zašifruje.
+
+## Krok 1: přeměna hlavního hesla na klíč (PBKDF2)
+
+Vaše hlavní heslo se nepoužívá přímo jako šifrovací klíč. Nejprve se převede na klíč pomocí algoritmu zvaného PBKDF2. PBKDF2 tuto práci záměrně opakuje **mnohokrát**; v Open Password je tento počet **600 000 kol**.
+
+Proč tolik? Pokud se útočník dostane k souboru vašeho trezoru, jediné, co může dělat, je pokusit se uhodnout vaše hlavní heslo. Při 600 000 kolech výpočtu na každý pokus prudce klesá počet pokusů, které dokáže provést za sekundu. Pro vás je to při otevírání trezoru zpoždění tak krátké, že si ho ani nevšimnete.
+
+<Callout>
+OWASP doporučuje pro PBKDF2-HMAC-SHA256 alespoň 600 000 kol. Kola útok zpomalují, ale samy o sobě slabé hlavní heslo nezachrání; vaše hlavní heslo musí být stále dostatečně dlouhé.
+</Callout>
+
+## Krok 2: zašifrování trezoru (AES-256-GCM)
+
+Pomocí odvozeného klíče se trezor zašifruje pomocí **AES-256-GCM**:
+
+- **AES** je nejrozšířenější šifrovací standard na světě.
+- **256** je délka klíče (256 bitů). Podle dnešních znalostí není prolomení hrubou silou prakticky možné.
+- Režim **GCM** kromě samotného šifrování dat **také kontroluje, zda nebyla změněna**. Pokud někdo se zašifrovaným trezorem manipuluje, při jeho otevření se na to přijde.
+
+## Vše probíhá na vašem zařízení
+
+Oba kroky probíhají na vašem zařízení. Do úložiště odcházejí pouze zašifrované soubory, ať už je to váš prohlížeč, GitHub nebo váš vlastní server. Vaše hlavní heslo nikdy neopustí vaše zařízení a nikde se neukládá.
+
+## Shrnutí
+
+PBKDF2 zpomaluje hádání vašeho hlavního hesla a AES-256-GCM činí váš trezor nečitelným a chráněným proti neoprávněným změnám. Společně zajišťují, že ho nemůže otevřít nikdo kromě vás.

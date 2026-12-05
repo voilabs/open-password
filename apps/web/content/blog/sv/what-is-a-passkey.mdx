@@ -1,0 +1,39 @@
+---
+title: "Vad är en passkey och hur fungerar den? En kort guide till lösenordsfri inloggning"
+description: "En passkey låter dig logga in utan att skriva ett lösenord och skyddar mot nätfiske. Så fungerar den, varför den är säkrare och var den sparas."
+date: 2026-11-24
+tags: [passkeys, säkerhet, guide]
+---
+
+Passkeys (digitala nycklar) är en inloggningsmetod som är byggd för att ersätta lösenord. De bygger på WebAuthn-standarden med stöd från FIDO Alliance och de stora teknikföretagen, och många stora webbplatser stödjer dem redan.
+
+## Kort sagt: vad är en passkey?
+
+En passkey är en digital nyckel som du använder på en webbplats **i stället för ett lösenord**. Du skriver inte in den, behöver inte komma ihåg den och skriver inte ner den. När du loggar in ber din enhet dig att bekräfta med fingeravtryck, ansiktsigenkänning eller enhetslås, och nyckeln sköter resten.
+
+## Hur fungerar det?
+
+En passkey använder asymmetrisk kryptografi (publik/privat nyckel) och består av två delar:
+
+- **Den publika nyckeln** lämnas till webbplatsen. Även om den läcker ut är den värdelös på egen hand.
+- **Den privata nyckeln** stannar på din enhet eller i din lösenordshanterare och skickas aldrig till webbplatsen.
+
+När du loggar in skickar webbplatsen en "utmaning", din enhet signerar den med den privata nyckeln och webbplatsen kontrollerar signaturen med den publika nyckeln. Eftersom det inte finns någon delad hemlighet kan en angripare som stjäl webbplatsens databas ändå inte logga in som du.
+
+## Varför är det säkrare än ett lösenord?
+
+1. **Skyddad mot nätfiske:** en passkey fungerar bara på den domän den skapades för. Du kan inte råka ge ut den till en falsk webbplats "av misstag".
+2. **Omöjlig att gissa:** inget i den är påhittat av en människa.
+3. **Återanvänds aldrig:** en separat nyckel skapas för varje webbplats.
+
+<Callout>
+Passkeys är mycket säkrare än lösenord, men alla webbplatser stödjer dem inte ännu. Vi kommer att använda båda sida vid sida ett tag framöver.
+</Callout>
+
+## Var sparas mina passkeys?
+
+Det beror på vilken app du använder. Open Password skapar passkeys (nycklar), loggar in med dem och sparar dem bredvid dina lösenord i samma valv. Valvet krypteras på din enhet och ligger där du själv väljer: i din webbläsare, i ett privat GitHub- eller GitLab-repo, på din egen WebDAV-server eller i skrivbordsappen.
+
+## Sammanfattning
+
+En passkey är ett lösenordsfritt sätt att logga in som skyddar mot nätfiske. Att byta till passkeys på webbplatser som stödjer det är ett av de enklaste sätten att göra dina konton säkrare.

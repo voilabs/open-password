@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Átállási útmutatók",
+  "menuIntro": "Álljon át régi jelszókezelőjéből percek alatt.",
+  "metaTitle": "Útmutatók a jelszókezelő-váltáshoz | Open Password",
+  "metaDescription": "Hogyan váltson Bitwardenről, Proton Passról, Chrome-ról vagy Edge-ről az Open Passwordre? Lépésről lépésre szóló átállási útmutatók.",
+  "h1": "Álljon át régi jelszókezelőjéből.",
+  "lead": "Az Open Password importál Bitwardenből, Proton Passból, Chrome-ból és Edge-ből. Mindegyikhez lépésről lépésre szóló útmutatót talál.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Átállás Bitwardenből",
+      "short": "Vigye át Bitwarden-bejegyzéseit az Open Passwordbe.",
+      "metaTitle": "Bitwarden-alternatíva: váltás Bitwardenről az Open Passwordre",
+      "metaDescription": "Hogyan vigye át a Bitwardenben mentett jelszavait az Open Passwordbe? Exportálja, importálja, majd törölje az exportált fájlt. Ingyenes, nyílt forráskódú és szerver nélküli.",
+      "h1": "Váltson Bitwardenről az Open Passwordre.",
+      "lead": "Az Open Password képes importálni a Bitwarden-bejegyzéseit. A váltás három lépésből áll.",
+      "sections": [
+        {
+          "h": "1. Exportálás a Bitwardenből",
+          "p": "A Bitwarden exportálási funkciójával mentse el a jelszavait egy fájlba. Ez a fájl általában nincs titkosítva, ezért őrizze biztonságos helyen."
+        },
+        {
+          "h": "2. Importálás az Open Passwordbe",
+          "p": "Az Open Password importálási szakaszában válassza forrásként a Bitwardent, majd jelölje ki az exportált fájlt. A bejegyzései bekerülnek a széfjébe, és az eszközén titkosítódnak."
+        },
+        {
+          "h": "3. Az exportált fájl törlése",
+          "p": "Amikor az importálás befejeződött, ne felejtse el törölni a titkosítatlan exportfájlt a számítógépéről."
+        }
+      ],
+      "faq": [
+        [
+          "Minden Bitwarden-bejegyzésem átkerül?",
+          "Az Open Password támogatja a Bitwardenből való importálást. Az importálás után érdemes néhány bejegyzést ellenőrizni."
+        ],
+        [
+          "Töröljem a régi alkalmazást a váltás után?",
+          "Miután megbizonyosodott róla, hogy a bejegyzései megérkeztek az Open Passwordbe, törölheti az adatait a régi alkalmazásból."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Átállás Proton Passból",
+      "short": "Vigye át Proton Pass-bejegyzéseit az Open Passwordbe.",
+      "metaTitle": "Proton Pass-alternatíva: váltás Proton Passról az Open Passwordre",
+      "metaDescription": "Hogyan vigye át a Proton Passban mentett jelszavait az Open Passwordbe? Exportálja, importálja, majd törölje az exportált fájlt. Ingyenes, nyílt forráskódú és szerver nélküli.",
+      "h1": "Váltson Proton Passról az Open Passwordre.",
+      "lead": "Az Open Password képes importálni a Proton Pass-bejegyzéseit. A váltás három lépésből áll.",
+      "sections": [
+        {
+          "h": "1. Exportálás a Proton Passból",
+          "p": "A Proton Pass exportálási funkciójával mentse el a jelszavait egy fájlba. Ez a fájl általában nincs titkosítva, ezért őrizze biztonságos helyen."
+        },
+        {
+          "h": "2. Importálás az Open Passwordbe",
+          "p": "Az Open Password importálási szakaszában válassza forrásként a Proton Passt, majd jelölje ki az exportált fájlt. A bejegyzései bekerülnek a széfjébe, és az eszközén titkosítódnak."
+        },
+        {
+          "h": "3. Az exportált fájl törlése",
+          "p": "Amikor az importálás befejeződött, ne felejtse el törölni a titkosítatlan exportfájlt a számítógépéről."
+        }
+      ],
+      "faq": [
+        [
+          "Minden Proton Pass-bejegyzésem átkerül?",
+          "Az Open Password támogatja a Proton Passból való importálást. Az importálás után érdemes néhány bejegyzést ellenőrizni."
+        ],
+        [
+          "Töröljem a régi alkalmazást a váltás után?",
+          "Miután megbizonyosodott róla, hogy a bejegyzései megérkeztek az Open Passwordbe, törölheti az adatait a régi alkalmazásból."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Átállás Chrome-ból",
+      "short": "Vigye át Chrome-bejegyzéseit az Open Passwordbe.",
+      "metaTitle": "Chrome-alternatíva: váltás Chrome-ról az Open Passwordre",
+      "metaDescription": "Hogyan vigye át a Chrome-ban mentett jelszavait az Open Passwordbe? Exportálja, importálja, majd törölje az exportált fájlt. Ingyenes, nyílt forráskódú és szerver nélküli.",
+      "h1": "Váltson Chrome-ról az Open Passwordre.",
+      "lead": "Az Open Password képes importálni a Chrome-bejegyzéseit. A váltás három lépésből áll.",
+      "sections": [
+        {
+          "h": "1. Exportálás a Chrome-ból",
+          "p": "A Chrome exportálási funkciójával mentse el a jelszavait egy fájlba. Ez a fájl általában nincs titkosítva, ezért őrizze biztonságos helyen."
+        },
+        {
+          "h": "2. Importálás az Open Passwordbe",
+          "p": "Az Open Password importálási szakaszában válassza forrásként a Chrome-ot, majd jelölje ki az exportált fájlt. A bejegyzései bekerülnek a széfjébe, és az eszközén titkosítódnak."
+        },
+        {
+          "h": "3. Az exportált fájl törlése",
+          "p": "Amikor az importálás befejeződött, ne felejtse el törölni a titkosítatlan exportfájlt a számítógépéről."
+        }
+      ],
+      "faq": [
+        [
+          "Minden Chrome-bejegyzésem átkerül?",
+          "Az Open Password támogatja a Chrome-ból való importálást. Az importálás után érdemes néhány bejegyzést ellenőrizni."
+        ],
+        [
+          "Töröljem a régi alkalmazást a váltás után?",
+          "Miután megbizonyosodott róla, hogy a bejegyzései megérkeztek az Open Passwordbe, törölheti az adatait a régi alkalmazásból."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Átállás Edge-ből",
+      "short": "Vigye át Edge-bejegyzéseit az Open Passwordbe.",
+      "metaTitle": "Edge-alternatíva: váltás Edge-ről az Open Passwordre",
+      "metaDescription": "Hogyan vigye át az Edge-ben mentett jelszavait az Open Passwordbe? Exportálja, importálja, majd törölje az exportált fájlt. Ingyenes, nyílt forráskódú és szerver nélküli.",
+      "h1": "Váltson Edge-ről az Open Passwordre.",
+      "lead": "Az Open Password képes importálni az Edge-bejegyzéseit. A váltás három lépésből áll.",
+      "sections": [
+        {
+          "h": "1. Exportálás az Edge-ből",
+          "p": "Az Edge exportálási funkciójával mentse el a jelszavait egy fájlba. Ez a fájl általában nincs titkosítva, ezért őrizze biztonságos helyen."
+        },
+        {
+          "h": "2. Importálás az Open Passwordbe",
+          "p": "Az Open Password importálási szakaszában válassza forrásként az Edge-et, majd jelölje ki az exportált fájlt. A bejegyzései bekerülnek a széfjébe, és az eszközén titkosítódnak."
+        },
+        {
+          "h": "3. Az exportált fájl törlése",
+          "p": "Amikor az importálás befejeződött, ne felejtse el törölni a titkosítatlan exportfájlt a számítógépéről."
+        }
+      ],
+      "faq": [
+        [
+          "Minden Edge-bejegyzésem átkerül?",
+          "Az Open Password támogatja az Edge-ből való importálást. Az importálás után érdemes néhány bejegyzést ellenőrizni."
+        ],
+        [
+          "Töröljem a régi alkalmazást a váltás után?",
+          "Miután megbizonyosodott róla, hogy a bejegyzései megérkeztek az Open Passwordbe, törölheti az adatait a régi alkalmazásból."
+        ]
+      ]
+    }
+  ]
+}

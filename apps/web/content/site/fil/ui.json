@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "Ang Open Password ay libre at open-source na password manager. Ine-encrypt nito sa iyong device ang mga password, passkey, at 2FA code. Walang server o account sa likod nito."
+  },
+  "common": {
+    "download": "I-download nang libre",
+    "downloadShort": "I-download",
+    "howProtected": "Paano ito pinoprotektahan",
+    "readMore": "Magbasa pa",
+    "seeAll": "Tingnan lahat",
+    "home": "Home",
+    "faq": "Mga madalas itanong",
+    "faqLines": ["Mga madalas", "itanong."],
+    "faqAbbr": "FAQ",
+    "faqLong": "Mga madalas itanong",
+    "otherTopics": "{group}: iba pang paksa",
+    "freeOpen": "Libre at open-source",
+    "ctaLine": "Libre. Open-source.",
+    "ctaYours": "Sa iyo.",
+    "sourceCode": "Source code",
+    "blog": "Blog",
+    "language": "Wika",
+    "languages": "{n} wika",
+    "mainMenu": "Pangunahing menu",
+    "mobileMenu": "Mobile menu",
+    "openMenu": "Buksan ang menu",
+    "closeMenu": "Isara ang menu",
+    "breadcrumb": "Kinalalagyan"
+  },
+  "footer": {
+    "tagline": "Libre, open-source, at walang server na password manager. Sa iyo lang ang mga password mo.",
+    "license": "May MIT license. Walang ads, tracker, o pangongolekta ng data."
+  },
+  "home": {
+    "metaTitle": "Open Password: libre at open-source na password manager",
+    "metaDescription": "Itago ang mga password, passkey, at 2FA code sa iisang vault. Naka-encrypt sa device mo gamit ang AES-256-GCM. Walang server, account, o ads.",
+    "heroLines": ["Ikaw lang ang", "makakabukas."],
+    "heroLead": "Password, passkey, at 2FA code sa iisang vault, naka-encrypt sa iyong device. Walang server, walang account, libre at open-source.",
+    "facts": ["GCM encryption", "PBKDF2 round", "wikang magagamit"],
+    "featuresLines": ["Lahat sa", "isang vault."],
+    "featuresLead": "Password, passkey, at 2FA code. Lahat sa iisang lugar, may iisang encryption.",
+    "features": [
+      ["Awtomatikong pagpuno", "Pinupunan ng maliit na card sa mga login page ang iyong account at nag-aalok na mag-save ng mga bagong login."],
+      ["Nagmumungkahi ng malakas na password", "Gumagawa ng mga password na hindi mahuhulaan sa mga sign-up form."],
+      ["Passkey", "Gumagawa ng mga passkey at ginagamit ang mga ito sa pag-sign in."],
+      ["Mga 2FA code", "Iniimbak ang mga code. Maaari ring idagdag mula sa QR code sa page."],
+      ["Maraming vault", "Personal na vault, vault ng team: bawat isa ay nasa sarili nitong storage."],
+      ["Pag-audit ng password", "Nahahanap ang mahihina, paulit-ulit na ginamit, o walang 2FA na password."]
+    ],
+    "securityLines": ["Ang master password", "mo ay hindi", "umaalis sa device."],
+    "securityLead": "Kaya walang ibang makakabukas ng vault bukod sa iyo, pati ang developer. May kapalit ito: kapag nakalimutan mo ang master password, walang paraan para mabawi ito.",
+    "steps": [
+      ["Master password", "Nananatili sa device mo at hindi sine-save kahit saan."],
+      ["PBKDF2", "Ginagawa ang key sa 600,000 round."],
+      ["Key", "Nasa memory lang at sa session na ito lang."],
+      ["AES-256-GCM", "Ine-encrypt ang vault gamit ang key na ito."],
+      ["Naka-encrypt na file", "Saka lang ito sine-save."]
+    ],
+    "storageLines": ["Ikaw ang pipili", "kung saan ang vault."],
+    "storage": [
+      ["Sa browser na ito", "Hindi ito napupunta kahit saan. Nasa browser na ito lang ang vault."],
+      ["Sa sarili mong repo", "Sa pribado mong GitHub o GitLab repo."],
+      ["Sa sarili mong server", "Sa WebDAV server mo, tulad ng Nextcloud o Synology."],
+      ["Sa desktop", "Sa Open Password app sa iyong computer."]
+    ],
+    "storageNote": "Alinman ang piliin mo, mga naka-encrypt na file lang ang napupunta roon.",
+    "platformsLines": ["Kasama mo", "saan man."],
+    "platforms": [
+      ["Browser extension", "Para sa Chrome, Edge, at Brave."],
+      ["Android at iOS", "Binubuksan gamit ang Face ID o fingerprint at nakakonekta sa autofill ng telepono."],
+      ["Desktop app", "Itago ang vault sa iyong computer."]
+    ],
+    "closeLines": ["Libre.", "Open-source.", "Sa iyo."],
+    "closeText": "Open-source na may MIT license. Walang ads, tracker, o pangongolekta ng data. Nag-i-import mula sa Bitwarden, Proton Pass, Chrome, at Edge."
+  },
+  "autofill": {
+    "lines": ["Nasa tabi mo", "sa login page."],
+    "lead": "Lalabas ang maliit na card, pipiliin mo ang account, at siya na ang bahala sa iba. Kapag may bago kang login, nag-aalok din itong i-save ito.",
+    "replay": "I-play muli",
+    "formTitle": "Mag-sign in gamit ang github.com",
+    "email": "Email",
+    "password": "Password",
+    "signIn": "Mag-sign in",
+    "signedIn": "Naka-sign in",
+    "fill": "Punan",
+    "filled": "Napunan",
+    "account": "gumagamit@halimbawa.com"
+  },
+  "import": {
+    "lines": ["Isang minuto", "lang ang paglipat."],
+    "lead": "Nag-i-import mula sa Bitwarden, Proton Pass, Chrome, at Edge. Nag-e-export bilang CSV o JSON.",
+    "label": "Mga mai-import: {list}"
+  },
+  "homeFaq": [
+    ["Ano ang mangyayari kung makalimutan ko ang master password ko?", "Walang paraan para mabawi ang vault mo. Dahil hindi sine-save kahit saan ang master password, hindi ito ma-reset ng developer o ng sinuman."],
+    ["Saan nakaimbak ang data ko?", "Saan mo gusto: sa browser na ito, sa pribado mong GitHub o GitLab repo, sa sarili mong WebDAV server, o sa desktop app. Mga naka-encrypt na file lang ang napupunta roon."],
+    ["Kailangan ko bang gumawa ng account?", "Hindi. Walang server o account system sa likod nito. Magtatakda ka lang ng master password."],
+    ["Libre ba talaga ito?", "Oo. Ang Open Password ay open-source na proyekto na may MIT license. Walang ads, tracker, o pangongolekta ng data."],
+    ["Sa anong mga device ito gumagana?", "May extension para sa Chrome, Edge, at Brave, app para sa Android at iOS, at desktop app. Magagamit ito sa 52 wika."]
+  ],
+  "faqPage": {
+    "metaTitle": "Mga madalas itanong | Open Password",
+    "metaDescription": "Mga madalas itanong tungkol sa Open Password: nakalimutang master password, encryption, storage, mga platform, passkey, 2FA, at paglipat.",
+    "h1": "Mga madalas itanong.",
+    "lead": "Lahat ng maaaring itanong mo tungkol sa master password, encryption, storage, mga platform, at paglipat."
+  },
+  "blog": {
+    "title": "Blog",
+    "metaTitle": "Blog: mga gabay sa seguridad ng password | Open Password",
+    "lead": "Simple at praktikal na mga artikulo tungkol sa mga password, passkey, two-step verification, at encryption.",
+    "latest": "Pinakabagong artikulo",
+    "all": "Lahat ng artikulo",
+    "read": "Basahin",
+    "min": "min na basahin",
+    "more": "Iba pang artikulo",
+    "cta": "Itago ang mga password mo sa sarili mong vault.",
+    "note": "Tandaan"
+  },
+  "generator": {
+    "title": "Password generator",
+    "note": "Ginagawa ang password sa iyong browser gamit ang cryptographic na random na numero at hindi ito ipinapadala kahit saan.",
+    "length": "Haba",
+    "ambiguous": "Walang magkakahawig na character",
+    "copy": "Kopyahin",
+    "copied": "Nakopya",
+    "again": "Bumuo muli",
+    "bits": "~$1 bit",
+    "strength": ["Napakahina", "Mahina", "Katamtaman", "Malakas", "Napakalakas"],
+    "crack": {
+      "label": "Oras bago mabasag sa 10 bilyong hula kada segundo",
+      "units": ["segundo", "minuto", "oras", "araw", "taon", "milyong taon"],
+      "forever": "mas matagal kaysa sa edad ng uniberso"
+    }
+  }
+}

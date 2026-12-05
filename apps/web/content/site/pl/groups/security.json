@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Bezpieczeństwo",
+  "menuIntro": "Twoje hasło główne nigdy nie opuszcza urządzenia.",
+  "metaTitle": "Bezpieczeństwo i szyfrowanie | Open Password",
+  "metaDescription": "Open Password szyfruje sejf AES-256-GCM, a klucz wyprowadza przez PBKDF2 w 600 000 rund. Bez serwera i konta: sejf otworzysz tylko Ty.",
+  "h1": "Klucz masz Ty, sejf jest zamknięty.",
+  "lead": "Sejf jest szyfrowany na Twoim urządzeniu kluczem wyprowadzonym z hasła głównego. Dopiero potem jest gdziekolwiek zapisywany.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Szyfrowanie",
+      "short": "AES-256-GCM i PBKDF2 w 600 000 rund.",
+      "metaTitle": "Szyfrowanie AES-256-GCM i PBKDF2 | Open Password",
+      "metaDescription": "Open Password szyfruje sejf AES-256-GCM, a klucz z hasła głównego wyprowadza przez PBKDF2 w 600 000 rund. Szyfrowanie odbywa się na urządzeniu.",
+      "h1": "Najpierw szyfruj, potem zapisuj.",
+      "lead": "Sejf jest szyfrowany na Twoim urządzeniu kluczem wyprowadzonym z hasła głównego. Dopiero potem jest gdziekolwiek zapisywany.",
+      "sections": [
+        {
+          "h": "Klucz: PBKDF2, 600 000 rund",
+          "p": "Twoje hasło główne nie jest używane bezpośrednio jako klucz. PBKDF2 wyprowadza z niego klucz w 600 000 rundach. Te rundy sprawiają, że każda próba odgadnięcia hasła głównego jest droga i wolna."
+        },
+        {
+          "h": "Sejf: AES-256-GCM",
+          "p": "Sejf jest szyfrowany tym kluczem algorytmem AES-256-GCM. Tryb GCM sprawdza też, czy zaszyfrowane dane nie zostały zmienione, więc naruszony sejf zostanie wykryty."
+        },
+        {
+          "h": "Szyfrowanie odbywa się na urządzeniu",
+          "p": "Cały ten proces dzieje się na Twoim urządzeniu. Do miejsca przechowywania, czy to przeglądarki, czy własnego serwera, trafiają wyłącznie zaszyfrowane pliki."
+        }
+      ],
+      "faq": [
+        [
+          "Czy moje hasło główne jest gdzieś przechowywane?",
+          "Nie. Twoje hasło główne nigdy nie opuszcza urządzenia i nie jest nigdzie zapisywane."
+        ],
+        [
+          "Do czego służy 600 000 rund w PBKDF2?",
+          "Celowo spowalnia wyprowadzanie klucza, co bardzo utrudnia odgadywanie hasła głównego metodą prób i błędów."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Architektura bez serwera",
+      "short": "Bez serwera, bez konta, nikt poza Tobą nie otworzy.",
+      "metaTitle": "Menedżer haseł bez serwera | Open Password",
+      "metaDescription": "Za Open Password nie stoi serwer ani system kont. Hasło główne nie opuszcza urządzenia, a sejf otworzysz tylko Ty, bez twórcy włącznie.",
+      "h1": "Bez serwera. Bez konta. Tylko Ty.",
+      "lead": "Za Open Password nie stoi serwer ani system kont. Dlatego nikt poza Tobą nie otworzy sejfu, łącznie z twórcą.",
+      "sections": [
+        {
+          "h": "Nie zakładasz konta",
+          "p": "Aby używać Open Password, nie musisz się rejestrować. Ustawiasz hasło główne i nim otwierasz sejf."
+        },
+        {
+          "h": "Twórca też nie otworzy",
+          "p": "Hasło główne nie opuszcza urządzenia i nie jest nigdzie zapisywane, więc klucz do sejfu masz tylko Ty. Twórca nie ma żadnego sejfu, który mógłby otworzyć."
+        },
+        {
+          "h": "Ma to swoją cenę",
+          "p": "Jeśli zapomnisz hasła głównego, nie ma sposobu, by odzyskać sejf. Nie ma e-maila do resetu ani infolinii, dlatego zalecamy zapisać hasło główne w bezpiecznym miejscu."
+        }
+      ],
+      "faq": [
+        [
+          "Co się stanie, jeśli zapomnę hasła głównego?",
+          "Nie ma sposobu, by odzyskać sejf. Hasło główne nie jest nigdzie przechowywane, więc nikt go nie zresetuje."
+        ],
+        [
+          "Czy muszę zakładać konto?",
+          "Nie. Za aplikacją nie stoi serwer ani system kont."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Open source",
+      "short": "Licencja MIT. Bez reklam, śledzenia i zbierania danych.",
+      "metaTitle": "Menedżer haseł open source (MIT) | Open Password",
+      "metaDescription": "Open Password to menedżer haseł open source na licencji MIT. Bez reklam, śledzenia i zbierania danych. Kod może sprawdzić każdy.",
+      "h1": "Open source. Bez reklam. Bez śledzenia.",
+      "lead": "Open Password jest open source na licencji MIT: bez reklam, śledzenia i zbierania danych.",
+      "sections": [
+        {
+          "h": "Kod może zobaczyć każdy",
+          "p": "Open source oznacza, że każdy może sprawdzić, jak działa Open Password. Ty lub ktoś, komu ufasz, możecie zweryfikować, że szyfrowanie robi to, co obiecano."
+        },
+        {
+          "h": "Licencja MIT",
+          "p": "MIT to jedna z najbardziej swobodnych licencji open source. Możesz używać kodu, zmieniać go i rozpowszechniać."
+        },
+        {
+          "h": "Bez reklam, śledzenia i zbierania danych",
+          "p": "Open Password cię nie śledzi, nie zbiera danych o użyciu i nie pokazuje reklam. Jest darmowy."
+        }
+      ],
+      "faq": [
+        [
+          "Czy Open Password naprawdę jest darmowy?",
+          "Tak. To projekt open source na licencji MIT, bez reklam, śledzenia i zbierania danych."
+        ],
+        [
+          "Gdzie mogę zobaczyć kod źródłowy?",
+          "Kod źródłowy jest otwarty. Znajdziesz go pod linkiem do GitHub na stronie."
+        ]
+      ]
+    }
+  ]
+}

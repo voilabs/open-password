@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Seguretat",
+  "menuIntro": "La teva contrasenya mestra no surt mai del teu dispositiu.",
+  "metaTitle": "Seguretat i xifrat | Open Password",
+  "metaDescription": "Open Password xifra la teva caixa forta amb AES-256-GCM i genera la clau amb PBKDF2 en 600.000 rondes. Sense servidor, sense compte. Ningú més que tu no la pot obrir.",
+  "h1": "Tu tens la clau, la caixa forta roman tancada.",
+  "lead": "La teva caixa forta es xifra al teu dispositiu amb una clau generada a partir de la teva contrasenya mestra. Només després es desa enlloc.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Xifrat",
+      "short": "AES-256-GCM i PBKDF2 amb 600.000 rondes.",
+      "metaTitle": "Xifrat AES-256-GCM i PBKDF2 | Open Password",
+      "metaDescription": "Open Password xifra la teva caixa forta amb AES-256-GCM. La clau es genera a partir de la teva contrasenya mestra amb PBKDF2 en 600.000 rondes, al teu dispositiu abans de desar-la.",
+      "h1": "Primer xifra, després desa.",
+      "lead": "La teva caixa forta es xifra al teu dispositiu amb una clau generada a partir de la teva contrasenya mestra. Només després es desa enlloc.",
+      "sections": [
+        {
+          "h": "La clau: PBKDF2, 600.000 rondes",
+          "p": "La teva contrasenya mestra no es fa servir directament com a clau. Se'n genera una clau amb PBKDF2 en 600.000 rondes. Aquestes rondes fan que cada intent sigui lent i costós per a qualsevol que provi d'endevinar la teva contrasenya mestra."
+        },
+        {
+          "h": "La caixa forta: AES-256-GCM",
+          "p": "La caixa forta es xifra amb aquesta clau mitjançant AES-256-GCM. El mode GCM també comprova si les dades xifrades s'han modificat, de manera que es detecta qualsevol caixa manipulada."
+        },
+        {
+          "h": "El xifrat passa al teu dispositiu",
+          "p": "Tot això passa al teu dispositiu. Només van fitxers xifrats a l'emmagatzematge, tant si és un navegador com si és el teu propi servidor."
+        }
+      ],
+      "faq": [
+        [
+          "La meva contrasenya mestra es desa en algun lloc?",
+          "No. La teva contrasenya mestra no surt mai del teu dispositiu i no es desa enlloc."
+        ],
+        [
+          "Per a què serveixen les 600.000 rondes de PBKDF2?",
+          "Alenteixen deliberadament la generació de la clau, la qual cosa fa molt més difícil trobar la contrasenya mestra per prova i error."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Disseny sense servidor",
+      "short": "Sense servidor, sense compte, ningú no la pot obrir.",
+      "metaTitle": "Gestor de contrasenyes sense servidor | Open Password",
+      "metaDescription": "No hi ha cap servidor ni sistema de comptes al darrere d'Open Password. La teva contrasenya mestra no surt del teu dispositiu i ningú més que tu no pot obrir la caixa forta, inclòs el desenvolupador.",
+      "h1": "Sense servidor. Sense compte. Només tu.",
+      "lead": "No hi ha cap servidor ni sistema de comptes al darrere d'Open Password. Per això ningú més que tu no pot obrir la teva caixa forta, inclòs el desenvolupador.",
+      "sections": [
+        {
+          "h": "No crees cap compte",
+          "p": "No et registres per fer servir Open Password. Defineixes una contrasenya mestra i la teva caixa forta s'obre amb ella."
+        },
+        {
+          "h": "El desenvolupador tampoc la pot obrir",
+          "p": "La teva contrasenya mestra no surt mai del teu dispositiu i no es desa enlloc, així que la clau de la teva caixa forta només existeix amb tu. El desenvolupador no té cap caixa que pugui obrir."
+        },
+        {
+          "h": "Hi ha un cost",
+          "p": "Si oblides la contrasenya mestra, no hi ha manera de recuperar la caixa forta. No hi ha correu de restabliment ni línia d'assistència, per això et recomanem apuntar la contrasenya mestra en un lloc segur."
+        }
+      ],
+      "faq": [
+        [
+          "Què passa si oblido la meva contrasenya mestra?",
+          "No hi ha manera de recuperar la caixa forta. La teva contrasenya mestra no es desa enlloc, així que ningú no la pot restablir."
+        ],
+        [
+          "He de crear un compte?",
+          "No. No hi ha cap servidor ni sistema de comptes al darrere."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Codi obert",
+      "short": "Llicència MIT. Sense anuncis, sense rastrejadors, sense recollida de dades.",
+      "metaTitle": "Gestor de contrasenyes de codi obert (MIT) | Open Password",
+      "metaDescription": "Open Password és un gestor de contrasenyes de codi obert sota la llicència MIT. Sense anuncis, sense rastrejadors, sense recollida de dades. Qualsevol pot inspeccionar el codi.",
+      "h1": "Codi obert. Sense anuncis. Sense rastrejadors.",
+      "lead": "Open Password és de codi obert sota la llicència MIT: sense anuncis, sense rastrejadors, sense recollida de dades.",
+      "sections": [
+        {
+          "h": "Qualsevol pot veure el codi",
+          "p": "Ser de codi obert vol dir que qualsevol pot inspeccionar com funciona Open Password. Tu, o algú en qui confiïs, podeu comprovar que el xifrat fa allò que afirma."
+        },
+        {
+          "h": "La llicència MIT",
+          "p": "La MIT és una de les llicències de codi obert més permissives. Pots fer servir, modificar i distribuir el codi."
+        },
+        {
+          "h": "Sense anuncis, sense rastrejadors, sense recollida de dades",
+          "p": "Open Password no et rastreja, no recull dades d'ús i no mostra anuncis. És gratuït."
+        }
+      ],
+      "faq": [
+        [
+          "Open Password és realment gratuït?",
+          "Sí. És un projecte de codi obert sota la llicència MIT, sense anuncis, sense rastrejadors i sense recollida de dades."
+        ],
+        [
+          "On puc veure el codi font?",
+          "El codi font és obert. Hi pots accedir mitjançant l'enllaç de GitHub al lloc web."
+        ]
+      ]
+    }
+  ]
+}

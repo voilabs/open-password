@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "搬家指南",
+  "menuIntro": "只要幾分鐘，從舊的密碼管理器搬家過來。",
+  "metaTitle": "更換密碼管理器指南 | Open Password",
+  "metaDescription": "如何從 Bitwarden、Proton Pass、Chrome 或 Edge 轉移到 Open Password？逐步搬家指南。",
+  "h1": "從舊的密碼管理器搬家過來。",
+  "lead": "Open Password 支援從 Bitwarden、Proton Pass、Chrome 和 Edge 匯入，這裡為每個來源提供逐步指南。",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "從 Bitwarden 轉移",
+      "short": "將 Bitwarden 的資料移轉至 Open Password。",
+      "metaTitle": "Bitwarden 替代方案：從 Bitwarden 轉移至 Open Password",
+      "metaDescription": "如何將儲存於 Bitwarden 的密碼移轉至 Open Password？匯出、匯入，然後刪除匯出的檔案。免費、開放原始碼且無伺服器架構。",
+      "h1": "從 Bitwarden 轉移至 Open Password。",
+      "lead": "Open Password 可以匯入你的 Bitwarden 資料，整個轉移只要三個步驟。",
+      "sections": [
+        {
+          "h": "1. 從 Bitwarden 匯出",
+          "p": "使用 Bitwarden 的匯出功能，將你的密碼儲存為檔案。這個檔案通常未經加密，請妥善保存在安全的地方。"
+        },
+        {
+          "h": "2. 匯入到 Open Password",
+          "p": "在 Open Password 的匯入頁面中，選擇 Bitwarden 作為來源，並選取你匯出的檔案。你的資料會加入密碼庫，並在你的裝置上加密。"
+        },
+        {
+          "h": "3. 刪除匯出的檔案",
+          "p": "匯入完成後，別忘了從電腦上刪除這個未加密的匯出檔案。"
+        }
+      ],
+      "faq": [
+        [
+          "我所有的 Bitwarden 資料都會移轉過去嗎？",
+          "Open Password 支援從 Bitwarden 匯入。我們建議在匯入後檢查幾筆資料。"
+        ],
+        [
+          "轉移完成後應該刪除舊的應用程式嗎？",
+          "確認所有資料都已匯入 Open Password 後，就可以從舊的應用程式中刪除你的資料。"
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "從 Proton Pass 轉移",
+      "short": "將 Proton Pass 的資料移轉至 Open Password。",
+      "metaTitle": "Proton Pass 替代方案：從 Proton Pass 轉移至 Open Password",
+      "metaDescription": "如何將儲存於 Proton Pass 的密碼移轉至 Open Password？匯出、匯入，然後刪除匯出的檔案。免費、開放原始碼且無伺服器架構。",
+      "h1": "從 Proton Pass 轉移至 Open Password。",
+      "lead": "Open Password 可以匯入你的 Proton Pass 資料，整個轉移只要三個步驟。",
+      "sections": [
+        {
+          "h": "1. 從 Proton Pass 匯出",
+          "p": "使用 Proton Pass 的匯出功能，將你的密碼儲存為檔案。這個檔案通常未經加密，請妥善保存在安全的地方。"
+        },
+        {
+          "h": "2. 匯入到 Open Password",
+          "p": "在 Open Password 的匯入頁面中，選擇 Proton Pass 作為來源，並選取你匯出的檔案。你的資料會加入密碼庫，並在你的裝置上加密。"
+        },
+        {
+          "h": "3. 刪除匯出的檔案",
+          "p": "匯入完成後，別忘了從電腦上刪除這個未加密的匯出檔案。"
+        }
+      ],
+      "faq": [
+        [
+          "我所有的 Proton Pass 資料都會移轉過去嗎？",
+          "Open Password 支援從 Proton Pass 匯入。我們建議在匯入後檢查幾筆資料。"
+        ],
+        [
+          "轉移完成後應該刪除舊的應用程式嗎？",
+          "確認所有資料都已匯入 Open Password 後，就可以從舊的應用程式中刪除你的資料。"
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "從 Chrome 轉移",
+      "short": "將 Chrome 的資料移轉至 Open Password。",
+      "metaTitle": "Chrome 替代方案：從 Chrome 轉移至 Open Password",
+      "metaDescription": "如何將儲存於 Chrome 的密碼移轉至 Open Password？匯出、匯入，然後刪除匯出的檔案。免費、開放原始碼且無伺服器架構。",
+      "h1": "從 Chrome 轉移至 Open Password。",
+      "lead": "Open Password 可以匯入你的 Chrome 資料，整個轉移只要三個步驟。",
+      "sections": [
+        {
+          "h": "1. 從 Chrome 匯出",
+          "p": "使用 Chrome 的匯出功能，將你的密碼儲存為檔案。這個檔案通常未經加密，請妥善保存在安全的地方。"
+        },
+        {
+          "h": "2. 匯入到 Open Password",
+          "p": "在 Open Password 的匯入頁面中，選擇 Chrome 作為來源，並選取你匯出的檔案。你的資料會加入密碼庫，並在你的裝置上加密。"
+        },
+        {
+          "h": "3. 刪除匯出的檔案",
+          "p": "匯入完成後，別忘了從電腦上刪除這個未加密的匯出檔案。"
+        }
+      ],
+      "faq": [
+        [
+          "我所有的 Chrome 資料都會移轉過去嗎？",
+          "Open Password 支援從 Chrome 匯入。我們建議在匯入後檢查幾筆資料。"
+        ],
+        [
+          "轉移完成後應該刪除舊的應用程式嗎？",
+          "確認所有資料都已匯入 Open Password 後，就可以從舊的應用程式中刪除你的資料。"
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "從 Edge 轉移",
+      "short": "將 Edge 的資料移轉至 Open Password。",
+      "metaTitle": "Edge 替代方案：從 Edge 轉移至 Open Password",
+      "metaDescription": "如何將儲存於 Edge 的密碼移轉至 Open Password？匯出、匯入，然後刪除匯出的檔案。免費、開放原始碼且無伺服器架構。",
+      "h1": "從 Edge 轉移至 Open Password。",
+      "lead": "Open Password 可以匯入你的 Edge 資料，整個轉移只要三個步驟。",
+      "sections": [
+        {
+          "h": "1. 從 Edge 匯出",
+          "p": "使用 Edge 的匯出功能，將你的密碼儲存為檔案。這個檔案通常未經加密，請妥善保存在安全的地方。"
+        },
+        {
+          "h": "2. 匯入到 Open Password",
+          "p": "在 Open Password 的匯入頁面中，選擇 Edge 作為來源，並選取你匯出的檔案。你的資料會加入密碼庫，並在你的裝置上加密。"
+        },
+        {
+          "h": "3. 刪除匯出的檔案",
+          "p": "匯入完成後，別忘了從電腦上刪除這個未加密的匯出檔案。"
+        }
+      ],
+      "faq": [
+        [
+          "我所有的 Edge 資料都會移轉過去嗎？",
+          "Open Password 支援從 Edge 匯入。我們建議在匯入後檢查幾筆資料。"
+        ],
+        [
+          "轉移完成後應該刪除舊的應用程式嗎？",
+          "確認所有資料都已匯入 Open Password 後，就可以從舊的應用程式中刪除你的資料。"
+        ]
+      ]
+    }
+  ]
+}

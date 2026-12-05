@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Funkcijas",
+  "menuIntro": "Paroles, piekļuves atslēgas un 2FA kodi vienā glabātavā.",
+  "metaTitle": "Funkcijas | Open Password paroļu pārvaldnieks",
+  "metaDescription": "Automātiskā aizpilde, piekļuves atslēgas, 2FA kodi, paroļu ģenerators, paroļu pārbaude un vairākas glabātavas. Visas Open Password funkcijas vienā lapā.",
+  "h1": "Viss vienā glabātavā.",
+  "lead": "Open Password glabā jūsu paroles, piekļuves atslēgas un 2FA kodus vienā glabātavā un aizpilda tos jūsu vietā, kad piesakāties vietnēs.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Automātiskā aizpilde",
+      "short": "Aizpilda jūsu kontu pieteikšanās lapās ar vienu pieskārienu.",
+      "metaTitle": "Paroļu automātiskā aizpilde | Open Password",
+      "metaDescription": "Open Password aizpilda jūsu kontu ar nelielu kartīti pieteikšanās lapās un piedāvā saglabāt jaunus pieteikšanās datus. Darbojas pārlūkos Chrome, Edge, Brave, kā arī Android un iOS.",
+      "h1": "Ļaujiet pieteikšanās datiem aizpildīties pašiem.",
+      "lead": "Kad nonākat pieteikšanās lapā, atveras neliela kartīte. Jūs izvēlaties savu kontu, un Open Password paveic pārējo.",
+      "sections": [
+        {
+          "h": "Neliela kartīte pieteikšanās lapās",
+          "p": "Kad vēlaties pieteikties vietnē, Open Password nelielā kartītē parāda atbilstošos kontus no jūsu glabātavas. Kad izvēlaties vienu, lietotājvārda un paroles lauki tiek aizpildīti jūsu vietā, tāpēc parole nav jākopē un jāielīmē."
+        },
+        {
+          "h": "Piedāvā saglabāt jaunus pieteikšanās datus",
+          "p": "Kad piesakāties vietnē, kuras nav jūsu glabātavā, Open Password piedāvā saglabāt pieteikšanās datus. Jūsu glabātava papildinās pati darba gaitā."
+        },
+        {
+          "h": "Pārlūkā un tālrunī",
+          "p": "Automātiskā aizpilde darbojas Chrome, Edge un Brave paplašinājumā. Android un iOS lietotne savienojas ar jūsu tālruņa automātisko aizpildi, tāpēc to pašu glabātavu izmantojat arī lietotnēs."
+        }
+      ],
+      "faq": [
+        [
+          "Kuros pārlūkos darbojas automātiskā aizpilde?",
+          "Ir pieejams pārlūka paplašinājums Chrome, Edge un Brave."
+        ],
+        [
+          "Vai tā aizpilda datus arī manā tālrunī?",
+          "Jā. Android un iOS lietotne savienojas ar jūsu tālruņa automātisko aizpildi."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Piekļuves atslēgas",
+      "short": "Izveido piekļuves atslēgas un ļauj ar tām pieteikties.",
+      "metaTitle": "Piekļuves atslēgu pārvaldnieks | Open Password",
+      "metaDescription": "Open Password izveido piekļuves atslēgas un ļauj ar tām pieteikties. Jūsu piekļuves atslēgas atrodas tajā pašā glabātavā kur paroles, šifrētas jūsu ierīcē.",
+      "h1": "Pieteikšanās bez paroles, tā pati glabātava.",
+      "lead": "Open Password izveido piekļuves atslēgas un ļauj ar tām pieteikties. Jūsu piekļuves atslēgas atrodas līdzās parolēm, ar to pašu šifrēšanu.",
+      "sections": [
+        {
+          "h": "Kas ir piekļuves atslēga?",
+          "p": "Piekļuves atslēga ir atslēga, kas ļauj pieteikties, neievadot paroli. Paroles vietā jūs apliecināt vietnei savu identitāti ar ierīcē glabātu atslēgu, tāpēc to nevar uzminēt vai atkārtoti izmantot citā vietnē."
+        },
+        {
+          "h": "Izveidojiet, glabājiet, piesakieties",
+          "p": "Vietnē, kas atbalsta piekļuves atslēgas, Open Password var izveidot jaunu piekļuves atslēgu un izmantot to turpmākai pieteikšanās reizei. Piekļuves atslēga tiek saglabāta jūsu glabātavā, tāpēc tā nav piesaistīta vienai ierīcei."
+        },
+        {
+          "h": "Tā pati šifrēšana kā pārējai glabātavai",
+          "p": "Piekļuves atslēgas tiek šifrētas jūsu ierīcē tieši tāpat kā paroles. Lai kur jūs glabātu savu glabātavu, turp nonāk tikai šifrēti faili."
+        }
+      ],
+      "faq": [
+        [
+          "Kur tiek glabātas manas piekļuves atslēgas?",
+          "Jūsu izvēlētajā glabātavā, šifrētas jūsu ierīcē: pārlūkā, privātā krātuvē, jūsu serverī vai darbvirsmas lietotnē."
+        ],
+        [
+          "Vai man ir jāizdzēš parole, lai izmantotu piekļuves atslēgu?",
+          "Nē. Vienā glabātavā varat glabāt gan paroli, gan piekļuves atslēgu."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "2FA kodi",
+      "short": "Glabā divpakāpju kodus un pievieno tos no QR koda.",
+      "metaTitle": "2FA kodu pārvaldnieks un autentifikators | Open Password",
+      "metaDescription": "Open Password glabā divpakāpju autentifikācijas (2FA) kodus un var tos pievienot pat no lapā redzamā QR koda. Jūsu kodi atrodas tajā pašā glabātavā kur paroles.",
+      "h1": "Visi jūsu 2FA kodi vienā glabātavā.",
+      "lead": "Open Password glabā jūsu divpakāpju autentifikācijas kodus un var tos pievienot pat no lapā redzamā QR koda.",
+      "sections": [
+        {
+          "h": "Kas ir divpakāpju autentifikācija?",
+          "p": "Divpakāpju autentifikācija (2FA) papildus parolei pieprasa otru apstiprinājumu: parasti sešu ciparu kodu, kas mainās ik pēc 30 sekundēm. Pat ja jūsu parole tiek nozagta, bez šī koda neviens nevar iekļūt jūsu kontā."
+        },
+        {
+          "h": "Pievienojiet no QR koda vienā solī",
+          "p": "Kad vietne 2FA iestatīšanas laikā parāda QR kodu, Open Password var to nolasīt tieši no lapas un pievienot. Jums nav jāizvelk tālrunis un jāskenē tas ar atsevišķu lietotni."
+        },
+        {
+          "h": "Līdzās jūsu parolei",
+          "p": "Jūsu 2FA kodi atrodas līdzās atbilstošajam kontam, un tos aizsargā tā pati šifrēšana. Paroļu pārbaude arī atrod kontus, kuriem nav ieslēgta 2FA."
+        }
+      ],
+      "faq": [
+        [
+          "Vai ir droši glabāt 2FA kodus vienuviet ar parolēm?",
+          "Glabātava tiek šifrēta ar AES-256-GCM, izmantojot no jūsu galvenās paroles atvasinātu atslēgu, un jūsu galvenā parole nekad neatstāj ierīci."
+        ],
+        [
+          "Kā pievienot QR kodu?",
+          "2FA iestatīšanas laikā Open Password var tieši nolasīt lapā redzamo QR kodu."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Paroļu ģenerators",
+      "short": "Iesaka stipras paroles reģistrācijas formās.",
+      "metaTitle": "Stipru paroļu ģenerators | Open Password",
+      "metaDescription": "Open Password iesaka stipras, neuzminamas paroles reģistrācijas formās un saglabā tās jūsu glabātavā. Lietot atšķirīgu paroli katrā vietnē kļūst vienkārši.",
+      "h1": "Jauna parole katrai vietnei.",
+      "lead": "Reģistrācijas formās Open Password iesaka stipru paroli. Jums tā nav jāatceras. To atcerēsies jūsu glabātava.",
+      "sections": [
+        {
+          "h": "Kāpēc katrā vietnē cita parole?",
+          "p": "Ja izmantojat vienu un to pašu paroli vairākās vietnēs, datu noplūde vienā vietnē apdraud arī pārējos jūsu kontus. Atsevišķa nejauša parole katrai vietnei pārrauj šo ķēdi."
+        },
+        {
+          "h": "Ieteikums reģistrējoties",
+          "p": "Kad izveidojat kontu vietnē, Open Password paroles laukā iesaka stipru paroli. Kad piekrītat, tā tiek aizpildīta formā un saglabāta jūsu glabātavā."
+        },
+        {
+          "h": "Vienīgā parole, kas jāatceras",
+          "p": "Visas šīs nejaušās paroles paliek jūsu glabātavā. Vienīgais, kas jums jāpatur prātā, ir jūsu galvenā parole."
+        }
+      ],
+      "faq": [
+        [
+          "Vai varu mainīt ieteikto paroli?",
+          "Jā. Jums nav obligāti jāizmanto ieteikums. Varat saglabāt jebkuru vēlamo paroli."
+        ],
+        [
+          "Vai ģenerators iestata arī manu galveno paroli?",
+          "Nē. Galveno paroli jūs izvēlaties pats, un tā netiek nekur glabāta."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Paroļu pārbaude",
+      "short": "Atrod vājas, atkārtoti izmantotas un bez 2FA esošas paroles.",
+      "metaTitle": "Paroļu drošības pārbaude | Open Password",
+      "metaDescription": "Open Password atrod vājas un atkārtoti izmantotas paroles jūsu glabātavā, kā arī kontus bez 2FA. Tas parāda, kuru kontu stiprināt vispirms.",
+      "h1": "Atrodiet vājās vietas.",
+      "lead": "Open Password atrod vājās un atkārtoti izmantotās paroles jūsu glabātavā, kā arī kontus, kuriem nav 2FA.",
+      "sections": [
+        {
+          "h": "Vājas paroles",
+          "p": "Īsas vai viegli uzminamas paroles ir pirmās, kuras izmēģina uzbrucēji. Paroļu pārbaude tās uzrāda, un jūs varat tās aizstāt ar stiprām parolēm no paroļu ģeneratora."
+        },
+        {
+          "h": "Atkārtoti izmantotas paroles",
+          "p": "Vienas un tās pašas paroles izmantošana vairākos kontos vienu noplūdi izplata uz daudziem kontiem. Paroļu pārbaude parāda kopā tos kontus, kuriem ir kopīga parole."
+        },
+        {
+          "h": "Konti bez 2FA",
+          "p": "Konti ar izslēgtu divpakāpju autentifikāciju ir neaizsargāti, tiklīdz parole tiek nozagta. Paroļu pārbaude atzīmē arī šos kontus."
+        }
+      ],
+      "faq": [
+        [
+          "Vai pārbaude sūta manas paroles uz serveri?",
+          "Aiz Open Password nav servera. Jūsu glabātava tiek šifrēta jūsu ierīcē."
+        ],
+        [
+          "Ko man darīt pēc pārbaudes?",
+          "Vislabāk ir sākt ar paroles nomaiņu uzrādītajos kontos un, kur iespējams, ieslēgt 2FA."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Vairākas glabātavas",
+      "short": "Glabājiet personīgo un komandas glabātavu līdzās.",
+      "metaTitle": "Personīgās un komandas glabātavas | Open Password",
+      "metaDescription": "Open Password ļauj turēt vairākas glabātavas līdzās, piemēram, personīgo glabātavu un komandas glabātavu. Katra glabātava atrodas savā krātuvē.",
+      "h1": "Personīgā glabātava, komandas glabātava.",
+      "lead": "Turiet vairākas glabātavas līdzās. Katra atrodas savā krātuvē, atsevišķi no pārējām.",
+      "sections": [
+        {
+          "h": "Turiet tās atsevišķi, izmantojiet kopā",
+          "p": "Izveidojiet atsevišķu glabātavu, lai nodalītu darba kontus no personīgajiem. Jūs tās visas izmantojat vienā un tajā pašā lietotnē, bet tās nekad nesajaucas."
+        },
+        {
+          "h": "Katra glabātava savā krātuvē",
+          "p": "Jūsu personīgā glabātava var palikt šajā pārlūkā, kamēr jūsu komandas glabātava atrodas koplietotā GitHub krātuvē vai WebDAV serverī. Jūs izlemjat, kur katra glabātava atrodas."
+        },
+        {
+          "h": "Tā pati šifrēšana",
+          "p": "Lai kura glabātava tā būtu, viss, kas tiek nosūtīts uz krātuvi, vispirms tiek šifrēts jūsu ierīcē."
+        }
+      ],
+      "faq": [
+        [
+          "Cik glabātavu man var būt?",
+          "Varat turēt vairākas glabātavas līdzās, katru savā krātuvē."
+        ],
+        [
+          "Kā kopīgot komandas glabātavu?",
+          "Glabājiet komandas glabātavu krātuvē, kurai var piekļūt jūsu komanda, piemēram, privātā GitHub vai GitLab krātuvē."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Imports un eksports",
+      "short": "Pārejiet no Bitwarden, Proton Pass, Chrome un Edge.",
+      "metaTitle": "Paroļu imports un eksports | Open Password",
+      "metaDescription": "Open Password importē no Bitwarden, Proton Pass, Chrome un Edge, un eksportē kā CSV vai JSON. Paroļu pārvaldnieka maiņa aizņem minūtes.",
+      "h1": "Pāriešana aizņem minūti.",
+      "lead": "Open Password importē no Bitwarden, Proton Pass, Chrome un Edge, un eksportē kā CSV vai JSON.",
+      "sections": [
+        {
+          "h": "Atbalstītie avoti",
+          "p": "Varat ienest Open Password failu, ko eksportējāt no Bitwarden, Proton Pass, Chrome vai Edge. Katram avotam esam sagatavojuši atsevišķu pāriešanas rokasgrāmatu."
+        },
+        {
+          "h": "Jūs neesat piesaistīts",
+          "p": "Jebkurā brīdī varat eksportēt savu glabātavu kā CSV vai JSON. Jūsu dati vienmēr ir jūsu rokās."
+        },
+        {
+          "h": "Parūpējieties par eksportēto failu",
+          "p": "Eksportētie faili parasti nav šifrēti. Kad imports ir pabeigts, neaizmirstiet failu izdzēst."
+        }
+      ],
+      "faq": [
+        [
+          "No kurām lietotnēm varu importēt?",
+          "Bitwarden, Proton Pass, Chrome un Edge."
+        ],
+        [
+          "Kādos formātos varu eksportēt?",
+          "CSV vai JSON."
+        ]
+      ]
+    }
+  ]
+}

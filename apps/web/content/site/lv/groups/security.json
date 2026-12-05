@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Drošība",
+  "menuIntro": "Jūsu galvenā parole nekad neatstāj ierīci.",
+  "metaTitle": "Drošība un šifrēšana | Open Password",
+  "metaDescription": "Open Password šifrē jūsu glabātavu ar AES-256-GCM un atvasina atslēgu ar PBKDF2 600 000 kārtās. Bez servera, bez konta. Neviens cits kā tikai jūs nevar to atvērt.",
+  "h1": "Atslēga ir jums, glabātava paliek aizslēgta.",
+  "lead": "Jūsu glabātava tiek šifrēta jūsu ierīcē ar atslēgu, kas atvasināta no jūsu galvenās paroles. Tikai pēc tam tā tiek saglabāta.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Šifrēšana",
+      "short": "AES-256-GCM un PBKDF2 ar 600 000 kārtām.",
+      "metaTitle": "AES-256-GCM šifrēšana un PBKDF2 | Open Password",
+      "metaDescription": "Open Password šifrē jūsu glabātavu ar AES-256-GCM. Atslēga tiek atvasināta no jūsu galvenās paroles ar PBKDF2 600 000 kārtās jūsu ierīcē pirms saglabāšanas.",
+      "h1": "Vispirms šifrē, pēc tam saglabā.",
+      "lead": "Jūsu glabātava tiek šifrēta jūsu ierīcē ar atslēgu, kas atvasināta no jūsu galvenās paroles. Tikai pēc tam tā tiek saglabāta.",
+      "sections": [
+        {
+          "h": "Atslēga: PBKDF2, 600 000 kārtas",
+          "p": "Jūsu galvenā parole netiek izmantota tieši kā atslēga. No tās tiek atvasināta atslēga ar PBKDF2 600 000 kārtās. Šīs kārtas padara katru minējumu lēnu un dārgu ikvienam, kurš mēģina uzminēt jūsu galveno paroli."
+        },
+        {
+          "h": "Glabātava: AES-256-GCM",
+          "p": "Glabātava tiek šifrēta ar šo atslēgu, izmantojot AES-256-GCM. GCM režīms arī pārbauda, vai šifrētie dati nav mainīti, tāpēc jebkāda iejaukšanās glabātavā tiek pamanīta."
+        },
+        {
+          "h": "Šifrēšana notiek jūsu ierīcē",
+          "p": "Viss notiek jūsu ierīcē. Uz krātuvi nonāk tikai šifrēti faili, neatkarīgi no tā, vai tas ir pārlūks vai jūsu pašu serveris."
+        }
+      ],
+      "faq": [
+        [
+          "Vai mana galvenā parole tiek kaut kur glabāta?",
+          "Nē. Jūsu galvenā parole nekad neatstāj ierīci un netiek nekur glabāta."
+        ],
+        [
+          "Kam domātas 600 000 PBKDF2 kārtas?",
+          "Tās apzināti palēnina atslēgas atvasināšanu, padarot galvenās paroles atrašanu ar minēšanas metodi daudz grūtāku."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Uzbūve bez servera",
+      "short": "Bez servera, bez konta, neviens nevar to atvērt.",
+      "metaTitle": "Paroļu pārvaldnieks bez servera | Open Password",
+      "metaDescription": "Aiz Open Password nav ne servera, ne kontu sistēmas. Jūsu galvenā parole neatstāj jūsu ierīci, un glabātavu nevar atvērt neviens cits kā tikai jūs, ieskaitot izstrādātāju.",
+      "h1": "Bez servera. Bez konta. Tikai jūs.",
+      "lead": "Aiz Open Password nav ne servera, ne kontu sistēmas. Tāpēc jūsu glabātavu nevar atvērt neviens cits, arī izstrādātājs ne.",
+      "sections": [
+        {
+          "h": "Jūs neveidojat kontu",
+          "p": "Lai lietotu Open Password, jums nav jāreģistrējas. Jūs iestatāt galveno paroli, un jūsu glabātava atveras ar to."
+        },
+        {
+          "h": "Arī izstrādātājs to nevar atvērt",
+          "p": "Jūsu galvenā parole nekad neatstāj ierīci un netiek nekur glabāta, tāpēc jūsu glabātavas atslēga ir tikai jums. Izstrādātājam nav nevienas glabātavas, ko varētu atvērt."
+        },
+        {
+          "h": "Tam ir sava cena",
+          "p": "Ja aizmirsīsiet galveno paroli, glabātavu atgūt nevarēs. Nav ne atiestatīšanas e-pasta, ne atbalsta līnijas, tāpēc iesakām galveno paroli pierakstīt kādā drošā vietā."
+        }
+      ],
+      "faq": [
+        [
+          "Kas notiek, ja aizmirstu galveno paroli?",
+          "Glabātavu atgūt nav iespējams. Jūsu galvenā parole netiek nekur glabāta, tāpēc neviens to nevar atiestatīt."
+        ],
+        [
+          "Vai man ir jāizveido konts?",
+          "Nē. Aiz tā nav ne servera, ne kontu sistēmas."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Atvērtais kods",
+      "short": "MIT licence. Bez reklāmām, izsekotājiem un datu vākšanas.",
+      "metaTitle": "Atvērtā koda paroļu pārvaldnieks (MIT) | Open Password",
+      "metaDescription": "Open Password ir atvērtā koda paroļu pārvaldnieks ar MIT licenci. Bez reklāmām, izsekotājiem un datu vākšanas. Ikviens var pārbaudīt kodu.",
+      "h1": "Atvērtais kods. Bez reklāmām. Bez izsekotājiem.",
+      "lead": "Open Password ir atvērtā koda projekts ar MIT licenci: bez reklāmām, izsekotājiem un datu vākšanas.",
+      "sections": [
+        {
+          "h": "Ikviens var redzēt kodu",
+          "p": "Atvērtais kods nozīmē, ka ikviens var pārbaudīt, kā Open Password darbojas. Jūs vai kāds, kam uzticaties, varat pārliecināties, ka šifrēšana darbojas tieši tā, kā apgalvots."
+        },
+        {
+          "h": "MIT licence",
+          "p": "MIT ir viena no brīvākajām atvērtā koda licencēm. Kodu varat izmantot, mainīt un izplatīt."
+        },
+        {
+          "h": "Bez reklāmām, izsekotājiem un datu vākšanas",
+          "p": "Open Password jums neseko, nevāc lietošanas datus un nerāda reklāmas. Tas ir bez maksas."
+        }
+      ],
+      "faq": [
+        [
+          "Vai Open Password tiešām ir bezmaksas?",
+          "Jā. Tas ir atvērtā koda projekts ar MIT licenci, bez reklāmām, izsekotājiem un datu vākšanas."
+        ],
+        [
+          "Kur varu apskatīt pirmkodu?",
+          "Pirmkods ir atvērts. Tam varat piekļūt, izmantojot vietnē esošo GitHub saiti."
+        ]
+      ]
+    }
+  ]
+}

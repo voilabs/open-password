@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Lagring",
+  "menuIntro": "Du vælger, hvor din boks ligger.",
+  "metaTitle": "Vælg, hvor din boks skal opbevares | Open Password",
+  "metaDescription": "Open Password kan opbevare din boks i denne browser, i dit private GitHub- eller GitLab-repo, på din egen WebDAV-server som Nextcloud eller Synology eller i skrivebordsappen.",
+  "h1": "Du vælger, hvor din boks ligger.",
+  "lead": "Uanset hvad du vælger, sendes der kun krypterede filer dertil.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "I denne browser",
+      "short": "Sendes ingen steder. Boksen bliver i denne browser.",
+      "metaTitle": "Opbevar din boks i browseren | Open Password",
+      "metaDescription": "Open Password kan opbevare din boks kun i denne browser. Boksen sendes ikke nogen steder hen og forbliver krypteret på din enhed.",
+      "h1": "Din boks, kun i denne browser.",
+      "lead": "Den enkleste mulighed: din boks sendes ingen steder og bliver i denne browser, krypteret.",
+      "sections": [
+        {
+          "h": "Intet at sætte op",
+          "p": "Du behøver ikke en separat konto, et repo eller en server. Når du installerer udvidelsen og vælger din hovedadgangskode, oprettes din boks i denne browser."
+        },
+        {
+          "h": "Hvem er det til?",
+          "p": "Hvis du arbejder på én computer i én browser, er dette den enkleste mulighed."
+        },
+        {
+          "h": "Du kan flytte senere",
+          "p": "Hvis du senere vil bruge din boks på andre enheder, kan du eksportere den og skifte til et andet lager."
+        }
+      ],
+      "faq": [
+        [
+          "Synkroniserer en boks i browseren til andre enheder?",
+          "Med denne mulighed bliver boksen kun i denne browser. Til flere enheder kan du vælge et repo eller en WebDAV-server."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub eller GitLab",
+      "short": "Opbevar den i dit eget private repo.",
+      "metaTitle": "Opbevar din adgangskodeboks på GitHub eller GitLab | Open Password",
+      "metaDescription": "Open Password kan opbevare din boks i dit eget private GitHub- eller GitLab-repo. Der sendes kun krypterede filer til repoet.",
+      "h1": "Din boks, i dit eget repo.",
+      "lead": "Opbevar din boks i dit eget private GitHub- eller GitLab-repo. Der sendes kun krypterede filer dertil.",
+      "sections": [
+        {
+          "h": "Et sted, du allerede bruger",
+          "p": "Mange udviklere bruger allerede GitHub eller GitLab. Ved at opbevare din boks i et privat repo kan du flytte den mellem enheder uden at stole på en særskilt tjeneste."
+        },
+        {
+          "h": "Kun krypterede filer i repoet",
+          "p": "Alt, der sendes til repoet, krypteres først på din enhed. Selv en person med adgang til repoet kan ikke læse indholdet."
+        },
+        {
+          "h": "Sørg for, at repoet er privat",
+          "p": "Selvom filerne er krypterede, anbefaler vi at opbevare din boks i et privat repo."
+        }
+      ],
+      "faq": [
+        [
+          "Kan nogen med adgang til repoet se mine adgangskoder?",
+          "Nej. Der sendes kun filer krypteret med AES-256-GCM på din enhed til repoet."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "Din egen WebDAV-server",
+      "short": "På din egen server, f.eks. Nextcloud eller Synology.",
+      "metaTitle": "Opbevar din adgangskodeboks på Nextcloud eller Synology | Open Password",
+      "metaDescription": "Open Password kan opbevare din boks på din egen WebDAV-server, såsom Nextcloud eller Synology. Der sendes kun krypterede filer til serveren.",
+      "h1": "Din boks, på din egen server.",
+      "lead": "Brug din egen WebDAV-server, såsom Nextcloud eller Synology. Din boks forbliver fuldt ud under din kontrol.",
+      "sections": [
+        {
+          "h": "Hvad er WebDAV?",
+          "p": "WebDAV er en udbredt standard til at læse og skrive filer på en server. Mange systemer, herunder Nextcloud og Synology, understøtter den."
+        },
+        {
+          "h": "Din hardware, dine regler",
+          "p": "Din boks bliver på din egen server, så du ikke er afhængig af en tredje virksomheds infrastruktur."
+        },
+        {
+          "h": "Kun krypterede filer på serveren",
+          "p": "Selv på din egen server krypteres alt, der sendes dertil, først på din enhed."
+        }
+      ],
+      "faq": [
+        [
+          "Hvilke WebDAV-servere virker den med?",
+          "Servere, der understøtter WebDAV, såsom Nextcloud og Synology."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Skrivebordsapp",
+      "short": "Opbevar den i appen på din computer.",
+      "metaTitle": "Adgangskodeboks på skrivebordet | Open Password",
+      "metaDescription": "Open Password kan opbevare din boks i skrivebordsappen på din computer. Boksen forbliver krypteret på din enhed.",
+      "h1": "Din boks, på din computer.",
+      "lead": "Opbevar din boks i Open Password-skrivebordsappen på din computer.",
+      "sections": [
+        {
+          "h": "På din computer, krypteret",
+          "p": "Skrivebordsappen gemmer din boks på din computer. Som altid krypteres boksen på din enhed."
+        },
+        {
+          "h": "Uafhængig af browseren",
+          "p": "Din boks er ikke bundet til én enkelt browser. Den bor i appen på din computer."
+        },
+        {
+          "h": "Side om side med dine andre bokse",
+          "p": "Du kan bruge din skrivebordsboks sammen med bokse, der opbevares på et andet lager."
+        }
+      ],
+      "faq": [
+        [
+          "Koster skrivebordsappen noget?",
+          "Nej. Open Password er gratis og har åben kildekode."
+        ]
+      ]
+    }
+  ]
+}

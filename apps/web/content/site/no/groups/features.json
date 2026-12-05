@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Funksjoner",
+  "menuIntro": "Passord, tilgangsnøkler og 2FA-koder i ett hvelv.",
+  "metaTitle": "Funksjoner | Open Password passordbehandler",
+  "metaDescription": "Autoutfylling, tilgangsnøkler, 2FA-koder, passordgenerator, passordhelse og flere hvelv. Alle funksjonene til Open Password på én side.",
+  "h1": "Alt i ett hvelv.",
+  "lead": "Open Password holder passord, tilgangsnøkler og 2FA-koder i ett enkelt hvelv og fyller dem ut for deg når du logger inn på nettsteder.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Autoutfylling",
+      "short": "Fyller ut kontoen din på innloggingssider med ett trykk.",
+      "metaTitle": "Autoutfylling av passord | Open Password",
+      "metaDescription": "Open Password fyller ut kontoen din med et lite kort på innloggingssider og tilbyr å lagre nye innlogginger. Fungerer på Chrome, Edge, Brave, Android og iOS.",
+      "h1": "La innlogginger fylle seg ut selv.",
+      "lead": "Når du kommer til en innloggingsside, åpnes et lite kort. Du velger kontoen din, og Open Password gjør resten.",
+      "sections": [
+        {
+          "h": "Et lite kort på innloggingssider",
+          "p": "Når du vil logge inn på et nettsted, viser Open Password de matchende kontoene fra hvelvet ditt i et lite kort. Når du velger én, blir brukernavn- og passordfeltene fylt ut for deg, så du slipper å kopiere og lime inn passordet."
+        },
+        {
+          "h": "Tilbyr å lagre nye innlogginger",
+          "p": "Når du logger inn på et nettsted som ikke er i hvelvet ditt, tilbyr Open Password å lagre innloggingen. Hvelvet ditt fylles opp etter hvert som du bruker det."
+        },
+        {
+          "h": "I nettleseren og på telefonen din",
+          "p": "Autoutfylling fungerer i utvidelsen for Chrome, Edge og Brave. Android- og iOS-appen kobles til telefonens egen autoutfylling, slik at du bruker det samme hvelvet i apper også."
+        }
+      ],
+      "faq": [
+        [
+          "Hvilke nettlesere fungerer autoutfylling i?",
+          "Det finnes en nettleserutvidelse for Chrome, Edge og Brave."
+        ],
+        [
+          "Fyller den ut automatisk på telefonen min også?",
+          "Ja. Android- og iOS-appen kobles til telefonens autoutfylling."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Tilgangsnøkler",
+      "short": "Oppretter tilgangsnøkler og logger inn med dem.",
+      "metaTitle": "Tilgangsnøkkelbehandler | Open Password",
+      "metaDescription": "Open Password oppretter tilgangsnøkler og logger inn med dem. Tilgangsnøklene dine ligger i samme hvelv som passordene dine, kryptert på enheten din.",
+      "h1": "Passordløs innlogging, samme hvelv.",
+      "lead": "Open Password oppretter tilgangsnøkler og logger inn med dem. Tilgangsnøklene dine ligger ved siden av passordene dine, med samme kryptering.",
+      "sections": [
+        {
+          "h": "Hva er en tilgangsnøkkel?",
+          "p": "En tilgangsnøkkel er en nøkkel som lar deg logge inn uten å skrive et passord. I stedet for et passord beviser du hvem du er for nettstedet med en nøkkel som ligger på enheten din, slik at den ikke kan gjettes eller gjenbrukes på et annet nettsted."
+        },
+        {
+          "h": "Opprett, lagre, logg inn",
+          "p": "På et nettsted som støtter tilgangsnøkler kan Open Password opprette en ny tilgangsnøkkel og bruke den ved senere innlogginger. Tilgangsnøkkelen lagres i hvelvet ditt, så den er ikke bundet til én enkelt enhet."
+        },
+        {
+          "h": "Samme kryptering som resten av hvelvet",
+          "p": "Tilgangsnøkler krypteres på enheten din, akkurat som passord. Uansett hvor du oppbevarer hvelvet ditt, sendes bare krypterte filer dit."
+        }
+      ],
+      "faq": [
+        [
+          "Hvor lagres tilgangsnøklene mine?",
+          "I hvelvet du valgte, kryptert på enheten din: i nettleseren, et privat repository, din egen server eller skrivebordsappen."
+        ],
+        [
+          "Må jeg slette passordet mitt for å bruke en tilgangsnøkkel?",
+          "Nei. Du kan beholde både et passord og en tilgangsnøkkel i det samme hvelvet."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "2FA-koder",
+      "short": "Lagrer tofaktorkoder og legger dem til fra en QR-kode.",
+      "metaTitle": "2FA-kodebehandler og autentikator | Open Password",
+      "metaDescription": "Open Password lagrer koder for tofaktorautentisering (2FA) og kan til og med legge dem til fra en QR-kode på siden. Kodene dine ligger i samme hvelv som passordene dine.",
+      "h1": "Alle 2FA-kodene dine i ett hvelv.",
+      "lead": "Open Password lagrer kodene dine for tofaktorautentisering og kan til og med legge dem til fra en QR-kode på siden.",
+      "sections": [
+        {
+          "h": "Hva er tofaktorautentisering?",
+          "p": "Tofaktorautentisering (2FA) ber om et ekstra bevis i tillegg til passordet ditt: vanligvis en sekssifret kode som endres hvert 30. sekund. Selv om passordet ditt blir stjålet, kan ingen komme inn på kontoen din uten denne koden."
+        },
+        {
+          "h": "Legg til fra en QR-kode i ett steg",
+          "p": "Når et nettsted viser en QR-kode under 2FA-oppsett, kan Open Password lese den fra siden og legge den til. Du trenger ikke å ta frem telefonen og skanne den med en egen app."
+        },
+        {
+          "h": "Ved siden av passordet ditt",
+          "p": "2FA-kodene dine ligger ved siden av den tilhørende kontoen og er beskyttet av den samme krypteringen. Passordhelse finner også kontoer som ikke har 2FA."
+        }
+      ],
+      "faq": [
+        [
+          "Er det trygt å oppbevare 2FA-koder på samme sted som passord?",
+          "Hvelvet krypteres med AES-256-GCM ved hjelp av en nøkkel som utledes fra hovedpassordet ditt, og hovedpassordet forlater aldri enheten din."
+        ],
+        [
+          "Hvordan legger jeg til en QR-kode?",
+          "Under 2FA-oppsett kan Open Password lese QR-koden som vises på siden direkte."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Passordgenerator",
+      "short": "Foreslår sterke passord i registreringsskjemaer.",
+      "metaTitle": "Sterk passordgenerator | Open Password",
+      "metaDescription": "Open Password foreslår sterke, ugjettelige passord i registreringsskjemaer og lagrer dem i hvelvet ditt. Å bruke et eget passord for hvert nettsted blir enkelt.",
+      "h1": "Et nytt passord for hvert nettsted.",
+      "lead": "I registreringsskjemaer foreslår Open Password et sterkt passord. Du trenger ikke huske det. Det gjør hvelvet ditt.",
+      "sections": [
+        {
+          "h": "Hvorfor et eget passord for hvert nettsted?",
+          "p": "Hvis du bruker det samme passordet på flere nettsteder, avslører en lekkasje på ett nettsted de andre kontoene dine også. Et eget tilfeldig passord for hvert nettsted bryter den kjeden."
+        },
+        {
+          "h": "Et forslag når du registrerer deg",
+          "p": "Når du oppretter en konto på et nettsted, foreslår Open Password et sterkt passord i passordfeltet. Når du godtar, fylles det inn i skjemaet og lagres i hvelvet ditt."
+        },
+        {
+          "h": "Det eneste passordet du trenger å huske",
+          "p": "Alle disse tilfeldige passordene blir i hvelvet ditt. Det eneste du trenger å ha i hodet er hovedpassordet ditt."
+        }
+      ],
+      "faq": [
+        [
+          "Kan jeg endre det foreslåtte passordet?",
+          "Ja. Du trenger ikke bruke forslaget. Du kan lagre hvilket passord du vil."
+        ],
+        [
+          "Setter generatoren også hovedpassordet mitt?",
+          "Nei. Du velger hovedpassordet ditt selv, og det lagres ingen steder."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Passordhelse",
+      "short": "Finner svake, gjenbrukte passord og kontoer uten 2FA.",
+      "metaTitle": "Passordsikkerhetssjekk | Open Password",
+      "metaDescription": "Open Password finner svake og gjenbrukte passord i hvelvet ditt, samt kontoer uten 2FA. Den viser hvilken konto du bør styrke først.",
+      "h1": "Finn de svake leddene.",
+      "lead": "Open Password finner de svake og gjenbrukte passordene i hvelvet ditt, samt kontoene som ikke har 2FA.",
+      "sections": [
+        {
+          "h": "Svake passord",
+          "p": "Korte eller lettgjettelige passord er de første angripere prøver. Passordhelse lister dem opp, og du kan erstatte dem med sterke fra passordgeneratoren."
+        },
+        {
+          "h": "Gjenbrukte passord",
+          "p": "Å bruke samme passord på flere kontoer sprer én lekkasje til mange av dem. Passordhelse viser kontoene som deler et passord samlet."
+        },
+        {
+          "h": "Kontoer uten 2FA",
+          "p": "Kontoer der tofaktorautentisering er slått av er utsatt så snart passordet blir stjålet. Passordhelse markerer disse kontoene også."
+        }
+      ],
+      "faq": [
+        [
+          "Sender sjekken passordene mine til en server?",
+          "Det finnes ingen server bak Open Password. Hvelvet ditt krypteres på enheten din."
+        ],
+        [
+          "Hva bør jeg gjøre etter sjekken?",
+          "Den beste starten er å endre passordet på de oppførte kontoene og, der det er mulig, slå på 2FA."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Flere hvelv",
+      "short": "Ha et personlig hvelv og et teamhvelv side om side.",
+      "metaTitle": "Personlige hvelv og teamhvelv | Open Password",
+      "metaDescription": "Open Password holder flere hvelv side om side, for eksempel et personlig hvelv og et teamhvelv. Hvert hvelv ligger på sitt eget lagringssted.",
+      "h1": "Et personlig hvelv, et teamhvelv.",
+      "lead": "Ha flere hvelv side om side. Hvert av dem ligger på sitt eget lagringssted, atskilt fra de andre.",
+      "sections": [
+        {
+          "h": "Hold dem atskilt, bruk dem sammen",
+          "p": "Opprett et eget hvelv for å holde jobbkontoer atskilt fra personlige. Du bruker alle fra den samme appen, men de blandes aldri."
+        },
+        {
+          "h": "Hvert hvelv på sitt eget lagringssted",
+          "p": "Det personlige hvelvet ditt kan bli i denne nettleseren mens teamhvelvet ditt ligger i et delt GitHub-repository eller på en WebDAV-server. Du bestemmer hvor hvert hvelv ligger."
+        },
+        {
+          "h": "Den samme krypteringen",
+          "p": "Uansett hvilket hvelv det er, krypteres alt som sendes til lagring på enheten din først."
+        }
+      ],
+      "faq": [
+        [
+          "Hvor mange hvelv kan jeg ha?",
+          "Du kan ha flere hvelv side om side, hvert på sitt eget lagringssted."
+        ],
+        [
+          "Hvordan deler jeg et teamhvelv?",
+          "Oppbevar teamhvelvet på et lagringssted teamet ditt har tilgang til, for eksempel et privat GitHub- eller GitLab-repository."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Import og eksport",
+      "short": "Flytt over fra Bitwarden, Proton Pass, Chrome og Edge.",
+      "metaTitle": "Importer og eksporter passord | Open Password",
+      "metaDescription": "Open Password importerer fra Bitwarden, Proton Pass, Chrome og Edge, og eksporterer som CSV eller JSON. Å bytte passordbehandler tar minutter.",
+      "h1": "Å bytte over tar et minutt.",
+      "lead": "Open Password importerer fra Bitwarden, Proton Pass, Chrome og Edge, og eksporterer som CSV eller JSON.",
+      "sections": [
+        {
+          "h": "Støttede kilder",
+          "p": "Du kan ta med filen du eksporterte fra Bitwarden, Proton Pass, Chrome eller Edge inn i Open Password. Vi har skrevet en egen migreringsveiledning for hver kilde."
+        },
+        {
+          "h": "Du er ikke låst inne",
+          "p": "Du kan eksportere hvelvet ditt som CSV eller JSON når som helst. Dataene dine er alltid i dine hender."
+        },
+        {
+          "h": "Ta vare på den eksporterte filen",
+          "p": "Eksporterte filer er vanligvis ikke kryptert. Husk å slette filen så snart importen er fullført."
+        }
+      ],
+      "faq": [
+        [
+          "Hvilke apper kan jeg importere fra?",
+          "Bitwarden, Proton Pass, Chrome og Edge."
+        ],
+        [
+          "Hvilke formater kan jeg eksportere til?",
+          "CSV eller JSON."
+        ]
+      ]
+    }
+  ]
+}

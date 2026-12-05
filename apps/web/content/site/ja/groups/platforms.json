@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "対応プラットフォーム",
+  "menuIntro": "ブラウザーで、スマートフォンで、パソコンで。",
+  "metaTitle": "対応プラットフォーム: ブラウザー、Android、iOS、デスクトップ | Open Password",
+  "metaDescription": "Open Password は Chrome、Edge、Brave の拡張機能、Android と iOS のアプリ、デスクトップアプリとして動作します。52 言語に対応しています。",
+  "h1": "どこでも、そばに。",
+  "lead": "Chrome、Edge、Brave の拡張機能、Android と iOS のアプリ、デスクトップアプリを用意しています。52 言語に対応。",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "ブラウザー拡張機能",
+      "short": "Chrome、Edge、Brave に対応。",
+      "metaTitle": "Chrome、Edge、Brave 対応パスワードマネージャー拡張機能 | Open Password",
+      "metaDescription": "Open Password のブラウザー拡張機能は Chrome、Edge、Brave で動作します。ログインページでアカウントを入力し、登録フォームでは強力なパスワードを提案します。",
+      "h1": "ブラウザーで、ログインのたびに。",
+      "lead": "Open Password の拡張機能は Chrome、Edge、Brave で動作します。",
+      "sections": [
+        {
+          "h": "ログインページと登録ページで",
+          "p": "ログインページでは、小さなカードを表示してアカウントを入力し、新しいログイン情報の保存を提案します。登録フォームでは強力なパスワードを提案します。"
+        },
+        {
+          "h": "パスキーと 2 段階認証",
+          "p": "拡張機能はパスキーを作成し、それを使ってログインできます。ページ上の QR コードから 2 段階認証 (2FA) コードを追加することもできます。"
+        },
+        {
+          "h": "保管庫の置き場所",
+          "p": "拡張機能では、保管庫をこのブラウザー内だけ、プライベートなリポジトリ、または自分の WebDAV サーバーに保存できます。"
+        }
+      ],
+      "faq": [
+        [
+          "Firefox には対応していますか?",
+          "現在のところ、拡張機能は Chrome、Edge、Brave に対応しています。"
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "指紋でロック解除し、自動入力と連携します。",
+      "metaTitle": "Android パスワードマネージャー | Open Password",
+      "metaDescription": "Open Password の Android アプリは指紋でロック解除し、スマートフォンの自動入力と連携します。無料のオープンソースです。",
+      "h1": "Android で、ワンタッチ。",
+      "lead": "Android アプリは指紋でロック解除し、スマートフォンの自動入力と連携します。",
+      "sections": [
+        {
+          "h": "指紋でロック解除",
+          "p": "毎回マスターパスワードを入力しなくても、指紋で保管庫を開けます。"
+        },
+        {
+          "h": "アプリ内での自動入力",
+          "p": "Open Password はスマートフォンの自動入力と連携します。アプリのログイン画面でも同じ保管庫を使えます。"
+        },
+        {
+          "h": "どのデバイスでも同じ保管庫を",
+          "p": "保管庫をリポジトリや WebDAV サーバーに保存しておけば、パソコンとスマートフォンで同じ保管庫を使えます。"
+        }
+      ],
+      "faq": [
+        [
+          "Android アプリは有料ですか?",
+          "いいえ、無料のオープンソースです。"
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "Face ID でロック解除し、自動入力と連携します。",
+      "metaTitle": "iPhone パスワードマネージャー | Open Password",
+      "metaDescription": "Open Password の iOS アプリは Face ID でロック解除し、iPhone の自動入力と連携します。無料のオープンソースです。",
+      "h1": "iPhone で、Face ID でロック解除。",
+      "lead": "iOS アプリは Face ID でロック解除し、スマートフォンの自動入力と連携します。",
+      "sections": [
+        {
+          "h": "Face ID でロック解除",
+          "p": "毎回マスターパスワードを入力しなくても、Face ID で保管庫を開けます。"
+        },
+        {
+          "h": "アプリ内での自動入力",
+          "p": "Open Password は iPhone の自動入力と連携します。Safari でもアプリでも同じ保管庫を使えます。"
+        },
+        {
+          "h": "どのデバイスでも同じ保管庫を",
+          "p": "保管庫をリポジトリや WebDAV サーバーに保存しておけば、パソコンとスマートフォンで同じ保管庫を使えます。"
+        }
+      ],
+      "faq": [
+        [
+          "iOS アプリは有料ですか?",
+          "いいえ、無料のオープンソースです。"
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "デスクトップアプリ",
+      "short": "保管庫をパソコンに保存します。",
+      "metaTitle": "デスクトップ用パスワードマネージャーアプリ | Open Password",
+      "metaDescription": "Open Password のデスクトップアプリは、保管庫をパソコンに保存します。無料、オープンソース、サーバーレスです。",
+      "h1": "パソコンの中に、自分の保管庫を。",
+      "lead": "デスクトップアプリは、保管庫をパソコンに保存します。",
+      "sections": [
+        {
+          "h": "パソコンに保存",
+          "p": "デスクトップアプリは保管庫の保存先のひとつです。保管庫は暗号化されたままパソコンにとどまります。"
+        },
+        {
+          "h": "ほかの保管庫と並べて",
+          "p": "デスクトップ上の保管庫を、リポジトリや WebDAV サーバーに置いた保管庫と並べて使えます。"
+        },
+        {
+          "h": "無料のオープンソース",
+          "p": "デスクトップアプリも MIT ライセンスで、広告、トラッカー、データ収集はありません。"
+        }
+      ],
+      "faq": [
+        [
+          "デスクトップアプリは有料ですか?",
+          "いいえ、無料のオープンソースです。"
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "open-password-cli",
+  "version": "0.2.0",
+  "description": "Open Password on the command line: zero-knowledge password vaults in your terminal",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "open-password": "dist/open-password.mjs", "opw": "dist/open-password.mjs" },
+  "files": ["dist"],
+  "engines": { "node": ">=22" }
+}

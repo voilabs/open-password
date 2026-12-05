@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "تعديل"
+  },
+  "genLength": {
+    "message": "الطول"
+  },
+  "settingsHeading": {
+    "message": "الإعدادات"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "مدير كلمات مرور بدون معرفة يعمل على جهازك مع مزامنة GitHub ورمز التحقق TOTP."
+  },
+  "cmdOpenPopup": {
+    "message": "فتح Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "ملء تلقائي في علامة التبويب النشطة"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — الإعدادات"
+  },
+  "cancel": {
+    "message": "إلغاء"
+  },
+  "ok": {
+    "message": "موافق"
+  },
+  "close": {
+    "message": "إغلاق"
+  },
+  "closeWithEsc": {
+    "message": "إغلاق (Esc)"
+  },
+  "show": {
+    "message": "إظهار"
+  },
+  "hide": {
+    "message": "إخفاء"
+  },
+  "copy": {
+    "message": "نسخ"
+  },
+  "copied": {
+    "message": "تم النسخ"
+  },
+  "save": {
+    "message": "حفظ"
+  },
+  "update": {
+    "message": "تحديث"
+  },
+  "edit": {
+    "message": "تعديل"
+  },
+  "delete": {
+    "message": "حذف"
+  },
+  "reset": {
+    "message": "إعادة تعيين"
+  },
+  "unlock": {
+    "message": "فتح القفل"
+  },
+  "fill": {
+    "message": "تعبئة"
+  },
+  "signIn": {
+    "message": "تسجيل الدخول"
+  },
+  "useThisPassword": {
+    "message": "استخدام كلمة المرور هذه"
+  },
+  "regenerate": {
+    "message": "إعادة التوليد"
+  },
+  "excludeAmbiguous": {
+    "message": "دون رموز متشابهة"
+  },
+  "passwordStrengthAria": {
+    "message": "قوة كلمة المرور: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "ضعيفة جداً"
+  },
+  "strengthWeak": {
+    "message": "ضعيفة"
+  },
+  "strengthMedium": {
+    "message": "متوسطة"
+  },
+  "strengthStrong": {
+    "message": "قوية"
+  },
+  "strengthVeryStrong": {
+    "message": "قوية جداً"
+  },
+  "entropyBits": {
+    "message": "~$1 بت"
+  },
+  "inlineNoFields": {
+    "message": "لم يتم العثور على حقول قابلة للتعبئة في هذه الصفحة."
+  },
+  "inlineFilled": {
+    "message": "تمت التعبئة"
+  },
+  "inlineTotpCopied": {
+    "message": "تم نسخ رمز التحقق 2FA"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · فتح القفل"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 حسابات"
+  },
+  "inlineNoUsername": {
+    "message": "(بلا اسم مستخدم)"
+  },
+  "inlineHideForSession": {
+    "message": "عدم الإظهار لـ $1 في هذه الجلسة"
+  },
+  "inlineOtherAccounts": {
+    "message": "حسابات أخرى ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "تم تحديث كلمة المرور"
+  },
+  "inlineSavedToVault": {
+    "message": "تم الحفظ في الخزنة"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "تحديث كلمة المرور؟"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "حفظ كلمة المرور؟"
+  },
+  "inlineMasterPwToSave": {
+    "message": "كلمة المرور الرئيسية للحفظ"
+  },
+  "inlineNeverOnSite": {
+    "message": "أبدًا على هذا الموقع"
+  },
+  "inlineNotNow": {
+    "message": "ليس الآن"
+  },
+  "genNoPasswordField": {
+    "message": "لم يتم العثور على حقل كلمة المرور."
+  },
+  "genTitle": {
+    "message": "اقتراح كلمة مرور قوية"
+  },
+  "genSubCopy": {
+    "message": "يعبّئ وينسخ إلى الحافظة ويحفظ عند التسجيل"
+  },
+  "genSubNoCopy": {
+    "message": "يعبّئ ويحفظ عند التسجيل"
+  },
+  "genUsePasswordTitle": {
+    "message": "استخدم كلمة المرور هذه"
+  },
+  "genFilled": {
+    "message": "تمت التعبئة"
+  },
+  "genFilledAndCopied": {
+    "message": "تمت التعبئة والنسخ"
+  },
+  "genUse": {
+    "message": "استخدام"
+  },
+  "otpClickToFill": {
+    "message": "انقر للتعبئة"
+  },
+  "otpNoCodeField": {
+    "message": "لم يتم العثور على حقل الرمز في هذه الصفحة."
+  },
+  "otpFilled": {
+    "message": "تمت تعبئة الرمز"
+  },
+  "otpTitle": {
+    "message": "رمز المصادقة الثنائية"
+  },
+  "otpMasterPwToView": {
+    "message": "كلمة المرور الرئيسية لعرض الرمز"
+  },
+  "pkSavedToVault": {
+    "message": "تم حفظ مفتاح المرور في الخزنة"
+  },
+  "pkSignedIn": {
+    "message": "تم تسجيل الدخول بمفتاح المرور"
+  },
+  "pkSavePrompt": {
+    "message": "حفظ مفتاح المرور؟"
+  },
+  "pkSignInTitle": {
+    "message": "تسجيل الدخول بمفتاح المرور"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · الخزنة مقفلة"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "كلمة المرور الرئيسية"
+  },
+  "pkSaveDescription": {
+    "message": "يُشفَّر مفتاح المرور ويُحفظ في خزنتك ويُزامَن بين جميع أجهزتك."
+  },
+  "pkUseAnotherDevice": {
+    "message": "استخدام جهاز آخر"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "لا يوجد مفتاح مرور لهذا الموقع في الخزنة."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "استخدام جهاز آخر أو مفتاح أمان"
+  },
+  "totpSecondsLeft": {
+    "message": "متبقي $1 ثانية"
+  },
+  "totpSecondsShort": {
+    "message": "$1ث"
+  },
+  "totpCopyCode": {
+    "message": "نسخ رمز المصادقة الثنائية"
+  },
+  "storageLocalTitle": {
+    "message": "هذا الجهاز"
+  },
+  "storageLocalSub": {
+    "message": "بلا مزامنة"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "مستودع خاص"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / استضافة ذاتية"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud، Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "سطح المكتب"
+  },
+  "storageDesktopSub": {
+    "message": "مزامنة مع خادم محلي"
+  },
+  "storageLocalNotice": {
+    "message": "تُخزَّن الخزنة مشفّرة في هذا المتصفح فقط. لا تتم مزامنتها مع أجهزة أخرى؛ ومسح بيانات المتصفح يحذف الخزنة."
+  },
+  "storageGithubRepoLabel": {
+    "message": "مستودع خاص"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "رمز دقيق الصلاحيات"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: قراءة وكتابة"
+  },
+  "storageBranchLabel": {
+    "message": "الفرع"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "عنوان GitLab"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "مشروع خاص"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "رمز الوصول إلى المشروع"
+  },
+  "storageGitlabTokenHint": {
+    "message": "نطاق api، Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "عنوان المجلد"
+  },
+  "storageUsernameLabel": {
+    "message": "اسم المستخدم"
+  },
+  "storagePasswordLabel": {
+    "message": "كلمة المرور"
+  },
+  "storageWebdavPassHint": {
+    "message": "يُفضَّل كلمة مرور تطبيق"
+  },
+  "storageDesktopNotice": {
+    "message": "يواصل العمل بذاكرة التخزين المؤقت المحلية المشفّرة عند إغلاق تطبيق سطح المكتب، ويزامن تلقائيًا عند فتحه."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "عنوان الخادم المحلي"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "رمز الإقران"
+  },
+  "storageOptionalHint": {
+    "message": "اختياري"
+  },
+  "storageCurrentBadge": {
+    "message": "الحالي"
+  },
+  "storageOriginDenied": {
+    "message": "لم يتم منح إذن الوصول لـ $1."
+  },
+  "storageChangeTitle": {
+    "message": "تغيير التخزين"
+  },
+  "storageCurrentLabel": {
+    "message": "الحالي:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "نقل الخزنة إلى تخزين $1؟"
+  },
+  "storageMoveLocalMsg": {
+    "message": "سيتم إيقاف المزامنة؛ وستبقى الخزنة على هذا الجهاز فقط. لن تُحذف النسخة المشفّرة في التخزين القديم."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "سيتم رفع جميع العناصر المشفّرة إلى التخزين الجديد. لن تُحذف النسخة القديمة؛ وستحتاج إلى ربط أجهزتك الأخرى بالتخزين الجديد."
+  },
+  "storageMoveAction": {
+    "message": "نقل"
+  },
+  "storageMasterPwHint": {
+    "message": "للتأكيد"
+  },
+  "storageMoving": {
+    "message": "جارٍ النقل…"
+  },
+  "storageMoveButton": {
+    "message": "نقل الخزنة"
+  },
+  "resetDeviceTitle": {
+    "message": "إعادة تعيين هذا الجهاز؟"
+  },
+  "resetDeviceMsg": {
+    "message": "سيتم حذف ذاكرة التخزين المؤقت المحلية والإعدادات على هذا الجهاز. لا تتأثر الخزنة في التخزين البعيد؛ ويمكنك إعادة الاتصال بنفس الإعدادات وكلمة المرور الرئيسية."
+  },
+  "vaultLocked": {
+    "message": "الخزنة مقفلة"
+  },
+  "desktopOnline": {
+    "message": "● خادم سطح المكتب متصل"
+  },
+  "desktopOffline": {
+    "message": "○ سطح المكتب غير متصل (ذاكرة مؤقتة محلية)"
+  },
+  "derivingKey": {
+    "message": "جارٍ إنشاء المفتاح (600,000 جولة PBKDF2)…"
+  },
+  "resetThisDevice": {
+    "message": "إعادة تعيين هذا الجهاز"
+  },
+  "setupPasswordsMismatch": {
+    "message": "كلمتا المرور غير متطابقتين."
+  },
+  "setupZeroKnowledge": {
+    "message": "مدير كلمات مرور بمعرفة صفرية"
+  },
+  "setupStorageLocation": {
+    "message": "موقع التخزين"
+  },
+  "setupCryptoNote": {
+    "message": "تُشفَّر جميع البيانات على جهازك."
+  },
+  "setupTitle": {
+    "message": "إعداد $1"
+  },
+  "setupNewVault": {
+    "message": "خزنة جديدة"
+  },
+  "setupExistingVault": {
+    "message": "خزنة موجودة"
+  },
+  "setupMasterPwHint": {
+    "message": "12 حرفًا على الأقل"
+  },
+  "setupMasterPwConfirm": {
+    "message": "كلمة المرور الرئيسية (مرة أخرى)"
+  },
+  "setupMasterPwWarning": {
+    "message": "لا تُرسَل كلمة المرور الرئيسية إلى أي مكان ولا يمكن استعادتها. إذا نسيتها فلن تتمكن من الوصول إلى بياناتك."
+  },
+  "setupDerivingKey": {
+    "message": "جارٍ إنشاء المفتاح…"
+  },
+  "setupCreateVault": {
+    "message": "إنشاء خزنة"
+  },
+  "setupConnectVault": {
+    "message": "الاتصال بالخزنة"
+  },
+  "healthTitle": {
+    "message": "صحة كلمات المرور"
+  },
+  "healthAnalyzedCount": {
+    "message": "تم تحليل $1 إدخالات"
+  },
+  "healthWeakTitle": {
+    "message": "كلمات مرور ضعيفة ($1)"
+  },
+  "healthNoWeak": {
+    "message": "لم يتم العثور على كلمات مرور ضعيفة."
+  },
+  "healthReusedTitle": {
+    "message": "كلمات مرور مكررة ($1 مجموعات)"
+  },
+  "healthNoReused": {
+    "message": "جميع كلمات المرور فريدة."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 حسابات تستخدم نفس كلمة المرور"
+  },
+  "healthMissing2faTitle": {
+    "message": "ينقصها تحقق ثنائي ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "لدى جميع الحسابات مصادقة ثنائية أو مفتاح مرور."
+  },
+  "healthEditArrow": {
+    "message": "تعديل ←"
+  },
+  "editorNotTotpQr": {
+    "message": "رمز QR الذي تم العثور عليه ليس رمز مصادقة ثنائية (otpauth)."
+  },
+  "editorNoActiveTab": {
+    "message": "لم يتم العثور على علامة تبويب نشطة."
+  },
+  "editorTitlePlaceholder": {
+    "message": "العنوان"
+  },
+  "editorRemoveFavorite": {
+    "message": "إزالة من المفضلة"
+  },
+  "editorAddFavorite": {
+    "message": "إضافة إلى المفضلة"
+  },
+  "editorUsernameLabel": {
+    "message": "اسم المستخدم"
+  },
+  "editorGeneratePassword": {
+    "message": "إنشاء كلمة مرور"
+  },
+  "editorWebsitesLabel": {
+    "message": "المواقع"
+  },
+  "editorWebsitesHint": {
+    "message": "عنوان واحد في كل سطر"
+  },
+  "editorTotpLabel": {
+    "message": "المصادقة الثنائية"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// أو Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "مسح رمز QR من الشاشة"
+  },
+  "editorScanQrPage": {
+    "message": "مسح رمز QR في الصفحة"
+  },
+  "editorPickQrPage": {
+    "message": "أو اختر رمز QR في الصفحة / ارسم منطقة حوله"
+  },
+  "editorNotesLabel": {
+    "message": "ملاحظات"
+  },
+  "editorAddToVault": {
+    "message": "إضافة إلى الخزنة"
+  },
+  "filterAll": {
+    "message": "كل العناصر"
+  },
+  "filterFav": {
+    "message": "المفضلة"
+  },
+  "filterTotp": {
+    "message": "المصادقة الثنائية"
+  },
+  "filterTrash": {
+    "message": "سلة المهملات"
+  },
+  "sortUpdated": {
+    "message": "آخر تحديث"
+  },
+  "sortTitle": {
+    "message": "حسب الاسم"
+  },
+  "sortCreated": {
+    "message": "تاريخ الإنشاء"
+  },
+  "relJustNow": {
+    "message": "الآن"
+  },
+  "detailRestore": {
+    "message": "استعادة"
+  },
+  "detailPermanentDelete": {
+    "message": "حذف نهائي"
+  },
+  "detailMore": {
+    "message": "المزيد"
+  },
+  "detailCopyPassword": {
+    "message": "نسخ كلمة المرور"
+  },
+  "detailUsername": {
+    "message": "اسم المستخدم"
+  },
+  "detailPasskey": {
+    "message": "مفتاح المرور"
+  },
+  "detailTotp": {
+    "message": "رمز لمرة واحدة"
+  },
+  "detailPasswordStrength": {
+    "message": "قوة كلمة المرور"
+  },
+  "detailWebsite": {
+    "message": "الموقع"
+  },
+  "detailOpenInNewTab": {
+    "message": "فتح في علامة تبويب جديدة"
+  },
+  "detailPasswordHistory": {
+    "message": "سجل كلمات المرور ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "انقر للنسخ"
+  },
+  "detailLastModified": {
+    "message": "آخر تعديل"
+  },
+  "detailCreated": {
+    "message": "تاريخ الإنشاء"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "حذف \"$1\" نهائياً؟"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "نقل \"$1\" إلى سلة المهملات؟"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "سيُحذف العنصر نهائيًا. لا يمكن التراجع عن هذا الإجراء."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "سيُنقل العنصر إلى سلة المهملات؛ ويمكنك استعادته أو حذفه نهائيًا لاحقًا."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "نقل إلى سلة المهملات"
+  },
+  "ctxFillPage": {
+    "message": "تعبئة في الصفحة"
+  },
+  "ctxCopyUsername": {
+    "message": "نسخ اسم المستخدم"
+  },
+  "ctxCopyTotp": {
+    "message": "نسخ رمز المصادقة الثنائية"
+  },
+  "ctxOpenSite": {
+    "message": "فتح الموقع"
+  },
+  "vaultNewEntry": {
+    "message": "إدخال جديد"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "البحث في الإدخالات"
+  },
+  "vaultMenu": {
+    "message": "القائمة"
+  },
+  "vaultDesktopConnected": {
+    "message": "سطح المكتب متصل"
+  },
+  "vaultLastSync": {
+    "message": "آخر مزامنة $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "لم تتم المزامنة بعد"
+  },
+  "vaultSyncNow": {
+    "message": "المزامنة الآن"
+  },
+  "vaultLock": {
+    "message": "قفل"
+  },
+  "vaultSettings": {
+    "message": "الإعدادات"
+  },
+  "vaultAutoSubmit": {
+    "message": "إرسال تلقائي بعد التعبئة"
+  },
+  "vaultFilterAria": {
+    "message": "تصفية"
+  },
+  "vaultTagsGroup": {
+    "message": "الوسوم"
+  },
+  "vaultSortAria": {
+    "message": "ترتيب"
+  },
+  "vaultSortTitle": {
+    "message": "الفرز: $1"
+  },
+  "vaultForThisSite": {
+    "message": "لهذا الموقع"
+  },
+  "vaultResultsCount": {
+    "message": "النتائج · $1"
+  },
+  "vaultNoMatches": {
+    "message": "لا توجد عناصر مطابقة"
+  },
+  "vaultNoEntries": {
+    "message": "لا توجد عناصر بعد"
+  },
+  "vaultTabGenerator": {
+    "message": "إنشاء كلمة مرور"
+  },
+  "vaultTabSecurity": {
+    "message": "الأمان"
+  },
+  "vaultGenSubtitle": {
+    "message": "تُنشأ على جهازك بعشوائية تشفيرية"
+  },
+  "vaultSelectEntry": {
+    "message": "اختر عنصرًا"
+  },
+  "vaultOrAddNew": {
+    "message": "أو أضف عنصرًا جديدًا عبر +"
+  },
+  "optionsCloseTab": {
+    "message": "إغلاق علامة التبويب"
+  },
+  "settingsBackToVault": {
+    "message": "→ العودة إلى الخزنة"
+  },
+  "settingsTabGeneral": {
+    "message": "عام"
+  },
+  "settingsTabSecurity": {
+    "message": "الأمان"
+  },
+  "settingsTabImport": {
+    "message": "استيراد"
+  },
+  "settingsTabExport": {
+    "message": "تصدير"
+  },
+  "settingsTabStorage": {
+    "message": "التخزين"
+  },
+  "settingsTabDevice": {
+    "message": "الجهاز"
+  },
+  "autoLockNever": {
+    "message": "حتى القفل (متوقف)"
+  },
+  "autoLock1m": {
+    "message": "دقيقة واحدة"
+  },
+  "autoLock5m": {
+    "message": "5 دقائق"
+  },
+  "autoLock15m": {
+    "message": "15 دقيقة"
+  },
+  "autoLock30m": {
+    "message": "30 دقيقة"
+  },
+  "autoLock60m": {
+    "message": "60 دقيقة"
+  },
+  "clipOff": {
+    "message": "متوقف"
+  },
+  "clip15s": {
+    "message": "15 ثانية"
+  },
+  "clip30s": {
+    "message": "30 ثانية"
+  },
+  "clip60s": {
+    "message": "60 ثانية"
+  },
+  "settingsImportEmpty": {
+    "message": "لا توجد عناصر للاستيراد في الملف."
+  },
+  "settingsImportSuccess": {
+    "message": "تم استيراد $1 إدخالات بنجاح."
+  },
+  "settingsNewPwTooShort": {
+    "message": "يجب أن تتكون كلمة المرور الرئيسية الجديدة من 12 حرفًا على الأقل."
+  },
+  "settingsNewPwMismatch": {
+    "message": "كلمتا المرور الجديدتان غير متطابقتين."
+  },
+  "settingsRekeySuccess": {
+    "message": "تم تحديث كلمة المرور الرئيسية وإعادة تشفير الخزنة."
+  },
+  "settingsResetMsg": {
+    "message": "سيتم مسح ذاكرة التخزين المؤقت المشفّرة والجلسة في المتصفح. لن تُحذف الخزنة في التخزين البعيد (GitHub أو GitLab أو WebDAV أو سطح المكتب)؛ وإذا كنت تستخدم خزنة محلية فستُحذف العناصر نهائيًا."
+  },
+  "settingsResetConfirm": {
+    "message": "إعادة تعيين الجهاز"
+  },
+  "settingsLocalVault": {
+    "message": "خزنة محلية"
+  },
+  "settingsTheme": {
+    "message": "المظهر"
+  },
+  "settingsThemeAuto": {
+    "message": "تلقائي"
+  },
+  "settingsThemeDark": {
+    "message": "داكن"
+  },
+  "settingsThemeLight": {
+    "message": "فاتح"
+  },
+  "settingsAutofill": {
+    "message": "التعبئة التلقائية"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "تعبئة بيانات تسجيل الدخول"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "عبّئ أسماء المستخدمين وكلمات المرور المحفوظة بسرعة عبر البطاقة في الصفحة."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "تعبئة المصادقة الثنائية (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "اقتراح رموز لمرة واحدة تلقائيًا في حقول المصادقة الثنائية."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "نسخ رمز المصادقة الثنائية تلقائيًا"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "نسخ رمز المصادقة الثنائية إلى الحافظة بعد تعبئة تسجيل الدخول إن وُجد."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "النقر تلقائيًا على زر تسجيل الدخول بعد تعبئة اسم المستخدم وكلمة المرور."
+  },
+  "settingsAutoSave": {
+    "message": "الحفظ التلقائي"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "إظهار مطالبة الحفظ والتحديث"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "السؤال عن الحفظ في الخزنة عند اكتشاف تسجيل دخول جديد أو تغيير كلمة مرور."
+  },
+  "settingsAutoSuggest": {
+    "message": "اقتراحات كلمات المرور"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "اقتراح كلمات مرور في نماذج التسجيل"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "إظهار بطاقة مولّد كلمات المرور القوية في حقول كلمة المرور الجديدة."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "نسخ كلمة المرور المُنشأة"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "نسخ كلمات المرور التي يعبّئها المولّد في الصفحة إلى الحافظة تلقائيًا."
+  },
+  "settingsPasskeys": {
+    "message": "مفاتيح المرور"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "حفظ مفاتيح المرور"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "عرض الحفظ في الخزنة عندما يطلب موقع إنشاء مفتاح مرور جديد."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "تسجيل الدخول بمفتاح المرور"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "عرض المصادقة بنقرة واحدة باستخدام مفاتيح المرور المحفوظة."
+  },
+  "settingsAppearance": {
+    "message": "المظهر"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "إظهار أيقونات المواقع (favicon)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "عرض أيقونات المواقع من ذاكرة المتصفح المؤقتة المحلية."
+  },
+  "settingsPauseListTitle": {
+    "message": "قائمة الإيقاف المؤقت"
+  },
+  "settingsPauseListSub": {
+    "message": "النطاقات التي لا تعمل فيها التعبئة التلقائية والاقتراحات والحفظ التلقائي"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "إضافة نطاق"
+  },
+  "settingsRemoveHostAria": {
+    "message": "إزالة $1"
+  },
+  "settingsShortcuts": {
+    "message": "اختصارات لوحة المفاتيح"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "غير معيّن"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "ضبط الاختصارات"
+  },
+  "settingsAutoLock": {
+    "message": "القفل التلقائي"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "تبقى الخزنة مفتوحة حتى تقفلها (حتى عند إغلاق المتصفح)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "تُقفل الخزنة تلقائيًا بعد فترة الخمول المحددة."
+  },
+  "settingsAutoLockAria": {
+    "message": "مدة القفل التلقائي"
+  },
+  "settingsClipboardClear": {
+    "message": "مسح الحافظة تلقائيًا"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "تُزال كلمات المرور أو رموز TOTP المنسوخة من الحافظة بعد انتهاء المهلة."
+  },
+  "settingsClipboardClearAria": {
+    "message": "مدة مسح الحافظة"
+  },
+  "settingsChangeMasterPw": {
+    "message": "تغيير كلمة المرور الرئيسية"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "كلمة المرور الرئيسية الحالية"
+  },
+  "settingsNewMasterPw": {
+    "message": "كلمة المرور الرئيسية الجديدة"
+  },
+  "settingsNewPwRepeat": {
+    "message": "كلمة المرور الجديدة (مرة أخرى)"
+  },
+  "settingsImportTitle": {
+    "message": "الاستيراد من مدير كلمات مرور آخر"
+  },
+  "settingsImportDesc": {
+    "message": "اختر ملف التصدير من Proton Pass (CSV أو JSON غير مشفّر) أو Bitwarden أو Chrome / Edge أو Open Password. تُستورد رموز TOTP والوسوم تلقائيًا."
+  },
+  "settingsChooseFile": {
+    "message": "اختيار ملف (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "تصدير الخزنة ($1 إدخالات)"
+  },
+  "settingsExportDesc": {
+    "message": "تُنزَّل جميع العناصر كملف CSV أو JSON غير مشفّر. احفظ الملف في مكان آمن."
+  },
+  "settingsDownloadCsv": {
+    "message": "تنزيل بصيغة CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "تنزيل بصيغة JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "التخزين والمزامنة"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "يمكنك نقل الخزنة إلى GitHub أو GitLab أو WebDAV أو سطح المكتب أو التخزين المحلي."
+  },
+  "settingsDangerZone": {
+    "message": "منطقة الخطر"
+  },
+  "settingsResetDesc": {
+    "message": "يمسح ذاكرة التخزين المؤقت المحلية والإعدادات المحفوظة في المتصفح."
+  },
+  "errMasterPwMin": {
+    "message": "يجب أن تتكون كلمة المرور الرئيسية من 12 حرفًا على الأقل."
+  },
+  "errLocalOnlyNew": {
+    "message": "لا يمكن استخدام خيار «هذا الجهاز» إلا عند إنشاء خزنة جديدة."
+  },
+  "errNoWriteAccess": {
+    "message": "لا يملك هذا الحساب إذن الكتابة في التخزين."
+  },
+  "errNoWriteAccessNew": {
+    "message": "لا يملك هذا الحساب إذن الكتابة في التخزين الجديد."
+  },
+  "errTargetVaultExists": {
+    "message": "توجد خزنة بالفعل في التخزين المحدد. اختر مستودعًا أو مجلدًا فارغًا."
+  },
+  "errEntryNotFound": {
+    "message": "لم يتم العثور على العنصر."
+  },
+  "errTabUrlReadFailed": {
+    "message": "تعذّرت قراءة عنوان علامة التبويب. حدّث الصفحة وحاول مرة أخرى."
+  },
+  "errEntrySiteMismatch": {
+    "message": "هذا العنصر لا يطابق عنوان الموقع الحالي."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "لأسباب أمنية، تعمل التعبئة التلقائية على صفحات HTTPS فقط."
+  },
+  "errPasskeyNotFound": {
+    "message": "لم يتم العثور على مفتاح المرور."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "مفتاح المرور هذا غير موجود في قائمة الموقع المسموح بها."
+  },
+  "errPageNotAutofillable": {
+    "message": "لا يمكن التعبئة في هذه الصفحة."
+  },
+  "errAutoLockRange": {
+    "message": "يجب أن تكون 0 (متوقف) أو بين 1 و240 دقيقة."
+  },
+  "errClipboardRange": {
+    "message": "يجب أن تكون 0 (متوقف) أو بين 10 و300 ثانية."
+  },
+  "errInvalidDomain": {
+    "message": "أدخل نطاقًا صالحًا (مثل example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "لا يحتوي هذا العنصر على مصادقة ثنائية."
+  },
+  "errQrNotFoundInArea": {
+    "message": "لم يتم العثور على رمز QR في المنطقة المحددة."
+  },
+  "errQrCaptureFailed": {
+    "message": "تعذّر التقاط لقطة الشاشة. انقر على أيقونة الإضافة وحاول مرة أخرى."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "تعذّر التقاط لقطة لهذه الصفحة. (لا يعمل على صفحات Chrome الداخلية.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "بيانات لقطة الشاشة غير صالحة."
+  },
+  "errBackgroundNoResponse": {
+    "message": "لم تستجب خدمة الخلفية."
+  },
+  "qrPickerTip": {
+    "message": "انقر على رمز QR أو حدد منطقة حوله · Esc للإلغاء"
+  },
+  "vaultDefaultName": {
+    "message": "شخصي"
+  },
+  "errVaultDefaultRemove": {
+    "message": "لا يمكن إزالة الخزنة الأولى إلا بإعادة تعيين الجهاز."
+  },
+  "vaultsTitle": {
+    "message": "الخزائن"
+  },
+  "vaultsAdd": {
+    "message": "إضافة خزنة"
+  },
+  "vaultsAddHint": {
+    "message": "اربط خزنة أخرى، مثل خزنة فريق مشتركة على التخزين نفسه."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "اسم الخزنة، مثل: الفريق"
+  },
+  "vaultsRemove": {
+    "message": "إزالة من هذا الجهاز"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "إزالة «$NAME$» من هذا الجهاز؟ لن تُحذف البيانات في التخزين.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "إعادة تسمية"
+  },
+  "vaultsNotSetUp": {
+    "message": "غير مُعدّة"
+  },
+  "vaultsCancelAdd": {
+    "message": "إلغاء"
+  },
+  "vaultsActive": {
+    "message": "نشطة"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "البحث في كل الخزائن"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "عند التبديل بين الخزائن تبقى الأخرى مفتوحة، وتُعبَّأ بيانات الدخول من كل الخزائن المفتوحة."
+  },
+  "inlineSaveLogin": {
+    "message": "حفظ تسجيل الدخول"
+  },
+  "inlineUpdateLogin": {
+    "message": "تحديث تسجيل الدخول"
+  },
+  "inlineVault": {
+    "message": "الخزنة"
+  },
+  "inlinePasswordLabel": {
+    "message": "كلمة المرور"
+  },
+  "inlineMoreOptions": {
+    "message": "خيارات أخرى"
+  },
+  "vaultsAll": {
+    "message": "الكل"
+  },
+  "vaultsOpen": {
+    "message": "مفتوحة"
+  },
+  "vaultsLocked": {
+    "message": "مقفلة"
+  },
+  "vaultsCount": {
+    "message": "$1 عناصر"
+  },
+  "vaultsSwitchTo": {
+    "message": "تبديل"
+  },
+  "vaultsSettingsDesc": {
+    "message": "الخزائن المرتبطة بهذا الجهاز. تُحفظ العناصر الجديدة في الخزنة الافتراضية ما لم تختر غيرها. لكل خزنة تخزينها وكلمة مرورها الرئيسية؛ وجميع الإعدادات الأخرى مشتركة."
+  },
+  "vaultsBehavior": {
+    "message": "السلوك"
+  },
+  "vaultsCountDevice": {
+    "message": "$1 خزائن على هذا الجهاز"
+  },
+  "vaultsDefault": {
+    "message": "افتراضية"
+  },
+  "vaultsMakeDefault": {
+    "message": "تعيين كافتراضية"
+  },
+  "pkSaveTo": {
+    "message": "حفظ مفتاح المرور"
+  },
+  "inlineAccount": {
+    "message": "الحساب"
+  },
+  "inlineSite": {
+    "message": "الموقع"
+  },
+  "detailEmail": {
+    "message": "البريد الإلكتروني"
+  },
+  "editorPasskeysLabel": {
+    "message": "مفاتيح المرور"
+  },
+  "editorPasskeysHint": {
+    "message": "يسري الحذف عند الحفظ. لإضافة مفتاح، افتح الموقع وأنشئ مفتاح مرور في إعدادات الحساب؛ وسيُحفظ هنا تلقائيًا."
+  },
+  "editorPasskeysEmpty": {
+    "message": "لا توجد مفاتيح مرور لهذا الحساب"
+  },
+  "editorPasskeyRemove": {
+    "message": "حذف مفتاح المرور"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "لن يعمل مفتاح المرور هذا بعد الآن لـ $1 عبر Open Password. احذفه أيضًا من إعدادات الحساب في الموقع."
+  },
+  "editorPasskeyAdd": {
+    "message": "افتح الموقع لإضافة مفتاح مرور"
+  },
+  "emptyVaultTitle": {
+    "message": "إفراغ الخزنة"
+  },
+  "emptyVaultDesc": {
+    "message": "يحذف نهائيًا كل العناصر في الخزنة، بما فيها سلة المهملات. ويُفرَّغ التخزين المُزامَن أيضًا."
+  },
+  "emptyVaultButton": {
+    "message": "إفراغ…"
+  },
+  "emptyStepWarn": {
+    "message": "تحذير"
+  },
+  "emptyStepName": {
+    "message": "اسم الخزنة"
+  },
+  "emptyStepPassword": {
+    "message": "كلمة المرور الرئيسية"
+  },
+  "emptyWarn1": {
+    "message": "تُحذف نهائيًا كل بيانات الدخول والملاحظات ورموز المصادقة الثنائية ومفاتيح المرور في هذه الخزنة."
+  },
+  "emptyWarn2": {
+    "message": "يُزامَن الحذف مع التخزين، لذا تفقد الأجهزة الأخرى وأعضاء الفريق هذه العناصر أيضًا."
+  },
+  "emptyWarn3": {
+    "message": "لا يمكن التراجع عن هذا. صدّر نسخة احتياطية أولًا إن كنت قد تحتاج إلى شيء."
+  },
+  "emptyTypeName": {
+    "message": "للمتابعة، اكتب اسم الخزنة: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "أدخل كلمة المرور الرئيسية لـ $1 للتأكيد."
+  },
+  "emptyNext": {
+    "message": "التالي"
+  },
+  "emptyConfirm": {
+    "message": "إفراغ الخزنة"
+  },
+  "emptyNameMismatch": {
+    "message": "اسم الخزنة غير مطابق."
+  },
+  "emptyVaultDone": {
+    "message": "تم إفراغ الخزنة."
+  },
+  "settingsRefreshFavicons": {
+    "message": "تحديث أيقونات المواقع"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "يعيد تحميل أيقونات المواقع. تأتي الأيقونات من ذاكرة Chrome المؤقتة؛ زر الموقع مرة واحدة إن كانت أيقونته لا تزال مفقودة."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "تم تحديث أيقونات المواقع."
+  },
+  "settingsLanguage": {
+    "message": "اللغة"
+  },
+  "settingsLanguageDesc": {
+    "message": "لغة واجهة الإضافة."
+  },
+  "settingsLanguageAuto": {
+    "message": "تلقائي (لغة المتصفح)"
+  }
+}

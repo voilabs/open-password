@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Penyimpanan",
+  "menuIntro": "Anda yang memilih di mana brankas Anda disimpan.",
+  "metaTitle": "Pilih tempat penyimpanan brankas Anda | Open Password",
+  "metaDescription": "Open Password dapat menyimpan brankas Anda di peramban ini, di repositori GitHub atau GitLab pribadi Anda, di server WebDAV Anda sendiri seperti Nextcloud atau Synology, atau di aplikasi desktop.",
+  "h1": "Anda yang memilih di mana brankas Anda disimpan.",
+  "lead": "Mana pun yang Anda pilih, hanya file terenkripsi yang dikirim ke sana.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "Di peramban ini",
+      "short": "Tidak dikirim ke mana pun. Brankas tetap di peramban ini.",
+      "metaTitle": "Simpan brankas Anda di peramban | Open Password",
+      "metaDescription": "Open Password dapat menyimpan brankas Anda hanya di peramban ini. Brankas tidak dikirim ke mana pun dan tetap terenkripsi di perangkat Anda.",
+      "h1": "Brankas Anda, hanya di peramban ini.",
+      "lead": "Pilihan paling sederhana: brankas Anda tidak dikirim ke mana pun dan tetap di peramban ini, terenkripsi.",
+      "sections": [
+        {
+          "h": "Tidak perlu penyiapan apa pun",
+          "p": "Anda tidak memerlukan akun, repositori, atau server terpisah. Setelah Anda memasang ekstensi dan menetapkan kata sandi utama, brankas Anda langsung dibuat di peramban ini."
+        },
+        {
+          "h": "Untuk siapa ini?",
+          "p": "Jika Anda bekerja di satu komputer dengan satu peramban, ini adalah pilihan yang paling sederhana."
+        },
+        {
+          "h": "Anda bisa pindah nanti",
+          "p": "Jika nanti Anda ingin menggunakan brankas Anda di perangkat lain, Anda dapat mengekspornya dan beralih ke penyimpanan lain."
+        }
+      ],
+      "faq": [
+        [
+          "Apakah brankas di peramban tersinkronisasi ke perangkat lain?",
+          "Dengan pilihan ini, brankas hanya berada di peramban ini. Untuk beberapa perangkat, Anda dapat memilih repositori atau server WebDAV."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub atau GitLab",
+      "short": "Simpan di repositori pribadi Anda sendiri.",
+      "metaTitle": "Simpan brankas kata sandi Anda di GitHub atau GitLab | Open Password",
+      "metaDescription": "Open Password dapat menyimpan brankas Anda di repositori GitHub atau GitLab pribadi Anda sendiri. Hanya file terenkripsi yang dikirim ke repositori.",
+      "h1": "Brankas Anda, di repositori Anda sendiri.",
+      "lead": "Simpan brankas Anda di repositori GitHub atau GitLab pribadi Anda sendiri. Hanya file terenkripsi yang dikirim ke sana.",
+      "sections": [
+        {
+          "h": "Tempat yang sudah Anda gunakan",
+          "p": "Banyak pengembang sudah menggunakan GitHub atau GitLab. Menyimpan brankas di repositori pribadi memungkinkan Anda memindahkannya antarperangkat tanpa bergantung pada layanan terpisah."
+        },
+        {
+          "h": "Hanya file terenkripsi di repositori",
+          "p": "Semua yang dikirim ke repositori dienkripsi di perangkat Anda terlebih dahulu. Bahkan seseorang yang memiliki akses ke repositori tidak dapat membaca isinya."
+        },
+        {
+          "h": "Pastikan repositorinya bersifat pribadi",
+          "p": "Meskipun file-filenya sudah terenkripsi, kami menyarankan untuk menyimpan brankas Anda di repositori pribadi."
+        }
+      ],
+      "faq": [
+        [
+          "Bisakah seseorang yang memiliki akses ke repositori melihat kata sandi saya?",
+          "Tidak. Hanya file yang dienkripsi dengan AES-256-GCM di perangkat Anda yang dikirim ke repositori."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "Server WebDAV Anda sendiri",
+      "short": "Di server Anda sendiri, seperti Nextcloud atau Synology.",
+      "metaTitle": "Simpan brankas kata sandi Anda di Nextcloud atau Synology | Open Password",
+      "metaDescription": "Open Password dapat menyimpan brankas Anda di server WebDAV Anda sendiri, seperti Nextcloud atau Synology. Hanya file terenkripsi yang dikirim ke server.",
+      "h1": "Brankas Anda, di server Anda sendiri.",
+      "lead": "Gunakan server WebDAV Anda sendiri, seperti Nextcloud atau Synology. Brankas Anda tetap sepenuhnya di bawah kendali Anda.",
+      "sections": [
+        {
+          "h": "Apa itu WebDAV?",
+          "p": "WebDAV adalah standar umum untuk membaca dan menulis file di server. Banyak sistem, termasuk Nextcloud dan Synology, mendukungnya."
+        },
+        {
+          "h": "Perangkat keras Anda, aturan Anda",
+          "p": "Brankas Anda tetap berada di server Anda sendiri, sehingga Anda tidak bergantung pada infrastruktur perusahaan pihak ketiga."
+        },
+        {
+          "h": "Hanya file terenkripsi di server",
+          "p": "Bahkan di server Anda sendiri, semua yang dikirim ke sana dienkripsi di perangkat Anda terlebih dahulu."
+        }
+      ],
+      "faq": [
+        [
+          "Dengan server WebDAV apa saja ini berfungsi?",
+          "Server yang mendukung WebDAV, seperti Nextcloud dan Synology."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Aplikasi desktop",
+      "short": "Simpan di aplikasi pada komputer Anda.",
+      "metaTitle": "Brankas kata sandi di desktop | Open Password",
+      "metaDescription": "Open Password dapat menyimpan brankas Anda di aplikasi desktop pada komputer Anda. Brankas tetap terenkripsi di perangkat Anda.",
+      "h1": "Brankas Anda, di komputer Anda.",
+      "lead": "Simpan brankas Anda di aplikasi desktop Open Password pada komputer Anda.",
+      "sections": [
+        {
+          "h": "Di komputer Anda, terenkripsi",
+          "p": "Aplikasi desktop menyimpan brankas Anda di komputer Anda. Seperti biasa, brankas dienkripsi di perangkat Anda."
+        },
+        {
+          "h": "Mandiri dari peramban",
+          "p": "Brankas Anda tidak terikat pada satu peramban saja. Brankas tersebut berada di aplikasi pada komputer Anda."
+        },
+        {
+          "h": "Bersama brankas Anda yang lain",
+          "p": "Anda dapat menggunakan brankas desktop bersama dengan brankas yang disimpan di penyimpanan lain."
+        }
+      ],
+      "faq": [
+        [
+          "Apakah aplikasi desktop berbayar?",
+          "Tidak. Open Password gratis dan sumber terbuka."
+        ]
+      ]
+    }
+  ]
+}

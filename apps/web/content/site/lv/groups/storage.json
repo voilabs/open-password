@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Krātuve",
+  "menuIntro": "Kur glabāt glabātavu, izvēlaties jūs.",
+  "metaTitle": "Izvēlieties, kur glabāt savu glabātavu | Open Password",
+  "metaDescription": "Open Password var glabāt jūsu glabātavu šajā pārlūkā, jūsu privātajā GitHub vai GitLab krātuvē, jūsu pašu WebDAV serverī, piemēram, Nextcloud vai Synology, vai darbvirsmas lietotnē.",
+  "h1": "Kur glabāt glabātavu, izvēlaties jūs.",
+  "lead": "Neatkarīgi no izvēles, turp nonāk tikai šifrēti faili.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "Šajā pārlūkā",
+      "short": "Nekur neaiziet. Glabātava paliek šajā pārlūkā.",
+      "metaTitle": "Glabājiet glabātavu pārlūkā | Open Password",
+      "metaDescription": "Open Password var glabāt jūsu glabātavu tikai šajā pārlūkā. Glabātava netiek nekur sūtīta un paliek šifrēta jūsu ierīcē.",
+      "h1": "Jūsu glabātava, tikai šajā pārlūkā.",
+      "lead": "Vienkāršākā izvēle: jūsu glabātava nekur neaiziet un paliek šajā pārlūkā, šifrēta.",
+      "sections": [
+        {
+          "h": "Nekas nav jāiestata",
+          "p": "Jums nav nepieciešams atsevišķs konts, krātuve vai serveris. Tiklīdz uzstādāt paplašinājumu un iestatāt galveno paroli, glabātava tiek izveidota šajā pārlūkā."
+        },
+        {
+          "h": "Kam tā ir piemērota?",
+          "p": "Ja strādājat vienā datorā un vienā pārlūkā, šī ir vienkāršākā izvēle."
+        },
+        {
+          "h": "Vēlāk varat pārvietot",
+          "p": "Ja vēlāk gribēsiet izmantot glabātavu citās ierīcēs, varat to eksportēt un pārslēgties uz citu krātuvi."
+        }
+      ],
+      "faq": [
+        [
+          "Vai pārlūkā esošā glabātava sinhronizējas ar citām ierīcēm?",
+          "Ar šo izvēli glabātava paliek tikai šajā pārlūkā. Vairākām ierīcēm varat izvēlēties krātuvi vai WebDAV serveri."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub vai GitLab",
+      "short": "Glabājiet to savā privātajā krātuvē.",
+      "metaTitle": "Glabājiet paroļu glabātavu GitHub vai GitLab | Open Password",
+      "metaDescription": "Open Password var glabāt jūsu glabātavu jūsu privātajā GitHub vai GitLab krātuvē. Uz krātuvi tiek sūtīti tikai šifrēti faili.",
+      "h1": "Jūsu glabātava jūsu pašu krātuvē.",
+      "lead": "Glabājiet savu glabātavu savā privātajā GitHub vai GitLab krātuvē. Turp nonāk tikai šifrēti faili.",
+      "sections": [
+        {
+          "h": "Vieta, kuru jau izmantojat",
+          "p": "Daudzi izstrādātāji jau izmanto GitHub vai GitLab. Glabātavas turēšana privātā krātuvē ļauj to izmantot dažādās ierīcēs, nepaļaujoties uz atsevišķu pakalpojumu."
+        },
+        {
+          "h": "Krātuvē tikai šifrēti faili",
+          "p": "Viss, kas tiek nosūtīts uz krātuvi, vispirms tiek šifrēts jūsu ierīcē. Pat kāds, kuram ir piekļuve krātuvei, nevar izlasīt tās saturu."
+        },
+        {
+          "h": "Pārliecinieties, ka krātuve ir privāta",
+          "p": "Lai gan faili ir šifrēti, iesakām glabātavu turēt privātā krātuvē."
+        }
+      ],
+      "faq": [
+        [
+          "Vai kāds, kam ir piekļuve krātuvei, var redzēt manas paroles?",
+          "Nē. Uz krātuvi tiek sūtīti tikai jūsu ierīcē ar AES-256-GCM šifrēti faili."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "Jūsu pašu WebDAV serveris",
+      "short": "Jūsu serverī, piemēram, Nextcloud vai Synology.",
+      "metaTitle": "Glabājiet paroļu glabātavu Nextcloud vai Synology | Open Password",
+      "metaDescription": "Open Password var glabāt jūsu glabātavu jūsu pašu WebDAV serverī, piemēram, Nextcloud vai Synology. Uz serveri tiek sūtīti tikai šifrēti faili.",
+      "h1": "Jūsu glabātava jūsu pašu serverī.",
+      "lead": "Izmantojiet savu WebDAV serveri, piemēram, Nextcloud vai Synology. Jūsu glabātava pilnībā paliek jūsu pārziņā.",
+      "sections": [
+        {
+          "h": "Kas ir WebDAV?",
+          "p": "WebDAV ir izplatīts standarts failu lasīšanai un rakstīšanai serverī. To atbalsta daudzas sistēmas, tostarp Nextcloud un Synology."
+        },
+        {
+          "h": "Jūsu aparatūra, jūsu noteikumi",
+          "p": "Jūsu glabātava paliek jūsu serverī, tāpēc neesat atkarīgs no trešās puses infrastruktūras."
+        },
+        {
+          "h": "Serverī tikai šifrēti faili",
+          "p": "Arī jūsu pašu serverī viss, kas turp tiek nosūtīts, vispirms tiek šifrēts jūsu ierīcē."
+        }
+      ],
+      "faq": [
+        [
+          "Ar kuriem WebDAV serveriem tas darbojas?",
+          "Ar serveriem, kas atbalsta WebDAV, piemēram, Nextcloud un Synology."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Darbvirsmas lietotne",
+      "short": "Glabājiet to lietotnē savā datorā.",
+      "metaTitle": "Paroļu glabātava datorā | Open Password",
+      "metaDescription": "Open Password var glabāt jūsu glabātavu darbvirsmas lietotnē jūsu datorā. Glabātava paliek šifrēta jūsu ierīcē.",
+      "h1": "Jūsu glabātava jūsu datorā.",
+      "lead": "Glabājiet savu glabātavu Open Password darbvirsmas lietotnē savā datorā.",
+      "sections": [
+        {
+          "h": "Jūsu datorā, šifrēta",
+          "p": "Darbvirsmas lietotne glabā jūsu glabātavu jūsu datorā. Kā vienmēr, glabātava tiek šifrēta jūsu ierīcē."
+        },
+        {
+          "h": "Neatkarīga no pārlūka",
+          "p": "Jūsu glabātava nav piesaistīta vienam pārlūkam. Tā atrodas lietotnē jūsu datorā."
+        },
+        {
+          "h": "Līdzās pārējām glabātavām",
+          "p": "Varat izmantot savu darbvirsmas glabātavu kopā ar glabātavām, kas tiek turētas citās krātuvēs."
+        }
+      ],
+      "faq": [
+        [
+          "Vai darbvirsmas lietotne maksā naudu?",
+          "Nē. Open Password ir bezmaksas un atvērtā koda."
+        ]
+      ]
+    }
+  ]
+}

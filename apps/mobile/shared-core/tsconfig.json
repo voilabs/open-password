@@ -1,0 +1,6 @@
+{
+  "//": "Çekirdek katman sınır kontrolü: DOM ve chrome tipleri YOK. 'WebWorker' lib yalnızca Web Crypto / TextEncoder gibi evrensel API tiplerini sağlar; window, document, localStorage, chrome.* derleme hatası verir.",
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": { "lib": ["ES2022", "WebWorker"], "types": [] },
+  "include": ["./**/*.ts"]
+}

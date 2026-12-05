@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "Платформи",
+  "menuIntro": "В браузъра, на телефона, на компютъра.",
+  "metaTitle": "Платформи: браузър, Android, iOS, компютър | Open Password",
+  "metaDescription": "Open Password работи като разширение за Chrome, Edge и Brave, приложение за Android и iOS и настолно приложение. Достъпен на 52 езика.",
+  "h1": "Навсякъде с вас.",
+  "lead": "Разширение за Chrome, Edge и Brave, приложение за Android и iOS, настолно приложение. На 52 езика.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "Разширение за браузър",
+      "short": "За Chrome, Edge и Brave.",
+      "metaTitle": "Разширение за пароли за Chrome, Edge и Brave | Open Password",
+      "metaDescription": "Разширението Open Password работи в Chrome, Edge и Brave. Попълва акаунта ви на страниците за вход и предлага силна парола във формулярите за регистрация.",
+      "h1": "В браузъра, при всеки вход.",
+      "lead": "Разширението Open Password работи в Chrome, Edge и Brave.",
+      "sections": [
+        {
+          "h": "На страниците за вход и регистрация",
+          "p": "Разширението попълва акаунта ви на страниците за вход с малка карта, предлага да запазите новите входове и предлага силна парола във формулярите за регистрация."
+        },
+        {
+          "h": "Ключове за достъп и 2FA",
+          "p": "Разширението създава ключове за достъп и влиза с тях. Може да добави кодове за 2FA дори от QR код на страницата."
+        },
+        {
+          "h": "Къде да стои трезорът",
+          "p": "С разширението можете да държите трезора само в този браузър, в частно хранилище или на собствен WebDAV сървър."
+        }
+      ],
+      "faq": [
+        [
+          "Има ли поддръжка за Firefox?",
+          "Засега разширението е за Chrome, Edge и Brave."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "Отключва се с отпечатък и се свързва с автоматичното попълване.",
+      "metaTitle": "Мениджър на пароли за Android | Open Password",
+      "metaDescription": "Приложението Open Password за Android се отключва с пръстов отпечатък и се свързва с автоматичното попълване на телефона. Безплатно и с отворен код.",
+      "h1": "На Android с едно докосване.",
+      "lead": "Приложението за Android се отключва с пръстов отпечатък и се свързва с автоматичното попълване на телефона.",
+      "sections": [
+        {
+          "h": "Отключване с пръстов отпечатък",
+          "p": "Отваряте трезора с пръстов отпечатък, без всеки път да пишете главната парола."
+        },
+        {
+          "h": "Автоматично попълване в приложенията",
+          "p": "Open Password се свързва с функцията за автоматично попълване на телефона. И на екраните за вход в приложенията ползвате същия трезор."
+        },
+        {
+          "h": "Един трезор, всяко устройство",
+          "p": "Ако пазите трезора в хранилище или на WebDAV сървър, можете да ползвате същия трезор на компютъра и на телефона."
+        }
+      ],
+      "faq": [
+        [
+          "Платено ли е приложението за Android?",
+          "Не, безплатно е и с отворен код."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "Отключва се с Face ID и се свързва с автоматичното попълване.",
+      "metaTitle": "Мениджър на пароли за iPhone | Open Password",
+      "metaDescription": "Приложението Open Password за iOS се отключва с Face ID и се свързва с автоматичното попълване на iPhone. Безплатно и с отворен код.",
+      "h1": "На iPhone с Face ID.",
+      "lead": "Приложението за iOS се отключва с Face ID и се свързва с автоматичното попълване на телефона.",
+      "sections": [
+        {
+          "h": "Отключване с Face ID",
+          "p": "Отваряте трезора с Face ID, без всеки път да пишете главната парола."
+        },
+        {
+          "h": "Автоматично попълване в приложенията",
+          "p": "Open Password се свързва с функцията за автоматично попълване на iPhone; ползвате същия трезор в Safari и в приложенията."
+        },
+        {
+          "h": "Един трезор, всяко устройство",
+          "p": "Ако пазите трезора в хранилище или на WebDAV сървър, можете да ползвате същия трезор на компютъра и на телефона."
+        }
+      ],
+      "faq": [
+        [
+          "Платено ли е приложението за iOS?",
+          "Не, безплатно е и с отворен код."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "Настолно приложение",
+      "short": "Пазете трезора на вашия компютър.",
+      "metaTitle": "Настолно приложение за пароли | Open Password",
+      "metaDescription": "Настолното приложение Open Password пази трезора на вашия компютър. Безплатно, с отворен код и без сървър.",
+      "h1": "На вашия компютър, собствен трезор.",
+      "lead": "Настолното приложение пази трезора на вашия компютър.",
+      "sections": [
+        {
+          "h": "Стои на компютъра ви",
+          "p": "Настолното приложение е вариант за съхранение на трезора: трезорът стои на компютъра ви, шифрован."
+        },
+        {
+          "h": "Заедно с другите трезори",
+          "p": "Можете да ползвате трезора на компютъра си заедно с трезорите в хранилище или на WebDAV сървър."
+        },
+        {
+          "h": "Безплатно и с отворен код",
+          "p": "И настолното приложение е с лиценз MIT; без реклами, следене и събиране на данни."
+        }
+      ],
+      "faq": [
+        [
+          "Платено ли е настолното приложение?",
+          "Не, безплатно е и с отворен код."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

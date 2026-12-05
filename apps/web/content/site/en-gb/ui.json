@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "Open Password is a free, open-source password manager. It encrypts your passwords, passkeys and 2FA codes on your device, with no server or account system behind it."
+  },
+  "common": {
+    "download": "Download for free",
+    "downloadShort": "Download",
+    "howProtected": "How it is protected",
+    "readMore": "Read more",
+    "seeAll": "See all",
+    "home": "Home",
+    "faq": "FAQ",
+    "faqLines": ["Frequently", "asked questions."],
+    "faqAbbr": "FAQ",
+    "faqLong": "Frequently asked questions",
+    "otherTopics": "{group}: more topics",
+    "freeOpen": "Free and open source",
+    "ctaLine": "Free. Open source.",
+    "ctaYours": "Yours.",
+    "sourceCode": "Source code",
+    "blog": "Blog",
+    "language": "Language",
+    "languages": "{n} languages",
+    "mainMenu": "Main menu",
+    "mobileMenu": "Mobile menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "breadcrumb": "Breadcrumb"
+  },
+  "footer": {
+    "tagline": "A free, open-source, serverless password manager. Your passwords are yours alone.",
+    "license": "MIT licensed. No ads, no trackers, no data collection."
+  },
+  "home": {
+    "metaTitle": "Open Password: free, open-source, serverless password manager",
+    "metaDescription": "Keep your passwords, passkeys and 2FA codes in one vault. It is encrypted on your device with AES-256-GCM. No server, no account, no ads.",
+    "heroLines": ["You hold", "the key."],
+    "heroLead": "Passwords, passkeys and 2FA codes in one vault, encrypted on your device. No server, no account, free and open source.",
+    "facts": ["GCM encryption", "PBKDF2 rounds", "languages available"],
+    "featuresLines": ["Everything", "in one vault."],
+    "featuresLead": "Passwords, passkeys and 2FA codes. All in one place, with the same encryption.",
+    "features": [
+      ["Fills in for you", "A small card on login pages fills in your account and offers to save new logins."],
+      ["Suggests strong passwords", "Generates unguessable passwords on sign-up forms."],
+      ["Passkeys", "Creates passkeys and signs in with them."],
+      ["2FA codes", "Stores your codes and can even add them from a QR code on the page."],
+      ["Multiple vaults", "A personal vault, a team vault: each one lives in its own storage."],
+      ["Password health", "Finds weak and reused passwords, and accounts without 2FA."]
+    ],
+    "securityLines": ["Your master", "password never", "leaves your device."],
+    "securityLead": "That is why nobody but you can open your vault, the developer included. There is a cost too: if you forget your master password, there is no way to recover it.",
+    "steps": [
+      ["Master password", "Stays on your device and is stored nowhere."],
+      ["PBKDF2", "A key is derived in 600,000 rounds."],
+      ["Key", "Lives in memory, for this session only."],
+      ["AES-256-GCM", "The vault is encrypted with this key."],
+      ["Encrypted file", "Only then is it saved."]
+    ],
+    "storageLines": ["You choose", "where it lives."],
+    "storage": [
+      ["In this browser", "Goes nowhere. The vault stays in this browser only."],
+      ["In your own repository", "A private GitHub or GitLab repository."],
+      ["On your own server", "A WebDAV server such as Nextcloud or Synology."],
+      ["On the desktop", "In the Open Password app on your computer."]
+    ],
+    "storageNote": "Whichever you choose, only encrypted files go there.",
+    "platformsLines": ["Everywhere", "you are."],
+    "platforms": [
+      ["Browser extension", "For Chrome, Edge and Brave."],
+      ["Android and iOS", "Unlocks with Face ID or a fingerprint and connects to your phone's autofill."],
+      ["Desktop app", "Keep your vault on your computer."]
+    ],
+    "closeLines": ["Free.", "Open source.", "Yours."],
+    "closeText": "Open source under the MIT licence. No ads, no trackers, no data collection. Imports from Bitwarden, Proton Pass, Chrome and Edge."
+  },
+  "autofill": {
+    "lines": ["On every login page,", "right there."],
+    "lead": "A small card opens, you pick your account, and it does the rest. When you sign in somewhere new, it offers to save the login.",
+    "replay": "Replay",
+    "formTitle": "Sign in to github.com",
+    "email": "Email",
+    "password": "Password",
+    "signIn": "Sign in",
+    "signedIn": "Signed in",
+    "fill": "Fill",
+    "filled": "Filled",
+    "account": "user@example.com"
+  },
+  "import": {
+    "lines": ["Moving over", "takes a minute."],
+    "lead": "Imports from Bitwarden, Proton Pass, Chrome and Edge, and exports as CSV or JSON.",
+    "label": "You can import from: {list}"
+  },
+  "homeFaq": [
+    ["What happens if I forget my master password?", "There is no way to recover your vault. Your master password is stored nowhere, so neither the developer nor anyone else can reset it."],
+    ["Where is my data kept?", "Wherever you choose: in this browser, in your private GitHub or GitLab repository, on your own WebDAV server or in the desktop app. Only encrypted files go there."],
+    ["Do I need to create an account?", "No. There is no server or account system behind it. You just set a master password."],
+    ["Is it really free?", "Yes. Open Password is an open-source project under the MIT licence, with no ads, no trackers and no data collection."],
+    ["Which devices does it work on?", "There is an extension for Chrome, Edge and Brave, an Android and iOS app, and a desktop app. It is available in 52 languages."]
+  ],
+  "faqPage": {
+    "metaTitle": "Frequently asked questions | Open Password",
+    "metaDescription": "Frequently asked questions about Open Password: forgetting the master password, encryption, storage, platforms, passkeys, 2FA and switching.",
+    "h1": "Frequently asked questions.",
+    "lead": "Everything you might wonder about the master password, encryption, storage, platforms and switching."
+  },
+  "blog": {
+    "title": "Blog",
+    "metaTitle": "Blog: password security guides | Open Password",
+    "lead": "Plain, practical writing on passwords, passkeys, two-factor authentication and encryption.",
+    "latest": "Latest post",
+    "all": "All posts",
+    "read": "Read",
+    "min": "min read",
+    "more": "More posts",
+    "cta": "Keep your passwords in your own vault.",
+    "note": "Note"
+  },
+  "generator": {
+    "title": "Password generator",
+    "note": "The password is generated in your browser with cryptographic random numbers and is not sent anywhere.",
+    "length": "Length",
+    "ambiguous": "Exclude ambiguous characters",
+    "copy": "Copy",
+    "copied": "Copied",
+    "again": "Regenerate",
+    "bits": "~$1 bits",
+    "strength": ["Very weak", "Weak", "Medium", "Strong", "Very strong"],
+    "crack": {
+      "label": "Time to crack at 10 billion guesses per second",
+      "units": ["seconds", "minutes", "hours", "days", "years", "million years"],
+      "forever": "longer than the age of the universe"
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Guias de migração",
+  "menuIntro": "Mude do seu antigo gestor de palavras-passe em minutos.",
+  "metaTitle": "Guias para mudar de gestor de palavras-passe | Open Password",
+  "metaDescription": "Como mudar do Bitwarden, Proton Pass, Chrome ou Edge para o Open Password? Guias de migração passo a passo.",
+  "h1": "Mude do seu antigo gestor de palavras-passe.",
+  "lead": "O Open Password importa do Bitwarden, Proton Pass, Chrome e Edge. Um guia passo a passo para cada um.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Mudar do Bitwarden",
+      "short": "Transfira os seus registos do Bitwarden para o Open Password.",
+      "metaTitle": "Alternativa ao Bitwarden: mude do Bitwarden para o Open Password",
+      "metaDescription": "Como transferir as suas palavras-passe guardadas no Bitwarden para o Open Password? Exporte, importe e elimine o ficheiro exportado. Gratuito, de código aberto e sem servidor.",
+      "h1": "Mude do Bitwarden para o Open Password.",
+      "lead": "O Open Password consegue importar os seus registos do Bitwarden. A mudança faz-se em três passos.",
+      "sections": [
+        {
+          "h": "1. Exportar do Bitwarden",
+          "p": "Use a opção de exportação do Bitwarden para guardar as suas palavras-passe num ficheiro. Este ficheiro não costuma estar cifrado, por isso guarde-o num local seguro."
+        },
+        {
+          "h": "2. Importar para o Open Password",
+          "p": "Na secção de importação do Open Password, escolha Bitwarden como origem e selecione o ficheiro que exportou. Os seus registos são adicionados ao cofre e cifrados no seu dispositivo."
+        },
+        {
+          "h": "3. Eliminar o ficheiro exportado",
+          "p": "Quando a importação terminar, lembre-se de eliminar do computador o ficheiro exportado sem cifragem."
+        }
+      ],
+      "faq": [
+        [
+          "Todos os meus registos do Bitwarden serão transferidos?",
+          "O Open Password suporta a importação a partir do Bitwarden. Recomendamos que verifique alguns registos após a importação."
+        ],
+        [
+          "Devo eliminar a aplicação antiga depois de mudar?",
+          "Assim que tiver a certeza de que os seus registos chegaram ao Open Password, pode eliminar os dados da aplicação antiga."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Mudar do Proton Pass",
+      "short": "Transfira os seus registos do Proton Pass para o Open Password.",
+      "metaTitle": "Alternativa ao Proton Pass: mude do Proton Pass para o Open Password",
+      "metaDescription": "Como transferir as suas palavras-passe guardadas no Proton Pass para o Open Password? Exporte, importe e elimine o ficheiro exportado. Gratuito, de código aberto e sem servidor.",
+      "h1": "Mude do Proton Pass para o Open Password.",
+      "lead": "O Open Password consegue importar os seus registos do Proton Pass. A mudança faz-se em três passos.",
+      "sections": [
+        {
+          "h": "1. Exportar do Proton Pass",
+          "p": "Use a opção de exportação do Proton Pass para guardar as suas palavras-passe num ficheiro. Este ficheiro não costuma estar cifrado, por isso guarde-o num local seguro."
+        },
+        {
+          "h": "2. Importar para o Open Password",
+          "p": "Na secção de importação do Open Password, escolha Proton Pass como origem e selecione o ficheiro que exportou. Os seus registos são adicionados ao cofre e cifrados no seu dispositivo."
+        },
+        {
+          "h": "3. Eliminar o ficheiro exportado",
+          "p": "Quando a importação terminar, lembre-se de eliminar do computador o ficheiro exportado sem cifragem."
+        }
+      ],
+      "faq": [
+        [
+          "Todos os meus registos do Proton Pass serão transferidos?",
+          "O Open Password suporta a importação a partir do Proton Pass. Recomendamos que verifique alguns registos após a importação."
+        ],
+        [
+          "Devo eliminar a aplicação antiga depois de mudar?",
+          "Assim que tiver a certeza de que os seus registos chegaram ao Open Password, pode eliminar os dados da aplicação antiga."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Mudar do Chrome",
+      "short": "Transfira os seus registos do Chrome para o Open Password.",
+      "metaTitle": "Alternativa ao Chrome: mude do Chrome para o Open Password",
+      "metaDescription": "Como transferir as suas palavras-passe guardadas no Chrome para o Open Password? Exporte, importe e elimine o ficheiro exportado. Gratuito, de código aberto e sem servidor.",
+      "h1": "Mude do Chrome para o Open Password.",
+      "lead": "O Open Password consegue importar os seus registos do Chrome. A mudança faz-se em três passos.",
+      "sections": [
+        {
+          "h": "1. Exportar do Chrome",
+          "p": "Use a opção de exportação do Chrome para guardar as suas palavras-passe num ficheiro. Este ficheiro não costuma estar cifrado, por isso guarde-o num local seguro."
+        },
+        {
+          "h": "2. Importar para o Open Password",
+          "p": "Na secção de importação do Open Password, escolha Chrome como origem e selecione o ficheiro que exportou. Os seus registos são adicionados ao cofre e cifrados no seu dispositivo."
+        },
+        {
+          "h": "3. Eliminar o ficheiro exportado",
+          "p": "Quando a importação terminar, lembre-se de eliminar do computador o ficheiro exportado sem cifragem."
+        }
+      ],
+      "faq": [
+        [
+          "Todos os meus registos do Chrome serão transferidos?",
+          "O Open Password suporta a importação a partir do Chrome. Recomendamos que verifique alguns registos após a importação."
+        ],
+        [
+          "Devo eliminar a aplicação antiga depois de mudar?",
+          "Assim que tiver a certeza de que os seus registos chegaram ao Open Password, pode eliminar os dados da aplicação antiga."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Mudar do Edge",
+      "short": "Transfira os seus registos do Edge para o Open Password.",
+      "metaTitle": "Alternativa ao Edge: mude do Edge para o Open Password",
+      "metaDescription": "Como transferir as suas palavras-passe guardadas no Edge para o Open Password? Exporte, importe e elimine o ficheiro exportado. Gratuito, de código aberto e sem servidor.",
+      "h1": "Mude do Edge para o Open Password.",
+      "lead": "O Open Password consegue importar os seus registos do Edge. A mudança faz-se em três passos.",
+      "sections": [
+        {
+          "h": "1. Exportar do Edge",
+          "p": "Use a opção de exportação do Edge para guardar as suas palavras-passe num ficheiro. Este ficheiro não costuma estar cifrado, por isso guarde-o num local seguro."
+        },
+        {
+          "h": "2. Importar para o Open Password",
+          "p": "Na secção de importação do Open Password, escolha Edge como origem e selecione o ficheiro que exportou. Os seus registos são adicionados ao cofre e cifrados no seu dispositivo."
+        },
+        {
+          "h": "3. Eliminar o ficheiro exportado",
+          "p": "Quando a importação terminar, lembre-se de eliminar do computador o ficheiro exportado sem cifragem."
+        }
+      ],
+      "faq": [
+        [
+          "Todos os meus registos do Edge serão transferidos?",
+          "O Open Password suporta a importação a partir do Edge. Recomendamos que verifique alguns registos após a importação."
+        ],
+        [
+          "Devo eliminar a aplicação antiga depois de mudar?",
+          "Assim que tiver a certeza de que os seus registos chegaram ao Open Password, pode eliminar os dados da aplicação antiga."
+        ]
+      ]
+    }
+  ]
+}

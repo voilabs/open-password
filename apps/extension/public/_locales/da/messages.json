@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "Rediger"
+  },
+  "genLength": {
+    "message": "Længde"
+  },
+  "settingsHeading": {
+    "message": "Indstillinger"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Klientbaseret zero-knowledge adgangskodeadministrator med GitHub-synkronisering og TOTP."
+  },
+  "cmdOpenPopup": {
+    "message": "Åbn Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "Autoudfyld i aktiv fane"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Indstillinger"
+  },
+  "cancel": {
+    "message": "Annuller"
+  },
+  "ok": {
+    "message": "OK"
+  },
+  "close": {
+    "message": "Luk"
+  },
+  "closeWithEsc": {
+    "message": "Luk (Esc)"
+  },
+  "show": {
+    "message": "Vis"
+  },
+  "hide": {
+    "message": "Skjul"
+  },
+  "copy": {
+    "message": "Kopiér"
+  },
+  "copied": {
+    "message": "Kopieret"
+  },
+  "save": {
+    "message": "Gem"
+  },
+  "update": {
+    "message": "Opdater"
+  },
+  "edit": {
+    "message": "Rediger"
+  },
+  "delete": {
+    "message": "Slet"
+  },
+  "reset": {
+    "message": "Nulstil"
+  },
+  "unlock": {
+    "message": "Lås op"
+  },
+  "fill": {
+    "message": "Udfyld"
+  },
+  "signIn": {
+    "message": "Log ind"
+  },
+  "useThisPassword": {
+    "message": "Brug denne adgangskode"
+  },
+  "regenerate": {
+    "message": "Generer ny"
+  },
+  "excludeAmbiguous": {
+    "message": "Ingen tvetydige"
+  },
+  "passwordStrengthAria": {
+    "message": "Adgangskodestyrke: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Meget svag"
+  },
+  "strengthWeak": {
+    "message": "Svag"
+  },
+  "strengthMedium": {
+    "message": "Middel"
+  },
+  "strengthStrong": {
+    "message": "Stærk"
+  },
+  "strengthVeryStrong": {
+    "message": "Meget stærk"
+  },
+  "entropyBits": {
+    "message": "~$1 bit"
+  },
+  "inlineNoFields": {
+    "message": "Der blev ikke fundet felter at udfylde på siden."
+  },
+  "inlineFilled": {
+    "message": "Udfyldt"
+  },
+  "inlineTotpCopied": {
+    "message": "2FA-kode kopieret til udklipsholderen"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · lås op"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 konti"
+  },
+  "inlineNoUsername": {
+    "message": "(intet brugernavn)"
+  },
+  "inlineHideForSession": {
+    "message": "Vis ikke for $1 i denne session"
+  },
+  "inlineOtherAccounts": {
+    "message": "Andre konti ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Adgangskoden er opdateret"
+  },
+  "inlineSavedToVault": {
+    "message": "Gemt i boksen"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Opdater adgangskode?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Gem adgangskode?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Hovedadgangskode for at gemme"
+  },
+  "inlineNeverOnSite": {
+    "message": "Aldrig på dette websted"
+  },
+  "inlineNotNow": {
+    "message": "Ikke nu"
+  },
+  "genNoPasswordField": {
+    "message": "Adgangskodefeltet blev ikke fundet."
+  },
+  "genTitle": {
+    "message": "Forslag til stærk adgangskode"
+  },
+  "genSubCopy": {
+    "message": "Udfylder, kopierer til udklipsholderen og gemmer ved tilmelding"
+  },
+  "genSubNoCopy": {
+    "message": "Udfylder og gemmer ved tilmelding"
+  },
+  "genUsePasswordTitle": {
+    "message": "Brug denne adgangskode"
+  },
+  "genFilled": {
+    "message": "Udfyldt"
+  },
+  "genFilledAndCopied": {
+    "message": "Udfyldt og kopieret"
+  },
+  "genUse": {
+    "message": "Brug"
+  },
+  "otpClickToFill": {
+    "message": "Klik for at udfylde"
+  },
+  "otpNoCodeField": {
+    "message": "Kodefeltet blev ikke fundet på siden."
+  },
+  "otpFilled": {
+    "message": "Koden er udfyldt"
+  },
+  "otpTitle": {
+    "message": "Kode til totrinsbekræftelse"
+  },
+  "otpMasterPwToView": {
+    "message": "Hovedadgangskode for at se koden"
+  },
+  "pkSavedToVault": {
+    "message": "Adgangsnøglen er gemt i boksen"
+  },
+  "pkSignedIn": {
+    "message": "Logget ind med adgangsnøgle"
+  },
+  "pkSavePrompt": {
+    "message": "Gem adgangsnøgle?"
+  },
+  "pkSignInTitle": {
+    "message": "Log ind med adgangsnøgle"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · boks låst"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Hovedadgangskode"
+  },
+  "pkSaveDescription": {
+    "message": "Adgangsnøglen krypteres, gemmes i din boks og synkroniseres på tværs af dine enheder."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Brug en anden enhed"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "Der er ingen adgangsnøgle til dette websted i boksen."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Brug en anden enhed eller sikkerhedsnøgle"
+  },
+  "totpSecondsLeft": {
+    "message": "$1 sekunder tilbage"
+  },
+  "totpSecondsShort": {
+    "message": "$1 s"
+  },
+  "totpCopyCode": {
+    "message": "Kopiér 2FA-kode"
+  },
+  "storageLocalTitle": {
+    "message": "Denne enhed"
+  },
+  "storageLocalSub": {
+    "message": "Ingen synkronisering"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Privat repo"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / egen server"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Skrivebord"
+  },
+  "storageDesktopSub": {
+    "message": "Synkronisering med lokal server"
+  },
+  "storageLocalNotice": {
+    "message": "Boksen gemmes kun krypteret i denne browser. Den synkroniseres ikke til andre enheder; sletning af browserdata sletter boksen."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Privat repo"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Finkornet token"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: læse og skrive"
+  },
+  "storageBranchLabel": {
+    "message": "Gren"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "GitLab-adresse"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Privat projekt"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Projektadgangstoken"
+  },
+  "storageGitlabTokenHint": {
+    "message": "api-omfang, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "Mappeadresse"
+  },
+  "storageUsernameLabel": {
+    "message": "Brugernavn"
+  },
+  "storagePasswordLabel": {
+    "message": "Adgangskode"
+  },
+  "storageWebdavPassHint": {
+    "message": "helst en app-adgangskode"
+  },
+  "storageDesktopNotice": {
+    "message": "Fortsætter med den lokale krypterede cache, når skrivebordsappen er lukket, og synkroniserer automatisk, når den åbnes."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "Lokal serveradresse"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Parringstoken"
+  },
+  "storageOptionalHint": {
+    "message": "valgfrit"
+  },
+  "storageCurrentBadge": {
+    "message": "Nuværende"
+  },
+  "storageOriginDenied": {
+    "message": "Adgangstilladelse nægtet for $1."
+  },
+  "storageChangeTitle": {
+    "message": "Skift lager"
+  },
+  "storageCurrentLabel": {
+    "message": "Nuværende:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Flyt boks til $1?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "Synkronisering slås fra, og boksen bliver kun på denne enhed. Den krypterede kopi på det gamle lager slettes ikke."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Alle krypterede poster uploades til det nye lager. Kopien på det gamle slettes ikke; du skal forbinde dine andre enheder til det nye lager."
+  },
+  "storageMoveAction": {
+    "message": "Flyt"
+  },
+  "storageMasterPwHint": {
+    "message": "for at bekræfte"
+  },
+  "storageMoving": {
+    "message": "Flytter…"
+  },
+  "storageMoveButton": {
+    "message": "Flyt boksen"
+  },
+  "resetDeviceTitle": {
+    "message": "Nulstil denne enhed?"
+  },
+  "resetDeviceMsg": {
+    "message": "Lokal cache og indstillinger på denne enhed slettes. Boksen på fjernlageret påvirkes ikke; du kan forbinde igen med de samme indstillinger og hovedadgangskode."
+  },
+  "vaultLocked": {
+    "message": "Boks låst"
+  },
+  "desktopOnline": {
+    "message": "● Skrivebordsserveren er forbundet"
+  },
+  "desktopOffline": {
+    "message": "○ Skrivebordet er offline (lokal cache)"
+  },
+  "derivingKey": {
+    "message": "Danner nøgle (600.000 PBKDF2-runder)…"
+  },
+  "resetThisDevice": {
+    "message": "Nulstil denne enhed"
+  },
+  "setupPasswordsMismatch": {
+    "message": "Adgangskoderne stemmer ikke overens."
+  },
+  "setupZeroKnowledge": {
+    "message": "Adgangskodeadministrator med nulviden"
+  },
+  "setupStorageLocation": {
+    "message": "Lagerplacering"
+  },
+  "setupCryptoNote": {
+    "message": "Alle data krypteres på din enhed."
+  },
+  "setupTitle": {
+    "message": "Opsætning af $1"
+  },
+  "setupNewVault": {
+    "message": "Ny boks"
+  },
+  "setupExistingVault": {
+    "message": "Eksisterende boks"
+  },
+  "setupMasterPwHint": {
+    "message": "mindst 12 tegn"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Hovedadgangskode (gentag)"
+  },
+  "setupMasterPwWarning": {
+    "message": "Din hovedadgangskode sendes aldrig nogen steder hen og kan ikke gendannes. Glemmer du den, kan du ikke få adgang til dine data."
+  },
+  "setupDerivingKey": {
+    "message": "Danner nøgle…"
+  },
+  "setupCreateVault": {
+    "message": "Opret boks"
+  },
+  "setupConnectVault": {
+    "message": "Forbind til boks"
+  },
+  "healthTitle": {
+    "message": "Adgangskodesundhed"
+  },
+  "healthAnalyzedCount": {
+    "message": "$1 poster analyseret"
+  },
+  "healthWeakTitle": {
+    "message": "Svage adgangskoder ($1)"
+  },
+  "healthNoWeak": {
+    "message": "Der blev ikke fundet svage adgangskoder."
+  },
+  "healthReusedTitle": {
+    "message": "Genbrugte adgangskoder ($1 grupper)"
+  },
+  "healthNoReused": {
+    "message": "Alle adgangskoder er unikke."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 konti bruger samme adgangskode"
+  },
+  "healthMissing2faTitle": {
+    "message": "Mangler 2FA ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "Alle konti har 2FA eller en adgangsnøgle."
+  },
+  "healthEditArrow": {
+    "message": "Rediger →"
+  },
+  "editorNotTotpQr": {
+    "message": "Den fundne QR-kode er ikke en 2FA-kode (otpauth)."
+  },
+  "editorNoActiveTab": {
+    "message": "Der blev ikke fundet en aktiv fane."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Titel"
+  },
+  "editorRemoveFavorite": {
+    "message": "Fjern fra favoritter"
+  },
+  "editorAddFavorite": {
+    "message": "Føj til favoritter"
+  },
+  "editorUsernameLabel": {
+    "message": "Brugernavn"
+  },
+  "editorGeneratePassword": {
+    "message": "Generér adgangskode"
+  },
+  "editorWebsitesLabel": {
+    "message": "Websteder"
+  },
+  "editorWebsitesHint": {
+    "message": "én adresse pr. linje"
+  },
+  "editorTotpLabel": {
+    "message": "Totrinsbekræftelse"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// eller Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "Scan QR fra skærmen"
+  },
+  "editorScanQrPage": {
+    "message": "Scan QR-kode på siden"
+  },
+  "editorPickQrPage": {
+    "message": "eller vælg QR på siden / tegn et område omkring den"
+  },
+  "editorNotesLabel": {
+    "message": "Noter"
+  },
+  "editorAddToVault": {
+    "message": "Føj til boksen"
+  },
+  "filterAll": {
+    "message": "Alle poster"
+  },
+  "filterFav": {
+    "message": "Favoritter"
+  },
+  "filterTotp": {
+    "message": "Totrinsbekræftelse"
+  },
+  "filterTrash": {
+    "message": "Papirkurv"
+  },
+  "sortUpdated": {
+    "message": "Senest opdateret"
+  },
+  "sortTitle": {
+    "message": "Efter navn"
+  },
+  "sortCreated": {
+    "message": "Oprettet"
+  },
+  "relJustNow": {
+    "message": "lige nu"
+  },
+  "detailRestore": {
+    "message": "Gendan"
+  },
+  "detailPermanentDelete": {
+    "message": "Slet permanent"
+  },
+  "detailMore": {
+    "message": "Mere"
+  },
+  "detailCopyPassword": {
+    "message": "Kopiér adgangskode"
+  },
+  "detailUsername": {
+    "message": "Brugernavn"
+  },
+  "detailPasskey": {
+    "message": "Adgangsnøgle"
+  },
+  "detailTotp": {
+    "message": "Engangskode"
+  },
+  "detailPasswordStrength": {
+    "message": "Adgangskodestyrke"
+  },
+  "detailWebsite": {
+    "message": "Websted"
+  },
+  "detailOpenInNewTab": {
+    "message": "Åbn i ny fane"
+  },
+  "detailPasswordHistory": {
+    "message": "Adgangskodehistorik ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Klik for at kopiere"
+  },
+  "detailLastModified": {
+    "message": "Senest ændret"
+  },
+  "detailCreated": {
+    "message": "Oprettet"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "Slet \"$1\" permanent?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "Flyt \"$1\" til papirkurv?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "Posten slettes permanent. Det kan ikke fortrydes."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "Posten flyttes til papirkurven; du kan gendanne eller slette den permanent senere."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "Flyt til papirkurven"
+  },
+  "ctxFillPage": {
+    "message": "Udfyld på siden"
+  },
+  "ctxCopyUsername": {
+    "message": "Kopiér brugernavn"
+  },
+  "ctxCopyTotp": {
+    "message": "Kopiér 2FA-kode"
+  },
+  "ctxOpenSite": {
+    "message": "Åbn websted"
+  },
+  "vaultNewEntry": {
+    "message": "Ny post"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Søg i poster"
+  },
+  "vaultMenu": {
+    "message": "Menu"
+  },
+  "vaultDesktopConnected": {
+    "message": "Skrivebord forbundet"
+  },
+  "vaultLastSync": {
+    "message": "Senest synkroniseret $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Ikke synkroniseret endnu"
+  },
+  "vaultSyncNow": {
+    "message": "Synkronisér nu"
+  },
+  "vaultLock": {
+    "message": "Lås"
+  },
+  "vaultSettings": {
+    "message": "Indstillinger"
+  },
+  "vaultAutoSubmit": {
+    "message": "Send automatisk efter udfyldning"
+  },
+  "vaultFilterAria": {
+    "message": "Filter"
+  },
+  "vaultTagsGroup": {
+    "message": "Tags"
+  },
+  "vaultSortAria": {
+    "message": "Sortér"
+  },
+  "vaultSortTitle": {
+    "message": "Sortér: $1"
+  },
+  "vaultForThisSite": {
+    "message": "Til dette websted"
+  },
+  "vaultResultsCount": {
+    "message": "Resultater · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Ingen matchende poster"
+  },
+  "vaultNoEntries": {
+    "message": "Ingen poster endnu"
+  },
+  "vaultTabGenerator": {
+    "message": "Generér adgangskode"
+  },
+  "vaultTabSecurity": {
+    "message": "Sikkerhed"
+  },
+  "vaultGenSubtitle": {
+    "message": "Genereres på din enhed med kryptografisk tilfældighed"
+  },
+  "vaultSelectEntry": {
+    "message": "Vælg en post"
+  },
+  "vaultOrAddNew": {
+    "message": "eller tilføj en ny med +"
+  },
+  "optionsCloseTab": {
+    "message": "Luk fanen"
+  },
+  "settingsBackToVault": {
+    "message": "← Tilbage til boksen"
+  },
+  "settingsTabGeneral": {
+    "message": "Generelt"
+  },
+  "settingsTabSecurity": {
+    "message": "Sikkerhed"
+  },
+  "settingsTabImport": {
+    "message": "Importér"
+  },
+  "settingsTabExport": {
+    "message": "Eksportér"
+  },
+  "settingsTabStorage": {
+    "message": "Lager"
+  },
+  "settingsTabDevice": {
+    "message": "Enhed"
+  },
+  "autoLockNever": {
+    "message": "Indtil låst (fra)"
+  },
+  "autoLock1m": {
+    "message": "1 minut"
+  },
+  "autoLock5m": {
+    "message": "5 minutter"
+  },
+  "autoLock15m": {
+    "message": "15 minutter"
+  },
+  "autoLock30m": {
+    "message": "30 minutter"
+  },
+  "autoLock60m": {
+    "message": "60 minutter"
+  },
+  "clipOff": {
+    "message": "Fra"
+  },
+  "clip15s": {
+    "message": "15 sekunder"
+  },
+  "clip30s": {
+    "message": "30 sekunder"
+  },
+  "clip60s": {
+    "message": "60 sekunder"
+  },
+  "settingsImportEmpty": {
+    "message": "Der blev ikke fundet poster at importere i filen."
+  },
+  "settingsImportSuccess": {
+    "message": "$1 poster importeret."
+  },
+  "settingsNewPwTooShort": {
+    "message": "Den nye hovedadgangskode skal have mindst 12 tegn."
+  },
+  "settingsNewPwMismatch": {
+    "message": "De nye adgangskoder stemmer ikke overens."
+  },
+  "settingsRekeySuccess": {
+    "message": "Hovedadgangskoden er opdateret, og boksen er krypteret igen."
+  },
+  "settingsResetMsg": {
+    "message": "Krypteret cache og session i browseren ryddes. Boksen på fjernlageret (GitHub, GitLab, WebDAV eller Skrivebord) slettes ikke; med en lokal boks slettes posterne permanent."
+  },
+  "settingsResetConfirm": {
+    "message": "Nulstil enheden"
+  },
+  "settingsLocalVault": {
+    "message": "Lokal boks"
+  },
+  "settingsTheme": {
+    "message": "Tema"
+  },
+  "settingsThemeAuto": {
+    "message": "Auto"
+  },
+  "settingsThemeDark": {
+    "message": "Mørkt"
+  },
+  "settingsThemeLight": {
+    "message": "Lyst"
+  },
+  "settingsAutofill": {
+    "message": "Autoudfyld"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Udfyld loginoplysninger"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Udfyld hurtigt gemte brugernavne og adgangskoder med kortet på siden."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "Udfyld 2FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Foreslå automatisk engangskoder i felter til totrinsbekræftelse."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "Kopiér 2FA-kode automatisk"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "Kopiér 2FA-koden til udklipsholderen efter login, hvis den findes."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Klik automatisk på login-knappen efter udfyldning af brugernavn og adgangskode."
+  },
+  "settingsAutoSave": {
+    "message": "Gem automatisk"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Vis spørgsmål om at gemme og opdatere"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Spørg om at gemme i boksen, når et nyt login eller en ændret adgangskode registreres."
+  },
+  "settingsAutoSuggest": {
+    "message": "Forslag til adgangskoder"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Foreslå adgangskoder ved tilmelding"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Vis kortet med generator til stærke adgangskoder i felter til ny adgangskode."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Kopiér genereret adgangskode"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Kopiér automatisk adgangskoder, som generatoren på siden udfylder, til udklipsholderen."
+  },
+  "settingsPasskeys": {
+    "message": "Adgangsnøgler"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Gem adgangsnøgler"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Tilbyd at gemme i boksen, når et websted vil oprette en ny adgangsnøgle."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Log ind med adgangsnøgle"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Tilbyd login med ét klik med gemte adgangsnøgler."
+  },
+  "settingsAppearance": {
+    "message": "Udseende"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Vis webstedsikoner (favicons)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Vis webstedsikoner fra browserens lokale cache."
+  },
+  "settingsPauseListTitle": {
+    "message": "Pauseliste"
+  },
+  "settingsPauseListSub": {
+    "message": "Domæner, hvor autoudfyld, forslag og automatisk lagring ikke kører"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "Tilføj domæne"
+  },
+  "settingsRemoveHostAria": {
+    "message": "Fjern $1"
+  },
+  "settingsShortcuts": {
+    "message": "Tastaturgenveje"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Ikke tildelt"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Konfigurér genveje"
+  },
+  "settingsAutoLock": {
+    "message": "Automatisk låsning"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "Boksen forbliver låst op, indtil du låser den (også hvis browseren lukkes)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "Boksen låses automatisk efter den indstillede periode uden aktivitet."
+  },
+  "settingsAutoLockAria": {
+    "message": "Tid til automatisk låsning"
+  },
+  "settingsClipboardClear": {
+    "message": "Ryd udklipsholder automatisk"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Kopierede adgangskoder og TOTP-koder fjernes fra udklipsholderen efter den indstillede tid."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Tid til rydning af udklipsholder"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Skift hovedadgangskode"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Nuværende hovedadgangskode"
+  },
+  "settingsNewMasterPw": {
+    "message": "Ny hovedadgangskode"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Ny adgangskode (gentag)"
+  },
+  "settingsImportTitle": {
+    "message": "Importér fra en anden adgangskodeadministrator"
+  },
+  "settingsImportDesc": {
+    "message": "Vælg eksportfilen fra Proton Pass (CSV eller ukrypteret JSON), Bitwarden, Chrome / Edge eller Open Password. TOTP-koder og tags importeres automatisk."
+  },
+  "settingsChooseFile": {
+    "message": "Vælg fil (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Eksportér boks ($1 poster)"
+  },
+  "settingsExportDesc": {
+    "message": "Alle poster downloades som en ukrypteret CSV- eller JSON-fil. Opbevar filen et sikkert sted."
+  },
+  "settingsDownloadCsv": {
+    "message": "Download som CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "Download som JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Lager og synkronisering"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "Du kan flytte boksen til GitHub, GitLab, WebDAV, Skrivebord eller lokalt lager."
+  },
+  "settingsDangerZone": {
+    "message": "Farezone"
+  },
+  "settingsResetDesc": {
+    "message": "Rydder lokal cache og gemt konfiguration i browseren."
+  },
+  "errMasterPwMin": {
+    "message": "Hovedadgangskoden skal have mindst 12 tegn."
+  },
+  "errLocalOnlyNew": {
+    "message": "Muligheden \"Denne enhed\" kan kun bruges, når der oprettes en ny boks."
+  },
+  "errNoWriteAccess": {
+    "message": "Kontoen har ikke skriveadgang til lageret."
+  },
+  "errNoWriteAccessNew": {
+    "message": "Kontoen har ikke skriveadgang til det nye lager."
+  },
+  "errTargetVaultExists": {
+    "message": "Der findes allerede en boks på det valgte lager. Vælg et tomt repo eller en tom mappe."
+  },
+  "errEntryNotFound": {
+    "message": "Posten blev ikke fundet."
+  },
+  "errTabUrlReadFailed": {
+    "message": "Fanens adresse kunne ikke læses. Opdater siden, og prøv igen."
+  },
+  "errEntrySiteMismatch": {
+    "message": "Posten passer ikke til det aktuelle websteds adresse."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "Af sikkerhedshensyn virker autoudfyld kun på HTTPS-sider."
+  },
+  "errPasskeyNotFound": {
+    "message": "Adgangsnøglen blev ikke fundet."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "Adgangsnøglen er ikke på webstedets liste over tilladte nøgler."
+  },
+  "errPageNotAutofillable": {
+    "message": "Der kan ikke udfyldes på denne side."
+  },
+  "errAutoLockRange": {
+    "message": "Skal være 0 (fra) eller mellem 1 og 240 minutter."
+  },
+  "errClipboardRange": {
+    "message": "Skal være 0 (fra) eller mellem 10 og 300 sekunder."
+  },
+  "errInvalidDomain": {
+    "message": "Angiv et gyldigt domæne (f.eks. example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "Posten har ingen 2FA."
+  },
+  "errQrNotFoundInArea": {
+    "message": "Der blev ikke fundet en QR-kode i det valgte område."
+  },
+  "errQrCaptureFailed": {
+    "message": "Der kunne ikke tages et skærmbillede. Klik på udvidelsens ikon, og prøv igen."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "Der kunne ikke tages et skærmbillede af denne side. (Virker ikke på Chromes interne sider.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "Ugyldige skærmbilleddata."
+  },
+  "errBackgroundNoResponse": {
+    "message": "Intet svar fra baggrundstjenesten."
+  },
+  "qrPickerTip": {
+    "message": "Klik på QR-koden eller tegn et område · Esc for at annullere"
+  },
+  "vaultDefaultName": {
+    "message": "Personlig"
+  },
+  "errVaultDefaultRemove": {
+    "message": "Den første boks kan kun fjernes ved at nulstille enheden."
+  },
+  "vaultsTitle": {
+    "message": "Bokse"
+  },
+  "vaultsAdd": {
+    "message": "Tilføj boks"
+  },
+  "vaultsAddHint": {
+    "message": "Forbind en anden boks, f.eks. en teamboks, der deles på samme lager."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Boksens navn, f.eks. Team"
+  },
+  "vaultsRemove": {
+    "message": "Fjern fra denne enhed"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "Fjern \"$NAME$\" fra denne enhed? Data på lageret slettes ikke.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Omdøb"
+  },
+  "vaultsNotSetUp": {
+    "message": "Ikke konfigureret"
+  },
+  "vaultsCancelAdd": {
+    "message": "Annuller"
+  },
+  "vaultsActive": {
+    "message": "Aktiv"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "Søg i alle bokse"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "Når du skifter boks, forbliver de andre låst op, og logins udfyldes fra alle oplåste bokse."
+  },
+  "inlineSaveLogin": {
+    "message": "Gem login"
+  },
+  "inlineUpdateLogin": {
+    "message": "Opdater login"
+  },
+  "inlineVault": {
+    "message": "Boks"
+  },
+  "inlinePasswordLabel": {
+    "message": "Adgangskode"
+  },
+  "inlineMoreOptions": {
+    "message": "Flere muligheder"
+  },
+  "vaultsAll": {
+    "message": "Alle"
+  },
+  "vaultsOpen": {
+    "message": "Låst op"
+  },
+  "vaultsLocked": {
+    "message": "Låst"
+  },
+  "vaultsCount": {
+    "message": "$1 poster"
+  },
+  "vaultsSwitchTo": {
+    "message": "Skift"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Bokse, der er forbundet til denne enhed. Nye poster gemmes i standardboksen, medmindre du vælger en anden. Hver boks har sit eget lager og sin egen hovedadgangskode; alle andre indstillinger deles."
+  },
+  "vaultsBehavior": {
+    "message": "Adfærd"
+  },
+  "vaultsCountDevice": {
+    "message": "$1 bokse på denne enhed"
+  },
+  "vaultsDefault": {
+    "message": "Standard"
+  },
+  "vaultsMakeDefault": {
+    "message": "Gør til standard"
+  },
+  "pkSaveTo": {
+    "message": "Gem adgangsnøgle"
+  },
+  "inlineAccount": {
+    "message": "Konto"
+  },
+  "inlineSite": {
+    "message": "Websted"
+  },
+  "detailEmail": {
+    "message": "E-mail"
+  },
+  "editorPasskeysLabel": {
+    "message": "Adgangsnøgler"
+  },
+  "editorPasskeysHint": {
+    "message": "Fjernelse træder i kraft, når du gemmer. For at tilføje en skal du åbne webstedet og oprette en adgangsnøgle i kontoindstillingerne; den gemmes her automatisk."
+  },
+  "editorPasskeysEmpty": {
+    "message": "Ingen adgangsnøgler til denne konto"
+  },
+  "editorPasskeyRemove": {
+    "message": "Fjern adgangsnøgle"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "Adgangsnøglen virker ikke længere til $1 via Open Password. Fjern den også i webstedets kontoindstillinger."
+  },
+  "editorPasskeyAdd": {
+    "message": "Åbn webstedet for at tilføje en adgangsnøgle"
+  },
+  "emptyVaultTitle": {
+    "message": "Tøm boksen"
+  },
+  "emptyVaultDesc": {
+    "message": "Sletter permanent alle poster i en boks, inklusive papirkurven. Det synkroniserede lager tømmes også."
+  },
+  "emptyVaultButton": {
+    "message": "Tøm…"
+  },
+  "emptyStepWarn": {
+    "message": "Advarsel"
+  },
+  "emptyStepName": {
+    "message": "Boksens navn"
+  },
+  "emptyStepPassword": {
+    "message": "Hovedadgangskode"
+  },
+  "emptyWarn1": {
+    "message": "Alle logins, noter, 2FA-koder og adgangsnøgler i boksen slettes permanent."
+  },
+  "emptyWarn2": {
+    "message": "Sletningen synkroniseres til lageret, så andre enheder og teammedlemmer mister også posterne."
+  },
+  "emptyWarn3": {
+    "message": "Det kan ikke fortrydes. Eksportér først en sikkerhedskopi, hvis du kan få brug for noget."
+  },
+  "emptyTypeName": {
+    "message": "Skriv boksens navn for at fortsætte: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Angiv hovedadgangskoden til $1 for at bekræfte."
+  },
+  "emptyNext": {
+    "message": "Næste"
+  },
+  "emptyConfirm": {
+    "message": "Tøm boksen"
+  },
+  "emptyNameMismatch": {
+    "message": "Boksens navn stemmer ikke."
+  },
+  "emptyVaultDone": {
+    "message": "Boksen er tømt."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Opdater favicons"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Indlæser webstedsikoner igen. De kommer fra Chromes cache; besøg webstedet én gang, hvis ikonet stadig mangler."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Favicons er opdateret."
+  },
+  "settingsLanguage": {
+    "message": "Sprog"
+  },
+  "settingsLanguageDesc": {
+    "message": "Sprog for udvidelsens brugerflade."
+  },
+  "settingsLanguageAuto": {
+    "message": "Automatisk (browserens sprog)"
+  }
+}

@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "Editar"
+  },
+  "genLength": {
+    "message": "Comprimento"
+  },
+  "settingsHeading": {
+    "message": "Configurações"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Gerenciador de senhas de conhecimento zero no cliente com sincronização GitHub e TOTP."
+  },
+  "cmdOpenPopup": {
+    "message": "Abrir Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "Preencher automaticamente na guia ativa"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Configurações"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "ok": {
+    "message": "Aceptar"
+  },
+  "close": {
+    "message": "Fechar"
+  },
+  "closeWithEsc": {
+    "message": "Fechar (Esc)"
+  },
+  "show": {
+    "message": "Mostrar"
+  },
+  "hide": {
+    "message": "Ocultar"
+  },
+  "copy": {
+    "message": "Copiar"
+  },
+  "copied": {
+    "message": "Copiado"
+  },
+  "save": {
+    "message": "Salvar"
+  },
+  "update": {
+    "message": "Atualizar"
+  },
+  "edit": {
+    "message": "Editar"
+  },
+  "delete": {
+    "message": "Excluir"
+  },
+  "reset": {
+    "message": "Redefinir"
+  },
+  "unlock": {
+    "message": "Desbloquear"
+  },
+  "fill": {
+    "message": "Preencher"
+  },
+  "signIn": {
+    "message": "Entrar"
+  },
+  "useThisPassword": {
+    "message": "Usar esta senha"
+  },
+  "regenerate": {
+    "message": "Gerar novamente"
+  },
+  "excludeAmbiguous": {
+    "message": "Sem ambíguos"
+  },
+  "passwordStrengthAria": {
+    "message": "Força da senha: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Muito fraca"
+  },
+  "strengthWeak": {
+    "message": "Fraca"
+  },
+  "strengthMedium": {
+    "message": "Média"
+  },
+  "strengthStrong": {
+    "message": "Forte"
+  },
+  "strengthVeryStrong": {
+    "message": "Muito forte"
+  },
+  "entropyBits": {
+    "message": "~$1 bits"
+  },
+  "inlineNoFields": {
+    "message": "Nenhum campo preenchível encontrado nesta página."
+  },
+  "inlineFilled": {
+    "message": "Preenchido"
+  },
+  "inlineTotpCopied": {
+    "message": "Código 2FA copiado para a área de transferência"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · desbloquear"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 contas"
+  },
+  "inlineNoUsername": {
+    "message": "(sem usuário)"
+  },
+  "inlineHideForSession": {
+    "message": "Não mostrar para $1 nesta sessão"
+  },
+  "inlineOtherAccounts": {
+    "message": "Outras contas ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Senha atualizada"
+  },
+  "inlineSavedToVault": {
+    "message": "Salvo no cofre"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Atualizar senha?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Salvar senha?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Senha mestra para salvar"
+  },
+  "inlineNeverOnSite": {
+    "message": "Nunca neste site"
+  },
+  "inlineNotNow": {
+    "message": "Agora não"
+  },
+  "genNoPasswordField": {
+    "message": "Campo de senha não encontrado."
+  },
+  "genTitle": {
+    "message": "Sugestão de senha forte"
+  },
+  "genSubCopy": {
+    "message": "Preenche, copia e salva ao cadastrar"
+  },
+  "genSubNoCopy": {
+    "message": "Preenche e salva ao cadastrar"
+  },
+  "genUsePasswordTitle": {
+    "message": "Usar esta senha"
+  },
+  "genFilled": {
+    "message": "Preenchida"
+  },
+  "genFilledAndCopied": {
+    "message": "Preenchida e copiada"
+  },
+  "genUse": {
+    "message": "Usar"
+  },
+  "otpClickToFill": {
+    "message": "Clique para preencher"
+  },
+  "otpNoCodeField": {
+    "message": "Campo de código não encontrado nesta página."
+  },
+  "otpFilled": {
+    "message": "Código preenchido"
+  },
+  "otpTitle": {
+    "message": "Código de autenticação em dois fatores"
+  },
+  "otpMasterPwToView": {
+    "message": "Senha mestra para ver o código"
+  },
+  "pkSavedToVault": {
+    "message": "Passkey salva no cofre"
+  },
+  "pkSignedIn": {
+    "message": "Entrou com passkey"
+  },
+  "pkSavePrompt": {
+    "message": "Salvar passkey?"
+  },
+  "pkSignInTitle": {
+    "message": "Entrar com passkey"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · cofre bloqueado"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Senha mestra"
+  },
+  "pkSaveDescription": {
+    "message": "A passkey é criptografada, salva no seu cofre e sincronizada entre seus dispositivos."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Usar outro dispositivo"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "Nenhuma passkey no cofre para este site."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Usar outro dispositivo ou chave de segurança"
+  },
+  "totpSecondsLeft": {
+    "message": "$1 segundos restantes"
+  },
+  "totpSecondsShort": {
+    "message": "$1 s"
+  },
+  "totpCopyCode": {
+    "message": "Copiar código 2FA"
+  },
+  "storageLocalTitle": {
+    "message": "Este dispositivo"
+  },
+  "storageLocalSub": {
+    "message": "Sem sincronização"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Repo privado"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / autoalojado"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Desktop"
+  },
+  "storageDesktopSub": {
+    "message": "Sincronização local"
+  },
+  "storageLocalNotice": {
+    "message": "La bóveda se guarda cifrada solo en este navegador. No se sincroniza; borrar los datos del navegador eliminará la bóveda."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Repo privado"
+  },
+  "storageRepoPlaceholder": {
+    "message": "usuario/boveda"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Token granular"
+  },
+  "storageGithubTokenHint": {
+    "message": "Conteúdo: leitura e escrita"
+  },
+  "storageBranchLabel": {
+    "message": "Rama"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "URL de GitLab"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Proyecto privado"
+  },
+  "storageGitlabProjectHint": {
+    "message": "grupo/proyecto"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Token de acceso al proyecto"
+  },
+  "storageGitlabTokenHint": {
+    "message": "alcance api, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "URL de la carpeta"
+  },
+  "storageUsernameLabel": {
+    "message": "Usuario"
+  },
+  "storagePasswordLabel": {
+    "message": "Contraseña"
+  },
+  "storageWebdavPassHint": {
+    "message": "contraseña de aplicación si es posible"
+  },
+  "storageDesktopNotice": {
+    "message": "Sigue funcionando con la caché cifrada local cuando la app de escritorio está cerrada; sincroniza automáticamente al abrirse."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "URL del servidor local"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Token de emparejamiento"
+  },
+  "storageOptionalHint": {
+    "message": "opcional"
+  },
+  "storageCurrentBadge": {
+    "message": "Actual"
+  },
+  "storageOriginDenied": {
+    "message": "Permissão de acesso negada para $1."
+  },
+  "storageChangeTitle": {
+    "message": "Alterar armazenamento"
+  },
+  "storageCurrentLabel": {
+    "message": "Atual:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Mover cofre para $1?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "Se desactivará la sincronización; la bóveda permanecerá solo en este dispositivo. La copia cifrada anterior no se eliminará."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Todas las entradas cifradas se subirán al nuevo almacenamiento. La copia anterior no se eliminará; deberás conectar tus otros dispositivos."
+  },
+  "storageMoveAction": {
+    "message": "Mover"
+  },
+  "storageMasterPwHint": {
+    "message": "para confirmar"
+  },
+  "storageMoving": {
+    "message": "Movendo…"
+  },
+  "storageMoveButton": {
+    "message": "Mover cofre"
+  },
+  "resetDeviceTitle": {
+    "message": "Redefinir este dispositivo?"
+  },
+  "resetDeviceMsg": {
+    "message": "Se borrarán la caché local y la configuración de este dispositivo. La bóveda remota no se ve afectada."
+  },
+  "vaultLocked": {
+    "message": "Cofre bloqueado"
+  },
+  "desktopOnline": {
+    "message": "● Servidor desktop conectado"
+  },
+  "desktopOffline": {
+    "message": "○ Desktop offline (cache local)"
+  },
+  "derivingKey": {
+    "message": "Derivando chave (600.000 rodadas PBKDF2)…"
+  },
+  "resetThisDevice": {
+    "message": "Redefinir este dispositivo"
+  },
+  "setupPasswordsMismatch": {
+    "message": "As senhas não coincidem."
+  },
+  "setupZeroKnowledge": {
+    "message": "Gerenciador de senhas conhecimento zero"
+  },
+  "setupStorageLocation": {
+    "message": "Local de armazenamento"
+  },
+  "setupCryptoNote": {
+    "message": "Todos os dados são criptografados no seu dispositivo."
+  },
+  "setupTitle": {
+    "message": "Configuração de $1"
+  },
+  "setupNewVault": {
+    "message": "Novo cofre"
+  },
+  "setupExistingVault": {
+    "message": "Cofre existente"
+  },
+  "setupMasterPwHint": {
+    "message": "pelo menos 12 caracteres"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Senha mestra (repetir)"
+  },
+  "setupMasterPwWarning": {
+    "message": "Sua senha mestra nunca é enviada a lugar nenhum e não pode ser recuperada."
+  },
+  "setupDerivingKey": {
+    "message": "Derivando chave…"
+  },
+  "setupCreateVault": {
+    "message": "Criar cofre"
+  },
+  "setupConnectVault": {
+    "message": "Conectar ao cofre"
+  },
+  "healthTitle": {
+    "message": "Saúde das senhas"
+  },
+  "healthAnalyzedCount": {
+    "message": "$1 entradas com senha analisadas"
+  },
+  "healthWeakTitle": {
+    "message": "Senhas fracas ($1)"
+  },
+  "healthNoWeak": {
+    "message": "Nenhuma senha fraca encontrada."
+  },
+  "healthReusedTitle": {
+    "message": "Senhas reutilizadas ($1 grupos)"
+  },
+  "healthNoReused": {
+    "message": "Todas as senhas são únicas."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 contas usam a mesma senha"
+  },
+  "healthMissing2faTitle": {
+    "message": "Sem 2FA (TOTP / Passkey) ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "Todas as contas têm 2FA ou Passkey."
+  },
+  "healthEditArrow": {
+    "message": "Editar →"
+  },
+  "editorNotTotpQr": {
+    "message": "El código QR encontrado no es un código 2FA (otpauth)."
+  },
+  "editorNoActiveTab": {
+    "message": "No se encontró la pestaña activa."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Título"
+  },
+  "editorRemoveFavorite": {
+    "message": "Quitar de favoritos"
+  },
+  "editorAddFavorite": {
+    "message": "Añadir a favoritos"
+  },
+  "editorUsernameLabel": {
+    "message": "Usuário / e-mail"
+  },
+  "editorGeneratePassword": {
+    "message": "Gerar senha"
+  },
+  "editorWebsitesLabel": {
+    "message": "Sites"
+  },
+  "editorWebsitesHint": {
+    "message": "una dirección por línea"
+  },
+  "editorTotpLabel": {
+    "message": "Autenticación en dos pasos"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// o Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "Escanear QR de la pantalla"
+  },
+  "editorScanQrPage": {
+    "message": "Escanear código QR en la página"
+  },
+  "editorPickQrPage": {
+    "message": "o seleccionar QR en la página / dibujar un área"
+  },
+  "editorNotesLabel": {
+    "message": "Notas"
+  },
+  "editorAddToVault": {
+    "message": "Adicionar ao cofre"
+  },
+  "filterAll": {
+    "message": "Todas as entradas"
+  },
+  "filterFav": {
+    "message": "Favoritos"
+  },
+  "filterTotp": {
+    "message": "Autenticación 2FA"
+  },
+  "filterTrash": {
+    "message": "Lixeira"
+  },
+  "sortUpdated": {
+    "message": "Última atualização"
+  },
+  "sortTitle": {
+    "message": "Por nome"
+  },
+  "sortCreated": {
+    "message": "Criação"
+  },
+  "relJustNow": {
+    "message": "agora mesmo"
+  },
+  "detailRestore": {
+    "message": "Restaurar"
+  },
+  "detailPermanentDelete": {
+    "message": "Excluir permanentemente"
+  },
+  "detailMore": {
+    "message": "Mais"
+  },
+  "detailCopyPassword": {
+    "message": "Copiar senha"
+  },
+  "detailUsername": {
+    "message": "Usuário"
+  },
+  "detailPasskey": {
+    "message": "Chave de acesso"
+  },
+  "detailTotp": {
+    "message": "Código de un solo uso"
+  },
+  "detailPasswordStrength": {
+    "message": "Seguridad"
+  },
+  "detailWebsite": {
+    "message": "Site"
+  },
+  "detailOpenInNewTab": {
+    "message": "Abrir em nova guia"
+  },
+  "detailPasswordHistory": {
+    "message": "Histórico de senhas ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Clique para copiar"
+  },
+  "detailLastModified": {
+    "message": "Última modificação"
+  },
+  "detailCreated": {
+    "message": "Criado"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "Excluir \"$1\" permanentemente?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "Mover \"$1\" para a lixeira?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "La entrada se eliminará definitivamente. Esta acción no se puede deshacer."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "La entrada se moverá a la papelera; podrás restaurarla o eliminarla más tarde."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "Mover a la papelera"
+  },
+  "ctxFillPage": {
+    "message": "Rellenar en la página"
+  },
+  "ctxCopyUsername": {
+    "message": "Copiar usuario"
+  },
+  "ctxCopyTotp": {
+    "message": "Copiar código 2FA"
+  },
+  "ctxOpenSite": {
+    "message": "Abrir sitio"
+  },
+  "vaultNewEntry": {
+    "message": "Nova entrada"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Buscar entradas"
+  },
+  "vaultMenu": {
+    "message": "Menú"
+  },
+  "vaultDesktopConnected": {
+    "message": "Escritorio conectado"
+  },
+  "vaultLastSync": {
+    "message": "Última sinc. $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Aún sin sincronizar"
+  },
+  "vaultSyncNow": {
+    "message": "Sincronizar ahora"
+  },
+  "vaultLock": {
+    "message": "Bloquear"
+  },
+  "vaultSettings": {
+    "message": "Configurações"
+  },
+  "vaultAutoSubmit": {
+    "message": "Enviar automáticamente al rellenar"
+  },
+  "vaultFilterAria": {
+    "message": "Filtro"
+  },
+  "vaultTagsGroup": {
+    "message": "Etiquetas"
+  },
+  "vaultSortAria": {
+    "message": "Ordenar"
+  },
+  "vaultSortTitle": {
+    "message": "Ordenar: $1"
+  },
+  "vaultForThisSite": {
+    "message": "Para este site"
+  },
+  "vaultResultsCount": {
+    "message": "Resultados · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Nenhuma entrada correspondente"
+  },
+  "vaultNoEntries": {
+    "message": "Nenhuma entrada ainda"
+  },
+  "vaultTabGenerator": {
+    "message": "Gerar senha"
+  },
+  "vaultTabSecurity": {
+    "message": "Segurança"
+  },
+  "vaultGenSubtitle": {
+    "message": "Generada en tu dispositivo con aleatoriedad criptográfica"
+  },
+  "vaultSelectEntry": {
+    "message": "Selecione uma entrada"
+  },
+  "vaultOrAddNew": {
+    "message": "ou adicione uma nova com +"
+  },
+  "optionsCloseTab": {
+    "message": "Fechar guia"
+  },
+  "settingsBackToVault": {
+    "message": "← Voltar ao cofre"
+  },
+  "settingsTabGeneral": {
+    "message": "Geral"
+  },
+  "settingsTabSecurity": {
+    "message": "Segurança"
+  },
+  "settingsTabImport": {
+    "message": "Importar"
+  },
+  "settingsTabExport": {
+    "message": "Exportar"
+  },
+  "settingsTabStorage": {
+    "message": "Armazenamento"
+  },
+  "settingsTabDevice": {
+    "message": "Dispositivo"
+  },
+  "autoLockNever": {
+    "message": "Hasta bloquear (desactivado)"
+  },
+  "autoLock1m": {
+    "message": "1 minuto"
+  },
+  "autoLock5m": {
+    "message": "5 minutos"
+  },
+  "autoLock15m": {
+    "message": "15 minutos"
+  },
+  "autoLock30m": {
+    "message": "30 minutos"
+  },
+  "autoLock60m": {
+    "message": "60 minutos"
+  },
+  "clipOff": {
+    "message": "Desactivado"
+  },
+  "clip15s": {
+    "message": "15 segundos"
+  },
+  "clip30s": {
+    "message": "30 segundos"
+  },
+  "clip60s": {
+    "message": "60 segundos"
+  },
+  "settingsImportEmpty": {
+    "message": "No se encontraron entradas para importar en el archivo."
+  },
+  "settingsImportSuccess": {
+    "message": "$1 entradas importadas correctamente."
+  },
+  "settingsNewPwTooShort": {
+    "message": "La nueva contraseña maestra debe tener al menos 12 caracteres."
+  },
+  "settingsNewPwMismatch": {
+    "message": "Las nuevas contraseñas no coinciden."
+  },
+  "settingsRekeySuccess": {
+    "message": "Contraseña maestra actualizada y bóveda recifrada."
+  },
+  "settingsResetMsg": {
+    "message": "Se borrarán la caché cifrada y la sesión del navegador. La bóveda remota no se borra; si usas bóveda local, se perderán los datos."
+  },
+  "settingsResetConfirm": {
+    "message": "Restablecer dispositivo"
+  },
+  "settingsLocalVault": {
+    "message": "Bóveda local"
+  },
+  "settingsTheme": {
+    "message": "Tema"
+  },
+  "settingsThemeAuto": {
+    "message": "Automático"
+  },
+  "settingsThemeDark": {
+    "message": "Escuro"
+  },
+  "settingsThemeLight": {
+    "message": "Claro"
+  },
+  "settingsAutofill": {
+    "message": "Preenchimento automático"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Rellenar credenciales"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Rellena rápidamente usuarios y contraseñas con la tarjeta integrada."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "Rellenar 2FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Sugiere automáticamente códigos de un solo uso en campos 2FA."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "Copiar código 2FA automáticamente"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "Copia el código 2FA al portapapeles tras rellenar el inicio de sesión."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Pulsa automáticamente el botón de inicio de sesión tras rellenar."
+  },
+  "settingsAutoSave": {
+    "message": "Guardado automático"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Mostrar aviso de guardar y actualizar"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Pregunta si guardar en la bóveda al detectar un nuevo inicio de sesión o cambio."
+  },
+  "settingsAutoSuggest": {
+    "message": "Sugerencias de contraseña"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Sugerir contraseñas al registrarse"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Muestra la tarjeta de contraseña segura en campos de nueva contraseña."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Copiar contraseña generada"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Copia automáticamente al portapapeles las contraseñas rellenadas."
+  },
+  "settingsPasskeys": {
+    "message": "Chaves de acesso"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Guardar passkeys"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Ofrece guardar en la bóveda cuando los sitios creen una passkey."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Iniciar sesión con passkey"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Ofrece autenticación en un clic con tus passkeys guardadas."
+  },
+  "settingsAppearance": {
+    "message": "Apariencia"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Mostrar iconos de sitios (favicons)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Muestra los iconos desde la caché local del navegador."
+  },
+  "settingsPauseListTitle": {
+    "message": "Lista de pausa"
+  },
+  "settingsPauseListSub": {
+    "message": "Dominios donde no se ejecutará autocompletar ni guardado"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://ejemplo.com"
+  },
+  "settingsAddDomain": {
+    "message": "Añadir dominio"
+  },
+  "settingsRemoveHostAria": {
+    "message": "Eliminar $1"
+  },
+  "settingsShortcuts": {
+    "message": "Atajos de teclado"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Sin asignar"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Configurar atajos"
+  },
+  "settingsAutoLock": {
+    "message": "Bloqueo automático"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "La bóveda permanece abierta hasta que la bloquees."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "La bóveda se bloquea tras el periodo de inactividad."
+  },
+  "settingsAutoLockAria": {
+    "message": "Duración del bloqueo automático"
+  },
+  "settingsClipboardClear": {
+    "message": "Limpiar portapapeles"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Las contraseñas o códigos TOTP copiados se borran tras el tiempo indicado."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Duración de limpieza del portapapeles"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Cambiar contraseña maestra"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Contraseña maestra actual"
+  },
+  "settingsNewMasterPw": {
+    "message": "Nueva contraseña maestra"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Nueva contraseña (repetir)"
+  },
+  "settingsImportTitle": {
+    "message": "Importar desde otro gestor"
+  },
+  "settingsImportDesc": {
+    "message": "Selecciona tu archivo de Proton Pass, Bitwarden, Chrome / Edge u Open Password. Los códigos TOTP y etiquetas se importan automáticamente."
+  },
+  "settingsChooseFile": {
+    "message": "Escolher arquivo (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Exportar cofre ($1 entradas)"
+  },
+  "settingsExportDesc": {
+    "message": "Todas tus entradas se descargan en CSV o JSON sin cifrar. Guarda el archivo en un lugar seguro."
+  },
+  "settingsDownloadCsv": {
+    "message": "Baixar CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "Baixar JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Almacenamiento y sincronización"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "Puedes mover la bóveda a GitHub, GitLab, WebDAV, Escritorio o almacenamiento local."
+  },
+  "settingsDangerZone": {
+    "message": "Zona de perigo"
+  },
+  "settingsResetDesc": {
+    "message": "Borra la caché local y la configuración guardada en el navegador."
+  },
+  "errMasterPwMin": {
+    "message": "La contraseña maestra debe tener al menos 12 caracteres."
+  },
+  "errLocalOnlyNew": {
+    "message": "La opción \"Este dispositivo\" solo se puede usar al crear una bóveda nueva."
+  },
+  "errNoWriteAccess": {
+    "message": "Esta cuenta no tiene permiso de escritura en el almacenamiento."
+  },
+  "errNoWriteAccessNew": {
+    "message": "Esta cuenta no tiene permiso de escritura en el nuevo almacenamiento."
+  },
+  "errTargetVaultExists": {
+    "message": "Ya existe una bóveda en el almacenamiento seleccionado. Elige un repositorio o carpeta vacía."
+  },
+  "errEntryNotFound": {
+    "message": "Entrada no encontrada."
+  },
+  "errTabUrlReadFailed": {
+    "message": "No se pudo leer la URL de la pestaña. Recarga la página e inténtalo de nuevo."
+  },
+  "errEntrySiteMismatch": {
+    "message": "Esta entrada no coincide con la dirección del sitio actual."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "Por seguridad, el autocompletado solo funciona en páginas HTTPS."
+  },
+  "errPasskeyNotFound": {
+    "message": "Passkey no encontrada."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "Esta passkey no está permitida por el sitio."
+  },
+  "errPageNotAutofillable": {
+    "message": "No se puede rellenar en esta página."
+  },
+  "errAutoLockRange": {
+    "message": "Debe ser 0 (desactivado) o entre 1 y 240 minutos."
+  },
+  "errClipboardRange": {
+    "message": "Debe ser 0 (desactivado) o entre 10 y 300 segundos."
+  },
+  "errInvalidDomain": {
+    "message": "Introduce un dominio válido (p. ej., ejemplo.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "Esta entrada no tiene 2FA."
+  },
+  "errQrNotFoundInArea": {
+    "message": "No se encontró ningún código QR en el área seleccionada."
+  },
+  "errQrCaptureFailed": {
+    "message": "No se pudo capturar la pantalla. Haz clic en el icono de la extensión e inténtalo de nuevo."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "No se pudo capturar esta página. (No funciona en páginas internas de Chrome.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "Datos de captura de pantalla no válidos."
+  },
+  "errBackgroundNoResponse": {
+    "message": "No se recibió respuesta del servicio en segundo plano."
+  },
+  "qrPickerTip": {
+    "message": "Clique no código QR ou desenhe uma área · Esc para cancelar"
+  },
+  "vaultDefaultName": {
+    "message": "Pessoal"
+  },
+  "errVaultDefaultRemove": {
+    "message": "O primeiro cofre só pode ser removido redefinindo o dispositivo."
+  },
+  "vaultsTitle": {
+    "message": "Cofres"
+  },
+  "vaultsAdd": {
+    "message": "Adicionar cofre"
+  },
+  "vaultsAddHint": {
+    "message": "Conecte outro cofre, por exemplo um cofre de equipe compartilhado no mesmo armazenamento."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Nome do cofre, ex.: Equipe"
+  },
+  "vaultsRemove": {
+    "message": "Remover deste dispositivo"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "Remover “$NAME$” deste dispositivo? Os dados no armazenamento não são excluídos.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Renomear"
+  },
+  "vaultsNotSetUp": {
+    "message": "Não configurado"
+  },
+  "vaultsCancelAdd": {
+    "message": "Cancelar"
+  },
+  "vaultsActive": {
+    "message": "Ativo"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "Pesquisar em todos os cofres"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "Ao trocar de cofre, os outros permanecem desbloqueados e os logins são preenchidos a partir de todos os cofres desbloqueados."
+  },
+  "inlineSaveLogin": {
+    "message": "Salvar login"
+  },
+  "inlineUpdateLogin": {
+    "message": "Atualizar login"
+  },
+  "inlineVault": {
+    "message": "Cofre"
+  },
+  "inlinePasswordLabel": {
+    "message": "Senha"
+  },
+  "inlineMoreOptions": {
+    "message": "Mais opções"
+  },
+  "vaultsAll": {
+    "message": "Todos"
+  },
+  "vaultsOpen": {
+    "message": "Desbloqueado"
+  },
+  "vaultsLocked": {
+    "message": "Bloqueado"
+  },
+  "vaultsCount": {
+    "message": "$1 itens"
+  },
+  "vaultsSwitchTo": {
+    "message": "Trocar"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Cofres conectados a este dispositivo. Novos itens vão para o cofre padrão, a menos que você escolha outro. Cada cofre tem seu próprio armazenamento e senha mestra; todas as outras configurações são compartilhadas."
+  },
+  "vaultsBehavior": {
+    "message": "Comportamento"
+  },
+  "vaultsCountDevice": {
+    "message": "$1 cofres neste dispositivo"
+  },
+  "vaultsDefault": {
+    "message": "Padrão"
+  },
+  "vaultsMakeDefault": {
+    "message": "Tornar padrão"
+  },
+  "pkSaveTo": {
+    "message": "Salvar chave de acesso"
+  },
+  "inlineAccount": {
+    "message": "Conta"
+  },
+  "inlineSite": {
+    "message": "Site"
+  },
+  "detailEmail": {
+    "message": "E-mail"
+  },
+  "editorPasskeysLabel": {
+    "message": "Chaves de acesso"
+  },
+  "editorPasskeysHint": {
+    "message": "A remoção entra em vigor ao salvar. Para adicionar, abra o site e crie uma chave de acesso nas configurações da conta; ela será salva aqui automaticamente."
+  },
+  "editorPasskeysEmpty": {
+    "message": "Nenhuma chave de acesso nesta conta"
+  },
+  "editorPasskeyRemove": {
+    "message": "Remover chave de acesso"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "Esta chave de acesso deixará de funcionar para $1 pelo Open Password. Remova-a também nas configurações da conta do site."
+  },
+  "editorPasskeyAdd": {
+    "message": "Abrir o site para adicionar uma chave de acesso"
+  },
+  "emptyVaultTitle": {
+    "message": "Esvaziar cofre"
+  },
+  "emptyVaultDesc": {
+    "message": "Exclui permanentemente todos os itens de um cofre, incluindo a lixeira. O armazenamento sincronizado também é esvaziado."
+  },
+  "emptyVaultButton": {
+    "message": "Esvaziar…"
+  },
+  "emptyStepWarn": {
+    "message": "Aviso"
+  },
+  "emptyStepName": {
+    "message": "Nome do cofre"
+  },
+  "emptyStepPassword": {
+    "message": "Senha mestra"
+  },
+  "emptyWarn1": {
+    "message": "Todos os logins, notas, códigos 2FA e chaves de acesso deste cofre são excluídos permanentemente."
+  },
+  "emptyWarn2": {
+    "message": "A exclusão é sincronizada com o armazenamento, então outros dispositivos e membros da equipe também perdem esses itens."
+  },
+  "emptyWarn3": {
+    "message": "Isso não pode ser desfeito. Exporte um backup antes, caso possa precisar de algo."
+  },
+  "emptyTypeName": {
+    "message": "Para continuar, digite o nome do cofre: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Digite a senha mestra de $1 para confirmar."
+  },
+  "emptyNext": {
+    "message": "Avançar"
+  },
+  "emptyConfirm": {
+    "message": "Esvaziar cofre"
+  },
+  "emptyNameMismatch": {
+    "message": "O nome do cofre não corresponde."
+  },
+  "emptyVaultDone": {
+    "message": "O cofre foi esvaziado."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Atualizar favicons"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Recarrega os ícones dos sites. Eles vêm do cache do Chrome; visite o site uma vez se o ícone ainda estiver faltando."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Favicons atualizados."
+  },
+  "settingsLanguage": {
+    "message": "Idioma"
+  },
+  "settingsLanguageDesc": {
+    "message": "Idioma da interface da extensão."
+  },
+  "settingsLanguageAuto": {
+    "message": "Automático (idioma do navegador)"
+  }
+}

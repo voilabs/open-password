@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Keamanan",
+  "menuIntro": "Kata sandi utama Anda tidak pernah keluar dari perangkat Anda.",
+  "metaTitle": "Keamanan dan enkripsi | Open Password",
+  "metaDescription": "Open Password mengenkripsi brankas Anda dengan AES-256-GCM dan menurunkan kuncinya dengan PBKDF2 sebanyak 600.000 putaran. Tanpa server, tanpa akun. Tidak ada selain Anda yang bisa membukanya.",
+  "h1": "Anda memegang kunci, brankas tetap terkunci.",
+  "lead": "Brankas Anda dienkripsi di perangkat Anda dengan kunci yang diturunkan dari kata sandi utama Anda. Baru setelah itu brankas disimpan ke mana pun.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Enkripsi",
+      "short": "AES-256-GCM dan PBKDF2 dengan 600.000 putaran.",
+      "metaTitle": "Enkripsi AES-256-GCM dan PBKDF2 | Open Password",
+      "metaDescription": "Open Password mengenkripsi brankas Anda dengan AES-256-GCM. Kunci diturunkan dari kata sandi utama Anda dengan PBKDF2 sebanyak 600.000 putaran, di perangkat Anda sebelum disimpan.",
+      "h1": "Enkripsi dulu, baru simpan.",
+      "lead": "Brankas Anda dienkripsi di perangkat Anda dengan kunci yang diturunkan dari kata sandi utama Anda. Baru setelah itu brankas disimpan ke mana pun.",
+      "sections": [
+        {
+          "h": "Kunci: PBKDF2, 600.000 putaran",
+          "p": "Kata sandi utama Anda tidak digunakan langsung sebagai kunci. Sebuah kunci diturunkan darinya menggunakan PBKDF2 sebanyak 600.000 putaran. Putaran ini membuat setiap tebakan menjadi lambat dan mahal bagi siapa pun yang mencoba menebak kata sandi utama Anda."
+        },
+        {
+          "h": "Brankas: AES-256-GCM",
+          "p": "Brankas dienkripsi dengan kunci ini menggunakan AES-256-GCM. Mode GCM juga memeriksa apakah data terenkripsi telah diubah, sehingga brankas yang dimodifikasi dapat terdeteksi."
+        },
+        {
+          "h": "Enkripsi berlangsung di perangkat Anda",
+          "p": "Semua ini berlangsung di perangkat Anda. Hanya file terenkripsi yang dikirim ke penyimpanan, baik itu peramban maupun server Anda sendiri."
+        }
+      ],
+      "faq": [
+        [
+          "Apakah kata sandi utama saya disimpan di mana pun?",
+          "Tidak. Kata sandi utama Anda tidak pernah keluar dari perangkat Anda dan tidak disimpan di mana pun."
+        ],
+        [
+          "Untuk apa 600.000 putaran PBKDF2 itu?",
+          "Putaran tersebut sengaja memperlambat penurunan kunci, sehingga menemukan kata sandi utama dengan cara coba-coba menjadi jauh lebih sulit."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Desain tanpa server",
+      "short": "Tanpa server, tanpa akun, tidak ada yang bisa membukanya.",
+      "metaTitle": "Pengelola kata sandi tanpa server | Open Password",
+      "metaDescription": "Tidak ada server atau sistem akun di balik Open Password. Kata sandi utama Anda tidak keluar dari perangkat Anda, dan tidak ada selain Anda yang bisa membuka brankas Anda, termasuk pengembang.",
+      "h1": "Tanpa server. Tanpa akun. Hanya Anda.",
+      "lead": "Tidak ada server atau sistem akun di balik Open Password. Itulah mengapa tidak ada selain Anda yang bisa membuka brankas Anda, termasuk pengembang.",
+      "sections": [
+        {
+          "h": "Anda tidak perlu membuat akun",
+          "p": "Anda tidak perlu mendaftar untuk menggunakan Open Password. Anda cukup menetapkan kata sandi utama, dan brankas Anda terbuka dengannya."
+        },
+        {
+          "h": "Pengembang pun tidak bisa membukanya",
+          "p": "Kata sandi utama Anda tidak pernah keluar dari perangkat Anda dan tidak disimpan di mana pun, sehingga kunci brankas Anda hanya ada pada Anda. Pengembang tidak memiliki brankas yang dapat mereka buka."
+        },
+        {
+          "h": "Ada konsekuensinya",
+          "p": "Jika Anda lupa kata sandi utama Anda, tidak ada cara untuk memulihkan brankas Anda. Tidak ada email reset dan tidak ada layanan bantuan, jadi kami sarankan mencatat kata sandi utama Anda di tempat yang aman."
+        }
+      ],
+      "faq": [
+        [
+          "Apa yang terjadi jika saya lupa kata sandi utama?",
+          "Tidak ada cara untuk memulihkan brankas Anda. Kata sandi utama Anda tidak disimpan di mana pun, sehingga tidak ada yang dapat meresetnya."
+        ],
+        [
+          "Apakah saya perlu membuat akun?",
+          "Tidak. Tidak ada server atau sistem akun di baliknya."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Sumber terbuka",
+      "short": "Berlisensi MIT. Tanpa iklan, pelacak, atau pengumpulan data.",
+      "metaTitle": "Pengelola kata sandi sumber terbuka (MIT) | Open Password",
+      "metaDescription": "Open Password adalah pengelola kata sandi sumber terbuka di bawah lisensi MIT. Tanpa iklan, tanpa pelacak, tanpa pengumpulan data. Siapa pun dapat memeriksa kodenya.",
+      "h1": "Sumber terbuka. Tanpa iklan. Tanpa pelacak.",
+      "lead": "Open Password adalah sumber terbuka di bawah lisensi MIT: tanpa iklan, tanpa pelacak, tanpa pengumpulan data.",
+      "sections": [
+        {
+          "h": "Siapa pun dapat melihat kodenya",
+          "p": "Menjadi sumber terbuka berarti siapa pun dapat memeriksa cara kerja Open Password. Anda, atau seseorang yang Anda percaya, dapat memastikan bahwa enkripsinya bekerja sesuai klaim."
+        },
+        {
+          "h": "Lisensi MIT",
+          "p": "MIT adalah salah satu lisensi sumber terbuka yang paling permisif. Anda dapat menggunakan, memodifikasi, dan mendistribusikan kodenya."
+        },
+        {
+          "h": "Tanpa iklan, tanpa pelacak, tanpa pengumpulan data",
+          "p": "Open Password tidak melacak Anda, tidak mengumpulkan data penggunaan, dan tidak menampilkan iklan. Gratis."
+        }
+      ],
+      "faq": [
+        [
+          "Apakah Open Password benar-benar gratis?",
+          "Ya. Ini adalah proyek sumber terbuka di bawah lisensi MIT, tanpa iklan, tanpa pelacak, dan tanpa pengumpulan data."
+        ],
+        [
+          "Di mana saya bisa melihat kode sumbernya?",
+          "Kode sumbernya terbuka. Anda dapat mengaksesnya melalui tautan GitHub di situs ini."
+        ]
+      ]
+    }
+  ]
+}

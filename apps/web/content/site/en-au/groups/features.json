@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Features",
+  "menuIntro": "Passwords, passkeys and 2FA codes in one vault.",
+  "metaTitle": "Features | Open Password password manager",
+  "metaDescription": "Autofill, passkeys, 2FA codes, password generator, password health and multiple vaults. All Open Password features on one page.",
+  "h1": "Everything in one vault.",
+  "lead": "Open Password keeps your passwords, passkeys and 2FA codes in a single vault and fills them in for you when you sign in to sites.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Autofill",
+      "short": "Fills in your account on login pages with one tap.",
+      "metaTitle": "Password autofill | Open Password",
+      "metaDescription": "Open Password fills in your account with a small card on login pages and offers to save new logins. Works on Chrome, Edge, Brave, Android and iOS.",
+      "h1": "Let logins fill themselves in.",
+      "lead": "When you reach a login page, a small card opens. You pick your account and Open Password does the rest.",
+      "sections": [
+        {
+          "h": "A small card on login pages",
+          "p": "When you want to sign in to a site, Open Password shows the matching accounts from your vault in a small card. When you pick one, the username and password fields are filled in for you, so there is no need to copy and paste the password."
+        },
+        {
+          "h": "Offers to save new logins",
+          "p": "When you sign in to a site that is not in your vault, Open Password offers to save the login. Your vault fills itself as you go."
+        },
+        {
+          "h": "In the browser and on your phone",
+          "p": "Autofill works in the Chrome, Edge and Brave extension. The Android and iOS app connects to your phone's own autofill, so you use the same vault in apps too."
+        }
+      ],
+      "faq": [
+        [
+          "Which browsers does autofill work in?",
+          "There is a browser extension for Chrome, Edge and Brave."
+        ],
+        [
+          "Does it autofill on my phone too?",
+          "Yes. The Android and iOS app connects to your phone's autofill."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Passkeys",
+      "short": "Creates passkeys and signs in with them.",
+      "metaTitle": "Passkey manager | Open Password",
+      "metaDescription": "Open Password creates passkeys and signs in with them. Your passkeys sit in the same vault as your passwords, encrypted on your device.",
+      "h1": "Passwordless sign-in, same vault.",
+      "lead": "Open Password creates passkeys and signs in with them. Your passkeys sit next to your passwords, with the same encryption.",
+      "sections": [
+        {
+          "h": "What is a passkey?",
+          "p": "A passkey is a key that lets you sign in without typing a password. Instead of a password, you prove who you are to the site with a key held on your device, so it cannot be guessed or reused on another site."
+        },
+        {
+          "h": "Create, store, sign in",
+          "p": "On a site that supports passkeys, Open Password can create a new passkey and use it for later sign-ins. The passkey is saved in your vault, so it is not tied to a single device."
+        },
+        {
+          "h": "The same encryption as the rest of the vault",
+          "p": "Passkeys are encrypted on your device, just like passwords. Wherever you keep your vault, only encrypted files go there."
+        }
+      ],
+      "faq": [
+        [
+          "Where are my passkeys stored?",
+          "In the vault you chose, encrypted on your device: in the browser, a private repository, your own server or the desktop app."
+        ],
+        [
+          "Do I have to delete my password to use a passkey?",
+          "No. You can keep both a password and a passkey in the same vault."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "2FA codes",
+      "short": "Stores two-factor codes and adds them from a QR code.",
+      "metaTitle": "2FA code manager and authenticator | Open Password",
+      "metaDescription": "Open Password stores two-factor authentication (2FA) codes and can even add them from a QR code on the page. Your codes sit in the same vault as your passwords.",
+      "h1": "All your 2FA codes in one vault.",
+      "lead": "Open Password stores your two-factor authentication codes and can even add them from a QR code on the page.",
+      "sections": [
+        {
+          "h": "What is two-factor authentication?",
+          "p": "Two-factor authentication (2FA) asks for a second proof besides your password: usually a six-digit code that changes every 30 seconds. Even if your password is stolen, nobody can get into your account without this code."
+        },
+        {
+          "h": "Add from a QR code in one step",
+          "p": "When a site shows a QR code during 2FA setup, Open Password can read it from the page and add it. You do not need to take out your phone and scan it with a separate app."
+        },
+        {
+          "h": "Next to your password",
+          "p": "Your 2FA codes sit next to the matching account and are protected by the same encryption. Password health also finds accounts that have no 2FA."
+        }
+      ],
+      "faq": [
+        [
+          "Is it safe to keep 2FA codes in the same place as passwords?",
+          "The vault is encrypted with AES-256-GCM using a key derived from your master password, and your master password never leaves your device."
+        ],
+        [
+          "How do I add a QR code?",
+          "During 2FA setup, Open Password can read the QR code shown on the page directly."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Password generator",
+      "short": "Suggests strong passwords on sign-up forms.",
+      "metaTitle": "Strong password generator | Open Password",
+      "metaDescription": "Open Password suggests strong, unguessable passwords on sign-up forms and saves them to your vault. Using a different password for every site gets easy.",
+      "h1": "A new password for every site.",
+      "lead": "On sign-up forms, Open Password suggests a strong password. You do not have to remember it. Your vault does.",
+      "sections": [
+        {
+          "h": "Why a different password for every site?",
+          "p": "If you use the same password on several sites, a leak on one site exposes your other accounts too. A separate random password for each site breaks that chain."
+        },
+        {
+          "h": "A suggestion when you sign up",
+          "p": "When you create an account on a site, Open Password suggests a strong password in the password field. When you accept, it is filled into the form and saved to your vault."
+        },
+        {
+          "h": "The only password you need to remember",
+          "p": "All those random passwords stay in your vault. The only thing you need to keep in your head is your master password."
+        }
+      ],
+      "faq": [
+        [
+          "Can I change the suggested password?",
+          "Yes. You do not have to use the suggestion. You can save any password you like."
+        ],
+        [
+          "Does the generator also set my master password?",
+          "No. You choose your master password yourself, and it is stored nowhere."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Password health",
+      "short": "Finds weak, reused and 2FA-less passwords.",
+      "metaTitle": "Password security check | Open Password",
+      "metaDescription": "Open Password finds weak and reused passwords in your vault, and accounts without 2FA. It shows which account to strengthen first.",
+      "h1": "Find the weak links.",
+      "lead": "Open Password finds the weak and reused passwords in your vault, and the accounts that have no 2FA.",
+      "sections": [
+        {
+          "h": "Weak passwords",
+          "p": "Short or easily guessed passwords are the first ones attackers try. Password health lists them, and you can replace them with strong ones from the password generator."
+        },
+        {
+          "h": "Reused passwords",
+          "p": "Using the same password on several accounts spreads one leak across many of them. Password health shows the accounts that share a password together."
+        },
+        {
+          "h": "Accounts without 2FA",
+          "p": "Accounts with two-factor authentication turned off are exposed once the password is stolen. Password health flags these accounts too."
+        }
+      ],
+      "faq": [
+        [
+          "Does the check send my passwords to a server?",
+          "There is no server behind Open Password. Your vault is encrypted on your device."
+        ],
+        [
+          "What should I do after the check?",
+          "The best start is to change the password on the listed accounts and, where possible, turn on 2FA."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Multiple vaults",
+      "short": "Keep a personal vault and a team vault side by side.",
+      "metaTitle": "Personal and team vaults | Open Password",
+      "metaDescription": "Open Password keeps several vaults side by side, such as a personal vault and a team vault. Each vault lives in its own storage.",
+      "h1": "A personal vault, a team vault.",
+      "lead": "Keep several vaults side by side. Each one lives in its own storage, separate from the others.",
+      "sections": [
+        {
+          "h": "Keep them apart, use them together",
+          "p": "Create a separate vault to keep work accounts apart from personal ones. You use them all from the same app, but they never mix."
+        },
+        {
+          "h": "Each vault in its own storage",
+          "p": "Your personal vault can stay in this browser while your team vault lives in a shared GitHub repository or on a WebDAV server. You decide where each vault lives."
+        },
+        {
+          "h": "The same encryption",
+          "p": "Whichever vault it is, everything sent to storage is encrypted on your device first."
+        }
+      ],
+      "faq": [
+        [
+          "How many vaults can I have?",
+          "You can keep several vaults side by side, each in its own storage."
+        ],
+        [
+          "How do I share a team vault?",
+          "Keep the team vault in storage your team can reach, such as a private GitHub or GitLab repository."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Import and export",
+      "short": "Move over from Bitwarden, Proton Pass, Chrome and Edge.",
+      "metaTitle": "Import and export passwords | Open Password",
+      "metaDescription": "Open Password imports from Bitwarden, Proton Pass, Chrome and Edge, and exports as CSV or JSON. Switching password managers takes minutes.",
+      "h1": "Moving over takes a minute.",
+      "lead": "Open Password imports from Bitwarden, Proton Pass, Chrome and Edge, and exports as CSV or JSON.",
+      "sections": [
+        {
+          "h": "Supported sources",
+          "p": "You can bring the file you exported from Bitwarden, Proton Pass, Chrome or Edge into Open Password. We have written a separate migration guide for each source."
+        },
+        {
+          "h": "You are not locked in",
+          "p": "You can export your vault as CSV or JSON at any time. Your data is always in your hands."
+        },
+        {
+          "h": "Take care of the exported file",
+          "p": "Exported files are usually not encrypted. Remember to delete the file once the import is done."
+        }
+      ],
+      "faq": [
+        [
+          "Which apps can I import from?",
+          "Bitwarden, Proton Pass, Chrome and Edge."
+        ],
+        [
+          "Which formats can I export to?",
+          "CSV or JSON."
+        ]
+      ]
+    }
+  ]
+}

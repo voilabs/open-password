@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Stockage",
+  "menuIntro": "Vous choisissez où vit le coffre.",
+  "metaTitle": "Choisissez où stocker votre coffre | Open Password",
+  "metaDescription": "Open Password stocke votre coffre dans ce navigateur, dans votre dépôt GitHub ou GitLab privé, sur votre serveur WebDAV (Nextcloud, Synology) ou dans l'application de bureau.",
+  "h1": "Vous choisissez où vit le coffre.",
+  "lead": "Quel que soit votre choix, seuls des fichiers chiffrés y sont envoyés.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "Dans ce navigateur",
+      "short": "Rien ne part ailleurs : le coffre reste dans ce navigateur.",
+      "metaTitle": "Stocker le coffre dans le navigateur | Open Password",
+      "metaDescription": "Open Password peut stocker votre coffre uniquement dans ce navigateur. Le coffre n'est envoyé nulle part et reste chiffré sur votre appareil.",
+      "h1": "Votre coffre, uniquement dans ce navigateur.",
+      "lead": "L'option la plus simple : votre coffre ne va nulle part et reste chiffré dans ce navigateur.",
+      "sections": [
+        {
+          "h": "Aucune installation à prévoir",
+          "p": "Pas besoin d'un compte, d'un dépôt ou d'un serveur. Une fois l'extension installée et votre mot de passe principal défini, votre coffre est créé dans ce navigateur."
+        },
+        {
+          "h": "À qui cela convient-il ?",
+          "p": "Si vous travaillez sur un seul ordinateur, dans un seul navigateur, c'est l'option la plus sobre."
+        },
+        {
+          "h": "Vous pourrez le déplacer plus tard",
+          "p": "Si vous voulez utiliser votre coffre sur d'autres appareils, vous pourrez l'exporter et passer à un autre stockage."
+        }
+      ],
+      "faq": [
+        [
+          "Le coffre du navigateur se synchronise-t-il avec un autre appareil ?",
+          "Avec cette option, le coffre reste uniquement dans ce navigateur. Pour plusieurs appareils, vous pouvez choisir un dépôt ou un serveur WebDAV."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub ou GitLab",
+      "short": "Dans votre propre dépôt privé.",
+      "metaTitle": "Stocker le coffre sur GitHub ou GitLab | Open Password",
+      "metaDescription": "Open Password peut stocker votre coffre dans votre propre dépôt GitHub ou GitLab privé. Seuls des fichiers chiffrés sont envoyés au dépôt.",
+      "h1": "Votre coffre, dans votre dépôt.",
+      "lead": "Gardez votre coffre dans votre propre dépôt GitHub ou GitLab privé. Seuls des fichiers chiffrés y sont envoyés.",
+      "sections": [
+        {
+          "h": "Un endroit que vous utilisez déjà",
+          "p": "Beaucoup de développeurs utilisent déjà GitHub ou GitLab. Garder votre coffre dans un dépôt privé permet de le transporter d'un appareil à l'autre sans dépendre d'un service supplémentaire."
+        },
+        {
+          "h": "Uniquement des fichiers chiffrés dans le dépôt",
+          "p": "Tout ce qui part vers le dépôt est d'abord chiffré sur votre appareil. Même une personne qui accède au dépôt ne peut pas lire le contenu."
+        },
+        {
+          "h": "Vérifiez que le dépôt est privé",
+          "p": "Même si les fichiers sont chiffrés, nous vous conseillons de garder votre coffre dans un dépôt privé."
+        }
+      ],
+      "faq": [
+        [
+          "Une personne qui accède au dépôt peut-elle voir mes mots de passe ?",
+          "Non. Seuls des fichiers chiffrés en AES-256-GCM sur votre appareil sont envoyés au dépôt."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "Votre serveur WebDAV",
+      "short": "Sur votre propre serveur, comme Nextcloud ou Synology.",
+      "metaTitle": "Stocker le coffre sur Nextcloud ou Synology | Open Password",
+      "metaDescription": "Open Password peut stocker votre coffre sur votre propre serveur WebDAV, comme Nextcloud ou Synology. Seuls des fichiers chiffrés sont envoyés au serveur.",
+      "h1": "Votre coffre, sur votre serveur.",
+      "lead": "Utilisez votre propre serveur WebDAV, comme Nextcloud ou Synology. Votre coffre reste entièrement sous votre contrôle.",
+      "sections": [
+        {
+          "h": "Qu'est-ce que WebDAV ?",
+          "p": "WebDAV est une norme courante pour lire et écrire des fichiers sur un serveur. De nombreux systèmes, dont Nextcloud et Synology, la prennent en charge."
+        },
+        {
+          "h": "Votre matériel, vos règles",
+          "p": "Votre coffre vit sur votre propre serveur : vous ne dépendez pas de l'infrastructure d'une entreprise tierce."
+        },
+        {
+          "h": "Uniquement des fichiers chiffrés sur le serveur",
+          "p": "Même sur votre propre serveur, tout ce qui y est envoyé est d'abord chiffré sur votre appareil."
+        }
+      ],
+      "faq": [
+        [
+          "Avec quels serveurs WebDAV cela fonctionne-t-il ?",
+          "Avec les serveurs qui prennent en charge WebDAV, comme Nextcloud ou Synology."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Application de bureau",
+      "short": "Sur l'application installée sur votre ordinateur.",
+      "metaTitle": "Coffre de mots de passe sur le bureau | Open Password",
+      "metaDescription": "Open Password peut stocker votre coffre dans l'application de bureau de votre ordinateur. Le coffre reste chiffré sur votre appareil.",
+      "h1": "Votre coffre, sur votre ordinateur.",
+      "lead": "Gardez votre coffre dans l'application de bureau Open Password de votre ordinateur.",
+      "sections": [
+        {
+          "h": "Sur votre ordinateur, chiffré",
+          "p": "L'application de bureau stocke votre coffre sur votre ordinateur. Comme toujours, le coffre est chiffré sur votre appareil."
+        },
+        {
+          "h": "Indépendant du navigateur",
+          "p": "Votre coffre n'est pas lié à un seul navigateur ; il vit dans l'application installée sur votre ordinateur."
+        },
+        {
+          "h": "À côté de vos autres coffres",
+          "p": "Vous pouvez utiliser le coffre du bureau avec vos coffres stockés ailleurs."
+        }
+      ],
+      "faq": [
+        [
+          "L'application de bureau est-elle payante ?",
+          "Non. Open Password est gratuit et open source."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "Open Password es un gestor de contraseñas gratuito y de código abierto. Cifra contraseñas, passkeys y códigos 2FA en tu dispositivo, sin servidor ni sistema de cuentas detrás."
+  },
+  "common": {
+    "download": "Descargar gratis",
+    "downloadShort": "Descargar",
+    "howProtected": "Cómo se protege",
+    "readMore": "Seguir leyendo",
+    "seeAll": "Ver todo",
+    "home": "Inicio",
+    "faq": "Preguntas frecuentes",
+    "faqLines": ["Preguntas", "frecuentes."],
+    "faqAbbr": "FAQ",
+    "faqLong": "Preguntas frecuentes",
+    "otherTopics": "{group}: otros temas",
+    "freeOpen": "Gratis y de código abierto",
+    "ctaLine": "Gratis. Código abierto.",
+    "ctaYours": "Tuyo.",
+    "sourceCode": "Código fuente",
+    "blog": "Blog",
+    "language": "Idioma",
+    "languages": "{n} idiomas",
+    "mainMenu": "Menú principal",
+    "mobileMenu": "Menú móvil",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "breadcrumb": "Ubicación"
+  },
+  "footer": {
+    "tagline": "Gestor de contraseñas gratuito, de código abierto y sin servidor. Tus contraseñas son solo tuyas.",
+    "license": "Licencia MIT. Sin anuncios, sin rastreadores y sin recopilación de datos."
+  },
+  "home": {
+    "metaTitle": "Open Password: gestor de contraseñas gratis y sin servidor",
+    "metaDescription": "Guarda contraseñas, passkeys y códigos 2FA en una sola bóveda. Se cifra en tu dispositivo con AES-256-GCM. Sin servidor, sin cuenta y sin anuncios.",
+    "heroLines": ["Tu bóveda,", "solo tuya."],
+    "heroLead": "Contraseñas, passkeys y códigos 2FA en una sola bóveda, cifrada en tu dispositivo. Sin servidor, sin cuenta, gratis y de código abierto.",
+    "facts": ["cifrado GCM", "rondas de PBKDF2", "idiomas disponibles"],
+    "featuresLines": ["Todo en", "una bóveda."],
+    "featuresLead": "Contraseñas, passkeys y códigos 2FA. Todo en el mismo sitio, con el mismo cifrado.",
+    "features": [
+      ["Autocompleta", "Rellena tu cuenta con una tarjeta pequeña en las páginas de inicio de sesión y te propone guardar los accesos nuevos."],
+      ["Propone contraseñas fuertes", "Genera contraseñas impredecibles en los formularios de registro."],
+      ["Passkeys", "Crea passkeys e inicia sesión con ellas."],
+      ["Códigos 2FA", "Guarda los códigos y puede añadirlos incluso desde el código QR de la página."],
+      ["Varias bóvedas", "Bóveda personal, bóveda de equipo: cada una vive en su propio almacenamiento."],
+      ["Auditoría de contraseñas", "Encuentra contraseñas débiles, repetidas o sin 2FA."]
+    ],
+    "securityLines": ["Tu contraseña", "maestra no sale", "de tu dispositivo."],
+    "securityLead": "Por eso nadie más puede abrir tu bóveda, tampoco el desarrollador. Tiene un precio: si olvidas tu contraseña maestra, no hay forma de recuperarla.",
+    "steps": [
+      ["Contraseña maestra", "Se queda en tu dispositivo y no se guarda en ningún sitio."],
+      ["PBKDF2", "Deriva la clave en 600.000 rondas."],
+      ["Clave", "Solo existe en memoria durante esta sesión."],
+      ["AES-256-GCM", "La bóveda se cifra con esta clave."],
+      ["Archivo cifrado", "Solo después se guarda."]
+    ],
+    "storageLines": ["Tú eliges dónde", "vive tu bóveda."],
+    "storage": [
+      ["En este navegador", "No va a ningún sitio: la bóveda se queda solo en este navegador."],
+      ["En tu repositorio", "En tu repositorio privado de GitHub o GitLab."],
+      ["En tu servidor", "En tu servidor WebDAV, como Nextcloud o Synology."],
+      ["En el escritorio", "En la aplicación Open Password de tu ordenador."]
+    ],
+    "storageNote": "Elijas lo que elijas, allí solo llegan archivos cifrados.",
+    "platformsLines": ["Contigo", "en todas partes."],
+    "platforms": [
+      ["Extensión de navegador", "Para Chrome, Edge y Brave."],
+      ["Android e iOS", "Se abre con Face ID o con la huella y se conecta al autocompletado del teléfono."],
+      ["Aplicación de escritorio", "Guarda tu bóveda en tu ordenador."]
+    ],
+    "closeLines": ["Gratis.", "Código abierto.", "Tuyo."],
+    "closeText": "Código abierto con licencia MIT. Sin anuncios, sin rastreadores y sin recopilación de datos. Importa desde Bitwarden, Proton Pass, Chrome y Edge."
+  },
+  "autofill": {
+    "lines": ["En cada inicio", "de sesión, contigo."],
+    "lead": "Se abre una tarjeta pequeña, eliges tu cuenta y él se encarga del resto. Cuando inicias sesión en un sitio nuevo, también te propone guardarlo.",
+    "replay": "Repetir",
+    "formTitle": "Inicia sesión en github.com",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "signIn": "Iniciar sesión",
+    "signedIn": "Sesión iniciada",
+    "fill": "Rellenar",
+    "filled": "Rellenado",
+    "account": "usuario@ejemplo.com"
+  },
+  "import": {
+    "lines": ["Mudarte", "lleva un minuto."],
+    "lead": "Importa desde Bitwarden, Proton Pass, Chrome y Edge, y exporta en CSV o JSON.",
+    "label": "Puedes importar desde: {list}"
+  },
+  "homeFaq": [
+    ["¿Qué pasa si olvido mi contraseña maestra?", "No hay forma de recuperar la bóveda. Como tu contraseña maestra no se guarda en ningún sitio, ni el desarrollador ni nadie más puede restablecerla."],
+    ["¿Dónde se guardan mis datos?", "Donde tú quieras: en este navegador, en tu repositorio privado de GitHub o GitLab, en tu propio servidor WebDAV o en la aplicación de escritorio. Allí solo llegan archivos cifrados."],
+    ["¿Tengo que crear una cuenta?", "No. No hay servidor ni sistema de cuentas detrás; solo eliges una contraseña maestra."],
+    ["¿Es realmente gratis?", "Sí. Open Password es un proyecto de código abierto con licencia MIT, sin anuncios, rastreadores ni recopilación de datos."],
+    ["¿En qué dispositivos funciona?", "Hay extensión para Chrome, Edge y Brave, aplicación para Android e iOS y aplicación de escritorio. Está disponible en 52 idiomas."]
+  ],
+  "faqPage": {
+    "metaTitle": "Preguntas frecuentes | Open Password",
+    "metaDescription": "Preguntas frecuentes sobre Open Password: olvidar la contraseña maestra, cifrado, almacenamiento, plataformas, passkeys, 2FA y migración.",
+    "h1": "Preguntas frecuentes.",
+    "lead": "Todo lo que puedes preguntarte sobre la contraseña maestra, el cifrado, el almacenamiento, las plataformas y la migración."
+  },
+  "blog": {
+    "title": "Blog",
+    "metaTitle": "Blog: guías de seguridad de contraseñas | Open Password",
+    "lead": "Artículos claros y prácticos sobre contraseñas, passkeys, verificación en dos pasos y cifrado.",
+    "latest": "Último artículo",
+    "all": "Todos los artículos",
+    "read": "Leer",
+    "min": "min de lectura",
+    "more": "Más artículos",
+    "cta": "Guarda tus contraseñas en tu propia bóveda.",
+    "note": "Nota"
+  },
+  "generator": {
+    "title": "Generador de contraseñas",
+    "note": "La contraseña se genera en tu navegador con números aleatorios criptográficos y no se envía a ningún sitio.",
+    "length": "Longitud",
+    "ambiguous": "Excluir caracteres ambiguos",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "again": "Generar de nuevo",
+    "bits": "~$1 bits",
+    "strength": ["Muy débil", "Débil", "Media", "Fuerte", "Muy fuerte"],
+    "crack": {
+      "label": "Tiempo para descifrarla a 10.000 millones de intentos por segundo",
+      "units": ["segundos", "minutos", "horas", "días", "años", "millones de años"],
+      "forever": "más que la edad del universo"
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "Open Password je bezplatný správca hesiel s otvoreným zdrojovým kódom. Heslá, prístupové kľúče a kódy 2FA šifruje na vašom zariadení. Nemá server ani systém účtov."
+  },
+  "common": {
+    "download": "Stiahnuť zadarmo",
+    "downloadShort": "Stiahnuť",
+    "howProtected": "Ako je chránený",
+    "readMore": "Čítať ďalej",
+    "seeAll": "Zobraziť všetko",
+    "home": "Domov",
+    "faq": "Časté otázky",
+    "faqLines": ["Časté", "otázky."],
+    "faqAbbr": "FAQ",
+    "faqLong": "Často kladené otázky",
+    "otherTopics": "{group}: ďalšie témy",
+    "freeOpen": "Bezplatný a open source",
+    "ctaLine": "Zadarmo. Open source.",
+    "ctaYours": "Vaše.",
+    "sourceCode": "Zdrojový kód",
+    "blog": "Blog",
+    "language": "Jazyk",
+    "languages": "{n} jazykov",
+    "mainMenu": "Hlavné menu",
+    "mobileMenu": "Mobilné menu",
+    "openMenu": "Otvoriť menu",
+    "closeMenu": "Zavrieť menu",
+    "breadcrumb": "Poloha"
+  },
+  "footer": {
+    "tagline": "Bezplatný správca hesiel bez servera, s otvoreným zdrojovým kódom. Vaše heslá patria len vám.",
+    "license": "Licencia MIT. Žiadne reklamy, sledovače ani zbieranie údajov."
+  },
+  "home": {
+    "metaTitle": "Open Password: bezplatný správca hesiel bez servera, open source",
+    "metaDescription": "Heslá, prístupové kľúče a kódy 2FA v jednom trezore. Trezor sa šifruje na vašom zariadení pomocou AES-256-GCM. Bez servera, účtu a reklám.",
+    "heroLines": ["Trezor", "otvárate vy."],
+    "heroLead": "Heslá, prístupové kľúče a kódy 2FA v jednom trezore, zašifrované na vašom zariadení. Bez servera, bez účtu, zadarmo a s otvoreným zdrojovým kódom.",
+    "facts": ["šifrovanie GCM", "kôl PBKDF2", "jazykov"],
+    "featuresLines": ["Všetko v", "jednom trezore."],
+    "featuresLead": "Heslá, prístupové kľúče a kódy 2FA. Všetko na jednom mieste, s rovnakým šifrovaním.",
+    "features": [
+      ["Vypĺňa samo", "Na prihlasovacích stránkach vyplní účet z malej karty a ponúkne uloženie nových prihlásení."],
+      ["Navrhne silné heslo", "V registračných formulároch vygeneruje nepredvídateľné heslá."],
+      ["Prístupové kľúče", "Vytvára prístupové kľúče a prihlasuje sa nimi."],
+      ["Kódy 2FA", "Uloží kódy a pridať ich môžete aj z QR kódu na stránke."],
+      ["Viac trezorov", "Osobný trezor, tímový trezor: každý je vo vlastnom úložisku."],
+      ["Kontrola hesiel", "Nájde slabé a opakovane použité heslá aj účty bez 2FA."]
+    ],
+    "securityLines": ["Vaše hlavné heslo", "nikdy neopustí", "zariadenie."],
+    "securityLead": "Preto trezor nikto okrem vás neotvorí, ani vývojár. Má to svoju cenu: ak hlavné heslo zabudnete, nedá sa obnoviť.",
+    "steps": [
+      ["Hlavné heslo", "Zostáva na vašom zariadení a nikde sa neukladá."],
+      ["PBKDF2", "Kľúč sa odvodzuje v 600 000 kolách."],
+      ["Kľúč", "Existuje len v pamäti počas tejto relácie."],
+      ["AES-256-GCM", "Trezor sa týmto kľúčom zašifruje."],
+      ["Šifrovaný súbor", "Až potom sa uloží."]
+    ],
+    "storageLines": ["Kde bude trezor,", "rozhodnete vy."],
+    "storage": [
+      ["V tomto prehliadači", "Nikam sa neposiela, trezor zostáva len v tomto prehliadači."],
+      ["Vo vlastnom úložisku", "V súkromnom repozitári na GitHub alebo GitLab."],
+      ["Na vlastnom serveri", "Na serveri WebDAV, napríklad Nextcloud alebo Synology."],
+      ["Na počítači", "V aplikácii Open Password na vašom počítači."]
+    ],
+    "storageNote": "Nech vyberiete čokoľvek, odošlú sa tam iba šifrované súbory.",
+    "platformsLines": ["Všade", "s vami."],
+    "platforms": [
+      ["Rozšírenie prehliadača", "Pre Chrome, Edge a Brave."],
+      ["Android a iOS", "Odomyká sa pomocou Face ID alebo odtlačku prsta a prepája sa s automatickým vypĺňaním telefónu."],
+      ["Desktopová aplikácia", "Majte trezor v počítači."]
+    ],
+    "closeLines": ["Zadarmo.", "Open source.", "Vaše."],
+    "closeText": "Open source pod licenciou MIT. Žiadne reklamy, sledovače ani zbieranie údajov. Importuje z Bitwarden, Proton Pass, Chrome a Edge."
+  },
+  "autofill": {
+    "lines": ["Na prihlasovacej stránke", "vždy po vašom boku."],
+    "lead": "Otvorí sa malá karta, vyberiete účet a zvyšok vybaví ona. Pri novom prihlásení ponúkne aj uloženie.",
+    "replay": "Prehrať znova",
+    "formTitle": "Prihlásiť sa cez github.com",
+    "email": "E-mail",
+    "password": "Heslo",
+    "signIn": "Prihlásiť sa",
+    "signedIn": "Prihlásenie úspešné",
+    "fill": "Vyplniť",
+    "filled": "Vyplnené",
+    "account": "pouzivatel@priklad.sk"
+  },
+  "import": {
+    "lines": ["Presun trvá", "minútu."],
+    "lead": "Importuje z Bitwarden, Proton Pass, Chrome a Edge a exportuje do CSV alebo JSON.",
+    "label": "Možno importovať: {list}"
+  },
+  "homeFaq": [
+    ["Čo ak zabudnem hlavné heslo?", "Trezor sa nedá obnoviť. Hlavné heslo sa nikde neukladá, takže ho nemôže obnoviť ani vývojár, ani nikto iný."],
+    ["Kde sú uložené moje údaje?", "Kde chcete: v tomto prehliadači, v súkromnom repozitári na GitHub alebo GitLab, na vlastnom serveri WebDAV alebo v desktopovej aplikácii. Odosielajú sa tam iba šifrované súbory."],
+    ["Musím si založiť účet?", "Nie. Za aplikáciou nie je server ani systém účtov, len nastavíte hlavné heslo."],
+    ["Je to naozaj zadarmo?", "Áno. Open Password je open source projekt s licenciou MIT, bez reklám, sledovačov a zbierania údajov."],
+    ["Na ktorých zariadeniach funguje?", "Je k dispozícii rozšírenie pre Chrome, Edge a Brave, aplikácia pre Android a iOS a desktopová aplikácia. Funguje v 52 jazykoch."]
+  ],
+  "faqPage": {
+    "metaTitle": "Časté otázky | Open Password",
+    "metaDescription": "Časté otázky o Open Password: zabudnuté hlavné heslo, šifrovanie, úložisko, platformy, prístupové kľúče, 2FA a prechod z iného správcu.",
+    "h1": "Časté otázky.",
+    "lead": "Všetko, čo vás môže zaujímať o hlavnom hesle, šifrovaní, úložisku, platformách a prechode."
+  },
+  "blog": {
+    "title": "Blog",
+    "metaTitle": "Blog: návody na bezpečnosť hesiel | Open Password",
+    "lead": "Jasné a praktické články o heslách, prístupových kľúčoch, dvojfaktorovom overení a šifrovaní.",
+    "latest": "Najnovší článok",
+    "all": "Všetky články",
+    "read": "Čítať",
+    "min": "min čítania",
+    "more": "Ďalšie články",
+    "cta": "Majte svoje heslá vo vlastnom trezore.",
+    "note": "Poznámka"
+  },
+  "generator": {
+    "title": "Generátor hesiel",
+    "note": "Heslo sa vygeneruje vo vašom prehliadači pomocou kryptografických náhodných čísel a nikam sa neodosiela.",
+    "length": "Dĺžka",
+    "ambiguous": "Bez zameniteľných znakov",
+    "copy": "Kopírovať",
+    "copied": "Skopírované",
+    "again": "Znova vygenerovať",
+    "bits": "~$1 bitov",
+    "strength": ["Veľmi slabé", "Slabé", "Stredné", "Silné", "Veľmi silné"],
+    "crack": {
+      "label": "Čas na prelomenie pri 10 miliardách pokusov za sekundu",
+      "units": ["sekúnd", "minút", "hodín", "dní", "rokov", "miliónov rokov"],
+      "forever": "dlhšie ako vek vesmíru"
+    }
+  }
+}

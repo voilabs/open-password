@@ -1,0 +1,39 @@
+---
+title: "Apakah kunci laluan dan bagaimana ia berfungsi? Panduan ringkas log masuk tanpa kata laluan"
+description: "Kunci laluan membolehkan anda log masuk tanpa menaip kata laluan dan kalis pancingan data. Beginilah cara ia berfungsi, mengapa ia lebih selamat, dan di mana ia disimpan."
+date: 2026-11-24
+tags: [kunci laluan, keselamatan, panduan]
+---
+
+Kunci laluan (passkey) ialah kaedah log masuk yang dibina untuk menggantikan kata laluan. Ia berasaskan piawaian WebAuthn, disokong oleh FIDO Alliance dan syarikat-syarikat teknologi besar, dan banyak laman web utama sudah pun menyokongnya.
+
+## Secara ringkas: apakah kunci laluan?
+
+Kunci laluan ialah kunci digital yang anda gunakan untuk sesuatu laman web **sebagai ganti kata laluan**. Anda tidak menaipnya, mengingatinya atau menulisnya. Apabila anda log masuk, peranti anda meminta anda mengesahkan dengan cap jari, pengecaman wajah atau kunci peranti anda, dan kunci itu akan menguruskan selebihnya.
+
+## Bagaimana ia berfungsi?
+
+Kunci laluan menggunakan kriptografi kunci awam dan mempunyai dua bahagian:
+
+- **Kunci awam** diberikan kepada laman web. Walaupun ia bocor, ia tidak berguna dengan sendirinya.
+- **Kunci peribadi** kekal pada peranti anda atau dalam pengurus kata laluan anda dan tidak pernah dihantar ke laman web.
+
+Apabila anda log masuk, laman web menghantar satu "cabaran", peranti anda menandatanganinya dengan kunci peribadi, dan laman web menyemak tandatangan itu menggunakan kunci awam. Kerana tiada rahsia yang dikongsi, penyerang yang mencuri pangkalan data laman web tersebut masih tidak dapat log masuk sebagai anda.
+
+## Mengapa ia lebih selamat daripada kata laluan?
+
+1. **Kalis pancingan data (phishing):** kunci laluan hanya berfungsi pada domain tempat ia dicipta. Anda tidak boleh menyerahkannya kepada laman web palsu "secara tidak sengaja".
+2. **Mustahil untuk diteka:** tiada bahagian daripadanya yang direka oleh manusia.
+3. **Tidak pernah digunakan semula:** kunci berasingan dicipta untuk setiap laman web.
+
+<Callout>
+Kunci laluan jauh lebih selamat daripada kata laluan, tetapi belum semua laman web menyokongnya lagi. Kita akan menggunakan kedua-duanya secara beriringan buat sementara waktu.
+</Callout>
+
+## Di manakah kunci laluan saya disimpan?
+
+Itu bergantung pada aplikasi yang anda gunakan. Open Password mencipta kunci laluan, menggunakannya untuk log masuk dan menyimpannya di sebelah kata laluan anda dalam peti besi yang sama. Peti besi tersebut disulitkan pada peranti anda dan disimpan di tempat pilihan anda: dalam pelayar anda, dalam repositori GitHub atau GitLab peribadi, pada pelayan WebDAV anda sendiri atau dalam aplikasi desktop.
+
+## Ringkasan
+
+Kunci laluan ialah cara log masuk tanpa kata laluan dan kalis pancingan data. Beralih kepada kunci laluan pada laman web yang menyokongnya ialah antara cara paling mudah untuk menjadikan akaun anda lebih selamat.

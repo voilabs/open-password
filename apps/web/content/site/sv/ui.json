@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "Open Password är en gratis lösenordshanterare med öppen källkod. Den krypterar dina lösenord, nycklar och 2FA-koder på din enhet, utan server och utan kontosystem bakom."
+  },
+  "common": {
+    "download": "Ladda ner gratis",
+    "downloadShort": "Ladda ner",
+    "howProtected": "Så skyddas valvet",
+    "readMore": "Läs mer",
+    "seeAll": "Visa alla",
+    "home": "Startsidan",
+    "faq": "Vanliga frågor",
+    "faqLines": ["Vanliga", "frågor."],
+    "faqAbbr": "FAQ",
+    "faqLong": "Vanliga frågor",
+    "otherTopics": "{group}: fler ämnen",
+    "freeOpen": "Gratis och öppen källkod",
+    "ctaLine": "Gratis. Öppen källkod.",
+    "ctaYours": "Din.",
+    "sourceCode": "Källkod",
+    "blog": "Blogg",
+    "language": "Språk",
+    "languages": "{n} språk",
+    "mainMenu": "Huvudmeny",
+    "mobileMenu": "Mobilmeny",
+    "openMenu": "Öppna menyn",
+    "closeMenu": "Stäng menyn",
+    "breadcrumb": "Sökväg"
+  },
+  "footer": {
+    "tagline": "Gratis lösenordshanterare med öppen källkod och utan server. Dina lösenord är bara dina.",
+    "license": "MIT-licens. Inga annonser, ingen spårning och ingen datainsamling."
+  },
+  "home": {
+    "metaTitle": "Open Password: gratis lösenordshanterare utan server",
+    "metaDescription": "Spara lösenord, nycklar och 2FA-koder i ett valv. Valvet krypteras på din enhet med AES-256-GCM. Ingen server, inget konto, inga annonser.",
+    "heroLines": ["Du öppnar", "ditt valv."],
+    "heroLead": "Lösenord, nycklar och 2FA-koder i ett valv, krypterat på din enhet. Ingen server, inget konto, gratis och med öppen källkod.",
+    "facts": ["GCM-kryptering", "PBKDF2-rundor", "språk att välja bland"],
+    "featuresLines": ["Allt i", "ett valv."],
+    "featuresLead": "Lösenord, nycklar och 2FA-koder. Allt på samma ställe, med samma kryptering.",
+    "features": [
+      ["Fyller i själv", "Visar ett litet kort på inloggningssidor, fyller i ditt konto och föreslår att spara nya inloggningar."],
+      ["Föreslår starka lösenord", "Skapar lösenord som inte går att gissa i registreringsformulär."],
+      ["Nycklar", "Skapar nycklar (passkeys) och loggar in med dem."],
+      ["2FA-koder", "Sparar koderna och kan till och med lägga till dem från en QR-kod på sidan."],
+      ["Flera valv", "Personligt valv, teamvalv: varje valv ligger i sin egen lagring."],
+      ["Lösenordskontroll", "Hittar svaga lösenord, återanvända lösenord och konton utan 2FA."]
+    ],
+    "securityLines": ["Ditt huvud­lösenord", "lämnar aldrig", "din enhet."],
+    "securityLead": "Därför kan ingen utom du öppna valvet, inte ens utvecklaren. Det har ett pris: glömmer du huvudlösenordet finns det inget sätt att få tillbaka valvet.",
+    "steps": [
+      ["Huvudlösenord", "Stannar på din enhet och sparas ingenstans."],
+      ["PBKDF2", "En nyckel skapas på 600 000 rundor."],
+      ["Nyckel", "Finns bara i minnet under den här sessionen."],
+      ["AES-256-GCM", "Valvet krypteras med nyckeln."],
+      ["Krypterad fil", "Först därefter sparas den."]
+    ],
+    "storageLines": ["Du väljer", "var valvet ligger."],
+    "storage": [
+      ["I den här webbläsaren", "Går ingenstans. Valvet ligger bara i den här webbläsaren."],
+      ["I ditt eget repo", "I ditt privata GitHub- eller GitLab-repo."],
+      ["På din egen server", "På din WebDAV-server, till exempel Nextcloud eller Synology."],
+      ["På skrivbordet", "I Open Password-appen på din dator."]
+    ],
+    "storageNote": "Vilket du än väljer skickas bara krypterade filer dit.",
+    "platformsLines": ["Överallt", "med dig."],
+    "platforms": [
+      ["Webbläsartillägg", "För Chrome, Edge och Brave."],
+      ["Android och iOS", "Öppnas med Face ID eller fingeravtryck och kopplas till telefonens autofyll."],
+      ["Skrivbordsapp", "Ha valvet på din dator."]
+    ],
+    "closeLines": ["Gratis.", "Öppen källkod.", "Din."],
+    "closeText": "Öppen källkod med MIT-licens. Inga annonser, ingen spårning och ingen datainsamling. Importerar från Bitwarden, Proton Pass, Chrome och Edge."
+  },
+  "autofill": {
+    "lines": ["På inloggnings­sidan", "alltid till hands."],
+    "lead": "Ett litet kort öppnas, du väljer konto och resten sköter det. När du loggar in någonstans nytt föreslår det också att spara inloggningen.",
+    "replay": "Spela upp igen",
+    "formTitle": "Logga in med github.com",
+    "email": "E-post",
+    "password": "Lösenord",
+    "signIn": "Logga in",
+    "signedIn": "Inloggad",
+    "fill": "Fyll i",
+    "filled": "Ifyllt",
+    "account": "anvandare@exempel.se"
+  },
+  "import": {
+    "lines": ["Flytten tar", "en minut."],
+    "lead": "Importerar från Bitwarden, Proton Pass, Chrome och Edge och exporterar som CSV eller JSON.",
+    "label": "Du kan importera från: {list}"
+  },
+  "homeFaq": [
+    ["Vad händer om jag glömmer huvudlösenordet?", "Det finns inget sätt att få tillbaka valvet. Eftersom huvudlösenordet inte sparas någonstans kan varken utvecklaren eller någon annan återställa det."],
+    ["Var lagras mina data?", "Där du vill: i den här webbläsaren, i ditt privata GitHub- eller GitLab-repo, på din egen WebDAV-server eller i skrivbordsappen. Dit skickas bara krypterade filer."],
+    ["Måste jag skapa ett konto?", "Nej. Det finns ingen server eller något kontosystem bakom. Du väljer bara ett huvudlösenord."],
+    ["Är det verkligen gratis?", "Ja. Open Password är ett projekt med öppen källkod och MIT-licens, utan annonser, spårning eller datainsamling."],
+    ["På vilka enheter fungerar det?", "Det finns ett tillägg för Chrome, Edge och Brave, en app för Android och iOS och en skrivbordsapp. Det finns på 52 språk."]
+  ],
+  "faqPage": {
+    "metaTitle": "Vanliga frågor | Open Password",
+    "metaDescription": "Vanliga frågor om Open Password: glömt huvudlösenord, kryptering, lagring, plattformar, nycklar (passkeys), 2FA och flytt från andra program.",
+    "h1": "Vanliga frågor.",
+    "lead": "Allt du kan undra över huvudlösenord, kryptering, lagring, plattformar och flytt."
+  },
+  "blog": {
+    "title": "Blogg",
+    "metaTitle": "Blogg: guider om lösenordssäkerhet | Open Password",
+    "lead": "Enkla och praktiska texter om lösenord, nycklar (passkeys), tvåstegsverifiering och kryptering.",
+    "latest": "Senaste inlägget",
+    "all": "Alla inlägg",
+    "read": "Läs",
+    "min": "min läsning",
+    "more": "Fler inlägg",
+    "cta": "Ha dina lösenord i ditt eget valv.",
+    "note": "Obs"
+  },
+  "generator": {
+    "title": "Lösenordsgenerator",
+    "note": "Lösenordet skapas i din webbläsare med kryptografiskt slumpmässiga tal och skickas ingenstans.",
+    "length": "Längd",
+    "ambiguous": "Uteslut tvetydiga tecken",
+    "copy": "Kopiera",
+    "copied": "Kopierad",
+    "again": "Generera nytt",
+    "bits": "~$1 bitar",
+    "strength": ["Mycket svagt", "Svagt", "Medel", "Starkt", "Mycket starkt"],
+    "crack": {
+      "label": "Tid att knäcka med 10 miljarder försök per sekund",
+      "units": ["sekunder", "minuter", "timmar", "dagar", "år", "miljoner år"],
+      "forever": "längre än universums ålder"
+    }
+  }
+}

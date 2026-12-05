@@ -1,0 +1,279 @@
+{
+  "slug": "tools",
+  "title": "Rīki",
+  "menuIntro": "Izmēģiniet un pārbaudiet autentifikācijas sistēmas savā pārlūkā.",
+  "metaTitle": "Bezmaksas autentifikācijas testēšanas rīki | Open Password",
+  "metaDescription": "WebAuthn piekļuves atslēgu testētājs, TOTP un HOTP kodu ģeneratori, JWT dekodētājs, PKCE ģenerators, PBKDF2 atvasināšana, paroles stipruma un Basic Auth rīki. Viss darbojas jūsu pārlūkā, nekas netiek sūtīts.",
+  "h1": "Pārbaudiet autentifikāciju.",
+  "lead": "No piekļuves atslēgām līdz TOTP, no JWT līdz PKCE — izmēģiniet autentifikācijas sistēmas pa vienai. Katrs rīks darbojas jūsu pārlūkā, un nekas no ievadītā netiek sūtīts uz serveri.",
+  "items": [
+    {
+      "slug": "webauthn-passkey-tester",
+      "title": "WebAuthn piekļuves atslēgu testētājs",
+      "short": "Izveidojiet piekļuves atslēgu, piesakieties, pārbaudiet atbildi pa laukiem.",
+      "metaTitle": "WebAuthn piekļuves atslēgu testa rīks: izmēģiniet reģistrāciju un pieteikšanos | Open Password",
+      "metaDescription": "Izveidojiet piekļuves atslēgu ar WebAuthn savā pārlūkā un piesakieties ar to. Uzreiz skatiet clientDataJSON, authenticatorData karodziņus, algoritmu un skaitītāju.",
+      "h1": "Pārbaudiet savu piekļuves atslēgu.",
+      "lead": "Izveidojiet piekļuves atslēgu savā ierīcē un pēc tam piesakieties ar to. Rīks atkodē pārlūka atgriezto atbildi un izskaidro katru lauku.",
+      "sections": [
+        {
+          "h": "Reģistrācija: navigator.credentials.create",
+          "p": "Reģistrācijas laikā vietne ģenerē nejaušu izaicinājumu, un pārlūks pieprasa jūsu ierīces autentifikatoram jaunu atslēgu pāri. Privātā atslēga paliek ierīcē; uz vietni tiek nosūtīta tikai publiskā atslēga un parakstītie dati."
+        },
+        {
+          "h": "Pieteikšanās: navigator.credentials.get",
+          "p": "Pieteikšanās laikā vietne nosūta jaunu izaicinājumu, un autentifikators to paraksta ar privāto atslēgu. Vietne pārbauda parakstu ar reģistrācijā saņemto publisko atslēgu. Nevienā solī nav iesaistīta parole."
+        },
+        {
+          "h": "Ko nozīmē karodziņi",
+          "p": "Laukā authenticatorData UP nozīmē, ka lietotājs ir klātesošs, UV nozīmē, ka viņa identitāte tika verificēta (pirkstu nospiedums, PIN), bet BE un BS nozīmē, ka piekļuves atslēga ir piemērota dublēšanai un ir dublēta, tas ir, sinhronizēta."
+        }
+      ],
+      "faq": [
+        [
+          "Vai šis rīks kaut kur nosūta manu piekļuves atslēgu?",
+          "Nē. Reģistrācija un pieteikšanās notiek pilnībā jūsu pārlūkā, un atbildes tiek atkodētas tikai šajā lapā. Servera puses verifikācija netiek veikta."
+        ],
+        [
+          "Kā izdzēst izveidoto testa piekļuves atslēgu?",
+          "Varat to izdzēst tur, kur to saglabājāt: pārlūka paroļu iestatījumos, tālruņa paroļu pārvaldniekā vai savā Open Password glabātavā."
+        ],
+        [
+          "Kāpēc es saņemu kļūdu?",
+          "WebAuthn darbojas tikai caur HTTPS vai localhost. Ja atceļat darbību vai jūsu ierīcē nav autentifikatora, redzēsiet NotAllowedError."
+        ]
+      ]
+    },
+    {
+      "slug": "totp-generator",
+      "title": "TOTP kodu ģenerators",
+      "short": "Ģenerējiet un pārbaudiet 6 ciparu 2FA kodu no slepenās atslēgas.",
+      "metaTitle": "TOTP kodu ģenerators un testa rīks (RFC 6238) | Open Password",
+      "metaDescription": "Ģenerējiet TOTP kodu no Base32 slepenās atslēgas vai otpauth:// saites. Mainiet periodu, ciparu skaitu un algoritmu un pārbaudiet kodu. Darbojas jūsu pārlūkā.",
+      "h1": "Ģenerējiet 2FA kodus.",
+      "lead": "Ievadiet slepeno atslēgu, un rīks ģenerēs TOTP kodu, kas atjaunojas ik pēc 30 sekundēm. Ideāli piemērots jūsu pašu 2FA iestatīšanas pārbaudei.",
+      "sections": [
+        {
+          "h": "Kā darbojas TOTP",
+          "p": "TOTP apvieno slepeno atslēgu ar pašreizējā laika soļa numuru, izmantojot HMAC, un saīsina rezultātu līdz 6 cipariem. Jūsu tālrunis un serveris zina vienu un to pašu atslēgu un vienu un to pašu laiku, tāpēc tie iegūst vienādu kodu."
+        },
+        {
+          "h": "otpauth:// saites",
+          "p": "QR kods, kuru skenējat, iestatot 2FA, patiesībā ir otpauth:// saite. Tajā ir slepenā atslēga, konta nosaukums, ciparu skaits un periods. Rīks var nolasīt šo saiti tieši."
+        },
+        {
+          "h": "Aizsargājiet savu slepeno atslēgu",
+          "p": "Ikviens, kurš zina slepeno atslēgu, var ģenerēt jūsu kodus. Šis rīks atslēgu nekur nesūta, taču savu īsto kontu atslēgas glabājiet tikai glabātavā, kurai uzticaties."
+        }
+      ],
+      "faq": [
+        [
+          "Kāpēc mans kods nesakrīt ar kodu tālrunī?",
+          "Visbiežāk ierīču pulksteņi atšķiras. Pārliecinieties arī, ka algoritms, ciparu skaits un periods sakrīt ar iestatījumiem."
+        ],
+        [
+          "Kuri algoritmi tiek atbalstīti?",
+          "SHA-1, SHA-256 un SHA-512. Lielākā daļa vietņu izmanto SHA-1, 6 ciparus un 30 sekundes."
+        ]
+      ]
+    },
+    {
+      "slug": "hotp-generator",
+      "title": "HOTP kodu ģenerators",
+      "short": "Ģenerējiet uz skaitītāju balstītus vienreizējos kodus.",
+      "metaTitle": "HOTP kodu ģenerators (RFC 4226) | Open Password",
+      "metaDescription": "Ģenerējiet HOTP kodu no slepenās atslēgas un skaitītāja vērtības un skatiet nākamos kodus. Pārbaudiet uz skaitītāju balstītas vienreizējās paroles savā pārlūkā.",
+      "h1": "Ģenerējiet kodus ar skaitītāju.",
+      "lead": "HOTP laika vietā izmanto skaitītāju. Ievadiet atslēgu un skaitītāju, un rīks parādīs kodu šim skaitītājam un nākamajiem dažiem.",
+      "sections": [
+        {
+          "h": "Atšķirība starp HOTP un TOTP",
+          "p": "TOTP mainās ik pēc 30 sekundēm. HOTP ir atkarīgs no skaitītāja, kas palielinās ar katru lietošanas reizi, un kods paliek derīgs, līdz jūs to izmantojat."
+        },
+        {
+          "h": "Atkārtotas sinhronizācijas logs",
+          "p": "Katru reizi, kad ierīce ģenerē kodu, skaitītājs palielinās, bet, ja kods netiek izmantots, serveris var atpalikt. Tāpēc serveri parasti pieņem arī nākamos dažus skaitītājus."
+        },
+        {
+          "h": "Kur to izmanto",
+          "p": "Mūsdienās ar HOTP visbiežāk sastopas aparatūras atslēgās un dažās uzņēmumu sistēmās. Pats algoritms ir arī TOTP pamatā."
+        }
+      ],
+      "faq": [
+        [
+          "Kurš ir drošāks — HOTP vai TOTP?",
+          "Abi izmanto to pašu HMAC pamatu. TOTP kodi ātri beidzas, tāpēc nozagts kods ir derīgs īsāku laiku."
+        ],
+        [
+          "Kāpēc skaitītājs ir svarīgs?",
+          "Kods tiek atvasināts tikai no atslēgas un skaitītāja. Viens un tas pats skaitītājs vienmēr dod vienu un to pašu kodu."
+        ]
+      ]
+    },
+    {
+      "slug": "jwt-decoder",
+      "title": "JWT dekodētājs",
+      "short": "Lasiet marķiera galveni, saturu un derīguma termiņu.",
+      "metaTitle": "JWT dekodētājs un HS256 paraksta pārbaude | Open Password",
+      "metaDescription": "Atkodējiet JSON Web Token galveni un saturu, pārvērtiet exp, iat un nbf lasāmos datumos un pārbaudiet HS256 parakstu ar slepeno atslēgu. Marķieris netiek nekur sūtīts.",
+      "h1": "Atveriet un izlasiet JWT.",
+      "lead": "Ielīmējiet JSON Web Token un aplūkojiet galveni, saturu un parakstu atsevišķi. Laiki tiek pārvērsti lasāmos datumos, un, ja vēlaties, varat pārbaudīt arī HS256 parakstu.",
+      "sections": [
+        {
+          "h": "Trīs daļas, divi punkti",
+          "p": "JWT ir trīs ar punktiem atdalītas Base64URL daļas: galvenē ir algoritms, saturā ir apgalvojumi (claims), bet pēdējā daļā ir paraksts pār pirmajām divām."
+        },
+        {
+          "h": "Saturs nav šifrēts",
+          "p": "JWT saturs ir tikai iekodēts, nevis šifrēts. Ikviens, kurš iegūst marķieri, var to izlasīt, tāpēc nekad nelieciet tajā paroles vai noslēpumus."
+        },
+        {
+          "h": "Laiki un paraksts",
+          "p": "exp parāda, kad marķiera derīgums beidzas, iat — kad tas izdots, un nbf — no kura brīža tas ir derīgs. Nekad neuzticieties marķierim, nepārbaudot tā parakstu."
+        }
+      ],
+      "faq": [
+        [
+          "Vai mans marķieris tiek nosūtīts uz serveri?",
+          "Nē. Atkodēšana un paraksta verifikācija notiek jūsu pārlūkā ar Web Crypto API."
+        ],
+        [
+          "Kurus parakstus varu pārbaudīt?",
+          "Šis rīks pārbauda HS256, HS384 un HS512 parakstus ar slepeno atslēgu. Publiskās atslēgas parakstiem, piemēram, RS256, saturs tiek tikai atkodēts."
+        ]
+      ]
+    },
+    {
+      "slug": "pkce-generator",
+      "title": "OAuth PKCE ģenerators",
+      "short": "Ģenerējiet code_verifier un S256 code_challenge.",
+      "metaTitle": "OAuth 2.0 PKCE code_verifier un code_challenge ģenerators | Open Password",
+      "metaDescription": "Ģenerējiet PKCE code_verifier un S256 code_challenge priekš OAuth 2.0 un OpenID Connect. Ar autorizācijas URL piemēru jūsu pārlūkā.",
+      "h1": "Ģenerējiet PKCE pāri.",
+      "lead": "Ar vienu klikšķi ģenerējiet code_verifier un code_challenge pāri, kas nepieciešams OAuth plūsmas testēšanai, un skatiet, kā tas nonāk autorizācijas pieprasījumā.",
+      "sections": [
+        {
+          "h": "Ko risina PKCE",
+          "p": "PKCE neļauj kādam, kurš pārtver autorizācijas kodu, to izmantot. Lietotne vispirms izveido slepenu verificētāju un pieprasījumā ievieto tikai tā jaucējvērtību."
+        },
+        {
+          "h": "S256 transformācija",
+          "p": "code_challenge ir code_verifier SHA-256 jaucējvērtības Base64URL forma. Apmainot kodu, lietotne nosūta pašu verificētāju, un serveris pārbauda, vai jaucējvērtība sakrīt."
+        },
+        {
+          "h": "Jauns pāris katram pieprasījumam",
+          "p": "Verificētājs katram autorizācijas pieprasījumam jāģenerē no jauna un nejauši. Šis rīks to izveido ar kriptogrāfisku nejaušību, garumā no 43 līdz 128 rakstzīmēm."
+        }
+      ],
+      "faq": [
+        [
+          "Kāpēc izmantot S256, nevis plain metodi?",
+          "Ar plain metodi izaicinājums ir pats verificētājs, un to var redzēt pārsūtīšanas laikā. Vienmēr jādod priekšroka S256."
+        ],
+        [
+          "Vai PKCE ir paredzēts tikai mobilajām lietotnēm?",
+          "Nē. Pašreizējās OAuth rekomendācijas iesaka izmantot PKCE visiem klientiem, tostarp servera puses lietotnēm ar klienta noslēpumu."
+        ]
+      ]
+    },
+    {
+      "slug": "pbkdf2-key-derivation",
+      "title": "PBKDF2 atslēgas atvasināšana",
+      "short": "Atvasiniet atslēgu no paroles un izmēriet kārtu ietekmi.",
+      "metaTitle": "PBKDF2 atslēgas atvasināšana un ātruma tests | Open Password",
+      "metaDescription": "Atvasiniet PBKDF2-HMAC-SHA256 atslēgu no paroles, sāls un kārtu skaita. Izmēriet, cik ilgu laiku jūsu ierīcē aizņem 600 000 kārtas, un redziet, cik ļoti tās palēnina uzbrucēju.",
+      "h1": "Sajūtiet kārtu skaitu.",
+      "lead": "Ievadiet paroli un sāli un izvēlieties kārtu skaitu. Rīks atvasina atslēgu un izmēra, cik ilgu laiku tas aizņem jūsu ierīcē. Open Password to dara ar 600 000 kārtām, atverot jūsu glabātavu.",
+      "sections": [
+        {
+          "h": "Kāpēc lēni ir labi",
+          "p": "PBKDF2 apzināti atkārto vienu un to pašu darbu daudzas reizes. Atverot glabātavu, jūs to gandrīz nejūtat, bet uzbrucējam, kurš mēģina miljoniem paroļu, katrs minējums kļūst dārgs."
+        },
+        {
+          "h": "Ko dara sāls",
+          "p": "Sāls liek vienai un tai pašai parolei katrā glabātavā radīt atšķirīgu atslēgu. Tas padara iepriekš aprēķinātas tabulas bezjēdzīgas."
+        },
+        {
+          "h": "Ar kārtām vien nepietiek",
+          "p": "Kārtas palēnina uzbrukumu, bet nevar glābt vāju galveno paroli. Gara, neuzminama galvenā parole vienmēr ir pirmā aizsardzības līnija."
+        }
+      ],
+      "faq": [
+        [
+          "Cik kārtas man vajadzētu izmantot?",
+          "OWASP iesaka vismaz 600 000 kārtas priekš PBKDF2-HMAC-SHA256. Arī Open Password izmanto šo skaitu."
+        ],
+        [
+          "Vai man šajā rīkā izmēģināt savu īsto galveno paroli?",
+          "Nav vajadzības. Lai gan rīks neko nesūta, izveidojiet paradumu neievadīt savas īstās paroles testa rīkos."
+        ]
+      ]
+    },
+    {
+      "slug": "password-strength-checker",
+      "title": "Paroles stipruma pārbaudītājs",
+      "short": "Izmēriet, cik noturīga ir parole.",
+      "metaTitle": "Paroles stipruma pārbaudītājs: cik droša ir jūsu parole? | Open Password",
+      "metaDescription": "Pārbaudiet paroles garumu, rakstzīmju daudzveidību, atkārtojumus un zināmus modeļus un skatiet aptuveno uzlaušanas laiku. Parole nekad neatstāj jūsu pārlūku.",
+      "h1": "Cik stipra ir jūsu parole?",
+      "lead": "Ievadiet paroli, un rīks pārbaudīs tās garumu, rakstzīmju daudzveidību, atkārtotas un secīgas rakstzīmes, kā arī zināmus modeļus.",
+      "sections": [
+        {
+          "h": "Garums ir pirmajā vietā",
+          "p": "Katra papildu rakstzīme reizina izmēģināmo iespēju skaitu. Nejauša 16 rakstzīmju parole ir daudz stiprāka par sarežģītu 8 rakstzīmju paroli."
+        },
+        {
+          "h": "Modeļi samazina stiprumu",
+          "p": "123456, qwerty, gadi un atkārtoti burti ir pirmās lietas, ko izmēģina uzbrucēji. Rīks atrod šos modeļus un pazemina vērtējumu."
+        },
+        {
+          "h": "Vislabāk: nemaz to neatcerēties",
+          "p": "Patiesi stipras paroles ir nejaušas un nav iegaumējamas. Paroļu pārvaldnieks ģenerē un glabā atsevišķu nejaušu paroli katrai vietnei."
+        }
+      ],
+      "faq": [
+        [
+          "Vai mana ievadītā parole tiek kaut kur sūtīta?",
+          "Nē. Visas pārbaudes darbojas šajā lapā, jūsu pārlūkā."
+        ],
+        [
+          "Vai uzlaušanas laiks ir precīzs?",
+          "Nē, tas ir aptuvens novērtējums. Patiesais laiks ir atkarīgs no uzbrucēja aparatūras un tā, kā vietne glabā paroli."
+        ]
+      ]
+    },
+    {
+      "slug": "basic-auth-generator",
+      "title": "Basic Auth galvene",
+      "short": "Ģenerējiet Authorization galveni no lietotājvārda un paroles.",
+      "metaTitle": "HTTP Basic Auth galvenes ģenerators un dekodētājs | Open Password",
+      "metaDescription": "Ģenerējiet HTTP Basic Authorization galveni no lietotājvārda un paroles vai atkodējiet esošu galveni. Ar curl piemēru jūsu pārlūkā.",
+      "h1": "Izveidojiet Basic Auth galveni.",
+      "lead": "Ievadiet lietotājvārdu un paroli, un rīks izveidos Authorization galveni un gatavu curl komandu. Varat arī ielīmēt esošu galveni un to atkodēt.",
+      "sections": [
+        {
+          "h": "Vienkārši, bet nav šifrēts",
+          "p": "Basic Auth savieno lietotājvārdu un paroli ar kolu un iekodē tos Base64 formātā. Base64 nav šifrēšana: ikviens, kurš redz galveni, var to atgriezt atpakaļ."
+        },
+        {
+          "h": "Tikai caur HTTPS",
+          "p": "Tāpēc Basic Auth drīkst izmantot tikai caur HTTPS savienojumu. Pretējā gadījumā paroli tīklā var nolasīt atklātā tekstā."
+        },
+        {
+          "h": "Kur ar to sastopaties",
+          "p": "Testa vides, iekšējie rīki, daži API un WebDAV serveri izmanto Basic Auth. Kad vien iespējams, savas paroles vietā izmantojiet lietotnei specifisku paroli vai marķieri."
+        }
+      ],
+      "faq": [
+        [
+          "Vai lietotājvārdā drīkst būt kols?",
+          "Nē. Basic Auth sadala virkni pie pirmā kola, tāpēc lietotājvārdā tā nedrīkst būt. Parolē kols drīkst būt."
+        ],
+        [
+          "Vai rakstzīmes ārpus ASCII rada problēmas?",
+          "Rīks iekodē tekstu kā UTF-8. Lielākā daļa mūsdienu serveru to nolasa pareizi."
+        ]
+      ]
+    }
+  ]
+}

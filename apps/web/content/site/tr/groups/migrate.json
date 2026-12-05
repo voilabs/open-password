@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Geçiş rehberleri",
+  "menuIntro": "Eski şifre yöneticinden dakikalar içinde taşın.",
+  "metaTitle": "Şifre yöneticisi değiştirme rehberleri | Open Password",
+  "metaDescription": "Bitwarden, Proton Pass, Chrome ve Edge'den Open Password'e nasıl geçilir? Adım adım geçiş rehberleri.",
+  "h1": "Eski şifre yöneticinden taşın.",
+  "lead": "Open Password Bitwarden, Proton Pass, Chrome ve Edge'den içe aktarır. Her biri için adım adım rehber.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Bitwarden'dan geçiş",
+      "short": "Bitwarden kayıtlarını Open Password'e taşı.",
+      "metaTitle": "Bitwarden alternatifi: Bitwarden'dan Open Password'e geçiş",
+      "metaDescription": "Bitwarden kayıtlı şifrelerini Open Password'e nasıl taşırsın? Dışa aktar, içe aktar ve dışa aktarılan dosyayı sil. Ücretsiz, açık kaynak ve sunucusuz.",
+      "h1": "Bitwarden'dan Open Password'e geç.",
+      "lead": "Open Password Bitwarden kayıtlarını içe aktarabilir. Geçiş üç adımda biter.",
+      "sections": [
+        {
+          "h": "1. Bitwarden'dan dışa aktar",
+          "p": "Bitwarden'ın dışa aktarma seçeneğini kullanarak kayıtlı şifrelerini bir dosyaya aktar. Bu dosya genellikle şifrelenmemiş olur, bu yüzden güvenli bir yerde tut."
+        },
+        {
+          "h": "2. Open Password'e içe aktar",
+          "p": "Open Password'ün içe aktarma bölümünden kaynak olarak Bitwarden'ı seç ve dışa aktardığın dosyayı göster. Kayıtların kasana eklenir ve cihazında şifrelenir."
+        },
+        {
+          "h": "3. Dışa aktarılan dosyayı sil",
+          "p": "İçe aktarma bittiğinde, şifrelenmemiş dışa aktarma dosyasını bilgisayarından silmeyi unutma."
+        }
+      ],
+      "faq": [
+        [
+          "Bitwarden kayıtlarım eksiksiz taşınır mı?",
+          "Open Password Bitwarden'dan içe aktarmayı destekler. İçe aktarmadan sonra birkaç girişi kontrol etmeni öneririz."
+        ],
+        [
+          "Geçişten sonra eski uygulamayı silmeli miyim?",
+          "Kayıtlarının Open Password'e geldiğinden emin olduktan sonra eski uygulamadaki verilerini silebilirsin."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Proton Pass'ten geçiş",
+      "short": "Proton Pass kayıtlarını Open Password'e taşı.",
+      "metaTitle": "Proton Pass alternatifi: Proton Pass'ten Open Password'e geçiş",
+      "metaDescription": "Proton Pass kayıtlı şifrelerini Open Password'e nasıl taşırsın? Dışa aktar, içe aktar ve dışa aktarılan dosyayı sil. Ücretsiz, açık kaynak ve sunucusuz.",
+      "h1": "Proton Pass'ten Open Password'e geç.",
+      "lead": "Open Password Proton Pass kayıtlarını içe aktarabilir. Geçiş üç adımda biter.",
+      "sections": [
+        {
+          "h": "1. Proton Pass'ten dışa aktar",
+          "p": "Proton Pass'in dışa aktarma seçeneğini kullanarak kayıtlı şifrelerini bir dosyaya aktar. Bu dosya genellikle şifrelenmemiş olur, bu yüzden güvenli bir yerde tut."
+        },
+        {
+          "h": "2. Open Password'e içe aktar",
+          "p": "Open Password'ün içe aktarma bölümünden kaynak olarak Proton Pass'i seç ve dışa aktardığın dosyayı göster. Kayıtların kasana eklenir ve cihazında şifrelenir."
+        },
+        {
+          "h": "3. Dışa aktarılan dosyayı sil",
+          "p": "İçe aktarma bittiğinde, şifrelenmemiş dışa aktarma dosyasını bilgisayarından silmeyi unutma."
+        }
+      ],
+      "faq": [
+        [
+          "Proton Pass kayıtlarım eksiksiz taşınır mı?",
+          "Open Password Proton Pass'ten içe aktarmayı destekler. İçe aktarmadan sonra birkaç girişi kontrol etmeni öneririz."
+        ],
+        [
+          "Geçişten sonra eski uygulamayı silmeli miyim?",
+          "Kayıtlarının Open Password'e geldiğinden emin olduktan sonra eski uygulamadaki verilerini silebilirsin."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Chrome'dan geçiş",
+      "short": "Chrome kayıtlarını Open Password'e taşı.",
+      "metaTitle": "Chrome alternatifi: Chrome'dan Open Password'e geçiş",
+      "metaDescription": "Chrome kayıtlı şifrelerini Open Password'e nasıl taşırsın? Dışa aktar, içe aktar ve dışa aktarılan dosyayı sil. Ücretsiz, açık kaynak ve sunucusuz.",
+      "h1": "Chrome'dan Open Password'e geç.",
+      "lead": "Open Password Chrome kayıtlarını içe aktarabilir. Geçiş üç adımda biter.",
+      "sections": [
+        {
+          "h": "1. Chrome'dan dışa aktar",
+          "p": "Chrome'un dışa aktarma seçeneğini kullanarak kayıtlı şifrelerini bir dosyaya aktar. Bu dosya genellikle şifrelenmemiş olur, bu yüzden güvenli bir yerde tut."
+        },
+        {
+          "h": "2. Open Password'e içe aktar",
+          "p": "Open Password'ün içe aktarma bölümünden kaynak olarak Chrome'u seç ve dışa aktardığın dosyayı göster. Kayıtların kasana eklenir ve cihazında şifrelenir."
+        },
+        {
+          "h": "3. Dışa aktarılan dosyayı sil",
+          "p": "İçe aktarma bittiğinde, şifrelenmemiş dışa aktarma dosyasını bilgisayarından silmeyi unutma."
+        }
+      ],
+      "faq": [
+        [
+          "Chrome kayıtlarım eksiksiz taşınır mı?",
+          "Open Password Chrome'dan içe aktarmayı destekler. İçe aktarmadan sonra birkaç girişi kontrol etmeni öneririz."
+        ],
+        [
+          "Geçişten sonra eski uygulamayı silmeli miyim?",
+          "Kayıtlarının Open Password'e geldiğinden emin olduktan sonra eski uygulamadaki verilerini silebilirsin."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Edge'den geçiş",
+      "short": "Edge kayıtlarını Open Password'e taşı.",
+      "metaTitle": "Edge alternatifi: Edge'den Open Password'e geçiş",
+      "metaDescription": "Edge kayıtlı şifrelerini Open Password'e nasıl taşırsın? Dışa aktar, içe aktar ve dışa aktarılan dosyayı sil. Ücretsiz, açık kaynak ve sunucusuz.",
+      "h1": "Edge'den Open Password'e geç.",
+      "lead": "Open Password Edge kayıtlarını içe aktarabilir. Geçiş üç adımda biter.",
+      "sections": [
+        {
+          "h": "1. Edge'den dışa aktar",
+          "p": "Edge'in dışa aktarma seçeneğini kullanarak kayıtlı şifrelerini bir dosyaya aktar. Bu dosya genellikle şifrelenmemiş olur, bu yüzden güvenli bir yerde tut."
+        },
+        {
+          "h": "2. Open Password'e içe aktar",
+          "p": "Open Password'ün içe aktarma bölümünden kaynak olarak Edge'i seç ve dışa aktardığın dosyayı göster. Kayıtların kasana eklenir ve cihazında şifrelenir."
+        },
+        {
+          "h": "3. Dışa aktarılan dosyayı sil",
+          "p": "İçe aktarma bittiğinde, şifrelenmemiş dışa aktarma dosyasını bilgisayarından silmeyi unutma."
+        }
+      ],
+      "faq": [
+        [
+          "Edge kayıtlarım eksiksiz taşınır mı?",
+          "Open Password Edge'den içe aktarmayı destekler. İçe aktarmadan sonra birkaç girişi kontrol etmeni öneririz."
+        ],
+        [
+          "Geçişten sonra eski uygulamayı silmeli miyim?",
+          "Kayıtlarının Open Password'e geldiğinden emin olduktan sonra eski uygulamadaki verilerini silebilirsin."
+        ]
+      ]
+    }
+  ]
+}

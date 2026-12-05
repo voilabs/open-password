@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["OpAutofillModule"]
+  },
+  "android": {
+    "modules": ["app.openpassword.autofill.OpAutofillModule"]
+  }
+}

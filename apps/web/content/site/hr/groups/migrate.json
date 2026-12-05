@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Vodiči za prelazak",
+  "menuIntro": "Prijeđite sa starog upravitelja lozinki za nekoliko minuta.",
+  "metaTitle": "Vodiči za promjenu upravitelja lozinki | Open Password",
+  "metaDescription": "Kako prijeći s Bitwardena, Proton Passa, Chromea ili Edgea na Open Password? Vodiči za prelazak korak po korak.",
+  "h1": "Prijeđite sa starog upravitelja lozinki.",
+  "lead": "Open Password uvozi iz Bitwardena, Proton Passa, Chromea i Edgea. Vodič korak po korak za svaki od njih.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Prelazak s Bitwardena",
+      "short": "Premjestite svoje unose iz Bitwardena u Open Password.",
+      "metaTitle": "Alternativa za Bitwarden: prelazak s Bitwardena na Open Password",
+      "metaDescription": "Kako premjestiti spremljene lozinke iz Bitwardena u Open Password? Izvezite, uvezite i izbrišite izvezenu datoteku. Besplatno, otvorenog koda i bez poslužitelja.",
+      "h1": "Prijeđite s Bitwardena na Open Password.",
+      "lead": "Open Password može uvesti vaše unose iz Bitwardena. Prelazak traje tri koraka.",
+      "sections": [
+        {
+          "h": "1. Izvoz iz Bitwardena",
+          "p": "Upotrijebite Bitwardenovu opciju izvoza kako biste spremili svoje lozinke u datoteku. Ta datoteka obično nije šifrirana, pa je čuvajte na sigurnom mjestu."
+        },
+        {
+          "h": "2. Uvoz u Open Password",
+          "p": "U odjeljku za uvoz u Open Passwordu odaberite Bitwarden kao izvor i izaberite datoteku koju ste izvezli. Vaši se unosi dodaju u trezor i šifriraju na vašem uređaju."
+        },
+        {
+          "h": "3. Brisanje izvezene datoteke",
+          "p": "Kad uvoz završi, ne zaboravite izbrisati nešifriranu izvezenu datoteku sa svojeg računala."
+        }
+      ],
+      "faq": [
+        [
+          "Hoće li se premjestiti svi moji unosi iz Bitwardena?",
+          "Open Password podržava uvoz iz Bitwardena. Preporučujemo da nakon uvoza provjerite nekoliko unosa."
+        ],
+        [
+          "Trebam li izbrisati staru aplikaciju nakon prelaska?",
+          "Čim budete sigurni da su vaši unosi stigli u Open Password, možete izbrisati svoje podatke iz stare aplikacije."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Prelazak s Proton Passa",
+      "short": "Premjestite svoje unose iz Proton Passa u Open Password.",
+      "metaTitle": "Alternativa za Proton Pass: prelazak s Proton Passa na Open Password",
+      "metaDescription": "Kako premjestiti spremljene lozinke iz Proton Passa u Open Password? Izvezite, uvezite i izbrišite izvezenu datoteku. Besplatno, otvorenog koda i bez poslužitelja.",
+      "h1": "Prijeđite s Proton Passa na Open Password.",
+      "lead": "Open Password može uvesti vaše unose iz Proton Passa. Prelazak traje tri koraka.",
+      "sections": [
+        {
+          "h": "1. Izvoz iz Proton Passa",
+          "p": "Upotrijebite opciju izvoza u Proton Passu kako biste spremili svoje lozinke u datoteku. Ta datoteka obično nije šifrirana, pa je čuvajte na sigurnom mjestu."
+        },
+        {
+          "h": "2. Uvoz u Open Password",
+          "p": "U odjeljku za uvoz u Open Passwordu odaberite Proton Pass kao izvor i izaberite datoteku koju ste izvezli. Vaši se unosi dodaju u trezor i šifriraju na vašem uređaju."
+        },
+        {
+          "h": "3. Brisanje izvezene datoteke",
+          "p": "Kad uvoz završi, ne zaboravite izbrisati nešifriranu izvezenu datoteku sa svojeg računala."
+        }
+      ],
+      "faq": [
+        [
+          "Hoće li se premjestiti svi moji unosi iz Proton Passa?",
+          "Open Password podržava uvoz iz Proton Passa. Preporučujemo da nakon uvoza provjerite nekoliko unosa."
+        ],
+        [
+          "Trebam li izbrisati staru aplikaciju nakon prelaska?",
+          "Čim budete sigurni da su vaši unosi stigli u Open Password, možete izbrisati svoje podatke iz stare aplikacije."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Prelazak s Chromea",
+      "short": "Premjestite svoje unose iz Chromea u Open Password.",
+      "metaTitle": "Alternativa za Chrome: prelazak s Chromea na Open Password",
+      "metaDescription": "Kako premjestiti spremljene lozinke iz Chromea u Open Password? Izvezite, uvezite i izbrišite izvezenu datoteku. Besplatno, otvorenog koda i bez poslužitelja.",
+      "h1": "Prijeđite s Chromea na Open Password.",
+      "lead": "Open Password može uvesti vaše unose iz Chromea. Prelazak traje tri koraka.",
+      "sections": [
+        {
+          "h": "1. Izvoz iz Chromea",
+          "p": "Upotrijebite Chromeovu opciju izvoza kako biste spremili svoje lozinke u datoteku. Ta datoteka obično nije šifrirana, pa je čuvajte na sigurnom mjestu."
+        },
+        {
+          "h": "2. Uvoz u Open Password",
+          "p": "U odjeljku za uvoz u Open Passwordu odaberite Chrome kao izvor i izaberite datoteku koju ste izvezli. Vaši se unosi dodaju u trezor i šifriraju na vašem uređaju."
+        },
+        {
+          "h": "3. Brisanje izvezene datoteke",
+          "p": "Kad uvoz završi, ne zaboravite izbrisati nešifriranu izvezenu datoteku sa svojeg računala."
+        }
+      ],
+      "faq": [
+        [
+          "Hoće li se premjestiti svi moji unosi iz Chromea?",
+          "Open Password podržava uvoz iz Chromea. Preporučujemo da nakon uvoza provjerite nekoliko unosa."
+        ],
+        [
+          "Trebam li izbrisati staru aplikaciju nakon prelaska?",
+          "Čim budete sigurni da su vaši unosi stigli u Open Password, možete izbrisati svoje podatke iz stare aplikacije."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Prelazak s Edgea",
+      "short": "Premjestite svoje unose iz Edgea u Open Password.",
+      "metaTitle": "Alternativa za Edge: prelazak s Edgea na Open Password",
+      "metaDescription": "Kako premjestiti spremljene lozinke iz Edgea u Open Password? Izvezite, uvezite i izbrišite izvezenu datoteku. Besplatno, otvorenog koda i bez poslužitelja.",
+      "h1": "Prijeđite s Edgea na Open Password.",
+      "lead": "Open Password može uvesti vaše unose iz Edgea. Prelazak traje tri koraka.",
+      "sections": [
+        {
+          "h": "1. Izvoz iz Edgea",
+          "p": "Upotrijebite Edgeovu opciju izvoza kako biste spremili svoje lozinke u datoteku. Ta datoteka obično nije šifrirana, pa je čuvajte na sigurnom mjestu."
+        },
+        {
+          "h": "2. Uvoz u Open Password",
+          "p": "U odjeljku za uvoz u Open Passwordu odaberite Edge kao izvor i izaberite datoteku koju ste izvezli. Vaši se unosi dodaju u trezor i šifriraju na vašem uređaju."
+        },
+        {
+          "h": "3. Brisanje izvezene datoteke",
+          "p": "Kad uvoz završi, ne zaboravite izbrisati nešifriranu izvezenu datoteku sa svojeg računala."
+        }
+      ],
+      "faq": [
+        [
+          "Hoće li se premjestiti svi moji unosi iz Edgea?",
+          "Open Password podržava uvoz iz Edgea. Preporučujemo da nakon uvoza provjerite nekoliko unosa."
+        ],
+        [
+          "Trebam li izbrisati staru aplikaciju nakon prelaska?",
+          "Čim budete sigurni da su vaši unosi stigli u Open Password, možete izbrisati svoje podatke iz stare aplikacije."
+        ]
+      ]
+    }
+  ]
+}

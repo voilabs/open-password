@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: oklch(90.5% 0.004 286);
+  --color-paper-2: oklch(84% 0.006 286);
+  --color-paper-3: oklch(80.5% 0.007 286);
+  --color-card: oklch(98.5% 0.003 286);
+  --color-dot: oklch(62% 0.01 286);
+  --color-ink: oklch(15% 0.01 286);
+  --color-muted: oklch(38% 0.01 286);
+  --color-accent: oklch(41% 0.27 286);
+  --color-accent-hi: oklch(60% 0.25 288);
+  --color-accent-ink: oklch(99% 0.006 295);
+  --color-accent-muted: oklch(86% 0.07 292);
+
+  --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+  }
+  body {
+    @apply bg-paper font-sans text-[1.0625rem] leading-[1.55] text-ink antialiased;
+  }
+  ::selection {
+    @apply bg-accent text-accent-ink;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-accent;
+  }
+}

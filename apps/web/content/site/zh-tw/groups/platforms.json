@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "支援平台",
+  "menuIntro": "瀏覽器、手機、電腦。",
+  "metaTitle": "支援平台：瀏覽器、Android、iOS、桌面 | Open Password",
+  "metaDescription": "Open Password 提供 Chrome、Edge 和 Brave 擴充功能、Android 和 iOS 應用程式，以及桌面應用程式。支援 52 種語言。",
+  "h1": "隨時隨地，在你身邊。",
+  "lead": "Chrome、Edge 和 Brave 擴充功能，Android 和 iOS 應用程式，桌面應用程式。支援 52 種語言。",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "瀏覽器擴充功能",
+      "short": "支援 Chrome、Edge 和 Brave。",
+      "metaTitle": "Chrome、Edge 和 Brave 密碼管理器擴充功能 | Open Password",
+      "metaDescription": "Open Password 瀏覽器擴充功能可在 Chrome、Edge 和 Brave 使用。在登入頁面填入你的帳號，並在註冊表單中建議強密碼。",
+      "h1": "在你的瀏覽器裡，每次登入都有它。",
+      "lead": "Open Password 擴充功能可在 Chrome、Edge 和 Brave 使用。",
+      "sections": [
+        {
+          "h": "在登入與註冊頁面",
+          "p": "擴充功能會在登入頁面以小卡片填入你的帳號，建議儲存新的登入資料，並在註冊表單中建議強密碼。"
+        },
+        {
+          "h": "通行金鑰與雙重驗證",
+          "p": "擴充功能可建立通行金鑰並用它登入，也能直接從頁面上的 QR 碼新增雙重驗證碼。"
+        },
+        {
+          "h": "密碼庫放哪裡",
+          "p": "使用擴充功能，你可以把密碼庫只存在這個瀏覽器、私人存放庫，或你自己的 WebDAV 伺服器。"
+        }
+      ],
+      "faq": [
+        [
+          "有支援 Firefox 嗎？",
+          "目前擴充功能支援 Chrome、Edge 和 Brave。"
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "以指紋解鎖，連結自動填入。",
+      "metaTitle": "Android 密碼管理器 | Open Password",
+      "metaDescription": "Open Password Android 應用程式以指紋解鎖，並連結手機的自動填入功能。免費且開放原始碼。",
+      "h1": "在 Android 上，輕輕一觸。",
+      "lead": "Android 應用程式以指紋解鎖，並連結手機的自動填入功能。",
+      "sections": [
+        {
+          "h": "以指紋解鎖",
+          "p": "你可以用指紋開啟密碼庫，不必每次都輸入主密碼。"
+        },
+        {
+          "h": "在應用程式中自動填入",
+          "p": "Open Password 會連結手機的自動填入功能。在應用程式的登入畫面，你同樣使用這個密碼庫。"
+        },
+        {
+          "h": "同一個密碼庫，所有裝置",
+          "p": "如果你把密碼庫放在存放庫或 WebDAV 伺服器，就能在電腦和手機上使用同一個密碼庫。"
+        }
+      ],
+      "faq": [
+        [
+          "Android 應用程式要付費嗎？",
+          "不用，免費且開放原始碼。"
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "以 Face ID 解鎖，連結自動填入。",
+      "metaTitle": "iPhone 密碼管理器 | Open Password",
+      "metaDescription": "Open Password iOS 應用程式以 Face ID 解鎖，並連結 iPhone 的自動填入功能。免費且開放原始碼。",
+      "h1": "在 iPhone 上，用 Face ID 解鎖。",
+      "lead": "iOS 應用程式以 Face ID 解鎖，並連結手機的自動填入功能。",
+      "sections": [
+        {
+          "h": "以 Face ID 解鎖",
+          "p": "你可以用 Face ID 開啟密碼庫，不必每次都輸入主密碼。"
+        },
+        {
+          "h": "在應用程式中自動填入",
+          "p": "Open Password 會連結 iPhone 的自動填入功能；在 Safari 和應用程式裡，你都使用同一個密碼庫。"
+        },
+        {
+          "h": "同一個密碼庫，所有裝置",
+          "p": "如果你把密碼庫放在存放庫或 WebDAV 伺服器，就能在電腦和手機上使用同一個密碼庫。"
+        }
+      ],
+      "faq": [
+        [
+          "iOS 應用程式要付費嗎？",
+          "不用，免費且開放原始碼。"
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "桌面應用程式",
+      "short": "把密碼庫存放在你的電腦上。",
+      "metaTitle": "桌面版密碼管理器應用程式 | Open Password",
+      "metaDescription": "Open Password 桌面應用程式把密碼庫存放在你的電腦上。免費、開放原始碼，而且沒有伺服器。",
+      "h1": "在你的電腦上，專屬你的密碼庫。",
+      "lead": "桌面應用程式把你的密碼庫存放在電腦上。",
+      "sections": [
+        {
+          "h": "存放在你的電腦上",
+          "p": "桌面應用程式是密碼庫的一種儲存方式：密碼庫在你的電腦上加密保存。"
+        },
+        {
+          "h": "與其他密碼庫一起使用",
+          "p": "你可以把桌面上的密碼庫，和存放在存放庫或 WebDAV 伺服器的密碼庫並行使用。"
+        },
+        {
+          "h": "免費且開放原始碼",
+          "p": "桌面應用程式同樣採用 MIT 授權；沒有廣告、追蹤器或資料蒐集。"
+        }
+      ],
+      "faq": [
+        [
+          "桌面應用程式要付費嗎？",
+          "不用，免費且開放原始碼。"
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

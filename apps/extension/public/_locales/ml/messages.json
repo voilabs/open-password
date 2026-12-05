@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "എഡിറ്റ് ചെയ്യുക"
+  },
+  "genLength": {
+    "message": "നീളം"
+  },
+  "settingsHeading": {
+    "message": "ക്രമീകരണങ്ങൾ"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "GitHub സമന്വയവും TOTP-യും ഉള്ള ക്ലയന്റ്-സൈഡ് സീറോ-നോളജ് പാസ്‌വേഡ് മാനേജർ."
+  },
+  "cmdOpenPopup": {
+    "message": "Open Password തുറക്കുക"
+  },
+  "cmdQuickAutofill": {
+    "message": "സജീവ ടാബിൽ സ്വയമേവ പൂരിപ്പിക്കുക"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — ക്രമീകരണങ്ങൾ"
+  },
+  "cancel": {
+    "message": "റദ്ദാക്കുക"
+  },
+  "ok": {
+    "message": "ശരി"
+  },
+  "close": {
+    "message": "അടയ്ക്കുക"
+  },
+  "closeWithEsc": {
+    "message": "അടയ്ക്കുക (Esc)"
+  },
+  "show": {
+    "message": "കാണിക്കുക"
+  },
+  "hide": {
+    "message": "മറയ്ക്കുക"
+  },
+  "copy": {
+    "message": "പകർത്തുക"
+  },
+  "copied": {
+    "message": "പകർത്തി"
+  },
+  "save": {
+    "message": "സേവ് ചെയ്യുക"
+  },
+  "update": {
+    "message": "അപ്‌ഡേറ്റ് ചെയ്യുക"
+  },
+  "edit": {
+    "message": "തിരുത്തുക"
+  },
+  "delete": {
+    "message": "ഇല്ലാതാക്കുക"
+  },
+  "reset": {
+    "message": "റീസെറ്റ് ചെയ്യുക"
+  },
+  "unlock": {
+    "message": "അൺലോക്ക് ചെയ്യുക"
+  },
+  "fill": {
+    "message": "പൂരിപ്പിക്കുക"
+  },
+  "signIn": {
+    "message": "സൈൻ ഇൻ"
+  },
+  "useThisPassword": {
+    "message": "ഈ പാസ്‌വേഡ് ഉപയോഗിക്കുക"
+  },
+  "regenerate": {
+    "message": "വീണ്ടും സൃഷ്ടിക്കുക"
+  },
+  "excludeAmbiguous": {
+    "message": "ഒരുപോലെ തോന്നുന്ന അക്ഷരങ്ങൾ വേണ്ട"
+  },
+  "passwordStrengthAria": {
+    "message": "പാസ്‌വേഡ് ശക്തി: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "വളരെ ദുർബലം"
+  },
+  "strengthWeak": {
+    "message": "ദുർബലം"
+  },
+  "strengthMedium": {
+    "message": "മിതമായത്"
+  },
+  "strengthStrong": {
+    "message": "ശക്തം"
+  },
+  "strengthVeryStrong": {
+    "message": "വളരെ ശക്തം"
+  },
+  "entropyBits": {
+    "message": "~$1 ബിറ്റ്"
+  },
+  "inlineNoFields": {
+    "message": "ഈ പേജിൽ പൂരിപ്പിക്കാവുന്ന ഫീൽഡുകളൊന്നും കണ്ടെത്തിയില്ല."
+  },
+  "inlineFilled": {
+    "message": "പൂരിപ്പിച്ചു"
+  },
+  "inlineTotpCopied": {
+    "message": "2FA കോഡ് ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തി"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · അൺലോക്ക് ചെയ്യുക"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 അക്കൗണ്ടുകൾ"
+  },
+  "inlineNoUsername": {
+    "message": "(ഉപയോക്തൃനാമമില്ല)"
+  },
+  "inlineHideForSession": {
+    "message": "ഈ സെഷനിൽ $1-ന് കാണിക്കരുത്"
+  },
+  "inlineOtherAccounts": {
+    "message": "മറ്റ് അക്കൗണ്ടുകൾ ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "പാസ്‌വേഡ് അപ്ഡേറ്റ് ചെയ്തു"
+  },
+  "inlineSavedToVault": {
+    "message": "വോൾട്ടിൽ സംരക്ഷിച്ചു"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "പാസ്‌വേഡ് അപ്ഡേറ്റ് ചെയ്യണോ?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "പാസ്‌വേഡ് സംരക്ഷിക്കണോ?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "സംരക്ഷിക്കാൻ മാസ്റ്റർ പാസ്‌വേഡ്"
+  },
+  "inlineNeverOnSite": {
+    "message": "ഈ സൈറ്റിൽ ഒരിക്കലും വേണ്ട"
+  },
+  "inlineNotNow": {
+    "message": "ഇപ്പോൾ വേണ്ട"
+  },
+  "genNoPasswordField": {
+    "message": "പാസ്‌വേഡ് ഫീൽഡ് കണ്ടെത്തിയില്ല."
+  },
+  "genTitle": {
+    "message": "ശക്തമായ പാസ്‌വേഡ് നിർദ്ദേശം"
+  },
+  "genSubCopy": {
+    "message": "പൂരിപ്പിക്കുന്നു, ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തുന്നു, സൈൻ അപ്പ് ചെയ്യുമ്പോൾ സംരക്ഷിക്കുന്നു"
+  },
+  "genSubNoCopy": {
+    "message": "പൂരിപ്പിക്കുന്നു, സൈൻ അപ്പ് ചെയ്യുമ്പോൾ സംരക്ഷിക്കുന്നു"
+  },
+  "genUsePasswordTitle": {
+    "message": "ഈ പാസ്‌വേഡ് ഉപയോഗിക്കുക"
+  },
+  "genFilled": {
+    "message": "പൂരിപ്പിച്ചു"
+  },
+  "genFilledAndCopied": {
+    "message": "പൂരിപ്പിച്ച് പകർത്തി"
+  },
+  "genUse": {
+    "message": "ഉപയോഗിക്കുക"
+  },
+  "otpClickToFill": {
+    "message": "പൂരിപ്പിക്കാൻ ക്ലിക്ക് ചെയ്യുക"
+  },
+  "otpNoCodeField": {
+    "message": "ഈ പേജിൽ കോഡ് ഫീൽഡ് കണ്ടെത്തിയില്ല."
+  },
+  "otpFilled": {
+    "message": "കോഡ് പൂരിപ്പിച്ചു"
+  },
+  "otpTitle": {
+    "message": "ടു-ഫാക്ടർ ഓതന്റിക്കേഷൻ കോഡ്"
+  },
+  "otpMasterPwToView": {
+    "message": "കോഡ് കാണാൻ മാസ്റ്റർ പാസ്‌വേഡ്"
+  },
+  "pkSavedToVault": {
+    "message": "പാസ്‌കീ വോൾട്ടിൽ സംരക്ഷിച്ചു"
+  },
+  "pkSignedIn": {
+    "message": "പാസ്‌കീ ഉപയോഗിച്ച് സൈൻ ഇൻ ചെയ്തു"
+  },
+  "pkSavePrompt": {
+    "message": "പാസ്‌കീ സംരക്ഷിക്കണോ?"
+  },
+  "pkSignInTitle": {
+    "message": "പാസ്‌കീ ഉപയോഗിച്ച് സൈൻ ഇൻ ചെയ്യുക"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · വോൾട്ട് ലോക്കാണ്"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "മാസ്റ്റർ പാസ്‌വേഡ്"
+  },
+  "pkSaveDescription": {
+    "message": "പാസ്‌കീ എൻക്രിപ്റ്റ് ചെയ്ത് നിങ്ങളുടെ വോൾട്ടിൽ സംരക്ഷിക്കുകയും എല്ലാ ഉപകരണങ്ങളിലും സിങ്ക് ചെയ്യുകയും ചെയ്യുന്നു."
+  },
+  "pkUseAnotherDevice": {
+    "message": "മറ്റൊരു ഉപകരണം ഉപയോഗിക്കുക"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "വോൾട്ടിൽ ഈ സൈറ്റിനായി പാസ്‌കീ ഇല്ല."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "മറ്റൊരു ഉപകരണമോ സുരക്ഷാ കീയോ ഉപയോഗിക്കുക"
+  },
+  "totpSecondsLeft": {
+    "message": "$1 സെക്കൻഡ് ബാക്കി"
+  },
+  "totpSecondsShort": {
+    "message": "$1 സെ"
+  },
+  "totpCopyCode": {
+    "message": "2FA കോഡ് പകർത്തുക"
+  },
+  "storageLocalTitle": {
+    "message": "ഈ ഉപകരണം"
+  },
+  "storageLocalSub": {
+    "message": "സിങ്ക് ഇല്ല"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "സ്വകാര്യ റിപ്പോസിറ്ററി"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / സ്വന്തം സെർവർ"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "ഡെസ്ക്ടോപ്പ്"
+  },
+  "storageDesktopSub": {
+    "message": "പ്രാദേശിക സെർവർ സിങ്ക്"
+  },
+  "storageLocalNotice": {
+    "message": "വോൾട്ട് ഈ ബ്രൗസറിൽ മാത്രം എൻക്രിപ്റ്റ് ചെയ്ത് സൂക്ഷിക്കുന്നു. ഇത് മറ്റ് ഉപകരണങ്ങളുമായി സിങ്ക് ചെയ്യില്ല; ബ്രൗസർ ഡാറ്റ മായ്ച്ചാൽ വോൾട്ട് ഇല്ലാതാകും."
+  },
+  "storageGithubRepoLabel": {
+    "message": "സ്വകാര്യ റിപ്പോസിറ്ററി"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "ഫൈൻ-ഗ്രെയിൻഡ് ടോക്കൺ"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: വായിക്കുക, എഴുതുക"
+  },
+  "storageBranchLabel": {
+    "message": "ബ്രാഞ്ച്"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "GitLab URL"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "സ്വകാര്യ പ്രോജക്റ്റ്"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "പ്രോജക്റ്റ് ആക്സസ് ടോക്കൺ"
+  },
+  "storageGitlabTokenHint": {
+    "message": "api സ്കോപ്പ്, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "ഫോൾഡർ URL"
+  },
+  "storageUsernameLabel": {
+    "message": "ഉപയോക്തൃനാമം"
+  },
+  "storagePasswordLabel": {
+    "message": "പാസ്‌വേഡ്"
+  },
+  "storageWebdavPassHint": {
+    "message": "സാധ്യമെങ്കിൽ ആപ്പ് പാസ്‌വേഡ്"
+  },
+  "storageDesktopNotice": {
+    "message": "ഡെസ്ക്ടോപ്പ് ആപ്പ് അടച്ചിരിക്കുമ്പോൾ പ്രാദേശിക എൻക്രിപ്റ്റഡ് കാഷുമായി പ്രവർത്തനം തുടരും; തുറക്കുമ്പോൾ സ്വയം സിങ്ക് ചെയ്യും."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "പ്രാദേശിക സെർവർ URL"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "ജോടിയാക്കൽ ടോക്കൺ"
+  },
+  "storageOptionalHint": {
+    "message": "ഐച്ഛികം"
+  },
+  "storageCurrentBadge": {
+    "message": "നിലവിലുള്ളത്"
+  },
+  "storageOriginDenied": {
+    "message": "$1-നുള്ള ആക്‌സസ് അനുമതി നിഷേധിച്ചു."
+  },
+  "storageChangeTitle": {
+    "message": "സ്റ്റോറേജ് മാറ്റുക"
+  },
+  "storageCurrentLabel": {
+    "message": "നിലവിലുള്ളത്:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "വോൾട്ട് $1-ലേക്ക് മാറ്റണോ?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "സിങ്ക് ഓഫാകും; വോൾട്ട് ഈ ഉപകരണത്തിൽ മാത്രം നിലനിൽക്കും. പഴയ സ്റ്റോറേജിലെ എൻക്രിപ്റ്റഡ് പകർപ്പ് ഇല്ലാതാക്കില്ല."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "എല്ലാ എൻക്രിപ്റ്റഡ് എൻട്രികളും പുതിയ സ്റ്റോറേജിലേക്ക് അപ്‌ലോഡ് ചെയ്യും. പഴയ പകർപ്പ് ഇല്ലാതാക്കില്ല; മറ്റ് ഉപകരണങ്ങൾ പുതിയ സ്റ്റോറേജുമായി ബന്ധിപ്പിക്കണം."
+  },
+  "storageMoveAction": {
+    "message": "നീക്കുക"
+  },
+  "storageMasterPwHint": {
+    "message": "സ്ഥിരീകരിക്കാൻ"
+  },
+  "storageMoving": {
+    "message": "നീക്കുന്നു…"
+  },
+  "storageMoveButton": {
+    "message": "വോൾട്ട് നീക്കുക"
+  },
+  "resetDeviceTitle": {
+    "message": "ഈ ഉപകരണം റീസെറ്റ് ചെയ്യണോ?"
+  },
+  "resetDeviceMsg": {
+    "message": "ഈ ഉപകരണത്തിലെ പ്രാദേശിക കാഷും ക്രമീകരണങ്ങളും ഇല്ലാതാക്കും. റിമോട്ട് സ്റ്റോറേജിലെ വോൾട്ടിനെ ബാധിക്കില്ല; അതേ ക്രമീകരണങ്ങളും മാസ്റ്റർ പാസ്‌വേഡും ഉപയോഗിച്ച് വീണ്ടും ബന്ധിപ്പിക്കാം."
+  },
+  "vaultLocked": {
+    "message": "വോൾട്ട് ലോക്കാണ്"
+  },
+  "desktopOnline": {
+    "message": "● ഡെസ്ക്ടോപ്പ് സെർവർ കണക്റ്റ് ചെയ്തു"
+  },
+  "desktopOffline": {
+    "message": "○ ഡെസ്ക്ടോപ്പ് ഓഫ്‌ലൈൻ (പ്രാദേശിക കാഷ്)"
+  },
+  "derivingKey": {
+    "message": "കീ സൃഷ്ടിക്കുന്നു (600,000 PBKDF2 റൗണ്ടുകൾ)…"
+  },
+  "resetThisDevice": {
+    "message": "ഈ ഉപകരണം റീസെറ്റ് ചെയ്യുക"
+  },
+  "setupPasswordsMismatch": {
+    "message": "പാസ്‌വേഡുകൾ പൊരുത്തപ്പെടുന്നില്ല."
+  },
+  "setupZeroKnowledge": {
+    "message": "സീറോ-നോളജ് പാസ്‌വേഡ് മാനേജർ"
+  },
+  "setupStorageLocation": {
+    "message": "സ്റ്റോറേജ് സ്ഥാനം"
+  },
+  "setupCryptoNote": {
+    "message": "എല്ലാ ഡാറ്റയും നിങ്ങളുടെ ഉപകരണത്തിൽ എൻക്രിപ്റ്റ് ചെയ്യുന്നു."
+  },
+  "setupTitle": {
+    "message": "$1 സജ്ജീകരണം"
+  },
+  "setupNewVault": {
+    "message": "പുതിയ വോൾട്ട്"
+  },
+  "setupExistingVault": {
+    "message": "നിലവിലുള്ള വോൾട്ട്"
+  },
+  "setupMasterPwHint": {
+    "message": "കുറഞ്ഞത് 12 അക്ഷരങ്ങൾ"
+  },
+  "setupMasterPwConfirm": {
+    "message": "മാസ്റ്റർ പാസ്‌വേഡ് (വീണ്ടും)"
+  },
+  "setupMasterPwWarning": {
+    "message": "നിങ്ങളുടെ മാസ്റ്റർ പാസ്‌വേഡ് എവിടേക്കും അയയ്ക്കില്ല, വീണ്ടെടുക്കാനും കഴിയില്ല. മറന്നാൽ ഡാറ്റ ആക്സസ് ചെയ്യാൻ കഴിയില്ല."
+  },
+  "setupDerivingKey": {
+    "message": "കീ സൃഷ്ടിക്കുന്നു…"
+  },
+  "setupCreateVault": {
+    "message": "വോൾട്ട് സൃഷ്ടിക്കുക"
+  },
+  "setupConnectVault": {
+    "message": "വോൾട്ടുമായി ബന്ധിപ്പിക്കുക"
+  },
+  "healthTitle": {
+    "message": "പാസ്‌വേഡ് സുരക്ഷ"
+  },
+  "healthAnalyzedCount": {
+    "message": "$1 എൻട്രികൾ വിശകലനം ചെയ്തു"
+  },
+  "healthWeakTitle": {
+    "message": "ദുർബലമായ പാസ്‌വേഡുകൾ ($1)"
+  },
+  "healthNoWeak": {
+    "message": "ദുർബലമായ പാസ്‌വേഡുകളൊന്നും കണ്ടെത്തിയില്ല."
+  },
+  "healthReusedTitle": {
+    "message": "വീണ്ടും ഉപയോഗിച്ചവ ($1 ഗ്രൂപ്പുകൾ)"
+  },
+  "healthNoReused": {
+    "message": "എല്ലാ പാസ്‌വേഡുകളും വ്യത്യസ്തമാണ്."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 അക്കൗണ്ടുകൾ ഒരേ പാസ്‌വേഡ് ഉപയോഗിക്കുന്നു"
+  },
+  "healthMissing2faTitle": {
+    "message": "2FA ഇല്ല ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "എല്ലാ അക്കൗണ്ടുകൾക്കും 2FA അല്ലെങ്കിൽ പാസ്‌കീ ഉണ്ട്."
+  },
+  "healthEditArrow": {
+    "message": "എഡിറ്റ് ചെയ്യുക →"
+  },
+  "editorNotTotpQr": {
+    "message": "കണ്ടെത്തിയ QR കോഡ് 2FA (otpauth) കോഡ് അല്ല."
+  },
+  "editorNoActiveTab": {
+    "message": "സജീവ ടാബ് കണ്ടെത്തിയില്ല."
+  },
+  "editorTitlePlaceholder": {
+    "message": "തലക്കെട്ട്"
+  },
+  "editorRemoveFavorite": {
+    "message": "പ്രിയപ്പെട്ടവയിൽ നിന്ന് നീക്കുക"
+  },
+  "editorAddFavorite": {
+    "message": "പ്രിയപ്പെട്ടവയിൽ ചേർക്കുക"
+  },
+  "editorUsernameLabel": {
+    "message": "ഉപയോക്തൃനാമം"
+  },
+  "editorGeneratePassword": {
+    "message": "പാസ്‌വേഡ് സൃഷ്ടിക്കുക"
+  },
+  "editorWebsitesLabel": {
+    "message": "വെബ്‌സൈറ്റുകൾ"
+  },
+  "editorWebsitesHint": {
+    "message": "ഓരോ വരിയിലും ഒരു വിലാസം"
+  },
+  "editorTotpLabel": {
+    "message": "ടു-ഫാക്ടർ ഓതന്റിക്കേഷൻ"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// അല്ലെങ്കിൽ Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "സ്ക്രീനിൽ നിന്ന് QR സ്കാൻ ചെയ്യുക"
+  },
+  "editorScanQrPage": {
+    "message": "പേജിലെ QR കോഡ് സ്കാൻ ചെയ്യുക"
+  },
+  "editorPickQrPage": {
+    "message": "അല്ലെങ്കിൽ പേജിൽ QR തിരഞ്ഞെടുക്കുക / ചുറ്റും ഭാഗം വരയ്ക്കുക"
+  },
+  "editorNotesLabel": {
+    "message": "കുറിപ്പുകൾ"
+  },
+  "editorAddToVault": {
+    "message": "വോൾട്ടിൽ ചേർക്കുക"
+  },
+  "filterAll": {
+    "message": "എല്ലാ എൻട്രികളും"
+  },
+  "filterFav": {
+    "message": "പ്രിയപ്പെട്ടവ"
+  },
+  "filterTotp": {
+    "message": "ടു-ഫാക്ടർ ഓതന്റിക്കേഷൻ"
+  },
+  "filterTrash": {
+    "message": "ട്രാഷ്"
+  },
+  "sortUpdated": {
+    "message": "അടുത്തിടെ അപ്ഡേറ്റ് ചെയ്തത്"
+  },
+  "sortTitle": {
+    "message": "പേര് അനുസരിച്ച്"
+  },
+  "sortCreated": {
+    "message": "സൃഷ്ടിച്ച തീയതി"
+  },
+  "relJustNow": {
+    "message": "ഇപ്പോൾ"
+  },
+  "detailRestore": {
+    "message": "പുനഃസ്ഥാപിക്കുക"
+  },
+  "detailPermanentDelete": {
+    "message": "ശാശ്വതമായി ഇല്ലാതാക്കുക"
+  },
+  "detailMore": {
+    "message": "കൂടുതൽ"
+  },
+  "detailCopyPassword": {
+    "message": "പാസ്‌വേഡ് പകർത്തുക"
+  },
+  "detailUsername": {
+    "message": "ഉപയോക്തൃനാമം"
+  },
+  "detailPasskey": {
+    "message": "പാസ്‌കീ"
+  },
+  "detailTotp": {
+    "message": "ഒറ്റത്തവണ കോഡ്"
+  },
+  "detailPasswordStrength": {
+    "message": "പാസ്‌വേഡ് ശക്തി"
+  },
+  "detailWebsite": {
+    "message": "വെബ്‌സൈറ്റ്"
+  },
+  "detailOpenInNewTab": {
+    "message": "പുതിയ ടാബിൽ തുറക്കുക"
+  },
+  "detailPasswordHistory": {
+    "message": "പാസ്‌വേഡ് ചരിത്രം ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "പകർത്താൻ ക്ലിക്ക് ചെയ്യുക"
+  },
+  "detailLastModified": {
+    "message": "അവസാനം മാറ്റിയത്"
+  },
+  "detailCreated": {
+    "message": "സൃഷ്ടിച്ചത്"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "\"$1\" സ്ഥിരമായി ഇല്ലാതാക്കണോ?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "\"$1\" ട്രാഷിലേക്ക് മാറ്റണോ?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "എൻട്രി ശാശ്വതമായി ഇല്ലാതാക്കും. ഇത് പഴയപടിയാക്കാൻ കഴിയില്ല."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "എൻട്രി ട്രാഷിലേക്ക് നീക്കും; പിന്നീട് പുനഃസ്ഥാപിക്കാനോ ശാശ്വതമായി ഇല്ലാതാക്കാനോ കഴിയും."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "ട്രാഷിലേക്ക് നീക്കുക"
+  },
+  "ctxFillPage": {
+    "message": "പേജിൽ പൂരിപ്പിക്കുക"
+  },
+  "ctxCopyUsername": {
+    "message": "ഉപയോക്തൃനാമം പകർത്തുക"
+  },
+  "ctxCopyTotp": {
+    "message": "2FA കോഡ് പകർത്തുക"
+  },
+  "ctxOpenSite": {
+    "message": "സൈറ്റ് തുറക്കുക"
+  },
+  "vaultNewEntry": {
+    "message": "പുതിയ എൻട്രി"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "എൻട്രികൾ തിരയുക"
+  },
+  "vaultMenu": {
+    "message": "മെനു"
+  },
+  "vaultDesktopConnected": {
+    "message": "ഡെസ്ക്ടോപ്പ് കണക്റ്റ് ചെയ്തു"
+  },
+  "vaultLastSync": {
+    "message": "അവസാന സിങ്ക് $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "ഇതുവരെ സിങ്ക് ചെയ്തിട്ടില്ല"
+  },
+  "vaultSyncNow": {
+    "message": "ഇപ്പോൾ സിങ്ക് ചെയ്യുക"
+  },
+  "vaultLock": {
+    "message": "ലോക്ക് ചെയ്യുക"
+  },
+  "vaultSettings": {
+    "message": "ക്രമീകരണങ്ങൾ"
+  },
+  "vaultAutoSubmit": {
+    "message": "പൂരിപ്പിച്ച ശേഷം സ്വയം സമർപ്പിക്കുക"
+  },
+  "vaultFilterAria": {
+    "message": "ഫിൽട്ടർ"
+  },
+  "vaultTagsGroup": {
+    "message": "ടാഗുകൾ"
+  },
+  "vaultSortAria": {
+    "message": "ക്രമീകരിക്കുക"
+  },
+  "vaultSortTitle": {
+    "message": "ക്രമീകരിക്കുക: $1"
+  },
+  "vaultForThisSite": {
+    "message": "ഈ സൈറ്റിനായി"
+  },
+  "vaultResultsCount": {
+    "message": "ഫലങ്ങൾ · $1"
+  },
+  "vaultNoMatches": {
+    "message": "പൊരുത്തപ്പെടുന്ന എൻട്രികളില്ല"
+  },
+  "vaultNoEntries": {
+    "message": "ഇതുവരെ എൻട്രികളില്ല"
+  },
+  "vaultTabGenerator": {
+    "message": "പാസ്‌വേഡ് സൃഷ്ടിക്കുക"
+  },
+  "vaultTabSecurity": {
+    "message": "സുരക്ഷ"
+  },
+  "vaultGenSubtitle": {
+    "message": "നിങ്ങളുടെ ഉപകരണത്തിൽ ക്രിപ്റ്റോഗ്രാഫിക് ക്രമരഹിതത്വത്തോടെ സൃഷ്ടിച്ചത്"
+  },
+  "vaultSelectEntry": {
+    "message": "ഒരു എൻട്രി തിരഞ്ഞെടുക്കുക"
+  },
+  "vaultOrAddNew": {
+    "message": "അല്ലെങ്കിൽ + ഉപയോഗിച്ച് പുതിയത് ചേർക്കുക"
+  },
+  "optionsCloseTab": {
+    "message": "ടാബ് അടയ്ക്കുക"
+  },
+  "settingsBackToVault": {
+    "message": "← വോൾട്ടിലേക്ക് മടങ്ങുക"
+  },
+  "settingsTabGeneral": {
+    "message": "പൊതുവായത്"
+  },
+  "settingsTabSecurity": {
+    "message": "സുരക്ഷ"
+  },
+  "settingsTabImport": {
+    "message": "ഇമ്പോർട്ട്"
+  },
+  "settingsTabExport": {
+    "message": "എക്സ്പോർട്ട്"
+  },
+  "settingsTabStorage": {
+    "message": "സ്റ്റോറേജ്"
+  },
+  "settingsTabDevice": {
+    "message": "ഉപകരണം"
+  },
+  "autoLockNever": {
+    "message": "ലോക്ക് ചെയ്യുന്നതുവരെ (ഓഫ്)"
+  },
+  "autoLock1m": {
+    "message": "1 മിനിറ്റ്"
+  },
+  "autoLock5m": {
+    "message": "5 മിനിറ്റ്"
+  },
+  "autoLock15m": {
+    "message": "15 മിനിറ്റ്"
+  },
+  "autoLock30m": {
+    "message": "30 മിനിറ്റ്"
+  },
+  "autoLock60m": {
+    "message": "60 മിനിറ്റ്"
+  },
+  "clipOff": {
+    "message": "ഓഫ്"
+  },
+  "clip15s": {
+    "message": "15 സെക്കൻഡ്"
+  },
+  "clip30s": {
+    "message": "30 സെക്കൻഡ്"
+  },
+  "clip60s": {
+    "message": "60 സെക്കൻഡ്"
+  },
+  "settingsImportEmpty": {
+    "message": "ഫയലിൽ ഇമ്പോർട്ട് ചെയ്യാൻ എൻട്രികളില്ല."
+  },
+  "settingsImportSuccess": {
+    "message": "$1 എൻട്രികൾ വിജയകരമായി ഇറക്കുമതി ചെയ്തു."
+  },
+  "settingsNewPwTooShort": {
+    "message": "പുതിയ മാസ്റ്റർ പാസ്‌വേഡിന് കുറഞ്ഞത് 12 അക്ഷരങ്ങൾ വേണം."
+  },
+  "settingsNewPwMismatch": {
+    "message": "പുതിയ പാസ്‌വേഡുകൾ പൊരുത്തപ്പെടുന്നില്ല."
+  },
+  "settingsRekeySuccess": {
+    "message": "മാസ്റ്റർ പാസ്‌വേഡ് അപ്ഡേറ്റ് ചെയ്ത് വോൾട്ട് വീണ്ടും എൻക്രിപ്റ്റ് ചെയ്തു."
+  },
+  "settingsResetMsg": {
+    "message": "ബ്രൗസറിലെ എൻക്രിപ്റ്റഡ് കാഷും സെഷനും മായ്ക്കും. റിമോട്ട് സ്റ്റോറേജിലെ (GitHub, GitLab, WebDAV അല്ലെങ്കിൽ ഡെസ്ക്ടോപ്പ്) വോൾട്ട് ഇല്ലാതാക്കില്ല; പ്രാദേശിക വോൾട്ട് ആണെങ്കിൽ എൻട്രികൾ ശാശ്വതമായി ഇല്ലാതാകും."
+  },
+  "settingsResetConfirm": {
+    "message": "ഉപകരണം റീസെറ്റ് ചെയ്യുക"
+  },
+  "settingsLocalVault": {
+    "message": "പ്രാദേശിക വോൾട്ട്"
+  },
+  "settingsTheme": {
+    "message": "തീം"
+  },
+  "settingsThemeAuto": {
+    "message": "സ്വയമേവ"
+  },
+  "settingsThemeDark": {
+    "message": "ഇരുണ്ട"
+  },
+  "settingsThemeLight": {
+    "message": "ഇളം"
+  },
+  "settingsAutofill": {
+    "message": "ഓട്ടോഫിൽ"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "ലോഗിൻ വിവരങ്ങൾ പൂരിപ്പിക്കുക"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "പേജിലെ കാർഡ് വഴി സംരക്ഷിച്ച ഉപയോക്തൃനാമങ്ങളും പാസ്‌വേഡുകളും വേഗം പൂരിപ്പിക്കുക."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "2FA (TOTP) പൂരിപ്പിക്കുക"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "ടു-ഫാക്ടർ ഓതന്റിക്കേഷൻ ഫീൽഡുകളിൽ ഒറ്റത്തവണ കോഡുകൾ സ്വയം നിർദ്ദേശിക്കുക."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "2FA കോഡ് സ്വയം പകർത്തുക"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "ലോഗിൻ പൂരിപ്പിച്ച ശേഷം 2FA കോഡ് ഉണ്ടെങ്കിൽ ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തുക."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "ഉപയോക്തൃനാമവും പാസ്‌വേഡും പൂരിപ്പിച്ച ശേഷം സൈൻ-ഇൻ ബട്ടൺ സ്വയം അമർത്തുക."
+  },
+  "settingsAutoSave": {
+    "message": "ഓട്ടോസേവ്"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "സംരക്ഷിക്കാനും അപ്ഡേറ്റിനും ചോദിക്കുക"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "പുതിയ ലോഗിനോ പാസ്‌വേഡ് മാറ്റമോ കണ്ടെത്തിയാൽ വോൾട്ടിൽ സംരക്ഷിക്കണോ എന്ന് ചോദിക്കുക."
+  },
+  "settingsAutoSuggest": {
+    "message": "പാസ്‌വേഡ് നിർദ്ദേശങ്ങൾ"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "സൈൻ-അപ്പ് ഫോമുകളിൽ പാസ്‌വേഡ് നിർദ്ദേശിക്കുക"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "പുതിയ പാസ്‌വേഡ് ഫീൽഡുകളിൽ ശക്തമായ പാസ്‌വേഡ് ജനറേറ്റർ കാർഡ് കാണിക്കുക."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "സൃഷ്ടിച്ച പാസ്‌വേഡ് പകർത്തുക"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "പേജിലെ ജനറേറ്റർ പൂരിപ്പിക്കുന്ന പാസ്‌വേഡുകൾ സ്വയം ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തുക."
+  },
+  "settingsPasskeys": {
+    "message": "പാസ്‌കീകൾ"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "പാസ്‌കീകൾ സംരക്ഷിക്കുക"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "വെബ്‌സൈറ്റ് പുതിയ പാസ്‌കീ സൃഷ്ടിക്കാൻ ആഗ്രഹിക്കുമ്പോൾ വോൾട്ടിൽ സംരക്ഷിക്കാൻ നിർദ്ദേശിക്കുക."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "പാസ്‌കീ ഉപയോഗിച്ച് സൈൻ ഇൻ"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "സംരക്ഷിച്ച പാസ്‌കീകൾ ഉപയോഗിച്ച് ഒറ്റ ക്ലിക്ക് ഓതന്റിക്കേഷൻ നൽകുക."
+  },
+  "settingsAppearance": {
+    "message": "രൂപം"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "സൈറ്റ് ഐക്കണുകൾ (favicon) കാണിക്കുക"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "ബ്രൗസറിന്റെ പ്രാദേശിക കാഷിൽ നിന്ന് സൈറ്റ് ഐക്കണുകൾ കാണിക്കുക."
+  },
+  "settingsPauseListTitle": {
+    "message": "താൽക്കാലിക നിർത്തൽ പട്ടിക"
+  },
+  "settingsPauseListSub": {
+    "message": "ഓട്ടോഫിൽ, നിർദ്ദേശങ്ങൾ, ഓട്ടോസേവ് പ്രവർത്തിക്കാത്ത ഡൊമെയ്‌നുകൾ"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "ഡൊമെയ്‌ൻ ചേർക്കുക"
+  },
+  "settingsRemoveHostAria": {
+    "message": "$1 നീക്കം ചെയ്യുക"
+  },
+  "settingsShortcuts": {
+    "message": "കീബോർഡ് കുറുക്കുവഴികൾ"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "നൽകിയിട്ടില്ല"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "കുറുക്കുവഴികൾ ക്രമീകരിക്കുക"
+  },
+  "settingsAutoLock": {
+    "message": "ഓട്ടോ-ലോക്ക്"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "നിങ്ങൾ ലോക്ക് ചെയ്യുന്നതുവരെ വോൾട്ട് തുറന്നിരിക്കും (ബ്രൗസർ അടച്ചാലും)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "നിശ്ചിത നിഷ്ക്രിയ സമയത്തിനുശേഷം വോൾട്ട് സ്വയം ലോക്ക് ആകും."
+  },
+  "settingsAutoLockAria": {
+    "message": "ഓട്ടോ-ലോക്ക് സമയം"
+  },
+  "settingsClipboardClear": {
+    "message": "ക്ലിപ്പ്ബോർഡ് സ്വയം മായ്ക്കുക"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "പകർത്തിയ പാസ്‌വേഡുകളും TOTP കോഡുകളും സമയം കഴിഞ്ഞാൽ ക്ലിപ്പ്ബോർഡിൽ നിന്ന് നീക്കും."
+  },
+  "settingsClipboardClearAria": {
+    "message": "ക്ലിപ്പ്ബോർഡ് മായ്ക്കൽ സമയം"
+  },
+  "settingsChangeMasterPw": {
+    "message": "മാസ്റ്റർ പാസ്‌വേഡ് മാറ്റുക"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "നിലവിലെ മാസ്റ്റർ പാസ്‌വേഡ്"
+  },
+  "settingsNewMasterPw": {
+    "message": "പുതിയ മാസ്റ്റർ പാസ്‌വേഡ്"
+  },
+  "settingsNewPwRepeat": {
+    "message": "പുതിയ പാസ്‌വേഡ് (വീണ്ടും)"
+  },
+  "settingsImportTitle": {
+    "message": "മറ്റൊരു പാസ്‌വേഡ് മാനേജറിൽ നിന്ന് ഇമ്പോർട്ട് ചെയ്യുക"
+  },
+  "settingsImportDesc": {
+    "message": "Proton Pass (CSV അല്ലെങ്കിൽ എൻക്രിപ്റ്റ് ചെയ്യാത്ത JSON), Bitwarden, Chrome / Edge അല്ലെങ്കിൽ Open Password എക്സ്പോർട്ട് ഫയൽ തിരഞ്ഞെടുക്കുക. TOTP കോഡുകളും ടാഗുകളും സ്വയം ഇമ്പോർട്ട് ചെയ്യും."
+  },
+  "settingsChooseFile": {
+    "message": "ഫയൽ തിരഞ്ഞെടുക്കുക (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "വോൾട്ട് എക്‌സ്‌പോർട്ട് ചെയ്യുക ($1 എൻട്രികൾ)"
+  },
+  "settingsExportDesc": {
+    "message": "എല്ലാ എൻട്രികളും എൻക്രിപ്റ്റ് ചെയ്യാത്ത CSV അല്ലെങ്കിൽ JSON ഫയലായി ഡൗൺലോഡ് ചെയ്യും. ഫയൽ സുരക്ഷിതമായ സ്ഥലത്ത് സൂക്ഷിക്കുക."
+  },
+  "settingsDownloadCsv": {
+    "message": "CSV ആയി ഡൗൺലോഡ് ചെയ്യുക"
+  },
+  "settingsDownloadJson": {
+    "message": "JSON ആയി ഡൗൺലോഡ് ചെയ്യുക"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "സ്റ്റോറേജും സിങ്കും"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "വോൾട്ട് GitHub, GitLab, WebDAV, ഡെസ്ക്ടോപ്പ് അല്ലെങ്കിൽ പ്രാദേശിക സ്റ്റോറേജിലേക്ക് നീക്കാം."
+  },
+  "settingsDangerZone": {
+    "message": "അപകട മേഖല"
+  },
+  "settingsResetDesc": {
+    "message": "ബ്രൗസറിലെ പ്രാദേശിക കാഷും സംരക്ഷിച്ച കോൺഫിഗറേഷനും മായ്ക്കുന്നു."
+  },
+  "errMasterPwMin": {
+    "message": "മാസ്റ്റർ പാസ്‌വേഡിന് കുറഞ്ഞത് 12 അക്ഷരങ്ങൾ വേണം."
+  },
+  "errLocalOnlyNew": {
+    "message": "\"ഈ ഉപകരണം\" ഓപ്ഷൻ പുതിയ വോൾട്ട് സൃഷ്ടിക്കുമ്പോൾ മാത്രമേ ഉപയോഗിക്കാനാകൂ."
+  },
+  "errNoWriteAccess": {
+    "message": "ഈ അക്കൗണ്ടിന് സ്റ്റോറേജിൽ എഴുതാൻ അനുമതിയില്ല."
+  },
+  "errNoWriteAccessNew": {
+    "message": "ഈ അക്കൗണ്ടിന് പുതിയ സ്റ്റോറേജിൽ എഴുതാൻ അനുമതിയില്ല."
+  },
+  "errTargetVaultExists": {
+    "message": "തിരഞ്ഞെടുത്ത സ്റ്റോറേജിൽ ഇതിനകം വോൾട്ട് ഉണ്ട്. ശൂന്യമായ റിപ്പോസിറ്ററിയോ ഫോൾഡറോ തിരഞ്ഞെടുക്കുക."
+  },
+  "errEntryNotFound": {
+    "message": "എൻട്രി കണ്ടെത്തിയില്ല."
+  },
+  "errTabUrlReadFailed": {
+    "message": "ടാബ് URL വായിക്കാനായില്ല. പേജ് പുതുക്കി വീണ്ടും ശ്രമിക്കുക."
+  },
+  "errEntrySiteMismatch": {
+    "message": "ഈ എൻട്രി നിലവിലെ സൈറ്റ് വിലാസവുമായി പൊരുത്തപ്പെടുന്നില്ല."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "സുരക്ഷയ്ക്കായി ഓട്ടോഫിൽ HTTPS പേജുകളിൽ മാത്രം പ്രവർത്തിക്കുന്നു."
+  },
+  "errPasskeyNotFound": {
+    "message": "പാസ്‌കീ കണ്ടെത്തിയില്ല."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "ഈ പാസ്‌കീ സൈറ്റിന്റെ അനുവദനീയ പട്ടികയിലില്ല."
+  },
+  "errPageNotAutofillable": {
+    "message": "ഈ പേജിൽ പൂരിപ്പിക്കാൻ കഴിയില്ല."
+  },
+  "errAutoLockRange": {
+    "message": "0 (ഓഫ്) അല്ലെങ്കിൽ 1 മുതൽ 240 മിനിറ്റ് വരെ ആയിരിക്കണം."
+  },
+  "errClipboardRange": {
+    "message": "0 (ഓഫ്) അല്ലെങ്കിൽ 10 മുതൽ 300 സെക്കൻഡ് വരെ ആയിരിക്കണം."
+  },
+  "errInvalidDomain": {
+    "message": "സാധുവായ ഡൊമെയ്‌ൻ നൽകുക (ഉദാ. example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "ഈ എൻട്രിക്ക് 2FA ഇല്ല."
+  },
+  "errQrNotFoundInArea": {
+    "message": "തിരഞ്ഞെടുത്ത ഭാഗത്ത് QR കോഡ് കണ്ടെത്തിയില്ല."
+  },
+  "errQrCaptureFailed": {
+    "message": "സ്ക്രീൻഷോട്ട് എടുക്കാനായില്ല. എക്സ്റ്റൻഷൻ ഐക്കണിൽ ക്ലിക്ക് ചെയ്ത് വീണ്ടും ശ്രമിക്കുക."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "ഈ പേജിന്റെ സ്ക്രീൻഷോട്ട് എടുക്കാനായില്ല. (Chrome ആന്തരിക പേജുകളിൽ പ്രവർത്തിക്കില്ല.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "സ്ക്രീൻഷോട്ട് ഡാറ്റ അസാധുവാണ്."
+  },
+  "errBackgroundNoResponse": {
+    "message": "പശ്ചാത്തല സേവനത്തിൽ നിന്ന് പ്രതികരണമില്ല."
+  },
+  "qrPickerTip": {
+    "message": "QR കോഡിൽ ക്ലിക്കുചെയ്യുക അല്ലെങ്കിൽ ഒരു ഭാഗം വരയ്ക്കുക · റദ്ദാക്കാൻ Esc"
+  },
+  "vaultDefaultName": {
+    "message": "വ്യക്തിഗതം"
+  },
+  "errVaultDefaultRemove": {
+    "message": "ആദ്യ വോൾട്ട് ഉപകരണം റീസെറ്റ് ചെയ്താൽ മാത്രമേ നീക്കം ചെയ്യാനാകൂ."
+  },
+  "vaultsTitle": {
+    "message": "വോൾട്ടുകൾ"
+  },
+  "vaultsAdd": {
+    "message": "വോൾട്ട് ചേർക്കുക"
+  },
+  "vaultsAddHint": {
+    "message": "മറ്റൊരു വോൾട്ട് ബന്ധിപ്പിക്കുക, ഉദാഹരണത്തിന് അതേ സ്റ്റോറേജിൽ പങ്കിട്ട ടീം വോൾട്ട്."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "വോൾട്ടിന്റെ പേര്, ഉദാ. ടീം"
+  },
+  "vaultsRemove": {
+    "message": "ഈ ഉപകരണത്തിൽ നിന്ന് നീക്കുക"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "“$NAME$” ഈ ഉപകരണത്തിൽ നിന്ന് നീക്കണോ? അതിന്റെ സ്റ്റോറേജിലെ ഡാറ്റ ഇല്ലാതാക്കില്ല.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "പേരുമാറ്റുക"
+  },
+  "vaultsNotSetUp": {
+    "message": "സജ്ജമാക്കിയിട്ടില്ല"
+  },
+  "vaultsCancelAdd": {
+    "message": "റദ്ദാക്കുക"
+  },
+  "vaultsActive": {
+    "message": "സജീവം"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "എല്ലാ വോൾട്ടുകളിലും തിരയുക"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "വോൾട്ട് മാറുമ്പോൾ മറ്റുള്ളവ തുറന്നുതന്നെ ഇരിക്കും, ലോഗിനുകൾ തുറന്ന എല്ലാ വോൾട്ടുകളിൽ നിന്നും പൂരിപ്പിക്കും."
+  },
+  "inlineSaveLogin": {
+    "message": "ലോഗിൻ സംരക്ഷിക്കുക"
+  },
+  "inlineUpdateLogin": {
+    "message": "ലോഗിൻ അപ്ഡേറ്റ് ചെയ്യുക"
+  },
+  "inlineVault": {
+    "message": "വോൾട്ട്"
+  },
+  "inlinePasswordLabel": {
+    "message": "പാസ്‌വേഡ്"
+  },
+  "inlineMoreOptions": {
+    "message": "കൂടുതൽ ഓപ്ഷനുകൾ"
+  },
+  "vaultsAll": {
+    "message": "എല്ലാം"
+  },
+  "vaultsOpen": {
+    "message": "തുറന്നത്"
+  },
+  "vaultsLocked": {
+    "message": "ലോക്ക് ചെയ്തത്"
+  },
+  "vaultsCount": {
+    "message": "$1 ഇനങ്ങൾ"
+  },
+  "vaultsSwitchTo": {
+    "message": "മാറുക"
+  },
+  "vaultsSettingsDesc": {
+    "message": "ഈ ഉപകരണവുമായി ബന്ധിപ്പിച്ച വോൾട്ടുകൾ. നിങ്ങൾ മറ്റൊന്ന് തിരഞ്ഞെടുക്കാത്തപക്ഷം പുതിയ ഇനങ്ങൾ ഡിഫോൾട്ട് വോൾട്ടിലേക്ക് പോകും. ഓരോ വോൾട്ടിനും സ്വന്തം സ്റ്റോറേജും മാസ്റ്റർ പാസ്‌വേഡും ഉണ്ട്; മറ്റ് ക്രമീകരണങ്ങളെല്ലാം പൊതുവാണ്."
+  },
+  "vaultsBehavior": {
+    "message": "പെരുമാറ്റം"
+  },
+  "vaultsCountDevice": {
+    "message": "ഈ ഉപകരണത്തിൽ $1 വോൾട്ടുകൾ"
+  },
+  "vaultsDefault": {
+    "message": "ഡിഫോൾട്ട്"
+  },
+  "vaultsMakeDefault": {
+    "message": "ഡിഫോൾട്ട് ആക്കുക"
+  },
+  "pkSaveTo": {
+    "message": "പാസ്‌കീ സംരക്ഷിക്കുക"
+  },
+  "inlineAccount": {
+    "message": "അക്കൗണ്ട്"
+  },
+  "inlineSite": {
+    "message": "സൈറ്റ്"
+  },
+  "detailEmail": {
+    "message": "ഇമെയിൽ"
+  },
+  "editorPasskeysLabel": {
+    "message": "പാസ്‌കീകൾ"
+  },
+  "editorPasskeysHint": {
+    "message": "നീക്കം ചെയ്യൽ സംരക്ഷിക്കുമ്പോൾ പ്രാബല്യത്തിൽ വരും. ചേർക്കാൻ, സൈറ്റ് തുറന്ന് അക്കൗണ്ട് ക്രമീകരണങ്ങളിൽ പാസ്‌കീ സൃഷ്ടിക്കുക; അത് ഇവിടെ സ്വയം സംരക്ഷിക്കപ്പെടും."
+  },
+  "editorPasskeysEmpty": {
+    "message": "ഈ അക്കൗണ്ടിന് പാസ്‌കീകളില്ല"
+  },
+  "editorPasskeyRemove": {
+    "message": "പാസ്‌കീ നീക്കം ചെയ്യുക"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "ഈ പാസ്‌കീ ഇനി Open Password വഴി $1 ന് പ്രവർത്തിക്കില്ല. സൈറ്റിന്റെ അക്കൗണ്ട് ക്രമീകരണങ്ങളിൽ നിന്നും നീക്കം ചെയ്യുക."
+  },
+  "editorPasskeyAdd": {
+    "message": "പാസ്‌കീ ചേർക്കാൻ സൈറ്റ് തുറക്കുക"
+  },
+  "emptyVaultTitle": {
+    "message": "വോൾട്ട് ശൂന്യമാക്കുക"
+  },
+  "emptyVaultDesc": {
+    "message": "ട്രാഷ് ഉൾപ്പെടെ വോൾട്ടിലെ എല്ലാ ഇനങ്ങളും ശാശ്വതമായി ഇല്ലാതാക്കുന്നു. സിങ്ക് ചെയ്ത സ്റ്റോറേജും ശൂന്യമാകും."
+  },
+  "emptyVaultButton": {
+    "message": "ശൂന്യമാക്കുക…"
+  },
+  "emptyStepWarn": {
+    "message": "മുന്നറിയിപ്പ്"
+  },
+  "emptyStepName": {
+    "message": "വോൾട്ടിന്റെ പേര്"
+  },
+  "emptyStepPassword": {
+    "message": "മാസ്റ്റർ പാസ്‌വേഡ്"
+  },
+  "emptyWarn1": {
+    "message": "ഈ വോൾട്ടിലെ എല്ലാ ലോഗിനുകളും കുറിപ്പുകളും 2FA കോഡുകളും പാസ്‌കീകളും ശാശ്വതമായി ഇല്ലാതാകും."
+  },
+  "emptyWarn2": {
+    "message": "ഇല്ലാതാക്കൽ സ്റ്റോറേജുമായി സിങ്ക് ചെയ്യും, അതിനാൽ മറ്റ് ഉപകരണങ്ങൾക്കും ടീം അംഗങ്ങൾക്കും ഈ ഇനങ്ങൾ നഷ്ടമാകും."
+  },
+  "emptyWarn3": {
+    "message": "ഇത് പഴയപടിയാക്കാൻ കഴിയില്ല. എന്തെങ്കിലും ആവശ്യം വന്നേക്കാമെങ്കിൽ ആദ്യം ബാക്കപ്പ് എക്സ്പോർട്ട് ചെയ്യുക."
+  },
+  "emptyTypeName": {
+    "message": "തുടരാൻ വോൾട്ടിന്റെ പേര് ടൈപ്പ് ചെയ്യുക: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "സ്ഥിരീകരിക്കാൻ $1 ന്റെ മാസ്റ്റർ പാസ്‌വേഡ് നൽകുക."
+  },
+  "emptyNext": {
+    "message": "അടുത്തത്"
+  },
+  "emptyConfirm": {
+    "message": "വോൾട്ട് ശൂന്യമാക്കുക"
+  },
+  "emptyNameMismatch": {
+    "message": "വോൾട്ടിന്റെ പേര് പൊരുത്തപ്പെടുന്നില്ല."
+  },
+  "emptyVaultDone": {
+    "message": "വോൾട്ട് ശൂന്യമാക്കി."
+  },
+  "settingsRefreshFavicons": {
+    "message": "ഫേവിക്കോണുകൾ പുതുക്കുക"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "സൈറ്റ് ഐക്കണുകൾ വീണ്ടും ലോഡ് ചെയ്യുന്നു. ഐക്കണുകൾ Chrome കാഷിൽ നിന്ന് വരുന്നു; ഇപ്പോഴും കാണുന്നില്ലെങ്കിൽ സൈറ്റ് ഒരിക്കൽ സന്ദർശിക്കുക."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "ഫേവിക്കോണുകൾ പുതുക്കി."
+  },
+  "settingsLanguage": {
+    "message": "ഭാഷ"
+  },
+  "settingsLanguageDesc": {
+    "message": "എക്സ്റ്റൻഷൻ ഇന്റർഫേസിന്റെ ഭാഷ."
+  },
+  "settingsLanguageAuto": {
+    "message": "സ്വയമേവ (ബ്രൗസർ ഭാഷ)"
+  }
+}

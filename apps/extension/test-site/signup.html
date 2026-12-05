@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <title>Kayıt ol · OP Test</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" src="common.js"></script>
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1>Kayıt ol</h1>
+    <p class="sub">Formu doldurup <b>Hesap oluştur</b>'a bas. Eklenti sonraki sayfada sağ üstte <b>“Şifre kaydedilsin mi?”</b> kartını göstermeli. Şifre için eklentinin şifre üreticisini de deneyebilirsin.</p>
+    <form id="f">
+      <label for="name">Ad soyad</label>
+      <input id="name" type="text" autocomplete="name" />
+      <label for="email">E-posta</label>
+      <input id="email" type="email" name="email" autocomplete="email" required />
+      <label for="pw">Şifre</label>
+      <input id="pw" type="password" name="new-password" autocomplete="new-password" required />
+      <label for="pw2">Şifre (tekrar)</label>
+      <input id="pw2" type="password" autocomplete="new-password" required />
+      <div class="row mt">
+        <button class="primary" type="submit">Hesap oluştur</button>
+      </div>
+    </form>
+  </div>
+  <div class="card"><h2>Olaylar</h2><div id="log"></div></div>
+</main>
+<script type="module">
+  import { log, signedIn } from './common.js';
+  const $ = (id) => document.getElementById(id);
+  $('f').addEventListener('submit', (e) => {
+    e.preventDefault();
+    if ($('pw').value !== $('pw2').value) return log('Şifreler eşleşmiyor', false);
+    log('Hesap oluşturuldu', true);
+    signedIn('signup', $('email').value, `Şifre uzunluğu: ${$('pw').value.length}`);
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+---
+title: "Co je přístupový klíč a jak funguje? Stručný průvodce přihlašováním bez hesla"
+description: "Přístupový klíč vám umožní přihlásit se bez zadávání hesla a odolává phishingu. Tady je návod, jak funguje, proč je bezpečnější a kde je uložen."
+date: 2026-11-24
+tags: [přístupové klíče, bezpečnost, průvodce]
+---
+
+Přístupové klíče (passkeys) jsou metoda přihlašování navržená tak, aby nahradila hesla. Vycházejí ze standardu WebAuthn, stojí za nimi aliance FIDO a velké technologické společnosti a mnoho významných webů je už podporuje.
+
+## Ve zkratce: co je přístupový klíč?
+
+Přístupový klíč je digitální klíč, který pro daný web používáte **místo hesla**. Nepíšete ho, nepamatujete si ho ani si ho nezapisujete. Když se přihlašujete, vaše zařízení vás požádá o potvrzení otiskem prstu, rozpoznáním obličeje nebo zámkem zařízení a klíč zařídí zbytek.
+
+## Jak to funguje?
+
+Přístupový klíč využívá asymetrickou kryptografii a skládá se ze dvou částí:
+
+- **Veřejný klíč** se předá webu. I kdyby unikl, sám o sobě je k ničemu.
+- **Soukromý klíč** zůstává na vašem zařízení nebo ve vašem správci hesel a nikdy se webu neodesílá.
+
+Když se přihlašujete, web pošle „výzvu“, vaše zařízení ji podepíše soukromým klíčem a web ověří podpis pomocí veřejného klíče. Protože neexistuje žádné sdílené tajemství, útočník, který ukradne databázi webu, se za vás stejně nemůže přihlásit.
+
+## Proč je bezpečnější než heslo?
+
+1. **Odolný vůči phishingu:** přístupový klíč funguje pouze na doméně, pro kterou byl vytvořen. Nemůžete ho „omylem“ předat falešnému webu.
+2. **Nemožné uhodnout:** nic v něm nevymyslel člověk.
+3. **Nikdy se nepoužívá opakovaně:** pro každý web se vytvoří samostatný klíč.
+
+<Callout>
+Přístupové klíče jsou mnohem bezpečnější než hesla, ale ještě je nepodporuje každý web. Nějakou dobu budeme obojí používat souběžně.
+</Callout>
+
+## Kde jsou mé přístupové klíče uloženy?
+
+To záleží na aplikaci, kterou používáte. Open Password přístupové klíče vytváří, přihlašuje se pomocí nich a uchovává je vedle vašich hesel ve stejném trezoru. Trezor se šifruje na vašem zařízení a nachází se tam, kde si zvolíte: ve vašem prohlížeči, v soukromém repozitáři na GitHubu nebo GitLabu, na vašem vlastním serveru WebDAV nebo v desktopové aplikaci.
+
+## Shrnutí
+
+Přístupový klíč je způsob přihlašování bez hesla a odolný vůči phishingu. Přechod na přístupové klíče na webech, které je podporují, je jedním z nejjednodušších způsobů, jak své účty lépe zabezpečit.

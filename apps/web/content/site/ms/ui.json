@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "Open Password ialah pengurus kata laluan percuma dan sumber terbuka. Ia menyulitkan kata laluan, kunci laluan dan kod 2FA anda pada peranti anda sendiri; tiada pelayan atau sistem akaun di belakangnya."
+  },
+  "common": {
+    "download": "Muat turun percuma",
+    "downloadShort": "Muat turun",
+    "howProtected": "Cara ia dilindungi",
+    "readMore": "Baca lagi",
+    "seeAll": "Lihat semua",
+    "home": "Laman utama",
+    "faq": "Soalan lazim",
+    "faqLines": ["Soalan", "lazim."],
+    "faqAbbr": "FAQ",
+    "faqLong": "Soalan yang kerap ditanya",
+    "otherTopics": "{group}: topik lain",
+    "freeOpen": "Percuma dan sumber terbuka",
+    "ctaLine": "Percuma. Sumber terbuka.",
+    "ctaYours": "Milik anda.",
+    "sourceCode": "Kod sumber",
+    "blog": "Blog",
+    "language": "Bahasa",
+    "languages": "{n} bahasa",
+    "mainMenu": "Menu utama",
+    "mobileMenu": "Menu mudah alih",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu",
+    "breadcrumb": "Lokasi"
+  },
+  "footer": {
+    "tagline": "Pengurus kata laluan percuma, sumber terbuka dan tanpa pelayan. Kata laluan anda hanya milik anda.",
+    "license": "Berlesen MIT. Tiada iklan, penjejak atau pengumpulan data."
+  },
+  "home": {
+    "metaTitle": "Open Password: pengurus kata laluan percuma tanpa pelayan",
+    "metaDescription": "Simpan kata laluan, kunci laluan dan kod 2FA dalam satu peti besi. Peti besi disulitkan dengan AES-256-GCM pada peranti anda; tiada pelayan, akaun atau iklan.",
+    "heroLines": ["Peti besi,", "anda yang buka."],
+    "heroLead": "Kata laluan, kunci laluan dan kod 2FA dalam satu peti besi, disulitkan pada peranti anda. Tiada pelayan, tiada akaun, percuma dan sumber terbuka.",
+    "facts": ["penyulitan GCM", "pusingan PBKDF2", "bahasa tersedia"],
+    "featuresLines": ["Semuanya", "dalam satu peti."],
+    "featuresLead": "Kata laluan, kunci laluan dan kod 2FA. Semuanya di satu tempat, dengan penyulitan yang sama.",
+    "features": [
+      ["Isi automatik", "Mengisi akaun anda melalui kad kecil pada halaman log masuk dan mencadangkan penyimpanan log masuk baharu."],
+      ["Cadang kata laluan kuat", "Menjana kata laluan yang tidak boleh diteka pada borang pendaftaran."],
+      ["Kunci laluan", "Mencipta kunci laluan dan log masuk dengannya."],
+      ["Kod 2FA", "Menyimpan kod, malah boleh menambahnya daripada kod QR pada halaman."],
+      ["Beberapa peti besi", "Peti besi peribadi, peti besi pasukan: setiap satu disimpan dalam storannya sendiri."],
+      ["Semakan kata laluan", "Mencari kata laluan yang lemah, digunakan semula atau tanpa 2FA."]
+    ],
+    "securityLines": ["Kata laluan induk", "tidak pernah", "keluar dari peranti."],
+    "securityLead": "Sebab itu tiada sesiapa selain anda boleh membuka peti besi, termasuk pembangun. Ada harganya: jika anda terlupa kata laluan induk, tiada cara untuk memulihkannya.",
+    "steps": [
+      ["Kata laluan induk", "Kekal pada peranti anda, tidak disimpan di mana-mana."],
+      ["PBKDF2", "Kunci dijana dalam 600,000 pusingan."],
+      ["Kunci", "Hanya wujud dalam memori semasa sesi ini."],
+      ["AES-256-GCM", "Peti besi disulitkan dengan kunci ini."],
+      ["Fail tersulit", "Hanya selepas itu ia disimpan."]
+    ],
+    "storageLines": ["Anda pilih", "di mana peti besi disimpan."],
+    "storage": [
+      ["Dalam pelayar ini", "Tidak dihantar ke mana-mana; peti besi hanya berada dalam pelayar ini."],
+      ["Dalam storan anda sendiri", "Dalam repositori GitHub atau GitLab peribadi anda."],
+      ["Pada pelayan anda sendiri", "Pada pelayan WebDAV anda seperti Nextcloud atau Synology."],
+      ["Pada desktop", "Dalam aplikasi Open Password pada komputer anda."]
+    ],
+    "storageNote": "Mana-mana yang anda pilih, hanya fail tersulit dihantar ke sana.",
+    "platformsLines": ["Di mana-mana,", "bersama anda."],
+    "platforms": [
+      ["Sambungan pelayar", "Untuk Chrome, Edge dan Brave."],
+      ["Android dan iOS", "Dibuka dengan Face ID atau cap jari dan disambungkan kepada isi automatik telefon anda."],
+      ["Aplikasi desktop", "Simpan peti besi anda pada komputer."]
+    ],
+    "closeLines": ["Percuma.", "Sumber terbuka.", "Milik anda."],
+    "closeText": "Sumber terbuka di bawah lesen MIT. Tiada iklan, penjejak atau pengumpulan data. Import daripada Bitwarden, Proton Pass, Chrome dan Edge."
+  },
+  "autofill": {
+    "lines": ["Sentiasa bersama anda", "pada halaman log masuk."],
+    "lead": "Satu kad kecil muncul, anda pilih akaun, dan selebihnya diuruskan. Apabila anda log masuk di tempat baharu, ia turut mencadangkan penyimpanan.",
+    "replay": "Main semula",
+    "formTitle": "Log masuk ke github.com",
+    "email": "E-mel",
+    "password": "Kata laluan",
+    "signIn": "Log masuk",
+    "signedIn": "Berjaya log masuk",
+    "fill": "Isi",
+    "filled": "Telah diisi",
+    "account": "pengguna@contoh.com"
+  },
+  "import": {
+    "lines": ["Berpindah", "mengambil seminit."],
+    "lead": "Import daripada Bitwarden, Proton Pass, Chrome dan Edge; eksport sebagai CSV atau JSON.",
+    "label": "Boleh diimport daripada: {list}"
+  },
+  "homeFaq": [
+    ["Apa jadi jika saya terlupa kata laluan induk?", "Tiada cara untuk memulihkan peti besi anda. Kata laluan induk tidak disimpan di mana-mana, jadi pembangun atau sesiapa pun tidak dapat menetapkannya semula."],
+    ["Di mana data saya disimpan?", "Di mana-mana yang anda mahu: dalam pelayar ini, repositori GitHub atau GitLab peribadi anda, pelayan WebDAV anda sendiri atau aplikasi desktop. Hanya fail tersulit dihantar ke sana."],
+    ["Perlukah saya membuka akaun?", "Tidak. Tiada pelayan atau sistem akaun di belakangnya; anda hanya menetapkan kata laluan induk."],
+    ["Adakah ia benar-benar percuma?", "Ya. Open Password ialah projek sumber terbuka berlesen MIT; tiada iklan, penjejak atau pengumpulan data."],
+    ["Pada peranti apa ia berfungsi?", "Terdapat sambungan untuk Chrome, Edge dan Brave, aplikasi Android dan iOS serta aplikasi desktop. Ia tersedia dalam 52 bahasa."]
+  ],
+  "faqPage": {
+    "metaTitle": "Soalan lazim | Open Password",
+    "metaDescription": "Soalan lazim tentang Open Password: terlupa kata laluan induk, penyulitan, storan, platform, kunci laluan, 2FA dan perpindahan.",
+    "h1": "Soalan lazim.",
+    "lead": "Segala yang mungkin anda tertanya tentang kata laluan induk, penyulitan, storan, platform dan perpindahan."
+  },
+  "blog": {
+    "title": "Blog",
+    "metaTitle": "Blog: panduan keselamatan kata laluan | Open Password",
+    "lead": "Tulisan ringkas dan praktikal tentang kata laluan, kunci laluan, pengesahan dua faktor dan penyulitan.",
+    "latest": "Tulisan terbaru",
+    "all": "Semua tulisan",
+    "read": "Baca",
+    "min": "min bacaan",
+    "more": "Tulisan lain",
+    "cta": "Simpan kata laluan anda dalam peti besi sendiri.",
+    "note": "Nota"
+  },
+  "generator": {
+    "title": "Penjana kata laluan",
+    "note": "Kata laluan dijana dalam pelayar anda dengan nombor rawak kriptografi dan tidak dihantar ke mana-mana.",
+    "length": "Panjang",
+    "ambiguous": "Tanpa aksara mengelirukan",
+    "copy": "Salin",
+    "copied": "Disalin",
+    "again": "Jana semula",
+    "bits": "~$1 bit",
+    "strength": ["Sangat lemah", "Lemah", "Sederhana", "Kuat", "Sangat kuat"],
+    "crack": {
+      "label": "Masa untuk dipecahkan pada 10 bilion cubaan sesaat",
+      "units": ["saat", "minit", "jam", "hari", "tahun", "juta tahun"],
+      "forever": "lebih lama daripada usia alam semesta"
+    }
+  }
+}

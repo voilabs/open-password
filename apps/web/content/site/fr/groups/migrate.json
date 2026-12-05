@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Guides de migration",
+  "menuIntro": "Quittez votre ancien gestionnaire en quelques minutes.",
+  "metaTitle": "Guides pour changer de gestionnaire de mots de passe | Open Password",
+  "metaDescription": "Comment passer de Bitwarden, Proton Pass, Chrome ou Edge à Open Password ? Des guides de migration pas à pas.",
+  "h1": "Quittez votre ancien gestionnaire.",
+  "lead": "Open Password importe depuis Bitwarden, Proton Pass, Chrome et Edge. Un guide pas à pas pour chacun.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Migrer depuis Bitwarden",
+      "short": "Déplacez vos données Bitwarden vers Open Password.",
+      "metaTitle": "Alternative à Bitwarden : migrer vers Open Password",
+      "metaDescription": "Comment déplacer vos mots de passe de Bitwarden vers Open Password ? Exportez, importez, puis supprimez le fichier exporté. Gratuit, open source et sans serveur.",
+      "h1": "Passez de Bitwarden à Open Password.",
+      "lead": "Open Password peut importer vos données Bitwarden. La migration tient en trois étapes.",
+      "sections": [
+        {
+          "h": "1. Exporter depuis Bitwarden",
+          "p": "Avec l'option d'export de Bitwarden, enregistrez vos mots de passe dans un fichier. Ce fichier n'est généralement pas chiffré : gardez-le dans un endroit sûr."
+        },
+        {
+          "h": "2. Importer dans Open Password",
+          "p": "Dans la section d'import d'Open Password, choisissez Bitwarden comme source et sélectionnez le fichier exporté. Vos données sont ajoutées à votre coffre et chiffrées sur votre appareil."
+        },
+        {
+          "h": "3. Supprimer le fichier exporté",
+          "p": "Une fois l'import terminé, n'oubliez pas de supprimer de votre ordinateur le fichier d'export non chiffré."
+        }
+      ],
+      "faq": [
+        [
+          "Mes données Bitwarden seront-elles migrées en entier ?",
+          "Open Password prend en charge l'import depuis Bitwarden. Nous vous conseillons de vérifier quelques entrées après l'import."
+        ],
+        [
+          "Dois-je supprimer l'ancienne application après la migration ?",
+          "Une fois sûr que vos données sont bien dans Open Password, vous pouvez supprimer vos données de l'ancienne application."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Migrer depuis Proton Pass",
+      "short": "Déplacez vos données Proton Pass vers Open Password.",
+      "metaTitle": "Alternative à Proton Pass : migrer vers Open Password",
+      "metaDescription": "Comment déplacer vos mots de passe de Proton Pass vers Open Password ? Exportez, importez, puis supprimez le fichier exporté. Gratuit, open source et sans serveur.",
+      "h1": "Passez de Proton Pass à Open Password.",
+      "lead": "Open Password peut importer vos données Proton Pass. La migration tient en trois étapes.",
+      "sections": [
+        {
+          "h": "1. Exporter depuis Proton Pass",
+          "p": "Avec l'option d'export de Proton Pass, enregistrez vos mots de passe dans un fichier. Ce fichier n'est généralement pas chiffré : gardez-le dans un endroit sûr."
+        },
+        {
+          "h": "2. Importer dans Open Password",
+          "p": "Dans la section d'import d'Open Password, choisissez Proton Pass comme source et sélectionnez le fichier exporté. Vos données sont ajoutées à votre coffre et chiffrées sur votre appareil."
+        },
+        {
+          "h": "3. Supprimer le fichier exporté",
+          "p": "Une fois l'import terminé, n'oubliez pas de supprimer de votre ordinateur le fichier d'export non chiffré."
+        }
+      ],
+      "faq": [
+        [
+          "Mes données Proton Pass seront-elles migrées en entier ?",
+          "Open Password prend en charge l'import depuis Proton Pass. Nous vous conseillons de vérifier quelques entrées après l'import."
+        ],
+        [
+          "Dois-je supprimer l'ancienne application après la migration ?",
+          "Une fois sûr que vos données sont bien dans Open Password, vous pouvez supprimer vos données de l'ancienne application."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Migrer depuis Chrome",
+      "short": "Déplacez vos données Chrome vers Open Password.",
+      "metaTitle": "Alternative à Chrome : migrer vers Open Password",
+      "metaDescription": "Comment déplacer vos mots de passe de Chrome vers Open Password ? Exportez, importez, puis supprimez le fichier exporté. Gratuit, open source et sans serveur.",
+      "h1": "Passez de Chrome à Open Password.",
+      "lead": "Open Password peut importer vos données Chrome. La migration tient en trois étapes.",
+      "sections": [
+        {
+          "h": "1. Exporter depuis Chrome",
+          "p": "Avec l'option d'export de Chrome, enregistrez vos mots de passe dans un fichier. Ce fichier n'est généralement pas chiffré : gardez-le dans un endroit sûr."
+        },
+        {
+          "h": "2. Importer dans Open Password",
+          "p": "Dans la section d'import d'Open Password, choisissez Chrome comme source et sélectionnez le fichier exporté. Vos données sont ajoutées à votre coffre et chiffrées sur votre appareil."
+        },
+        {
+          "h": "3. Supprimer le fichier exporté",
+          "p": "Une fois l'import terminé, n'oubliez pas de supprimer de votre ordinateur le fichier d'export non chiffré."
+        }
+      ],
+      "faq": [
+        [
+          "Mes données Chrome seront-elles migrées en entier ?",
+          "Open Password prend en charge l'import depuis Chrome. Nous vous conseillons de vérifier quelques entrées après l'import."
+        ],
+        [
+          "Dois-je supprimer l'ancienne application après la migration ?",
+          "Une fois sûr que vos données sont bien dans Open Password, vous pouvez supprimer vos données de l'ancienne application."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Migrer depuis Edge",
+      "short": "Déplacez vos données Edge vers Open Password.",
+      "metaTitle": "Alternative à Edge : migrer vers Open Password",
+      "metaDescription": "Comment déplacer vos mots de passe d'Edge vers Open Password ? Exportez, importez, puis supprimez le fichier exporté. Gratuit, open source et sans serveur.",
+      "h1": "Passez d'Edge à Open Password.",
+      "lead": "Open Password peut importer vos données Edge. La migration tient en trois étapes.",
+      "sections": [
+        {
+          "h": "1. Exporter depuis Edge",
+          "p": "Avec l'option d'export d'Edge, enregistrez vos mots de passe dans un fichier. Ce fichier n'est généralement pas chiffré : gardez-le dans un endroit sûr."
+        },
+        {
+          "h": "2. Importer dans Open Password",
+          "p": "Dans la section d'import d'Open Password, choisissez Edge comme source et sélectionnez le fichier exporté. Vos données sont ajoutées à votre coffre et chiffrées sur votre appareil."
+        },
+        {
+          "h": "3. Supprimer le fichier exporté",
+          "p": "Une fois l'import terminé, n'oubliez pas de supprimer de votre ordinateur le fichier d'export non chiffré."
+        }
+      ],
+      "faq": [
+        [
+          "Mes données Edge seront-elles migrées en entier ?",
+          "Open Password prend en charge l'import depuis Edge. Nous vous conseillons de vérifier quelques entrées après l'import."
+        ],
+        [
+          "Dois-je supprimer l'ancienne application après la migration ?",
+          "Une fois sûr que vos données sont bien dans Open Password, vous pouvez supprimer vos données de l'ancienne application."
+        ]
+      ]
+    }
+  ]
+}

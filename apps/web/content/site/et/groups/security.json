@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Turvalisus",
+  "menuIntro": "Teie ülemparool ei lahku kunagi teie seadmest.",
+  "metaTitle": "Turvalisus ja krüpteerimine | Open Password",
+  "metaDescription": "Open Password krüpteerib teie hoidla AES-256-GCM-iga ja tuletab võtme PBKDF2 abil 600 000 voorus. Serverit pole, kontot pole. Keegi peale teie ei saa seda avada.",
+  "h1": "Võti on teie käes, hoidla jääb lukustatuks.",
+  "lead": "Teie hoidla krüpteeritakse teie seadmes võtmega, mis on tuletatud teie ülemparoolist. Alles seejärel salvestatakse see kuhugi.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Krüpteerimine",
+      "short": "AES-256-GCM ja PBKDF2 600 000 vooruga.",
+      "metaTitle": "AES-256-GCM krüpteerimine ja PBKDF2 | Open Password",
+      "metaDescription": "Open Password krüpteerib teie hoidla AES-256-GCM-iga. Võti tuletatakse teie ülemparoolist PBKDF2 abil 600 000 voorus teie seadmes enne salvestamist.",
+      "h1": "Esmalt krüpteeri, siis salvesta.",
+      "lead": "Teie hoidla krüpteeritakse teie seadmes võtmega, mis on tuletatud teie ülemparoolist. Alles seejärel salvestatakse see kuhugi.",
+      "sections": [
+        {
+          "h": "Võti: PBKDF2, 600 000 vooru",
+          "p": "Teie ülemparooli ei kasutata otse võtmena. Sellest tuletatakse võti PBKDF2 abil 600 000 voorus. Need voorud muudavad iga arvamise aeglaseks ja kulukaks igaühele, kes püüab teie ülemparooli välja selgitada."
+        },
+        {
+          "h": "Hoidla: AES-256-GCM",
+          "p": "Hoidla krüpteeritakse selle võtmega, kasutades AES-256-GCM-i. GCM-režiim kontrollib ka seda, kas krüpteeritud andmeid on muudetud, nii et rikutud hoidla märgatakse kohe."
+        },
+        {
+          "h": "Krüpteerimine toimub teie seadmes",
+          "p": "Kõik see toimub teie seadmes. Salvestuskohta lähevad ainult krüpteeritud failid, olgu selleks brauser või teie oma server."
+        }
+      ],
+      "faq": [
+        [
+          "Kas minu ülemparooli salvestatakse kuhugi?",
+          "Ei. Teie ülemparool ei lahku kunagi teie seadmest ja seda ei salvestata kuhugi."
+        ],
+        [
+          "Milleks on 600 000 PBKDF2 vooru?",
+          "Need aeglustavad teadlikult võtme tuletamist, mis muudab ülemparooli leidmise katse-eksituse meetodil palju raskemaks."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Serverita ülesehitus",
+      "short": "Serverit pole, kontot pole, keegi ei saa seda avada.",
+      "metaTitle": "Serverita paroolihaldur | Open Password",
+      "metaDescription": "Open Passwordi taga pole serverit ega kontosüsteemi. Teie ülemparool ei lahku teie seadmest ja keegi peale teie ei saa teie hoidlat avada, sealhulgas arendaja.",
+      "h1": "Pole serverit. Pole kontot. Ainult teie.",
+      "lead": "Open Passwordi taga pole serverit ega kontosüsteemi. Seetõttu ei saa keegi peale teie teie hoidlat avada, sealhulgas arendaja.",
+      "sections": [
+        {
+          "h": "Te ei loo kontot",
+          "p": "Open Passwordi kasutamiseks ei pea te registreeruma. Määrate ülemparooli ja teie hoidla avaneb sellega."
+        },
+        {
+          "h": "Arendaja ei saa seda samuti avada",
+          "p": "Teie ülemparool ei lahku kunagi teie seadmest ja seda ei salvestata kuhugi, seega on teie hoidla võti ainult teie käes. Arendajal pole hoidlat, mida ta saaks avada."
+        },
+        {
+          "h": "Sellel on hind",
+          "p": "Kui unustate oma ülemparooli, pole hoidlat võimalik taastada. Puudub lähtestamise e-kiri ja tugiliin, seega soovitame ülemparooli kuhugi turvalisse kohta üles märkida."
+        }
+      ],
+      "faq": [
+        [
+          "Mis juhtub, kui ma unustan oma ülemparooli?",
+          "Hoidlat pole võimalik taastada. Teie ülemparooli ei salvestata kuhugi, nii et keegi ei saa seda lähtestada."
+        ],
+        [
+          "Kas ma pean looma konto?",
+          "Ei. Selle taga pole serverit ega kontosüsteemi."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Avatud lähtekoodiga",
+      "short": "MIT-litsentsiga. Reklaame, jälgijaid ega andmekogumist pole.",
+      "metaTitle": "Avatud lähtekoodiga paroolihaldur (MIT) | Open Password",
+      "metaDescription": "Open Password on avatud lähtekoodiga paroolihaldur MIT-litsentsi all. Reklaame, jälgijaid ega andmekogumist pole. Igaüks saab koodi kontrollida.",
+      "h1": "Avatud lähtekoodiga. Reklaame pole. Jälgijaid pole.",
+      "lead": "Open Password on avatud lähtekoodiga MIT-litsentsi all: reklaame, jälgijaid ega andmekogumist pole.",
+      "sections": [
+        {
+          "h": "Igaüks näeb koodi",
+          "p": "Avatud lähtekood tähendab, et igaüks saab uurida, kuidas Open Password töötab. Teie või keegi, keda usaldate, saab kontrollida, et krüpteerimine teeb seda, mida väidetakse."
+        },
+        {
+          "h": "MIT-litsents",
+          "p": "MIT on üks kõige lubavamaid avatud lähtekoodiga litsentse. Võite koodi kasutada, muuta ja levitada."
+        },
+        {
+          "h": "Reklaame, jälgijaid ega andmekogumist pole",
+          "p": "Open Password ei jälgi teid, ei kogu kasutusandmeid ega näita reklaame. See on tasuta."
+        }
+      ],
+      "faq": [
+        [
+          "Kas Open Password on tõesti tasuta?",
+          "Jah. See on MIT-litsentsiga avatud lähtekoodiga projekt, ilma reklaamide, jälgijate ja andmekogumiseta."
+        ],
+        [
+          "Kus ma saan lähtekoodi näha?",
+          "Lähtekood on avatud. Pääsete sellele ligi saidil oleva GitHubi lingi kaudu."
+        ]
+      ]
+    }
+  ]
+}

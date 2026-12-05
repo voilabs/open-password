@@ -1,0 +1,209 @@
+{
+  "slug": "tools",
+  "title": "Araçlar",
+  "menuIntro": "Şifre üret, sızıntı kontrolü yap, 2FA kodu veya şifreli not oluştur. Hepsi yalnızca tarayıcında çalışır.",
+  "metaTitle": "Ücretsiz güvenlik ve şifre araçları | Open Password",
+  "metaDescription": "Passphrase üretici, sızdırılmış şifre kontrolü, şifre gücü analizi, 2FA kod ve QR üretici, AES-256-GCM metin şifreleme ve kullanıcı adı üretici. Tamamı tarayıcıda.",
+  "h1": "Tarayıcında çalışan güvenlik araçları.",
+  "lead": "Sunucu yok, kayıt yok, veri gönderimi yok. Günlük şifre ve hesap güvenliğin için pratik araçlar.",
+  "items": [
+    {
+      "slug": "passphrase-generator",
+      "title": "Passphrase üretici",
+      "short": "Akılda kalıcı, kelime bazlı güçlü ana parolalar üret.",
+      "metaTitle": "Passphrase (kelime bazlı parola) üretici | Open Password",
+      "metaDescription": "Kriptografik rastgelelikle çok kelimeli, akılda kalıcı ve kırılması zor ana parolalar üret. Entropi ve kırılma süresi tahminiyle.",
+      "h1": "Passphrase üretici.",
+      "lead": "Rastgele seçilmiş kelimelerden oluşan, yazması kolay ama tahmin etmesi imkânsız ana parolalar üret.",
+      "sections": [
+        {
+          "h": "Neden rastgele harfler yerine kelimeler?",
+          "p": "Tek bir ana parolayı aklında tutman gerekir. 6 rastgele kelimeden oluşan bir passphrase, 12 karakterli karmaşık bir şifreden hem çok daha kolay hatırlanır hem de matematiksel olarak daha yüksek entropiye sahiptir."
+        },
+        {
+          "h": "Kriptografik rastgele seçim",
+          "p": "Her kelime tarayıcının crypto.getRandomValues üreteciyle eşit olasılıkla seçilir. İnsanların uydurduğu cümlelerin aksine kelimeler arasında anlamsal bir bağ yoktur."
+        },
+        {
+          "h": "Ana parolanı nerede kullanmalısın?",
+          "p": "Passphrase yöntemini özellikle şifre yöneticinin ana parolası, disk şifreleme (FileVault, BitLocker) veya birincil e-posta hesabın için kullanabilirsin."
+        }
+      ],
+      "faq": [
+        [
+          "Kaç kelimelik bir passphrase güvenli sayılır?",
+          "Günlük hesaplar için 4-5 kelime yeterlidir; şifre yöneticisi ana parolası gibi kritik kasalar için en az 5-6 kelime önerilir."
+        ],
+        [
+          "Türkçe mi yoksa İngilizce kelimeler mi daha iyi?",
+          "İkisi de güvenli olabilir; önemli olan kelimelerin yeterince geniş bir listeden tamamen rastgele seçilmesidir."
+        ]
+      ]
+    },
+    {
+      "slug": "breached-password-checker",
+      "title": "Sızdırılmış şifre kontrolü",
+      "short": "Şifreni göndermeden veri sızıntılarında geçip geçmediğini kontrol et.",
+      "metaTitle": "Sızdırılmış şifre kontrolü (k-Anonimlik) | Open Password",
+      "metaDescription": "Şifrenin bilinen veri sızıntılarında yer alıp almadığını Have I Been Pwned k-Anonimlik protokolüyle gizliliğini koruyarak kontrol et.",
+      "h1": "Sızdırılmış şifre kontrolü.",
+      "lead": "Şifreni hiçbir sunucuya göndermeden, yalnızca 5 karakterlik özet ön ekiyle veri sızıntılarını sorgula.",
+      "sections": [
+        {
+          "h": "k-Anonimlik nasıl çalışır?",
+          "p": "Tarayıcın şifrenin SHA-1 özetini hesaplar ve sunucuya yalnızca ilk 5 karakterini gönderir. Sunucu bu 5 karakterle başlayan tüm sızıntı özetlerini döndürür; eşleşme kontrolü tamamen senin cihazında yapılır."
+        },
+        {
+          "h": "Sızıntıda çıktıysa ne yapmalısın?",
+          "p": "Aynı şifreyi kullandığın tüm sitelerde şifreni hemen benzersiz ve güçlü bir şifreyle değiştir. Saldırganlar sızdırılan şifreleri diğer sitelerde otomatik olarak dener."
+        },
+        {
+          "h": "Sızıntıda çıkmaması güvenli olduğu anlamına gelir mi?",
+          "p": "Hayır. Kısa veya tahmin edilebilir bir şifre henüz sızıntı listelerine girmemiş olsa da kaba kuvvet saldırılarıyla kolayca kırılabilir."
+        }
+      ],
+      "faq": [
+        [
+          "Gerçek şifremi buraya yazmak güvenli mi?",
+          "Evet; k-Anonimlik protokolü gereği şifrenin kendisi veya tam özeti cihazından asla çıkmaz. Yine de bir şifreyi kontrol ettikten sonra yenilemek her zaman en iyi alışkanlıktır."
+        ],
+        [
+          "Veriler nereden geliyor?",
+          "Sorgular Have I Been Pwned Pwned Passwords API'sinin anonim range uç noktası üzerinden yapılır."
+        ]
+      ]
+    },
+    {
+      "slug": "password-strength-checker",
+      "title": "Şifre gücü analizi",
+      "short": "Şifrenin entropisini, zayıf kalıplarını ve kırılma süresini gör.",
+      "metaTitle": "Şifre gücü ve kırılma süresi analizi | Open Password",
+      "metaDescription": "Bir şifrenin uzunluk, karakter çeşitliliği ve bilinen kalıplara göre ne kadar güçlü olduğunu tarayıcıda anında ölç.",
+      "h1": "Şifre gücü analizi.",
+      "lead": "Bir şifrenin ne kadar dayanıklı olduğunu ve hangi kalıpların onu zayıflattığını cihazında test et.",
+      "sections": [
+        {
+          "h": "Uzunluk neden her şeyden önemlidir?",
+          "p": "Şifreye eklenen her yeni karakter olası kombinasyon sayısını katlayarak artırır. 16 karakterli sade bir şifre, 8 karakterli çok karmaşık bir şifreden katbekat güçlüdür."
+        },
+        {
+          "h": "Bilinen kalıplar şifreyi nasıl zayıflatır?",
+          "p": "Klavye sıraları (qwerty), tekrar eden harfler, yıl sayıları ve yaygın kelimeler şifre kırma sözlüklerinde ilk sırada denenir."
+        },
+        {
+          "h": "Her site için farklı şifre",
+          "p": "Çok güçlü bir şifreyi birden fazla sitede kullanırsan, bir sitedeki veri sızıntısı diğer tüm hesaplarını da tehlikeye atar."
+        }
+      ],
+      "faq": [
+        [
+          "İdeal şifre uzunluğu nedir?",
+          "Çoğu hesap için en az 16 karakter önerilir. Şifre yöneticisi kullandığında uzun şifreleri hatırlaman gerekmez."
+        ],
+        [
+          "Yazdığım şifre kaydediliyor mu?",
+          "Hayır. Tüm hesaplama tarayıcının belleğinde yapılır ve sayfa kapandığında kaybolur."
+        ]
+      ]
+    },
+    {
+      "slug": "totp-authenticator",
+      "title": "2FA (TOTP) kod ve QR üretici",
+      "short": "Gizli anahtar veya otpauth:// bağlantısından canlı 2FA kodu ve QR üret.",
+      "metaTitle": "2FA (TOTP) kod ve QR kod üretici | Open Password",
+      "metaDescription": "Base32 gizli anahtarından veya otpauth:// URI'sinden tarayıcıda canlı 6 haneli 2FA doğrulama kodu ve taranabilir QR kod üret.",
+      "h1": "2FA (TOTP) kod ve QR üretici.",
+      "lead": "İki adımlı doğrulama kodlarını anlık olarak hesapla, kod doğrula ve telefonundan okutabileceğin QR kodu oluştur.",
+      "sections": [
+        {
+          "h": "TOTP nasıl çalışır?",
+          "p": "Zaman tabanlı tek kullanımlık şifre (TOTP), paylaşılan gizli anahtar ile güncel Unix zamanını HMAC algoritmasıyla birleştirerek her 30 saniyede bir yeni 6 haneli kod üretir."
+        },
+        {
+          "h": "QR kod ve otpauth:// bağlantısı",
+          "p": "Gizli anahtarını girdiğinde araç otomatik olarak standart bir otpauth:// bağlantısı ve taranabilir QR kodu oluşturur; böylece yedek cihazına kolayca aktarabilirsin."
+        },
+        {
+          "h": "Open Password ile farkı",
+          "p": "Bu araç tek seferlik test ve doğrulama içindir. Günlük kullanımda 2FA kodlarını doğrudan Open Password kasanın içinde şifrelerinin yanında saklayabilirsin."
+        }
+      ],
+      "faq": [
+        [
+          "Kodlarım neden sunucudaki kodla eşleşmiyor?",
+          "TOTP kodları cihazının sistem saatine bağlıdır. Bilgisayarının saati birkaç saniyeden fazla kaymışsa kodlar uyuşmayabilir."
+        ],
+        [
+          "Gizli anahtarım sunucuya gidiyor mu?",
+          "Hayır. HMAC hesaplaması da QR kod çizimi de Web Crypto API ile tamamen tarayıcında yapılır."
+        ]
+      ]
+    },
+    {
+      "slug": "aes-encryptor",
+      "title": "AES-256-GCM şifreli not",
+      "short": "Hassas bir metni veya şifreyi tarayıcıda şifrele, güvenle paylaş.",
+      "metaTitle": "AES-256-GCM tarayıcıda metin şifreleme | Open Password",
+      "metaDescription": "Herhangi bir metni, kurtarma kodunu veya şifreyi PBKDF2 ve AES-256-GCM ile tarayıcında şifrele ve yalnızca parolayı bilenlerin açabileceği biçimde paylaş.",
+      "h1": "AES-256-GCM şifreli not.",
+      "lead": "Bir şifreyi veya gizli notu e-posta ya da sohbetten düz metin göndermek yerine tarayıcında şifrele.",
+      "sections": [
+        {
+          "h": "Open Password ile aynı şifreleme standardı",
+          "p": "Girdiğin parola PBKDF2-SHA256 ile 600.000 turda 256 bitlik anahtara dönüştürülür ve metnin rastgele tuz ile AES-256-GCM kullanılarak şifrelenir."
+        },
+        {
+          "h": "Güvenli paylaşım akışı",
+          "p": "Şifreli çıktıyı (OP1:…) mesajlaşma uygulamasıyla gönderebilir, paylaşım parolasını ise telefonla veya farklı bir kanaldan iletebilirsin."
+        },
+        {
+          "h": "Her şifrelemede benzersiz tuz ve IV",
+          "p": "Aynı metni aynı parolayla iki kez şifrelesen bile her seferinde rastgele tuz ve IV üretildiği için çıktı tamamen farklı olur."
+        }
+      ],
+      "faq": [
+        [
+          "Şifreli metni başka biri çözebilir mi?",
+          "Paylaşım parolasını bilmeyen hiç kimse, çıktıya sahip olsa bile metni çözemez."
+        ],
+        [
+          "Bu araç metinleri bir sunucuda saklıyor mu?",
+          "Hayır. Şifreleme sonucu oluşan tüm veri doğrudan OP1: metninin içindedir; sunucu yoktur."
+        ]
+      ]
+    },
+    {
+      "slug": "username-generator",
+      "title": "Kullanıcı adı ve takma ad üretici",
+      "short": "Her site için benzersiz kullanıcı adı ve +takma ad e-posta üret.",
+      "metaTitle": "Kullanıcı adı ve e-posta takma ad üretici | Open Password",
+      "metaDescription": "Hesaplarını birbirinden izole etmek için rastgele kullanıcı adları ve servis bazlı +takma ad e-posta adresleri üret.",
+      "h1": "Kullanıcı adı ve takma ad üretici.",
+      "lead": "Aynı kullanıcı adını her yerde kullanmak hesaplarını birbirine bağlar. Her servis için benzersiz bir kimlik üret.",
+      "sections": [
+        {
+          "h": "Neden her sitede farklı kullanıcı adı?",
+          "p": "Aynı kullanıcı adını birden fazla platformda kullanmak, farklı sitelerdeki profillerinin kolayca eşleştirilmesine ve kimlik avı saldırılarına yol açar."
+        },
+        {
+          "h": "+Takma ad e-posta hilesi",
+          "p": "ad+servis@alanadi.com biçimindeki adresler çoğu e-posta sağlayıcısında (Gmail, Outlook, Proton, iCloud) ana kutuna düşer. Bu adrese spam geldiğinde verini kimin sızdırdığını anında görürsün."
+        },
+        {
+          "h": "Şifre yöneticisiyle birlikte kullan",
+          "p": "Ürettiğin benzersiz kullanıcı adını şifrenle birlikte Open Password kasana kaydet; böylece hiçbirini ezberlemen gerekmez."
+        }
+      ],
+      "faq": [
+        [
+          "+Takma ad her e-posta sağlayıcısında çalışır mı?",
+          "Gmail, Outlook, Proton Mail, Fastmail ve iCloud dahil modern sağlayıcıların neredeyse tamamı + etiketlemesini destekler."
+        ],
+        [
+          "Bazı siteler + işaretini kabul etmiyor, ne yapmalıyım?",
+          "Bu tür siteler için aracın ilk sekmesindeki rastgele veya iki kelimeli kullanıcı adı üretecini kullanabilirsin."
+        ]
+      ]
+    }
+  ]
+}

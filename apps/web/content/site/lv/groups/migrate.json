@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Pāriešanas rokasgrāmatas",
+  "menuIntro": "Pārejiet no iepriekšējā paroļu pārvaldnieka dažu minūšu laikā.",
+  "metaTitle": "Rokasgrāmatas paroļu pārvaldnieka maiņai | Open Password",
+  "metaDescription": "Kā pāriet no Bitwarden, Proton Pass, Chrome vai Edge uz Open Password? Pāriešanas rokasgrāmatas soli pa solim.",
+  "h1": "Pārejiet no iepriekšējā paroļu pārvaldnieka.",
+  "lead": "Open Password importē no Bitwarden, Proton Pass, Chrome un Edge. Soli pa solim rokasgrāmata katram no tiem.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Pāriet no Bitwarden",
+      "short": "Pārvietojiet savus Bitwarden ierakstus uz Open Password.",
+      "metaTitle": "Bitwarden alternatīva: pārejiet no Bitwarden uz Open Password",
+      "metaDescription": "Kā pārvietot Bitwarden saglabātās paroles uz Open Password? Eksportējiet, importējiet un izdzēsiet eksportēto failu. Bezmaksas, atvērtā koda un bez servera.",
+      "h1": "Pārejiet no Bitwarden uz Open Password.",
+      "lead": "Open Password var importēt jūsu Bitwarden ierakstus. Pāriešana aizņem trīs soļus.",
+      "sections": [
+        {
+          "h": "1. Eksportējiet no Bitwarden",
+          "p": "Izmantojiet Bitwarden eksportēšanas iespēju, lai saglabātu paroles failā. Šis fails parasti nav šifrēts, tāpēc glabājiet to drošā vietā."
+        },
+        {
+          "h": "2. Importējiet Open Password",
+          "p": "Open Password importa sadaļā kā avotu izvēlieties Bitwarden un atlasiet eksportēto failu. Jūsu ieraksti tiek pievienoti glabātavai un šifrēti jūsu ierīcē."
+        },
+        {
+          "h": "3. Izdzēsiet eksportēto failu",
+          "p": "Kad imports ir pabeigts, neaizmirstiet izdzēst nešifrēto eksporta failu no sava datora."
+        }
+      ],
+      "faq": [
+        [
+          "Vai tiks pārvietoti visi mani Bitwarden ieraksti?",
+          "Open Password atbalsta importēšanu no Bitwarden. Pēc importa iesakām pārbaudīt dažus ierakstus."
+        ],
+        [
+          "Vai pēc pāriešanas man vajadzētu izdzēst veco lietotni?",
+          "Kad esat pārliecināts, ka jūsu ieraksti ir nonākuši Open Password, varat izdzēst savus datus no vecās lietotnes."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Pāriet no Proton Pass",
+      "short": "Pārvietojiet savus Proton Pass ierakstus uz Open Password.",
+      "metaTitle": "Proton Pass alternatīva: pārejiet no Proton Pass uz Open Password",
+      "metaDescription": "Kā pārvietot Proton Pass saglabātās paroles uz Open Password? Eksportējiet, importējiet un izdzēsiet eksportēto failu. Bezmaksas, atvērtā koda un bez servera.",
+      "h1": "Pārejiet no Proton Pass uz Open Password.",
+      "lead": "Open Password var importēt jūsu Proton Pass ierakstus. Pāriešana aizņem trīs soļus.",
+      "sections": [
+        {
+          "h": "1. Eksportējiet no Proton Pass",
+          "p": "Izmantojiet Proton Pass eksportēšanas iespēju, lai saglabātu paroles failā. Šis fails parasti nav šifrēts, tāpēc glabājiet to drošā vietā."
+        },
+        {
+          "h": "2. Importējiet Open Password",
+          "p": "Open Password importa sadaļā kā avotu izvēlieties Proton Pass un atlasiet eksportēto failu. Jūsu ieraksti tiek pievienoti glabātavai un šifrēti jūsu ierīcē."
+        },
+        {
+          "h": "3. Izdzēsiet eksportēto failu",
+          "p": "Kad imports ir pabeigts, neaizmirstiet izdzēst nešifrēto eksporta failu no sava datora."
+        }
+      ],
+      "faq": [
+        [
+          "Vai tiks pārvietoti visi mani Proton Pass ieraksti?",
+          "Open Password atbalsta importēšanu no Proton Pass. Pēc importa iesakām pārbaudīt dažus ierakstus."
+        ],
+        [
+          "Vai pēc pāriešanas man vajadzētu izdzēst veco lietotni?",
+          "Kad esat pārliecināts, ka jūsu ieraksti ir nonākuši Open Password, varat izdzēst savus datus no vecās lietotnes."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Pāriet no Chrome",
+      "short": "Pārvietojiet savus Chrome ierakstus uz Open Password.",
+      "metaTitle": "Chrome alternatīva: pārejiet no Chrome uz Open Password",
+      "metaDescription": "Kā pārvietot Chrome saglabātās paroles uz Open Password? Eksportējiet, importējiet un izdzēsiet eksportēto failu. Bezmaksas, atvērtā koda un bez servera.",
+      "h1": "Pārejiet no Chrome uz Open Password.",
+      "lead": "Open Password var importēt jūsu Chrome ierakstus. Pāriešana aizņem trīs soļus.",
+      "sections": [
+        {
+          "h": "1. Eksportējiet no Chrome",
+          "p": "Izmantojiet Chrome eksportēšanas iespēju, lai saglabātu paroles failā. Šis fails parasti nav šifrēts, tāpēc glabājiet to drošā vietā."
+        },
+        {
+          "h": "2. Importējiet Open Password",
+          "p": "Open Password importa sadaļā kā avotu izvēlieties Chrome un atlasiet eksportēto failu. Jūsu ieraksti tiek pievienoti glabātavai un šifrēti jūsu ierīcē."
+        },
+        {
+          "h": "3. Izdzēsiet eksportēto failu",
+          "p": "Kad imports ir pabeigts, neaizmirstiet izdzēst nešifrēto eksporta failu no sava datora."
+        }
+      ],
+      "faq": [
+        [
+          "Vai tiks pārvietoti visi mani Chrome ieraksti?",
+          "Open Password atbalsta importēšanu no Chrome. Pēc importa iesakām pārbaudīt dažus ierakstus."
+        ],
+        [
+          "Vai pēc pāriešanas man vajadzētu izdzēst veco lietotni?",
+          "Kad esat pārliecināts, ka jūsu ieraksti ir nonākuši Open Password, varat izdzēst savus datus no vecās lietotnes."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Pāriet no Edge",
+      "short": "Pārvietojiet savus Edge ierakstus uz Open Password.",
+      "metaTitle": "Edge alternatīva: pārejiet no Edge uz Open Password",
+      "metaDescription": "Kā pārvietot Edge saglabātās paroles uz Open Password? Eksportējiet, importējiet un izdzēsiet eksportēto failu. Bezmaksas, atvērtā koda un bez servera.",
+      "h1": "Pārejiet no Edge uz Open Password.",
+      "lead": "Open Password var importēt jūsu Edge ierakstus. Pāriešana aizņem trīs soļus.",
+      "sections": [
+        {
+          "h": "1. Eksportējiet no Edge",
+          "p": "Izmantojiet Edge eksportēšanas iespēju, lai saglabātu paroles failā. Šis fails parasti nav šifrēts, tāpēc glabājiet to drošā vietā."
+        },
+        {
+          "h": "2. Importējiet Open Password",
+          "p": "Open Password importa sadaļā kā avotu izvēlieties Edge un atlasiet eksportēto failu. Jūsu ieraksti tiek pievienoti glabātavai un šifrēti jūsu ierīcē."
+        },
+        {
+          "h": "3. Izdzēsiet eksportēto failu",
+          "p": "Kad imports ir pabeigts, neaizmirstiet izdzēst nešifrēto eksporta failu no sava datora."
+        }
+      ],
+      "faq": [
+        [
+          "Vai tiks pārvietoti visi mani Edge ieraksti?",
+          "Open Password atbalsta importēšanu no Edge. Pēc importa iesakām pārbaudīt dažus ierakstus."
+        ],
+        [
+          "Vai pēc pāriešanas man vajadzētu izdzēst veco lietotni?",
+          "Kad esat pārliecināts, ka jūsu ieraksti ir nonākuši Open Password, varat izdzēst savus datus no vecās lietotnes."
+        ]
+      ]
+    }
+  ]
+}

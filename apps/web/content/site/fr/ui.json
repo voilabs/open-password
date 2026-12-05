@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "Open Password est un gestionnaire de mots de passe gratuit et open source. Il chiffre vos mots de passe, passkeys et codes 2FA sur votre appareil, sans serveur ni compte."
+  },
+  "common": {
+    "download": "Télécharger gratuitement",
+    "downloadShort": "Télécharger",
+    "howProtected": "Comment c'est protégé",
+    "readMore": "Lire la suite",
+    "seeAll": "Tout voir",
+    "home": "Accueil",
+    "faq": "Questions fréquentes",
+    "faqLines": ["Questions", "fréquentes."],
+    "faqAbbr": "FAQ",
+    "faqLong": "Foire aux questions",
+    "otherTopics": "{group} : autres sujets",
+    "freeOpen": "Gratuit et open source",
+    "ctaLine": "Gratuit. Open source.",
+    "ctaYours": "À vous.",
+    "sourceCode": "Code source",
+    "blog": "Blog",
+    "language": "Langue",
+    "languages": "{n} langues",
+    "mainMenu": "Menu principal",
+    "mobileMenu": "Menu mobile",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "breadcrumb": "Fil d'Ariane"
+  },
+  "footer": {
+    "tagline": "Gestionnaire de mots de passe gratuit, open source et sans serveur. Vos mots de passe n'appartiennent qu'à vous.",
+    "license": "Sous licence MIT. Pas de publicité, de traceurs ni de collecte de données."
+  },
+  "home": {
+    "metaTitle": "Open Password : gestionnaire de mots de passe gratuit",
+    "metaDescription": "Gardez mots de passe, passkeys et codes 2FA dans un seul coffre, chiffré sur votre appareil en AES-256-GCM. Sans serveur, sans compte, sans publicité.",
+    "heroLines": ["Vous seul", "ouvrez le coffre."],
+    "heroLead": "Mots de passe, passkeys et codes 2FA dans un seul coffre, chiffré sur votre appareil. Sans serveur, sans compte, gratuit et open source.",
+    "facts": ["chiffrement GCM", "tours PBKDF2", "langues disponibles"],
+    "featuresLines": ["Tout dans", "un seul coffre."],
+    "featuresLead": "Mots de passe, passkeys et codes 2FA. Tout au même endroit, avec le même chiffrement.",
+    "features": [
+      ["Remplissage automatique", "Une petite carte remplit votre compte sur les pages de connexion et propose d'enregistrer les nouveaux identifiants."],
+      ["Mots de passe robustes", "Génère des mots de passe impossibles à deviner dans les formulaires d'inscription."],
+      ["Passkeys", "Crée des passkeys et vous connecte avec."],
+      ["Codes 2FA", "Stocke vos codes et peut même les ajouter depuis le QR code de la page."],
+      ["Plusieurs coffres", "Un coffre personnel, un coffre d'équipe : chacun reste dans son propre stockage."],
+      ["Santé des mots de passe", "Repère les mots de passe faibles, réutilisés ou sans 2FA."]
+    ],
+    "securityLines": ["Votre mot de passe", "principal ne quitte", "jamais l'appareil."],
+    "securityLead": "C'est pourquoi personne d'autre que vous ne peut ouvrir le coffre, pas même le développeur. Cela a un prix : si vous oubliez votre mot de passe principal, rien ne permet de récupérer le coffre.",
+    "steps": [
+      ["Mot de passe principal", "Il reste sur votre appareil et n'est stocké nulle part."],
+      ["PBKDF2", "La clé est dérivée en 600 000 tours."],
+      ["Clé", "Elle ne vit qu'en mémoire, le temps de la session."],
+      ["AES-256-GCM", "Le coffre est chiffré avec cette clé."],
+      ["Fichier chiffré", "Il n'est enregistré qu'à ce moment-là."]
+    ],
+    "storageLines": ["Vous choisissez", "où vit le coffre."],
+    "storage": [
+      ["Dans ce navigateur", "Rien ne part ailleurs : le coffre reste uniquement dans ce navigateur."],
+      ["Dans votre dépôt", "Dans votre dépôt GitHub ou GitLab privé."],
+      ["Sur votre serveur", "Sur votre serveur WebDAV, comme Nextcloud ou Synology."],
+      ["Sur le bureau", "Dans l'application Open Password de votre ordinateur."]
+    ],
+    "storageNote": "Quel que soit votre choix, seuls des fichiers chiffrés y sont envoyés.",
+    "platformsLines": ["Partout,", "avec vous."],
+    "platforms": [
+      ["Extension de navigateur", "Pour Chrome, Edge et Brave."],
+      ["Android et iOS", "Se déverrouille avec Face ID ou l'empreinte digitale et se branche sur le remplissage automatique du téléphone."],
+      ["Application de bureau", "Gardez votre coffre sur votre ordinateur."]
+    ],
+    "closeLines": ["Gratuit.", "Open source.", "À vous."],
+    "closeText": "Open source sous licence MIT. Pas de publicité, de traceurs ni de collecte de données. Importe depuis Bitwarden, Proton Pass, Chrome et Edge."
+  },
+  "autofill": {
+    "lines": ["À vos côtés", "à chaque connexion."],
+    "lead": "Une petite carte s'ouvre, vous choisissez votre compte et elle s'occupe du reste. Elle propose aussi d'enregistrer chaque nouvelle connexion.",
+    "replay": "Rejouer",
+    "formTitle": "Se connecter à github.com",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "signIn": "Se connecter",
+    "signedIn": "Connecté",
+    "fill": "Remplir",
+    "filled": "Rempli",
+    "account": "utilisateur@exemple.com"
+  },
+  "import": {
+    "lines": ["Migrer", "prend une minute."],
+    "lead": "Importe depuis Bitwarden, Proton Pass, Chrome et Edge ; exporte en CSV ou JSON.",
+    "label": "Sources d'import : {list}"
+  },
+  "homeFaq": [
+    ["Que se passe-t-il si j'oublie mon mot de passe principal ?", "Rien ne permet de récupérer le coffre. Comme votre mot de passe principal n'est stocké nulle part, ni le développeur ni personne d'autre ne peut le réinitialiser."],
+    ["Où sont stockées mes données ?", "Où vous le décidez : dans ce navigateur, dans votre dépôt GitHub ou GitLab privé, sur votre serveur WebDAV ou dans l'application de bureau. Seuls des fichiers chiffrés y sont envoyés."],
+    ["Dois-je créer un compte ?", "Non. Il n'y a ni serveur ni système de comptes : vous définissez simplement un mot de passe principal."],
+    ["Est-ce vraiment gratuit ?", "Oui. Open Password est un projet open source sous licence MIT, sans publicité, sans traceurs et sans collecte de données."],
+    ["Sur quels appareils fonctionne-t-il ?", "Il existe une extension pour Chrome, Edge et Brave, une application Android et iOS, et une application de bureau. Il est disponible en 52 langues."]
+  ],
+  "faqPage": {
+    "metaTitle": "Questions fréquentes | Open Password",
+    "metaDescription": "Questions fréquentes sur Open Password : mot de passe principal oublié, chiffrement, stockage, plateformes, passkeys, 2FA et migration.",
+    "h1": "Questions fréquentes.",
+    "lead": "Tout ce que vous pourriez vous demander sur le mot de passe principal, le chiffrement, le stockage, les plateformes et la migration."
+  },
+  "blog": {
+    "title": "Blog",
+    "metaTitle": "Blog : guides sur la sécurité des mots de passe | Open Password",
+    "lead": "Des articles simples et concrets sur les mots de passe, les passkeys, la double authentification et le chiffrement.",
+    "latest": "Dernier article",
+    "all": "Tous les articles",
+    "read": "Lire",
+    "min": "min de lecture",
+    "more": "Autres articles",
+    "cta": "Gardez vos mots de passe dans votre propre coffre.",
+    "note": "Note"
+  },
+  "generator": {
+    "title": "Générateur de mots de passe",
+    "note": "Le mot de passe est généré dans votre navigateur avec des nombres aléatoires cryptographiques et n'est envoyé nulle part.",
+    "length": "Longueur",
+    "ambiguous": "Sans caractères ambigus",
+    "copy": "Copier",
+    "copied": "Copié",
+    "again": "Régénérer",
+    "bits": "~$1 bits",
+    "strength": ["Très faible", "Faible", "Moyen", "Fort", "Très fort"],
+    "crack": {
+      "label": "Temps pour le casser à 10 milliards d'essais par seconde",
+      "units": ["secondes", "minutes", "heures", "jours", "ans", "millions d'années"],
+      "forever": "plus que l'âge de l'univers"
+    }
+  }
+}

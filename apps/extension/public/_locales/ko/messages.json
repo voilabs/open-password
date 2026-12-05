@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "편집"
+  },
+  "genLength": {
+    "message": "길이"
+  },
+  "settingsHeading": {
+    "message": "설정"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "GitHub 동기화 및 TOTP를 지원하는 클라이언트 측 영지식 비밀번호 관리자."
+  },
+  "cmdOpenPopup": {
+    "message": "Open Password 열기"
+  },
+  "cmdQuickAutofill": {
+    "message": "활성 탭에서 자동 완성"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — 설정"
+  },
+  "cancel": {
+    "message": "취소"
+  },
+  "ok": {
+    "message": "확인"
+  },
+  "close": {
+    "message": "닫기"
+  },
+  "closeWithEsc": {
+    "message": "닫기 (Esc)"
+  },
+  "show": {
+    "message": "표시"
+  },
+  "hide": {
+    "message": "숨기기"
+  },
+  "copy": {
+    "message": "복사"
+  },
+  "copied": {
+    "message": "복사됨"
+  },
+  "save": {
+    "message": "저장"
+  },
+  "update": {
+    "message": "업데이트"
+  },
+  "edit": {
+    "message": "편집"
+  },
+  "delete": {
+    "message": "삭제"
+  },
+  "reset": {
+    "message": "초기화"
+  },
+  "unlock": {
+    "message": "잠금 해제"
+  },
+  "fill": {
+    "message": "채우기"
+  },
+  "signIn": {
+    "message": "로그인"
+  },
+  "useThisPassword": {
+    "message": "이 비밀번호 사용"
+  },
+  "regenerate": {
+    "message": "다시 생성"
+  },
+  "excludeAmbiguous": {
+    "message": "모호한 문자 제외"
+  },
+  "passwordStrengthAria": {
+    "message": "비밀번호 강도: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "매우 약함"
+  },
+  "strengthWeak": {
+    "message": "약함"
+  },
+  "strengthMedium": {
+    "message": "보통"
+  },
+  "strengthStrong": {
+    "message": "강함"
+  },
+  "strengthVeryStrong": {
+    "message": "매우 강함"
+  },
+  "entropyBits": {
+    "message": "~$1비트"
+  },
+  "inlineNoFields": {
+    "message": "이 페이지에서 채울 수 있는 입력란을 찾지 못했습니다."
+  },
+  "inlineFilled": {
+    "message": "입력됨"
+  },
+  "inlineTotpCopied": {
+    "message": "2FA 코드가 클립보드에 복사되었습니다"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · 잠금 해제"
+  },
+  "inlineAccountsCount": {
+    "message": "계정 $1개"
+  },
+  "inlineNoUsername": {
+    "message": "(사용자 이름 없음)"
+  },
+  "inlineHideForSession": {
+    "message": "이번 세션에서 $1에 표시 안 함"
+  },
+  "inlineOtherAccounts": {
+    "message": "다른 계정 ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "비밀번호가 업데이트되었습니다"
+  },
+  "inlineSavedToVault": {
+    "message": "보관함에 저장됨"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "비밀번호를 업데이트할까요?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "비밀번호를 저장할까요?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "저장하려면 마스터 비밀번호"
+  },
+  "inlineNeverOnSite": {
+    "message": "이 사이트에서는 안 함"
+  },
+  "inlineNotNow": {
+    "message": "나중에"
+  },
+  "genNoPasswordField": {
+    "message": "비밀번호 입력란을 찾을 수 없습니다."
+  },
+  "genTitle": {
+    "message": "강력한 비밀번호 제안"
+  },
+  "genSubCopy": {
+    "message": "입력하고 클립보드에 복사하며 가입 시 저장합니다"
+  },
+  "genSubNoCopy": {
+    "message": "입력하고 가입 시 저장합니다"
+  },
+  "genUsePasswordTitle": {
+    "message": "이 비밀번호 사용"
+  },
+  "genFilled": {
+    "message": "입력됨"
+  },
+  "genFilledAndCopied": {
+    "message": "입력 및 복사됨"
+  },
+  "genUse": {
+    "message": "사용"
+  },
+  "otpClickToFill": {
+    "message": "클릭하여 입력"
+  },
+  "otpNoCodeField": {
+    "message": "이 페이지에서 코드 입력란을 찾을 수 없습니다."
+  },
+  "otpFilled": {
+    "message": "코드가 입력되었습니다"
+  },
+  "otpTitle": {
+    "message": "2단계 인증 코드"
+  },
+  "otpMasterPwToView": {
+    "message": "코드를 보려면 마스터 비밀번호"
+  },
+  "pkSavedToVault": {
+    "message": "패스키를 보관함에 저장했습니다"
+  },
+  "pkSignedIn": {
+    "message": "패스키로 로그인했습니다"
+  },
+  "pkSavePrompt": {
+    "message": "패스키를 저장할까요?"
+  },
+  "pkSignInTitle": {
+    "message": "패스키로 로그인"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · 보관함 잠김"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "마스터 비밀번호"
+  },
+  "pkSaveDescription": {
+    "message": "패스키는 암호화되어 보관함에 저장되고 모든 기기에서 동기화됩니다."
+  },
+  "pkUseAnotherDevice": {
+    "message": "다른 기기 사용"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "보관함에 이 사이트의 패스키가 없습니다."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "다른 기기 또는 보안 키 사용"
+  },
+  "totpSecondsLeft": {
+    "message": "$1초 남음"
+  },
+  "totpSecondsShort": {
+    "message": "$1초"
+  },
+  "totpCopyCode": {
+    "message": "2FA 코드 복사"
+  },
+  "storageLocalTitle": {
+    "message": "이 기기"
+  },
+  "storageLocalSub": {
+    "message": "동기화 없음"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "비공개 저장소"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / 자체 호스팅"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "데스크톱"
+  },
+  "storageDesktopSub": {
+    "message": "로컬 서버 동기화"
+  },
+  "storageLocalNotice": {
+    "message": "보관함은 이 브라우저에만 암호화되어 저장됩니다. 다른 기기와 동기화되지 않으며, 브라우저 데이터를 지우면 보관함도 삭제됩니다."
+  },
+  "storageGithubRepoLabel": {
+    "message": "비공개 저장소"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "세분화된 토큰"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: 읽기 및 쓰기"
+  },
+  "storageBranchLabel": {
+    "message": "브랜치"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "GitLab URL"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "비공개 프로젝트"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "프로젝트 액세스 토큰"
+  },
+  "storageGitlabTokenHint": {
+    "message": "api 범위, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "폴더 URL"
+  },
+  "storageUsernameLabel": {
+    "message": "사용자 이름"
+  },
+  "storagePasswordLabel": {
+    "message": "비밀번호"
+  },
+  "storageWebdavPassHint": {
+    "message": "가능하면 앱 비밀번호"
+  },
+  "storageDesktopNotice": {
+    "message": "데스크톱 앱이 닫혀 있으면 로컬 암호화 캐시로 계속 작동하고, 열면 자동으로 동기화됩니다."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "로컬 서버 URL"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "페어링 토큰"
+  },
+  "storageOptionalHint": {
+    "message": "선택 사항"
+  },
+  "storageCurrentBadge": {
+    "message": "현재"
+  },
+  "storageOriginDenied": {
+    "message": "$1에 대한 접근 권한이 거부되었습니다."
+  },
+  "storageChangeTitle": {
+    "message": "저장소 변경"
+  },
+  "storageCurrentLabel": {
+    "message": "현재:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "보관함을 $1(으)로 이동하시겠습니까?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "동기화가 꺼지고 보관함은 이 기기에만 남습니다. 이전 저장소의 암호화된 사본은 삭제되지 않습니다."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "모든 암호화된 항목이 새 저장소로 업로드됩니다. 이전 저장소의 사본은 삭제되지 않으며, 다른 기기는 새 저장소에 다시 연결해야 합니다."
+  },
+  "storageMoveAction": {
+    "message": "이동"
+  },
+  "storageMasterPwHint": {
+    "message": "확인용"
+  },
+  "storageMoving": {
+    "message": "이동 중…"
+  },
+  "storageMoveButton": {
+    "message": "보관함 이동"
+  },
+  "resetDeviceTitle": {
+    "message": "이 기기를 초기화할까요?"
+  },
+  "resetDeviceMsg": {
+    "message": "이 기기의 로컬 캐시와 설정이 삭제됩니다. 원격 저장소의 보관함은 영향을 받지 않으며, 같은 설정과 마스터 비밀번호로 다시 연결할 수 있습니다."
+  },
+  "vaultLocked": {
+    "message": "보관함 잠김"
+  },
+  "desktopOnline": {
+    "message": "● 데스크톱 서버 연결됨"
+  },
+  "desktopOffline": {
+    "message": "○ 데스크톱 오프라인(로컬 캐시)"
+  },
+  "derivingKey": {
+    "message": "키 생성 중(PBKDF2 60만 회)…"
+  },
+  "resetThisDevice": {
+    "message": "이 기기 초기화"
+  },
+  "setupPasswordsMismatch": {
+    "message": "비밀번호가 일치하지 않습니다."
+  },
+  "setupZeroKnowledge": {
+    "message": "제로 지식 비밀번호 관리자"
+  },
+  "setupStorageLocation": {
+    "message": "저장 위치"
+  },
+  "setupCryptoNote": {
+    "message": "모든 데이터는 기기에서 암호화됩니다."
+  },
+  "setupTitle": {
+    "message": "$1 설정"
+  },
+  "setupNewVault": {
+    "message": "새 보관함"
+  },
+  "setupExistingVault": {
+    "message": "기존 보관함"
+  },
+  "setupMasterPwHint": {
+    "message": "12자 이상"
+  },
+  "setupMasterPwConfirm": {
+    "message": "마스터 비밀번호(다시 입력)"
+  },
+  "setupMasterPwWarning": {
+    "message": "마스터 비밀번호는 어디에도 전송되지 않으며 복구할 수 없습니다. 잊어버리면 데이터에 접근할 수 없습니다."
+  },
+  "setupDerivingKey": {
+    "message": "키 생성 중…"
+  },
+  "setupCreateVault": {
+    "message": "보관함 만들기"
+  },
+  "setupConnectVault": {
+    "message": "보관함에 연결"
+  },
+  "healthTitle": {
+    "message": "비밀번호 보안 상태"
+  },
+  "healthAnalyzedCount": {
+    "message": "비밀번호가 있는 항목 $1개 분석됨"
+  },
+  "healthWeakTitle": {
+    "message": "약한 비밀번호 ($1)"
+  },
+  "healthNoWeak": {
+    "message": "약한 비밀번호가 없습니다."
+  },
+  "healthReusedTitle": {
+    "message": "재사용된 비밀번호 ($1개 그룹)"
+  },
+  "healthNoReused": {
+    "message": "모든 비밀번호가 고유합니다."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1개 계정이 동일한 비밀번호를 사용 중"
+  },
+  "healthMissing2faTitle": {
+    "message": "2FA 미설정 ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "모든 계정에 2FA 또는 패스키가 있습니다."
+  },
+  "healthEditArrow": {
+    "message": "편집 →"
+  },
+  "editorNotTotpQr": {
+    "message": "찾은 QR 코드는 2FA(otpauth) 코드가 아닙니다."
+  },
+  "editorNoActiveTab": {
+    "message": "활성 탭을 찾을 수 없습니다."
+  },
+  "editorTitlePlaceholder": {
+    "message": "제목"
+  },
+  "editorRemoveFavorite": {
+    "message": "즐겨찾기에서 제거"
+  },
+  "editorAddFavorite": {
+    "message": "즐겨찾기에 추가"
+  },
+  "editorUsernameLabel": {
+    "message": "사용자 이름"
+  },
+  "editorGeneratePassword": {
+    "message": "비밀번호 생성"
+  },
+  "editorWebsitesLabel": {
+    "message": "웹사이트"
+  },
+  "editorWebsitesHint": {
+    "message": "한 줄에 주소 하나"
+  },
+  "editorTotpLabel": {
+    "message": "2단계 인증"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// 또는 Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "화면의 QR 스캔"
+  },
+  "editorScanQrPage": {
+    "message": "페이지의 QR 코드 스캔"
+  },
+  "editorPickQrPage": {
+    "message": "또는 페이지에서 QR 선택 / 주변 영역 그리기"
+  },
+  "editorNotesLabel": {
+    "message": "메모"
+  },
+  "editorAddToVault": {
+    "message": "보관함에 추가"
+  },
+  "filterAll": {
+    "message": "모든 항목"
+  },
+  "filterFav": {
+    "message": "즐겨찾기"
+  },
+  "filterTotp": {
+    "message": "2단계 인증"
+  },
+  "filterTrash": {
+    "message": "휴지통"
+  },
+  "sortUpdated": {
+    "message": "최근 수정"
+  },
+  "sortTitle": {
+    "message": "이름순"
+  },
+  "sortCreated": {
+    "message": "생성일"
+  },
+  "relJustNow": {
+    "message": "방금"
+  },
+  "detailRestore": {
+    "message": "복원"
+  },
+  "detailPermanentDelete": {
+    "message": "영구 삭제"
+  },
+  "detailMore": {
+    "message": "더 보기"
+  },
+  "detailCopyPassword": {
+    "message": "비밀번호 복사"
+  },
+  "detailUsername": {
+    "message": "사용자 이름"
+  },
+  "detailPasskey": {
+    "message": "패스키"
+  },
+  "detailTotp": {
+    "message": "일회용 코드"
+  },
+  "detailPasswordStrength": {
+    "message": "비밀번호 강도"
+  },
+  "detailWebsite": {
+    "message": "웹사이트"
+  },
+  "detailOpenInNewTab": {
+    "message": "새 탭에서 열기"
+  },
+  "detailPasswordHistory": {
+    "message": "비밀번호 기록 ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "클릭하여 복사"
+  },
+  "detailLastModified": {
+    "message": "마지막 수정"
+  },
+  "detailCreated": {
+    "message": "생성"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "\"$1\"을(를) 영구 삭제하시겠습니까?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "\"$1\"을(를) 휴지통으로 이동하시겠습니까?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "항목이 영구적으로 삭제됩니다. 이 작업은 되돌릴 수 없습니다."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "항목이 휴지통으로 이동됩니다. 나중에 복원하거나 영구 삭제할 수 있습니다."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "휴지통으로 이동"
+  },
+  "ctxFillPage": {
+    "message": "페이지에 입력"
+  },
+  "ctxCopyUsername": {
+    "message": "사용자 이름 복사"
+  },
+  "ctxCopyTotp": {
+    "message": "2FA 코드 복사"
+  },
+  "ctxOpenSite": {
+    "message": "사이트 열기"
+  },
+  "vaultNewEntry": {
+    "message": "새 항목"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "항목 검색"
+  },
+  "vaultMenu": {
+    "message": "메뉴"
+  },
+  "vaultDesktopConnected": {
+    "message": "데스크톱 연결됨"
+  },
+  "vaultLastSync": {
+    "message": "마지막 동기화 $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "아직 동기화되지 않음"
+  },
+  "vaultSyncNow": {
+    "message": "지금 동기화"
+  },
+  "vaultLock": {
+    "message": "잠그기"
+  },
+  "vaultSettings": {
+    "message": "설정"
+  },
+  "vaultAutoSubmit": {
+    "message": "입력 후 자동 제출"
+  },
+  "vaultFilterAria": {
+    "message": "필터"
+  },
+  "vaultTagsGroup": {
+    "message": "태그"
+  },
+  "vaultSortAria": {
+    "message": "정렬"
+  },
+  "vaultSortTitle": {
+    "message": "정렬: $1"
+  },
+  "vaultForThisSite": {
+    "message": "이 사이트용"
+  },
+  "vaultResultsCount": {
+    "message": "결과 · $1"
+  },
+  "vaultNoMatches": {
+    "message": "일치하는 항목이 없습니다"
+  },
+  "vaultNoEntries": {
+    "message": "아직 항목이 없습니다"
+  },
+  "vaultTabGenerator": {
+    "message": "비밀번호 생성"
+  },
+  "vaultTabSecurity": {
+    "message": "보안"
+  },
+  "vaultGenSubtitle": {
+    "message": "암호학적 난수로 기기에서 생성"
+  },
+  "vaultSelectEntry": {
+    "message": "항목을 선택하세요"
+  },
+  "vaultOrAddNew": {
+    "message": "또는 +로 새로 추가"
+  },
+  "optionsCloseTab": {
+    "message": "탭 닫기"
+  },
+  "settingsBackToVault": {
+    "message": "← 보관함으로"
+  },
+  "settingsTabGeneral": {
+    "message": "일반"
+  },
+  "settingsTabSecurity": {
+    "message": "보안"
+  },
+  "settingsTabImport": {
+    "message": "가져오기"
+  },
+  "settingsTabExport": {
+    "message": "내보내기"
+  },
+  "settingsTabStorage": {
+    "message": "저장소"
+  },
+  "settingsTabDevice": {
+    "message": "기기"
+  },
+  "autoLockNever": {
+    "message": "직접 잠글 때까지(끔)"
+  },
+  "autoLock1m": {
+    "message": "1분"
+  },
+  "autoLock5m": {
+    "message": "5분"
+  },
+  "autoLock15m": {
+    "message": "15분"
+  },
+  "autoLock30m": {
+    "message": "30분"
+  },
+  "autoLock60m": {
+    "message": "60분"
+  },
+  "clipOff": {
+    "message": "끔"
+  },
+  "clip15s": {
+    "message": "15초"
+  },
+  "clip30s": {
+    "message": "30초"
+  },
+  "clip60s": {
+    "message": "60초"
+  },
+  "settingsImportEmpty": {
+    "message": "파일에 가져올 항목이 없습니다."
+  },
+  "settingsImportSuccess": {
+    "message": "$1개 항목을 가져왔습니다."
+  },
+  "settingsNewPwTooShort": {
+    "message": "새 마스터 비밀번호는 12자 이상이어야 합니다."
+  },
+  "settingsNewPwMismatch": {
+    "message": "새 비밀번호가 일치하지 않습니다."
+  },
+  "settingsRekeySuccess": {
+    "message": "마스터 비밀번호가 변경되고 보관함이 다시 암호화되었습니다."
+  },
+  "settingsResetMsg": {
+    "message": "브라우저의 암호화 캐시와 세션이 지워집니다. 원격 저장소(GitHub, GitLab, WebDAV 또는 데스크톱)의 보관함은 삭제되지 않습니다. 로컬 보관함을 사용 중이면 항목이 영구 삭제됩니다."
+  },
+  "settingsResetConfirm": {
+    "message": "기기 초기화"
+  },
+  "settingsLocalVault": {
+    "message": "로컬 보관함"
+  },
+  "settingsTheme": {
+    "message": "테마"
+  },
+  "settingsThemeAuto": {
+    "message": "자동"
+  },
+  "settingsThemeDark": {
+    "message": "다크"
+  },
+  "settingsThemeLight": {
+    "message": "라이트"
+  },
+  "settingsAutofill": {
+    "message": "자동 입력"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "로그인 정보 입력"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "페이지 내 카드로 저장된 사용자 이름과 비밀번호를 빠르게 입력합니다."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "2FA(TOTP) 입력"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "2단계 인증 입력란에 일회용 코드를 자동으로 제안합니다."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "2FA 코드 자동 복사"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "로그인 입력 후 2FA 코드가 있으면 클립보드에 복사합니다."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "사용자 이름과 비밀번호 입력 후 로그인 버튼을 자동으로 누릅니다."
+  },
+  "settingsAutoSave": {
+    "message": "자동 저장"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "저장 및 업데이트 알림 표시"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "새 로그인이나 비밀번호 변경이 감지되면 보관함 저장 여부를 묻습니다."
+  },
+  "settingsAutoSuggest": {
+    "message": "비밀번호 제안"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "가입 양식에서 비밀번호 제안"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "새 비밀번호 입력란에 강력한 비밀번호 생성 카드를 표시합니다."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "생성된 비밀번호 복사"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "페이지 내 생성기로 입력한 비밀번호를 자동으로 클립보드에 복사합니다."
+  },
+  "settingsPasskeys": {
+    "message": "패스키"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "패스키 저장"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "웹사이트가 새 패스키 생성을 요청하면 보관함에 저장하도록 제안합니다."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "패스키로 로그인"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "저장된 패스키로 원클릭 인증을 제안합니다."
+  },
+  "settingsAppearance": {
+    "message": "모양"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "사이트 아이콘(파비콘) 표시"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "브라우저 로컬 캐시에서 항목의 사이트 아이콘을 표시합니다."
+  },
+  "settingsPauseListTitle": {
+    "message": "일시 중지 목록"
+  },
+  "settingsPauseListSub": {
+    "message": "자동 입력, 제안, 자동 저장이 작동하지 않는 도메인"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "도메인 추가"
+  },
+  "settingsRemoveHostAria": {
+    "message": "$1 제거"
+  },
+  "settingsShortcuts": {
+    "message": "키보드 단축키"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "지정되지 않음"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "단축키 설정"
+  },
+  "settingsAutoLock": {
+    "message": "자동 잠금"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "직접 잠글 때까지 보관함이 열려 있습니다(브라우저를 닫아도)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "설정한 시간 동안 활동이 없으면 보관함이 자동으로 잠깁니다."
+  },
+  "settingsAutoLockAria": {
+    "message": "자동 잠금 시간"
+  },
+  "settingsClipboardClear": {
+    "message": "클립보드 자동 지우기"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "복사한 비밀번호나 TOTP 코드는 시간이 지나면 클립보드에서 지워집니다."
+  },
+  "settingsClipboardClearAria": {
+    "message": "클립보드 지우기 시간"
+  },
+  "settingsChangeMasterPw": {
+    "message": "마스터 비밀번호 변경"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "현재 마스터 비밀번호"
+  },
+  "settingsNewMasterPw": {
+    "message": "새 마스터 비밀번호"
+  },
+  "settingsNewPwRepeat": {
+    "message": "새 비밀번호(다시 입력)"
+  },
+  "settingsImportTitle": {
+    "message": "다른 비밀번호 관리자에서 가져오기"
+  },
+  "settingsImportDesc": {
+    "message": "Proton Pass(CSV 또는 암호화되지 않은 JSON), Bitwarden, Chrome / Edge 또는 Open Password 내보내기 파일을 선택하세요. TOTP 코드와 태그도 자동으로 가져옵니다."
+  },
+  "settingsChooseFile": {
+    "message": "파일 선택(.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "보관함 내보내기 ($1개 항목)"
+  },
+  "settingsExportDesc": {
+    "message": "모든 항목이 암호화되지 않은 CSV 또는 JSON 파일로 다운로드됩니다. 내보낸 파일은 안전한 곳에 보관하세요."
+  },
+  "settingsDownloadCsv": {
+    "message": "CSV로 다운로드"
+  },
+  "settingsDownloadJson": {
+    "message": "JSON으로 다운로드"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "저장소 및 동기화"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "보관함을 GitHub, GitLab, WebDAV, 데스크톱 또는 로컬 저장소로 옮길 수 있습니다."
+  },
+  "settingsDangerZone": {
+    "message": "위험 구역"
+  },
+  "settingsResetDesc": {
+    "message": "브라우저의 로컬 캐시와 저장된 구성을 지웁니다."
+  },
+  "errMasterPwMin": {
+    "message": "마스터 비밀번호는 12자 이상이어야 합니다."
+  },
+  "errLocalOnlyNew": {
+    "message": "'이 기기' 옵션은 새 보관함을 만들 때만 사용할 수 있습니다."
+  },
+  "errNoWriteAccess": {
+    "message": "이 계정에는 저장소 쓰기 권한이 없습니다."
+  },
+  "errNoWriteAccessNew": {
+    "message": "이 계정에는 새 저장소 쓰기 권한이 없습니다."
+  },
+  "errTargetVaultExists": {
+    "message": "선택한 저장소에 이미 보관함이 있습니다. 빈 저장소나 폴더를 선택하세요."
+  },
+  "errEntryNotFound": {
+    "message": "항목을 찾을 수 없습니다."
+  },
+  "errTabUrlReadFailed": {
+    "message": "탭 URL을 읽을 수 없습니다. 페이지를 새로고침한 후 다시 시도하세요."
+  },
+  "errEntrySiteMismatch": {
+    "message": "이 항목은 현재 사이트 주소와 일치하지 않습니다."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "보안을 위해 자동 입력은 HTTPS 페이지에서만 작동합니다."
+  },
+  "errPasskeyNotFound": {
+    "message": "패스키를 찾을 수 없습니다."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "이 패스키는 사이트의 허용 목록에 없습니다."
+  },
+  "errPageNotAutofillable": {
+    "message": "이 페이지에서는 입력할 수 없습니다."
+  },
+  "errAutoLockRange": {
+    "message": "0(끔) 또는 1~240분이어야 합니다."
+  },
+  "errClipboardRange": {
+    "message": "0(끔) 또는 10~300초여야 합니다."
+  },
+  "errInvalidDomain": {
+    "message": "올바른 도메인을 입력하세요(예: example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "이 항목에는 2FA가 없습니다."
+  },
+  "errQrNotFoundInArea": {
+    "message": "선택한 영역에서 QR 코드를 찾을 수 없습니다."
+  },
+  "errQrCaptureFailed": {
+    "message": "스크린샷을 찍을 수 없습니다. 확장 프로그램 아이콘을 클릭한 후 다시 시도하세요."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "이 페이지의 스크린샷을 찍을 수 없습니다(Chrome 내부 페이지에서는 작동하지 않음)."
+  },
+  "errQrInvalidImageData": {
+    "message": "스크린샷 데이터가 올바르지 않습니다."
+  },
+  "errBackgroundNoResponse": {
+    "message": "백그라운드 서비스에서 응답이 없습니다."
+  },
+  "qrPickerTip": {
+    "message": "QR 코드를 클릭하거나 영역을 지정하세요 · Esc 취소"
+  },
+  "vaultDefaultName": {
+    "message": "개인"
+  },
+  "errVaultDefaultRemove": {
+    "message": "첫 번째 보관함은 기기를 초기화해야만 제거할 수 있습니다."
+  },
+  "vaultsTitle": {
+    "message": "보관함"
+  },
+  "vaultsAdd": {
+    "message": "보관함 추가"
+  },
+  "vaultsAddHint": {
+    "message": "다른 보관함을 연결하세요. 예를 들어 같은 저장소를 공유하는 팀 보관함."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "보관함 이름(예: 팀)"
+  },
+  "vaultsRemove": {
+    "message": "이 기기에서 제거"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "이 기기에서 “$NAME$”을(를) 제거할까요? 저장소의 데이터는 삭제되지 않습니다.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "이름 변경"
+  },
+  "vaultsNotSetUp": {
+    "message": "설정 안 됨"
+  },
+  "vaultsCancelAdd": {
+    "message": "취소"
+  },
+  "vaultsActive": {
+    "message": "사용 중"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "모든 보관함 검색"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "보관함을 전환해도 다른 보관함은 잠금 해제된 상태로 유지되며, 로그인 정보는 잠금 해제된 모든 보관함에서 입력됩니다."
+  },
+  "inlineSaveLogin": {
+    "message": "로그인 저장"
+  },
+  "inlineUpdateLogin": {
+    "message": "로그인 업데이트"
+  },
+  "inlineVault": {
+    "message": "보관함"
+  },
+  "inlinePasswordLabel": {
+    "message": "비밀번호"
+  },
+  "inlineMoreOptions": {
+    "message": "추가 옵션"
+  },
+  "vaultsAll": {
+    "message": "전체"
+  },
+  "vaultsOpen": {
+    "message": "잠금 해제됨"
+  },
+  "vaultsLocked": {
+    "message": "잠김"
+  },
+  "vaultsCount": {
+    "message": "항목 $1개"
+  },
+  "vaultsSwitchTo": {
+    "message": "전환"
+  },
+  "vaultsSettingsDesc": {
+    "message": "이 기기에 연결된 보관함입니다. 다른 보관함을 선택하지 않으면 새 항목은 기본 보관함에 저장됩니다. 각 보관함은 고유한 저장소와 마스터 비밀번호를 가지며, 그 외 설정은 공유됩니다."
+  },
+  "vaultsBehavior": {
+    "message": "동작"
+  },
+  "vaultsCountDevice": {
+    "message": "이 기기에 보관함 $1개"
+  },
+  "vaultsDefault": {
+    "message": "기본"
+  },
+  "vaultsMakeDefault": {
+    "message": "기본으로 설정"
+  },
+  "pkSaveTo": {
+    "message": "패스키 저장"
+  },
+  "inlineAccount": {
+    "message": "계정"
+  },
+  "inlineSite": {
+    "message": "사이트"
+  },
+  "detailEmail": {
+    "message": "이메일"
+  },
+  "editorPasskeysLabel": {
+    "message": "패스키"
+  },
+  "editorPasskeysHint": {
+    "message": "삭제는 저장할 때 적용됩니다. 추가하려면 사이트를 열고 계정 설정에서 패스키를 만드세요. 자동으로 여기에 저장됩니다."
+  },
+  "editorPasskeysEmpty": {
+    "message": "이 계정에는 패스키가 없습니다"
+  },
+  "editorPasskeyRemove": {
+    "message": "패스키 삭제"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "이 패스키는 더 이상 Open Password에서 $1에 사용할 수 없습니다. 사이트의 계정 설정에서도 삭제하세요."
+  },
+  "editorPasskeyAdd": {
+    "message": "사이트를 열어 패스키 추가"
+  },
+  "emptyVaultTitle": {
+    "message": "보관함 비우기"
+  },
+  "emptyVaultDesc": {
+    "message": "휴지통을 포함해 보관함의 모든 항목을 영구 삭제합니다. 동기화된 저장소도 비워집니다."
+  },
+  "emptyVaultButton": {
+    "message": "비우기…"
+  },
+  "emptyStepWarn": {
+    "message": "경고"
+  },
+  "emptyStepName": {
+    "message": "보관함 이름"
+  },
+  "emptyStepPassword": {
+    "message": "마스터 비밀번호"
+  },
+  "emptyWarn1": {
+    "message": "이 보관함의 모든 로그인, 메모, 2FA 코드, 패스키가 영구 삭제됩니다."
+  },
+  "emptyWarn2": {
+    "message": "삭제는 저장소와 동기화되므로 다른 기기와 팀원도 이 항목을 잃게 됩니다."
+  },
+  "emptyWarn3": {
+    "message": "이 작업은 되돌릴 수 없습니다. 필요할 수 있는 항목이 있다면 먼저 백업을 내보내세요."
+  },
+  "emptyTypeName": {
+    "message": "계속하려면 보관함 이름을 입력하세요: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "확인을 위해 $1의 마스터 비밀번호를 입력하세요."
+  },
+  "emptyNext": {
+    "message": "다음"
+  },
+  "emptyConfirm": {
+    "message": "보관함 비우기"
+  },
+  "emptyNameMismatch": {
+    "message": "보관함 이름이 일치하지 않습니다."
+  },
+  "emptyVaultDone": {
+    "message": "보관함을 비웠습니다."
+  },
+  "settingsRefreshFavicons": {
+    "message": "파비콘 새로고침"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "사이트 아이콘을 다시 불러옵니다. 아이콘은 Chrome 캐시에서 가져오므로 아직 보이지 않으면 사이트를 한 번 방문하세요."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "파비콘을 새로고침했습니다."
+  },
+  "settingsLanguage": {
+    "message": "언어"
+  },
+  "settingsLanguageDesc": {
+    "message": "확장 프로그램 인터페이스 언어입니다."
+  },
+  "settingsLanguageAuto": {
+    "message": "자동(브라우저 언어)"
+  }
+}

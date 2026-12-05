@@ -1,0 +1,39 @@
+---
+title: "Mis on pääsuvõti ja kuidas see töötab? Lühike juhend paroolita sisselogimiseks"
+description: "Pääsuvõti võimaldab sisse logida parooli sisestamata ja kaitseb andmepüügi eest. Kuidas see töötab, miks see on turvalisem ja kus seda hoitakse."
+date: 2026-11-24
+tags: [pääsuvõtmed, turvalisus, juhend]
+---
+
+Pääsuvõtmed on paroolide asendamiseks loodud sisselogimisviis. Need põhinevad WebAuthn-standardil, mida toetavad FIDO Alliance ja suured tehnoloogiaettevõtted, ning paljud suuremad saidid juba toetavad neid.
+
+## Lühidalt: mis on pääsuvõti?
+
+Pääsuvõti on digitaalne võti, mida kasutate saidil **parooli asemel**. Te ei pea seda tippima, meeles pidama ega üles kirjutama. Sisselogimisel palub seade kinnitada sõrmejälje, näotuvastuse või seadme lukustusega ja võti teeb ülejäänu.
+
+## Kuidas see töötab?
+
+Pääsuvõti kasutab avaliku võtme krüptograafiat ja koosneb kahest osast:
+
+- **Avalik võti** antakse saidile. Isegi kui see lekib, on see üksi kasutu.
+- **Privaatvõti** jääb teie seadmesse või paroolihaldurisse ja seda ei saadeta kunagi saidile.
+
+Sisselogimisel saadab sait „väljakutse“, teie seade allkirjastab selle privaatvõtmega ning sait kontrollib allkirja avaliku võtmega. Kuna jagatud saladust ei ole, ei saa saidi andmebaasi varastanud ründaja ikkagi teiena sisse logida.
+
+## Miks on see turvalisem kui parool?
+
+1. **Andmepüügikindel:** pääsuvõti töötab ainult sellel domeenil, mille jaoks see loodi. Te ei saa seda „kogemata“ võltssaidile anda.
+2. **Võimatu ära arvata:** mitte midagi sellest ei ole inimese välja mõeldud.
+3. **Ei taaskasutata kunagi:** igale saidile luuakse eraldi võti.
+
+<Callout>
+Pääsuvõtmed on paroolidest palju turvalisemad, kuid kõik saidid ei toeta neid veel. Kasutame neid mõlemaid mõnda aega kõrvuti.
+</Callout>
+
+## Kus minu pääsuvõtmeid hoitakse?
+
+See sõltub kasutatavast rakendusest. Open Password loob pääsuvõtmeid, logib nendega sisse ja hoiab neid teie paroolide kõrval samas hoidlas. Hoidla krüpteeritakse teie seadmes ja asub teie valitud kohas: teie brauseris, privaatses GitHubi või GitLabi repositooriumis, teie enda WebDAV-serveris või lauaarvutirakenduses.
+
+## Kokkuvõte
+
+Pääsuvõti on paroolita ja andmepüügikindel viis sisselogimiseks. Seda toetavatel saitidel pääsuvõtmetele üleminek on üks lihtsamaid viise oma kontode turvalisemaks muutmiseks.

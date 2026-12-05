@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Vipengele",
+  "menuIntro": "Manenosiri, funguo za siri na misimbo ya 2FA katika hazina moja.",
+  "metaTitle": "Vipengele | Kidhibiti cha nenosiri cha Open Password",
+  "metaDescription": "Ujazaji kiotomatiki, funguo za siri, misimbo ya 2FA, kizalishaji cha nenosiri, afya ya nenosiri na hazina nyingi. Vipengele vyote vya Open Password katika ukurasa mmoja.",
+  "h1": "Kila kitu katika hazina moja.",
+  "lead": "Open Password huweka manenosiri yako, funguo za siri na misimbo ya 2FA katika hazina moja na kukujazia unapoingia kwenye tovuti.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Ujazaji kiotomatiki",
+      "short": "Hujaza akaunti yako kwenye kurasa za kuingia kwa mguso mmoja.",
+      "metaTitle": "Ujazaji kiotomatiki wa nenosiri | Open Password",
+      "metaDescription": "Open Password hujaza akaunti yako kwa kadi ndogo kwenye kurasa za kuingia na hupendekeza kuhifadhi maingizo mapya. Inafanya kazi kwenye Chrome, Edge, Brave, Android na iOS.",
+      "h1": "Acha maingizo yajijaze yenyewe.",
+      "lead": "Unapofika kwenye ukurasa wa kuingia, kadi ndogo hufunguka. Unachagua akaunti yako na Open Password hukamilisha mengine.",
+      "sections": [
+        {
+          "h": "Kadi ndogo kwenye kurasa za kuingia",
+          "p": "Unapotaka kuingia kwenye tovuti, Open Password huonyesha akaunti zinazolingana kutoka kwenye hazina yako katika kadi ndogo. Unapochagua moja, sehemu za jina la mtumiaji na nenosiri hujazwa kwa ajili yako, hivyo hakuna haja ya kunakili na kubandika nenosiri."
+        },
+        {
+          "h": "Hupendekeza kuhifadhi maingizo mapya",
+          "p": "Unapoingia kwenye tovuti ambayo haipo katika hazina yako, Open Password hupendekeza kuhifadhi ingizo hilo. Hazina yako hujijaza kadri unavyoendelea."
+        },
+        {
+          "h": "Kwenye kivinjari na kwenye simu yako",
+          "p": "Ujazaji kiotomatiki hufanya kazi katika kiendelezi cha Chrome, Edge na Brave. Programu ya Android na iOS huunganishwa na ujazaji kiotomatiki wa simu yako mwenyewe, hivyo unatumia hazina ileile katika programu pia."
+        }
+      ],
+      "faq": [
+        [
+          "Ujazaji kiotomatiki hufanya kazi katika vivinjari vipi?",
+          "Kuna kiendelezi cha kivinjari kwa Chrome, Edge na Brave."
+        ],
+        [
+          "Je, hujaza kiotomatiki kwenye simu yangu pia?",
+          "Ndiyo. Programu ya Android na iOS huunganishwa na ujazaji kiotomatiki wa simu yako."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Funguo za siri",
+      "short": "Huunda funguo za siri na kuingia nazo.",
+      "metaTitle": "Kidhibiti cha funguo za siri | Open Password",
+      "metaDescription": "Open Password huunda funguo za siri na kuingia nazo. Funguo zako za siri hukaa katika hazina ileile kama manenosiri yako, zikiwa zimesimbwa kwa njia fiche kwenye kifaa chako.",
+      "h1": "Kuingia bila nenosiri, hazina ileile.",
+      "lead": "Open Password huunda funguo za siri na kuingia nazo. Funguo zako za siri hukaa karibu na manenosiri yako, kwa usimbaji fiche uleule.",
+      "sections": [
+        {
+          "h": "Ufunguo wa siri ni nini?",
+          "p": "Ufunguo wa siri ni ufunguo unaokuwezesha kuingia bila kuandika nenosiri. Badala ya nenosiri, unathibitisha utambulisho wako kwa tovuti kwa ufunguo uliowekwa kwenye kifaa chako, hivyo hauwezi kukisiwa wala kutumika tena kwenye tovuti nyingine."
+        },
+        {
+          "h": "Unda, hifadhi, ingia",
+          "p": "Kwenye tovuti inayotumia funguo za siri, Open Password inaweza kuunda ufunguo mpya wa siri na kuutumia kwa maingizo ya baadaye. Ufunguo wa siri huhifadhiwa katika hazina yako, hivyo haujafungwa kwenye kifaa kimoja tu."
+        },
+        {
+          "h": "Usimbaji fiche uleule kama sehemu nyingine ya hazina",
+          "p": "Funguo za siri husimbwa kwa njia fiche kwenye kifaa chako, kama manenosiri tu. Popote unapoweka hazina yako, faili zilizosimbwa kwa njia fiche pekee ndizo huenda huko."
+        }
+      ],
+      "faq": [
+        [
+          "Funguo zangu za siri zinahifadhiwa wapi?",
+          "Katika hazina uliyochagua, zikiwa zimesimbwa kwa njia fiche kwenye kifaa chako: katika kivinjari, hazina ya msimbo ya faragha, seva yako mwenyewe au programu ya kompyuta."
+        ],
+        [
+          "Je, lazima nifute nenosiri langu ili kutumia ufunguo wa siri?",
+          "Hapana. Unaweza kuhifadhi nenosiri na ufunguo wa siri katika hazina ileile."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "Misimbo ya 2FA",
+      "short": "Huhifadhi misimbo ya uthibitishaji wa hatua mbili na kuiongeza kutoka kwa msimbo wa QR.",
+      "metaTitle": "Kidhibiti cha misimbo ya 2FA na kithibitishaji | Open Password",
+      "metaDescription": "Open Password huhifadhi misimbo ya uthibitishaji wa hatua mbili (2FA) na inaweza hata kuiongeza kutoka kwa msimbo wa QR ulio kwenye ukurasa. Misimbo yako hukaa katika hazina ileile kama manenosiri yako.",
+      "h1": "Misimbo yako yote ya 2FA katika hazina moja.",
+      "lead": "Open Password huhifadhi misimbo yako ya uthibitishaji wa hatua mbili na inaweza hata kuiongeza kutoka kwa msimbo wa QR ulio kwenye ukurasa.",
+      "sections": [
+        {
+          "h": "Uthibitishaji wa hatua mbili ni nini?",
+          "p": "Uthibitishaji wa hatua mbili (2FA) huomba uthibitisho wa pili pamoja na nenosiri lako: kwa kawaida msimbo wa tarakimu sita unaobadilika kila sekunde 30. Hata kama nenosiri lako litaibiwa, hakuna anayeweza kuingia kwenye akaunti yako bila msimbo huu."
+        },
+        {
+          "h": "Ongeza kutoka kwa msimbo wa QR kwa hatua moja",
+          "p": "Tovuti inapoonyesha msimbo wa QR wakati wa kusanidi 2FA, Open Password inaweza kuusoma kutoka kwenye ukurasa na kuuongeza. Huhitaji kutoa simu yako na kuichanganua kwa programu tofauti."
+        },
+        {
+          "h": "Karibu na nenosiri lako",
+          "p": "Misimbo yako ya 2FA hukaa karibu na akaunti inayolingana na hulindwa na usimbaji fiche uleule. Afya ya nenosiri pia hupata akaunti zisizo na 2FA."
+        }
+      ],
+      "faq": [
+        [
+          "Je, ni salama kuweka misimbo ya 2FA mahali pamoja na manenosiri?",
+          "Hazina husimbwa kwa njia fiche kwa AES-256-GCM kwa kutumia ufunguo ulioundwa kutoka kwa nenosiri lako kuu, na nenosiri lako kuu halitoki kamwe kwenye kifaa chako."
+        ],
+        [
+          "Ninaongezaje msimbo wa QR?",
+          "Wakati wa kusanidi 2FA, Open Password inaweza kusoma msimbo wa QR unaoonyeshwa kwenye ukurasa moja kwa moja."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Kizalishaji cha nenosiri",
+      "short": "Hupendekeza manenosiri imara kwenye fomu za kujisajili.",
+      "metaTitle": "Kizalishaji cha nenosiri imara | Open Password",
+      "metaDescription": "Open Password hupendekeza manenosiri imara yasiyotabirika kwenye fomu za kujisajili na kuyahifadhi kwenye hazina yako. Kutumia nenosiri tofauti kwa kila tovuti kunakuwa rahisi.",
+      "h1": "Nenosiri jipya kwa kila tovuti.",
+      "lead": "Kwenye fomu za kujisajili, Open Password hupendekeza nenosiri imara. Huhitaji kulikumbuka. Hazina yako hulifanya hilo.",
+      "sections": [
+        {
+          "h": "Kwa nini nenosiri tofauti kwa kila tovuti?",
+          "p": "Ukitumia nenosiri lilelile kwenye tovuti kadhaa, uvujaji kwenye tovuti moja hufichua akaunti zako nyingine pia. Nenosiri tofauti la nasibu kwa kila tovuti hukata mnyororo huo."
+        },
+        {
+          "h": "Pendekezo unapojisajili",
+          "p": "Unapounda akaunti kwenye tovuti, Open Password hupendekeza nenosiri imara katika sehemu ya nenosiri. Unapokubali, hujazwa kwenye fomu na kuhifadhiwa kwenye hazina yako."
+        },
+        {
+          "h": "Nenosiri pekee unalohitaji kukumbuka",
+          "p": "Manenosiri hayo yote ya nasibu hukaa katika hazina yako. Kitu pekee unachohitaji kuweka kichwani mwako ni nenosiri lako kuu."
+        }
+      ],
+      "faq": [
+        [
+          "Je, ninaweza kubadilisha nenosiri lililopendekezwa?",
+          "Ndiyo. Si lazima utumie pendekezo hilo. Unaweza kuhifadhi nenosiri lolote unalopenda."
+        ],
+        [
+          "Je, kizalishaji pia huweka nenosiri langu kuu?",
+          "Hapana. Unachagua nenosiri lako kuu mwenyewe, na halihifadhiwi popote."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Afya ya nenosiri",
+      "short": "Hupata manenosiri dhaifu, yanayotumika tena na yasiyo na 2FA.",
+      "metaTitle": "Ukaguzi wa usalama wa nenosiri | Open Password",
+      "metaDescription": "Open Password hupata manenosiri dhaifu na yanayotumika tena katika hazina yako, pamoja na akaunti zisizo na 2FA. Huonyesha ni akaunti ipi ya kuimarisha kwanza.",
+      "h1": "Pata viungo dhaifu.",
+      "lead": "Open Password hupata manenosiri dhaifu na yanayotumika tena katika hazina yako, pamoja na akaunti zisizo na 2FA.",
+      "sections": [
+        {
+          "h": "Manenosiri dhaifu",
+          "p": "Manenosiri mafupi au yanayokisiwa kwa urahisi ndiyo ya kwanza ambayo washambulizi hujaribu. Afya ya nenosiri huyaorodhesha, na unaweza kuyabadilisha na yale imara kutoka kwa kizalishaji cha nenosiri."
+        },
+        {
+          "h": "Manenosiri yanayotumika tena",
+          "p": "Kutumia nenosiri lilelile kwenye akaunti kadhaa husambaza uvujaji mmoja kwa akaunti nyingi kati ya hizo. Afya ya nenosiri huonyesha akaunti zinazotumia nenosiri moja pamoja."
+        },
+        {
+          "h": "Akaunti zisizo na 2FA",
+          "p": "Akaunti ambazo uthibitishaji wa hatua mbili umezimwa huwa hatarini mara tu nenosiri linapoibiwa. Afya ya nenosiri huweka alama kwenye akaunti hizi pia."
+        }
+      ],
+      "faq": [
+        [
+          "Je, ukaguzi hutuma manenosiri yangu kwenye seva?",
+          "Hakuna seva nyuma ya Open Password. Hazina yako husimbwa kwa njia fiche kwenye kifaa chako."
+        ],
+        [
+          "Nifanye nini baada ya ukaguzi?",
+          "Mwanzo bora ni kubadilisha nenosiri kwenye akaunti zilizoorodheshwa na, inapowezekana, kuwasha 2FA."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Hazina nyingi",
+      "short": "Weka hazina ya kibinafsi na hazina ya timu bega kwa bega.",
+      "metaTitle": "Hazina za kibinafsi na za timu | Open Password",
+      "metaDescription": "Open Password huweka hazina kadhaa bega kwa bega, kama vile hazina ya kibinafsi na hazina ya timu. Kila hazina hukaa katika hifadhi yake yenyewe.",
+      "h1": "Hazina ya kibinafsi, hazina ya timu.",
+      "lead": "Weka hazina kadhaa bega kwa bega. Kila moja hukaa katika hifadhi yake yenyewe, mbali na nyingine.",
+      "sections": [
+        {
+          "h": "Zitenganishe, zitumie pamoja",
+          "p": "Unda hazina tofauti ili kutenganisha akaunti za kazini na zile za kibinafsi. Unazitumia zote kutoka kwa programu ileile, lakini hazichanganyiki kamwe."
+        },
+        {
+          "h": "Kila hazina katika hifadhi yake yenyewe",
+          "p": "Hazina yako ya kibinafsi inaweza kukaa katika kivinjari hiki huku hazina yako ya timu ikikaa katika hazina ya msimbo ya GitHub inayoshirikiwa au kwenye seva ya WebDAV. Unaamua mahali kila hazina inapokaa."
+        },
+        {
+          "h": "Usimbaji fiche uleule",
+          "p": "Haijalishi ni hazina ipi, kila kitu kinachotumwa kwenye hifadhi husimbwa kwa njia fiche kwenye kifaa chako kwanza."
+        }
+      ],
+      "faq": [
+        [
+          "Ninaweza kuwa na hazina ngapi?",
+          "Unaweza kuweka hazina kadhaa bega kwa bega, kila moja katika hifadhi yake yenyewe."
+        ],
+        [
+          "Ninashiriki vipi hazina ya timu?",
+          "Weka hazina ya timu katika hifadhi ambayo timu yako inaweza kuifikia, kama vile hazina ya msimbo ya faragha ya GitHub au GitLab."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Leta na hamisha",
+      "short": "Hamia kutoka Bitwarden, Proton Pass, Chrome na Edge.",
+      "metaTitle": "Leta na hamisha manenosiri | Open Password",
+      "metaDescription": "Open Password huleta data kutoka Bitwarden, Proton Pass, Chrome na Edge, na kuhamisha kama CSV au JSON. Kubadilisha kidhibiti cha nenosiri huchukua dakika chache.",
+      "h1": "Kuhamia huchukua dakika moja.",
+      "lead": "Open Password huleta data kutoka Bitwarden, Proton Pass, Chrome na Edge, na kuhamisha kama CSV au JSON.",
+      "sections": [
+        {
+          "h": "Vyanzo vinavyotumika",
+          "p": "Unaweza kuleta faili uliyohamisha kutoka Bitwarden, Proton Pass, Chrome au Edge ndani ya Open Password. Tumeandika mwongozo tofauti wa uhamiaji kwa kila chanzo."
+        },
+        {
+          "h": "Hujafungwa",
+          "p": "Unaweza kuhamisha hazina yako kama CSV au JSON wakati wowote. Data yako iko mikononi mwako kila wakati."
+        },
+        {
+          "h": "Tunza faili iliyohamishwa",
+          "p": "Faili zilizohamishwa kwa kawaida hazijasimbwa kwa njia fiche. Kumbuka kufuta faili mara tu uletaji unapokamilika."
+        }
+      ],
+      "faq": [
+        [
+          "Ninaweza kuleta kutoka kwa programu zipi?",
+          "Bitwarden, Proton Pass, Chrome na Edge."
+        ],
+        [
+          "Ninaweza kuhamisha kwa miundo ipi?",
+          "CSV au JSON."
+        ]
+      ]
+    }
+  ]
+}

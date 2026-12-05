@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "編集"
+  },
+  "genLength": {
+    "message": "長さ"
+  },
+  "settingsHeading": {
+    "message": "設定"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "GitHub同期とTOTPに対応したクライアントサイド・ゼロ知識パスワードマネージャー。"
+  },
+  "cmdOpenPopup": {
+    "message": "Open Password を開く"
+  },
+  "cmdQuickAutofill": {
+    "message": "アクティブなタブで自動入力"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — 設定"
+  },
+  "cancel": {
+    "message": "キャンセル"
+  },
+  "ok": {
+    "message": "OK"
+  },
+  "close": {
+    "message": "閉じる"
+  },
+  "closeWithEsc": {
+    "message": "閉じる (Esc)"
+  },
+  "show": {
+    "message": "表示"
+  },
+  "hide": {
+    "message": "非表示"
+  },
+  "copy": {
+    "message": "コピー"
+  },
+  "copied": {
+    "message": "コピーしました"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "update": {
+    "message": "更新"
+  },
+  "edit": {
+    "message": "編集"
+  },
+  "delete": {
+    "message": "削除"
+  },
+  "reset": {
+    "message": "リセット"
+  },
+  "unlock": {
+    "message": "ロック解除"
+  },
+  "fill": {
+    "message": "入力"
+  },
+  "signIn": {
+    "message": "ログイン"
+  },
+  "useThisPassword": {
+    "message": "このパスワードを使用"
+  },
+  "regenerate": {
+    "message": "再生成"
+  },
+  "excludeAmbiguous": {
+    "message": "紛らわしい文字を除外"
+  },
+  "passwordStrengthAria": {
+    "message": "パスワード強度: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "非常に弱い"
+  },
+  "strengthWeak": {
+    "message": "弱い"
+  },
+  "strengthMedium": {
+    "message": "普通"
+  },
+  "strengthStrong": {
+    "message": "強い"
+  },
+  "strengthVeryStrong": {
+    "message": "非常に強い"
+  },
+  "entropyBits": {
+    "message": "約$1ビット"
+  },
+  "inlineNoFields": {
+    "message": "このページに入力可能なフィールドが見つかりません。"
+  },
+  "inlineFilled": {
+    "message": "入力しました"
+  },
+  "inlineTotpCopied": {
+    "message": "2FAコードをクリップボードにコピーしました"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · ロック解除"
+  },
+  "inlineAccountsCount": {
+    "message": "$1件のアカウント"
+  },
+  "inlineNoUsername": {
+    "message": "(ユーザー名なし)"
+  },
+  "inlineHideForSession": {
+    "message": "このセッションでは $1 に表示しない"
+  },
+  "inlineOtherAccounts": {
+    "message": "その他のアカウント ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "パスワードを更新しました"
+  },
+  "inlineSavedToVault": {
+    "message": "保管庫に保存しました"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "パスワードを更新しますか？"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "パスワードを保存しますか？"
+  },
+  "inlineMasterPwToSave": {
+    "message": "保存するにはマスターパスワードを入力"
+  },
+  "inlineNeverOnSite": {
+    "message": "このサイトでは保存しない"
+  },
+  "inlineNotNow": {
+    "message": "後で"
+  },
+  "genNoPasswordField": {
+    "message": "パスワード欄が見つかりません。"
+  },
+  "genTitle": {
+    "message": "強力なパスワードの提案"
+  },
+  "genSubCopy": {
+    "message": "入力してクリップボードにコピーし、登録時に保存します"
+  },
+  "genSubNoCopy": {
+    "message": "入力して登録時に保存します"
+  },
+  "genUsePasswordTitle": {
+    "message": "このパスワードを使う"
+  },
+  "genFilled": {
+    "message": "入力しました"
+  },
+  "genFilledAndCopied": {
+    "message": "入力してコピーしました"
+  },
+  "genUse": {
+    "message": "使用"
+  },
+  "otpClickToFill": {
+    "message": "クリックして入力"
+  },
+  "otpNoCodeField": {
+    "message": "このページにコード欄が見つかりません。"
+  },
+  "otpFilled": {
+    "message": "コードを入力しました"
+  },
+  "otpTitle": {
+    "message": "二要素認証コード"
+  },
+  "otpMasterPwToView": {
+    "message": "コードを表示するにはマスターパスワード"
+  },
+  "pkSavedToVault": {
+    "message": "パスキーを保存しました"
+  },
+  "pkSignedIn": {
+    "message": "パスキーでログインしました"
+  },
+  "pkSavePrompt": {
+    "message": "パスキーを保存しますか？"
+  },
+  "pkSignInTitle": {
+    "message": "パスキーでログイン"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · 保管庫はロックされています"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "マスターパスワード"
+  },
+  "pkSaveDescription": {
+    "message": "パスキーは暗号化されて保管庫に保存され、すべてのデバイスで同期されます。"
+  },
+  "pkUseAnotherDevice": {
+    "message": "別のデバイスを使う"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "このサイトのパスキーは保管庫にありません。"
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "別のデバイスまたはセキュリティキーを使う"
+  },
+  "totpSecondsLeft": {
+    "message": "残り$1秒"
+  },
+  "totpSecondsShort": {
+    "message": "$1秒"
+  },
+  "totpCopyCode": {
+    "message": "2FAコードをコピー"
+  },
+  "storageLocalTitle": {
+    "message": "このデバイス"
+  },
+  "storageLocalSub": {
+    "message": "同期なし"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "プライベートリポジトリ"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / セルフホスト"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud、Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "デスクトップ"
+  },
+  "storageDesktopSub": {
+    "message": "ローカルサーバー同期"
+  },
+  "storageLocalNotice": {
+    "message": "保管庫はこのブラウザ内にのみ暗号化して保存されます。他のデバイスとは同期されず、ブラウザのデータを消去すると保管庫も削除されます。"
+  },
+  "storageGithubRepoLabel": {
+    "message": "プライベートリポジトリ"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Fine-grained トークン"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: 読み取りと書き込み"
+  },
+  "storageBranchLabel": {
+    "message": "ブランチ"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "GitLab の URL"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "プライベートプロジェクト"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "プロジェクトアクセストークン"
+  },
+  "storageGitlabTokenHint": {
+    "message": "api スコープ、Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "フォルダの URL"
+  },
+  "storageUsernameLabel": {
+    "message": "ユーザー名"
+  },
+  "storagePasswordLabel": {
+    "message": "パスワード"
+  },
+  "storageWebdavPassHint": {
+    "message": "可能ならアプリパスワード"
+  },
+  "storageDesktopNotice": {
+    "message": "デスクトップアプリが閉じている間はローカルの暗号化キャッシュで動作し、開くと自動的に同期します。"
+  },
+  "storageDesktopUrlLabel": {
+    "message": "ローカルサーバーの URL"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "ペアリングトークン"
+  },
+  "storageOptionalHint": {
+    "message": "任意"
+  },
+  "storageCurrentBadge": {
+    "message": "現在"
+  },
+  "storageOriginDenied": {
+    "message": "$1 へのアクセス許可が拒否されました。"
+  },
+  "storageChangeTitle": {
+    "message": "ストレージを変更"
+  },
+  "storageCurrentLabel": {
+    "message": "現在:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "保管庫を $1 に移動しますか？"
+  },
+  "storageMoveLocalMsg": {
+    "message": "同期がオフになり、保管庫はこのデバイスにのみ残ります。以前の保存先の暗号化コピーは削除されません。"
+  },
+  "storageMoveRemoteMsg": {
+    "message": "すべての暗号化エントリが新しい保存先にアップロードされます。以前の保存先のコピーは削除されません。他のデバイスは新しい保存先に接続し直す必要があります。"
+  },
+  "storageMoveAction": {
+    "message": "移動"
+  },
+  "storageMasterPwHint": {
+    "message": "確認のため"
+  },
+  "storageMoving": {
+    "message": "移動中…"
+  },
+  "storageMoveButton": {
+    "message": "保管庫を移動"
+  },
+  "resetDeviceTitle": {
+    "message": "このデバイスをリセットしますか？"
+  },
+  "resetDeviceMsg": {
+    "message": "このデバイスのローカルキャッシュと設定が削除されます。リモートの保管庫には影響しません。同じ設定とマスターパスワードで再接続できます。"
+  },
+  "vaultLocked": {
+    "message": "保管庫はロックされています"
+  },
+  "desktopOnline": {
+    "message": "● デスクトップサーバーに接続済み"
+  },
+  "desktopOffline": {
+    "message": "○ デスクトップはオフライン（ローカルキャッシュ）"
+  },
+  "derivingKey": {
+    "message": "鍵を導出中 (600,000 PBKDF2 ラウンド)…"
+  },
+  "resetThisDevice": {
+    "message": "このデバイスをリセット"
+  },
+  "setupPasswordsMismatch": {
+    "message": "パスワードが一致しません。"
+  },
+  "setupZeroKnowledge": {
+    "message": "ゼロ知識パスワードマネージャー"
+  },
+  "setupStorageLocation": {
+    "message": "保存先"
+  },
+  "setupCryptoNote": {
+    "message": "すべてのデータはお使いのデバイス上で暗号化されます。"
+  },
+  "setupTitle": {
+    "message": "$1 の設定"
+  },
+  "setupNewVault": {
+    "message": "新しい保管庫"
+  },
+  "setupExistingVault": {
+    "message": "既存の保管庫"
+  },
+  "setupMasterPwHint": {
+    "message": "12文字以上"
+  },
+  "setupMasterPwConfirm": {
+    "message": "マスターパスワード（確認）"
+  },
+  "setupMasterPwWarning": {
+    "message": "マスターパスワードはどこにも送信されず、復元もできません。忘れるとデータにアクセスできなくなります。"
+  },
+  "setupDerivingKey": {
+    "message": "鍵を導出中…"
+  },
+  "setupCreateVault": {
+    "message": "保管庫を作成"
+  },
+  "setupConnectVault": {
+    "message": "保管庫に接続"
+  },
+  "healthTitle": {
+    "message": "パスワードの健全性"
+  },
+  "healthAnalyzedCount": {
+    "message": "$1件のパスワード付き項目を分析"
+  },
+  "healthWeakTitle": {
+    "message": "弱いパスワード ($1)"
+  },
+  "healthNoWeak": {
+    "message": "弱いパスワードは見つかりませんでした。"
+  },
+  "healthReusedTitle": {
+    "message": "使い回されたパスワード ($1 グループ)"
+  },
+  "healthNoReused": {
+    "message": "すべてのパスワードは一意です。"
+  },
+  "healthReusedGroupCount": {
+    "message": "$1件のアカウントが同じパスワードを使用"
+  },
+  "healthMissing2faTitle": {
+    "message": "2FA未設定 ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "すべてのアカウントに 2FA またはパスキーがあります。"
+  },
+  "healthEditArrow": {
+    "message": "編集 →"
+  },
+  "editorNotTotpQr": {
+    "message": "見つかった QR コードは 2FA（otpauth）コードではありません。"
+  },
+  "editorNoActiveTab": {
+    "message": "アクティブなタブが見つかりません。"
+  },
+  "editorTitlePlaceholder": {
+    "message": "タイトル"
+  },
+  "editorRemoveFavorite": {
+    "message": "お気に入りから削除"
+  },
+  "editorAddFavorite": {
+    "message": "お気に入りに追加"
+  },
+  "editorUsernameLabel": {
+    "message": "ユーザー名 / メールアドレス"
+  },
+  "editorGeneratePassword": {
+    "message": "パスワードを生成"
+  },
+  "editorWebsitesLabel": {
+    "message": "ウェブサイト"
+  },
+  "editorWebsitesHint": {
+    "message": "1 行に 1 つのアドレス"
+  },
+  "editorTotpLabel": {
+    "message": "2 段階認証"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// または Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "画面の QR をスキャン"
+  },
+  "editorScanQrPage": {
+    "message": "ページの QR コードをスキャン"
+  },
+  "editorPickQrPage": {
+    "message": "またはページ上の QR を選択 / 周囲を囲む"
+  },
+  "editorNotesLabel": {
+    "message": "メモ"
+  },
+  "editorAddToVault": {
+    "message": "保管庫に追加"
+  },
+  "filterAll": {
+    "message": "すべての項目"
+  },
+  "filterFav": {
+    "message": "お気に入り"
+  },
+  "filterTotp": {
+    "message": "2 段階認証"
+  },
+  "filterTrash": {
+    "message": "ゴミ箱"
+  },
+  "sortUpdated": {
+    "message": "更新日時"
+  },
+  "sortTitle": {
+    "message": "名前順"
+  },
+  "sortCreated": {
+    "message": "作成日時"
+  },
+  "relJustNow": {
+    "message": "たった今"
+  },
+  "detailRestore": {
+    "message": "復元"
+  },
+  "detailPermanentDelete": {
+    "message": "完全に削除"
+  },
+  "detailMore": {
+    "message": "その他"
+  },
+  "detailCopyPassword": {
+    "message": "パスワードをコピー"
+  },
+  "detailUsername": {
+    "message": "ユーザー名"
+  },
+  "detailPasskey": {
+    "message": "パスキー"
+  },
+  "detailTotp": {
+    "message": "ワンタイムコード"
+  },
+  "detailPasswordStrength": {
+    "message": "パスワードの強度"
+  },
+  "detailWebsite": {
+    "message": "ウェブサイト"
+  },
+  "detailOpenInNewTab": {
+    "message": "新しいタブで開く"
+  },
+  "detailPasswordHistory": {
+    "message": "パスワード履歴 ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "クリックでコピー"
+  },
+  "detailLastModified": {
+    "message": "最終変更"
+  },
+  "detailCreated": {
+    "message": "作成"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "「$1」を完全に削除しますか？"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "「$1」をゴミ箱に移動しますか？"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "エントリは完全に削除されます。この操作は元に戻せません。"
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "エントリはゴミ箱に移動されます。後で復元または完全に削除できます。"
+  },
+  "vaultMoveToTrashAction": {
+    "message": "ゴミ箱に移動"
+  },
+  "ctxFillPage": {
+    "message": "ページに入力"
+  },
+  "ctxCopyUsername": {
+    "message": "ユーザー名をコピー"
+  },
+  "ctxCopyTotp": {
+    "message": "2FA コードをコピー"
+  },
+  "ctxOpenSite": {
+    "message": "サイトを開く"
+  },
+  "vaultNewEntry": {
+    "message": "新規項目"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "項目を検索"
+  },
+  "vaultMenu": {
+    "message": "メニュー"
+  },
+  "vaultDesktopConnected": {
+    "message": "デスクトップに接続済み"
+  },
+  "vaultLastSync": {
+    "message": "最終同期 $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "まだ同期されていません"
+  },
+  "vaultSyncNow": {
+    "message": "今すぐ同期"
+  },
+  "vaultLock": {
+    "message": "ロック"
+  },
+  "vaultSettings": {
+    "message": "設定"
+  },
+  "vaultAutoSubmit": {
+    "message": "入力後に自動送信"
+  },
+  "vaultFilterAria": {
+    "message": "フィルター"
+  },
+  "vaultTagsGroup": {
+    "message": "タグ"
+  },
+  "vaultSortAria": {
+    "message": "並べ替え"
+  },
+  "vaultSortTitle": {
+    "message": "並び替え: $1"
+  },
+  "vaultForThisSite": {
+    "message": "このサイト用"
+  },
+  "vaultResultsCount": {
+    "message": "検索結果 · $1"
+  },
+  "vaultNoMatches": {
+    "message": "一致する項目がありません"
+  },
+  "vaultNoEntries": {
+    "message": "項目がありません"
+  },
+  "vaultTabGenerator": {
+    "message": "パスワード生成"
+  },
+  "vaultTabSecurity": {
+    "message": "セキュリティ"
+  },
+  "vaultGenSubtitle": {
+    "message": "暗号学的乱数を使ってデバイス上で生成"
+  },
+  "vaultSelectEntry": {
+    "message": "項目を選択"
+  },
+  "vaultOrAddNew": {
+    "message": "または + で新規追加"
+  },
+  "optionsCloseTab": {
+    "message": "タブを閉じる"
+  },
+  "settingsBackToVault": {
+    "message": "← 保管庫に戻る"
+  },
+  "settingsTabGeneral": {
+    "message": "一般"
+  },
+  "settingsTabSecurity": {
+    "message": "セキュリティ"
+  },
+  "settingsTabImport": {
+    "message": "インポート"
+  },
+  "settingsTabExport": {
+    "message": "エクスポート"
+  },
+  "settingsTabStorage": {
+    "message": "ストレージ"
+  },
+  "settingsTabDevice": {
+    "message": "デバイス"
+  },
+  "autoLockNever": {
+    "message": "手動でロックするまで（オフ）"
+  },
+  "autoLock1m": {
+    "message": "1 分"
+  },
+  "autoLock5m": {
+    "message": "5 分"
+  },
+  "autoLock15m": {
+    "message": "15 分"
+  },
+  "autoLock30m": {
+    "message": "30 分"
+  },
+  "autoLock60m": {
+    "message": "60 分"
+  },
+  "clipOff": {
+    "message": "オフ"
+  },
+  "clip15s": {
+    "message": "15 秒"
+  },
+  "clip30s": {
+    "message": "30 秒"
+  },
+  "clip60s": {
+    "message": "60 秒"
+  },
+  "settingsImportEmpty": {
+    "message": "ファイルにインポートできるエントリがありません。"
+  },
+  "settingsImportSuccess": {
+    "message": "$1件の項目をインポートしました。"
+  },
+  "settingsNewPwTooShort": {
+    "message": "新しいマスターパスワードは 12 文字以上にしてください。"
+  },
+  "settingsNewPwMismatch": {
+    "message": "新しいパスワードが一致しません。"
+  },
+  "settingsRekeySuccess": {
+    "message": "マスターパスワードを更新し、保管庫を再暗号化しました。"
+  },
+  "settingsResetMsg": {
+    "message": "ブラウザ内の暗号化キャッシュとセッションが消去されます。リモートの保管庫（GitHub、GitLab、WebDAV、デスクトップ）は削除されません。ローカル保管庫を使用している場合、エントリは完全に削除されます。"
+  },
+  "settingsResetConfirm": {
+    "message": "デバイスをリセット"
+  },
+  "settingsLocalVault": {
+    "message": "ローカル保管庫"
+  },
+  "settingsTheme": {
+    "message": "テーマ"
+  },
+  "settingsThemeAuto": {
+    "message": "自動"
+  },
+  "settingsThemeDark": {
+    "message": "ダーク"
+  },
+  "settingsThemeLight": {
+    "message": "ライト"
+  },
+  "settingsAutofill": {
+    "message": "自動入力"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "ログイン情報を入力"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "保存したユーザー名とパスワードをインラインカードからすばやく入力します。"
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "2FA（TOTP）を入力"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "2 段階認証の欄にワンタイムコードを自動で提案します。"
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "2FA コードを自動コピー"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "ログイン入力後、2FA コードがあればクリップボードにコピーします。"
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "ユーザー名とパスワードの入力後、サインインボタンを自動でクリックします。"
+  },
+  "settingsAutoSave": {
+    "message": "自動保存"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "保存と更新の確認を表示"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "新しいログインやパスワード変更を検出したら保管庫への保存を確認します。"
+  },
+  "settingsAutoSuggest": {
+    "message": "パスワードの提案"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "登録フォームでパスワードを提案"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "新しいパスワード欄に強力なパスワード生成カードを表示します。"
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "生成したパスワードをコピー"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "インライン生成で入力したパスワードを自動でクリップボードにコピーします。"
+  },
+  "settingsPasskeys": {
+    "message": "パスキー"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "パスキーを保存"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "サイトが新しいパスキーの作成を求めたときに保管庫への保存を提案します。"
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "パスキーでサインイン"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "保存したパスキーでワンクリック認証を提案します。"
+  },
+  "settingsAppearance": {
+    "message": "外観"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "サイトのアイコン（favicon）を表示"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "ブラウザのローカルキャッシュからサイトのアイコンを表示します。"
+  },
+  "settingsPauseListTitle": {
+    "message": "一時停止リスト"
+  },
+  "settingsPauseListSub": {
+    "message": "自動入力、提案、自動保存を行わないドメイン"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "ドメインを追加"
+  },
+  "settingsRemoveHostAria": {
+    "message": "$1 を削除"
+  },
+  "settingsShortcuts": {
+    "message": "キーボードショートカット"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "未割り当て"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "ショートカットを設定"
+  },
+  "settingsAutoLock": {
+    "message": "自動ロック"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "ロックするまで保管庫は開いたままです（ブラウザを閉じても）。"
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "設定した時間操作がないと保管庫は自動でロックされます。"
+  },
+  "settingsAutoLockAria": {
+    "message": "自動ロックまでの時間"
+  },
+  "settingsClipboardClear": {
+    "message": "クリップボードを自動消去"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "コピーしたパスワードや TOTP コードは時間が経つとクリップボードから消去されます。"
+  },
+  "settingsClipboardClearAria": {
+    "message": "クリップボード消去までの時間"
+  },
+  "settingsChangeMasterPw": {
+    "message": "マスターパスワードを変更"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "現在のマスターパスワード"
+  },
+  "settingsNewMasterPw": {
+    "message": "新しいマスターパスワード"
+  },
+  "settingsNewPwRepeat": {
+    "message": "新しいパスワード（確認）"
+  },
+  "settingsImportTitle": {
+    "message": "他のパスワードマネージャーからインポート"
+  },
+  "settingsImportDesc": {
+    "message": "Proton Pass（CSV または暗号化されていない JSON）、Bitwarden、Chrome / Edge、Open Password のエクスポートファイルを選択してください。TOTP コードとタグも自動でインポートされます。"
+  },
+  "settingsChooseFile": {
+    "message": "ファイルを選択 (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "保管庫をエクスポート ($1件)"
+  },
+  "settingsExportDesc": {
+    "message": "すべてのエントリが暗号化されていない CSV または JSON ファイルとしてダウンロードされます。安全な場所に保管してください。"
+  },
+  "settingsDownloadCsv": {
+    "message": "CSVでダウンロード"
+  },
+  "settingsDownloadJson": {
+    "message": "JSONでダウンロード"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "保存先と同期"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "保管庫を GitHub、GitLab、WebDAV、デスクトップ、またはローカルに移動できます。"
+  },
+  "settingsDangerZone": {
+    "message": "危険な操作"
+  },
+  "settingsResetDesc": {
+    "message": "ブラウザ内のローカルキャッシュと保存された設定を消去します。"
+  },
+  "errMasterPwMin": {
+    "message": "マスターパスワードは 12 文字以上にしてください。"
+  },
+  "errLocalOnlyNew": {
+    "message": "「このデバイス」は新しい保管庫を作成するときのみ使用できます。"
+  },
+  "errNoWriteAccess": {
+    "message": "このアカウントには保存先への書き込み権限がありません。"
+  },
+  "errNoWriteAccessNew": {
+    "message": "このアカウントには新しい保存先への書き込み権限がありません。"
+  },
+  "errTargetVaultExists": {
+    "message": "選択した保存先にはすでに保管庫があります。空のリポジトリまたはフォルダを選んでください。"
+  },
+  "errEntryNotFound": {
+    "message": "エントリが見つかりません。"
+  },
+  "errTabUrlReadFailed": {
+    "message": "タブの URL を読み取れませんでした。ページを再読み込みしてもう一度お試しください。"
+  },
+  "errEntrySiteMismatch": {
+    "message": "このエントリは現在のサイトのアドレスと一致しません。"
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "安全のため、自動入力は HTTPS ページでのみ動作します。"
+  },
+  "errPasskeyNotFound": {
+    "message": "パスキーが見つかりません。"
+  },
+  "errPasskeyNotAllowed": {
+    "message": "このパスキーはサイトの許可リストにありません。"
+  },
+  "errPageNotAutofillable": {
+    "message": "このページには入力できません。"
+  },
+  "errAutoLockRange": {
+    "message": "0（オフ）または 1〜240 分の範囲で指定してください。"
+  },
+  "errClipboardRange": {
+    "message": "0（オフ）または 10〜300 秒の範囲で指定してください。"
+  },
+  "errInvalidDomain": {
+    "message": "有効なドメインを入力してください（例: example.com）。"
+  },
+  "errEntryNoTotp": {
+    "message": "このエントリには 2FA がありません。"
+  },
+  "errQrNotFoundInArea": {
+    "message": "選択した範囲に QR コードが見つかりません。"
+  },
+  "errQrCaptureFailed": {
+    "message": "スクリーンショットを撮れませんでした。拡張機能のアイコンをクリックしてもう一度お試しください。"
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "このページのスクリーンショットを撮れませんでした（Chrome の内部ページでは動作しません）。"
+  },
+  "errQrInvalidImageData": {
+    "message": "スクリーンショットのデータが無効です。"
+  },
+  "errBackgroundNoResponse": {
+    "message": "バックグラウンドサービスから応答がありません。"
+  },
+  "qrPickerTip": {
+    "message": "QRコードをクリックするか範囲をドラッグ · Esc でキャンセル"
+  },
+  "vaultDefaultName": {
+    "message": "個人"
+  },
+  "errVaultDefaultRemove": {
+    "message": "最初の保管庫はデバイスをリセットしないと削除できません。"
+  },
+  "vaultsTitle": {
+    "message": "保管庫"
+  },
+  "vaultsAdd": {
+    "message": "保管庫を追加"
+  },
+  "vaultsAddHint": {
+    "message": "別の保管庫を接続します。たとえば同じ保存先で共有するチーム用保管庫など。"
+  },
+  "vaultsNamePlaceholder": {
+    "message": "保管庫名（例: チーム）"
+  },
+  "vaultsRemove": {
+    "message": "このデバイスから削除"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "「$NAME$」をこのデバイスから削除しますか？保存先のデータは削除されません。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "名前を変更"
+  },
+  "vaultsNotSetUp": {
+    "message": "未設定"
+  },
+  "vaultsCancelAdd": {
+    "message": "キャンセル"
+  },
+  "vaultsActive": {
+    "message": "使用中"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "すべての保管庫を検索"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "保管庫を切り替えても他の保管庫はロック解除されたままで、ログインはロック解除中のすべての保管庫から入力されます。"
+  },
+  "inlineSaveLogin": {
+    "message": "ログインを保存"
+  },
+  "inlineUpdateLogin": {
+    "message": "ログインを更新"
+  },
+  "inlineVault": {
+    "message": "保管庫"
+  },
+  "inlinePasswordLabel": {
+    "message": "パスワード"
+  },
+  "inlineMoreOptions": {
+    "message": "その他のオプション"
+  },
+  "vaultsAll": {
+    "message": "すべて"
+  },
+  "vaultsOpen": {
+    "message": "ロック解除"
+  },
+  "vaultsLocked": {
+    "message": "ロック中"
+  },
+  "vaultsCount": {
+    "message": "$1 件"
+  },
+  "vaultsSwitchTo": {
+    "message": "切り替え"
+  },
+  "vaultsSettingsDesc": {
+    "message": "このデバイスに接続された保管庫です。新しい項目は、別の保管庫を選ばない限り既定の保管庫に保存されます。各保管庫には独自の保存先とマスターパスワードがあり、その他の設定は共通です。"
+  },
+  "vaultsBehavior": {
+    "message": "動作"
+  },
+  "vaultsCountDevice": {
+    "message": "このデバイスに $1 個の保管庫"
+  },
+  "vaultsDefault": {
+    "message": "既定"
+  },
+  "vaultsMakeDefault": {
+    "message": "既定にする"
+  },
+  "pkSaveTo": {
+    "message": "パスキーを保存"
+  },
+  "inlineAccount": {
+    "message": "アカウント"
+  },
+  "inlineSite": {
+    "message": "サイト"
+  },
+  "detailEmail": {
+    "message": "メール"
+  },
+  "editorPasskeysLabel": {
+    "message": "パスキー"
+  },
+  "editorPasskeysHint": {
+    "message": "削除は保存時に反映されます。追加するにはサイトを開き、アカウント設定でパスキーを作成してください。自動的にここに保存されます。"
+  },
+  "editorPasskeysEmpty": {
+    "message": "このアカウントにパスキーはありません"
+  },
+  "editorPasskeyRemove": {
+    "message": "パスキーを削除"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "このパスキーは Open Password から $1 で使えなくなります。サイトのアカウント設定からも削除してください。"
+  },
+  "editorPasskeyAdd": {
+    "message": "サイトを開いてパスキーを追加"
+  },
+  "emptyVaultTitle": {
+    "message": "保管庫を空にする"
+  },
+  "emptyVaultDesc": {
+    "message": "保管庫内のすべての項目をゴミ箱も含めて完全に削除します。同期された保存先も空になります。"
+  },
+  "emptyVaultButton": {
+    "message": "空にする…"
+  },
+  "emptyStepWarn": {
+    "message": "警告"
+  },
+  "emptyStepName": {
+    "message": "保管庫名"
+  },
+  "emptyStepPassword": {
+    "message": "マスターパスワード"
+  },
+  "emptyWarn1": {
+    "message": "この保管庫のすべてのログイン、メモ、2FA コード、パスキーが完全に削除されます。"
+  },
+  "emptyWarn2": {
+    "message": "削除は保存先と同期されるため、他のデバイスやチームメンバーからもこれらの項目が失われます。"
+  },
+  "emptyWarn3": {
+    "message": "この操作は元に戻せません。必要になりそうなものがあれば先にバックアップをエクスポートしてください。"
+  },
+  "emptyTypeName": {
+    "message": "続けるには保管庫名を入力してください: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "確認のため $1 のマスターパスワードを入力してください。"
+  },
+  "emptyNext": {
+    "message": "次へ"
+  },
+  "emptyConfirm": {
+    "message": "保管庫を空にする"
+  },
+  "emptyNameMismatch": {
+    "message": "保管庫名が一致しません。"
+  },
+  "emptyVaultDone": {
+    "message": "保管庫を空にしました。"
+  },
+  "settingsRefreshFavicons": {
+    "message": "favicon を更新"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "サイトのアイコンを再読み込みします。アイコンは Chrome のキャッシュから取得されるため、表示されない場合は一度サイトを開いてください。"
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "favicon を更新しました。"
+  },
+  "settingsLanguage": {
+    "message": "言語"
+  },
+  "settingsLanguageDesc": {
+    "message": "拡張機能の表示言語。"
+  },
+  "settingsLanguageAuto": {
+    "message": "自動（ブラウザの言語）"
+  }
+}

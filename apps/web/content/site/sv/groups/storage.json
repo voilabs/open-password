@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Lagring",
+  "menuIntro": "Du väljer var ditt valv ligger.",
+  "metaTitle": "Välj var ditt valv lagras | Open Password",
+  "metaDescription": "Open Password kan förvara ditt valv i den här webbläsaren, i ditt privata GitHub- eller GitLab-repo, på din egen WebDAV-server som Nextcloud eller Synology, eller i skrivbordsappen.",
+  "h1": "Du väljer var ditt valv ligger.",
+  "lead": "Vilket du än väljer skickas bara krypterade filer dit.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "I den här webbläsaren",
+      "short": "Går ingenstans. Valvet stannar i den här webbläsaren.",
+      "metaTitle": "Lagra ditt valv i webbläsaren | Open Password",
+      "metaDescription": "Open Password kan förvara ditt valv enbart i den här webbläsaren. Valvet skickas ingenstans och stannar krypterat på din enhet.",
+      "h1": "Ditt valv, bara i den här webbläsaren.",
+      "lead": "Det enklaste alternativet: ditt valv går ingenstans och stannar i den här webbläsaren, krypterat.",
+      "sections": [
+        {
+          "h": "Inget att ställa in",
+          "p": "Du behöver inget separat konto, repo eller server. När du har installerat tillägget och angett ditt huvudlösenord skapas ditt valv i den här webbläsaren."
+        },
+        {
+          "h": "Vem passar det för?",
+          "p": "Om du arbetar på en enda dator i en enda webbläsare är detta det enklaste alternativet."
+        },
+        {
+          "h": "Du kan flytta senare",
+          "p": "Om du senare vill använda ditt valv på andra enheter kan du exportera det och byta till en annan lagring."
+        }
+      ],
+      "faq": [
+        [
+          "Synkroniseras ett valv i webbläsaren till andra enheter?",
+          "Med det här alternativet stannar valvet bara i den här webbläsaren. För flera enheter kan du välja ett repo eller en WebDAV-server."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub eller GitLab",
+      "short": "Förvara det i ditt eget privata repo.",
+      "metaTitle": "Lagra ditt lösenordsvalv på GitHub eller GitLab | Open Password",
+      "metaDescription": "Open Password kan förvara ditt valv i ditt eget privata GitHub- eller GitLab-repo. Endast krypterade filer skickas till repot.",
+      "h1": "Ditt valv, i ditt eget repo.",
+      "lead": "Förvara ditt valv i ditt eget privata GitHub- eller GitLab-repo. Bara krypterade filer skickas dit.",
+      "sections": [
+        {
+          "h": "En plats du redan använder",
+          "p": "Många utvecklare använder redan GitHub eller GitLab. Att förvara valvet i ett privat repo låter dig flytta det mellan enheter utan att behöva lita på en separat tjänst."
+        },
+        {
+          "h": "Bara krypterade filer i repot",
+          "p": "Allt som skickas till repot krypteras på din enhet först. Inte ens någon med åtkomst till repot kan läsa innehållet."
+        },
+        {
+          "h": "Se till att repot är privat",
+          "p": "Även om filerna är krypterade rekommenderar vi att du håller ditt valv i ett privat repo."
+        }
+      ],
+      "faq": [
+        [
+          "Kan någon som har åtkomst till repot se mina lösenord?",
+          "Nej. Endast filer som krypterats med AES-256-GCM på din enhet skickas till repot."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "Din egen WebDAV-server",
+      "short": "På din egen server, till exempel Nextcloud eller Synology.",
+      "metaTitle": "Lagra ditt lösenordsvalv på Nextcloud eller Synology | Open Password",
+      "metaDescription": "Open Password kan förvara ditt valv på din egen WebDAV-server, som Nextcloud eller Synology. Endast krypterade filer skickas till servern.",
+      "h1": "Ditt valv, på din egen server.",
+      "lead": "Använd din egen WebDAV-server, till exempel Nextcloud eller Synology. Ditt valv stannar helt under din kontroll.",
+      "sections": [
+        {
+          "h": "Vad är WebDAV?",
+          "p": "WebDAV är en vanlig standard för att läsa och skriva filer på en server. Många system, bland annat Nextcloud och Synology, stöder den."
+        },
+        {
+          "h": "Din hårdvara, dina regler",
+          "p": "Ditt valv ligger kvar på din egen server, så du är inte beroende av ett tredje företags infrastruktur."
+        },
+        {
+          "h": "Bara krypterade filer på servern",
+          "p": "Även på din egen server krypteras allt som skickas dit på din enhet först."
+        }
+      ],
+      "faq": [
+        [
+          "Vilka WebDAV-servrar fungerar det med?",
+          "Servrar som stöder WebDAV, som Nextcloud och Synology."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Skrivbordsapp",
+      "short": "Förvara det i appen på din dator.",
+      "metaTitle": "Lösenordsvalv på skrivbordet | Open Password",
+      "metaDescription": "Open Password kan förvara ditt valv i skrivbordsappen på din dator. Valvet stannar krypterat på din enhet.",
+      "h1": "Ditt valv, på din dator.",
+      "lead": "Förvara ditt valv i skrivbordsappen Open Password på din dator.",
+      "sections": [
+        {
+          "h": "På din dator, krypterat",
+          "p": "Skrivbordsappen lagrar ditt valv på din dator. Som alltid krypteras valvet på din enhet."
+        },
+        {
+          "h": "Oberoende av webbläsaren",
+          "p": "Ditt valv är inte knutet till en enskild webbläsare. Det ligger i appen på din dator."
+        },
+        {
+          "h": "Bredvid dina andra valv",
+          "p": "Du kan använda ditt skrivbordsvalv tillsammans med valv som lagras på andra ställen."
+        }
+      ],
+      "faq": [
+        [
+          "Kostar skrivbordsappen något?",
+          "Nej. Open Password är gratis och har öppen källkod."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Salvestuskoht",
+  "menuIntro": "Hoidla asukoha valite teie.",
+  "metaTitle": "Valige, kus teie hoidlat hoitakse | Open Password",
+  "metaDescription": "Open Password saab hoida teie hoidlat selles brauseris, teie privaatses GitHubi või GitLabi repositooriumis, teie oma WebDAV-serveris nagu Nextcloud või Synology või lauaarvuti rakenduses.",
+  "h1": "Hoidla asukoha valite teie.",
+  "lead": "Mida iganes valite, sinna jõuavad ainult krüpteeritud failid.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "Selles brauseris",
+      "short": "Ei lähe kuhugi. Hoidla jääb sellesse brauserisse.",
+      "metaTitle": "Hoidke oma hoidlat brauseris | Open Password",
+      "metaDescription": "Open Password saab hoida teie hoidlat ainult selles brauseris. Hoidlat ei saadeta kuhugi ja see jääb krüpteeritult teie seadmesse.",
+      "h1": "Teie hoidla, ainult selles brauseris.",
+      "lead": "Lihtsaim valik: teie hoidla ei lähe kuhugi ja jääb krüpteeritult sellesse brauserisse.",
+      "sections": [
+        {
+          "h": "Midagi pole vaja seadistada",
+          "p": "Te ei vaja eraldi kontot, repositooriumi ega serverit. Kui olete laiendi installinud ja määranud ülemparooli, luuakse teie hoidla selles brauseris."
+        },
+        {
+          "h": "Kellele see sobib?",
+          "p": "Kui töötate ühes arvutis ja ühes brauseris, on see lihtsaim valik."
+        },
+        {
+          "h": "Saate hiljem üle kolida",
+          "p": "Kui soovite hiljem oma hoidlat kasutada teistes seadmetes, saate selle eksportida ja vahetada teise salvestuskoha vastu."
+        }
+      ],
+      "faq": [
+        [
+          "Kas brauseris olev hoidla sünkroonib teiste seadmetega?",
+          "Selle valikuga jääb hoidla ainult sellesse brauserisse. Mitme seadme jaoks saate valida repositooriumi või WebDAV-serveri."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub või GitLab",
+      "short": "Hoidke seda oma privaatses repositooriumis.",
+      "metaTitle": "Hoidke oma paroolihoidlat GitHubis või GitLabis | Open Password",
+      "metaDescription": "Open Password saab hoida teie hoidlat teie enda privaatses GitHubi või GitLabi repositooriumis. Repositooriumisse saadetakse ainult krüpteeritud failid.",
+      "h1": "Teie hoidla, teie enda repositooriumis.",
+      "lead": "Hoidke oma hoidlat teie enda privaatses GitHubi või GitLabi repositooriumis. Sinna jõuavad ainult krüpteeritud failid.",
+      "sections": [
+        {
+          "h": "Koht, mida te juba kasutate",
+          "p": "Paljud arendajad kasutavad juba GitHubi või GitLabi. Hoidla hoidmine privaatses repositooriumis võimaldab teil seda seadmete vahel liigutada ilma eraldi teenust usaldamata."
+        },
+        {
+          "h": "Repositooriumis ainult krüpteeritud failid",
+          "p": "Kõik repositooriumisse saadetav krüpteeritakse esmalt teie seadmes. Isegi keegi, kellel on juurdepääs repositooriumile, ei saa sisu lugeda."
+        },
+        {
+          "h": "Veenduge, et repositoorium oleks privaatne",
+          "p": "Kuigi failid on krüpteeritud, soovitame hoida oma hoidlat privaatses repositooriumis."
+        }
+      ],
+      "faq": [
+        [
+          "Kas keegi, kellel on juurdepääs repositooriumile, näeb minu paroole?",
+          "Ei. Repositooriumisse saadetakse ainult teie seadmes AES-256-GCM-iga krüpteeritud failid."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "Teie oma WebDAV-server",
+      "short": "Teie oma serveris, näiteks Nextcloud või Synology.",
+      "metaTitle": "Hoidke oma paroolihoidlat Nextcloudis või Synologys | Open Password",
+      "metaDescription": "Open Password saab hoida teie hoidlat teie oma WebDAV-serveris, näiteks Nextcloud või Synology. Serverisse saadetakse ainult krüpteeritud failid.",
+      "h1": "Teie hoidla, teie oma serveris.",
+      "lead": "Kasutage oma WebDAV-serverit, näiteks Nextcloudi või Synologyt. Teie hoidla jääb täielikult teie kontrolli alla.",
+      "sections": [
+        {
+          "h": "Mis on WebDAV?",
+          "p": "WebDAV on levinud standard failide lugemiseks ja kirjutamiseks serveris. Paljud süsteemid, sealhulgas Nextcloud ja Synology, toetavad seda."
+        },
+        {
+          "h": "Teie riistvara, teie reeglid",
+          "p": "Teie hoidla jääb teie oma serverisse, nii et te ei sõltu kolmanda ettevõtte taristust."
+        },
+        {
+          "h": "Serveris ainult krüpteeritud failid",
+          "p": "Isegi teie oma serveris krüpteeritakse kõik sinna saadetav esmalt teie seadmes."
+        }
+      ],
+      "faq": [
+        [
+          "Milliste WebDAV-serveritega see töötab?",
+          "Serveritega, mis toetavad WebDAVi, näiteks Nextcloud ja Synology."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Lauaarvuti rakendus",
+      "short": "Hoidke seda oma arvutis olevas rakenduses.",
+      "metaTitle": "Paroolihoidla lauaarvutis | Open Password",
+      "metaDescription": "Open Password saab hoida teie hoidlat teie arvutis olevas lauaarvuti rakenduses. Hoidla jääb krüpteeritult teie seadmesse.",
+      "h1": "Teie hoidla, teie arvutis.",
+      "lead": "Hoidke oma hoidlat oma arvutis olevas Open Passwordi lauaarvuti rakenduses.",
+      "sections": [
+        {
+          "h": "Teie arvutis, krüpteeritult",
+          "p": "Lauaarvuti rakendus salvestab teie hoidla teie arvutisse. Nagu alati, krüpteeritakse hoidla teie seadmes."
+        },
+        {
+          "h": "Brauserist sõltumatu",
+          "p": "Teie hoidla ei ole seotud ühe brauseriga. See asub teie arvutis olevas rakenduses."
+        },
+        {
+          "h": "Kõrvuti teie teiste hoidlatega",
+          "p": "Saate oma lauaarvuti hoidlat kasutada koos teistes salvestuskohtades hoitavate hoidlatega."
+        }
+      ],
+      "faq": [
+        [
+          "Kas lauaarvuti rakendus maksab midagi?",
+          "Ei. Open Password on tasuta ja avatud lähtekoodiga."
+        ]
+      ]
+    }
+  ]
+}

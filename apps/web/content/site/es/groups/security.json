@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Seguridad",
+  "menuIntro": "Tu contraseña maestra no sale nunca de tu dispositivo.",
+  "metaTitle": "Seguridad y cifrado | Open Password",
+  "metaDescription": "Open Password cifra tu bóveda con AES-256-GCM y deriva la clave con PBKDF2 en 600.000 rondas. Sin servidor ni cuenta: nadie más puede abrir tu bóveda.",
+  "h1": "La llave es tuya, la bóveda está cerrada.",
+  "lead": "Tu bóveda se cifra en tu dispositivo con una clave derivada de tu contraseña maestra. Solo después se guarda en algún sitio.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Cifrado",
+      "short": "AES-256-GCM y PBKDF2 con 600.000 rondas.",
+      "metaTitle": "Cifrado AES-256-GCM y PBKDF2 | Open Password",
+      "metaDescription": "Open Password cifra tu bóveda con AES-256-GCM; la clave se deriva de tu contraseña maestra con PBKDF2 en 600.000 rondas. El cifrado se hace en tu dispositivo antes de guardar.",
+      "h1": "Primero se cifra, luego se guarda.",
+      "lead": "Tu bóveda se cifra en tu dispositivo con una clave derivada de tu contraseña maestra. Solo después se guarda en algún sitio.",
+      "sections": [
+        {
+          "h": "La clave: PBKDF2, 600.000 rondas",
+          "p": "Tu contraseña maestra no se usa directamente como clave. Con PBKDF2 se deriva una clave en 600.000 rondas. Esas rondas hacen que cada intento de quien quiera adivinar tu contraseña maestra sea caro y lento."
+        },
+        {
+          "h": "La bóveda: AES-256-GCM",
+          "p": "La bóveda se cifra con esta clave usando AES-256-GCM. El modo GCM también comprueba si los datos cifrados se han modificado, así que una bóveda manipulada se detecta."
+        },
+        {
+          "h": "El cifrado se hace en tu dispositivo",
+          "p": "Todo este proceso ocurre en tu dispositivo. Al almacenamiento, sea el navegador o tu propio servidor, solo llegan archivos cifrados."
+        }
+      ],
+      "faq": [
+        [
+          "¿Se guarda mi contraseña maestra en algún sitio?",
+          "No. Tu contraseña maestra no sale nunca de tu dispositivo y no se guarda en ningún sitio."
+        ],
+        [
+          "¿Para qué sirven las 600.000 rondas de PBKDF2?",
+          "Ralentizan a propósito la derivación de la clave, lo que hace mucho más difícil encontrar la contraseña maestra a base de probar."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Arquitectura sin servidor",
+      "short": "Sin servidor, sin cuenta, nadie puede abrirla.",
+      "metaTitle": "Gestor de contraseñas sin servidor | Open Password",
+      "metaDescription": "Open Password no tiene servidor ni sistema de cuentas detrás. Tu contraseña maestra no sale de tu dispositivo; nadie más puede abrir tu bóveda, tampoco el desarrollador.",
+      "h1": "Sin servidor. Sin cuenta. Solo tú.",
+      "lead": "Open Password no tiene servidor ni sistema de cuentas detrás. Por eso nadie más puede abrir tu bóveda, tampoco el desarrollador.",
+      "sections": [
+        {
+          "h": "No creas ninguna cuenta",
+          "p": "Para usar Open Password no te registras. Eliges una contraseña maestra y tu bóveda se abre con ella."
+        },
+        {
+          "h": "El desarrollador tampoco puede abrirla",
+          "p": "Como tu contraseña maestra no sale de tu dispositivo ni se guarda en ningún sitio, la clave de tu bóveda solo la tienes tú. El desarrollador no tiene ninguna bóveda que pueda abrir."
+        },
+        {
+          "h": "Tiene un precio",
+          "p": "Si olvidas tu contraseña maestra, no hay forma de recuperar la bóveda. No existe correo de restablecimiento ni línea de soporte; te recomendamos anotar tu contraseña maestra en un lugar seguro."
+        }
+      ],
+      "faq": [
+        [
+          "¿Qué pasa si olvido mi contraseña maestra?",
+          "No hay forma de recuperar la bóveda. Como tu contraseña maestra no se guarda en ningún sitio, nadie puede restablecerla."
+        ],
+        [
+          "¿Tengo que crear una cuenta?",
+          "No. No hay servidor ni sistema de cuentas detrás."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Código abierto",
+      "short": "Licencia MIT; sin anuncios, rastreadores ni recopilación de datos.",
+      "metaTitle": "Gestor de contraseñas de código abierto (MIT) | Open Password",
+      "metaDescription": "Open Password es un gestor de contraseñas de código abierto con licencia MIT. Sin anuncios, rastreadores ni recopilación de datos; cualquiera puede revisar el código.",
+      "h1": "Código abierto. Sin anuncios. Sin rastreadores.",
+      "lead": "Open Password es de código abierto con licencia MIT: sin anuncios, rastreadores ni recopilación de datos.",
+      "sections": [
+        {
+          "h": "Cualquiera puede ver el código",
+          "p": "Ser de código abierto significa que cualquiera puede revisar cómo funciona Open Password. Tú mismo, o alguien de tu confianza, puede comprobar que el cifrado se hace como se dice."
+        },
+        {
+          "h": "Licencia MIT",
+          "p": "MIT es una de las licencias de código abierto más permisivas. Puedes usar, modificar y distribuir el código."
+        },
+        {
+          "h": "Sin anuncios, rastreadores ni recopilación de datos",
+          "p": "Open Password no te rastrea, no recopila datos de uso y no muestra anuncios. Es gratis."
+        }
+      ],
+      "faq": [
+        [
+          "¿Open Password es realmente gratis?",
+          "Sí. Es un proyecto de código abierto con licencia MIT, sin anuncios, rastreadores ni recopilación de datos."
+        ],
+        [
+          "¿Dónde puedo ver el código fuente?",
+          "El código fuente es abierto; puedes llegar a él desde el enlace de GitHub del sitio."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "แก้ไข"
+  },
+  "genLength": {
+    "message": "ความยาว"
+  },
+  "settingsHeading": {
+    "message": "การตั้งค่า"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "ตัวจัดการรหัสผ่านแบบ Zero-knowledge ฝั่งไคลเอนต์พร้อมการซิงค์ GitHub และ TOTP"
+  },
+  "cmdOpenPopup": {
+    "message": "เปิด Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "กรอกอัตโนมัติในแท็บที่ใช้งานอยู่"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — การตั้งค่า"
+  },
+  "cancel": {
+    "message": "ยกเลิก"
+  },
+  "ok": {
+    "message": "ตกลง"
+  },
+  "close": {
+    "message": "ปิด"
+  },
+  "closeWithEsc": {
+    "message": "ปิด (Esc)"
+  },
+  "show": {
+    "message": "แสดง"
+  },
+  "hide": {
+    "message": "ซ่อน"
+  },
+  "copy": {
+    "message": "คัดลอก"
+  },
+  "copied": {
+    "message": "คัดลอกแล้ว"
+  },
+  "save": {
+    "message": "บันทึก"
+  },
+  "update": {
+    "message": "อัปเดต"
+  },
+  "edit": {
+    "message": "แก้ไข"
+  },
+  "delete": {
+    "message": "ลบ"
+  },
+  "reset": {
+    "message": "รีเซ็ต"
+  },
+  "unlock": {
+    "message": "ปลดล็อก"
+  },
+  "fill": {
+    "message": "กรอก"
+  },
+  "signIn": {
+    "message": "เข้าสู่ระบบ"
+  },
+  "useThisPassword": {
+    "message": "ใช้รหัสผ่านนี้"
+  },
+  "regenerate": {
+    "message": "สร้างใหม่"
+  },
+  "excludeAmbiguous": {
+    "message": "ไม่ใช้อักขระที่สับสนง่าย"
+  },
+  "passwordStrengthAria": {
+    "message": "ความแข็งแกร่งของรหัสผ่าน: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "อ่อนมาก"
+  },
+  "strengthWeak": {
+    "message": "อ่อน"
+  },
+  "strengthMedium": {
+    "message": "ปานกลาง"
+  },
+  "strengthStrong": {
+    "message": "แข็งแกร่ง"
+  },
+  "strengthVeryStrong": {
+    "message": "แข็งแกร่งมาก"
+  },
+  "entropyBits": {
+    "message": "~$1 บิต"
+  },
+  "inlineNoFields": {
+    "message": "ไม่พบช่องที่กรอกได้ในหน้านี้"
+  },
+  "inlineFilled": {
+    "message": "กรอกแล้ว"
+  },
+  "inlineTotpCopied": {
+    "message": "คัดลอกรหัส 2FA ไปยังคลิปบอร์ดแล้ว"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · ปลดล็อก"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 บัญชี"
+  },
+  "inlineNoUsername": {
+    "message": "(ไม่มีชื่อผู้ใช้)"
+  },
+  "inlineHideForSession": {
+    "message": "ไม่ต้องแสดงสำหรับ $1 ในเซสชันนี้"
+  },
+  "inlineOtherAccounts": {
+    "message": "บัญชีอื่น ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "อัปเดตรหัสผ่านแล้ว"
+  },
+  "inlineSavedToVault": {
+    "message": "บันทึกลงตู้เซฟแล้ว"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "อัปเดตรหัสผ่านไหม"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "บันทึกรหัสผ่านไหม"
+  },
+  "inlineMasterPwToSave": {
+    "message": "รหัสผ่านหลักเพื่อบันทึก"
+  },
+  "inlineNeverOnSite": {
+    "message": "ไม่ต้องบันทึกในเว็บไซต์นี้"
+  },
+  "inlineNotNow": {
+    "message": "ไว้ทีหลัง"
+  },
+  "genNoPasswordField": {
+    "message": "ไม่พบช่องรหัสผ่าน"
+  },
+  "genTitle": {
+    "message": "รหัสผ่านที่รัดกุมที่แนะนำ"
+  },
+  "genSubCopy": {
+    "message": "กรอก คัดลอกไปยังคลิปบอร์ด และบันทึกเมื่อสมัคร"
+  },
+  "genSubNoCopy": {
+    "message": "กรอกและบันทึกเมื่อสมัคร"
+  },
+  "genUsePasswordTitle": {
+    "message": "ใช้รหัสผ่านนี้"
+  },
+  "genFilled": {
+    "message": "กรอกแล้ว"
+  },
+  "genFilledAndCopied": {
+    "message": "กรอกและคัดลอกแล้ว"
+  },
+  "genUse": {
+    "message": "ใช้"
+  },
+  "otpClickToFill": {
+    "message": "คลิกเพื่อกรอก"
+  },
+  "otpNoCodeField": {
+    "message": "ไม่พบช่องรหัสในหน้านี้"
+  },
+  "otpFilled": {
+    "message": "กรอกรหัสแล้ว"
+  },
+  "otpTitle": {
+    "message": "รหัสยืนยันตัวตนสองขั้นตอน"
+  },
+  "otpMasterPwToView": {
+    "message": "รหัสผ่านหลักเพื่อดูรหัส"
+  },
+  "pkSavedToVault": {
+    "message": "บันทึกพาสคีย์ลงตู้เซฟแล้ว"
+  },
+  "pkSignedIn": {
+    "message": "ลงชื่อเข้าใช้ด้วยพาสคีย์แล้ว"
+  },
+  "pkSavePrompt": {
+    "message": "บันทึกพาสคีย์ไหม"
+  },
+  "pkSignInTitle": {
+    "message": "ลงชื่อเข้าใช้ด้วยพาสคีย์"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · ห้องนิรภัยถูกล็อก"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "รหัสผ่านหลัก"
+  },
+  "pkSaveDescription": {
+    "message": "พาสคีย์จะถูกเข้ารหัส บันทึกลงตู้เซฟ และซิงค์ไปยังทุกอุปกรณ์ของคุณ"
+  },
+  "pkUseAnotherDevice": {
+    "message": "ใช้อุปกรณ์อื่น"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "ไม่มีพาสคีย์สำหรับเว็บไซต์นี้ในตู้เซฟ"
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "ใช้อุปกรณ์อื่นหรือคีย์ความปลอดภัย"
+  },
+  "totpSecondsLeft": {
+    "message": "เหลือ $1 วินาที"
+  },
+  "totpSecondsShort": {
+    "message": "$1 วิ"
+  },
+  "totpCopyCode": {
+    "message": "คัดลอกรหัส 2FA"
+  },
+  "storageLocalTitle": {
+    "message": "อุปกรณ์นี้"
+  },
+  "storageLocalSub": {
+    "message": "ไม่ซิงค์"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "รีโพส่วนตัว"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / โฮสต์เอง"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "เดสก์ท็อป"
+  },
+  "storageDesktopSub": {
+    "message": "ซิงค์กับเซิร์ฟเวอร์ในเครื่อง"
+  },
+  "storageLocalNotice": {
+    "message": "ตู้เซฟถูกเก็บแบบเข้ารหัสในเบราว์เซอร์นี้เท่านั้น ไม่ซิงค์กับอุปกรณ์อื่น การล้างข้อมูลเบราว์เซอร์จะลบตู้เซฟ"
+  },
+  "storageGithubRepoLabel": {
+    "message": "รีโพส่วนตัว"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "โทเค็นแบบละเอียด"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: อ่านและเขียน"
+  },
+  "storageBranchLabel": {
+    "message": "สาขา"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "URL ของ GitLab"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "โปรเจกต์ส่วนตัว"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "โทเค็นเข้าถึงโปรเจกต์"
+  },
+  "storageGitlabTokenHint": {
+    "message": "ขอบเขต api, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "URL ของโฟลเดอร์"
+  },
+  "storageUsernameLabel": {
+    "message": "ชื่อผู้ใช้"
+  },
+  "storagePasswordLabel": {
+    "message": "รหัสผ่าน"
+  },
+  "storageWebdavPassHint": {
+    "message": "ควรใช้รหัสผ่านสำหรับแอป"
+  },
+  "storageDesktopNotice": {
+    "message": "ทำงานต่อด้วยแคชที่เข้ารหัสในเครื่องเมื่อปิดแอปเดสก์ท็อป และซิงค์อัตโนมัติเมื่อเปิด"
+  },
+  "storageDesktopUrlLabel": {
+    "message": "URL เซิร์ฟเวอร์ในเครื่อง"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "โทเค็นจับคู่"
+  },
+  "storageOptionalHint": {
+    "message": "ไม่บังคับ"
+  },
+  "storageCurrentBadge": {
+    "message": "ปัจจุบัน"
+  },
+  "storageOriginDenied": {
+    "message": "ไม่ได้รับสิทธิ์การเข้าถึงสำหรับ $1"
+  },
+  "storageChangeTitle": {
+    "message": "เปลี่ยนที่เก็บข้อมูล"
+  },
+  "storageCurrentLabel": {
+    "message": "ปัจจุบัน:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "ย้ายห้องนิรภัยไปยัง $1 หรือไม่?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "การซิงค์จะถูกปิด ตู้เซฟจะอยู่บนอุปกรณ์นี้เท่านั้น สำเนาที่เข้ารหัสในที่เก็บเดิมจะไม่ถูกลบ"
+  },
+  "storageMoveRemoteMsg": {
+    "message": "รายการที่เข้ารหัสทั้งหมดจะถูกอัปโหลดไปยังที่เก็บใหม่ สำเนาในที่เก็บเดิมจะไม่ถูกลบ คุณต้องเชื่อมต่ออุปกรณ์อื่นกับที่เก็บใหม่"
+  },
+  "storageMoveAction": {
+    "message": "ย้าย"
+  },
+  "storageMasterPwHint": {
+    "message": "เพื่อยืนยัน"
+  },
+  "storageMoving": {
+    "message": "กำลังย้าย…"
+  },
+  "storageMoveButton": {
+    "message": "ย้ายตู้เซฟ"
+  },
+  "resetDeviceTitle": {
+    "message": "รีเซ็ตอุปกรณ์นี้ไหม"
+  },
+  "resetDeviceMsg": {
+    "message": "แคชในเครื่องและการตั้งค่าบนอุปกรณ์นี้จะถูกลบ ตู้เซฟในที่เก็บระยะไกลไม่ได้รับผลกระทบ คุณเชื่อมต่อใหม่ได้ด้วยการตั้งค่าและรหัสผ่านหลักเดิม"
+  },
+  "vaultLocked": {
+    "message": "ห้องนิรภัยถูกล็อก"
+  },
+  "desktopOnline": {
+    "message": "● เชื่อมต่อเซิร์ฟเวอร์เดสก์ท็อปแล้ว"
+  },
+  "desktopOffline": {
+    "message": "○ เดสก์ท็อปออฟไลน์ (แคชในเครื่อง)"
+  },
+  "derivingKey": {
+    "message": "กำลังสร้างคีย์ (PBKDF2 600,000 รอบ)…"
+  },
+  "resetThisDevice": {
+    "message": "รีเซ็ตอุปกรณ์นี้"
+  },
+  "setupPasswordsMismatch": {
+    "message": "รหัสผ่านไม่ตรงกัน"
+  },
+  "setupZeroKnowledge": {
+    "message": "ตัวจัดการรหัสผ่านแบบ zero-knowledge"
+  },
+  "setupStorageLocation": {
+    "message": "ตำแหน่งที่เก็บ"
+  },
+  "setupCryptoNote": {
+    "message": "ข้อมูลทั้งหมดถูกเข้ารหัสบนอุปกรณ์ของคุณ"
+  },
+  "setupTitle": {
+    "message": "การตั้งค่า $1"
+  },
+  "setupNewVault": {
+    "message": "ตู้เซฟใหม่"
+  },
+  "setupExistingVault": {
+    "message": "ตู้เซฟที่มีอยู่"
+  },
+  "setupMasterPwHint": {
+    "message": "อย่างน้อย 12 อักขระ"
+  },
+  "setupMasterPwConfirm": {
+    "message": "รหัสผ่านหลัก (อีกครั้ง)"
+  },
+  "setupMasterPwWarning": {
+    "message": "รหัสผ่านหลักจะไม่ถูกส่งไปที่ใดและกู้คืนไม่ได้ หากลืม คุณจะเข้าถึงข้อมูลไม่ได้"
+  },
+  "setupDerivingKey": {
+    "message": "กำลังสร้างคีย์…"
+  },
+  "setupCreateVault": {
+    "message": "สร้างตู้เซฟ"
+  },
+  "setupConnectVault": {
+    "message": "เชื่อมต่อตู้เซฟ"
+  },
+  "healthTitle": {
+    "message": "ความปลอดภัยของรหัสผ่าน"
+  },
+  "healthAnalyzedCount": {
+    "message": "วิเคราะห์แล้ว $1 รายการ"
+  },
+  "healthWeakTitle": {
+    "message": "รหัสผ่านที่คาดเดาง่าย ($1)"
+  },
+  "healthNoWeak": {
+    "message": "ไม่พบรหัสผ่านที่อ่อน"
+  },
+  "healthReusedTitle": {
+    "message": "รหัสผ่านที่ใช้ซ้ำ ($1 กลุ่ม)"
+  },
+  "healthNoReused": {
+    "message": "รหัสผ่านทั้งหมดไม่ซ้ำกัน"
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 บัญชีใช้รหัสผ่านเดียวกัน"
+  },
+  "healthMissing2faTitle": {
+    "message": "ขาด 2FA ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "ทุกบัญชีมี 2FA หรือพาสคีย์"
+  },
+  "healthEditArrow": {
+    "message": "แก้ไข →"
+  },
+  "editorNotTotpQr": {
+    "message": "QR ที่พบไม่ใช่รหัส 2FA (otpauth)"
+  },
+  "editorNoActiveTab": {
+    "message": "ไม่พบแท็บที่ใช้งานอยู่"
+  },
+  "editorTitlePlaceholder": {
+    "message": "ชื่อรายการ"
+  },
+  "editorRemoveFavorite": {
+    "message": "เอาออกจากรายการโปรด"
+  },
+  "editorAddFavorite": {
+    "message": "เพิ่มในรายการโปรด"
+  },
+  "editorUsernameLabel": {
+    "message": "ชื่อผู้ใช้"
+  },
+  "editorGeneratePassword": {
+    "message": "สร้างรหัสผ่าน"
+  },
+  "editorWebsitesLabel": {
+    "message": "เว็บไซต์"
+  },
+  "editorWebsitesHint": {
+    "message": "หนึ่งที่อยู่ต่อบรรทัด"
+  },
+  "editorTotpLabel": {
+    "message": "การยืนยันตัวตนสองขั้นตอน"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// หรือ Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "สแกน QR จากหน้าจอ"
+  },
+  "editorScanQrPage": {
+    "message": "สแกน QR บนหน้าเว็บ"
+  },
+  "editorPickQrPage": {
+    "message": "หรือเลือก QR บนหน้าเว็บ / ลากกรอบรอบ ๆ"
+  },
+  "editorNotesLabel": {
+    "message": "บันทึก"
+  },
+  "editorAddToVault": {
+    "message": "เพิ่มลงตู้เซฟ"
+  },
+  "filterAll": {
+    "message": "รายการทั้งหมด"
+  },
+  "filterFav": {
+    "message": "รายการโปรด"
+  },
+  "filterTotp": {
+    "message": "การยืนยันตัวตนสองขั้นตอน"
+  },
+  "filterTrash": {
+    "message": "ถังขยะ"
+  },
+  "sortUpdated": {
+    "message": "อัปเดตล่าสุด"
+  },
+  "sortTitle": {
+    "message": "ตามชื่อ"
+  },
+  "sortCreated": {
+    "message": "วันที่สร้าง"
+  },
+  "relJustNow": {
+    "message": "เมื่อสักครู่"
+  },
+  "detailRestore": {
+    "message": "กู้คืน"
+  },
+  "detailPermanentDelete": {
+    "message": "ลบถาวร"
+  },
+  "detailMore": {
+    "message": "เพิ่มเติม"
+  },
+  "detailCopyPassword": {
+    "message": "คัดลอกรหัสผ่าน"
+  },
+  "detailUsername": {
+    "message": "ชื่อผู้ใช้"
+  },
+  "detailPasskey": {
+    "message": "พาสคีย์"
+  },
+  "detailTotp": {
+    "message": "รหัสใช้ครั้งเดียว"
+  },
+  "detailPasswordStrength": {
+    "message": "ความรัดกุมของรหัสผ่าน"
+  },
+  "detailWebsite": {
+    "message": "เว็บไซต์"
+  },
+  "detailOpenInNewTab": {
+    "message": "เปิดในแท็บใหม่"
+  },
+  "detailPasswordHistory": {
+    "message": "ประวัติรหัสผ่าน ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "คลิกเพื่อคัดลอก"
+  },
+  "detailLastModified": {
+    "message": "แก้ไขล่าสุด"
+  },
+  "detailCreated": {
+    "message": "สร้างเมื่อ"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "ลบ \"$1\" ถาวรหรือไม่?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "ย้าย \"$1\" ไปยังถังขยะหรือไม่?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "รายการจะถูกลบถาวร การกระทำนี้ย้อนกลับไม่ได้"
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "รายการจะถูกย้ายไปถังขยะ คุณกู้คืนหรือลบถาวรได้ภายหลัง"
+  },
+  "vaultMoveToTrashAction": {
+    "message": "ย้ายไปถังขยะ"
+  },
+  "ctxFillPage": {
+    "message": "กรอกในหน้าเว็บ"
+  },
+  "ctxCopyUsername": {
+    "message": "คัดลอกชื่อผู้ใช้"
+  },
+  "ctxCopyTotp": {
+    "message": "คัดลอกรหัส 2FA"
+  },
+  "ctxOpenSite": {
+    "message": "เปิดเว็บไซต์"
+  },
+  "vaultNewEntry": {
+    "message": "รายการใหม่"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "ค้นหารายการ"
+  },
+  "vaultMenu": {
+    "message": "เมนู"
+  },
+  "vaultDesktopConnected": {
+    "message": "เชื่อมต่อเดสก์ท็อปแล้ว"
+  },
+  "vaultLastSync": {
+    "message": "ซิงค์ล่าสุด $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "ยังไม่ได้ซิงค์"
+  },
+  "vaultSyncNow": {
+    "message": "ซิงค์ตอนนี้"
+  },
+  "vaultLock": {
+    "message": "ล็อก"
+  },
+  "vaultSettings": {
+    "message": "การตั้งค่า"
+  },
+  "vaultAutoSubmit": {
+    "message": "ส่งอัตโนมัติหลังกรอก"
+  },
+  "vaultFilterAria": {
+    "message": "ตัวกรอง"
+  },
+  "vaultTagsGroup": {
+    "message": "แท็ก"
+  },
+  "vaultSortAria": {
+    "message": "เรียงลำดับ"
+  },
+  "vaultSortTitle": {
+    "message": "เรียงลำดับ: $1"
+  },
+  "vaultForThisSite": {
+    "message": "สำหรับเว็บไซต์นี้"
+  },
+  "vaultResultsCount": {
+    "message": "ผลลัพธ์ · $1"
+  },
+  "vaultNoMatches": {
+    "message": "ไม่มีรายการที่ตรงกัน"
+  },
+  "vaultNoEntries": {
+    "message": "ยังไม่มีรายการ"
+  },
+  "vaultTabGenerator": {
+    "message": "สร้างรหัสผ่าน"
+  },
+  "vaultTabSecurity": {
+    "message": "ความปลอดภัย"
+  },
+  "vaultGenSubtitle": {
+    "message": "สร้างบนอุปกรณ์ของคุณด้วยการสุ่มแบบเข้ารหัส"
+  },
+  "vaultSelectEntry": {
+    "message": "เลือกรายการ"
+  },
+  "vaultOrAddNew": {
+    "message": "หรือเพิ่มรายการใหม่ด้วย +"
+  },
+  "optionsCloseTab": {
+    "message": "ปิดแท็บ"
+  },
+  "settingsBackToVault": {
+    "message": "← กลับไปที่ตู้เซฟ"
+  },
+  "settingsTabGeneral": {
+    "message": "ทั่วไป"
+  },
+  "settingsTabSecurity": {
+    "message": "ความปลอดภัย"
+  },
+  "settingsTabImport": {
+    "message": "นำเข้า"
+  },
+  "settingsTabExport": {
+    "message": "ส่งออก"
+  },
+  "settingsTabStorage": {
+    "message": "ที่เก็บข้อมูล"
+  },
+  "settingsTabDevice": {
+    "message": "อุปกรณ์"
+  },
+  "autoLockNever": {
+    "message": "จนกว่าจะล็อก (ปิด)"
+  },
+  "autoLock1m": {
+    "message": "1 นาที"
+  },
+  "autoLock5m": {
+    "message": "5 นาที"
+  },
+  "autoLock15m": {
+    "message": "15 นาที"
+  },
+  "autoLock30m": {
+    "message": "30 นาที"
+  },
+  "autoLock60m": {
+    "message": "60 นาที"
+  },
+  "clipOff": {
+    "message": "ปิด"
+  },
+  "clip15s": {
+    "message": "15 วินาที"
+  },
+  "clip30s": {
+    "message": "30 วินาที"
+  },
+  "clip60s": {
+    "message": "60 วินาที"
+  },
+  "settingsImportEmpty": {
+    "message": "ไม่พบรายการที่จะนำเข้าในไฟล์"
+  },
+  "settingsImportSuccess": {
+    "message": "นำเข้า $1 รายการสำเร็จแล้ว"
+  },
+  "settingsNewPwTooShort": {
+    "message": "รหัสผ่านหลักใหม่ต้องมีอย่างน้อย 12 อักขระ"
+  },
+  "settingsNewPwMismatch": {
+    "message": "รหัสผ่านใหม่ไม่ตรงกัน"
+  },
+  "settingsRekeySuccess": {
+    "message": "อัปเดตรหัสผ่านหลักและเข้ารหัสตู้เซฟใหม่แล้ว"
+  },
+  "settingsResetMsg": {
+    "message": "แคชที่เข้ารหัสและเซสชันในเบราว์เซอร์จะถูกล้าง ตู้เซฟในที่เก็บระยะไกล (GitHub, GitLab, WebDAV หรือเดสก์ท็อป) จะไม่ถูกลบ หากใช้ตู้เซฟในเครื่อง รายการจะถูกลบถาวร"
+  },
+  "settingsResetConfirm": {
+    "message": "รีเซ็ตอุปกรณ์"
+  },
+  "settingsLocalVault": {
+    "message": "ตู้เซฟในเครื่อง"
+  },
+  "settingsTheme": {
+    "message": "ธีม"
+  },
+  "settingsThemeAuto": {
+    "message": "อัตโนมัติ"
+  },
+  "settingsThemeDark": {
+    "message": "มืด"
+  },
+  "settingsThemeLight": {
+    "message": "สว่าง"
+  },
+  "settingsAutofill": {
+    "message": "กรอกอัตโนมัติ"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "กรอกข้อมูลเข้าสู่ระบบ"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "กรอกชื่อผู้ใช้และรหัสผ่านที่บันทึกไว้อย่างรวดเร็วด้วยการ์ดบนหน้าเว็บ"
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "กรอก 2FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "แนะนำรหัสใช้ครั้งเดียวในช่องยืนยันตัวตนสองขั้นตอนโดยอัตโนมัติ"
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "คัดลอกรหัส 2FA อัตโนมัติ"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "คัดลอกรหัส 2FA ไปยังคลิปบอร์ดหลังกรอกข้อมูลเข้าสู่ระบบ หากมี"
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "คลิกปุ่มลงชื่อเข้าใช้อัตโนมัติหลังกรอกชื่อผู้ใช้และรหัสผ่าน"
+  },
+  "settingsAutoSave": {
+    "message": "บันทึกอัตโนมัติ"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "แสดงข้อความถามบันทึกและอัปเดต"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "ถามเพื่อบันทึกลงตู้เซฟเมื่อพบการเข้าสู่ระบบใหม่หรือการเปลี่ยนรหัสผ่าน"
+  },
+  "settingsAutoSuggest": {
+    "message": "คำแนะนำรหัสผ่าน"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "แนะนำรหัสผ่านในแบบฟอร์มสมัคร"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "แสดงการ์ดสร้างรหัสผ่านที่รัดกุมในช่องรหัสผ่านใหม่"
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "คัดลอกรหัสผ่านที่สร้าง"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "คัดลอกรหัสผ่านที่ตัวสร้างบนหน้าเว็บกรอกไปยังคลิปบอร์ดโดยอัตโนมัติ"
+  },
+  "settingsPasskeys": {
+    "message": "พาสคีย์"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "บันทึกพาสคีย์"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "เสนอให้บันทึกลงตู้เซฟเมื่อเว็บไซต์ต้องการสร้างพาสคีย์ใหม่"
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "ลงชื่อเข้าใช้ด้วยพาสคีย์"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "เสนอการยืนยันตัวตนคลิกเดียวด้วยพาสคีย์ที่บันทึกไว้"
+  },
+  "settingsAppearance": {
+    "message": "ลักษณะที่ปรากฏ"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "แสดงไอคอนเว็บไซต์ (favicon)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "แสดงไอคอนเว็บไซต์จากแคชในเครื่องของเบราว์เซอร์"
+  },
+  "settingsPauseListTitle": {
+    "message": "รายการหยุดชั่วคราว"
+  },
+  "settingsPauseListSub": {
+    "message": "โดเมนที่จะไม่กรอกอัตโนมัติ ไม่แนะนำ และไม่บันทึกอัตโนมัติ"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "เพิ่มโดเมน"
+  },
+  "settingsRemoveHostAria": {
+    "message": "ลบ $1"
+  },
+  "settingsShortcuts": {
+    "message": "แป้นพิมพ์ลัด"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "ยังไม่ได้กำหนด"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "ตั้งค่าแป้นพิมพ์ลัด"
+  },
+  "settingsAutoLock": {
+    "message": "ล็อกอัตโนมัติ"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "ตู้เซฟจะปลดล็อกอยู่จนกว่าคุณจะล็อก (แม้ปิดเบราว์เซอร์)"
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "ตู้เซฟจะล็อกอัตโนมัติเมื่อไม่มีการใช้งานตามเวลาที่ตั้งไว้"
+  },
+  "settingsAutoLockAria": {
+    "message": "ระยะเวลาล็อกอัตโนมัติ"
+  },
+  "settingsClipboardClear": {
+    "message": "ล้างคลิปบอร์ดอัตโนมัติ"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "รหัสผ่านหรือรหัส TOTP ที่คัดลอกจะถูกลบออกจากคลิปบอร์ดเมื่อหมดเวลา"
+  },
+  "settingsClipboardClearAria": {
+    "message": "ระยะเวลาล้างคลิปบอร์ด"
+  },
+  "settingsChangeMasterPw": {
+    "message": "เปลี่ยนรหัสผ่านหลัก"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "รหัสผ่านหลักปัจจุบัน"
+  },
+  "settingsNewMasterPw": {
+    "message": "รหัสผ่านหลักใหม่"
+  },
+  "settingsNewPwRepeat": {
+    "message": "รหัสผ่านใหม่ (อีกครั้ง)"
+  },
+  "settingsImportTitle": {
+    "message": "นำเข้าจากตัวจัดการรหัสผ่านอื่น"
+  },
+  "settingsImportDesc": {
+    "message": "เลือกไฟล์ส่งออกจาก Proton Pass (CSV หรือ JSON ที่ไม่เข้ารหัส), Bitwarden, Chrome / Edge หรือ Open Password รหัส TOTP และแท็กจะถูกนำเข้าอัตโนมัติ"
+  },
+  "settingsChooseFile": {
+    "message": "เลือกไฟล์ (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "ส่งออกห้องนิรภัย ($1 รายการ)"
+  },
+  "settingsExportDesc": {
+    "message": "รายการทั้งหมดจะถูกดาวน์โหลดเป็นไฟล์ CSV หรือ JSON ที่ไม่เข้ารหัส เก็บไฟล์ไว้ในที่ปลอดภัย"
+  },
+  "settingsDownloadCsv": {
+    "message": "ดาวน์โหลดเป็น CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "ดาวน์โหลดเป็น JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "ที่เก็บข้อมูลและการซิงค์"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "คุณย้ายตู้เซฟไปยัง GitHub, GitLab, WebDAV, เดสก์ท็อป หรือที่เก็บในเครื่องได้"
+  },
+  "settingsDangerZone": {
+    "message": "พื้นที่อันตราย"
+  },
+  "settingsResetDesc": {
+    "message": "ล้างแคชในเครื่องและการกำหนดค่าที่บันทึกไว้ในเบราว์เซอร์"
+  },
+  "errMasterPwMin": {
+    "message": "รหัสผ่านหลักต้องมีอย่างน้อย 12 อักขระ"
+  },
+  "errLocalOnlyNew": {
+    "message": "ตัวเลือก \"อุปกรณ์นี้\" ใช้ได้เฉพาะเมื่อสร้างตู้เซฟใหม่"
+  },
+  "errNoWriteAccess": {
+    "message": "บัญชีนี้ไม่มีสิทธิ์เขียนลงที่เก็บข้อมูล"
+  },
+  "errNoWriteAccessNew": {
+    "message": "บัญชีนี้ไม่มีสิทธิ์เขียนลงที่เก็บข้อมูลใหม่"
+  },
+  "errTargetVaultExists": {
+    "message": "มีตู้เซฟอยู่แล้วในที่เก็บที่เลือก โปรดเลือกรีโพหรือโฟลเดอร์ที่ว่าง"
+  },
+  "errEntryNotFound": {
+    "message": "ไม่พบรายการ"
+  },
+  "errTabUrlReadFailed": {
+    "message": "อ่าน URL ของแท็บไม่ได้ โปรดรีเฟรชหน้าแล้วลองอีกครั้ง"
+  },
+  "errEntrySiteMismatch": {
+    "message": "รายการนี้ไม่ตรงกับที่อยู่ของเว็บไซต์ปัจจุบัน"
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "เพื่อความปลอดภัย การกรอกอัตโนมัติใช้ได้เฉพาะหน้า HTTPS"
+  },
+  "errPasskeyNotFound": {
+    "message": "ไม่พบพาสคีย์"
+  },
+  "errPasskeyNotAllowed": {
+    "message": "พาสคีย์นี้ไม่อยู่ในรายการที่เว็บไซต์อนุญาต"
+  },
+  "errPageNotAutofillable": {
+    "message": "กรอกในหน้านี้ไม่ได้"
+  },
+  "errAutoLockRange": {
+    "message": "ต้องเป็น 0 (ปิด) หรือ 1 ถึง 240 นาที"
+  },
+  "errClipboardRange": {
+    "message": "ต้องเป็น 0 (ปิด) หรือ 10 ถึง 300 วินาที"
+  },
+  "errInvalidDomain": {
+    "message": "ป้อนโดเมนที่ถูกต้อง (เช่น example.com)"
+  },
+  "errEntryNoTotp": {
+    "message": "รายการนี้ไม่มี 2FA"
+  },
+  "errQrNotFoundInArea": {
+    "message": "ไม่พบ QR ในพื้นที่ที่เลือก"
+  },
+  "errQrCaptureFailed": {
+    "message": "จับภาพหน้าจอไม่ได้ คลิกไอคอนส่วนขยายแล้วลองอีกครั้ง"
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "จับภาพหน้านี้ไม่ได้ (ใช้ไม่ได้กับหน้าภายในของ Chrome)"
+  },
+  "errQrInvalidImageData": {
+    "message": "ข้อมูลภาพหน้าจอไม่ถูกต้อง"
+  },
+  "errBackgroundNoResponse": {
+    "message": "บริการเบื้องหลังไม่ตอบสนอง"
+  },
+  "qrPickerTip": {
+    "message": "คลิกที่คิวอาร์โค้ดหรือลากกรอบ · Esc เพื่อยกเลิก"
+  },
+  "vaultDefaultName": {
+    "message": "ส่วนตัว"
+  },
+  "errVaultDefaultRemove": {
+    "message": "ตู้เซฟแรกเอาออกได้ด้วยการรีเซ็ตอุปกรณ์เท่านั้น"
+  },
+  "vaultsTitle": {
+    "message": "ตู้เซฟ"
+  },
+  "vaultsAdd": {
+    "message": "เพิ่มตู้เซฟ"
+  },
+  "vaultsAddHint": {
+    "message": "เชื่อมต่อตู้เซฟอื่น เช่น ตู้เซฟของทีมที่แชร์ในที่เก็บเดียวกัน"
+  },
+  "vaultsNamePlaceholder": {
+    "message": "ชื่อตู้เซฟ เช่น ทีม"
+  },
+  "vaultsRemove": {
+    "message": "เอาออกจากอุปกรณ์นี้"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "เอา “$NAME$” ออกจากอุปกรณ์นี้ไหม ข้อมูลในที่เก็บจะไม่ถูกลบ",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "เปลี่ยนชื่อ"
+  },
+  "vaultsNotSetUp": {
+    "message": "ยังไม่ได้ตั้งค่า"
+  },
+  "vaultsCancelAdd": {
+    "message": "ยกเลิก"
+  },
+  "vaultsActive": {
+    "message": "ใช้งานอยู่"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "ค้นหาในทุกตู้เซฟ"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "เมื่อสลับตู้เซฟ ตู้อื่นจะยังปลดล็อกอยู่ และข้อมูลเข้าสู่ระบบจะกรอกจากทุกตู้เซฟที่ปลดล็อก"
+  },
+  "inlineSaveLogin": {
+    "message": "บันทึกการเข้าสู่ระบบ"
+  },
+  "inlineUpdateLogin": {
+    "message": "อัปเดตการเข้าสู่ระบบ"
+  },
+  "inlineVault": {
+    "message": "ตู้เซฟ"
+  },
+  "inlinePasswordLabel": {
+    "message": "รหัสผ่าน"
+  },
+  "inlineMoreOptions": {
+    "message": "ตัวเลือกเพิ่มเติม"
+  },
+  "vaultsAll": {
+    "message": "ทั้งหมด"
+  },
+  "vaultsOpen": {
+    "message": "ปลดล็อกแล้ว"
+  },
+  "vaultsLocked": {
+    "message": "ล็อกอยู่"
+  },
+  "vaultsCount": {
+    "message": "$1 รายการ"
+  },
+  "vaultsSwitchTo": {
+    "message": "สลับ"
+  },
+  "vaultsSettingsDesc": {
+    "message": "ตู้เซฟที่เชื่อมต่อกับอุปกรณ์นี้ รายการใหม่จะไปที่ตู้เซฟเริ่มต้น เว้นแต่คุณเลือกตู้อื่น แต่ละตู้มีที่เก็บและรหัสผ่านหลักของตัวเอง การตั้งค่าอื่นทั้งหมดใช้ร่วมกัน"
+  },
+  "vaultsBehavior": {
+    "message": "การทำงาน"
+  },
+  "vaultsCountDevice": {
+    "message": "$1 ตู้เซฟบนอุปกรณ์นี้"
+  },
+  "vaultsDefault": {
+    "message": "ค่าเริ่มต้น"
+  },
+  "vaultsMakeDefault": {
+    "message": "ตั้งเป็นค่าเริ่มต้น"
+  },
+  "pkSaveTo": {
+    "message": "บันทึกพาสคีย์"
+  },
+  "inlineAccount": {
+    "message": "บัญชี"
+  },
+  "inlineSite": {
+    "message": "เว็บไซต์"
+  },
+  "detailEmail": {
+    "message": "อีเมล"
+  },
+  "editorPasskeysLabel": {
+    "message": "พาสคีย์"
+  },
+  "editorPasskeysHint": {
+    "message": "การลบจะมีผลเมื่อคุณบันทึก หากต้องการเพิ่ม ให้เปิดเว็บไซต์และสร้างพาสคีย์ในการตั้งค่าบัญชี แล้วพาสคีย์จะถูกบันทึกที่นี่อัตโนมัติ"
+  },
+  "editorPasskeysEmpty": {
+    "message": "บัญชีนี้ไม่มีพาสคีย์"
+  },
+  "editorPasskeyRemove": {
+    "message": "ลบพาสคีย์"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "พาสคีย์นี้จะใช้กับ $1 ผ่าน Open Password ไม่ได้อีก โปรดลบออกจากการตั้งค่าบัญชีของเว็บไซต์ด้วย"
+  },
+  "editorPasskeyAdd": {
+    "message": "เปิดเว็บไซต์เพื่อเพิ่มพาสคีย์"
+  },
+  "emptyVaultTitle": {
+    "message": "ล้างตู้เซฟ"
+  },
+  "emptyVaultDesc": {
+    "message": "ลบทุกรายการในตู้เซฟอย่างถาวร รวมถึงถังขยะ ที่เก็บที่ซิงค์ก็จะถูกล้างด้วย"
+  },
+  "emptyVaultButton": {
+    "message": "ล้าง…"
+  },
+  "emptyStepWarn": {
+    "message": "คำเตือน"
+  },
+  "emptyStepName": {
+    "message": "ชื่อตู้เซฟ"
+  },
+  "emptyStepPassword": {
+    "message": "รหัสผ่านหลัก"
+  },
+  "emptyWarn1": {
+    "message": "ข้อมูลเข้าสู่ระบบ บันทึก รหัส 2FA และพาสคีย์ทั้งหมดในตู้เซฟนี้จะถูกลบถาวร"
+  },
+  "emptyWarn2": {
+    "message": "การลบจะซิงค์ไปยังที่เก็บ อุปกรณ์อื่นและสมาชิกทีมจึงสูญเสียรายการเหล่านี้ด้วย"
+  },
+  "emptyWarn3": {
+    "message": "การกระทำนี้ย้อนกลับไม่ได้ หากอาจต้องใช้ข้อมูลใด ให้ส่งออกข้อมูลสำรองก่อน"
+  },
+  "emptyTypeName": {
+    "message": "หากต้องการดำเนินการต่อ ให้พิมพ์ชื่อตู้เซฟ: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "ป้อนรหัสผ่านหลักของ $1 เพื่อยืนยัน"
+  },
+  "emptyNext": {
+    "message": "ถัดไป"
+  },
+  "emptyConfirm": {
+    "message": "ล้างตู้เซฟ"
+  },
+  "emptyNameMismatch": {
+    "message": "ชื่อตู้เซฟไม่ตรงกัน"
+  },
+  "emptyVaultDone": {
+    "message": "ล้างตู้เซฟแล้ว"
+  },
+  "settingsRefreshFavicons": {
+    "message": "รีเฟรช favicon"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "โหลดไอคอนเว็บไซต์ใหม่ ไอคอนมาจากแคชของ Chrome หากยังไม่แสดง ให้เข้าเว็บไซต์นั้นหนึ่งครั้ง"
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "รีเฟรช favicon แล้ว"
+  },
+  "settingsLanguage": {
+    "message": "ภาษา"
+  },
+  "settingsLanguageDesc": {
+    "message": "ภาษาของอินเทอร์เฟซส่วนขยาย"
+  },
+  "settingsLanguageAuto": {
+    "message": "อัตโนมัติ (ภาษาของเบราว์เซอร์)"
+  }
+}

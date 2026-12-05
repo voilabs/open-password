@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "Plataformas",
+  "menuIntro": "No navegador, no telemóvel, no computador.",
+  "metaTitle": "Plataformas: navegador, Android, iOS, computador | Open Password",
+  "metaDescription": "O Open Password funciona como extensão para Chrome, Edge e Brave, aplicação para Android e iOS e aplicação para computador. Disponível em 52 idiomas.",
+  "h1": "Consigo em todo o lado.",
+  "lead": "Extensão para Chrome, Edge e Brave, aplicação para Android e iOS, aplicação para computador. Em 52 idiomas.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "Extensão para navegador",
+      "short": "Para Chrome, Edge e Brave.",
+      "metaTitle": "Extensão de gestor de palavras-passe para Chrome, Edge e Brave",
+      "metaDescription": "A extensão do Open Password funciona em Chrome, Edge e Brave. Preenche a conta nas páginas de início de sessão e sugere palavras-passe fortes nos registos.",
+      "h1": "No navegador, em cada início de sessão.",
+      "lead": "A extensão do Open Password funciona em Chrome, Edge e Brave.",
+      "sections": [
+        {
+          "h": "Nas páginas de início de sessão e de registo",
+          "p": "A extensão preenche a conta com um pequeno cartão nas páginas de início de sessão, sugere guardar os novos acessos e sugere palavras-passe fortes nos formulários de registo."
+        },
+        {
+          "h": "Chaves de acesso e 2FA",
+          "p": "A extensão cria chaves de acesso e inicia sessão com elas. Consegue até adicionar códigos 2FA a partir do código QR da página."
+        },
+        {
+          "h": "Onde fica o cofre",
+          "p": "Com a extensão, pode manter o cofre apenas neste navegador, num repositório privado ou no seu servidor WebDAV."
+        }
+      ],
+      "faq": [
+        [
+          "Há suporte para Firefox?",
+          "De momento, a extensão existe para Chrome, Edge e Brave."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "Abre com impressão digital e liga-se ao preenchimento automático.",
+      "metaTitle": "Gestor de palavras-passe para Android | Open Password",
+      "metaDescription": "A aplicação Open Password para Android abre com impressão digital e liga-se ao preenchimento automático do telemóvel. Gratuita e de código aberto.",
+      "h1": "No Android, com um só toque.",
+      "lead": "A aplicação para Android abre com impressão digital e liga-se ao preenchimento automático do telemóvel.",
+      "sections": [
+        {
+          "h": "Abra com a impressão digital",
+          "p": "Abre o cofre com a impressão digital, sem escrever a palavra-passe mestra de cada vez."
+        },
+        {
+          "h": "Preenchimento automático nas aplicações",
+          "p": "O Open Password liga-se ao preenchimento automático do telemóvel. Usa o mesmo cofre nos ecrãs de início de sessão das aplicações."
+        },
+        {
+          "h": "O mesmo cofre, em todos os dispositivos",
+          "p": "Se guardar o cofre num repositório ou num servidor WebDAV, pode usar o mesmo cofre no computador e no telemóvel."
+        }
+      ],
+      "faq": [
+        [
+          "A aplicação para Android é paga?",
+          "Não, é gratuita e de código aberto."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "Abre com Face ID e liga-se ao preenchimento automático.",
+      "metaTitle": "Gestor de palavras-passe para iPhone | Open Password",
+      "metaDescription": "A aplicação Open Password para iOS abre com Face ID e liga-se ao preenchimento automático do iPhone. Gratuita e de código aberto.",
+      "h1": "No iPhone, abra com Face ID.",
+      "lead": "A aplicação para iOS abre com Face ID e liga-se ao preenchimento automático do telemóvel.",
+      "sections": [
+        {
+          "h": "Abra com Face ID",
+          "p": "Abre o cofre com Face ID, sem escrever a palavra-passe mestra de cada vez."
+        },
+        {
+          "h": "Preenchimento automático nas aplicações",
+          "p": "O Open Password liga-se ao preenchimento automático do iPhone; usa o mesmo cofre no Safari e nas aplicações."
+        },
+        {
+          "h": "O mesmo cofre, em todos os dispositivos",
+          "p": "Se guardar o cofre num repositório ou num servidor WebDAV, pode usar o mesmo cofre no computador e no telemóvel."
+        }
+      ],
+      "faq": [
+        [
+          "A aplicação para iOS é paga?",
+          "Não, é gratuita e de código aberto."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "Aplicação para computador",
+      "short": "Mantenha o cofre no seu computador.",
+      "metaTitle": "Aplicação de gestor de palavras-passe para computador | Open Password",
+      "metaDescription": "A aplicação Open Password para computador mantém o cofre no seu computador. Gratuita, de código aberto e sem servidor.",
+      "h1": "No seu computador, o seu cofre.",
+      "lead": "A aplicação para computador mantém o cofre no seu computador.",
+      "sections": [
+        {
+          "h": "Fica guardado no computador",
+          "p": "A aplicação para computador é uma opção de armazenamento do cofre: o cofre fica no seu computador, cifrado."
+        },
+        {
+          "h": "Em conjunto com outros cofres",
+          "p": "Pode usar o cofre do computador lado a lado com os cofres que estão num repositório ou num servidor WebDAV."
+        },
+        {
+          "h": "Gratuita e de código aberto",
+          "p": "A aplicação para computador também tem licença MIT; sem publicidade, rastreadores nem recolha de dados."
+        }
+      ],
+      "faq": [
+        [
+          "A aplicação para computador é paga?",
+          "Não, é gratuita e de código aberto."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

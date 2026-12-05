@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Bezpečnosť",
+  "menuIntro": "Vaše hlavné heslo nikdy neopustí vaše zariadenie.",
+  "metaTitle": "Bezpečnosť a šifrovanie | Open Password",
+  "metaDescription": "Open Password šifruje váš trezor pomocou AES-256-GCM a odvodzuje kľúč pomocou PBKDF2 v 600 000 kolách. Bez servera, bez účtu. Okrem vás ho nikto neotvorí.",
+  "h1": "Kľúč držíte vy, trezor zostáva zamknutý.",
+  "lead": "Váš trezor sa zašifruje na vašom zariadení kľúčom odvodeným z vášho hlavného hesla. Až potom sa niekam uloží.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Šifrovanie",
+      "short": "AES-256-GCM a PBKDF2 so 600 000 kolami.",
+      "metaTitle": "Šifrovanie AES-256-GCM a PBKDF2 | Open Password",
+      "metaDescription": "Open Password šifruje váš trezor pomocou AES-256-GCM. Kľúč sa odvodzuje z vášho hlavného hesla pomocou PBKDF2 v 600 000 kolách priamo na vašom zariadení pred uložením.",
+      "h1": "Najprv zašifrovať, potom uložiť.",
+      "lead": "Váš trezor sa zašifruje na vašom zariadení kľúčom odvodeným z vášho hlavného hesla. Až potom sa niekam uloží.",
+      "sections": [
+        {
+          "h": "Kľúč: PBKDF2, 600 000 kôl",
+          "p": "Vaše hlavné heslo sa nepoužíva priamo ako kľúč. Kľúč sa z neho odvodí pomocou PBKDF2 v 600 000 kolách. Tieto kolá robia každý pokus pomalým a nákladným pre kohokoľvek, kto sa snaží vaše hlavné heslo uhádnuť."
+        },
+        {
+          "h": "Trezor: AES-256-GCM",
+          "p": "Trezor sa týmto kľúčom zašifruje pomocou AES-256-GCM. Režim GCM zároveň kontroluje, či zašifrované údaje neboli zmenené, takže neoprávnený zásah do trezoru sa hneď odhalí."
+        },
+        {
+          "h": "Šifrovanie prebieha na vašom zariadení",
+          "p": "Všetko sa deje na vašom zariadení. Do úložiska odchádzajú iba šifrované súbory, či už ide o prehliadač alebo váš vlastný server."
+        }
+      ],
+      "faq": [
+        [
+          "Je moje hlavné heslo niekde uložené?",
+          "Nie. Vaše hlavné heslo nikdy neopustí vaše zariadenie a nikde sa neukladá."
+        ],
+        [
+          "Na čo slúži 600 000 kôl PBKDF2?",
+          "Úmyselne spomaľujú odvodzovanie kľúča, čím výrazne sťažujú hľadanie hlavného hesla metódou pokusu a omylu."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Návrh bez servera",
+      "short": "Žiadny server, žiadny účet, nikto ho neotvorí.",
+      "metaTitle": "Správca hesiel bez servera | Open Password",
+      "metaDescription": "Za Open Password nestojí žiadny server ani systém účtov. Vaše hlavné heslo neopúšťa zariadenie a nikto okrem vás nemôže váš trezor otvoriť, vrátane vývojára.",
+      "h1": "Žiadny server. Žiadny účet. Len vy.",
+      "lead": "Za Open Password nestojí žiadny server ani systém účtov. Preto okrem vás nemôže váš trezor otvoriť nikto, vrátane vývojára.",
+      "sections": [
+        {
+          "h": "Nevytvárate si účet",
+          "p": "Na používanie Open Password sa neregistrujete. Nastavíte si hlavné heslo a trezor sa ním odomyká."
+        },
+        {
+          "h": "Ani vývojár ho nemôže otvoriť",
+          "p": "Vaše hlavné heslo nikdy neopustí vaše zariadenie a nikde sa neukladá, takže kľúč k vášmu trezoru existuje iba u vás. Vývojár nemá žiadny trezor, ktorý by mohol otvoriť."
+        },
+        {
+          "h": "Má to svoju cenu",
+          "p": "Ak zabudnete hlavné heslo, trezor sa nedá nijako obnoviť. Neexistuje žiadny e-mail na obnovenie ani linka podpory, preto odporúčame zapísať si hlavné heslo na bezpečné miesto."
+        }
+      ],
+      "faq": [
+        [
+          "Čo sa stane, ak zabudnem hlavné heslo?",
+          "Trezor sa nedá nijako obnoviť. Vaše hlavné heslo sa nikde neukladá, takže ho nikto nemôže resetovať."
+        ],
+        [
+          "Musím si vytvoriť účet?",
+          "Nie. Za aplikáciou nestojí žiadny server ani systém účtov."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Open source",
+      "short": "Licencia MIT. Žiadne reklamy, sledovače ani zbieranie údajov.",
+      "metaTitle": "Open-source správca hesiel (MIT) | Open Password",
+      "metaDescription": "Open Password je open-source správca hesiel pod licenciou MIT. Žiadne reklamy, žiadne sledovače, žiadne zbieranie údajov. Kód si môže skontrolovať ktokoľvek.",
+      "h1": "Open source. Žiadne reklamy. Žiadne sledovače.",
+      "lead": "Open Password je open source pod licenciou MIT: žiadne reklamy, žiadne sledovače, žiadne zbieranie údajov.",
+      "sections": [
+        {
+          "h": "Kód si môže pozrieť každý",
+          "p": "Open source znamená, že si ktokoľvek môže prezrieť, ako Open Password funguje. Vy alebo niekto, komu dôverujete, si môžete overiť, že šifrovanie robí to, čo tvrdí."
+        },
+        {
+          "h": "Licencia MIT",
+          "p": "MIT je jedna z najotvorenejších licencií pre otvorený softvér. Kód môžete používať, upravovať a šíriť."
+        },
+        {
+          "h": "Žiadne reklamy, žiadne sledovače, žiadne zbieranie údajov",
+          "p": "Open Password vás nesleduje, nezbiera údaje o používaní a nezobrazuje reklamy. Je bezplatný."
+        }
+      ],
+      "faq": [
+        [
+          "Je Open Password naozaj bezplatný?",
+          "Áno. Je to open-source projekt pod licenciou MIT, bez reklám, sledovačov a zbierania údajov."
+        ],
+        [
+          "Kde si môžem pozrieť zdrojový kód?",
+          "Zdrojový kód je otvorený. Dostanete sa k nemu cez odkaz na GitHub na tejto stránke."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "Upravit"
+  },
+  "genLength": {
+    "message": "Délka"
+  },
+  "settingsHeading": {
+    "message": "Nastavení"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Klientský správce hesel s nulovou znalostí, synchronizací GitHub a TOTP."
+  },
+  "cmdOpenPopup": {
+    "message": "Otevřít Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "Automaticky vyplnit v aktivní kartě"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Nastavení"
+  },
+  "cancel": {
+    "message": "Zrušit"
+  },
+  "ok": {
+    "message": "OK"
+  },
+  "close": {
+    "message": "Zavřít"
+  },
+  "closeWithEsc": {
+    "message": "Zavřít (Esc)"
+  },
+  "show": {
+    "message": "Zobrazit"
+  },
+  "hide": {
+    "message": "Skrýt"
+  },
+  "copy": {
+    "message": "Kopírovat"
+  },
+  "copied": {
+    "message": "Zkopírováno"
+  },
+  "save": {
+    "message": "Uložit"
+  },
+  "update": {
+    "message": "Aktualizovat"
+  },
+  "edit": {
+    "message": "Upravit"
+  },
+  "delete": {
+    "message": "Smazat"
+  },
+  "reset": {
+    "message": "Obnovit"
+  },
+  "unlock": {
+    "message": "Odemknout"
+  },
+  "fill": {
+    "message": "Vyplnit"
+  },
+  "signIn": {
+    "message": "Přihlásit se"
+  },
+  "useThisPassword": {
+    "message": "Použít toto heslo"
+  },
+  "regenerate": {
+    "message": "Vygenerovat znovu"
+  },
+  "excludeAmbiguous": {
+    "message": "Bez nejednoznačných"
+  },
+  "passwordStrengthAria": {
+    "message": "Síla hesla: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Velmi slabé"
+  },
+  "strengthWeak": {
+    "message": "Slabé"
+  },
+  "strengthMedium": {
+    "message": "Střední"
+  },
+  "strengthStrong": {
+    "message": "Silné"
+  },
+  "strengthVeryStrong": {
+    "message": "Velmi silné"
+  },
+  "entropyBits": {
+    "message": "~$1 bitů"
+  },
+  "inlineNoFields": {
+    "message": "Na této stránce nebyla nalezena žádná pole k vyplnění."
+  },
+  "inlineFilled": {
+    "message": "Vyplněno"
+  },
+  "inlineTotpCopied": {
+    "message": "Kód 2FA zkopírován do schránky"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · odemknout"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 účtů"
+  },
+  "inlineNoUsername": {
+    "message": "(bez uživatelského jména)"
+  },
+  "inlineHideForSession": {
+    "message": "Nezobrazovat pro $1 v této relaci"
+  },
+  "inlineOtherAccounts": {
+    "message": "Další účty ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Heslo aktualizováno"
+  },
+  "inlineSavedToVault": {
+    "message": "Uloženo do trezoru"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Aktualizovat heslo?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Uložit heslo?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Hlavní heslo pro uložení"
+  },
+  "inlineNeverOnSite": {
+    "message": "Nikdy na tomto webu"
+  },
+  "inlineNotNow": {
+    "message": "Teď ne"
+  },
+  "genNoPasswordField": {
+    "message": "Pole pro heslo nebylo nalezeno."
+  },
+  "genTitle": {
+    "message": "Návrh silného hesla"
+  },
+  "genSubCopy": {
+    "message": "Vyplní, zkopíruje do schránky a uloží při registraci"
+  },
+  "genSubNoCopy": {
+    "message": "Vyplní a uloží při registraci"
+  },
+  "genUsePasswordTitle": {
+    "message": "Použít toto heslo"
+  },
+  "genFilled": {
+    "message": "Vyplněno"
+  },
+  "genFilledAndCopied": {
+    "message": "Vyplněno a zkopírováno"
+  },
+  "genUse": {
+    "message": "Použít"
+  },
+  "otpClickToFill": {
+    "message": "Kliknutím vyplníte"
+  },
+  "otpNoCodeField": {
+    "message": "Na stránce nebylo nalezeno pole pro kód."
+  },
+  "otpFilled": {
+    "message": "Kód vyplněn"
+  },
+  "otpTitle": {
+    "message": "Kód dvoufázového ověření"
+  },
+  "otpMasterPwToView": {
+    "message": "Hlavní heslo pro zobrazení kódu"
+  },
+  "pkSavedToVault": {
+    "message": "Přístupový klíč uložen do trezoru"
+  },
+  "pkSignedIn": {
+    "message": "Přihlášeno přístupovým klíčem"
+  },
+  "pkSavePrompt": {
+    "message": "Uložit přístupový klíč?"
+  },
+  "pkSignInTitle": {
+    "message": "Přihlásit se přístupovým klíčem"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · trezor uzamčen"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Hlavní heslo"
+  },
+  "pkSaveDescription": {
+    "message": "Přístupový klíč je zašifrován, uložen do trezoru a synchronizován mezi vašimi zařízeními."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Použít jiné zařízení"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "V trezoru není přístupový klíč pro tento web."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Použít jiné zařízení nebo bezpečnostní klíč"
+  },
+  "totpSecondsLeft": {
+    "message": "Zbývá $1 s"
+  },
+  "totpSecondsShort": {
+    "message": "$1 s"
+  },
+  "totpCopyCode": {
+    "message": "Kopírovat kód 2FA"
+  },
+  "storageLocalTitle": {
+    "message": "Toto zařízení"
+  },
+  "storageLocalSub": {
+    "message": "Bez synchronizace"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Soukromý repozitář"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / vlastní server"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Desktop"
+  },
+  "storageDesktopSub": {
+    "message": "Synchronizace s místním serverem"
+  },
+  "storageLocalNotice": {
+    "message": "Trezor je zašifrovaně uložen pouze v tomto prohlížeči. Nesynchronizuje se s jinými zařízeními; vymazání dat prohlížeče trezor smaže."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Soukromý repozitář"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Detailní token"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: čtení a zápis"
+  },
+  "storageBranchLabel": {
+    "message": "Větev"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "Adresa GitLab"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Soukromý projekt"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Přístupový token projektu"
+  },
+  "storageGitlabTokenHint": {
+    "message": "rozsah api, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "Adresa složky"
+  },
+  "storageUsernameLabel": {
+    "message": "Uživatelské jméno"
+  },
+  "storagePasswordLabel": {
+    "message": "Heslo"
+  },
+  "storageWebdavPassHint": {
+    "message": "pokud možno heslo aplikace"
+  },
+  "storageDesktopNotice": {
+    "message": "Když je desktopová aplikace zavřená, funguje dál s místní šifrovanou mezipamětí; po otevření se automaticky synchronizuje."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "Adresa místního serveru"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Párovací token"
+  },
+  "storageOptionalHint": {
+    "message": "volitelné"
+  },
+  "storageCurrentBadge": {
+    "message": "Aktuální"
+  },
+  "storageOriginDenied": {
+    "message": "Přístup k $1 byl odepřen."
+  },
+  "storageChangeTitle": {
+    "message": "Změnit úložiště"
+  },
+  "storageCurrentLabel": {
+    "message": "Aktuální:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Přesunout trezor do $1?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "Synchronizace bude vypnuta; trezor zůstane jen na tomto zařízení. Šifrovaná kopie ve starém úložišti nebude smazána."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Všechny šifrované položky se nahrají do nového úložiště. Kopie ve starém nebude smazána; ostatní zařízení bude nutné připojit k novému úložišti."
+  },
+  "storageMoveAction": {
+    "message": "Přesunout"
+  },
+  "storageMasterPwHint": {
+    "message": "pro potvrzení"
+  },
+  "storageMoving": {
+    "message": "Přesouvání…"
+  },
+  "storageMoveButton": {
+    "message": "Přesunout trezor"
+  },
+  "resetDeviceTitle": {
+    "message": "Obnovit toto zařízení?"
+  },
+  "resetDeviceMsg": {
+    "message": "Místní mezipaměť a nastavení na tomto zařízení budou smazány. Trezor ve vzdáleném úložišti zůstane beze změny; můžete se znovu připojit se stejným nastavením a hlavním heslem."
+  },
+  "vaultLocked": {
+    "message": "Trezor uzamčen"
+  },
+  "desktopOnline": {
+    "message": "● Desktopový server připojen"
+  },
+  "desktopOffline": {
+    "message": "○ Desktop offline (místní mezipaměť)"
+  },
+  "derivingKey": {
+    "message": "Odvozování klíče (600 000 kol PBKDF2)…"
+  },
+  "resetThisDevice": {
+    "message": "Obnovit toto zařízení"
+  },
+  "setupPasswordsMismatch": {
+    "message": "Hesla se neshodují."
+  },
+  "setupZeroKnowledge": {
+    "message": "Správce hesel s nulovou znalostí"
+  },
+  "setupStorageLocation": {
+    "message": "Umístění úložiště"
+  },
+  "setupCryptoNote": {
+    "message": "Všechna data se šifrují na vašem zařízení."
+  },
+  "setupTitle": {
+    "message": "Nastavení $1"
+  },
+  "setupNewVault": {
+    "message": "Nový trezor"
+  },
+  "setupExistingVault": {
+    "message": "Existující trezor"
+  },
+  "setupMasterPwHint": {
+    "message": "alespoň 12 znaků"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Hlavní heslo (znovu)"
+  },
+  "setupMasterPwWarning": {
+    "message": "Hlavní heslo se nikam neodesílá a nelze ho obnovit. Pokud ho zapomenete, k datům se nedostanete."
+  },
+  "setupDerivingKey": {
+    "message": "Odvozování klíče…"
+  },
+  "setupCreateVault": {
+    "message": "Vytvořit trezor"
+  },
+  "setupConnectVault": {
+    "message": "Připojit k trezoru"
+  },
+  "healthTitle": {
+    "message": "Zdraví hesel"
+  },
+  "healthAnalyzedCount": {
+    "message": "Analyzováno $1 položek"
+  },
+  "healthWeakTitle": {
+    "message": "Slabá hesla ($1)"
+  },
+  "healthNoWeak": {
+    "message": "Nebyla nalezena žádná slabá hesla."
+  },
+  "healthReusedTitle": {
+    "message": "Opakovaná hesla ($1 skupin)"
+  },
+  "healthNoReused": {
+    "message": "Všechna hesla jsou jedinečná."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 účtů používá stejné heslo"
+  },
+  "healthMissing2faTitle": {
+    "message": "Chybí 2FA ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "Všechny účty mají 2FA nebo přístupový klíč."
+  },
+  "healthEditArrow": {
+    "message": "Upravit →"
+  },
+  "editorNotTotpQr": {
+    "message": "Nalezený QR kód není kód 2FA (otpauth)."
+  },
+  "editorNoActiveTab": {
+    "message": "Aktivní karta nebyla nalezena."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Název"
+  },
+  "editorRemoveFavorite": {
+    "message": "Odebrat z oblíbených"
+  },
+  "editorAddFavorite": {
+    "message": "Přidat do oblíbených"
+  },
+  "editorUsernameLabel": {
+    "message": "Uživatelské jméno"
+  },
+  "editorGeneratePassword": {
+    "message": "Vygenerovat heslo"
+  },
+  "editorWebsitesLabel": {
+    "message": "Weby"
+  },
+  "editorWebsitesHint": {
+    "message": "jedna adresa na řádek"
+  },
+  "editorTotpLabel": {
+    "message": "Dvoufázové ověření"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// nebo Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "Naskenovat QR z obrazovky"
+  },
+  "editorScanQrPage": {
+    "message": "Naskenovat QR kód na stránce"
+  },
+  "editorPickQrPage": {
+    "message": "nebo vyberte QR na stránce / ohraničte oblast kolem něj"
+  },
+  "editorNotesLabel": {
+    "message": "Poznámky"
+  },
+  "editorAddToVault": {
+    "message": "Přidat do trezoru"
+  },
+  "filterAll": {
+    "message": "Všechny položky"
+  },
+  "filterFav": {
+    "message": "Oblíbené"
+  },
+  "filterTotp": {
+    "message": "Dvoufázové ověření"
+  },
+  "filterTrash": {
+    "message": "Koš"
+  },
+  "sortUpdated": {
+    "message": "Naposledy upraveno"
+  },
+  "sortTitle": {
+    "message": "Podle názvu"
+  },
+  "sortCreated": {
+    "message": "Vytvořeno"
+  },
+  "relJustNow": {
+    "message": "právě teď"
+  },
+  "detailRestore": {
+    "message": "Obnovit"
+  },
+  "detailPermanentDelete": {
+    "message": "Trvale smazat"
+  },
+  "detailMore": {
+    "message": "Další"
+  },
+  "detailCopyPassword": {
+    "message": "Kopírovat heslo"
+  },
+  "detailUsername": {
+    "message": "Uživatelské jméno"
+  },
+  "detailPasskey": {
+    "message": "Přístupový klíč"
+  },
+  "detailTotp": {
+    "message": "Jednorázový kód"
+  },
+  "detailPasswordStrength": {
+    "message": "Síla hesla"
+  },
+  "detailWebsite": {
+    "message": "Web"
+  },
+  "detailOpenInNewTab": {
+    "message": "Otevřít na nové kartě"
+  },
+  "detailPasswordHistory": {
+    "message": "Historie hesel ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Kliknutím zkopírujete"
+  },
+  "detailLastModified": {
+    "message": "Naposledy upraveno"
+  },
+  "detailCreated": {
+    "message": "Vytvořeno"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "Trvale smazat \"$1\"?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "Přesunout \"$1\" do koše?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "Položka bude trvale smazána. Tuto akci nelze vrátit."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "Položka bude přesunuta do koše; později ji můžete obnovit nebo trvale smazat."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "Přesunout do koše"
+  },
+  "ctxFillPage": {
+    "message": "Vyplnit na stránce"
+  },
+  "ctxCopyUsername": {
+    "message": "Kopírovat uživatelské jméno"
+  },
+  "ctxCopyTotp": {
+    "message": "Kopírovat kód 2FA"
+  },
+  "ctxOpenSite": {
+    "message": "Otevřít web"
+  },
+  "vaultNewEntry": {
+    "message": "Nová položka"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Hledat položky"
+  },
+  "vaultMenu": {
+    "message": "Nabídka"
+  },
+  "vaultDesktopConnected": {
+    "message": "Desktop připojen"
+  },
+  "vaultLastSync": {
+    "message": "Poslední synchronizace $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Zatím nesynchronizováno"
+  },
+  "vaultSyncNow": {
+    "message": "Synchronizovat"
+  },
+  "vaultLock": {
+    "message": "Zamknout"
+  },
+  "vaultSettings": {
+    "message": "Nastavení"
+  },
+  "vaultAutoSubmit": {
+    "message": "Po vyplnění automaticky odeslat"
+  },
+  "vaultFilterAria": {
+    "message": "Filtr"
+  },
+  "vaultTagsGroup": {
+    "message": "Štítky"
+  },
+  "vaultSortAria": {
+    "message": "Řadit"
+  },
+  "vaultSortTitle": {
+    "message": "Řazení: $1"
+  },
+  "vaultForThisSite": {
+    "message": "Pro tento web"
+  },
+  "vaultResultsCount": {
+    "message": "Výsledky · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Žádné odpovídající položky"
+  },
+  "vaultNoEntries": {
+    "message": "Zatím žádné položky"
+  },
+  "vaultTabGenerator": {
+    "message": "Vygenerovat heslo"
+  },
+  "vaultTabSecurity": {
+    "message": "Zabezpečení"
+  },
+  "vaultGenSubtitle": {
+    "message": "Generováno na vašem zařízení s kryptografickou náhodností"
+  },
+  "vaultSelectEntry": {
+    "message": "Vyberte položku"
+  },
+  "vaultOrAddNew": {
+    "message": "nebo přidejte novou pomocí +"
+  },
+  "optionsCloseTab": {
+    "message": "Zavřít kartu"
+  },
+  "settingsBackToVault": {
+    "message": "← Zpět do trezoru"
+  },
+  "settingsTabGeneral": {
+    "message": "Obecné"
+  },
+  "settingsTabSecurity": {
+    "message": "Zabezpečení"
+  },
+  "settingsTabImport": {
+    "message": "Import"
+  },
+  "settingsTabExport": {
+    "message": "Export"
+  },
+  "settingsTabStorage": {
+    "message": "Úložiště"
+  },
+  "settingsTabDevice": {
+    "message": "Zařízení"
+  },
+  "autoLockNever": {
+    "message": "Do zamknutí (vyp.)"
+  },
+  "autoLock1m": {
+    "message": "1 minuta"
+  },
+  "autoLock5m": {
+    "message": "5 minut"
+  },
+  "autoLock15m": {
+    "message": "15 minut"
+  },
+  "autoLock30m": {
+    "message": "30 minut"
+  },
+  "autoLock60m": {
+    "message": "60 minut"
+  },
+  "clipOff": {
+    "message": "Vyp."
+  },
+  "clip15s": {
+    "message": "15 sekund"
+  },
+  "clip30s": {
+    "message": "30 sekund"
+  },
+  "clip60s": {
+    "message": "60 sekund"
+  },
+  "settingsImportEmpty": {
+    "message": "V souboru nebyly nalezeny žádné položky k importu."
+  },
+  "settingsImportSuccess": {
+    "message": "Úspěšně importováno $1 položek."
+  },
+  "settingsNewPwTooShort": {
+    "message": "Nové hlavní heslo musí mít alespoň 12 znaků."
+  },
+  "settingsNewPwMismatch": {
+    "message": "Nová hesla se neshodují."
+  },
+  "settingsRekeySuccess": {
+    "message": "Hlavní heslo bylo změněno a trezor znovu zašifrován."
+  },
+  "settingsResetMsg": {
+    "message": "Šifrovaná mezipaměť a relace v prohlížeči budou vymazány. Trezor ve vzdáleném úložišti (GitHub, GitLab, WebDAV nebo Desktop) nebude smazán; u místního trezoru budou položky trvale smazány."
+  },
+  "settingsResetConfirm": {
+    "message": "Obnovit zařízení"
+  },
+  "settingsLocalVault": {
+    "message": "Místní trezor"
+  },
+  "settingsTheme": {
+    "message": "Motiv"
+  },
+  "settingsThemeAuto": {
+    "message": "Automaticky"
+  },
+  "settingsThemeDark": {
+    "message": "Tmavý"
+  },
+  "settingsThemeLight": {
+    "message": "Světlý"
+  },
+  "settingsAutofill": {
+    "message": "Automatické vyplňování"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Vyplňovat přihlašovací údaje"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Rychle vyplňte uložená uživatelská jména a hesla kartou na stránce."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "Vyplňovat 2FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Automaticky navrhovat jednorázové kódy v polích dvoufázového ověření."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "Automaticky kopírovat kód 2FA"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "Po vyplnění přihlášení zkopírovat kód 2FA do schránky, pokud existuje."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Po vyplnění jména a hesla automaticky kliknout na tlačítko přihlášení."
+  },
+  "settingsAutoSave": {
+    "message": "Automatické ukládání"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Zobrazovat výzvu k uložení a aktualizaci"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Při zjištění nového přihlášení nebo změny hesla se zeptat na uložení do trezoru."
+  },
+  "settingsAutoSuggest": {
+    "message": "Návrhy hesel"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Navrhovat hesla při registraci"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "U polí pro nové heslo zobrazit kartu generátoru silných hesel."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Kopírovat vygenerované heslo"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Hesla vyplněná generátorem na stránce automaticky zkopírovat do schránky."
+  },
+  "settingsPasskeys": {
+    "message": "Přístupové klíče"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Ukládat přístupové klíče"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Nabídnout uložení do trezoru, když web vytváří nový přístupový klíč."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Přihlášení přístupovým klíčem"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Nabídnout přihlášení jedním kliknutím uloženými přístupovými klíči."
+  },
+  "settingsAppearance": {
+    "message": "Vzhled"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Zobrazovat ikony webů (favicony)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Zobrazovat ikony webů z místní mezipaměti prohlížeče."
+  },
+  "settingsPauseListTitle": {
+    "message": "Seznam pozastavení"
+  },
+  "settingsPauseListSub": {
+    "message": "Domény, kde nefunguje automatické vyplňování, návrhy ani ukládání"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "Přidat doménu"
+  },
+  "settingsRemoveHostAria": {
+    "message": "Odebrat $1"
+  },
+  "settingsShortcuts": {
+    "message": "Klávesové zkratky"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Nepřiřazeno"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Nastavit zkratky"
+  },
+  "settingsAutoLock": {
+    "message": "Automatické zamykání"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "Trezor zůstane odemčený, dokud ho nezamknete (i po zavření prohlížeče)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "Trezor se automaticky zamkne po nastavené době nečinnosti."
+  },
+  "settingsAutoLockAria": {
+    "message": "Doba do automatického zamknutí"
+  },
+  "settingsClipboardClear": {
+    "message": "Automaticky vymazat schránku"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Zkopírovaná hesla a kódy TOTP se po uplynutí doby ze schránky odstraní."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Doba do vymazání schránky"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Změnit hlavní heslo"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Současné hlavní heslo"
+  },
+  "settingsNewMasterPw": {
+    "message": "Nové hlavní heslo"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Nové heslo (znovu)"
+  },
+  "settingsImportTitle": {
+    "message": "Import z jiného správce hesel"
+  },
+  "settingsImportDesc": {
+    "message": "Vyberte exportní soubor z Proton Pass (CSV nebo nešifrovaný JSON), Bitwarden, Chrome / Edge nebo Open Password. Kódy TOTP a štítky se importují automaticky."
+  },
+  "settingsChooseFile": {
+    "message": "Vybrat soubor (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Exportovat trezor ($1 položek)"
+  },
+  "settingsExportDesc": {
+    "message": "Všechny položky se stáhnou jako nešifrovaný soubor CSV nebo JSON. Uložte ho na bezpečné místo."
+  },
+  "settingsDownloadCsv": {
+    "message": "Stáhnout jako CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "Stáhnout jako JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Úložiště a synchronizace"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "Trezor můžete přesunout na GitHub, GitLab, WebDAV, Desktop nebo do místního úložiště."
+  },
+  "settingsDangerZone": {
+    "message": "Nebezpečná zóna"
+  },
+  "settingsResetDesc": {
+    "message": "Vymaže místní mezipaměť a uloženou konfiguraci v prohlížeči."
+  },
+  "errMasterPwMin": {
+    "message": "Hlavní heslo musí mít alespoň 12 znaků."
+  },
+  "errLocalOnlyNew": {
+    "message": "Možnost „Toto zařízení“ lze použít jen při vytváření nového trezoru."
+  },
+  "errNoWriteAccess": {
+    "message": "Tento účet nemá oprávnění k zápisu do úložiště."
+  },
+  "errNoWriteAccessNew": {
+    "message": "Tento účet nemá oprávnění k zápisu do nového úložiště."
+  },
+  "errTargetVaultExists": {
+    "message": "Ve vybraném úložišti už trezor existuje. Vyberte prázdný repozitář nebo složku."
+  },
+  "errEntryNotFound": {
+    "message": "Položka nebyla nalezena."
+  },
+  "errTabUrlReadFailed": {
+    "message": "Adresu karty se nepodařilo přečíst. Obnovte stránku a zkuste to znovu."
+  },
+  "errEntrySiteMismatch": {
+    "message": "Tato položka neodpovídá adrese aktuálního webu."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "Z bezpečnostních důvodů funguje automatické vyplňování jen na stránkách HTTPS."
+  },
+  "errPasskeyNotFound": {
+    "message": "Přístupový klíč nebyl nalezen."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "Tento přístupový klíč není v seznamu povolených webem."
+  },
+  "errPageNotAutofillable": {
+    "message": "Na této stránce nelze vyplňovat."
+  },
+  "errAutoLockRange": {
+    "message": "Musí být 0 (vyp.) nebo 1 až 240 minut."
+  },
+  "errClipboardRange": {
+    "message": "Musí být 0 (vyp.) nebo 10 až 300 sekund."
+  },
+  "errInvalidDomain": {
+    "message": "Zadejte platnou doménu (např. example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "Tato položka nemá 2FA."
+  },
+  "errQrNotFoundInArea": {
+    "message": "Ve vybrané oblasti nebyl nalezen QR kód."
+  },
+  "errQrCaptureFailed": {
+    "message": "Snímek obrazovky se nepodařilo pořídit. Klikněte na ikonu rozšíření a zkuste to znovu."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "Snímek této stránky se nepodařilo pořídit. (Nefunguje na interních stránkách Chrome.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "Neplatná data snímku obrazovky."
+  },
+  "errBackgroundNoResponse": {
+    "message": "Služba na pozadí neodpovídá."
+  },
+  "qrPickerTip": {
+    "message": "Klikněte na QR kód nebo vyberte oblast · Esc zruší"
+  },
+  "vaultDefaultName": {
+    "message": "Osobní"
+  },
+  "errVaultDefaultRemove": {
+    "message": "První trezor lze odebrat jen obnovením zařízení."
+  },
+  "vaultsTitle": {
+    "message": "Trezory"
+  },
+  "vaultsAdd": {
+    "message": "Přidat trezor"
+  },
+  "vaultsAddHint": {
+    "message": "Připojte další trezor, například týmový trezor sdílený ve stejném úložišti."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Název trezoru, např. Tým"
+  },
+  "vaultsRemove": {
+    "message": "Odebrat z tohoto zařízení"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "Odebrat „$NAME$“ z tohoto zařízení? Data v jeho úložišti nebudou smazána.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Přejmenovat"
+  },
+  "vaultsNotSetUp": {
+    "message": "Nenastaveno"
+  },
+  "vaultsCancelAdd": {
+    "message": "Zrušit"
+  },
+  "vaultsActive": {
+    "message": "Aktivní"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "Hledat ve všech trezorech"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "Při přepnutí zůstanou ostatní trezory odemčené a přihlašovací údaje se vyplňují ze všech odemčených trezorů."
+  },
+  "inlineSaveLogin": {
+    "message": "Uložit přihlášení"
+  },
+  "inlineUpdateLogin": {
+    "message": "Aktualizovat přihlášení"
+  },
+  "inlineVault": {
+    "message": "Trezor"
+  },
+  "inlinePasswordLabel": {
+    "message": "Heslo"
+  },
+  "inlineMoreOptions": {
+    "message": "Další možnosti"
+  },
+  "vaultsAll": {
+    "message": "Vše"
+  },
+  "vaultsOpen": {
+    "message": "Odemčeno"
+  },
+  "vaultsLocked": {
+    "message": "Zamčeno"
+  },
+  "vaultsCount": {
+    "message": "Položky: $1"
+  },
+  "vaultsSwitchTo": {
+    "message": "Přepnout"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Trezory připojené k tomuto zařízení. Nové položky se ukládají do výchozího trezoru, pokud nevyberete jiný. Každý trezor má vlastní úložiště a hlavní heslo; ostatní nastavení jsou společná."
+  },
+  "vaultsBehavior": {
+    "message": "Chování"
+  },
+  "vaultsCountDevice": {
+    "message": "Trezory na tomto zařízení: $1"
+  },
+  "vaultsDefault": {
+    "message": "Výchozí"
+  },
+  "vaultsMakeDefault": {
+    "message": "Nastavit jako výchozí"
+  },
+  "pkSaveTo": {
+    "message": "Uložit přístupový klíč"
+  },
+  "inlineAccount": {
+    "message": "Účet"
+  },
+  "inlineSite": {
+    "message": "Web"
+  },
+  "detailEmail": {
+    "message": "E-mail"
+  },
+  "editorPasskeysLabel": {
+    "message": "Přístupové klíče"
+  },
+  "editorPasskeysHint": {
+    "message": "Odebrání se projeví po uložení. Chcete-li klíč přidat, otevřete web a vytvořte přístupový klíč v nastavení účtu; automaticky se uloží sem."
+  },
+  "editorPasskeysEmpty": {
+    "message": "Tento účet nemá přístupové klíče"
+  },
+  "editorPasskeyRemove": {
+    "message": "Odebrat přístupový klíč"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "Tento přístupový klíč už nebude pro $1 fungovat přes Open Password. Odeberte ho také v nastavení účtu na webu."
+  },
+  "editorPasskeyAdd": {
+    "message": "Otevřít web a přidat přístupový klíč"
+  },
+  "emptyVaultTitle": {
+    "message": "Vyprázdnit trezor"
+  },
+  "emptyVaultDesc": {
+    "message": "Trvale smaže všechny položky v trezoru včetně koše. Synchronizované úložiště se také vyprázdní."
+  },
+  "emptyVaultButton": {
+    "message": "Vyprázdnit…"
+  },
+  "emptyStepWarn": {
+    "message": "Upozornění"
+  },
+  "emptyStepName": {
+    "message": "Název trezoru"
+  },
+  "emptyStepPassword": {
+    "message": "Hlavní heslo"
+  },
+  "emptyWarn1": {
+    "message": "Všechna přihlášení, poznámky, kódy 2FA a přístupové klíče v tomto trezoru budou trvale smazány."
+  },
+  "emptyWarn2": {
+    "message": "Smazání se synchronizuje s úložištěm, takže o tyto položky přijdou i ostatní zařízení a členové týmu."
+  },
+  "emptyWarn3": {
+    "message": "Tuto akci nelze vrátit. Pokud byste mohli něco potřebovat, nejprve exportujte zálohu."
+  },
+  "emptyTypeName": {
+    "message": "Pro pokračování zadejte název trezoru: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Pro potvrzení zadejte hlavní heslo trezoru $1."
+  },
+  "emptyNext": {
+    "message": "Další"
+  },
+  "emptyConfirm": {
+    "message": "Vyprázdnit trezor"
+  },
+  "emptyNameMismatch": {
+    "message": "Název trezoru se neshoduje."
+  },
+  "emptyVaultDone": {
+    "message": "Trezor byl vyprázdněn."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Obnovit favicony"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Znovu načte ikony webů. Pocházejí z mezipaměti Chrome; pokud ikona stále chybí, web jednou navštivte."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Favicony obnoveny."
+  },
+  "settingsLanguage": {
+    "message": "Jazyk"
+  },
+  "settingsLanguageDesc": {
+    "message": "Jazyk rozhraní rozšíření."
+  },
+  "settingsLanguageAuto": {
+    "message": "Automaticky (jazyk prohlížeče)"
+  }
+}

@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM in PBKDF2: kako deluje šifriranje, ki varuje vaš trezor"
+description: "Kako vaše glavno geslo postane ključ, čemu služi 600.000 krogov in kako AES-256-GCM varuje vaš trezor, razloženo s preprostimi besedami."
+date: 2026-11-03
+tags: [šifriranje, varnost, tehnično]
+---
+
+Upravitelji gesel se pogosto prodajajo z izrazi, kot je »vojaško šifriranje«, pri čemer le redko pojasnijo, kaj to pomeni. Tukaj je opisano, kako Open Password varuje vaš trezor v dveh korakih: najprej se izpelje ključ, nato se trezor šifrira.
+
+## 1. korak: pretvorba glavnega gesla v ključ (PBKDF2)
+
+Vaše glavno geslo se ne uporabi neposredno kot šifrirni ključ. Najprej se pretvori v ključ z algoritmom, imenovanim PBKDF2. PBKDF2 to delo namenoma ponovi **velikokrat**; v Open Password je to število **600.000 krogov**.
+
+Zakaj toliko? Če se napadalec dokoplje do datoteke vašega trezorja, lahko le poskuša uganiti vaše glavno geslo. S 600.000 krogi dela na poskus se število ugibanj, ki jih lahko opravi vsako sekundo, močno zmanjša. Za vas pa je to zakasnitev, ki je pri odpiranju trezorja sploh ne opazite.
+
+<Callout>
+OWASP priporoča najmanj 600.000 krogov za PBKDF2-HMAC-SHA256. Krogi upočasnijo napad, vendar sami po sebi ne morejo rešiti šibkega glavnega gesla; vaše glavno geslo mora biti še vedno dolgo.
+</Callout>
+
+## 2. korak: šifriranje trezorja (AES-256-GCM)
+
+Z izpeljanim ključem se trezor šifrira z uporabo **AES-256-GCM**:
+
+- **AES** je najbolj razširjen standard šifriranja na svetu.
+- **256** je dolžina ključa (256 bitov). Glede na današnje znanje ga z grobo silo ni mogoče praktično zlomiti.
+- Način **GCM** poleg šifriranja podatkov **preverja tudi, ali so bili spremenjeni**. Če nekdo poseže v šifrirani trezor, se to opazi ob odpiranju.
+
+## Vse poteka v vaši napravi
+
+Oba koraka potekata v vaši napravi. V shrambo gredo samo šifrirane datoteke, pa naj bo to vaš brskalnik, GitHub ali vaš lasten strežnik. Vaše glavno geslo nikoli ne zapusti vaše naprave in se nikjer ne shrani.
+
+## Povzetek
+
+PBKDF2 upočasni ugibanje vašega glavnega gesla, AES-256-GCM pa naredi vaš trezor neberljiv in odporen proti neopaženim spremembam. Skupaj poskrbita, da ga ne more odpreti nihče razen vas.

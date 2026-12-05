@@ -1,0 +1,39 @@
+---
+title: "Hvad er en adgangsnøgle (passkey), og hvordan virker den? En kort guide til login uden adgangskode"
+description: "En adgangsnøgle lader dig logge ind uden at skrive en adgangskode og modstår phishing. Her er, hvordan den virker, hvorfor den er sikrere, og hvor den gemmes."
+date: 2026-11-24
+tags: [adgangsnøgler, sikkerhed, guide]
+---
+
+Adgangsnøgler (passkeys) er en loginmetode, der er skabt til at erstatte adgangskoder. De bygger på WebAuthn-standarden, som bakkes op af FIDO Alliance og de store teknologiselskaber, og mange store websteder understøtter dem allerede.
+
+## Kort fortalt: hvad er en adgangsnøgle?
+
+En adgangsnøgle er en digital nøgle, du bruger til et websted **i stedet for en adgangskode**. Du skriver den ikke, husker den ikke og skriver den ikke ned. Når du logger ind, beder din enhed dig om at bekræfte med fingeraftryk, ansigtsgenkendelse eller din enhedslås, og så klarer nøglen resten.
+
+## Hvordan virker det?
+
+En adgangsnøgle bruger asymmetrisk kryptografi og består af to dele:
+
+- **Den offentlige nøgle** gives til webstedet. Selv hvis den lækkes, er den værdiløs alene.
+- **Den private nøgle** bliver på din enhed eller i din adgangskodeadministrator og sendes aldrig til webstedet.
+
+Når du logger ind, sender webstedet en "udfordring" (challenge), din enhed signerer den med den private nøgle, og webstedet kontrollerer signaturen med den offentlige nøgle. Fordi der ikke findes nogen delt hemmelighed, kan en angriber, der stjæler webstedets database, stadig ikke logge ind som dig.
+
+## Hvorfor er det sikrere end en adgangskode?
+
+1. **Modstandsdygtig over for phishing:** en adgangsnøgle virker kun på det domæne, den blev oprettet til. Du kan ikke komme til at give den til et falsk websted "ved en fejl".
+2. **Umulig at gætte:** intet i den er fundet på af et menneske.
+3. **Aldrig genbrugt:** der oprettes en særskilt nøgle for hvert websted.
+
+<Callout>
+Adgangsnøgler er langt sikrere end adgangskoder, men ikke alle websteder understøtter dem endnu. Vi kommer til at bruge begge dele side om side i et stykke tid.
+</Callout>
+
+## Hvor gemmes mine adgangsnøgler?
+
+Det afhænger af den app, du bruger. Open Password opretter adgangsnøgler, logger ind med dem og opbevarer dem side om side med dine adgangskoder i den samme boks. Boksen krypteres på din enhed og ligger dér, hvor du vælger: i din browser, i et privat GitHub- eller GitLab-repository, på din egen WebDAV-server eller i skrivebordsappen.
+
+## Opsummering
+
+En adgangsnøgle er en adgangskodefri og phishing-resistent måde at logge ind på. At skifte til adgangsnøgler på websteder, der understøtter dem, er en af de nemmeste måder at gøre dine konti mere sikre på.

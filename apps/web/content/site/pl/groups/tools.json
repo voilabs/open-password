@@ -1,0 +1,209 @@
+{
+  "slug": "tools",
+  "title": "Narzędzia",
+  "menuIntro": "Generuj hasła, sprawdzaj wycieki, twórz kody 2FA lub szyfrowane notatki. Wszystko działa wyłącznie w Twojej przeglądarce.",
+  "metaTitle": "Darmowe narzędzia do haseł i bezpieczeństwa | Open Password",
+  "metaDescription": "Generator passphrase, sprawdzanie haseł w wyciekach, analiza siły hasła, generator kodów 2FA i QR, szyfrowanie tekstu AES-256-GCM oraz generator nazw użytkowników. Wszystko w przeglądarce.",
+  "h1": "Narzędzia bezpieczeństwa działające w przeglądarce.",
+  "lead": "Bez serwera, bez zapisu, bez przesyłania danych. Praktyczne narzędzia do codziennej ochrony haseł i kont.",
+  "items": [
+    {
+      "slug": "passphrase-generator",
+      "title": "Generator passphrase",
+      "short": "Generuj łatwe do zapamiętania, silne hasła główne oparte na słowach.",
+      "metaTitle": "Generator passphrase (haseł ze słów) | Open Password",
+      "metaDescription": "Generuj wielosłowe, łatwe do zapamiętania i trudne do złamania hasła główne z kryptograficzną losowością. Z szacowaniem entropii i czasu złamania.",
+      "h1": "Generator passphrase.",
+      "lead": "Twórz hasła główne z losowo wybranych słów — łatwe do wpisania, ale niemożliwe do odgadnięcia.",
+      "sections": [
+        {
+          "h": "Dlaczego słowa zamiast losowych liter?",
+          "p": "Musisz zapamiętać jedno hasło główne. Passphrase złożony z 6 losowych słów jest znacznie łatwiejszy do zapamiętania niż skomplikowane 12-znakowe hasło, a matematycznie ma wyższą entropię."
+        },
+        {
+          "h": "Kryptograficznie losowy wybór",
+          "p": "Każde słowo jest wybierane z równym prawdopodobieństwem za pomocą generatora crypto.getRandomValues w przeglądarce. W przeciwieństwie do zdań wymyślanych przez ludzi między słowami nie ma żadnych powiązań znaczeniowych."
+        },
+        {
+          "h": "Gdzie używać takiego hasła głównego?",
+          "p": "Metoda passphrase świetnie sprawdza się jako hasło główne do menedżera haseł, szyfrowania dysku (FileVault, BitLocker) czy podstawowego konta e-mail."
+        }
+      ],
+      "faq": [
+        [
+          "Z ilu słów passphrase uznaje się za bezpieczny?",
+          "Do codziennych kont wystarczą 4–5 słów; w przypadku krytycznych danych, takich jak hasło główne menedżera haseł, zaleca się co najmniej 5–6 słów."
+        ],
+        [
+          "Czy lepsze są polskie czy angielskie słowa?",
+          "Oba rozwiązania mogą być bezpieczne; najważniejsze jest, aby słowa były wybierane w pełni losowo z odpowiednio obszernej listy."
+        ]
+      ]
+    },
+    {
+      "slug": "breached-password-checker",
+      "title": "Sprawdzanie haseł w wyciekach",
+      "short": "Sprawdź, czy Twoje hasło pojawiło się w wyciekach danych, bez wysyłania go.",
+      "metaTitle": "Sprawdzanie haseł w wyciekach (k-anonimowość) | Open Password",
+      "metaDescription": "Sprawdź z zachowaniem prywatności, czy Twoje hasło znajduje się w znanych wyciekach danych dzięki protokołowi k-anonimowości Have I Been Pwned.",
+      "h1": "Sprawdzanie haseł w wyciekach.",
+      "lead": "Przeszukuj bazy wycieków danych bez wysyłania hasła na jakikolwiek serwer — wyłącznie za pomocą 5-znakowego prefiksu skrótu.",
+      "sections": [
+        {
+          "h": "Jak działa k-anonimowość?",
+          "p": "Twoja przeglądarka oblicza skrót SHA-1 hasła i wysyła na serwer wyłącznie jego pierwsze 5 znaków. Serwer zwraca wszystkie skróty z wycieków zaczynające się od tych 5 znaków, a dopasowanie sprawdzane jest w całości na Twoim urządzeniu."
+        },
+        {
+          "h": "Co zrobić, jeśli hasło pojawiło się w wycieku?",
+          "p": "Natychmiast zmień to hasło na unikalne i silne we wszystkich serwisach, w których go używasz. Atakujący automatycznie testują hasła z wycieków na innych stronach."
+        },
+        {
+          "h": "Czy brak wyniku w wycieku oznacza pełne bezpieczeństwo?",
+          "p": "Nie. Krótkie lub przewidywalne hasło może jeszcze nie widnieć na listach wycieków, ale nadal może zostać łatwo złamane metodą siłową (brute force)."
+        }
+      ],
+      "faq": [
+        [
+          "Czy wpisanie tutaj prawdziwego hasła jest bezpieczne?",
+          "Tak; dzięki protokołowi k-anonimowości samo hasło ani jego pełny skrót nigdy nie opuszczają Twojego urządzenia. Mimo to odświeżenie hasła po jego sprawdzeniu to zawsze dobry nawyk."
+        ],
+        [
+          "Skąd pochodzą dane?",
+          "Zapytania są kierowane do anonimowego punktu końcowego range w API Pwned Passwords serwisu Have I Been Pwned."
+        ]
+      ]
+    },
+    {
+      "slug": "password-strength-checker",
+      "title": "Analiza siły hasła",
+      "short": "Sprawdź entropię hasła, słabe wzorce i szacowany czas złamania.",
+      "metaTitle": "Analiza siły hasła i czasu złamania | Open Password",
+      "metaDescription": "Natychmiast sprawdź w przeglądarce, jak silne jest hasło pod względem długości, różnorodności znaków i znanych wzorców.",
+      "h1": "Analiza siły hasła.",
+      "lead": "Przetestuj na swoim urządzeniu, jak odporne jest hasło i jakie wzorce je osłabiają.",
+      "sections": [
+        {
+          "h": "Dlaczego długość jest ważniejsza niż wszystko inne?",
+          "p": "Każdy kolejny znak dodany do hasła wielokrotnie zwiększa liczbę możliwych kombinacji. Proste 16-znakowe hasło jest wielokrotnie silniejsze niż bardzo skomplikowane hasło o długości 8 znaków."
+        },
+        {
+          "h": "Jak znane wzorce osłabiają hasło?",
+          "p": "Sekwencje klawiaturowe (qwerty), powtarzające się litery, lata oraz popularne słowa są sprawdzane w słownikach do łamania haseł w pierwszej kolejności."
+        },
+        {
+          "h": "Inne hasło dla każdej strony",
+          "p": "Jeśli używasz nawet bardzo silnego hasła na wielu stronach, wyciek danych z jednego serwisu naraża wszystkie pozostałe konta."
+        }
+      ],
+      "faq": [
+        [
+          "Jaka jest idealna długość hasła?",
+          "Dla większości kont zaleca się co najmniej 16 znaków. Korzystając z menedżera haseł, nie musisz zapamiętywać długich haseł."
+        ],
+        [
+          "Czy wpisywane przeze mnie hasło jest zapisywane?",
+          "Nie. Całe obliczenie odbywa się w pamięci przeglądarki i znika po zamknięciu strony."
+        ]
+      ]
+    },
+    {
+      "slug": "totp-authenticator",
+      "title": "Generator kodów 2FA (TOTP) i QR",
+      "short": "Generuj na żywo kody 2FA i kody QR z tajnego klucza lub linku otpauth://.",
+      "metaTitle": "Generator kodów 2FA (TOTP) i kodów QR | Open Password",
+      "metaDescription": "Wygeneruj w przeglądarce 6-cyfrowy kod uwierzytelniania dwuskładnikowego 2FA na żywo oraz kod QR do zeskanowania z tajnego klucza Base32 lub URI otpauth://.",
+      "h1": "Generator kodów 2FA (TOTP) i QR.",
+      "lead": "Obliczaj na żywo kody uwierzytelniania dwuskładnikowego, weryfikuj kody i twórz kod QR do zeskanowania telefonem.",
+      "sections": [
+        {
+          "h": "Jak działa TOTP?",
+          "p": "Jednorazowe hasło oparte na czasie (TOTP) łączy współdzielony tajny klucz z bieżącym czasem Unix za pomocą algorytmu HMAC, generując co 30 sekund nowy 6-cyfrowy kod."
+        },
+        {
+          "h": "Kod QR i link otpauth://",
+          "p": "Po wpisaniu tajnego klucza narzędzie automatycznie tworzy standardowy link otpauth:// oraz kod QR do zeskanowania, dzięki czemu łatwo przeniesiesz konfigurację na zapasowe urządzenie."
+        },
+        {
+          "h": "Czym różni się od Open Password?",
+          "p": "To narzędzie służy do jednorazowych testów i weryfikacji. Na co dzień kody 2FA możesz przechowywać bezpośrednio w swoim sejfie Open Password obok haseł."
+        }
+      ],
+      "faq": [
+        [
+          "Dlaczego moje kody nie zgadzają się z kodem na serwerze?",
+          "Kody TOTP zależą od zegara systemowego urządzenia. Jeśli zegar komputera różni się o więcej niż kilka sekund, kody mogą się nie zgadzać."
+        ],
+        [
+          "Czy mój tajny klucz jest wysyłany na serwer?",
+          "Nie. Zarówno obliczenia HMAC, jak i rysowanie kodu QR odbywają się w całości w przeglądarce za pomocą Web Crypto API."
+        ]
+      ]
+    },
+    {
+      "slug": "aes-encryptor",
+      "title": "Szyfrowana notatka AES-256-GCM",
+      "short": "Szyfruj poufny tekst lub hasło w przeglądarce i bezpiecznie je udostępniaj.",
+      "metaTitle": "Szyfrowanie tekstu AES-256-GCM w przeglądarce | Open Password",
+      "metaDescription": "Zaszyfruj w przeglądarce dowolny tekst, kod odzyskiwania lub hasło przy użyciu PBKDF2 i AES-256-GCM i udostępnij tak, aby otworzyć mogły je tylko osoby znające hasło.",
+      "h1": "Szyfrowana notatka AES-256-GCM.",
+      "lead": "Zamiast wysyłać hasło lub tajną notatkę otwartym tekstem przez e-mail czy czat, zaszyfruj je w przeglądarce.",
+      "sections": [
+        {
+          "h": "Ten sam standard szyfrowania co w Open Password",
+          "p": "Podane hasło jest przekształcane w 256-bitowy klucz za pomocą PBKDF2-SHA256 w 600 000 rundach, a tekst jest szyfrowany algorytmem AES-256-GCM z losową solą."
+        },
+        {
+          "h": "Bezpieczny sposób udostępniania",
+          "p": "Zaszyfrowany wynik (OP1:…) możesz wysłać przez komunikator, a hasło współdzielenia przekazać telefonicznie lub innym kanałem."
+        },
+        {
+          "h": "Unikalna sól i IV przy każdym szyfrowaniu",
+          "p": "Nawet jeśli zaszyfrujesz ten sam tekst dwukrotnie tym samym hasłem, wynik będzie zupełnie inny, ponieważ za każdym razem generowana jest losowa sól i IV."
+        }
+      ],
+      "faq": [
+        [
+          "Czy ktoś inny może odszyfrować ten tekst?",
+          "Nikt, kto nie zna hasła współdzielenia, nie jest w stanie odszyfrować tekstu — nawet jeśli ma zaszyfrowany wynik."
+        ],
+        [
+          "Czy to narzędzie zapisuje teksty na serwerze?",
+          "Nie. Wszystkie dane powstałe w wyniku szyfrowania znajdują się bezpośrednio w tekście OP1:; nie ma żadnego serwera."
+        ]
+      ]
+    },
+    {
+      "slug": "username-generator",
+      "title": "Generator nazw użytkowników i aliasów",
+      "short": "Twórz unikalne nazwy użytkowników i adresy e-mail +alias dla każdej strony.",
+      "metaTitle": "Generator nazw użytkowników i aliasów e-mail | Open Password",
+      "metaDescription": "Generuj losowe nazwy użytkowników i adresy e-mail +alias przypisane do konkretnych usług, aby odizolować swoje konta.",
+      "h1": "Generator nazw użytkowników i aliasów.",
+      "lead": "Używanie tej samej nazwy użytkownika wszędzie łączy Twoje konta. Wygeneruj unikalną tożsamość dla każdej usługi.",
+      "sections": [
+        {
+          "h": "Dlaczego inna nazwa użytkownika na każdej stronie?",
+          "p": "Używanie tej samej nazwy użytkownika na wielu platformach ułatwia powiązanie Twoich profili z różnych serwisów oraz przeprowadzanie ataków phishingowych."
+        },
+        {
+          "h": "Sztuczka z adresem e-mail +alias",
+          "p": "Adresy w formacie nazwa+serwis@domena.pl trafiają do Twojej głównej skrzynki u większości dostawców poczty (Gmail, Outlook, Proton, iCloud). Gdy na taki adres przyjdzie spam, od razu zobaczysz, kto ujawnił Twoje dane."
+        },
+        {
+          "h": "Używaj razem z menedżerem haseł",
+          "p": "Zapisz wygenerowaną unikalną nazwę użytkownika wraz z hasłem w sejfie Open Password — dzięki temu niczego nie musisz zapamiętywać."
+        }
+      ],
+      "faq": [
+        [
+          "Czy +alias działa u każdego dostawcy poczty?",
+          "Niemal wszyscy współcześni dostawcy, w tym Gmail, Outlook, Proton Mail, Fastmail i iCloud, obsługują tagowanie za pomocą znaku +."
+        ],
+        [
+          "Niektóre strony nie akceptują znaku + — co wtedy zrobić?",
+          "W przypadku takich stron możesz skorzystać z generatora losowych lub dwusłownych nazw użytkowników na pierwszej karcie narzędzia."
+        ]
+      ]
+    }
+  ]
+}

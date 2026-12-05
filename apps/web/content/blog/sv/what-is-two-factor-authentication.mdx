@@ -1,0 +1,36 @@
+---
+title: "Vad är tvåstegsverifiering (2FA)? Varför du bör aktivera det idag"
+description: "2FA skyddar ditt konto även om ditt lösenord läcker ut. Så fungerar verifieringskoder, SMS jämfört med autentiseringsappar och varför återställningskoder är viktiga."
+date: 2026-11-19
+tags: [2fa, säkerhet, guide]
+---
+
+Lösenord läcker ut. En webbplats databas blir stulen, eller så råkar du skriva ditt lösenord på en falsk sida. Tvåstegsverifiering (2FA) är det andra låset som tar vid då: även om ditt lösenord har kommit ut kommer ingen in på ditt konto utan det andra steget.
+
+## Hur fungerar 2FA?
+
+När du loggar in efterfrågas ett andra bevis utöver ditt lösenord. Den vanligaste formen är en **sexsiffrig kod** som byts ut var 30:e sekund. Dessa koder bygger på en standard som kallas TOTP: när du ställer in den delas en hemlig nyckel mellan webbplatsen och din app (oftast via en QR-kod). Därefter räknar båda sidor ut samma kod utifrån nyckeln och den aktuella tiden.
+
+## SMS eller autentiseringsapp?
+
+- **SMS-koder** är bättre än ingenting, men ditt telefonnummer kan flyttas till någon annan genom så kallad SIM-kapning.
+- **Autentiseringsappar** (TOTP) skapar koder på din telefon eller i din lösenordshanterare – ingenting skickas över nätverket, så de är säkrare.
+- **Passkeys och säkerhetsnycklar** är de alternativ som skyddar bäst mot nätfiske.
+
+<Callout>
+Använd en autentiseringsapp eller en passkey i stället för SMS där det går.
+</Callout>
+
+## Glöm inte återställningskoderna
+
+När du aktiverar 2FA ger webbplatser dig oftast en uppsättning **återställningskoder**. Om du tappar bort din telefon hjälper de dig att komma tillbaka in på kontot. Förvara dem på en säker plats – din lösenordshanterares säkra anteckningar är ett bra ställe.
+
+## 2FA med Open Password
+
+Open Password sparar dina 2FA-koder och kan även lägga till dem direkt från QR-koden på sidan, så att du slipper ta fram telefonen och skanna den med en separat app. Koderna ligger bredvid kontot de hör till, med samma kryptering. Kontrollen för lösenordshälsa hittar också konton som saknar aktiverad 2FA.
+
+## Sammanfattning
+
+1. Aktivera 2FA för dina viktiga konton (e-post, bank, jobb) redan idag.
+2. Föredra en autentiseringsapp eller en passkey framför SMS.
+3. Förvara dina återställningskoder på en säker plats.

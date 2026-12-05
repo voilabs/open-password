@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM dan PBKDF2: bagaimana penyulitan yang melindungi peti besi anda berfungsi"
+description: "Bagaimana kata laluan utama anda menjadi kunci, tujuan 600,000 pusingan, dan bagaimana AES-256-GCM melindungi peti besi anda, dijelaskan dengan bahasa mudah."
+date: 2026-11-03
+tags: [penyulitan, keselamatan, teknikal]
+---
+
+Pengurus kata laluan sering dipasarkan dengan ungkapan seperti "penyulitan gred ketenteraan", tanpa banyak penjelasan tentang maksudnya. Beginilah cara Open Password melindungi peti besi anda, dalam dua langkah: mula-mula kunci dijana, kemudian peti besi disulitkan.
+
+## Langkah 1: menukar kata laluan utama kepada kunci (PBKDF2)
+
+Kata laluan utama anda tidak digunakan secara langsung sebagai kunci penyulitan. Ia terlebih dahulu ditukar kepada kunci menggunakan algoritma yang dipanggil PBKDF2. PBKDF2 sengaja mengulang proses ini **berkali-kali**; dalam Open Password bilangannya ialah **600,000 pusingan**.
+
+Mengapa sebanyak itu? Jika penyerang berjaya mendapatkan fail peti besi anda, satu-satunya perkara yang boleh mereka lakukan ialah cuba meneka kata laluan utama anda. Dengan 600,000 pusingan kerja bagi setiap tekaan, bilangan tekaan yang dapat mereka lakukan setiap saat menurun dengan mendadak. Bagi anda pula, kelewatan itu terlalu singkat untuk disedari apabila membuka peti besi anda.
+
+<Callout>
+OWASP mengesyorkan sekurang-kurangnya 600,000 pusingan untuk PBKDF2-HMAC-SHA256. Pusingan ini memperlahankan serangan, tetapi ia tidak dapat menyelamatkan kata laluan utama yang lemah dengan sendirinya; kata laluan utama anda masih perlu panjang.
+</Callout>
+
+## Langkah 2: menyulitkan peti besi (AES-256-GCM)
+
+Dengan kunci yang telah dijana, peti besi disulitkan menggunakan **AES-256-GCM**:
+
+- **AES** ialah piawaian penyulitan yang paling meluas digunakan di dunia.
+- **256** ialah panjang kunci (256 bit). Dengan teknologi yang kita ketahui hari ini, memecahkannya secara paksa (brute force) adalah tidak praktikal.
+- Mod **GCM**, selain menyulitkan data, **turut menyemak sama ada data tersebut telah diubah**. Jika seseorang mengusik peti besi yang disulitkan, perkara itu akan dikesan apabila anda membukanya.
+
+## Semuanya berlaku pada peranti anda
+
+Kedua-dua langkah berlaku pada peranti anda. Hanya fail yang disulitkan dihantar ke storan, sama ada pelayar anda, GitHub atau pelayan anda sendiri. Kata laluan utama anda tidak pernah meninggalkan peranti anda dan tidak disimpan di mana-mana.
+
+## Ringkasan
+
+PBKDF2 menjadikan tekaan kata laluan utama anda perlahan, manakala AES-256-GCM menjadikan peti besi anda tidak boleh dibaca dan dapat mengesan sebarang usikan. Bersama-sama, kedua-duanya memastikan tiada sesiapa selain anda yang dapat membukanya.

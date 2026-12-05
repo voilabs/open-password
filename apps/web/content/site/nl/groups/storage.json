@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Opslag",
+  "menuIntro": "Jij kiest waar je kluis staat.",
+  "metaTitle": "Kies zelf waar je kluis staat | Open Password",
+  "metaDescription": "Open Password bewaart je kluis in deze browser, in je privérepository op GitHub of GitLab, op je eigen WebDAV-server zoals Nextcloud of Synology, of in de desktop-app.",
+  "h1": "Jij kiest waar je kluis staat.",
+  "lead": "Wat je ook kiest, er komen alleen versleutelde bestanden terecht.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "In deze browser",
+      "short": "Gaat nergens heen, de kluis blijft in deze browser.",
+      "metaTitle": "Je kluis in de browser bewaren | Open Password",
+      "metaDescription": "Open Password kan je kluis alleen in deze browser bewaren. De kluis wordt nergens naartoe gestuurd en blijft versleuteld op je apparaat.",
+      "h1": "Je kluis blijft in deze browser.",
+      "lead": "De eenvoudigste optie: je kluis gaat nergens heen en blijft versleuteld in deze browser.",
+      "sections": [
+        {
+          "h": "Niets in te stellen",
+          "p": "Je hebt geen apart account, geen repository en geen server nodig. Installeer de extensie en stel je hoofdwachtwoord in, en je kluis wordt in deze browser aangemaakt."
+        },
+        {
+          "h": "Voor wie is dit?",
+          "p": "Werk je op één computer in één browser, dan is dit de meest eenvoudige optie."
+        },
+        {
+          "h": "Later verhuizen kan altijd",
+          "p": "Wil je je kluis later ook op andere apparaten gebruiken, dan kun je hem exporteren en naar een andere opslag overzetten."
+        }
+      ],
+      "faq": [
+        [
+          "Wordt de kluis in de browser met andere apparaten gesynchroniseerd?",
+          "Bij deze optie blijft de kluis alleen in deze browser. Voor meerdere apparaten kun je een repository of een WebDAV-server kiezen."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub of GitLab",
+      "short": "Houd je kluis in je eigen privérepository.",
+      "metaTitle": "Je wachtwoordkluis bewaren op GitHub of GitLab | Open Password",
+      "metaDescription": "Open Password kan je kluis bewaren in je eigen privérepository op GitHub of GitLab. Naar de repository gaan alleen versleutelde bestanden.",
+      "h1": "Je kluis, in je eigen repository.",
+      "lead": "Laat je kluis in je eigen privérepository op GitHub of GitLab staan. Er komen alleen versleutelde bestanden terecht.",
+      "sections": [
+        {
+          "h": "Een plek die je al gebruikt",
+          "p": "Veel ontwikkelaars gebruiken al GitHub of GitLab. Met je kluis in een privérepository neem je hem mee tussen je apparaten zonder een aparte dienst te hoeven vertrouwen."
+        },
+        {
+          "h": "Alleen versleutelde bestanden in de repository",
+          "p": "Alles wat naar de repository gaat, wordt eerst op je apparaat versleuteld. Ook wie bij de repository kan, kan de inhoud niet lezen."
+        },
+        {
+          "h": "Zorg dat de repository privé is",
+          "p": "Ook al zijn de bestanden versleuteld, we raden aan je kluis in een privérepository (private) te bewaren."
+        }
+      ],
+      "faq": [
+        [
+          "Kan iemand met toegang tot de repository mijn wachtwoorden zien?",
+          "Nee. Naar de repository gaan alleen bestanden die op je apparaat met AES-256-GCM zijn versleuteld."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "Je eigen WebDAV-server",
+      "short": "Op je eigen server, zoals Nextcloud of Synology.",
+      "metaTitle": "Je wachtwoordkluis bewaren op Nextcloud of Synology | Open Password",
+      "metaDescription": "Open Password kan je kluis bewaren op je eigen WebDAV-server, zoals Nextcloud of Synology. Naar de server gaan alleen versleutelde bestanden.",
+      "h1": "Je kluis, op je eigen server.",
+      "lead": "Gebruik je eigen WebDAV-server, zoals Nextcloud of Synology. Je kluis blijft helemaal onder je eigen controle.",
+      "sections": [
+        {
+          "h": "Wat is WebDAV?",
+          "p": "WebDAV is een veelgebruikte standaard om bestanden op een server te lezen en te schrijven. Veel systemen, zoals Nextcloud en Synology, ondersteunen het."
+        },
+        {
+          "h": "Je eigen apparatuur, je eigen regels",
+          "p": "Je kluis staat op je eigen server en je bent niet afhankelijk van de infrastructuur van een derde partij."
+        },
+        {
+          "h": "Alleen versleutelde bestanden op de server",
+          "p": "Ook op je eigen server wordt alles wat erheen gaat eerst op je apparaat versleuteld."
+        }
+      ],
+      "faq": [
+        [
+          "Met welke WebDAV-servers werkt het?",
+          "Met servers die WebDAV ondersteunen, zoals Nextcloud en Synology."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Desktop-app",
+      "short": "Houd je kluis in de app op je computer.",
+      "metaTitle": "Wachtwoordkluis op je desktop | Open Password",
+      "metaDescription": "Open Password kan je kluis bewaren in de desktop-app op je computer. De kluis blijft versleuteld op je apparaat.",
+      "h1": "Je kluis, op je computer.",
+      "lead": "Bewaar je kluis in de Open Password-app op je computer.",
+      "sections": [
+        {
+          "h": "Op je computer, versleuteld",
+          "p": "De desktop-app bewaart je kluis op je computer. De kluis wordt, zoals altijd, op je apparaat versleuteld."
+        },
+        {
+          "h": "Los van de browser",
+          "p": "Je kluis is niet aan één browser gebonden, maar staat in de app op je computer."
+        },
+        {
+          "h": "Naast je andere kluizen",
+          "p": "Je kunt de kluis op je desktop gebruiken naast kluizen in andere opslag."
+        }
+      ],
+      "faq": [
+        [
+          "Kost de desktop-app geld?",
+          "Nee. Open Password is gratis en open source."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "Plataformas",
+  "menuIntro": "En el navegador, en el celular, en la computadora.",
+  "metaTitle": "Plataformas: navegador, Android, iOS, escritorio | Open Password",
+  "metaDescription": "Open Password funciona como extensión para Chrome, Edge y Brave, como aplicación para Android y iOS y como aplicación de escritorio. Disponible en 52 idiomas.",
+  "h1": "Contigo en todas partes.",
+  "lead": "Extensión para Chrome, Edge y Brave, aplicación para Android y iOS, aplicación de escritorio. En 52 idiomas.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "Extensión de navegador",
+      "short": "Para Chrome, Edge y Brave.",
+      "metaTitle": "Extensión de administrador de contraseñas para Chrome, Edge y Brave | Open Password",
+      "metaDescription": "La extensión de Open Password funciona en Chrome, Edge y Brave. Rellena tu cuenta en las páginas de inicio de sesión y sugiere contraseñas seguras en los registros.",
+      "h1": "En tu navegador, en cada acceso.",
+      "lead": "La extensión de Open Password funciona en Chrome, Edge y Brave.",
+      "sections": [
+        {
+          "h": "En las páginas de inicio de sesión y registro",
+          "p": "La extensión rellena tu cuenta con una tarjeta pequeña en las páginas de inicio de sesión, te ofrece guardar los accesos nuevos y sugiere contraseñas seguras en los formularios de registro."
+        },
+        {
+          "h": "Passkeys y 2FA",
+          "p": "La extensión crea passkeys e inicia sesión con ellas. También puede agregar códigos 2FA desde el código QR de la página."
+        },
+        {
+          "h": "Dónde vive tu bóveda",
+          "p": "Con la extensión puedes guardar tu bóveda solo en este navegador, en un repositorio privado o en tu propio servidor WebDAV."
+        }
+      ],
+      "faq": [
+        [
+          "¿Hay soporte para Firefox?",
+          "Por ahora la extensión es para Chrome, Edge y Brave."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "Se abre con tu huella y se conecta al autocompletado.",
+      "metaTitle": "Administrador de contraseñas para Android | Open Password",
+      "metaDescription": "La aplicación de Open Password para Android se abre con tu huella y se conecta al autocompletado del celular. Gratis y de código abierto.",
+      "h1": "Un toque en Android.",
+      "lead": "La aplicación de Android se abre con tu huella y se conecta al autocompletado del celular.",
+      "sections": [
+        {
+          "h": "Ábrela con tu huella",
+          "p": "Abres tu bóveda con tu huella, sin escribir la contraseña maestra cada vez."
+        },
+        {
+          "h": "Autocompletado en las aplicaciones",
+          "p": "Open Password se conecta al autocompletado del celular. Usas la misma bóveda en las pantallas de inicio de sesión de las aplicaciones."
+        },
+        {
+          "h": "La misma bóveda en todos tus dispositivos",
+          "p": "Si guardas tu bóveda en un repositorio o en un servidor WebDAV, puedes usar la misma bóveda en tu computadora y en tu celular."
+        }
+      ],
+      "faq": [
+        [
+          "¿La aplicación de Android es de pago?",
+          "No, es gratuita y de código abierto."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "Se abre con Face ID y se conecta al autocompletado.",
+      "metaTitle": "Administrador de contraseñas para iPhone | Open Password",
+      "metaDescription": "La aplicación de Open Password para iOS se abre con Face ID y se conecta al autocompletado del iPhone. Gratis y de código abierto.",
+      "h1": "Ábrela con Face ID en el iPhone.",
+      "lead": "La aplicación de iOS se abre con Face ID y se conecta al autocompletado del celular.",
+      "sections": [
+        {
+          "h": "Ábrela con Face ID",
+          "p": "Abres tu bóveda con Face ID, sin escribir la contraseña maestra cada vez."
+        },
+        {
+          "h": "Autocompletado en las aplicaciones",
+          "p": "Open Password se conecta al autocompletado del iPhone; usas la misma bóveda en Safari y en las aplicaciones."
+        },
+        {
+          "h": "La misma bóveda en todos tus dispositivos",
+          "p": "Si guardas tu bóveda en un repositorio o en un servidor WebDAV, puedes usar la misma bóveda en tu computadora y en tu celular."
+        }
+      ],
+      "faq": [
+        [
+          "¿La aplicación de iOS es de pago?",
+          "No, es gratuita y de código abierto."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "Aplicación de escritorio",
+      "short": "Guarda tu bóveda en tu computadora.",
+      "metaTitle": "Aplicación de escritorio para administrar contraseñas | Open Password",
+      "metaDescription": "La aplicación de escritorio de Open Password guarda tu bóveda en tu computadora. Gratis, de código abierto y sin servidor.",
+      "h1": "En tu computadora, tu propia bóveda.",
+      "lead": "La aplicación de escritorio guarda tu bóveda en tu computadora.",
+      "sections": [
+        {
+          "h": "Se guarda en tu computadora",
+          "p": "La aplicación de escritorio es una opción de almacenamiento para tu bóveda: se queda en tu computadora, cifrada."
+        },
+        {
+          "h": "Junto a las demás bóvedas",
+          "p": "Puedes usar la bóveda del escritorio junto con tus bóvedas de un repositorio o de un servidor WebDAV."
+        },
+        {
+          "h": "Gratis y de código abierto",
+          "p": "La aplicación de escritorio también tiene licencia MIT; sin anuncios, rastreadores ni recopilación de datos."
+        }
+      ],
+      "faq": [
+        [
+          "¿La aplicación de escritorio es de pago?",
+          "No, es gratuita y de código abierto."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

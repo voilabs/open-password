@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Funciones",
+  "menuIntro": "Contraseñas, passkeys y códigos 2FA en una sola bóveda.",
+  "metaTitle": "Funciones | Administrador de contraseñas Open Password",
+  "metaDescription": "Autocompletado, passkeys, códigos 2FA, generador de contraseñas, salud de contraseñas y varias bóvedas. Todas las funciones de Open Password en una sola página.",
+  "h1": "Todo en una bóveda.",
+  "lead": "Open Password guarda tus contraseñas, passkeys y códigos 2FA en una sola bóveda y los rellena por ti cuando entras a los sitios.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Autocompletado",
+      "short": "Rellena tu cuenta con un toque en las páginas de inicio de sesión.",
+      "metaTitle": "Autocompletado de contraseñas | Open Password",
+      "metaDescription": "Open Password rellena tu cuenta con una tarjeta pequeña en las páginas de inicio de sesión y te ofrece guardar los accesos nuevos. Funciona en Chrome, Edge, Brave, Android y iOS.",
+      "h1": "Que los accesos se llenen solos.",
+      "lead": "Al llegar a una página de inicio de sesión se abre una tarjeta pequeña, eliges tu cuenta y Open Password hace el resto.",
+      "sections": [
+        {
+          "h": "Una tarjeta pequeña en las páginas de inicio de sesión",
+          "p": "Cuando quieres entrar a un sitio, Open Password muestra en una tarjeta pequeña las cuentas de tu bóveda que corresponden. Al elegir una, se rellenan por ti el usuario y la contraseña, sin que tengas que copiar y pegar."
+        },
+        {
+          "h": "Te ofrece guardar los accesos nuevos",
+          "p": "Cuando inicias sesión en un sitio que no está en tu bóveda, Open Password te ofrece guardar ese acceso. Así tu bóveda se va llenando a medida que la usas."
+        },
+        {
+          "h": "En el navegador y en el celular",
+          "p": "El autocompletado funciona en la extensión para Chrome, Edge y Brave. La aplicación de Android y iOS se conecta al autocompletado del propio celular, así que usas la misma bóveda también en las aplicaciones."
+        }
+      ],
+      "faq": [
+        [
+          "¿En qué navegadores funciona el autocompletado?",
+          "Hay una extensión para Chrome, Edge y Brave."
+        ],
+        [
+          "¿También autocompleta en el celular?",
+          "Sí. La aplicación de Android y iOS se conecta al autocompletado del celular."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Passkeys",
+      "short": "Crea passkeys e inicia sesión con ellas.",
+      "metaTitle": "Administrador de passkeys | Open Password",
+      "metaDescription": "Open Password crea passkeys e inicia sesión con ellas. Tus passkeys viven en la misma bóveda que tus contraseñas, cifradas en tu dispositivo.",
+      "h1": "Acceso sin contraseña, en la misma bóveda.",
+      "lead": "Open Password crea passkeys e inicia sesión con ellas. Tus passkeys quedan junto a tus contraseñas, con el mismo cifrado.",
+      "sections": [
+        {
+          "h": "¿Qué es una passkey?",
+          "p": "Una passkey es una llave que te permite iniciar sesión sin escribir una contraseña. En lugar de una contraseña, demuestras quién eres con una llave que se guarda en tu dispositivo. Por eso no se puede adivinar ni reutilizar en otro sitio."
+        },
+        {
+          "h": "Crea, guarda e inicia sesión",
+          "p": "En un sitio compatible con passkeys, Open Password puede crear una passkey nueva y usarla en los siguientes accesos. Tu passkey se guarda en tu bóveda, así que no queda atada a un solo dispositivo."
+        },
+        {
+          "h": "El mismo cifrado que el resto de la bóveda",
+          "p": "Las passkeys, igual que las contraseñas, se cifran en tu dispositivo. Elijas donde elijas guardar tu bóveda, solo se envían archivos cifrados."
+        }
+      ],
+      "faq": [
+        [
+          "¿Dónde se guardan mis passkeys?",
+          "En la bóveda que elijas, cifradas en tu dispositivo: en el navegador, en un repositorio privado, en tu propio servidor o en la aplicación de escritorio."
+        ],
+        [
+          "¿Tengo que borrar mi contraseña para usar una passkey?",
+          "No. Puedes tener contraseñas y passkeys en la misma bóveda."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "Códigos 2FA",
+      "short": "Guarda códigos de verificación en dos pasos y los agrega desde el QR.",
+      "metaTitle": "Administrador de códigos 2FA y autenticador | Open Password",
+      "metaDescription": "Open Password guarda tus códigos de verificación en dos pasos (2FA) y puede agregarlos incluso desde el código QR de la página. Quedan en la misma bóveda que tus contraseñas.",
+      "h1": "Todos tus códigos 2FA en una bóveda.",
+      "lead": "Open Password guarda tus códigos de verificación en dos pasos y puede agregarlos incluso desde el código QR de la página.",
+      "sections": [
+        {
+          "h": "¿Qué es la verificación en dos pasos?",
+          "p": "La verificación en dos pasos (2FA) pide una segunda prueba además de la contraseña: normalmente un código de seis dígitos que cambia cada 30 segundos. Aunque alguien consiga tu contraseña, no puede entrar a tu cuenta sin ese código."
+        },
+        {
+          "h": "Agrega desde el QR en un solo paso",
+          "p": "Cuando un sitio muestra un código QR al configurar el 2FA, Open Password puede leerlo directamente desde la página y agregarlo. No necesitas sacar el celular ni escanearlo con otra aplicación."
+        },
+        {
+          "h": "En el mismo lugar que tu contraseña",
+          "p": "Tus códigos 2FA quedan junto a la cuenta correspondiente y se protegen con el mismo cifrado. La revisión de contraseñas también encuentra por ti las cuentas que no tienen 2FA."
+        }
+      ],
+      "faq": [
+        [
+          "¿Es seguro guardar los códigos 2FA junto con las contraseñas?",
+          "La bóveda se cifra con AES-256-GCM usando una clave derivada de tu contraseña maestra, y esta nunca sale de tu dispositivo."
+        ],
+        [
+          "¿Cómo agrego un código QR?",
+          "Al configurar el 2FA, Open Password puede leer directamente el código QR que aparece en la página."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Generador de contraseñas",
+      "short": "Sugiere contraseñas seguras en los formularios de registro.",
+      "metaTitle": "Generador de contraseñas seguras | Open Password",
+      "metaDescription": "Open Password sugiere contraseñas seguras e imposibles de adivinar en los formularios de registro y las guarda en tu bóveda. Usar una contraseña distinta en cada sitio se vuelve fácil.",
+      "h1": "Una contraseña nueva para cada sitio.",
+      "lead": "En los formularios de registro, Open Password sugiere una contraseña segura. Tú no tienes que recordarla: la recuerda tu bóveda.",
+      "sections": [
+        {
+          "h": "¿Por qué una contraseña distinta en cada sitio?",
+          "p": "Si usas la misma contraseña en varios sitios, una filtración en uno deja expuestas tus otras cuentas. Una contraseña aleatoria y distinta para cada sitio rompe esa cadena."
+        },
+        {
+          "h": "Una sugerencia al registrarte",
+          "p": "Cuando creas una cuenta nueva en un sitio, Open Password sugiere una contraseña segura en el campo correspondiente. Si la aceptas, se escribe en el formulario y se guarda en tu bóveda."
+        },
+        {
+          "h": "La única contraseña que debes recordar",
+          "p": "Todas esas contraseñas aleatorias viven en tu bóveda. Lo único que debes tener en la cabeza es tu contraseña maestra."
+        }
+      ],
+      "faq": [
+        [
+          "¿Puedo cambiar la contraseña sugerida?",
+          "Sí, no estás obligado a usar la sugerencia; puedes guardar la contraseña que quieras."
+        ],
+        [
+          "¿El generador también define mi contraseña maestra?",
+          "No. Tú defines tu contraseña maestra y no se guarda en ningún lado."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Salud de contraseñas",
+      "short": "Encuentra contraseñas débiles, repetidas o sin 2FA.",
+      "metaTitle": "Revisión de seguridad de contraseñas | Open Password",
+      "metaDescription": "Open Password encuentra en tu bóveda las contraseñas débiles, repetidas o sin 2FA. Te muestra qué cuenta conviene reforzar primero.",
+      "h1": "Encuentra los puntos débiles.",
+      "lead": "Open Password encuentra en tu bóveda las contraseñas débiles, repetidas o sin 2FA.",
+      "sections": [
+        {
+          "h": "Contraseñas débiles",
+          "p": "Las contraseñas cortas o fáciles de adivinar son las primeras que se prueban. La revisión las lista y puedes reemplazarlas por una segura con el generador de contraseñas."
+        },
+        {
+          "h": "Contraseñas repetidas",
+          "p": "Usar la misma contraseña en varias cuentas extiende una sola filtración a muchas cuentas. La revisión te muestra juntas las cuentas que comparten la misma contraseña."
+        },
+        {
+          "h": "Cuentas sin 2FA",
+          "p": "Las cuentas sin verificación en dos pasos quedan expuestas si se descubre la contraseña. La revisión también las señala."
+        }
+      ],
+      "faq": [
+        [
+          "¿La revisión envía mis contraseñas a un servidor?",
+          "Open Password no tiene servidor detrás; tu bóveda se cifra en tu dispositivo."
+        ],
+        [
+          "¿Qué debo hacer después de la revisión?",
+          "Lo mejor es empezar por cambiar la contraseña de las cuentas de la lista y, si es posible, activar el 2FA."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Varias bóvedas",
+      "short": "Mantén juntas tu bóveda personal y la de tu equipo.",
+      "metaTitle": "Bóveda personal y de equipo | Open Password",
+      "metaDescription": "Open Password mantiene varias bóvedas lado a lado, como una personal y una de equipo. Cada bóveda vive en su propio almacenamiento.",
+      "h1": "Bóveda personal, bóveda de equipo.",
+      "lead": "Mantén varias bóvedas lado a lado. Cada una vive en su propio almacenamiento, separada de las demás.",
+      "sections": [
+        {
+          "h": "Separadas, pero juntas",
+          "p": "Crea una bóveda aparte para separar tus cuentas de trabajo de las personales. Las usas todas desde la misma aplicación, pero no se mezclan."
+        },
+        {
+          "h": "Cada bóveda en su propio almacenamiento",
+          "p": "Tu bóveda personal puede estar en este navegador, mientras que la de tu equipo está en un repositorio compartido de GitHub o en un servidor WebDAV. Decides dónde vive cada bóveda por separado."
+        },
+        {
+          "h": "El mismo cifrado",
+          "p": "Sea cual sea la bóveda, todo lo que va al almacenamiento se cifra primero en tu dispositivo."
+        }
+      ],
+      "faq": [
+        [
+          "¿Cuántas bóvedas puedo crear?",
+          "Puedes mantener varias bóvedas lado a lado; cada una vive en su propio almacenamiento."
+        ],
+        [
+          "¿Cómo comparto la bóveda del equipo?",
+          "Puedes guardarla en un almacenamiento al que tenga acceso tu equipo, por ejemplo un repositorio privado de GitHub o GitLab."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Importar y exportar",
+      "short": "Pasa tus datos desde Bitwarden, Proton Pass, Chrome y Edge.",
+      "metaTitle": "Importar y exportar contraseñas | Open Password",
+      "metaDescription": "Open Password importa desde Bitwarden, Proton Pass, Chrome y Edge, y exporta en CSV o JSON. Cambiar de administrador de contraseñas toma minutos.",
+      "h1": "Mudarte toma un minuto.",
+      "lead": "Open Password importa desde Bitwarden, Proton Pass, Chrome y Edge, y exporta en CSV o JSON.",
+      "sections": [
+        {
+          "h": "Orígenes compatibles",
+          "p": "Puedes llevar a Open Password el archivo que exportaste de Bitwarden, Proton Pass, Chrome o Edge. Preparamos una guía de migración para cada origen."
+        },
+        {
+          "h": "No quedas atrapado",
+          "p": "Puedes exportar tu bóveda en CSV o JSON cuando quieras. Tus datos siempre están en tus manos."
+        },
+        {
+          "h": "Cuidado con el archivo exportado",
+          "p": "Los archivos exportados normalmente no están cifrados. No olvides borrarlo cuando termines de importar."
+        }
+      ],
+      "faq": [
+        [
+          "¿Desde qué aplicaciones puedo importar?",
+          "Bitwarden, Proton Pass, Chrome y Edge."
+        ],
+        [
+          "¿En qué formatos puedo exportar?",
+          "CSV o JSON."
+        ]
+      ]
+    }
+  ]
+}

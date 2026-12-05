@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Funktsioonid",
+  "menuIntro": "Paroolid, pääsuvõtmed ja 2FA koodid ühes hoidlas.",
+  "metaTitle": "Funktsioonid | Open Password paroolihaldur",
+  "metaDescription": "Automaatne täitmine, pääsuvõtmed, 2FA koodid, paroolide generaator, paroolide tervis ja mitu hoidlat. Kõik Open Passwordi funktsioonid ühel lehel.",
+  "h1": "Kõik ühes hoidlas.",
+  "lead": "Open Password hoiab teie paroolid, pääsuvõtmed ja 2FA koodid ühes hoidlas ning täidab need saitidele sisse logides teie eest.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Automaatne täitmine",
+      "short": "Täidab teie konto sisselogimislehtedel ühe puudutusega.",
+      "metaTitle": "Paroolide automaatne täitmine | Open Password",
+      "metaDescription": "Open Password täidab teie konto sisselogimislehtedel väikese kaardi abil ja pakub uute sisselogimiste salvestamist. Töötab Chrome'is, Edge'is, Brave'is, Androidis ja iOS-is.",
+      "h1": "Las sisselogimised täidavad end ise.",
+      "lead": "Kui jõuate sisselogimislehele, avaneb väike kaart. Valite oma konto ja Open Password teeb ülejäänu.",
+      "sections": [
+        {
+          "h": "Väike kaart sisselogimislehtedel",
+          "p": "Kui soovite saidile sisse logida, kuvab Open Password väikesel kaardil teie hoidlast sobivad kontod. Kui valite ühe neist, täidetakse kasutajanime ja parooli väljad teie eest, nii et parooli pole vaja kopeerida ega kleepida."
+        },
+        {
+          "h": "Pakub uute sisselogimiste salvestamist",
+          "p": "Kui logite sisse saidile, mida teie hoidlas veel pole, pakub Open Password sisselogimise salvestamist. Teie hoidla täitub kasutamise käigus ise."
+        },
+        {
+          "h": "Brauseris ja telefonis",
+          "p": "Automaatne täitmine töötab Chrome'i, Edge'i ja Brave'i laiendis. Androidi ja iOS-i rakendus ühendub teie telefoni enda automaatse täitmisega, nii et saate kasutada sama hoidlat ka rakendustes."
+        }
+      ],
+      "faq": [
+        [
+          "Millistes brauserites automaatne täitmine töötab?",
+          "Brauserilaiend on saadaval Chrome'ile, Edge'ile ja Brave'ile."
+        ],
+        [
+          "Kas see täidab automaatselt ka minu telefonis?",
+          "Jah. Androidi ja iOS-i rakendus ühendub teie telefoni automaatse täitmisega."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Pääsuvõtmed",
+      "short": "Loob pääsuvõtmeid ja logib nendega sisse.",
+      "metaTitle": "Pääsuvõtmete haldur | Open Password",
+      "metaDescription": "Open Password loob pääsuvõtmeid ja logib nendega sisse. Teie pääsuvõtmed asuvad samas hoidlas kus paroolidki, krüpteeritult teie seadmes.",
+      "h1": "Paroolivaba sisselogimine, sama hoidla.",
+      "lead": "Open Password loob pääsuvõtmeid ja logib nendega sisse. Teie pääsuvõtmed asuvad teie paroolide kõrval, sama krüpteeringuga.",
+      "sections": [
+        {
+          "h": "Mis on pääsuvõti?",
+          "p": "Pääsuvõti on võti, mis võimaldab teil sisse logida ilma parooli sisestamata. Parooli asemel tõestate saidile oma isikut seadmes hoitava võtmega, mistõttu ei saa seda ära arvata ega teisel saidil uuesti kasutada."
+        },
+        {
+          "h": "Loo, salvesta, logi sisse",
+          "p": "Saidil, mis toetab pääsuvõtmeid, saab Open Password luua uue pääsuvõtme ja kasutada seda hilisematel sisselogimistel. Pääsuvõti salvestatakse teie hoidlasse, nii et see pole seotud ühe seadmega."
+        },
+        {
+          "h": "Sama krüpteering nagu ülejäänud hoidlas",
+          "p": "Pääsuvõtmed krüpteeritakse teie seadmes täpselt nagu paroolidki. Ükskõik kus te oma hoidlat hoiate, sinna jõuavad ainult krüpteeritud failid."
+        }
+      ],
+      "faq": [
+        [
+          "Kus minu pääsuvõtmeid hoitakse?",
+          "Teie valitud hoidlas, krüpteeritult teie seadmes: brauseris, privaatses repositooriumis, teie oma serveris või lauaarvuti rakenduses."
+        ],
+        [
+          "Kas pean pääsuvõtme kasutamiseks oma parooli kustutama?",
+          "Ei. Võite hoida samas hoidlas nii parooli kui ka pääsuvõtit."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "2FA koodid",
+      "short": "Salvestab kaheastmelise autentimise koodid ja lisab need QR-koodist.",
+      "metaTitle": "2FA koodide haldur ja autentikaator | Open Password",
+      "metaDescription": "Open Password salvestab kaheastmelise autentimise (2FA) koodid ja oskab need lisada isegi lehel olevast QR-koodist. Teie koodid asuvad samas hoidlas kus paroolidki.",
+      "h1": "Kõik teie 2FA koodid ühes hoidlas.",
+      "lead": "Open Password salvestab teie kaheastmelise autentimise koodid ja oskab need lisada isegi lehel olevast QR-koodist.",
+      "sections": [
+        {
+          "h": "Mis on kaheastmeline autentimine?",
+          "p": "Kaheastmeline autentimine (2FA) küsib lisaks paroolile teist kinnitust: tavaliselt kuuekohalist koodi, mis muutub iga 30 sekundi järel. Isegi kui teie parool varastatakse, ei pääse keegi ilma selle koodita teie kontole ligi."
+        },
+        {
+          "h": "Lisage QR-koodist ühe sammuga",
+          "p": "Kui sait kuvab 2FA seadistamisel QR-koodi, saab Open Password selle otse lehelt lugeda ja lisada. Te ei pea telefoni välja võtma ega seda eraldi rakendusega skannima."
+        },
+        {
+          "h": "Otse teie parooli kõrval",
+          "p": "Teie 2FA koodid asuvad sobiva konto kõrval ja on kaitstud sama krüpteeringuga. Paroolide tervis leiab ka kontod, millel puudub 2FA."
+        }
+      ],
+      "faq": [
+        [
+          "Kas on turvaline hoida 2FA koode paroolidega samas kohas?",
+          "Hoidla krüpteeritakse AES-256-GCM-iga, kasutades teie ülemparoolist tuletatud võtit, ja teie ülemparool ei lahku kunagi teie seadmest."
+        ],
+        [
+          "Kuidas lisada QR-koodi?",
+          "2FA seadistamise ajal saab Open Password lugeda lehel kuvatava QR-koodi otse."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Paroolide generaator",
+      "short": "Pakub registreerimisvormidel tugevaid paroole.",
+      "metaTitle": "Tugevate paroolide generaator | Open Password",
+      "metaDescription": "Open Password pakub registreerimisvormidel tugevaid, äraarvamatuid paroole ja salvestab need teie hoidlasse. Iga saidi jaoks erineva parooli kasutamine muutub lihtsaks.",
+      "h1": "Igale saidile uus parool.",
+      "lead": "Registreerimisvormidel pakub Open Password tugevat parooli. Te ei pea seda meeles pidama – teie hoidla peab.",
+      "sections": [
+        {
+          "h": "Miks igale saidile erinev parool?",
+          "p": "Kui kasutate sama parooli mitmel saidil, seab leke ühel saidil ohtu ka teie teised kontod. Eraldi juhuslik parool iga saidi jaoks katkestab selle ahela."
+        },
+        {
+          "h": "Soovitus registreerimisel",
+          "p": "Kui loote saidil konto, pakub Open Password parooliväljal tugevat parooli. Kui nõustute, täidetakse see vormile ja salvestatakse teie hoidlasse."
+        },
+        {
+          "h": "Ainus parool, mida peate meeles pidama",
+          "p": "Kõik need juhuslikud paroolid jäävad teie hoidlasse. Ainus asi, mida peate peas hoidma, on teie ülemparool."
+        }
+      ],
+      "faq": [
+        [
+          "Kas saan pakutud parooli muuta?",
+          "Jah. Te ei pea soovitust kasutama. Võite salvestada mis tahes parooli, mis teile meeldib."
+        ],
+        [
+          "Kas generaator määrab ka minu ülemparooli?",
+          "Ei. Ülemparooli valite ise ja seda ei salvestata kuhugi."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Paroolide tervis",
+      "short": "Leiab nõrgad, korduvkasutatud ja 2FA-ta paroolid.",
+      "metaTitle": "Paroolide turvakontroll | Open Password",
+      "metaDescription": "Open Password leiab teie hoidlast nõrgad ja korduvkasutatud paroolid ning kontod ilma 2FA-ta. See näitab, millist kontot esimesena tugevdada.",
+      "h1": "Leidke nõrgad lülid.",
+      "lead": "Open Password leiab teie hoidlast nõrgad ja korduvkasutatud paroolid ning kontod, millel puudub 2FA.",
+      "sections": [
+        {
+          "h": "Nõrgad paroolid",
+          "p": "Lühikesed või kergesti äraarvatavad paroolid on esimesed, mida ründajad proovivad. Paroolide tervis loetleb need ja saate need asendada tugevate paroolidega paroolide generaatorist."
+        },
+        {
+          "h": "Korduvkasutatud paroolid",
+          "p": "Sama parooli kasutamine mitmel kontol levitab ühe lekke paljudele kontodele. Paroolide tervis näitab koos kontosid, mis jagavad sama parooli."
+        },
+        {
+          "h": "Ilma 2FA-ta kontod",
+          "p": "Kontod, millel kaheastmeline autentimine on välja lülitatud, on parooli varguse korral kaitsetud. Paroolide tervis märgib ära ka need kontod."
+        }
+      ],
+      "faq": [
+        [
+          "Kas kontroll saadab minu paroolid serverisse?",
+          "Open Passwordi taga pole serverit. Teie hoidla on krüpteeritud teie seadmes."
+        ],
+        [
+          "Mida peaksin pärast kontrolli tegema?",
+          "Parim algus on muuta loetletud kontode parool ja võimaluse korral lülitada sisse 2FA."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Mitu hoidlat",
+      "short": "Hoidke isiklikku hoidlat ja meeskonnahoidlat kõrvuti.",
+      "metaTitle": "Isiklikud ja meeskonnahoidlad | Open Password",
+      "metaDescription": "Open Password hoiab mitut hoidlat kõrvuti, näiteks isiklikku hoidlat ja meeskonnahoidlat. Iga hoidla asub oma salvestuskohas.",
+      "h1": "Isiklik hoidla, meeskonnahoidla.",
+      "lead": "Hoidke mitut hoidlat kõrvuti. Igaüks asub oma salvestuskohas, teistest eraldi.",
+      "sections": [
+        {
+          "h": "Hoidke eraldi, kasutage koos",
+          "p": "Looge eraldi hoidla, et hoida töökontod isiklikest lahus. Kasutate neid kõiki samast rakendusest, kuid need ei segune kunagi."
+        },
+        {
+          "h": "Iga hoidla oma salvestuskohas",
+          "p": "Teie isiklik hoidla võib jääda sellesse brauserisse, samal ajal kui meeskonnahoidla asub jagatud GitHubi repositooriumis või WebDAV-serveris. Teie otsustate, kus iga hoidla asub."
+        },
+        {
+          "h": "Sama krüpteering",
+          "p": "Ükskõik millise hoidlaga on tegu, kõik salvestuskohta saadetav krüpteeritakse esmalt teie seadmes."
+        }
+      ],
+      "faq": [
+        [
+          "Kui palju hoidlaid mul olla saab?",
+          "Saate hoida mitut hoidlat kõrvuti, igaüks oma salvestuskohas."
+        ],
+        [
+          "Kuidas meeskonnahoidlat jagada?",
+          "Hoidke meeskonnahoidlat salvestuskohas, millele teie meeskond ligi pääseb, näiteks privaatses GitHubi või GitLabi repositooriumis."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Import ja eksport",
+      "short": "Kolige üle Bitwardenist, Proton Passist, Chrome'ist ja Edge'ist.",
+      "metaTitle": "Paroolide import ja eksport | Open Password",
+      "metaDescription": "Open Password impordib Bitwardenist, Proton Passist, Chrome'ist ja Edge'ist ning ekspordib CSV- või JSON-vormingus. Paroolihalduri vahetamine võtab vaid minuteid.",
+      "h1": "Üle kolimine võtab minuti.",
+      "lead": "Open Password impordib Bitwardenist, Proton Passist, Chrome'ist ja Edge'ist ning ekspordib CSV- või JSON-vormingus.",
+      "sections": [
+        {
+          "h": "Toetatud allikad",
+          "p": "Saate Open Passwordi tuua faili, mille eksportisite Bitwardenist, Proton Passist, Chrome'ist või Edge'ist. Oleme iga allika jaoks kirjutanud eraldi üleminekujuhendi."
+        },
+        {
+          "h": "Te ei ole lukustatud",
+          "p": "Saate oma hoidla igal ajal eksportida CSV- või JSON-failina. Teie andmed on alati teie enda käes."
+        },
+        {
+          "h": "Hoidke eksporditud faili turvaliselt",
+          "p": "Eksporditud failid pole tavaliselt krüpteeritud. Ärge unustage faili pärast importimist kustutada."
+        }
+      ],
+      "faq": [
+        [
+          "Millistest rakendustest saan importida?",
+          "Bitwardenist, Proton Passist, Chrome'ist ja Edge'ist."
+        ],
+        [
+          "Millistesse vormingutesse saan eksportida?",
+          "CSV või JSON."
+        ]
+      ]
+    }
+  ]
+}

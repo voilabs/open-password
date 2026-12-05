@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "Majukwaa",
+  "menuIntro": "Kwenye kivinjari, kwenye simu yako, kwenye kompyuta yako.",
+  "metaTitle": "Majukwaa: kivinjari, Android, iOS, kompyuta | Open Password",
+  "metaDescription": "Open Password inafanya kazi kama kiendelezi cha Chrome, Edge na Brave, programu ya Android na iOS, na programu ya kompyuta. Inapatikana katika lugha 52.",
+  "h1": "Kila mahali ulipo.",
+  "lead": "Kiendelezi cha Chrome, Edge na Brave, programu ya Android na iOS, na programu ya kompyuta. Katika lugha 52.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "Kiendelezi cha kivinjari",
+      "short": "Kwa Chrome, Edge na Brave.",
+      "metaTitle": "Kiendelezi cha kidhibiti cha nenosiri cha Chrome, Edge na Brave | Open Password",
+      "metaDescription": "Kiendelezi cha kivinjari cha Open Password hufanya kazi katika Chrome, Edge na Brave. Hujaza akaunti yako kwenye kurasa za kuingia na kupendekeza manenosiri imara kwenye fomu za kujisajili.",
+      "h1": "Kwenye kivinjari chako, katika kila uingiaji.",
+      "lead": "Kiendelezi cha Open Password hufanya kazi katika Chrome, Edge na Brave.",
+      "sections": [
+        {
+          "h": "Kwenye kurasa za kuingia na kujisajili",
+          "p": "Kwenye kurasa za kuingia kiendelezi hujaza akaunti yako kwa kadi ndogo na kupendekeza kuhifadhi maingizo mapya. Kwenye fomu za kujisajili hupendekeza nenosiri imara."
+        },
+        {
+          "h": "Funguo za siri na 2FA",
+          "p": "Kiendelezi huunda funguo za siri na kuingia nazo. Inaweza hata kuongeza misimbo ya 2FA kutoka kwa msimbo wa QR ulio kwenye ukurasa."
+        },
+        {
+          "h": "Mahali hazina yako inapokaa",
+          "p": "Kwa kiendelezi hiki unaweza kuweka hazina yako katika kivinjari hiki pekee, katika hazina ya msimbo ya faragha au kwenye seva yako mwenyewe ya WebDAV."
+        }
+      ],
+      "faq": [
+        [
+          "Je, Firefox inasaidiwa?",
+          "Kwa sasa kiendelezi ni cha Chrome, Edge na Brave."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "Hufunguliwa kwa alama ya kidole na kuunganishwa na ujazaji kiotomatiki.",
+      "metaTitle": "Kidhibiti cha nenosiri cha Android | Open Password",
+      "metaDescription": "Programu ya Android ya Open Password hufunguliwa kwa alama ya kidole na kuunganishwa na ujazaji kiotomatiki wa simu yako. Bure na chanzo huria.",
+      "h1": "Mguso mmoja kwenye Android.",
+      "lead": "Programu ya Android hufunguliwa kwa alama ya kidole na kuunganishwa na ujazaji kiotomatiki wa simu yako.",
+      "sections": [
+        {
+          "h": "Fungua kwa alama ya kidole",
+          "p": "Unafungua hazina yako kwa alama yako ya kidole, bila kuandika nenosiri lako kuu kila wakati."
+        },
+        {
+          "h": "Ujazaji kiotomatiki katika programu",
+          "p": "Open Password huunganishwa na ujazaji kiotomatiki wa simu yako. Unatumia hazina ileile kwenye skrini za kuingia za programu zako."
+        },
+        {
+          "h": "Hazina ileile kwenye kila kifaa",
+          "p": "Ukiweka hazina yako katika hazina ya msimbo au kwenye seva ya WebDAV, unaweza kutumia hazina ileile kwenye kompyuta yako na simu yako."
+        }
+      ],
+      "faq": [
+        [
+          "Je, programu ya Android inagharimu chochote?",
+          "Hapana, ni bure na chanzo huria."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "Hufunguliwa kwa Face ID na kuunganishwa na ujazaji kiotomatiki.",
+      "metaTitle": "Kidhibiti cha nenosiri cha iPhone | Open Password",
+      "metaDescription": "Programu ya iOS ya Open Password hufunguliwa kwa Face ID na kuunganishwa na ujazaji kiotomatiki wa iPhone. Bure na chanzo huria.",
+      "h1": "Fungua kwa Face ID kwenye iPhone.",
+      "lead": "Programu ya iOS hufunguliwa kwa Face ID na kuunganishwa na ujazaji kiotomatiki wa simu yako.",
+      "sections": [
+        {
+          "h": "Fungua kwa Face ID",
+          "p": "Unafungua hazina yako kwa Face ID, bila kuandika nenosiri lako kuu kila wakati."
+        },
+        {
+          "h": "Ujazaji kiotomatiki katika programu",
+          "p": "Open Password huunganishwa na ujazaji kiotomatiki wa iPhone. Unatumia hazina ileile katika Safari na katika programu."
+        },
+        {
+          "h": "Hazina ileile kwenye kila kifaa",
+          "p": "Ukiweka hazina yako katika hazina ya msimbo au kwenye seva ya WebDAV, unaweza kutumia hazina ileile kwenye kompyuta yako na simu yako."
+        }
+      ],
+      "faq": [
+        [
+          "Je, programu ya iOS inagharimu chochote?",
+          "Hapana, ni bure na chanzo huria."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "Programu ya kompyuta",
+      "short": "Weka hazina yako kwenye kompyuta yako.",
+      "metaTitle": "Programu ya kompyuta ya kidhibiti cha nenosiri | Open Password",
+      "metaDescription": "Programu ya kompyuta ya Open Password huweka hazina yako kwenye kompyuta yako. Bure, chanzo huria na bila seva.",
+      "h1": "Kwenye kompyuta yako, hazina yako mwenyewe.",
+      "lead": "Programu ya kompyuta huweka hazina yako kwenye kompyuta yako.",
+      "sections": [
+        {
+          "h": "Imehifadhiwa kwenye kompyuta yako",
+          "p": "Programu ya kompyuta ni chaguo la hifadhi kwa hazina yako: hazina hukaa kwenye kompyuta yako, ikiwa imesimbwa kwa njia fiche."
+        },
+        {
+          "h": "Pamoja na hazina nyingine",
+          "p": "Unaweza kutumia hazina yako ya kompyuta bega kwa bega na hazina zinazotunzwa katika hazina ya msimbo au kwenye seva ya WebDAV."
+        },
+        {
+          "h": "Bure na chanzo huria",
+          "p": "Programu ya kompyuta ina leseni ya MIT pia, bila matangazo, bila wafuatiliaji na bila ukusanyaji wa data."
+        }
+      ],
+      "faq": [
+        [
+          "Je, programu ya kompyuta inagharimu chochote?",
+          "Hapana, ni bure na chanzo huria."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

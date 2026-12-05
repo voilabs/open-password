@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM e PBKDF2: como funciona a criptografia que protege o seu cofre"
+description: "Como a sua senha mestra vira uma chave, para que servem as 600.000 rodadas e como o AES-256-GCM protege o seu cofre, explicados de forma simples."
+date: 2026-11-03
+tags: [criptografia, segurança, técnico]
+---
+
+Gerenciadores de senhas costumam ser vendidos com frases como "criptografia de nível militar", sem explicar muito bem o que isso significa. Veja como o Open Password protege o seu cofre em duas etapas: primeiro uma chave é derivada e, depois, o cofre é criptografado.
+
+## Etapa 1: transformar a senha mestra em uma chave (PBKDF2)
+
+A sua senha mestra não é usada diretamente como chave de criptografia. Primeiro, ela é transformada em uma chave por meio de um algoritmo chamado PBKDF2. O PBKDF2 repete esse cálculo **muitas vezes** de propósito; no Open Password, esse número é de **600.000 rodadas**.
+
+Por que tantas rodadas? Se um invasor conseguir acesso ao arquivo do seu cofre, tudo o que ele pode fazer é tentar adivinhar a sua senha mestra. Com 600.000 rodadas de processamento por tentativa, a quantidade de palpites que ele consegue testar por segundo cai drasticamente. Para você, é um atraso imperceptível ao abrir o cofre.
+
+<Callout>
+A OWASP recomenda pelo menos 600.000 rodadas para PBKDF2-HMAC-SHA256. As rodadas desaceleram um ataque, mas não salvam uma senha mestra fraca por conta própria; a sua senha mestra ainda precisa ser longa.
+</Callout>
+
+## Etapa 2: criptografar o cofre (AES-256-GCM)
+
+Com a chave derivada, o cofre é criptografado usando **AES-256-GCM**:
+
+- **AES** é o padrão de criptografia mais usado no mundo.
+- **256** é o tamanho da chave (256 bits). Com o que se conhece hoje, quebrá-la por força bruta não é viável na prática.
+- O modo **GCM**, além de criptografar os dados, **também verifica se eles foram alterados**. Se alguém adulterar o cofre criptografado, isso é detectado quando você tenta abri-lo.
+
+## Tudo acontece no seu dispositivo
+
+As duas etapas acontecem no seu dispositivo. Apenas arquivos criptografados vão para o local de armazenamento, seja o seu navegador, o GitHub ou o seu próprio servidor. A sua senha mestra nunca sai do seu dispositivo e não fica armazenada em lugar nenhum.
+
+## Resumo
+
+O PBKDF2 torna lenta a tentativa de adivinhar a sua senha mestra, e o AES-256-GCM torna o seu cofre ilegível e à prova de adulterações silenciosas. Juntos, eles garantem que ninguém além de você possa abri-lo.

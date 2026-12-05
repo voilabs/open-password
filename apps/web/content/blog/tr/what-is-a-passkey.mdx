@@ -1,0 +1,39 @@
+---
+title: "Passkey nedir, nasıl çalışır? Şifresiz girişin kısa rehberi"
+description: "Passkey, şifre yazmadan giriş yapmanı sağlayan ve oltalamaya karşı dayanıklı bir anahtardır. Nasıl çalıştığını, neden daha güvenli olduğunu ve nerede saklandığını anlatıyoruz."
+date: 2026-11-24
+tags: [passkey, güvenlik, rehber]
+---
+
+Passkey'ler, şifrelerin yerini almak için geliştirilmiş bir giriş yöntemidir. FIDO Alliance ve büyük teknoloji şirketlerinin desteklediği WebAuthn standardına dayanırlar ve bugün birçok büyük sitede kullanılabilirler.
+
+## Kısaca: passkey nedir?
+
+Passkey, bir siteye **şifre yerine** kullandığın dijital bir anahtardır. Yazman, hatırlaman ya da bir yere not etmen gerekmez. Giriş yaparken cihazın sana parmak izi, yüz tanıma ya da cihaz kilidiyle onay sorar, gerisini anahtar halleder.
+
+## Nasıl çalışır?
+
+Passkey, açık anahtarlı şifrelemeye dayanır ve iki parçadan oluşur:
+
+- **Açık anahtar:** siteye verilir. Sızsa bile tek başına işe yaramaz.
+- **Özel anahtar:** senin cihazında ya da şifre yöneticinde kalır, siteye asla gönderilmez.
+
+Giriş yaparken site bir "soru" gönderir, cihazın bunu özel anahtarla imzalar, site de imzayı açık anahtarla doğrular. Ortada paylaşılan bir sır olmadığı için sitenin veritabanı çalınsa bile saldırgan senin adına giriş yapamaz.
+
+## Neden şifreden daha güvenli?
+
+1. **Oltalamaya dayanıklı:** passkey yalnızca oluşturulduğu sitenin alan adında çalışır. Sahte bir siteye "yanlışlıkla" passkey veremezsin.
+2. **Tahmin edilemez:** ortada bir insanın uydurduğu bir şey yok.
+3. **Tekrar kullanılamaz:** her site için ayrı bir anahtar oluşturulur.
+
+<Callout>
+Passkey'ler şifrelerden çok daha güvenli olsa da her site henüz desteklemiyor. Bu yüzden bir süre daha ikisini birlikte kullanacağız.
+</Callout>
+
+## Passkey'lerim nerede saklanır?
+
+Bu, kullandığın uygulamaya bağlı. Open Password passkey oluşturur, onlarla giriş yapar ve onları şifrelerinin yanında, aynı kasada saklar. Kasa cihazında şifrelenir ve senin seçtiğin yerde durur: tarayıcında, özel bir GitHub ya da GitLab deposunda, kendi WebDAV sunucunda ya da masaüstü uygulamasında.
+
+## Özet
+
+Passkey, şifresiz ve oltalamaya dayanıklı bir giriş yöntemidir. Destekleyen sitelerde passkey'e geçmek, hesap güvenliğini artırmanın en kolay yollarından biridir.

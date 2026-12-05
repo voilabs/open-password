@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Seguridad",
+  "menuIntro": "Hindi kailanman umaalis sa iyong device ang master password mo.",
+  "metaTitle": "Seguridad at encryption | Open Password",
+  "metaDescription": "Ine-encrypt ng Open Password ang vault mo gamit ang AES-256-GCM at ginagawa ang key gamit ang PBKDF2 sa 600,000 round. Walang server, walang account. Ikaw lang ang makakabukas nito.",
+  "h1": "Ikaw ang may hawak ng susi, nananatiling nakakandado ang vault.",
+  "lead": "Ine-encrypt ang iyong vault sa iyong device gamit ang key na ginawa mula sa iyong master password. Saka lang ito sine-save kahit saan.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Encryption",
+      "short": "AES-256-GCM at PBKDF2 na may 600,000 round.",
+      "metaTitle": "AES-256-GCM encryption at PBKDF2 | Open Password",
+      "metaDescription": "Ine-encrypt ng Open Password ang vault mo gamit ang AES-256-GCM. Ginagawa ang key mula sa iyong master password gamit ang PBKDF2 sa 600,000 round, sa iyong device bago i-save.",
+      "h1": "I-encrypt muna, bago i-save.",
+      "lead": "Ine-encrypt ang iyong vault sa iyong device gamit ang key na ginawa mula sa iyong master password. Saka lang ito sine-save kahit saan.",
+      "sections": [
+        {
+          "h": "Ang key: PBKDF2, 600,000 round",
+          "p": "Hindi direktang ginagamit ang master password mo bilang key. Ginagawa ang key mula rito gamit ang PBKDF2 sa 600,000 round. Pinapabagal at pinapamahal ng mga round na ito ang bawat hula para sa sinumang sumusubok alamin ang master password mo."
+        },
+        {
+          "h": "Ang vault: AES-256-GCM",
+          "p": "Ine-encrypt ang vault gamit ang key na ito sa pamamagitan ng AES-256-GCM. Sinusuri rin ng GCM mode kung nabago ang naka-encrypt na data, kaya napapansin kung pinakialaman ang vault."
+        },
+        {
+          "h": "Sa iyong device nangyayari ang encryption",
+          "p": "Sa iyong device nangyayari ang lahat ng ito. Mga naka-encrypt na file lang ang napupunta sa storage, ito man ay browser o sarili mong server."
+        }
+      ],
+      "faq": [
+        [
+          "Sine-save ba kahit saan ang master password ko?",
+          "Hindi. Hindi kailanman umaalis sa iyong device ang master password mo at hindi ito sine-save kahit saan."
+        ],
+        [
+          "Para saan ang 600,000 PBKDF2 round?",
+          "Sinadya nitong pabagalin ang paggawa ng key, kaya mas nagiging mahirap ang paghahanap sa master password sa pamamagitan ng pagsubok nang pagsubok."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Disenyong walang server",
+      "short": "Walang server, walang account, walang makakabukas nito.",
+      "metaTitle": "Walang server na password manager | Open Password",
+      "metaDescription": "Walang server o account system sa likod ng Open Password. Hindi umaalis sa device mo ang iyong master password, at walang ibang makakabukas ng vault mo kundi ikaw, kasama na ang developer.",
+      "h1": "Walang server. Walang account. Ikaw lang.",
+      "lead": "Walang server o account system sa likod ng Open Password. Kaya walang ibang makakabukas ng vault mo kundi ikaw, kasama na ang developer.",
+      "sections": [
+        {
+          "h": "Hindi ka gagawa ng account",
+          "p": "Hindi mo kailangang mag-sign up para magamit ang Open Password. Magtatakda ka ng master password, at mabubuksan nito ang iyong vault."
+        },
+        {
+          "h": "Hindi rin ito mabubuksan ng developer",
+          "p": "Hindi kailanman umaalis sa iyong device ang master password mo at hindi ito sine-save kahit saan, kaya nasa iyo lang ang susi sa iyong vault. Walang vault na mabubuksan ang developer."
+        },
+        {
+          "h": "May kapalit ito",
+          "p": "Kung makalimutan mo ang iyong master password, walang paraan para mabawi ang vault mo. Walang reset email at walang support line, kaya inirerekomenda naming isulat ang iyong master password sa isang ligtas na lugar."
+        }
+      ],
+      "faq": [
+        [
+          "Ano ang mangyayari kung makalimutan ko ang master password ko?",
+          "Walang paraan para mabawi ang vault mo. Hindi sine-save kahit saan ang iyong master password, kaya walang makakapag-reset nito."
+        ],
+        [
+          "Kailangan ko bang gumawa ng account?",
+          "Hindi. Walang server o account system sa likod nito."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Open-source",
+      "short": "May MIT license. Walang ads, walang tracker, walang pangongolekta ng data.",
+      "metaTitle": "Open-source na password manager (MIT) | Open Password",
+      "metaDescription": "Ang Open Password ay isang open-source na password manager sa ilalim ng MIT license. Walang ads, walang tracker, walang pangongolekta ng data. Kahit sino ay maaaring sumuri sa code.",
+      "h1": "Open-source. Walang ads. Walang tracker.",
+      "lead": "Open-source ang Open Password sa ilalim ng MIT license: walang ads, walang tracker, walang pangongolekta ng data.",
+      "sections": [
+        {
+          "h": "Nakikita ng kahit sino ang code",
+          "p": "Ang pagiging open-source ay nangangahulugang maaaring suriin ng kahit sino kung paano gumagana ang Open Password. Ikaw, o isang taong pinagkakatiwalaan mo, ay makakapag-check kung ginagawa nga ng encryption ang sinasabi nito."
+        },
+        {
+          "h": "Ang MIT license",
+          "p": "Isa ang MIT sa mga pinakamalayang open-source license. Maaari mong gamitin, baguhin, at ipamahagi ang code."
+        },
+        {
+          "h": "Walang ads, walang tracker, walang pangongolekta ng data",
+          "p": "Hindi ka sinusundan ng Open Password, hindi ito nangongolekta ng data ng paggamit, at hindi nagpapakita ng ads. Libre ito."
+        }
+      ],
+      "faq": [
+        [
+          "Libre ba talaga ang Open Password?",
+          "Oo. Isa itong open-source na proyekto sa ilalim ng MIT license, na walang ads, walang tracker, at walang pangongolekta ng data."
+        ],
+        [
+          "Saan ko makikita ang source code?",
+          "Bukas ang source code. Maaari mo itong puntahan sa pamamagitan ng link ng GitHub sa site."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "slug": "tools",
+  "title": "Zana",
+  "menuIntro": "Tengeneza nenosiri, kagua uvujaji, unda msimbo wa 2FA au ujumbe uliosimbwa fiche. Zote hufanya kazi katika kivinjari chako pekee.",
+  "metaTitle": "Zana za bure za usalama na nenosiri | Open Password",
+  "metaDescription": "Kizalishaji cha passphrase, ukaguzi wa nenosiri lililovuja, uchambuzi wa nguvu ya nenosiri, kizalishaji cha msimbo wa 2FA na QR, usimbaji fiche wa maandishi wa AES-256-GCM na kizalishaji cha jina la mtumiaji. Zote kwenye kivinjari.",
+  "h1": "Zana za usalama zinazofanya kazi kwenye kivinjari chako.",
+  "lead": "Hakuna seva, hakuna kumbukumbu zinazohifadhiwa, hakuna data inayotumwa. Zana rahisi kwa usalama wa manenosiri na akaunti zako za kila siku.",
+  "items": [
+    {
+      "slug": "passphrase-generator",
+      "title": "Kizalishaji cha passphrase",
+      "short": "Tengeneza manenosiri makuu imara ya maneno yanayokumbukika kirahisi.",
+      "metaTitle": "Kizalishaji cha passphrase (nenosiri la maneno) | Open Password",
+      "metaDescription": "Tengeneza manenosiri makuu ya maneno mengi, yanayokumbukika na magumu kuvunjika kwa nasibu ya kriptografia. Pamoja na makadirio ya entropi na muda wa kuvunja.",
+      "h1": "Kizalishaji cha passphrase.",
+      "lead": "Tengeneza manenosiri makuu yanayotokana na maneno yaliyochaguliwa kwa nasibu, rahisi kuandika lakini vigumu kuyakisia.",
+      "sections": [
+        {
+          "h": "Kwa nini maneno badala ya herufi za nasibu?",
+          "p": "Unahitaji kukumbuka nenosiri kuu moja tu. Passphrase yenye maneno 6 ya nasibu ni rahisi sana kukumbuka kuliko nenosiri tata la herufi 12, na pia ina entropi kubwa zaidi kihisabati."
+        },
+        {
+          "h": "Uchaguzi wa nasibu ya kriptografia",
+          "p": "Kila neno huchaguliwa kwa uwezekano sawa kwa kutumia kizalishaji cha kivinjari crypto.getRandomValues. Tofauti na sentensi zinazobuniwa na binadamu, hakuna uhusiano wa maana kati ya maneno."
+        },
+        {
+          "h": "Unapaswa kutumia wapi nenosiri lako kuu?",
+          "p": "Unaweza kutumia mbinu ya passphrase hasa kwa nenosiri kuu la kidhibiti chako cha nenosiri, usimbaji fiche wa diski (FileVault, BitLocker) au akaunti yako kuu ya barua pepe."
+        }
+      ],
+      "faq": [
+        [
+          "Passphrase yenye maneno mangapi inachukuliwa kuwa salama?",
+          "Kwa akaunti za kila siku maneno 4-5 yanatosha; kwa hazina muhimu kama nenosiri kuu la kidhibiti cha nenosiri, angalau maneno 5-6 yanapendekezwa."
+        ],
+        [
+          "Je, ni bora kutumia maneno ya Kiingereza au lugha nyingine?",
+          "Yoyote yanaweza kuwa salama; jambo muhimu ni kwamba maneno yachaguliwe kwa nasibu kabisa kutoka kwenye orodha kubwa ya kutosha."
+        ]
+      ]
+    },
+    {
+      "slug": "breached-password-checker",
+      "title": "Ukaguzi wa nenosiri lililovuja",
+      "short": "Kagua kama nenosiri lako limewahi kuvuja bila kulituma popote.",
+      "metaTitle": "Ukaguzi wa nenosiri lililovuja (k-Anonymity) | Open Password",
+      "metaDescription": "Kagua kama nenosiri lako lipo kwenye uvujaji wa data unaojulikana huku ukilinda faragha yako kwa itifaki ya k-Anonymity ya Have I Been Pwned.",
+      "h1": "Ukaguzi wa nenosiri lililovuja.",
+      "lead": "Kagua uvujaji wa data kwa kutumia kiambishi awali cha hashi cha herufi 5 pekee, bila kutuma nenosiri lako kwa seva yoyote.",
+      "sections": [
+        {
+          "h": "Jinsi k-Anonymity inavyofanya kazi",
+          "p": "Kivinjari chako hukokotoa hashi ya SHA-1 ya nenosiri na kutuma herufi 5 za kwanza pekee kwenye seva. Seva hurejesha hashi zote za uvujaji zinazoanza na herufi hizo 5; ukaguzi wa ulinganifu hufanyika kikamilifu kwenye kifaa chako."
+        },
+        {
+          "h": "Unapaswa kufanya nini likipatikana kwenye uvujaji?",
+          "p": "Badilisha nenosiri lako mara moja kwenye tovuti zote ulizotumia nenosiri hilohilo, ukiweka nenosiri jipya imara na la kipekee. Washambulizi hujaribu manenosiri yaliyovuja kwenye tovuti nyingine kiotomatiki."
+        },
+        {
+          "h": "Kutopatikana kwenye uvujaji kunamaanisha liko salama?",
+          "p": "Hapana. Nenosiri fupi au linalotabirika bado linaweza kuvunjwa kwa urahisi kwa mashambulizi ya nguvu (brute force), hata kama bado halijaingia kwenye orodha za uvujaji."
+        }
+      ],
+      "faq": [
+        [
+          "Je, ni salama kuandika nenosiri langu halisi hapa?",
+          "Ndiyo; kulingana na itifaki ya k-Anonymity, nenosiri lenyewe au hashi yake kamili haitoki kamwe kwenye kifaa chako. Hata hivyo, kubadilisha nenosiri baada ya kulikagua ni mazoea mazuri."
+        ],
+        [
+          "Data inatoka wapi?",
+          "Utafutaji hufanyika kupitia sehemu ya mwisho ya range isiyotambulisha ya API ya Have I Been Pwned Pwned Passwords."
+        ]
+      ]
+    },
+    {
+      "slug": "password-strength-checker",
+      "title": "Uchambuzi wa nguvu ya nenosiri",
+      "short": "Tazama entropi ya nenosiri, mipangilio dhaifu na muda wa kulivunja.",
+      "metaTitle": "Uchambuzi wa nguvu ya nenosiri na muda wa kulivunja | Open Password",
+      "metaDescription": "Pima papo hapo kwenye kivinjari jinsi nenosiri lilivyo imara kulingana na urefu, utofauti wa herufi na mipangilio inayojulikana.",
+      "h1": "Uchambuzi wa nguvu ya nenosiri.",
+      "lead": "Pima kwenye kifaa chako jinsi nenosiri lilivyo thabiti na ni mipangilio ipi inayolidhoofisha.",
+      "sections": [
+        {
+          "h": "Kwa nini urefu ni muhimu kuliko kitu kingine chochote?",
+          "p": "Kila herufi mpya inayoongezwa huongeza idadi ya michanganyiko inayowezekana kwa kasi kubwa. Nenosiri rahisi la herufi 16 ni imara mara nyingi zaidi kuliko nenosiri tata la herufi 8."
+        },
+        {
+          "h": "Mipangilio inayojulikana hudhoofisha vipi nenosiri?",
+          "p": "Mifuatano ya kibodi (qwerty), herufi zinazojirudia, namba za miaka na maneno ya kawaida ndivyo vinavyojaribiwa kwanza kwenye kamusi za kuvunja manenosiri."
+        },
+        {
+          "h": "Nenosiri tofauti kwa kila tovuti",
+          "p": "Ukitumia nenosiri imara sana kwenye tovuti zaidi ya moja, uvujaji wa data kwenye tovuti moja huhatarisha akaunti zako nyingine zote pia."
+        }
+      ],
+      "faq": [
+        [
+          "Urefu bora wa nenosiri ni upi?",
+          "Angalau herufi 16 zinapendekezwa kwa akaunti nyingi. Unapotumia kidhibiti cha nenosiri, huhitaji kukumbuka manenosiri marefu."
+        ],
+        [
+          "Je, nenosiri ninaloandika linahifadhiwa?",
+          "Hapana. Mahesabu yote hufanyika kwenye kumbukumbu ya kivinjari na hupotea ukurasa unapofungwa."
+        ]
+      ]
+    },
+    {
+      "slug": "totp-authenticator",
+      "title": "Kizalishaji cha msimbo wa 2FA (TOTP) na QR",
+      "short": "Tengeneza msimbo wa 2FA na QR moja kwa moja kutoka ufunguo wa siri au kiungo cha otpauth://.",
+      "metaTitle": "Kizalishaji cha msimbo wa 2FA (TOTP) na msimbo wa QR | Open Password",
+      "metaDescription": "Tengeneza msimbo wa uthibitishaji wa 2FA wa tarakimu 6 na msimbo wa QR unaoweza kuchanganuliwa kwenye kivinjari kutoka ufunguo wa siri wa Base32 au URI ya otpauth://.",
+      "h1": "Kizalishaji cha msimbo wa 2FA (TOTP) na QR.",
+      "lead": "Kokotoa misimbo ya uthibitishaji wa hatua mbili papo hapo, thibitisha misimbo na uunde msimbo wa QR wa kuchanganua kwenye simu yako.",
+      "sections": [
+        {
+          "h": "TOTP hufanya kazi vipi?",
+          "p": "Nenosiri la mara moja linalotegemea muda (TOTP) huunganisha ufunguo wa siri ulioshirikiwa na muda wa sasa wa Unix kwa kutumia algorithimu ya HMAC ili kutengeneza msimbo mpya wa tarakimu 6 kila sekunde 30."
+        },
+        {
+          "h": "Msimbo wa QR na kiungo cha otpauth://",
+          "p": "Unapoweka ufunguo wako wa siri, zana hii hutengeneza kiotomatiki kiungo sanifu cha otpauth:// na msimbo wa QR unaoweza kuchanganuliwa; hivyo unaweza kuhamisha kwa urahisi kwenye kifaa chako cha akiba."
+        },
+        {
+          "h": "Tofauti yake na Open Password",
+          "p": "Zana hii ni kwa ajili ya majaribio na uthibitishaji wa mara moja. Kwa matumizi ya kila siku, unaweza kuhifadhi misimbo yako ya 2FA moja kwa moja ndani ya hazina yako ya Open Password kando ya manenosiri yako."
+        }
+      ],
+      "faq": [
+        [
+          "Kwa nini misimbo yangu hailingani na msimbo ulio kwenye seva?",
+          "Misimbo ya TOTP hutegemea saa ya mfumo wa kifaa chako. Ikiwa saa ya kompyuta yako imepishana kwa zaidi ya sekunde chache, misimbo inaweza kutolingana."
+        ],
+        [
+          "Je, ufunguo wangu wa siri unatumwa kwenye seva?",
+          "Hapana. Ukokotoaji wa HMAC na uchoraji wa msimbo wa QR vyote hufanyika katika kivinjari chako pekee kupitia Web Crypto API."
+        ]
+      ]
+    },
+    {
+      "slug": "aes-encryptor",
+      "title": "Ujumbe uliosimbwa fiche kwa AES-256-GCM",
+      "short": "Simba maandishi nyeti au nenosiri kwenye kivinjari, shiriki kwa usalama.",
+      "metaTitle": "Usimbaji fiche wa maandishi kwenye kivinjari kwa AES-256-GCM | Open Password",
+      "metaDescription": "Simba maandishi yoyote, msimbo wa uokoaji au nenosiri kwenye kivinjari chako kwa PBKDF2 na AES-256-GCM na ushiriki kwa njia ambayo wanaojua nenosiri pekee wanaweza kufungua.",
+      "h1": "Ujumbe uliosimbwa fiche kwa AES-256-GCM.",
+      "lead": "Badala ya kutuma nenosiri au ujumbe wa siri kama maandishi wazi kupitia barua pepe au soga, usimbe fiche kwenye kivinjari chako.",
+      "sections": [
+        {
+          "h": "Kiwango kilekile cha usimbaji fiche kama Open Password",
+          "p": "Nenosiri unaloingiza hubadilishwa kuwa ufunguo wa biti 256 kupitia PBKDF2-SHA256 katika mizunguko 600,000, na maandishi yako husimbwa fiche kwa kutumia AES-256-GCM pamoja na chumvi (salt) ya nasibu."
+        },
+        {
+          "h": "Mtiririko salama wa kushiriki",
+          "p": "Unaweza kutuma matokeo yaliyosimbwa (OP1:…) kupitia programu ya ujumbe, na utume nenosiri la kushiriki kupitia simu au njia nyingine tofauti."
+        },
+        {
+          "h": "Chumvi na IV ya kipekee kwa kila usimbaji",
+          "p": "Hata ukisimba maandishi yaleyale mara mbili kwa nenosiri lilelile, matokeo yatakuwa tofauti kabisa kwa sababu chumvi (salt) na IV ya nasibu hutengenezwa kila mara."
+        }
+      ],
+      "faq": [
+        [
+          "Je, mtu mwingine anaweza kusimbua maandishi haya?",
+          "Hakuna mtu asiyejua nenosiri la kushiriki anayeweza kusimbua maandishi hayo, hata kama ana matokeo yaliyosimbwa."
+        ],
+        [
+          "Je, zana hii huhifadhi maandishi kwenye seva?",
+          "Hapana. Data yote inayotokana na usimbaji fiche iko moja kwa moja ndani ya maandishi ya OP1:; hakuna seva yoyote."
+        ]
+      ]
+    },
+    {
+      "slug": "username-generator",
+      "title": "Kizalishaji cha jina la mtumiaji na jina mbadala",
+      "short": "Tengeneza jina la mtumiaji la kipekee na barua pepe +jina mbadala kwa kila tovuti.",
+      "metaTitle": "Kizalishaji cha jina la mtumiaji na jina mbadala la barua pepe | Open Password",
+      "metaDescription": "Tengeneza majina ya watumiaji ya nasibu na anwani za barua pepe za +jina mbadala kwa kila huduma ili kutenganisha akaunti zako.",
+      "h1": "Kizalishaji cha jina la mtumiaji na jina mbadala.",
+      "lead": "Kutumia jina lilelile la mtumiaji kila mahali huunganisha akaunti zako pamoja. Tengeneza utambulisho wa kipekee kwa kila huduma.",
+      "sections": [
+        {
+          "h": "Kwa nini utumie jina tofauti la mtumiaji kwenye kila tovuti?",
+          "p": "Kutumia jina lilelile la mtumiaji kwenye majukwaa mengi hurahisisha kuunganisha wasifu wako kwenye tovuti tofauti na kuongeza hatari ya mashambulizi ya hadaa (phishing)."
+        },
+        {
+          "h": "Mbinu ya barua pepe ya +jina mbadala",
+          "p": "Anwani zenye muundo wa jina+huduma@kikoa.com huingia kwenye kisanduku chako kikuu kwa watoa huduma wengi wa barua pepe (Gmail, Outlook, Proton, iCloud). Ukipokea barua taka kwenye anwani hiyo, utajua mara moja ni nani aliyevujisha data yako."
+        },
+        {
+          "h": "Tumia pamoja na kidhibiti cha nenosiri",
+          "p": "Hifadhi jina la mtumiaji la kipekee ulilotengeneza pamoja na nenosiri lako ndani ya hazina yako ya Open Password; hivyo hutahitaji kukariri chochote."
+        }
+      ],
+      "faq": [
+        [
+          "Je, +jina mbadala hufanya kazi kwa watoa huduma wote wa barua pepe?",
+          "Karibu watoa huduma wote wa kisasa ikiwemo Gmail, Outlook, Proton Mail, Fastmail na iCloud wanaunga mkono alama ya +."
+        ],
+        [
+          "Baadhi ya tovuti hazikubali alama ya +, nifanyeje?",
+          "Kwa tovuti za aina hiyo unaweza kutumia kizalishaji cha jina la mtumiaji cha nasibu au cha maneno mawili kilicho kwenye kichupo cha kwanza cha zana hii."
+        ]
+      ]
+    }
+  ]
+}

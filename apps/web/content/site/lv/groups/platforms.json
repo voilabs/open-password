@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "Platformas",
+  "menuIntro": "Pārlūkā, tālrunī, datorā.",
+  "metaTitle": "Platformas: pārlūks, Android, iOS, dators | Open Password",
+  "metaDescription": "Open Password darbojas kā Chrome, Edge un Brave paplašinājums, Android un iOS lietotne un darbvirsmas lietotne. Pieejams 52 valodās.",
+  "h1": "Visur līdzās.",
+  "lead": "Chrome, Edge un Brave paplašinājums, Android un iOS lietotne un darbvirsmas lietotne. 52 valodās.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "Pārlūka paplašinājums",
+      "short": "Chrome, Edge un Brave pārlūkiem.",
+      "metaTitle": "Chrome, Edge un Brave paroļu pārvaldnieka paplašinājums | Open Password",
+      "metaDescription": "Open Password pārlūka paplašinājums darbojas Chrome, Edge un Brave. Tas aizpilda jūsu kontu pieteikšanās lapās un iesaka stipras paroles reģistrācijas formās.",
+      "h1": "Jūsu pārlūkā, katrā pieteikšanās reizē.",
+      "lead": "Open Password paplašinājums darbojas Chrome, Edge un Brave pārlūkos.",
+      "sections": [
+        {
+          "h": "Pieteikšanās un reģistrācijas lapās",
+          "p": "Pieteikšanās lapās paplašinājums aizpilda jūsu kontu ar nelielu kartīti un piedāvā saglabāt jaunus pieteikšanās datus. Reģistrācijas formās tas iesaka stipru paroli."
+        },
+        {
+          "h": "Piekļuves atslēgas un 2FA",
+          "p": "Paplašinājums izveido piekļuves atslēgas un ļauj ar tām pieteikties. Tas pat var pievienot 2FA kodus no lapā redzamā QR koda."
+        },
+        {
+          "h": "Kur atrodas jūsu glabātava",
+          "p": "Ar paplašinājumu varat glabāt savu glabātavu tikai šajā pārlūkā, privātā krātuvē vai savā WebDAV serverī."
+        }
+      ],
+      "faq": [
+        [
+          "Vai Firefox tiek atbalstīts?",
+          "Pašlaik paplašinājums ir pieejams Chrome, Edge un Brave pārlūkiem."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "Atverams ar pirkstu nospiedumu un savienojas ar automātisko aizpildi.",
+      "metaTitle": "Android paroļu pārvaldnieks | Open Password",
+      "metaDescription": "Open Password Android lietotne atveras ar pirkstu nospiedumu un savienojas ar jūsu tālruņa automātisko aizpildi. Bezmaksas un atvērtā koda.",
+      "h1": "Viens pieskāriens Android ierīcē.",
+      "lead": "Android lietotne atveras ar pirkstu nospiedumu un savienojas ar jūsu tālruņa automātisko aizpildi.",
+      "sections": [
+        {
+          "h": "Atveriet ar pirkstu nospiedumu",
+          "p": "Jūs atverat savu glabātavu ar pirkstu nospiedumu, katru reizi neievadot galveno paroli."
+        },
+        {
+          "h": "Automātiskā aizpilde lietotnēs",
+          "p": "Open Password savienojas ar jūsu tālruņa automātisko aizpildi. Jūs izmantojat to pašu glabātavu savu lietotņu pieteikšanās ekrānos."
+        },
+        {
+          "h": "Tā pati glabātava katrā ierīcē",
+          "p": "Ja glabājat savu glabātavu krātuvē vai WebDAV serverī, varat izmantot to pašu glabātavu datorā un tālrunī."
+        }
+      ],
+      "faq": [
+        [
+          "Vai Android lietotne maksā naudu?",
+          "Nē, tā ir bezmaksas un atvērtā koda."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "Atverams ar Face ID un savienojas ar automātisko aizpildi.",
+      "metaTitle": "iPhone paroļu pārvaldnieks | Open Password",
+      "metaDescription": "Open Password iOS lietotne atveras ar Face ID un savienojas ar iPhone automātisko aizpildi. Bezmaksas un atvērtā koda.",
+      "h1": "Atveriet ar Face ID iPhone ierīcē.",
+      "lead": "iOS lietotne atveras ar Face ID un savienojas ar jūsu tālruņa automātisko aizpildi.",
+      "sections": [
+        {
+          "h": "Atveriet ar Face ID",
+          "p": "Jūs atverat savu glabātavu ar Face ID, katru reizi neievadot galveno paroli."
+        },
+        {
+          "h": "Automātiskā aizpilde lietotnēs",
+          "p": "Open Password savienojas ar iPhone automātisko aizpildi. Jūs izmantojat to pašu glabātavu pārlūkā Safari un lietotnēs."
+        },
+        {
+          "h": "Tā pati glabātava katrā ierīcē",
+          "p": "Ja glabājat savu glabātavu krātuvē vai WebDAV serverī, varat izmantot to pašu glabātavu datorā un tālrunī."
+        }
+      ],
+      "faq": [
+        [
+          "Vai iOS lietotne maksā naudu?",
+          "Nē, tā ir bezmaksas un atvērtā koda."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "Darbvirsmas lietotne",
+      "short": "Glabājiet glabātavu savā datorā.",
+      "metaTitle": "Darbvirsmas paroļu pārvaldnieka lietotne | Open Password",
+      "metaDescription": "Open Password darbvirsmas lietotne glabā jūsu glabātavu jūsu datorā. Bezmaksas, atvērtā koda un bez servera.",
+      "h1": "Jūsu datorā, jūsu pašu glabātava.",
+      "lead": "Darbvirsmas lietotne glabā jūsu glabātavu jūsu datorā.",
+      "sections": [
+        {
+          "h": "Glabājas jūsu datorā",
+          "p": "Darbvirsmas lietotne ir krātuves iespēja jūsu glabātavai: glabātava paliek jūsu datorā, šifrēta."
+        },
+        {
+          "h": "Kopā ar citām glabātavām",
+          "p": "Varat izmantot savu darbvirsmas glabātavu līdzās glabātavām, kas atrodas krātuvē vai WebDAV serverī."
+        },
+        {
+          "h": "Bezmaksas un atvērtā koda",
+          "p": "Arī darbvirsmas lietotnei ir MIT licence, bez reklāmām, izsekotājiem un datu vākšanas."
+        }
+      ],
+      "faq": [
+        [
+          "Vai darbvirsmas lietotne maksā naudu?",
+          "Nē, tā ir bezmaksas un atvērtā koda."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

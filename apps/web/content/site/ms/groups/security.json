@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Keselamatan",
+  "menuIntro": "Kata laluan induk anda tidak pernah meninggalkan peranti anda.",
+  "metaTitle": "Keselamatan dan penyulitan | Open Password",
+  "metaDescription": "Open Password menyulitkan peti besi anda dengan AES-256-GCM dan menjana kunci dengan PBKDF2 dalam 600,000 pusingan. Tiada pelayan, tiada akaun. Tiada sesiapa selain anda boleh membukanya.",
+  "h1": "Anda memegang kunci, peti besi kekal berkunci.",
+  "lead": "Peti besi anda disulitkan pada peranti anda menggunakan kunci yang dijana daripada kata laluan induk anda. Hanya selepas itu ia disimpan di mana-mana.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Penyulitan",
+      "short": "AES-256-GCM dan PBKDF2 dengan 600,000 pusingan.",
+      "metaTitle": "Penyulitan AES-256-GCM dan PBKDF2 | Open Password",
+      "metaDescription": "Open Password menyulitkan peti besi anda dengan AES-256-GCM. Kunci dijana daripada kata laluan induk anda dengan PBKDF2 dalam 600,000 pusingan, pada peranti anda sebelum disimpan.",
+      "h1": "Sulitkan dahulu, kemudian simpan.",
+      "lead": "Peti besi anda disulitkan pada peranti anda menggunakan kunci yang dijana daripada kata laluan induk anda. Hanya selepas itu ia disimpan di mana-mana.",
+      "sections": [
+        {
+          "h": "Kunci: PBKDF2, 600,000 pusingan",
+          "p": "Kata laluan induk anda tidak digunakan secara langsung sebagai kunci. Satu kunci dijana daripadanya dengan PBKDF2 dalam 600,000 pusingan. Pusingan ini menjadikan setiap tekaan perlahan dan mahal bagi sesiapa yang cuba meneka kata laluan induk anda."
+        },
+        {
+          "h": "Peti besi: AES-256-GCM",
+          "p": "Peti besi disulitkan dengan kunci ini menggunakan AES-256-GCM. Mod GCM turut menyemak sama ada data tersulit telah diubah, jadi peti besi yang diubah suai akan dikesan."
+        },
+        {
+          "h": "Penyulitan berlaku pada peranti anda",
+          "p": "Semua ini berlaku pada peranti anda. Hanya fail tersulit yang dihantar ke storan, sama ada pelayar atau pelayan anda sendiri."
+        }
+      ],
+      "faq": [
+        [
+          "Adakah kata laluan induk saya disimpan di mana-mana?",
+          "Tidak. Kata laluan induk anda tidak pernah meninggalkan peranti anda dan tidak disimpan di mana-mana."
+        ],
+        [
+          "Untuk apakah 600,000 pusingan PBKDF2 itu?",
+          "Ia sengaja memperlahankan penjanaan kunci, yang menjadikan pencarian kata laluan induk melalui cubaan rambang jauh lebih sukar."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Reka bentuk tanpa pelayan",
+      "short": "Tiada pelayan, tiada akaun, tiada sesiapa boleh membukanya.",
+      "metaTitle": "Pengurus kata laluan tanpa pelayan | Open Password",
+      "metaDescription": "Tiada pelayan atau sistem akaun di belakang Open Password. Kata laluan induk anda tidak meninggalkan peranti anda, dan tiada sesiapa selain anda boleh membuka peti besi anda, termasuk pembangun.",
+      "h1": "Tiada pelayan. Tiada akaun. Hanya anda.",
+      "lead": "Tiada pelayan atau sistem akaun di belakang Open Password. Sebab itu tiada sesiapa selain anda boleh membuka peti besi anda, termasuk pembangun.",
+      "sections": [
+        {
+          "h": "Anda tidak mencipta akaun",
+          "p": "Anda tidak perlu mendaftar untuk menggunakan Open Password. Anda menetapkan kata laluan induk, dan peti besi anda dibuka dengannya."
+        },
+        {
+          "h": "Pembangun juga tidak boleh membukanya",
+          "p": "Kata laluan induk anda tidak pernah meninggalkan peranti anda dan tidak disimpan di mana-mana, jadi kunci peti besi anda hanya wujud pada anda. Pembangun tidak mempunyai peti besi yang boleh mereka buka."
+        },
+        {
+          "h": "Ada harganya",
+          "p": "Jika anda terlupa kata laluan induk anda, tiada cara untuk memulihkan peti besi anda. Tiada e-mel tetapan semula dan tiada talian sokongan, jadi kami mengesyorkan mencatat kata laluan induk anda di tempat yang selamat."
+        }
+      ],
+      "faq": [
+        [
+          "Apakah yang berlaku jika saya terlupa kata laluan induk saya?",
+          "Tiada cara untuk memulihkan peti besi anda. Kata laluan induk anda tidak disimpan di mana-mana, jadi tiada sesiapa dapat menetapkannya semula."
+        ],
+        [
+          "Perlukah saya mencipta akaun?",
+          "Tidak. Tiada pelayan atau sistem akaun di belakangnya."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Sumber terbuka",
+      "short": "Berlesen MIT. Tiada iklan, tiada penjejak, tiada pengumpulan data.",
+      "metaTitle": "Pengurus kata laluan sumber terbuka (MIT) | Open Password",
+      "metaDescription": "Open Password ialah pengurus kata laluan sumber terbuka di bawah lesen MIT. Tiada iklan, tiada penjejak, tiada pengumpulan data. Sesiapa sahaja boleh memeriksa kodnya.",
+      "h1": "Sumber terbuka. Tiada iklan. Tiada penjejak.",
+      "lead": "Open Password ialah sumber terbuka di bawah lesen MIT: tiada iklan, tiada penjejak, tiada pengumpulan data.",
+      "sections": [
+        {
+          "h": "Sesiapa sahaja boleh melihat kodnya",
+          "p": "Menjadi sumber terbuka bermakna sesiapa sahaja boleh memeriksa cara Open Password berfungsi. Anda, atau seseorang yang anda percayai, boleh menyemak bahawa penyulitan melakukan apa yang didakwa."
+        },
+        {
+          "h": "Lesen MIT",
+          "p": "MIT ialah salah satu lesen sumber terbuka yang paling bebas. Anda boleh menggunakan, mengubah suai dan mengedarkan kod tersebut."
+        },
+        {
+          "h": "Tiada iklan, tiada penjejak, tiada pengumpulan data",
+          "p": "Open Password tidak menjejak anda, tidak mengumpul data penggunaan dan tidak memaparkan iklan. Ia percuma."
+        }
+      ],
+      "faq": [
+        [
+          "Adakah Open Password benar-benar percuma?",
+          "Ya. Ia ialah projek sumber terbuka di bawah lesen MIT, tanpa iklan, penjejak atau pengumpulan data."
+        ],
+        [
+          "Di manakah saya boleh melihat kod sumbernya?",
+          "Kod sumbernya terbuka. Anda boleh mencapainya melalui pautan GitHub di laman web ini."
+        ]
+      ]
+    }
+  ]
+}

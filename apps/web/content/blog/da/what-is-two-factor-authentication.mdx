@@ -1,0 +1,36 @@
+---
+title: "Hvad er totrinsbekræftelse (2FA)? Derfor bør du slå det til i dag"
+description: "2FA beskytter din konto, selv når din adgangskode bliver lækket. Sådan virker bekræftelseskoder, SMS kontra godkendelsesapps, og hvorfor gendannelseskoder er vigtige."
+date: 2026-11-19
+tags: [2fa, sikkerhed, guide]
+---
+
+Adgangskoder lækkes. Et websteds database bliver stjålet, eller du kommer til at skrive din adgangskode på en falsk side. Totrinsbekræftelse (2FA) er den ekstra lås, der træder til dér: selv hvis din adgangskode er ude, kan ingen komme ind på din konto uden det andet trin.
+
+## Hvordan virker 2FA?
+
+Når du logger ind, bliver du bedt om en ekstra bekræftelse ved siden af din adgangskode. Den mest udbredte form er en **sekscifret kode**, der skifter hvert 30. sekund. Disse koder kommer fra en standard kaldet TOTP: under opsætningen deles en hemmelig nøgle mellem webstedet og din app (typisk via en QR-kode). Derefter beregner begge parter den samme kode ud fra den nøgle og det aktuelle tidspunkt.
+
+## SMS eller en godkendelsesapp?
+
+- **SMS-koder** er bedre end ingenting, men dit telefonnummer kan flyttes til en anden via SIM-swap-svindel.
+- **Godkendelsesapps** (TOTP) genererer koder på din telefon eller i din adgangskodeadministrator; intet sendes over netværket, så de er sikrere.
+- **Adgangsnøgler og sikkerhedsnøgler** er de mest phishing-resistente muligheder.
+
+<Callout>
+Hvor du kan, så brug en godkendelsesapp eller en adgangsnøgle i stedet for SMS.
+</Callout>
+
+## Glem ikke gendannelseskoder
+
+Når du slår 2FA til, giver websteder dig som regel et sæt **gendannelseskoder**. Hvis du mister din telefon, giver disse dig adgang til din konto igen. Opbevar dem et sikkert sted; din adgangskodeadministrators sikre noter er et godt sted.
+
+## 2FA med Open Password
+
+Open Password gemmer dine 2FA-koder og kan endda tilføje dem direkte fra QR-koden på siden, så du ikke behøver at tage telefonen frem og scanne den med en særskilt app. Koderne ligger lige ved siden af den konto, de hører til, med den samme kryptering. Tjekket af adgangskodesundhed finder også konti, der ikke har slået 2FA til.
+
+## Opsummering
+
+1. Slå 2FA til på dine vigtige konti (e-mail, bank, arbejde) i dag.
+2. Foretræk en godkendelsesapp eller en adgangsnøgle frem for SMS.
+3. Opbevar dine gendannelseskoder et sikkert sted.

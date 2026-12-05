@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM og PBKDF2: slik fungerer krypteringen som beskytter hvelvet ditt"
+description: "Hvordan hovedpassordet ditt blir til en nøkkel, hva 600 000 runder brukes til, og hvordan AES-256-GCM beskytter hvelvet ditt, forklart enkelt."
+date: 2026-11-03
+tags: [kryptering, sikkerhet, teknisk]
+---
+
+Passordbehandlere selges ofte med uttrykk som «kryptering på militært nivå», uten at det sies så mye om hva det faktisk betyr. Slik beskytter Open Password hvelvet ditt, i to steg: først utledes en nøkkel, og deretter krypteres hvelvet.
+
+## Steg 1: gjøre hovedpassordet om til en nøkkel (PBKDF2)
+
+Hovedpassordet ditt brukes ikke direkte som krypteringsnøkkel. Det gjøres først om til en nøkkel ved hjelp av en algoritme som heter PBKDF2. PBKDF2 gjentar dette arbeidet med vilje **mange ganger**; i Open Password er antallet **600 000 runder**.
+
+Hvorfor så mange? Hvis en angriper får tak i hvelvfilen din, er det eneste de kan gjøre å prøve å gjette hovedpassordet ditt. Med 600 000 runder arbeid per gjetning synker antallet gjetninger de klarer per sekund drastisk. For deg er det en forsinkelse som er så kort at du ikke merker den når du åpner hvelvet.
+
+<Callout>
+OWASP anbefaler minst 600 000 runder for PBKDF2-HMAC-SHA256. Mange runder bremser et angrep, men de kan ikke redde et svakt hovedpassord alene; hovedpassordet ditt må fortsatt være langt.
+</Callout>
+
+## Steg 2: kryptere hvelvet (AES-256-GCM)
+
+Med den utledede nøkkelen krypteres hvelvet ved hjelp av **AES-256-GCM**:
+
+- **AES** er verdens mest brukte krypteringsstandard.
+- **256** er nøkkellengden (256 biter). Med det vi vet i dag er det ikke praktisk mulig å knekke den med rå makt (brute force).
+- **GCM**-modusen **kontrollerer også om dataene er endret**, i tillegg til å kryptere dem. Hvis noen tukler med det krypterte hvelvet, oppdages det når du åpner det.
+
+## Alt skjer på enheten din
+
+Begge stegene skjer på enheten din. Bare krypterte filer sendes til lagringen, enten det er nettleseren din, GitHub eller din egen server. Hovedpassordet ditt forlater aldri enheten din og lagres ikke noe sted.
+
+## Oppsummering
+
+PBKDF2 gjør det tregt å gjette hovedpassordet ditt, og AES-256-GCM gjør hvelvet ditt uleselig og manipulasjonssikkert. Sammen sørger de for at ingen andre enn du kan åpne det.

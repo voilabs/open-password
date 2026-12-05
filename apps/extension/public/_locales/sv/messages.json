@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "Redigera"
+  },
+  "genLength": {
+    "message": "Längd"
+  },
+  "settingsHeading": {
+    "message": "Inställningar"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Lösenordshanterare med nollkunskap på klientsidan, GitHub-synk och TOTP."
+  },
+  "cmdOpenPopup": {
+    "message": "Öppna Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "Fyll i automatiskt i aktiv flik"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Inställningar"
+  },
+  "cancel": {
+    "message": "Avbryt"
+  },
+  "ok": {
+    "message": "OK"
+  },
+  "close": {
+    "message": "Stäng"
+  },
+  "closeWithEsc": {
+    "message": "Stäng (Esc)"
+  },
+  "show": {
+    "message": "Visa"
+  },
+  "hide": {
+    "message": "Dölj"
+  },
+  "copy": {
+    "message": "Kopiera"
+  },
+  "copied": {
+    "message": "Kopierad"
+  },
+  "save": {
+    "message": "Spara"
+  },
+  "update": {
+    "message": "Uppdatera"
+  },
+  "edit": {
+    "message": "Redigera"
+  },
+  "delete": {
+    "message": "Ta bort"
+  },
+  "reset": {
+    "message": "Återställ"
+  },
+  "unlock": {
+    "message": "Lås upp"
+  },
+  "fill": {
+    "message": "Fyll i"
+  },
+  "signIn": {
+    "message": "Logga in"
+  },
+  "useThisPassword": {
+    "message": "Använd detta lösenord"
+  },
+  "regenerate": {
+    "message": "Generera nytt"
+  },
+  "excludeAmbiguous": {
+    "message": "Inga tvetydiga"
+  },
+  "passwordStrengthAria": {
+    "message": "Lösenordsstyrka: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Mycket svagt"
+  },
+  "strengthWeak": {
+    "message": "Svagt"
+  },
+  "strengthMedium": {
+    "message": "Medel"
+  },
+  "strengthStrong": {
+    "message": "Starkt"
+  },
+  "strengthVeryStrong": {
+    "message": "Mycket starkt"
+  },
+  "entropyBits": {
+    "message": "~$1 bitar"
+  },
+  "inlineNoFields": {
+    "message": "Inga ifyllbara fält hittades på sidan."
+  },
+  "inlineFilled": {
+    "message": "Ifyllt"
+  },
+  "inlineTotpCopied": {
+    "message": "2FA-kod kopierad till urklipp"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · lås upp"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 konton"
+  },
+  "inlineNoUsername": {
+    "message": "(inget användarnamn)"
+  },
+  "inlineHideForSession": {
+    "message": "Visa inte för $1 denna session"
+  },
+  "inlineOtherAccounts": {
+    "message": "Andra konton ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Lösenordet uppdaterades"
+  },
+  "inlineSavedToVault": {
+    "message": "Sparat i valvet"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Uppdatera lösenordet?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Spara lösenordet?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Huvudlösenord för att spara"
+  },
+  "inlineNeverOnSite": {
+    "message": "Aldrig på den här webbplatsen"
+  },
+  "inlineNotNow": {
+    "message": "Inte nu"
+  },
+  "genNoPasswordField": {
+    "message": "Lösenordsfältet hittades inte."
+  },
+  "genTitle": {
+    "message": "Förslag på starkt lösenord"
+  },
+  "genSubCopy": {
+    "message": "Fyller i, kopierar till urklipp och sparar vid registrering"
+  },
+  "genSubNoCopy": {
+    "message": "Fyller i och sparar vid registrering"
+  },
+  "genUsePasswordTitle": {
+    "message": "Använd det här lösenordet"
+  },
+  "genFilled": {
+    "message": "Ifyllt"
+  },
+  "genFilledAndCopied": {
+    "message": "Ifyllt och kopierat"
+  },
+  "genUse": {
+    "message": "Använd"
+  },
+  "otpClickToFill": {
+    "message": "Klicka för att fylla i"
+  },
+  "otpNoCodeField": {
+    "message": "Kodfältet hittades inte på sidan."
+  },
+  "otpFilled": {
+    "message": "Koden fylldes i"
+  },
+  "otpTitle": {
+    "message": "Kod för tvåstegsverifiering"
+  },
+  "otpMasterPwToView": {
+    "message": "Huvudlösenord för att visa koden"
+  },
+  "pkSavedToVault": {
+    "message": "Nyckeln sparades i valvet"
+  },
+  "pkSignedIn": {
+    "message": "Inloggad med nyckel"
+  },
+  "pkSavePrompt": {
+    "message": "Spara nyckeln?"
+  },
+  "pkSignInTitle": {
+    "message": "Logga in med nyckel"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · valvet låst"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Huvudlösenord"
+  },
+  "pkSaveDescription": {
+    "message": "Nyckeln krypteras, sparas i ditt valv och synkas mellan dina enheter."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Använd en annan enhet"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "Det finns ingen nyckel för webbplatsen i valvet."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Använd en annan enhet eller säkerhetsnyckel"
+  },
+  "totpSecondsLeft": {
+    "message": "$1 sekunder kvar"
+  },
+  "totpSecondsShort": {
+    "message": "$1 s"
+  },
+  "totpCopyCode": {
+    "message": "Kopiera 2FA-kod"
+  },
+  "storageLocalTitle": {
+    "message": "Den här enheten"
+  },
+  "storageLocalSub": {
+    "message": "Ingen synkning"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Privat repo"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / egen server"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Skrivbord"
+  },
+  "storageDesktopSub": {
+    "message": "Synkning med lokal server"
+  },
+  "storageLocalNotice": {
+    "message": "Valvet lagras krypterat endast i den här webbläsaren. Det synkas inte till andra enheter; om du rensar webbläsardata raderas valvet."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Privat repo"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Finkornig token"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: läsa och skriva"
+  },
+  "storageBranchLabel": {
+    "message": "Gren"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "GitLab-adress"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Privat projekt"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Projektåtkomsttoken"
+  },
+  "storageGitlabTokenHint": {
+    "message": "api-omfång, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "Mappens adress"
+  },
+  "storageUsernameLabel": {
+    "message": "Användarnamn"
+  },
+  "storagePasswordLabel": {
+    "message": "Lösenord"
+  },
+  "storageWebdavPassHint": {
+    "message": "helst ett applösenord"
+  },
+  "storageDesktopNotice": {
+    "message": "Fortsätter med den lokala krypterade cachen när skrivbordsappen är stängd och synkar automatiskt när den öppnas."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "Lokal serveradress"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Parkopplingstoken"
+  },
+  "storageOptionalHint": {
+    "message": "valfritt"
+  },
+  "storageCurrentBadge": {
+    "message": "Nuvarande"
+  },
+  "storageOriginDenied": {
+    "message": "Åtkomst nekades för $1."
+  },
+  "storageChangeTitle": {
+    "message": "Byt lagring"
+  },
+  "storageCurrentLabel": {
+    "message": "Nuvarande:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Flytta valvet till $1?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "Synkningen stängs av och valvet finns bara kvar på den här enheten. Den krypterade kopian i den gamla lagringen raderas inte."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Alla krypterade poster laddas upp till den nya lagringen. Kopian i den gamla raderas inte; du behöver ansluta dina andra enheter till den nya lagringen."
+  },
+  "storageMoveAction": {
+    "message": "Flytta"
+  },
+  "storageMasterPwHint": {
+    "message": "för att bekräfta"
+  },
+  "storageMoving": {
+    "message": "Flyttar…"
+  },
+  "storageMoveButton": {
+    "message": "Flytta valvet"
+  },
+  "resetDeviceTitle": {
+    "message": "Återställa den här enheten?"
+  },
+  "resetDeviceMsg": {
+    "message": "Lokal cache och inställningar på enheten raderas. Valvet i fjärrlagringen påverkas inte; du kan ansluta igen med samma inställningar och huvudlösenord."
+  },
+  "vaultLocked": {
+    "message": "Valvet är låst"
+  },
+  "desktopOnline": {
+    "message": "● Skrivbordsservern är ansluten"
+  },
+  "desktopOffline": {
+    "message": "○ Skrivbordet är offline (lokal cache)"
+  },
+  "derivingKey": {
+    "message": "Skapar nyckel (600 000 PBKDF2-rundor)…"
+  },
+  "resetThisDevice": {
+    "message": "Återställ den här enheten"
+  },
+  "setupPasswordsMismatch": {
+    "message": "Lösenorden matchar inte."
+  },
+  "setupZeroKnowledge": {
+    "message": "Lösenordshanterare med nollkunskap"
+  },
+  "setupStorageLocation": {
+    "message": "Lagringsplats"
+  },
+  "setupCryptoNote": {
+    "message": "All data krypteras på din enhet."
+  },
+  "setupTitle": {
+    "message": "Konfigurera $1"
+  },
+  "setupNewVault": {
+    "message": "Nytt valv"
+  },
+  "setupExistingVault": {
+    "message": "Befintligt valv"
+  },
+  "setupMasterPwHint": {
+    "message": "minst 12 tecken"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Huvudlösenord (upprepa)"
+  },
+  "setupMasterPwWarning": {
+    "message": "Ditt huvudlösenord skickas aldrig någonstans och kan inte återställas. Om du glömmer det kan du inte komma åt dina data."
+  },
+  "setupDerivingKey": {
+    "message": "Skapar nyckel…"
+  },
+  "setupCreateVault": {
+    "message": "Skapa valv"
+  },
+  "setupConnectVault": {
+    "message": "Anslut till valv"
+  },
+  "healthTitle": {
+    "message": "Lösenordshälsa"
+  },
+  "healthAnalyzedCount": {
+    "message": "$1 poster analyserade"
+  },
+  "healthWeakTitle": {
+    "message": "Svaga lösenord ($1)"
+  },
+  "healthNoWeak": {
+    "message": "Inga svaga lösenord hittades."
+  },
+  "healthReusedTitle": {
+    "message": "Återanvända lösenord ($1 grupper)"
+  },
+  "healthNoReused": {
+    "message": "Alla lösenord är unika."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 konton använder samma lösenord"
+  },
+  "healthMissing2faTitle": {
+    "message": "Saknar 2FA ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "Alla konton har 2FA eller en nyckel."
+  },
+  "healthEditArrow": {
+    "message": "Redigera →"
+  },
+  "editorNotTotpQr": {
+    "message": "Den hittade QR-koden är ingen 2FA-kod (otpauth)."
+  },
+  "editorNoActiveTab": {
+    "message": "Ingen aktiv flik hittades."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Titel"
+  },
+  "editorRemoveFavorite": {
+    "message": "Ta bort från favoriter"
+  },
+  "editorAddFavorite": {
+    "message": "Lägg till i favoriter"
+  },
+  "editorUsernameLabel": {
+    "message": "Användarnamn"
+  },
+  "editorGeneratePassword": {
+    "message": "Skapa lösenord"
+  },
+  "editorWebsitesLabel": {
+    "message": "Webbplatser"
+  },
+  "editorWebsitesHint": {
+    "message": "en adress per rad"
+  },
+  "editorTotpLabel": {
+    "message": "Tvåstegsverifiering"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// eller Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "Skanna QR från skärmen"
+  },
+  "editorScanQrPage": {
+    "message": "Skanna QR-kod på sidan"
+  },
+  "editorPickQrPage": {
+    "message": "eller välj QR på sidan / rita ett område runt den"
+  },
+  "editorNotesLabel": {
+    "message": "Anteckningar"
+  },
+  "editorAddToVault": {
+    "message": "Lägg till i valvet"
+  },
+  "filterAll": {
+    "message": "Alla poster"
+  },
+  "filterFav": {
+    "message": "Favoriter"
+  },
+  "filterTotp": {
+    "message": "Tvåstegsverifiering"
+  },
+  "filterTrash": {
+    "message": "Papperskorg"
+  },
+  "sortUpdated": {
+    "message": "Senast uppdaterad"
+  },
+  "sortTitle": {
+    "message": "Efter namn"
+  },
+  "sortCreated": {
+    "message": "Skapad"
+  },
+  "relJustNow": {
+    "message": "nyss"
+  },
+  "detailRestore": {
+    "message": "Återställ"
+  },
+  "detailPermanentDelete": {
+    "message": "Radera permanent"
+  },
+  "detailMore": {
+    "message": "Mer"
+  },
+  "detailCopyPassword": {
+    "message": "Kopiera lösenord"
+  },
+  "detailUsername": {
+    "message": "Användarnamn"
+  },
+  "detailPasskey": {
+    "message": "Nyckel"
+  },
+  "detailTotp": {
+    "message": "Engångskod"
+  },
+  "detailPasswordStrength": {
+    "message": "Lösenordsstyrka"
+  },
+  "detailWebsite": {
+    "message": "Webbplats"
+  },
+  "detailOpenInNewTab": {
+    "message": "Öppna i ny flik"
+  },
+  "detailPasswordHistory": {
+    "message": "Lösenordshistorik ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Klicka för att kopiera"
+  },
+  "detailLastModified": {
+    "message": "Senast ändrad"
+  },
+  "detailCreated": {
+    "message": "Skapad"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "Ta bort \"$1\" permanent?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "Flytta \"$1\" till papperskorgen?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "Posten raderas permanent. Det går inte att ångra."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "Posten flyttas till papperskorgen; du kan återställa eller radera den permanent senare."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "Flytta till papperskorgen"
+  },
+  "ctxFillPage": {
+    "message": "Fyll i på sidan"
+  },
+  "ctxCopyUsername": {
+    "message": "Kopiera användarnamn"
+  },
+  "ctxCopyTotp": {
+    "message": "Kopiera 2FA-kod"
+  },
+  "ctxOpenSite": {
+    "message": "Öppna webbplats"
+  },
+  "vaultNewEntry": {
+    "message": "Ny post"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Sök poster"
+  },
+  "vaultMenu": {
+    "message": "Meny"
+  },
+  "vaultDesktopConnected": {
+    "message": "Skrivbordet anslutet"
+  },
+  "vaultLastSync": {
+    "message": "Senast synkad $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Inte synkad än"
+  },
+  "vaultSyncNow": {
+    "message": "Synka nu"
+  },
+  "vaultLock": {
+    "message": "Lås"
+  },
+  "vaultSettings": {
+    "message": "Inställningar"
+  },
+  "vaultAutoSubmit": {
+    "message": "Skicka automatiskt efter ifyllning"
+  },
+  "vaultFilterAria": {
+    "message": "Filter"
+  },
+  "vaultTagsGroup": {
+    "message": "Taggar"
+  },
+  "vaultSortAria": {
+    "message": "Sortera"
+  },
+  "vaultSortTitle": {
+    "message": "Sortera: $1"
+  },
+  "vaultForThisSite": {
+    "message": "För den här webbplatsen"
+  },
+  "vaultResultsCount": {
+    "message": "Resultat · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Inga matchande poster"
+  },
+  "vaultNoEntries": {
+    "message": "Inga poster än"
+  },
+  "vaultTabGenerator": {
+    "message": "Skapa lösenord"
+  },
+  "vaultTabSecurity": {
+    "message": "Säkerhet"
+  },
+  "vaultGenSubtitle": {
+    "message": "Skapas på din enhet med kryptografisk slumpmässighet"
+  },
+  "vaultSelectEntry": {
+    "message": "Välj en post"
+  },
+  "vaultOrAddNew": {
+    "message": "eller lägg till en ny med +"
+  },
+  "optionsCloseTab": {
+    "message": "Stäng fliken"
+  },
+  "settingsBackToVault": {
+    "message": "← Tillbaka till valvet"
+  },
+  "settingsTabGeneral": {
+    "message": "Allmänt"
+  },
+  "settingsTabSecurity": {
+    "message": "Säkerhet"
+  },
+  "settingsTabImport": {
+    "message": "Importera"
+  },
+  "settingsTabExport": {
+    "message": "Exportera"
+  },
+  "settingsTabStorage": {
+    "message": "Lagring"
+  },
+  "settingsTabDevice": {
+    "message": "Enhet"
+  },
+  "autoLockNever": {
+    "message": "Tills låst (av)"
+  },
+  "autoLock1m": {
+    "message": "1 minut"
+  },
+  "autoLock5m": {
+    "message": "5 minuter"
+  },
+  "autoLock15m": {
+    "message": "15 minuter"
+  },
+  "autoLock30m": {
+    "message": "30 minuter"
+  },
+  "autoLock60m": {
+    "message": "60 minuter"
+  },
+  "clipOff": {
+    "message": "Av"
+  },
+  "clip15s": {
+    "message": "15 sekunder"
+  },
+  "clip30s": {
+    "message": "30 sekunder"
+  },
+  "clip60s": {
+    "message": "60 sekunder"
+  },
+  "settingsImportEmpty": {
+    "message": "Inga poster att importera hittades i filen."
+  },
+  "settingsImportSuccess": {
+    "message": "$1 poster importerades."
+  },
+  "settingsNewPwTooShort": {
+    "message": "Det nya huvudlösenordet måste ha minst 12 tecken."
+  },
+  "settingsNewPwMismatch": {
+    "message": "De nya lösenorden matchar inte."
+  },
+  "settingsRekeySuccess": {
+    "message": "Huvudlösenordet uppdaterades och valvet krypterades om."
+  },
+  "settingsResetMsg": {
+    "message": "Krypterad cache och session i webbläsaren rensas. Valvet i fjärrlagringen (GitHub, GitLab, WebDAV eller Skrivbord) raderas inte; med ett lokalt valv raderas posterna permanent."
+  },
+  "settingsResetConfirm": {
+    "message": "Återställ enheten"
+  },
+  "settingsLocalVault": {
+    "message": "Lokalt valv"
+  },
+  "settingsTheme": {
+    "message": "Tema"
+  },
+  "settingsThemeAuto": {
+    "message": "Auto"
+  },
+  "settingsThemeDark": {
+    "message": "Mörkt"
+  },
+  "settingsThemeLight": {
+    "message": "Ljust"
+  },
+  "settingsAutofill": {
+    "message": "Autofyll"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Fyll i inloggningsuppgifter"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Fyll snabbt i sparade användarnamn och lösenord med kortet på sidan."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "Fyll i 2FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Föreslå engångskoder automatiskt i fält för tvåstegsverifiering."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "Kopiera 2FA-kod automatiskt"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "Kopiera 2FA-koden till urklipp efter inloggning om den finns."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Klicka automatiskt på inloggningsknappen efter att användarnamn och lösenord fyllts i."
+  },
+  "settingsAutoSave": {
+    "message": "Spara automatiskt"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Visa fråga om att spara och uppdatera"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Fråga om att spara i valvet när en ny inloggning eller ett nytt lösenord upptäcks."
+  },
+  "settingsAutoSuggest": {
+    "message": "Lösenordsförslag"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Föreslå lösenord vid registrering"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Visa kortet med generator för starka lösenord i fält för nytt lösenord."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Kopiera skapat lösenord"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Kopiera automatiskt lösenord som fylls i av generatorn på sidan till urklipp."
+  },
+  "settingsPasskeys": {
+    "message": "Nycklar"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Spara nycklar"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Erbjud att spara i valvet när en webbplats vill skapa en ny nyckel."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Logga in med nyckel"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Erbjud inloggning med ett klick med sparade nycklar."
+  },
+  "settingsAppearance": {
+    "message": "Utseende"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Visa webbplatsikoner (favicons)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Visa webbplatsikoner från webbläsarens lokala cache."
+  },
+  "settingsPauseListTitle": {
+    "message": "Pauslista"
+  },
+  "settingsPauseListSub": {
+    "message": "Domäner där autofyll, förslag och automatisk sparning inte körs"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "Lägg till domän"
+  },
+  "settingsRemoveHostAria": {
+    "message": "Ta bort $1"
+  },
+  "settingsShortcuts": {
+    "message": "Kortkommandon"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Inte tilldelat"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Ställ in kortkommandon"
+  },
+  "settingsAutoLock": {
+    "message": "Automatisk låsning"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "Valvet förblir upplåst tills du låser det (även om webbläsaren stängs)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "Valvet låses automatiskt efter den inställda inaktiva tiden."
+  },
+  "settingsAutoLockAria": {
+    "message": "Tid till automatisk låsning"
+  },
+  "settingsClipboardClear": {
+    "message": "Rensa urklipp automatiskt"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Kopierade lösenord och TOTP-koder tas bort från urklipp efter den inställda tiden."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Tid till rensning av urklipp"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Byt huvudlösenord"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Nuvarande huvudlösenord"
+  },
+  "settingsNewMasterPw": {
+    "message": "Nytt huvudlösenord"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Nytt lösenord (upprepa)"
+  },
+  "settingsImportTitle": {
+    "message": "Importera från en annan lösenordshanterare"
+  },
+  "settingsImportDesc": {
+    "message": "Välj exportfilen från Proton Pass (CSV eller okrypterad JSON), Bitwarden, Chrome / Edge eller Open Password. TOTP-koder och taggar importeras automatiskt."
+  },
+  "settingsChooseFile": {
+    "message": "Välj fil (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Exportera valv ($1 poster)"
+  },
+  "settingsExportDesc": {
+    "message": "Alla poster laddas ned som en okrypterad CSV- eller JSON-fil. Förvara filen på en säker plats."
+  },
+  "settingsDownloadCsv": {
+    "message": "Ladda ned som CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "Ladda ned som JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Lagring och synkning"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "Du kan flytta valvet till GitHub, GitLab, WebDAV, Skrivbord eller lokal lagring."
+  },
+  "settingsDangerZone": {
+    "message": "Riskzon"
+  },
+  "settingsResetDesc": {
+    "message": "Rensar lokal cache och sparad konfiguration i webbläsaren."
+  },
+  "errMasterPwMin": {
+    "message": "Huvudlösenordet måste ha minst 12 tecken."
+  },
+  "errLocalOnlyNew": {
+    "message": "Alternativet ”Den här enheten” kan bara användas när ett nytt valv skapas."
+  },
+  "errNoWriteAccess": {
+    "message": "Kontot saknar skrivbehörighet till lagringen."
+  },
+  "errNoWriteAccessNew": {
+    "message": "Kontot saknar skrivbehörighet till den nya lagringen."
+  },
+  "errTargetVaultExists": {
+    "message": "Det finns redan ett valv i den valda lagringen. Välj ett tomt repo eller en tom mapp."
+  },
+  "errEntryNotFound": {
+    "message": "Posten hittades inte."
+  },
+  "errTabUrlReadFailed": {
+    "message": "Kunde inte läsa flikens adress. Uppdatera sidan och försök igen."
+  },
+  "errEntrySiteMismatch": {
+    "message": "Posten matchar inte den aktuella webbplatsens adress."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "Av säkerhetsskäl fungerar autofyll bara på HTTPS-sidor."
+  },
+  "errPasskeyNotFound": {
+    "message": "Nyckeln hittades inte."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "Nyckeln finns inte i webbplatsens lista över tillåtna nycklar."
+  },
+  "errPageNotAutofillable": {
+    "message": "Kan inte fylla i på den här sidan."
+  },
+  "errAutoLockRange": {
+    "message": "Måste vara 0 (av) eller mellan 1 och 240 minuter."
+  },
+  "errClipboardRange": {
+    "message": "Måste vara 0 (av) eller mellan 10 och 300 sekunder."
+  },
+  "errInvalidDomain": {
+    "message": "Ange en giltig domän (t.ex. example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "Posten har ingen 2FA."
+  },
+  "errQrNotFoundInArea": {
+    "message": "Ingen QR-kod hittades i det valda området."
+  },
+  "errQrCaptureFailed": {
+    "message": "Kunde inte ta en skärmbild. Klicka på tilläggets ikon och försök igen."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "Kunde inte ta en skärmbild av sidan. (Fungerar inte på Chromes interna sidor.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "Ogiltiga skärmbildsdata."
+  },
+  "errBackgroundNoResponse": {
+    "message": "Inget svar från bakgrundstjänsten."
+  },
+  "qrPickerTip": {
+    "message": "Klicka på QR-koden eller rita ett område · Esc för att avbryta"
+  },
+  "vaultDefaultName": {
+    "message": "Personligt"
+  },
+  "errVaultDefaultRemove": {
+    "message": "Det första valvet kan bara tas bort genom att återställa enheten."
+  },
+  "vaultsTitle": {
+    "message": "Valv"
+  },
+  "vaultsAdd": {
+    "message": "Lägg till valv"
+  },
+  "vaultsAddHint": {
+    "message": "Anslut ett annat valv, till exempel ett teamvalv som delas i samma lagring."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Valvnamn, t.ex. Team"
+  },
+  "vaultsRemove": {
+    "message": "Ta bort från den här enheten"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "Ta bort ”$NAME$” från den här enheten? Data i lagringen raderas inte.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Byt namn"
+  },
+  "vaultsNotSetUp": {
+    "message": "Inte konfigurerat"
+  },
+  "vaultsCancelAdd": {
+    "message": "Avbryt"
+  },
+  "vaultsActive": {
+    "message": "Aktivt"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "Sök i alla valv"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "När du byter valv förblir de andra upplåsta, och inloggningar fylls i från alla upplåsta valv."
+  },
+  "inlineSaveLogin": {
+    "message": "Spara inloggning"
+  },
+  "inlineUpdateLogin": {
+    "message": "Uppdatera inloggning"
+  },
+  "inlineVault": {
+    "message": "Valv"
+  },
+  "inlinePasswordLabel": {
+    "message": "Lösenord"
+  },
+  "inlineMoreOptions": {
+    "message": "Fler alternativ"
+  },
+  "vaultsAll": {
+    "message": "Alla"
+  },
+  "vaultsOpen": {
+    "message": "Upplåst"
+  },
+  "vaultsLocked": {
+    "message": "Låst"
+  },
+  "vaultsCount": {
+    "message": "$1 poster"
+  },
+  "vaultsSwitchTo": {
+    "message": "Byt"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Valv som är anslutna till den här enheten. Nya poster hamnar i standardvalvet om du inte väljer ett annat. Varje valv har egen lagring och eget huvudlösenord; alla andra inställningar delas."
+  },
+  "vaultsBehavior": {
+    "message": "Beteende"
+  },
+  "vaultsCountDevice": {
+    "message": "$1 valv på den här enheten"
+  },
+  "vaultsDefault": {
+    "message": "Standard"
+  },
+  "vaultsMakeDefault": {
+    "message": "Gör till standard"
+  },
+  "pkSaveTo": {
+    "message": "Spara nyckel"
+  },
+  "inlineAccount": {
+    "message": "Konto"
+  },
+  "inlineSite": {
+    "message": "Webbplats"
+  },
+  "detailEmail": {
+    "message": "E-post"
+  },
+  "editorPasskeysLabel": {
+    "message": "Nycklar"
+  },
+  "editorPasskeysHint": {
+    "message": "Borttagningen gäller när du sparar. Lägg till en genom att öppna webbplatsen och skapa en nyckel i kontoinställningarna; den sparas här automatiskt."
+  },
+  "editorPasskeysEmpty": {
+    "message": "Inga nycklar för det här kontot"
+  },
+  "editorPasskeyRemove": {
+    "message": "Ta bort nyckel"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "Nyckeln fungerar inte längre för $1 via Open Password. Ta även bort den i webbplatsens kontoinställningar."
+  },
+  "editorPasskeyAdd": {
+    "message": "Öppna webbplatsen för att lägga till en nyckel"
+  },
+  "emptyVaultTitle": {
+    "message": "Töm valvet"
+  },
+  "emptyVaultDesc": {
+    "message": "Raderar permanent alla poster i ett valv, inklusive papperskorgen. Även den synkade lagringen töms."
+  },
+  "emptyVaultButton": {
+    "message": "Töm…"
+  },
+  "emptyStepWarn": {
+    "message": "Varning"
+  },
+  "emptyStepName": {
+    "message": "Valvnamn"
+  },
+  "emptyStepPassword": {
+    "message": "Huvudlösenord"
+  },
+  "emptyWarn1": {
+    "message": "Alla inloggningar, anteckningar, 2FA-koder och nycklar i valvet raderas permanent."
+  },
+  "emptyWarn2": {
+    "message": "Raderingen synkas till lagringen, så andra enheter och teammedlemmar förlorar också posterna."
+  },
+  "emptyWarn3": {
+    "message": "Det går inte att ångra. Exportera en säkerhetskopia först om du kan behöva något."
+  },
+  "emptyTypeName": {
+    "message": "Skriv valvets namn för att fortsätta: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Ange huvudlösenordet för $1 för att bekräfta."
+  },
+  "emptyNext": {
+    "message": "Nästa"
+  },
+  "emptyConfirm": {
+    "message": "Töm valvet"
+  },
+  "emptyNameMismatch": {
+    "message": "Valvnamnet matchar inte."
+  },
+  "emptyVaultDone": {
+    "message": "Valvet har tömts."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Uppdatera favicons"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Läser in webbplatsikoner igen. De kommer från Chromes cache; besök en webbplats en gång om ikonen fortfarande saknas."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Favicons uppdaterades."
+  },
+  "settingsLanguage": {
+    "message": "Språk"
+  },
+  "settingsLanguageDesc": {
+    "message": "Språk för tilläggets gränssnitt."
+  },
+  "settingsLanguageAuto": {
+    "message": "Automatiskt (webbläsarens språk)"
+  }
+}

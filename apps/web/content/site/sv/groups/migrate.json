@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Flyttguider",
+  "menuIntro": "Flytta över från din gamla lösenordshanterare på några minuter.",
+  "metaTitle": "Guider för att byta lösenordshanterare | Open Password",
+  "metaDescription": "Hur byter du från Bitwarden, Proton Pass, Chrome eller Edge till Open Password? Steg-för-steg-guider för flytten.",
+  "h1": "Flytta över från din gamla lösenordshanterare.",
+  "lead": "Open Password importerar från Bitwarden, Proton Pass, Chrome och Edge. En steg-för-steg-guide för varje.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Byt från Bitwarden",
+      "short": "Flytta dina poster från Bitwarden till Open Password.",
+      "metaTitle": "Bitwarden-alternativ: byt från Bitwarden till Open Password",
+      "metaDescription": "Hur flyttar du dina sparade lösenord från Bitwarden till Open Password? Exportera, importera och ta bort den exporterade filen. Gratis, öppen källkod och utan server.",
+      "h1": "Byt från Bitwarden till Open Password.",
+      "lead": "Open Password kan importera dina poster från Bitwarden. Bytet tar tre steg.",
+      "sections": [
+        {
+          "h": "1. Exportera från Bitwarden",
+          "p": "Använd Bitwardens exportfunktion för att spara dina lösenord i en fil. Den här filen är vanligtvis inte krypterad, så förvara den på ett säkert ställe."
+        },
+        {
+          "h": "2. Importera till Open Password",
+          "p": "I Open Passwords importdel väljer du Bitwarden som källa och pekar ut filen du exporterade. Dina poster läggs till i ditt valv och krypteras på din enhet."
+        },
+        {
+          "h": "3. Ta bort den exporterade filen",
+          "p": "När importen är klar, kom ihåg att radera den okrypterade exportfilen från din dator."
+        }
+      ],
+      "faq": [
+        [
+          "Flyttas alla mina poster från Bitwarden?",
+          "Open Password stöder import från Bitwarden. Vi rekommenderar att du kontrollerar några poster efter importen."
+        ],
+        [
+          "Bör jag ta bort den gamla appen efter bytet?",
+          "När du är säker på att dina poster har kommit in i Open Password kan du ta bort dina data från den gamla appen."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Byt från Proton Pass",
+      "short": "Flytta dina poster från Proton Pass till Open Password.",
+      "metaTitle": "Proton Pass-alternativ: byt från Proton Pass till Open Password",
+      "metaDescription": "Hur flyttar du dina sparade lösenord från Proton Pass till Open Password? Exportera, importera och ta bort den exporterade filen. Gratis, öppen källkod och utan server.",
+      "h1": "Byt från Proton Pass till Open Password.",
+      "lead": "Open Password kan importera dina poster från Proton Pass. Bytet tar tre steg.",
+      "sections": [
+        {
+          "h": "1. Exportera från Proton Pass",
+          "p": "Använd Proton Pass exportfunktion för att spara dina lösenord i en fil. Den här filen är vanligtvis inte krypterad, så förvara den på ett säkert ställe."
+        },
+        {
+          "h": "2. Importera till Open Password",
+          "p": "I Open Passwords importdel väljer du Proton Pass som källa och pekar ut filen du exporterade. Dina poster läggs till i ditt valv och krypteras på din enhet."
+        },
+        {
+          "h": "3. Ta bort den exporterade filen",
+          "p": "När importen är klar, kom ihåg att radera den okrypterade exportfilen från din dator."
+        }
+      ],
+      "faq": [
+        [
+          "Flyttas alla mina poster från Proton Pass?",
+          "Open Password stöder import från Proton Pass. Vi rekommenderar att du kontrollerar några poster efter importen."
+        ],
+        [
+          "Bör jag ta bort den gamla appen efter bytet?",
+          "När du är säker på att dina poster har kommit in i Open Password kan du ta bort dina data från den gamla appen."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Byt från Chrome",
+      "short": "Flytta dina poster från Chrome till Open Password.",
+      "metaTitle": "Chrome-alternativ: byt från Chrome till Open Password",
+      "metaDescription": "Hur flyttar du dina sparade lösenord från Chrome till Open Password? Exportera, importera och ta bort den exporterade filen. Gratis, öppen källkod och utan server.",
+      "h1": "Byt från Chrome till Open Password.",
+      "lead": "Open Password kan importera dina poster från Chrome. Bytet tar tre steg.",
+      "sections": [
+        {
+          "h": "1. Exportera från Chrome",
+          "p": "Använd Chromes exportfunktion för att spara dina lösenord i en fil. Den här filen är vanligtvis inte krypterad, så förvara den på ett säkert ställe."
+        },
+        {
+          "h": "2. Importera till Open Password",
+          "p": "I Open Passwords importdel väljer du Chrome som källa och pekar ut filen du exporterade. Dina poster läggs till i ditt valv och krypteras på din enhet."
+        },
+        {
+          "h": "3. Ta bort den exporterade filen",
+          "p": "När importen är klar, kom ihåg att radera den okrypterade exportfilen från din dator."
+        }
+      ],
+      "faq": [
+        [
+          "Flyttas alla mina poster från Chrome?",
+          "Open Password stöder import från Chrome. Vi rekommenderar att du kontrollerar några poster efter importen."
+        ],
+        [
+          "Bör jag ta bort den gamla appen efter bytet?",
+          "När du är säker på att dina poster har kommit in i Open Password kan du ta bort dina data från den gamla appen."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Byt från Edge",
+      "short": "Flytta dina poster från Edge till Open Password.",
+      "metaTitle": "Edge-alternativ: byt från Edge till Open Password",
+      "metaDescription": "Hur flyttar du dina sparade lösenord från Edge till Open Password? Exportera, importera och ta bort den exporterade filen. Gratis, öppen källkod och utan server.",
+      "h1": "Byt från Edge till Open Password.",
+      "lead": "Open Password kan importera dina poster från Edge. Bytet tar tre steg.",
+      "sections": [
+        {
+          "h": "1. Exportera från Edge",
+          "p": "Använd Edges exportfunktion för att spara dina lösenord i en fil. Den här filen är vanligtvis inte krypterad, så förvara den på ett säkert ställe."
+        },
+        {
+          "h": "2. Importera till Open Password",
+          "p": "I Open Passwords importdel väljer du Edge som källa och pekar ut filen du exporterade. Dina poster läggs till i ditt valv och krypteras på din enhet."
+        },
+        {
+          "h": "3. Ta bort den exporterade filen",
+          "p": "När importen är klar, kom ihåg att radera den okrypterade exportfilen från din dator."
+        }
+      ],
+      "faq": [
+        [
+          "Flyttas alla mina poster från Edge?",
+          "Open Password stöder import från Edge. Vi rekommenderar att du kontrollerar några poster efter importen."
+        ],
+        [
+          "Bör jag ta bort den gamla appen efter bytet?",
+          "När du är säker på att dina poster har kommit in i Open Password kan du ta bort dina data från den gamla appen."
+        ]
+      ]
+    }
+  ]
+}

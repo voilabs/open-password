@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "Mga Platform",
+  "menuIntro": "Sa browser, sa iyong telepono, sa iyong computer.",
+  "metaTitle": "Mga Platform: browser, Android, iOS, desktop | Open Password",
+  "metaDescription": "Gumagana ang Open Password bilang extension sa Chrome, Edge, at Brave, app sa Android at iOS, at desktop app. Magagamit sa 52 wika.",
+  "h1": "Kahit saan ka naroroon.",
+  "lead": "Isang extension para sa Chrome, Edge, at Brave, app sa Android at iOS, at desktop app. Sa 52 wika.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "Browser extension",
+      "short": "Para sa Chrome, Edge, at Brave.",
+      "metaTitle": "Extension ng password manager para sa Chrome, Edge, at Brave | Open Password",
+      "metaDescription": "Gumagana sa Chrome, Edge, at Brave ang browser extension ng Open Password. Pinupunan nito ang iyong account sa mga login page at nagmumungkahi ng malalakas na password sa mga sign-up form.",
+      "h1": "Sa iyong browser, sa bawat pag-login.",
+      "lead": "Gumagana sa Chrome, Edge, at Brave ang extension ng Open Password.",
+      "sections": [
+        {
+          "h": "Sa mga login at sign-up page",
+          "p": "Sa mga login page, pinupunan ng extension ang iyong account gamit ang maliit na card at nag-aalok na mag-save ng mga bagong login. Sa mga sign-up form, nagmumungkahi ito ng malakas na password."
+        },
+        {
+          "h": "Mga passkey at 2FA",
+          "p": "Gumagawa ang extension ng mga passkey at nag-sa-sign in gamit ang mga ito. Kaya rin nitong magdagdag ng mga 2FA code mula sa isang QR code sa page."
+        },
+        {
+          "h": "Kung saan nakatira ang iyong vault",
+          "p": "Gamit ang extension, maitatago mo ang iyong vault sa browser na ito lang, sa isang pribadong repository, o sa sarili mong WebDAV server."
+        }
+      ],
+      "faq": [
+        [
+          "Sinusuportahan ba ang Firefox?",
+          "Sa ngayon, ang extension ay para sa Chrome, Edge, at Brave."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "Binubuksan gamit ang fingerprint at nakakonekta sa autofill.",
+      "metaTitle": "Android password manager | Open Password",
+      "metaDescription": "Binubuksan gamit ang fingerprint ang Open Password Android app at nakakonekta sa autofill ng telepono mo. Libre at open-source.",
+      "h1": "Isang dampi lang sa Android.",
+      "lead": "Binubuksan gamit ang fingerprint ang Android app at nakakonekta sa autofill ng iyong telepono.",
+      "sections": [
+        {
+          "h": "Buksan gamit ang fingerprint",
+          "p": "Mabubuksan mo ang iyong vault gamit ang iyong fingerprint, nang hindi ita-type ang master password mo sa bawat pagkakataon."
+        },
+        {
+          "h": "Autofill sa mga app",
+          "p": "Nakakonekta ang Open Password sa autofill ng iyong telepono. Magagamit mo ang parehong vault sa mga login screen ng iyong mga app."
+        },
+        {
+          "h": "Parehong vault sa bawat device",
+          "p": "Kung itinatago mo ang iyong vault sa isang repository o sa WebDAV server, magagamit mo ang parehong vault sa iyong computer at telepono."
+        }
+      ],
+      "faq": [
+        [
+          "May bayad ba ang Android app?",
+          "Wala, libre ito at open-source."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "Binubuksan gamit ang Face ID at nakakonekta sa autofill.",
+      "metaTitle": "iPhone password manager | Open Password",
+      "metaDescription": "Binubuksan gamit ang Face ID ang Open Password iOS app at nakakonekta sa autofill ng iPhone. Libre at open-source.",
+      "h1": "Buksan gamit ang Face ID sa iPhone.",
+      "lead": "Binubuksan gamit ang Face ID ang iOS app at nakakonekta sa autofill ng iyong telepono.",
+      "sections": [
+        {
+          "h": "Buksan gamit ang Face ID",
+          "p": "Mabubuksan mo ang iyong vault gamit ang Face ID, nang hindi ita-type ang master password mo sa bawat pagkakataon."
+        },
+        {
+          "h": "Autofill sa mga app",
+          "p": "Nakakonekta ang Open Password sa autofill ng iPhone. Magagamit mo ang parehong vault sa Safari at sa mga app."
+        },
+        {
+          "h": "Parehong vault sa bawat device",
+          "p": "Kung itinatago mo ang iyong vault sa isang repository o sa WebDAV server, magagamit mo ang parehong vault sa iyong computer at telepono."
+        }
+      ],
+      "faq": [
+        [
+          "May bayad ba ang iOS app?",
+          "Wala, libre ito at open-source."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "Desktop app",
+      "short": "Itago ang iyong vault sa iyong computer.",
+      "metaTitle": "Desktop app ng password manager | Open Password",
+      "metaDescription": "Itinatago ng Open Password desktop app ang iyong vault sa iyong computer. Libre, open-source, at walang server.",
+      "h1": "Sa iyong computer, sarili mong vault.",
+      "lead": "Itinatago ng desktop app ang iyong vault sa iyong computer.",
+      "sections": [
+        {
+          "h": "Nakaimbak sa iyong computer",
+          "p": "Ang desktop app ay isang opsyon sa storage para sa iyong vault: nananatili sa iyong computer ang vault, naka-encrypt."
+        },
+        {
+          "h": "Kasama ng iba pang mga vault",
+          "p": "Magagamit mo ang iyong desktop vault nang magkatabi sa mga vault na nakatago sa isang repository o sa WebDAV server."
+        },
+        {
+          "h": "Libre at open-source",
+          "p": "May MIT license din ang desktop app, walang ads, walang tracker, at walang pangongolekta ng data."
+        }
+      ],
+      "faq": [
+        [
+          "May bayad ba ang desktop app?",
+          "Wala, libre ito at open-source."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

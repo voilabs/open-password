@@ -1,0 +1,36 @@
+---
+title: "¿Qué es la autenticación en dos pasos (2FA)? Por qué deberías activarla hoy"
+description: "La 2FA protege tu cuenta incluso si tu contraseña se filtra. Cómo funcionan los códigos de verificación, SMS frente a aplicaciones autenticadoras y por qué importan los códigos de recuperación."
+date: 2026-11-19
+tags: [2fa, seguridad, guía]
+---
+
+Las contraseñas se filtran. Roban la base de datos de un sitio o escribes tu contraseña en una página falsa. La autenticación en dos pasos (2FA) es la segunda cerradura que actúa en ese momento: aunque tu contraseña quede expuesta, nadie entra a tu cuenta sin el segundo paso.
+
+## ¿Cómo funciona la 2FA?
+
+Cuando inicias sesión, además de tu contraseña se te pide una segunda prueba. La forma más común es un **código de seis dígitos** que cambia cada 30 segundos. Estos códigos provienen de un estándar llamado TOTP: durante la configuración se comparte una clave secreta entre el sitio y tu aplicación (por lo general mediante un código QR). A partir de ahí, ambos lados calculan el mismo código usando esa clave y la hora actual.
+
+## ¿SMS o una aplicación autenticadora?
+
+- **Los códigos por SMS** son mejores que nada, pero tu número de teléfono puede transferirse a otra persona mediante fraude de intercambio de SIM (SIM swap).
+- **Las aplicaciones autenticadoras** (TOTP) generan los códigos en tu teléfono o en tu gestor de contraseñas; nada viaja por la red, por lo que son más seguras.
+- **Las passkeys y llaves de seguridad** son las opciones más resistentes al phishing.
+
+<Callout>
+Siempre que puedas, usa una aplicación autenticadora o una passkey en lugar de SMS.
+</Callout>
+
+## No olvides los códigos de recuperación
+
+Cuando activas la 2FA, los sitios suelen darte un conjunto de **códigos de recuperación**. Si pierdes tu teléfono, estos códigos te permiten volver a entrar a tu cuenta. Guárdalos en un lugar seguro; las notas seguras de tu gestor de contraseñas son una buena opción.
+
+## 2FA con Open Password
+
+Open Password guarda tus códigos 2FA e incluso puede agregarlos directamente desde el código QR en la página, para que no tengas que sacar el teléfono y escanearlo con otra aplicación. Los códigos quedan junto a la cuenta a la que pertenecen, con el mismo cifrado. Además, la verificación de salud de contraseñas detecta cuentas que todavía no tienen la 2FA activada.
+
+## Resumen
+
+1. Activa hoy mismo la 2FA en tus cuentas importantes (correo, banco, trabajo).
+2. Prefiere una aplicación autenticadora o una passkey antes que SMS.
+3. Guarda tus códigos de recuperación en un lugar seguro.

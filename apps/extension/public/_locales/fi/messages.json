@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "Muokkaa"
+  },
+  "genLength": {
+    "message": "Pituus"
+  },
+  "settingsHeading": {
+    "message": "Asetukset"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Asiakaspuolen zero-knowledge-salasananhallinta GitHub-synkronoinnilla ja TOTP:llä."
+  },
+  "cmdOpenPopup": {
+    "message": "Avaa Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "Täytä aktiivisessa välilehdessä"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Asetukset"
+  },
+  "cancel": {
+    "message": "Peruuta"
+  },
+  "ok": {
+    "message": "OK"
+  },
+  "close": {
+    "message": "Sulje"
+  },
+  "closeWithEsc": {
+    "message": "Sulje (Esc)"
+  },
+  "show": {
+    "message": "Näytä"
+  },
+  "hide": {
+    "message": "Piilota"
+  },
+  "copy": {
+    "message": "Kopioi"
+  },
+  "copied": {
+    "message": "Kopioitu"
+  },
+  "save": {
+    "message": "Tallenna"
+  },
+  "update": {
+    "message": "Päivitä"
+  },
+  "edit": {
+    "message": "Muokkaa"
+  },
+  "delete": {
+    "message": "Poista"
+  },
+  "reset": {
+    "message": "Nollaa"
+  },
+  "unlock": {
+    "message": "Avaa lukitus"
+  },
+  "fill": {
+    "message": "Täytä"
+  },
+  "signIn": {
+    "message": "Kirjaudu"
+  },
+  "useThisPassword": {
+    "message": "Käytä tätä salasanaa"
+  },
+  "regenerate": {
+    "message": "Luo uusi"
+  },
+  "excludeAmbiguous": {
+    "message": "Ei sekaannuttavia"
+  },
+  "passwordStrengthAria": {
+    "message": "Salasanan vahvuus: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Erittäin heikko"
+  },
+  "strengthWeak": {
+    "message": "Heikko"
+  },
+  "strengthMedium": {
+    "message": "Kohtalainen"
+  },
+  "strengthStrong": {
+    "message": "Vahva"
+  },
+  "strengthVeryStrong": {
+    "message": "Erittäin vahva"
+  },
+  "entropyBits": {
+    "message": "~$1 bittiä"
+  },
+  "inlineNoFields": {
+    "message": "Sivulta ei löytynyt täytettäviä kenttiä."
+  },
+  "inlineFilled": {
+    "message": "Täytetty"
+  },
+  "inlineTotpCopied": {
+    "message": "2FA-koodi kopioitu leikepöydälle"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · avaa lukitus"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 tiliä"
+  },
+  "inlineNoUsername": {
+    "message": "(ei käyttäjänimeä)"
+  },
+  "inlineHideForSession": {
+    "message": "Älä näytä sivustolle $1 tässä istunnossa"
+  },
+  "inlineOtherAccounts": {
+    "message": "Muut tilit ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Salasana päivitetty"
+  },
+  "inlineSavedToVault": {
+    "message": "Tallennettu holviin"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Päivitetäänkö salasana?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Tallennetaanko salasana?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Pääsalasana tallentamista varten"
+  },
+  "inlineNeverOnSite": {
+    "message": "Ei koskaan tällä sivustolla"
+  },
+  "inlineNotNow": {
+    "message": "Ei nyt"
+  },
+  "genNoPasswordField": {
+    "message": "Salasanakenttää ei löytynyt."
+  },
+  "genTitle": {
+    "message": "Vahvan salasanan ehdotus"
+  },
+  "genSubCopy": {
+    "message": "Täyttää, kopioi leikepöydälle ja tallentaa rekisteröityessä"
+  },
+  "genSubNoCopy": {
+    "message": "Täyttää ja tallentaa rekisteröityessä"
+  },
+  "genUsePasswordTitle": {
+    "message": "Käytä tätä salasanaa"
+  },
+  "genFilled": {
+    "message": "Täytetty"
+  },
+  "genFilledAndCopied": {
+    "message": "Täytetty ja kopioitu"
+  },
+  "genUse": {
+    "message": "Käytä"
+  },
+  "otpClickToFill": {
+    "message": "Täytä napsauttamalla"
+  },
+  "otpNoCodeField": {
+    "message": "Sivulta ei löytynyt koodikenttää."
+  },
+  "otpFilled": {
+    "message": "Koodi täytetty"
+  },
+  "otpTitle": {
+    "message": "Kaksivaiheisen tunnistautumisen koodi"
+  },
+  "otpMasterPwToView": {
+    "message": "Pääsalasana koodin näyttämiseen"
+  },
+  "pkSavedToVault": {
+    "message": "Pääsyavain tallennettu holviin"
+  },
+  "pkSignedIn": {
+    "message": "Kirjauduttu pääsyavaimella"
+  },
+  "pkSavePrompt": {
+    "message": "Tallennetaanko pääsyavain?"
+  },
+  "pkSignInTitle": {
+    "message": "Kirjaudu pääsyavaimella"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · holvi lukittu"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Pääsalasana"
+  },
+  "pkSaveDescription": {
+    "message": "Pääsyavain salataan, tallennetaan holviin ja synkronoidaan kaikille laitteillesi."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Käytä toista laitetta"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "Holvissa ei ole pääsyavainta tälle sivustolle."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Käytä toista laitetta tai suojausavainta"
+  },
+  "totpSecondsLeft": {
+    "message": "$1 sekuntia jäljellä"
+  },
+  "totpSecondsShort": {
+    "message": "$1 s"
+  },
+  "totpCopyCode": {
+    "message": "Kopioi 2FA-koodi"
+  },
+  "storageLocalTitle": {
+    "message": "Tämä laite"
+  },
+  "storageLocalSub": {
+    "message": "Ei synkronointia"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Yksityinen repo"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / oma palvelin"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Työpöytä"
+  },
+  "storageDesktopSub": {
+    "message": "Synkronointi paikallisen palvelimen kanssa"
+  },
+  "storageLocalNotice": {
+    "message": "Holvi tallennetaan salattuna vain tähän selaimeen. Sitä ei synkronoida muille laitteille; selaintietojen tyhjentäminen poistaa holvin."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Yksityinen repo"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Hienojakoinen tunnus"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: luku ja kirjoitus"
+  },
+  "storageBranchLabel": {
+    "message": "Haara"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "GitLab-osoite"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Yksityinen projekti"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Projektin käyttötunnus"
+  },
+  "storageGitlabTokenHint": {
+    "message": "api-oikeus, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "Kansion osoite"
+  },
+  "storageUsernameLabel": {
+    "message": "Käyttäjänimi"
+  },
+  "storagePasswordLabel": {
+    "message": "Salasana"
+  },
+  "storageWebdavPassHint": {
+    "message": "mieluiten sovellussalasana"
+  },
+  "storageDesktopNotice": {
+    "message": "Toimii paikallisen salatun välimuistin kanssa, kun työpöytäsovellus on suljettu, ja synkronoi automaattisesti sen avautuessa."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "Paikallisen palvelimen osoite"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Pariliitostunnus"
+  },
+  "storageOptionalHint": {
+    "message": "valinnainen"
+  },
+  "storageCurrentBadge": {
+    "message": "Nykyinen"
+  },
+  "storageOriginDenied": {
+    "message": "Käyttöoikeutta kohteeseen $1 ei myönnetty."
+  },
+  "storageChangeTitle": {
+    "message": "Vaihda tallennuspaikka"
+  },
+  "storageCurrentLabel": {
+    "message": "Nykyinen:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Siirrä holvi kohteeseen $1?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "Synkronointi poistetaan käytöstä, ja holvi jää vain tälle laitteelle. Vanhan tallennuspaikan salattua kopiota ei poisteta."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Kaikki salatut merkinnät ladataan uuteen tallennuspaikkaan. Vanhan kopiota ei poisteta; muut laitteet on yhdistettävä uuteen tallennuspaikkaan."
+  },
+  "storageMoveAction": {
+    "message": "Siirrä"
+  },
+  "storageMasterPwHint": {
+    "message": "vahvistusta varten"
+  },
+  "storageMoving": {
+    "message": "Siirretään…"
+  },
+  "storageMoveButton": {
+    "message": "Siirrä holvi"
+  },
+  "resetDeviceTitle": {
+    "message": "Nollataanko tämä laite?"
+  },
+  "resetDeviceMsg": {
+    "message": "Tämän laitteen paikallinen välimuisti ja asetukset poistetaan. Etätallennuksen holviin tämä ei vaikuta; voit yhdistää uudelleen samoilla asetuksilla ja pääsalasanalla."
+  },
+  "vaultLocked": {
+    "message": "Holvi lukittu"
+  },
+  "desktopOnline": {
+    "message": "● Työpöytäpalvelin yhdistetty"
+  },
+  "desktopOffline": {
+    "message": "○ Työpöytä offline (paikallinen välimuisti)"
+  },
+  "derivingKey": {
+    "message": "Luodaan avainta (600 000 PBKDF2-kierrosta)…"
+  },
+  "resetThisDevice": {
+    "message": "Nollaa tämä laite"
+  },
+  "setupPasswordsMismatch": {
+    "message": "Salasanat eivät täsmää."
+  },
+  "setupZeroKnowledge": {
+    "message": "Nollatietoperiaatteen salasanojen hallinta"
+  },
+  "setupStorageLocation": {
+    "message": "Tallennuspaikka"
+  },
+  "setupCryptoNote": {
+    "message": "Kaikki tiedot salataan laitteellasi."
+  },
+  "setupTitle": {
+    "message": "Kohteen $1 määritys"
+  },
+  "setupNewVault": {
+    "message": "Uusi holvi"
+  },
+  "setupExistingVault": {
+    "message": "Olemassa oleva holvi"
+  },
+  "setupMasterPwHint": {
+    "message": "vähintään 12 merkkiä"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Pääsalasana (uudelleen)"
+  },
+  "setupMasterPwWarning": {
+    "message": "Pääsalasanaa ei lähetetä minnekään eikä sitä voi palauttaa. Jos unohdat sen, et pääse tietoihisi."
+  },
+  "setupDerivingKey": {
+    "message": "Luodaan avainta…"
+  },
+  "setupCreateVault": {
+    "message": "Luo holvi"
+  },
+  "setupConnectVault": {
+    "message": "Yhdistä holviin"
+  },
+  "healthTitle": {
+    "message": "Salasanojen kunto"
+  },
+  "healthAnalyzedCount": {
+    "message": "$1 salasanaa analysoitu"
+  },
+  "healthWeakTitle": {
+    "message": "Heikot salasanat ($1)"
+  },
+  "healthNoWeak": {
+    "message": "Heikkoja salasanoja ei löytynyt."
+  },
+  "healthReusedTitle": {
+    "message": "Uudelleenkäytetyt salasanat ($1 ryhmää)"
+  },
+  "healthNoReused": {
+    "message": "Kaikki salasanat ovat yksilöllisiä."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 tiliä käyttää samaa salasanaa"
+  },
+  "healthMissing2faTitle": {
+    "message": "2FA puuttuu ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "Kaikilla tileillä on 2FA tai pääsyavain."
+  },
+  "healthEditArrow": {
+    "message": "Muokkaa →"
+  },
+  "editorNotTotpQr": {
+    "message": "Löydetty QR-koodi ei ole 2FA-koodi (otpauth)."
+  },
+  "editorNoActiveTab": {
+    "message": "Aktiivista välilehteä ei löytynyt."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Otsikko"
+  },
+  "editorRemoveFavorite": {
+    "message": "Poista suosikeista"
+  },
+  "editorAddFavorite": {
+    "message": "Lisää suosikkeihin"
+  },
+  "editorUsernameLabel": {
+    "message": "Käyttäjänimi"
+  },
+  "editorGeneratePassword": {
+    "message": "Luo salasana"
+  },
+  "editorWebsitesLabel": {
+    "message": "Sivustot"
+  },
+  "editorWebsitesHint": {
+    "message": "yksi osoite riviä kohden"
+  },
+  "editorTotpLabel": {
+    "message": "Kaksivaiheinen tunnistautuminen"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// tai Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "Skannaa QR näytöltä"
+  },
+  "editorScanQrPage": {
+    "message": "Skannaa sivun QR-koodi"
+  },
+  "editorPickQrPage": {
+    "message": "tai valitse QR sivulta / piirrä alue sen ympärille"
+  },
+  "editorNotesLabel": {
+    "message": "Muistiinpanot"
+  },
+  "editorAddToVault": {
+    "message": "Lisää holviin"
+  },
+  "filterAll": {
+    "message": "Kaikki merkinnät"
+  },
+  "filterFav": {
+    "message": "Suosikit"
+  },
+  "filterTotp": {
+    "message": "Kaksivaiheinen tunnistautuminen"
+  },
+  "filterTrash": {
+    "message": "Roskakori"
+  },
+  "sortUpdated": {
+    "message": "Viimeksi päivitetty"
+  },
+  "sortTitle": {
+    "message": "Nimen mukaan"
+  },
+  "sortCreated": {
+    "message": "Luotu"
+  },
+  "relJustNow": {
+    "message": "juuri nyt"
+  },
+  "detailRestore": {
+    "message": "Palauta"
+  },
+  "detailPermanentDelete": {
+    "message": "Poista pysyvästi"
+  },
+  "detailMore": {
+    "message": "Lisää"
+  },
+  "detailCopyPassword": {
+    "message": "Kopioi salasana"
+  },
+  "detailUsername": {
+    "message": "Käyttäjänimi"
+  },
+  "detailPasskey": {
+    "message": "Pääsyavain"
+  },
+  "detailTotp": {
+    "message": "Kertakäyttökoodi"
+  },
+  "detailPasswordStrength": {
+    "message": "Salasanan vahvuus"
+  },
+  "detailWebsite": {
+    "message": "Sivusto"
+  },
+  "detailOpenInNewTab": {
+    "message": "Avaa uudessa välilehdessä"
+  },
+  "detailPasswordHistory": {
+    "message": "Salasanahistoria ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Kopioi napsauttamalla"
+  },
+  "detailLastModified": {
+    "message": "Viimeksi muokattu"
+  },
+  "detailCreated": {
+    "message": "Luotu"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "Poistetaanko \"$1\" pysyvästi?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "Siirretäänkö \"$1\" roskakoriin?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "Merkintä poistetaan pysyvästi. Toimintoa ei voi kumota."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "Merkintä siirretään roskakoriin; voit palauttaa tai poistaa sen pysyvästi myöhemmin."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "Siirrä roskakoriin"
+  },
+  "ctxFillPage": {
+    "message": "Täytä sivulle"
+  },
+  "ctxCopyUsername": {
+    "message": "Kopioi käyttäjänimi"
+  },
+  "ctxCopyTotp": {
+    "message": "Kopioi 2FA-koodi"
+  },
+  "ctxOpenSite": {
+    "message": "Avaa sivusto"
+  },
+  "vaultNewEntry": {
+    "message": "Uusi merkintä"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Hae merkintöjä"
+  },
+  "vaultMenu": {
+    "message": "Valikko"
+  },
+  "vaultDesktopConnected": {
+    "message": "Työpöytä yhdistetty"
+  },
+  "vaultLastSync": {
+    "message": "Viimeksi synkronoitu $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Ei vielä synkronoitu"
+  },
+  "vaultSyncNow": {
+    "message": "Synkronoi nyt"
+  },
+  "vaultLock": {
+    "message": "Lukitse"
+  },
+  "vaultSettings": {
+    "message": "Asetukset"
+  },
+  "vaultAutoSubmit": {
+    "message": "Lähetä automaattisesti täytön jälkeen"
+  },
+  "vaultFilterAria": {
+    "message": "Suodatin"
+  },
+  "vaultTagsGroup": {
+    "message": "Tunnisteet"
+  },
+  "vaultSortAria": {
+    "message": "Lajittele"
+  },
+  "vaultSortTitle": {
+    "message": "Järjestys: $1"
+  },
+  "vaultForThisSite": {
+    "message": "Tälle sivustolle"
+  },
+  "vaultResultsCount": {
+    "message": "Tulokset · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Ei vastaavia merkintöjä"
+  },
+  "vaultNoEntries": {
+    "message": "Ei vielä merkintöjä"
+  },
+  "vaultTabGenerator": {
+    "message": "Luo salasana"
+  },
+  "vaultTabSecurity": {
+    "message": "Tietoturva"
+  },
+  "vaultGenSubtitle": {
+    "message": "Luodaan laitteellasi kryptografisella satunnaisuudella"
+  },
+  "vaultSelectEntry": {
+    "message": "Valitse merkintä"
+  },
+  "vaultOrAddNew": {
+    "message": "tai lisää uusi +-painikkeella"
+  },
+  "optionsCloseTab": {
+    "message": "Sulje välilehti"
+  },
+  "settingsBackToVault": {
+    "message": "← Takaisin holviin"
+  },
+  "settingsTabGeneral": {
+    "message": "Yleiset"
+  },
+  "settingsTabSecurity": {
+    "message": "Turvallisuus"
+  },
+  "settingsTabImport": {
+    "message": "Tuo"
+  },
+  "settingsTabExport": {
+    "message": "Vie"
+  },
+  "settingsTabStorage": {
+    "message": "Tallennustila"
+  },
+  "settingsTabDevice": {
+    "message": "Laite"
+  },
+  "autoLockNever": {
+    "message": "Kunnes lukitaan (pois)"
+  },
+  "autoLock1m": {
+    "message": "1 minuutti"
+  },
+  "autoLock5m": {
+    "message": "5 minuuttia"
+  },
+  "autoLock15m": {
+    "message": "15 minuuttia"
+  },
+  "autoLock30m": {
+    "message": "30 minuuttia"
+  },
+  "autoLock60m": {
+    "message": "60 minuuttia"
+  },
+  "clipOff": {
+    "message": "Pois"
+  },
+  "clip15s": {
+    "message": "15 sekuntia"
+  },
+  "clip30s": {
+    "message": "30 sekuntia"
+  },
+  "clip60s": {
+    "message": "60 sekuntia"
+  },
+  "settingsImportEmpty": {
+    "message": "Tiedostosta ei löytynyt tuotavia merkintöjä."
+  },
+  "settingsImportSuccess": {
+    "message": "$1 merkintää tuotu."
+  },
+  "settingsNewPwTooShort": {
+    "message": "Uudessa pääsalasanassa on oltava vähintään 12 merkkiä."
+  },
+  "settingsNewPwMismatch": {
+    "message": "Uudet salasanat eivät täsmää."
+  },
+  "settingsRekeySuccess": {
+    "message": "Pääsalasana päivitetty ja holvi salattu uudelleen."
+  },
+  "settingsResetMsg": {
+    "message": "Selaimen salattu välimuisti ja istunto tyhjennetään. Etätallennuksen holvia (GitHub, GitLab, WebDAV tai Työpöytä) ei poisteta; paikallisen holvin merkinnät poistetaan pysyvästi."
+  },
+  "settingsResetConfirm": {
+    "message": "Nollaa laite"
+  },
+  "settingsLocalVault": {
+    "message": "Paikallinen holvi"
+  },
+  "settingsTheme": {
+    "message": "Teema"
+  },
+  "settingsThemeAuto": {
+    "message": "Automaattinen"
+  },
+  "settingsThemeDark": {
+    "message": "Tumma"
+  },
+  "settingsThemeLight": {
+    "message": "Vaalea"
+  },
+  "settingsAutofill": {
+    "message": "Automaattinen täyttö"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Täytä kirjautumistiedot"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Täytä tallennetut käyttäjänimet ja salasanat nopeasti sivun kortilla."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "Täytä 2FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Ehdota kertakäyttökoodeja automaattisesti kaksivaiheisen tunnistautumisen kenttiin."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "Kopioi 2FA-koodi automaattisesti"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "Kopioi 2FA-koodi leikepöydälle kirjautumistietojen täytön jälkeen, jos sellainen on."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Napsauta kirjautumispainiketta automaattisesti käyttäjänimen ja salasanan täytön jälkeen."
+  },
+  "settingsAutoSave": {
+    "message": "Automaattinen tallennus"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Näytä tallennus- ja päivityskehote"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Kysy tallennuksesta holviin, kun uusi kirjautuminen tai salasanan muutos havaitaan."
+  },
+  "settingsAutoSuggest": {
+    "message": "Salasanaehdotukset"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Ehdota salasanoja rekisteröitymislomakkeissa"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Näytä vahvan salasanan generaattorikortti uuden salasanan kentissä."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Kopioi luotu salasana"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Kopioi sivun generaattorin täyttämät salasanat automaattisesti leikepöydälle."
+  },
+  "settingsPasskeys": {
+    "message": "Pääsyavaimet"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Tallenna pääsyavaimet"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Tarjoa tallennusta holviin, kun sivusto haluaa luoda uuden pääsyavaimen."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Kirjaudu pääsyavaimella"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Tarjoa yhden napsautuksen tunnistautumista tallennetuilla pääsyavaimilla."
+  },
+  "settingsAppearance": {
+    "message": "Ulkoasu"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Näytä sivustojen kuvakkeet (faviconit)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Näytä merkintöjen sivustokuvakkeet selaimen paikallisesta välimuistista."
+  },
+  "settingsPauseListTitle": {
+    "message": "Taukolista"
+  },
+  "settingsPauseListSub": {
+    "message": "Verkkotunnukset, joilla automaattinen täyttö, ehdotukset ja tallennus eivät toimi"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "Lisää verkkotunnus"
+  },
+  "settingsRemoveHostAria": {
+    "message": "Poista $1"
+  },
+  "settingsShortcuts": {
+    "message": "Pikanäppäimet"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Ei määritetty"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Määritä pikanäppäimet"
+  },
+  "settingsAutoLock": {
+    "message": "Automaattinen lukitus"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "Holvi pysyy avattuna, kunnes lukitset sen (myös selaimen sulkemisen jälkeen)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "Holvi lukittuu automaattisesti asetetun käyttämättömyysajan jälkeen."
+  },
+  "settingsAutoLockAria": {
+    "message": "Aika automaattiseen lukitukseen"
+  },
+  "settingsClipboardClear": {
+    "message": "Tyhjennä leikepöytä automaattisesti"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Kopioidut salasanat ja TOTP-koodit poistetaan leikepöydältä aikarajan jälkeen."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Aika leikepöydän tyhjennykseen"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Vaihda pääsalasana"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Nykyinen pääsalasana"
+  },
+  "settingsNewMasterPw": {
+    "message": "Uusi pääsalasana"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Uusi salasana (uudelleen)"
+  },
+  "settingsImportTitle": {
+    "message": "Tuo toisesta salasanojen hallinnasta"
+  },
+  "settingsImportDesc": {
+    "message": "Valitse vientitiedosto Proton Passista (CSV tai salaamaton JSON), Bitwardenista, Chromesta / Edgestä tai Open Passwordista. TOTP-koodit ja tunnisteet tuodaan automaattisesti."
+  },
+  "settingsChooseFile": {
+    "message": "Valitse tiedosto (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Vie holvi ($1 merkintää)"
+  },
+  "settingsExportDesc": {
+    "message": "Kaikki merkinnät ladataan salaamattomana CSV- tai JSON-tiedostona. Säilytä tiedosto turvallisessa paikassa."
+  },
+  "settingsDownloadCsv": {
+    "message": "Lataa CSV-muodossa"
+  },
+  "settingsDownloadJson": {
+    "message": "Lataa JSON-muodossa"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Tallennus ja synkronointi"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "Voit siirtää holvin GitHubiin, GitLabiin, WebDAViin, Työpöydälle tai paikalliseen tallennukseen."
+  },
+  "settingsDangerZone": {
+    "message": "Vaaravyöhyke"
+  },
+  "settingsResetDesc": {
+    "message": "Tyhjentää selaimen paikallisen välimuistin ja tallennetut määritykset."
+  },
+  "errMasterPwMin": {
+    "message": "Pääsalasanassa on oltava vähintään 12 merkkiä."
+  },
+  "errLocalOnlyNew": {
+    "message": "Vaihtoehtoa ”Tämä laite” voi käyttää vain uutta holvia luotaessa."
+  },
+  "errNoWriteAccess": {
+    "message": "Tällä tilillä ei ole kirjoitusoikeutta tallennuspaikkaan."
+  },
+  "errNoWriteAccessNew": {
+    "message": "Tällä tilillä ei ole kirjoitusoikeutta uuteen tallennuspaikkaan."
+  },
+  "errTargetVaultExists": {
+    "message": "Valitussa tallennuspaikassa on jo holvi. Valitse tyhjä repo tai kansio."
+  },
+  "errEntryNotFound": {
+    "message": "Merkintää ei löytynyt."
+  },
+  "errTabUrlReadFailed": {
+    "message": "Välilehden osoitetta ei voitu lukea. Päivitä sivu ja yritä uudelleen."
+  },
+  "errEntrySiteMismatch": {
+    "message": "Merkintä ei vastaa nykyisen sivuston osoitetta."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "Turvallisuussyistä automaattinen täyttö toimii vain HTTPS-sivuilla."
+  },
+  "errPasskeyNotFound": {
+    "message": "Pääsyavainta ei löytynyt."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "Tämä pääsyavain ei ole sivuston sallittujen luettelossa."
+  },
+  "errPageNotAutofillable": {
+    "message": "Tälle sivulle ei voi täyttää tietoja."
+  },
+  "errAutoLockRange": {
+    "message": "Arvon on oltava 0 (pois) tai 1–240 minuuttia."
+  },
+  "errClipboardRange": {
+    "message": "Arvon on oltava 0 (pois) tai 10–300 sekuntia."
+  },
+  "errInvalidDomain": {
+    "message": "Anna kelvollinen verkkotunnus (esim. example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "Merkinnällä ei ole 2FA:ta."
+  },
+  "errQrNotFoundInArea": {
+    "message": "Valitulta alueelta ei löytynyt QR-koodia."
+  },
+  "errQrCaptureFailed": {
+    "message": "Kuvakaappausta ei voitu ottaa. Napsauta laajennuksen kuvaketta ja yritä uudelleen."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "Tästä sivusta ei voitu ottaa kuvakaappausta. (Ei toimi Chromen sisäisillä sivuilla.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "Virheelliset kuvakaappaustiedot."
+  },
+  "errBackgroundNoResponse": {
+    "message": "Taustapalvelu ei vastannut."
+  },
+  "qrPickerTip": {
+    "message": "Napsauta QR-koodia tai piirrä alue · Esc peruuttaa"
+  },
+  "vaultDefaultName": {
+    "message": "Henkilökohtainen"
+  },
+  "errVaultDefaultRemove": {
+    "message": "Ensimmäisen holvin voi poistaa vain nollaamalla laitteen."
+  },
+  "vaultsTitle": {
+    "message": "Holvit"
+  },
+  "vaultsAdd": {
+    "message": "Lisää holvi"
+  },
+  "vaultsAddHint": {
+    "message": "Yhdistä toinen holvi, esimerkiksi samassa tallennuspaikassa jaettu tiimiholvi."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Holvin nimi, esim. Tiimi"
+  },
+  "vaultsRemove": {
+    "message": "Poista tältä laitteelta"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "Poistetaanko ”$NAME$” tältä laitteelta? Tallennuspaikan tietoja ei poisteta.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Nimeä uudelleen"
+  },
+  "vaultsNotSetUp": {
+    "message": "Ei määritetty"
+  },
+  "vaultsCancelAdd": {
+    "message": "Peruuta"
+  },
+  "vaultsActive": {
+    "message": "Aktiivinen"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "Hae kaikista holveista"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "Holvia vaihdettaessa muut pysyvät avattuina, ja kirjautumistiedot täytetään kaikista avatuista holveista."
+  },
+  "inlineSaveLogin": {
+    "message": "Tallenna kirjautuminen"
+  },
+  "inlineUpdateLogin": {
+    "message": "Päivitä kirjautuminen"
+  },
+  "inlineVault": {
+    "message": "Holvi"
+  },
+  "inlinePasswordLabel": {
+    "message": "Salasana"
+  },
+  "inlineMoreOptions": {
+    "message": "Lisää vaihtoehtoja"
+  },
+  "vaultsAll": {
+    "message": "Kaikki"
+  },
+  "vaultsOpen": {
+    "message": "Avattu"
+  },
+  "vaultsLocked": {
+    "message": "Lukittu"
+  },
+  "vaultsCount": {
+    "message": "$1 merkintää"
+  },
+  "vaultsSwitchTo": {
+    "message": "Vaihda"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Tähän laitteeseen yhdistetyt holvit. Uudet merkinnät menevät oletusholviin, ellei valita toista. Jokaisella holvilla on oma tallennuspaikka ja pääsalasana; muut asetukset ovat yhteisiä."
+  },
+  "vaultsBehavior": {
+    "message": "Toiminta"
+  },
+  "vaultsCountDevice": {
+    "message": "$1 holvia tällä laitteella"
+  },
+  "vaultsDefault": {
+    "message": "Oletus"
+  },
+  "vaultsMakeDefault": {
+    "message": "Aseta oletukseksi"
+  },
+  "pkSaveTo": {
+    "message": "Tallenna pääsyavain"
+  },
+  "inlineAccount": {
+    "message": "Tili"
+  },
+  "inlineSite": {
+    "message": "Sivusto"
+  },
+  "detailEmail": {
+    "message": "Sähköposti"
+  },
+  "editorPasskeysLabel": {
+    "message": "Pääsyavaimet"
+  },
+  "editorPasskeysHint": {
+    "message": "Poisto tulee voimaan tallennettaessa. Lisää avain avaamalla sivusto ja luomalla pääsyavain tilin asetuksissa; se tallennetaan tänne automaattisesti."
+  },
+  "editorPasskeysEmpty": {
+    "message": "Tällä tilillä ei ole pääsyavaimia"
+  },
+  "editorPasskeyRemove": {
+    "message": "Poista pääsyavain"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "Tämä pääsyavain ei enää toimi kohteessa $1 Open Passwordin kautta. Poista se myös sivuston tiliasetuksista."
+  },
+  "editorPasskeyAdd": {
+    "message": "Avaa sivusto lisätäksesi pääsyavaimen"
+  },
+  "emptyVaultTitle": {
+    "message": "Tyhjennä holvi"
+  },
+  "emptyVaultDesc": {
+    "message": "Poistaa pysyvästi kaikki holvin merkinnät roskakori mukaan lukien. Myös synkronoitu tallennuspaikka tyhjennetään."
+  },
+  "emptyVaultButton": {
+    "message": "Tyhjennä…"
+  },
+  "emptyStepWarn": {
+    "message": "Varoitus"
+  },
+  "emptyStepName": {
+    "message": "Holvin nimi"
+  },
+  "emptyStepPassword": {
+    "message": "Pääsalasana"
+  },
+  "emptyWarn1": {
+    "message": "Kaikki holvin kirjautumistiedot, muistiinpanot, 2FA-koodit ja pääsyavaimet poistetaan pysyvästi."
+  },
+  "emptyWarn2": {
+    "message": "Poisto synkronoidaan tallennuspaikkaan, joten myös muut laitteet ja tiimin jäsenet menettävät nämä merkinnät."
+  },
+  "emptyWarn3": {
+    "message": "Toimintoa ei voi kumota. Vie ensin varmuuskopio, jos saatat tarvita jotain."
+  },
+  "emptyTypeName": {
+    "message": "Jatka kirjoittamalla holvin nimi: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Vahvista antamalla holvin $1 pääsalasana."
+  },
+  "emptyNext": {
+    "message": "Seuraava"
+  },
+  "emptyConfirm": {
+    "message": "Tyhjennä holvi"
+  },
+  "emptyNameMismatch": {
+    "message": "Holvin nimi ei täsmää."
+  },
+  "emptyVaultDone": {
+    "message": "Holvi tyhjennettiin."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Päivitä faviconit"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Lataa sivustojen kuvakkeet uudelleen. Ne tulevat Chromen välimuistista; käy sivustolla kerran, jos kuvake puuttuu yhä."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Faviconit päivitetty."
+  },
+  "settingsLanguage": {
+    "message": "Kieli"
+  },
+  "settingsLanguageDesc": {
+    "message": "Laajennuksen käyttöliittymän kieli."
+  },
+  "settingsLanguageAuto": {
+    "message": "Automaattinen (selaimen kieli)"
+  }
+}

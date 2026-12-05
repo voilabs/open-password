@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Funktionen",
+  "menuIntro": "Passwörter, Passkeys und 2FA-Codes in einem Tresor.",
+  "metaTitle": "Funktionen | Open Password Passwort-Manager",
+  "metaDescription": "Autofill, Passkeys, 2FA-Codes, Passwort-Generator, Passwort-Check und mehrere Tresore. Alle Funktionen von Open Password auf einen Blick.",
+  "h1": "Alles in einem Tresor.",
+  "lead": "Open Password speichert Ihre Passwörter, Passkeys und 2FA-Codes in einem Tresor und füllt sie beim Anmelden für Sie aus.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Autofill",
+      "short": "Füllt Ihr Konto auf Anmeldeseiten mit einem Klick aus.",
+      "metaTitle": "Passwörter automatisch ausfüllen | Open Password",
+      "metaDescription": "Open Password füllt Ihr Konto auf Anmeldeseiten über eine kleine Karte aus und schlägt das Speichern neuer Zugangsdaten vor. Für Chrome, Edge, Brave, Android und iOS.",
+      "h1": "Anmeldungen füllen sich von selbst.",
+      "lead": "Auf der Anmeldeseite öffnet sich eine kleine Karte. Sie wählen Ihr Konto, den Rest erledigt Open Password.",
+      "sections": [
+        {
+          "h": "Eine kleine Karte auf Anmeldeseiten",
+          "p": "Wenn Sie sich bei einer Website anmelden möchten, zeigt Open Password die passenden Konten aus Ihrem Tresor in einer kleinen Karte an. Sobald Sie ein Konto wählen, werden Benutzername und Passwort für Sie ausgefüllt. Sie müssen das Passwort nicht kopieren und einfügen."
+        },
+        {
+          "h": "Schlägt vor, neue Zugangsdaten zu speichern",
+          "p": "Wenn Sie sich bei einer Website anmelden, die nicht in Ihrem Tresor ist, schlägt Open Password vor, die Zugangsdaten zu speichern. So füllt sich Ihr Tresor ganz von selbst."
+        },
+        {
+          "h": "Im Browser und auf dem Telefon",
+          "p": "Autofill funktioniert in der Erweiterung für Chrome, Edge und Brave. Die App für Android und iOS ist mit der Autofill-Funktion des Telefons verbunden, sodass Sie in Apps denselben Tresor nutzen."
+        }
+      ],
+      "faq": [
+        [
+          "In welchen Browsern funktioniert Autofill?",
+          "Es gibt eine Browser-Erweiterung für Chrome, Edge und Brave."
+        ],
+        [
+          "Füllt es auch auf dem Telefon aus?",
+          "Ja. Die App für Android und iOS ist mit der Autofill-Funktion des Telefons verbunden."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Passkeys",
+      "short": "Erstellt Passkeys und meldet Sie damit an.",
+      "metaTitle": "Passkey-Manager | Open Password",
+      "metaDescription": "Open Password erstellt Passkeys und meldet Sie damit an. Ihre Passkeys liegen im selben Tresor wie Ihre Passwörter, verschlüsselt auf Ihrem Gerät.",
+      "h1": "Anmelden ohne Passwort, im selben Tresor.",
+      "lead": "Open Password erstellt Passkeys und meldet Sie damit an. Ihre Passkeys liegen neben Ihren Passwörtern, mit derselben Verschlüsselung.",
+      "sections": [
+        {
+          "h": "Was ist ein Passkey?",
+          "p": "Ein Passkey ist ein Schlüssel, mit dem Sie sich ohne Passwort anmelden. Statt eines Passworts weisen Sie sich mit einem Schlüssel aus, der auf Ihrem Gerät liegt. Er lässt sich deshalb nicht erraten und nicht auf einer anderen Website wiederverwenden."
+        },
+        {
+          "h": "Erstellen, speichern, anmelden",
+          "p": "Auf Websites, die Passkeys unterstützen, kann Open Password einen neuen Passkey erstellen und ihn bei späteren Anmeldungen verwenden. Der Passkey wird in Ihrem Tresor gespeichert und ist damit nicht an ein einzelnes Gerät gebunden."
+        },
+        {
+          "h": "Dieselbe Verschlüsselung wie der Rest des Tresors",
+          "p": "Passkeys werden wie Passwörter auf Ihrem Gerät verschlüsselt. Wo Sie Ihren Tresor auch speichern: Dorthin gelangen nur verschlüsselte Dateien."
+        }
+      ],
+      "faq": [
+        [
+          "Wo werden meine Passkeys gespeichert?",
+          "In dem Tresor, den Sie wählen, verschlüsselt auf Ihrem Gerät: im Browser, in einem privaten Repository, auf Ihrem eigenen Server oder in der Desktop-App."
+        ],
+        [
+          "Muss ich mein Passwort löschen, um einen Passkey zu nutzen?",
+          "Nein. Im selben Tresor können Sie sowohl Passwörter als auch Passkeys aufbewahren."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "2FA-Codes",
+      "short": "Speichert Codes für die Zwei-Faktor-Authentifizierung und liest QR-Codes ein.",
+      "metaTitle": "2FA-Manager und Authenticator | Open Password",
+      "metaDescription": "Open Password speichert Codes für die Zwei-Faktor-Authentifizierung (2FA) und liest sie sogar direkt aus dem QR-Code auf der Seite ein. Im selben Tresor wie Ihre Passwörter.",
+      "h1": "Alle 2FA-Codes in einem Tresor.",
+      "lead": "Open Password speichert Codes für die Zwei-Faktor-Authentifizierung und fügt sie sogar direkt aus dem QR-Code auf der Seite hinzu.",
+      "sections": [
+        {
+          "h": "Was ist Zwei-Faktor-Authentifizierung?",
+          "p": "Die Zwei-Faktor-Authentifizierung (2FA) verlangt neben dem Passwort einen zweiten Nachweis: meist einen sechsstelligen Code, der sich alle 30 Sekunden ändert. Selbst wenn Ihr Passwort in falsche Hände gerät, kommt niemand ohne diesen Code in Ihr Konto."
+        },
+        {
+          "h": "Per QR-Code in einem Schritt hinzufügen",
+          "p": "Zeigt eine Website bei der 2FA-Einrichtung einen QR-Code an, kann Open Password ihn direkt von der Seite lesen und hinzufügen. Sie müssen nicht das Telefon zücken und eine separate App scannen lassen."
+        },
+        {
+          "h": "Am selben Ort wie Ihr Passwort",
+          "p": "Ihre 2FA-Codes liegen neben dem jeweiligen Konto und sind mit derselben Verschlüsselung geschützt. Der Passwort-Check findet außerdem Konten ohne 2FA."
+        }
+      ],
+      "faq": [
+        [
+          "Ist es sicher, 2FA-Codes am selben Ort wie Passwörter aufzubewahren?",
+          "Der Tresor wird mit einem aus Ihrem Master-Passwort abgeleiteten Schlüssel per AES-256-GCM verschlüsselt. Ihr Master-Passwort verlässt Ihr Gerät nie."
+        ],
+        [
+          "Wie füge ich einen QR-Code hinzu?",
+          "Open Password kann den QR-Code, der bei der 2FA-Einrichtung auf der Seite erscheint, direkt von der Seite lesen."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Passwort-Generator",
+      "short": "Schlägt in Registrierungsformularen starke Passwörter vor.",
+      "metaTitle": "Starker Passwort-Generator | Open Password",
+      "metaDescription": "Open Password schlägt in Registrierungsformularen starke, unvorhersehbare Passwörter vor und speichert sie im Tresor. So ist ein eigenes Passwort pro Website einfach.",
+      "h1": "Für jede Website ein neues Passwort.",
+      "lead": "In Registrierungsformularen schlägt Open Password ein starkes Passwort vor. Sie müssen es sich nicht merken, Ihr Tresor tut es.",
+      "sections": [
+        {
+          "h": "Warum für jede Website ein eigenes Passwort?",
+          "p": "Wenn Sie dasselbe Passwort auf mehreren Websites verwenden, gefährdet ein Datenleck bei einer Seite auch Ihre anderen Konten. Ein eigenes, zufälliges Passwort pro Website unterbricht diese Kette."
+        },
+        {
+          "h": "Vorschlag bei der Registrierung",
+          "p": "Wenn Sie ein neues Konto anlegen, schlägt Open Password im Passwortfeld ein starkes Passwort vor. Übernehmen Sie es, wird es ins Formular eingetragen und in Ihrem Tresor gespeichert."
+        },
+        {
+          "h": "Das einzige Passwort, das Sie sich merken müssen",
+          "p": "All die zufälligen Passwörter liegen in Ihrem Tresor. Merken müssen Sie sich nur Ihr Master-Passwort."
+        }
+      ],
+      "faq": [
+        [
+          "Kann ich das vorgeschlagene Passwort ändern?",
+          "Ja. Sie müssen den Vorschlag nicht verwenden und können jedes beliebige Passwort speichern."
+        ],
+        [
+          "Legt der Generator auch mein Master-Passwort fest?",
+          "Nein. Das Master-Passwort bestimmen Sie selbst, und es wird nirgends gespeichert."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Passwort-Check",
+      "short": "Findet schwache, mehrfach verwendete Passwörter und Konten ohne 2FA.",
+      "metaTitle": "Passwort-Sicherheitscheck | Open Password",
+      "metaDescription": "Open Password findet schwache, mehrfach verwendete Passwörter und Konten ohne 2FA in Ihrem Tresor und zeigt, welches Konto Sie zuerst absichern sollten.",
+      "h1": "Schwachstellen finden.",
+      "lead": "Open Password findet schwache, mehrfach verwendete Passwörter und Konten ohne 2FA in Ihrem Tresor.",
+      "sections": [
+        {
+          "h": "Schwache Passwörter",
+          "p": "Kurze oder leicht zu erratende Passwörter werden als Erstes ausprobiert. Der Check listet sie auf, und mit dem Passwort-Generator ersetzen Sie sie durch ein starkes."
+        },
+        {
+          "h": "Mehrfach verwendete Passwörter",
+          "p": "Dasselbe Passwort bei mehreren Konten zu nutzen, überträgt ein einzelnes Datenleck auf viele Konten. Der Check zeigt Konten, die dasselbe Passwort teilen, gemeinsam an."
+        },
+        {
+          "h": "Konten ohne 2FA",
+          "p": "Konten ohne Zwei-Faktor-Authentifizierung sind schutzlos, sobald das Passwort bekannt ist. Der Check markiert auch diese Konten."
+        }
+      ],
+      "faq": [
+        [
+          "Sendet der Check meine Passwörter an einen Server?",
+          "Hinter Open Password steht kein Server. Ihr Tresor wird auf Ihrem Gerät verschlüsselt."
+        ],
+        [
+          "Was sollte ich nach dem Check tun?",
+          "Ändern Sie bei den aufgelisteten Konten das Passwort und aktivieren Sie, wenn möglich, 2FA. Das ist der beste Anfang."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Mehrere Tresore",
+      "short": "Persönlichen Tresor und Team-Tresor nebeneinander führen.",
+      "metaTitle": "Persönlicher Tresor und Team-Tresor | Open Password",
+      "metaDescription": "Open Password führt mehrere Tresore nebeneinander, etwa einen persönlichen Tresor und einen Team-Tresor. Jeder Tresor liegt in seinem eigenen Speicher.",
+      "h1": "Persönlicher Tresor, Team-Tresor.",
+      "lead": "Führen Sie mehrere Tresore nebeneinander. Jeder liegt in seinem eigenen Speicher, getrennt von den anderen.",
+      "sections": [
+        {
+          "h": "Getrennt halten, gemeinsam nutzen",
+          "p": "Legen Sie einen eigenen Tresor an, um berufliche Konten von privaten zu trennen. Sie nutzen alle in derselben App, aber sie vermischen sich nicht."
+        },
+        {
+          "h": "Jeder Tresor in seinem eigenen Speicher",
+          "p": "Ihr persönlicher Tresor kann in diesem Browser liegen, während Ihr Team-Tresor in einem gemeinsamen GitHub-Repository oder auf einem WebDAV-Server liegt. Wo ein Tresor liegt, entscheiden Sie für jeden einzeln."
+        },
+        {
+          "h": "Dieselbe Verschlüsselung",
+          "p": "Bei jedem Tresor wird alles, was in den Speicher geht, zuerst auf Ihrem Gerät verschlüsselt."
+        }
+      ],
+      "faq": [
+        [
+          "Wie viele Tresore kann ich anlegen?",
+          "Sie können mehrere Tresore nebeneinander führen. Jeder liegt in seinem eigenen Speicher."
+        ],
+        [
+          "Wie teile ich einen Team-Tresor?",
+          "Legen Sie den Team-Tresor in einem Speicher ab, auf den Ihr Team zugreifen kann, zum Beispiel in einem privaten GitHub- oder GitLab-Repository."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Import und Export",
+      "short": "Umzug aus Bitwarden, Proton Pass, Chrome und Edge.",
+      "metaTitle": "Passwörter importieren und exportieren | Open Password",
+      "metaDescription": "Open Password importiert aus Bitwarden, Proton Pass, Chrome und Edge und exportiert als CSV oder JSON. Der Wechsel des Passwort-Managers dauert nur Minuten.",
+      "h1": "Der Umzug dauert eine Minute.",
+      "lead": "Open Password importiert aus Bitwarden, Proton Pass, Chrome und Edge und exportiert als CSV oder JSON.",
+      "sections": [
+        {
+          "h": "Unterstützte Quellen",
+          "p": "Sie können die Datei, die Sie aus Bitwarden, Proton Pass, Chrome oder Edge exportiert haben, in Open Password importieren. Für jede Quelle gibt es eine eigene Umzugsanleitung."
+        },
+        {
+          "h": "Sie sitzen nicht fest",
+          "p": "Sie können Ihren Tresor jederzeit als CSV oder JSON exportieren. Ihre Daten bleiben immer in Ihrer Hand."
+        },
+        {
+          "h": "Vorsicht mit der exportierten Datei",
+          "p": "Exportierte Dateien sind in der Regel nicht verschlüsselt. Löschen Sie die Datei nach dem Import."
+        }
+      ],
+      "faq": [
+        [
+          "Aus welchen Anwendungen kann ich importieren?",
+          "Aus Bitwarden, Proton Pass, Chrome und Edge."
+        ],
+        [
+          "In welchen Formaten kann ich exportieren?",
+          "Als CSV oder JSON."
+        ]
+      ]
+    }
+  ]
+}

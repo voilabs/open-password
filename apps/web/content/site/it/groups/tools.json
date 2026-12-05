@@ -1,0 +1,209 @@
+{
+  "slug": "tools",
+  "title": "Strumenti",
+  "menuIntro": "Genera password, verifica le violazioni, crea codici 2FA o note cifrate. Tutto funziona solo nel tuo browser.",
+  "metaTitle": "Strumenti gratuiti per la sicurezza e le password | Open Password",
+  "metaDescription": "Generatore di passphrase, verifica di password compromesse, analisi della sicurezza delle password, generatore di codici e QR 2FA, cifratura testi AES-256-GCM e generatore di nomi utente. Tutto nel browser.",
+  "h1": "Strumenti di sicurezza nel tuo browser.",
+  "lead": "Nessun server, nessuna registrazione, nessun invio di dati. Strumenti pratici per la sicurezza quotidiana delle tue password e dei tuoi account.",
+  "items": [
+    {
+      "slug": "passphrase-generator",
+      "title": "Generatore di passphrase",
+      "short": "Genera password principali forti basate su parole facili da ricordare.",
+      "metaTitle": "Generatore di passphrase (password basate su parole) | Open Password",
+      "metaDescription": "Genera passphrase multi-parola memorabili e difficili da violare con casualità crittografica. Con stima dell'entropia e del tempo di violazione.",
+      "h1": "Generatore di passphrase.",
+      "lead": "Genera password principali composte da parole scelte casualmente, facili da digitare ma impossibili da indovinare.",
+      "sections": [
+        {
+          "h": "Perché usare parole invece di lettere casuali?",
+          "p": "Devi ricordare una sola password principale. Una passphrase di 6 parole casuali è molto più facile da ricordare di una password complessa di 12 caratteri e ha matematicamente un'entropia superiore."
+        },
+        {
+          "h": "Selezione crittograficamente casuale",
+          "p": "Ogni parola viene scelta con uguale probabilità dal generatore crypto.getRandomValues del browser. A differenza delle frasi inventate dalle persone, non c'è alcun legame semantico tra le parole."
+        },
+        {
+          "h": "Dove usare la tua password principale?",
+          "p": "Puoi usare il metodo della passphrase in particolare per la password principale del tuo gestore di password, per la cifratura del disco (FileVault, BitLocker) o per il tuo account e-mail principale."
+        }
+      ],
+      "faq": [
+        [
+          "Quante parole rendono sicura una passphrase?",
+          "Per gli account quotidiani bastano 4-5 parole; per archivi critici come la password principale di un gestore di password si consigliano almeno 5-6 parole."
+        ],
+        [
+          "Sono meglio parole in italiano o in inglese?",
+          "Entrambe possono essere sicure; l'importante è che le parole vengano scelte in modo del tutto casuale da un elenco sufficientemente ampio."
+        ]
+      ]
+    },
+    {
+      "slug": "breached-password-checker",
+      "title": "Verifica password compromesse",
+      "short": "Controlla se la tua password compare in violazioni di dati senza inviarla.",
+      "metaTitle": "Verifica password compromesse (k-Anonimato) | Open Password",
+      "metaDescription": "Controlla se la tua password è presente in violazioni di dati note proteggendo la tua privacy con il protocollo k-Anonimato di Have I Been Pwned.",
+      "h1": "Verifica password compromesse.",
+      "lead": "Interroga le violazioni di dati usando solo un prefisso hash di 5 caratteri, senza inviare la tua password a nessun server.",
+      "sections": [
+        {
+          "h": "Come funziona il k-Anonimato?",
+          "p": "Il tuo browser calcola l'hash SHA-1 della password e invia al server solo i primi 5 caratteri. Il server restituisce tutti gli hash delle violazioni che iniziano con quei 5 caratteri; la verifica della corrispondenza avviene interamente sul tuo dispositivo."
+        },
+        {
+          "h": "Cosa fare se compare in una violazione?",
+          "p": "Cambia subito la password con una univoca e forte su tutti i siti in cui l'hai usata. Gli attaccanti provano automaticamente le password trapelate sugli altri siti."
+        },
+        {
+          "h": "Non comparire nelle violazioni significa che è sicura?",
+          "p": "No. Una password corta o prevedibile, anche se non è ancora finita nelle liste delle violazioni, può essere violata facilmente con attacchi a forza bruta."
+        }
+      ],
+      "faq": [
+        [
+          "È sicuro inserire qui la mia vera password?",
+          "Sì; per via del protocollo k-Anonimato, né la password né il suo hash completo lasciano mai il tuo dispositivo. Tuttavia, rinnovare una password dopo averla controllata è sempre una buona abitudine."
+        ],
+        [
+          "Da dove provengono i dati?",
+          "Le interrogazioni vengono eseguite tramite l'endpoint anonimo range dell'API Pwned Passwords di Have I Been Pwned."
+        ]
+      ]
+    },
+    {
+      "slug": "password-strength-checker",
+      "title": "Analisi sicurezza password",
+      "short": "Scopri l'entropia, gli schemi deboli e il tempo di violazione della tua password.",
+      "metaTitle": "Analisi sicurezza password e tempo di violazione | Open Password",
+      "metaDescription": "Misura all'istante nel browser quanto è forte una password in base a lunghezza, varietà di caratteri e schemi noti.",
+      "h1": "Analisi sicurezza password.",
+      "lead": "Metti alla prova sul tuo dispositivo quanto è resistente una password e quali schemi la indeboliscono.",
+      "sections": [
+        {
+          "h": "Perché la lunghezza è la cosa più importante?",
+          "p": "Ogni nuovo carattere aggiunto alla password moltiplica esponenzialmente il numero di combinazioni possibili. Una password semplice di 16 caratteri è molto più forte di una molto complessa di 8 caratteri."
+        },
+        {
+          "h": "In che modo gli schemi noti indeboliscono la password?",
+          "p": "Sequenze sulla tastiera (qwerty), lettere ripetute, anni e parole comuni vengono provati per primi nei dizionari di attacco alle password."
+        },
+        {
+          "h": "Una password diversa per ogni sito",
+          "p": "Se usi una password molto forte su più siti, una violazione dei dati su un sito mette a rischio anche tutti gli altri tuoi account."
+        }
+      ],
+      "faq": [
+        [
+          "Qual è la lunghezza ideale per una password?",
+          "Per la maggior parte degli account si consigliano almeno 16 caratteri. Quando usi un gestore di password non devi ricordare password lunghe."
+        ],
+        [
+          "La password che scrivo viene salvata?",
+          "No. Tutti i calcoli vengono eseguiti nella memoria del browser e spariscono alla chiusura della pagina."
+        ]
+      ]
+    },
+    {
+      "slug": "totp-authenticator",
+      "title": "Generatore di codici 2FA (TOTP) e QR",
+      "short": "Genera codici 2FA in tempo reale e QR da una chiave segreta o un link otpauth://.",
+      "metaTitle": "Generatore di codici 2FA (TOTP) e codici QR | Open Password",
+      "metaDescription": "Genera nel browser un codice di verifica 2FA a 6 cifre in tempo reale e un codice QR scansionabile da una chiave segreta Base32 o un URI otpauth://.",
+      "h1": "Generatore di codici 2FA (TOTP) e QR.",
+      "lead": "Calcola all'istante i codici di verifica in due passaggi, verifica i codici e crea un codice QR da scansionare con il telefono.",
+      "sections": [
+        {
+          "h": "Come funziona il TOTP?",
+          "p": "La password monouso basata sul tempo (TOTP) combina la chiave segreta condivisa con l'ora Unix attuale tramite l'algoritmo HMAC, generando un nuovo codice a 6 cifre ogni 30 secondi."
+        },
+        {
+          "h": "Codice QR e link otpauth://",
+          "p": "Quando inserisci la tua chiave segreta, lo strumento genera automaticamente un link otpauth:// standard e un codice QR scansionabile, così puoi trasferirlo facilmente sul tuo dispositivo di backup."
+        },
+        {
+          "h": "Differenza rispetto a Open Password",
+          "p": "Questo strumento serve per test e verifiche una tantum. Nell'uso quotidiano puoi conservare i tuoi codici 2FA direttamente nella tua cassaforte Open Password accanto alle password."
+        }
+      ],
+      "faq": [
+        [
+          "Perché i miei codici non corrispondono a quelli del server?",
+          "I codici TOTP dipendono dall'orologio di sistema del tuo dispositivo. Se l'ora del computer è spostata di più di qualche secondo, i codici potrebbero non coincidere."
+        ],
+        [
+          "La mia chiave segreta viene inviata al server?",
+          "No. Sia il calcolo HMAC sia il disegno del codice QR avvengono interamente nel browser tramite la Web Crypto API."
+        ]
+      ]
+    },
+    {
+      "slug": "aes-encryptor",
+      "title": "Nota cifrata AES-256-GCM",
+      "short": "Cifra un testo sensibile o una password nel browser e condividilo in sicurezza.",
+      "metaTitle": "Cifratura testi nel browser con AES-256-GCM | Open Password",
+      "metaDescription": "Cifra nel browser qualsiasi testo, codice di recupero o password con PBKDF2 e AES-256-GCM e condividilo in modo che solo chi conosce la passphrase possa aprirlo.",
+      "h1": "Nota cifrata AES-256-GCM.",
+      "lead": "Invece di inviare una password o una nota segreta in chiaro via e-mail o chat, cifrala nel tuo browser.",
+      "sections": [
+        {
+          "h": "Lo stesso standard di cifratura di Open Password",
+          "p": "La passphrase inserita viene derivata in una chiave a 256 bit con PBKDF2-SHA256 in 600.000 iterazioni e il testo viene cifrato con AES-256-GCM e un salt casuale."
+        },
+        {
+          "h": "Flusso di condivisione sicuro",
+          "p": "Puoi inviare il testo cifrato (OP1:…) tramite un'app di messaggistica e comunicare la passphrase di condivisione per telefono o tramite un altro canale."
+        },
+        {
+          "h": "Salt e IV univoci per ogni cifratura",
+          "p": "Anche cifrando due volte lo stesso testo con la stessa passphrase, ogni volta vengono generati un salt e un IV casuali, quindi il risultato è completamente diverso."
+        }
+      ],
+      "faq": [
+        [
+          "Qualcun altro può decifrare il testo cifrato?",
+          "Nessuno che non conosca la passphrase di condivisione può decifrare il testo, nemmeno avendo il risultato cifrato."
+        ],
+        [
+          "Questo strumento salva i testi su un server?",
+          "No. Tutti i dati prodotti dalla cifratura sono contenuti direttamente nel testo OP1:; non c'è alcun server."
+        ]
+      ]
+    },
+    {
+      "slug": "username-generator",
+      "title": "Generatore di nomi utente e alias",
+      "short": "Genera un nome utente univoco e un'e-mail +alias per ogni sito.",
+      "metaTitle": "Generatore di nomi utente e alias e-mail | Open Password",
+      "metaDescription": "Genera nomi utente casuali e indirizzi e-mail +alias specifici per servizio per isolare i tuoi account l'uno dall'altro.",
+      "h1": "Generatore di nomi utente e alias.",
+      "lead": "Usare lo stesso nome utente ovunque collega i tuoi account tra loro. Genera un'identità univoca per ogni servizio.",
+      "sections": [
+        {
+          "h": "Perché un nome utente diverso su ogni sito?",
+          "p": "Usare lo stesso nome utente su più piattaforme facilita la correlazione dei tuoi profili su siti diversi e favorisce gli attacchi di phishing."
+        },
+        {
+          "h": "Il trucco dell'e-mail +alias",
+          "p": "Gli indirizzi nel formato nome+servizio@dominio.it arrivano nella tua casella principale presso la maggior parte dei provider e-mail (Gmail, Outlook, Proton, iCloud). Quando arriva spam a quell'indirizzo, vedi subito chi ha fatto trapelare i tuoi dati."
+        },
+        {
+          "h": "Usalo insieme al gestore di password",
+          "p": "Salva il nome utente univoco generato insieme alla password nella tua cassaforte Open Password, così non dovrai memorizzarne nessuno."
+        }
+      ],
+      "faq": [
+        [
+          "Il +alias funziona con tutti i provider e-mail?",
+          "Quasi tutti i provider moderni, tra cui Gmail, Outlook, Proton Mail, Fastmail e iCloud, supportano il tagging con +."
+        ],
+        [
+          "Alcuni siti non accettano il segno +, cosa devo fare?",
+          "Per questi siti puoi usare il generatore di nomi utente casuali o a due parole nella prima scheda dello strumento."
+        ]
+      ]
+    }
+  ]
+}

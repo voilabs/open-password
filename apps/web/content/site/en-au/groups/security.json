@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Security",
+  "menuIntro": "Your master password never leaves your device.",
+  "metaTitle": "Security and encryption | Open Password",
+  "metaDescription": "Open Password encrypts your vault with AES-256-GCM and derives the key with PBKDF2 in 600,000 rounds. No server, no account. Nobody but you can open it.",
+  "h1": "You hold the key, the vault stays locked.",
+  "lead": "Your vault is encrypted on your device with a key derived from your master password. Only after that is it saved anywhere.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Encryption",
+      "short": "AES-256-GCM and PBKDF2 with 600,000 rounds.",
+      "metaTitle": "AES-256-GCM encryption and PBKDF2 | Open Password",
+      "metaDescription": "Open Password encrypts your vault with AES-256-GCM. The key is derived from your master password with PBKDF2 in 600,000 rounds, on your device before saving.",
+      "h1": "Encrypt first, then save.",
+      "lead": "Your vault is encrypted on your device with a key derived from your master password. Only after that is it saved anywhere.",
+      "sections": [
+        {
+          "h": "The key: PBKDF2, 600,000 rounds",
+          "p": "Your master password is not used directly as the key. A key is derived from it with PBKDF2 in 600,000 rounds. These rounds make every guess slow and expensive for anyone trying to work out your master password."
+        },
+        {
+          "h": "The vault: AES-256-GCM",
+          "p": "The vault is encrypted with this key using AES-256-GCM. GCM mode also checks whether the encrypted data has been changed, so a tampered vault is noticed."
+        },
+        {
+          "h": "Encryption happens on your device",
+          "p": "All of this happens on your device. Only encrypted files go to storage, whether that is a browser or your own server."
+        }
+      ],
+      "faq": [
+        [
+          "Is my master password stored anywhere?",
+          "No. Your master password never leaves your device and is stored nowhere."
+        ],
+        [
+          "What are the 600,000 PBKDF2 rounds for?",
+          "They deliberately slow down key derivation, which makes finding the master password by trial and error much harder."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Serverless design",
+      "short": "No server, no account, nobody can open it.",
+      "metaTitle": "Serverless password manager | Open Password",
+      "metaDescription": "There is no server or account system behind Open Password. Your master password does not leave your device, and nobody but you can open your vault, the developer included.",
+      "h1": "No server. No account. Just you.",
+      "lead": "There is no server or account system behind Open Password. That is why nobody but you can open your vault, the developer included.",
+      "sections": [
+        {
+          "h": "You do not create an account",
+          "p": "You do not sign up to use Open Password. You set a master password, and your vault opens with it."
+        },
+        {
+          "h": "The developer cannot open it either",
+          "p": "Your master password never leaves your device and is stored nowhere, so the key to your vault exists only with you. The developer has no vault they could open."
+        },
+        {
+          "h": "There is a cost",
+          "p": "If you forget your master password, there is no way to recover your vault. There is no reset email and no support line, so we recommend noting your master password down somewhere safe."
+        }
+      ],
+      "faq": [
+        [
+          "What happens if I forget my master password?",
+          "There is no way to recover your vault. Your master password is stored nowhere, so nobody can reset it."
+        ],
+        [
+          "Do I need to create an account?",
+          "No. There is no server or account system behind it."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Open source",
+      "short": "MIT licensed. No ads, no trackers, no data collection.",
+      "metaTitle": "Open-source password manager (MIT) | Open Password",
+      "metaDescription": "Open Password is an open-source password manager under the MIT licence. No ads, no trackers, no data collection. Anyone can inspect the code.",
+      "h1": "Open source. No ads. No trackers.",
+      "lead": "Open Password is open source under the MIT licence: no ads, no trackers, no data collection.",
+      "sections": [
+        {
+          "h": "Anyone can see the code",
+          "p": "Being open source means anyone can inspect how Open Password works. You, or someone you trust, can check that the encryption does what is claimed."
+        },
+        {
+          "h": "The MIT licence",
+          "p": "MIT is one of the most permissive open-source licences. You can use, modify and distribute the code."
+        },
+        {
+          "h": "No ads, no trackers, no data collection",
+          "p": "Open Password does not track you, does not collect usage data and does not show ads. It is free."
+        }
+      ],
+      "faq": [
+        [
+          "Is Open Password really free?",
+          "Yes. It is an open-source project under the MIT licence, with no ads, no trackers and no data collection."
+        ],
+        [
+          "Where can I see the source code?",
+          "The source code is open. You can reach it through the GitHub link on the site."
+        ]
+      ]
+    }
+  ]
+}

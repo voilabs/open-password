@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Ghiduri de migrare",
+  "menuIntro": "Mută-te din vechiul tău manager de parole în câteva minute.",
+  "metaTitle": "Ghiduri pentru schimbarea managerului de parole | Open Password",
+  "metaDescription": "Cum treci de la Bitwarden, Proton Pass, Chrome sau Edge la Open Password? Ghiduri de migrare pas cu pas.",
+  "h1": "Mută-te din vechiul tău manager de parole.",
+  "lead": "Open Password importă din Bitwarden, Proton Pass, Chrome și Edge. Câte un ghid pas cu pas pentru fiecare.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Treci de la Bitwarden",
+      "short": "Mută intrările tale din Bitwarden în Open Password.",
+      "metaTitle": "Alternativă la Bitwarden: treci de la Bitwarden la Open Password",
+      "metaDescription": "Cum îți muți parolele salvate în Bitwarden în Open Password? Exporți, imporți și ștergi fișierul exportat. Gratuit, open source și fără server.",
+      "h1": "Treci de la Bitwarden la Open Password.",
+      "lead": "Open Password îți poate importa intrările din Bitwarden. Trecerea durează trei pași.",
+      "sections": [
+        {
+          "h": "1. Exportă din Bitwarden",
+          "p": "Folosește opțiunea de export din Bitwarden pentru a-ți salva parolele într-un fișier. Acest fișier nu este, de obicei, criptat, așa că păstrează-l într-un loc sigur."
+        },
+        {
+          "h": "2. Importă în Open Password",
+          "p": "În secțiunea de import a Open Password, alege Bitwarden ca sursă și selectează fișierul pe care l-ai exportat. Intrările tale sunt adăugate în seif și criptate pe dispozitivul tău."
+        },
+        {
+          "h": "3. Șterge fișierul exportat",
+          "p": "După ce importul s-a încheiat, nu uita să ștergi fișierul de export necriptat de pe calculator."
+        }
+      ],
+      "faq": [
+        [
+          "Vor fi mutate toate intrările mele din Bitwarden?",
+          "Open Password acceptă importul din Bitwarden. Îți recomandăm să verifici câteva intrări după import."
+        ],
+        [
+          "Ar trebui să șterg aplicația veche după trecere?",
+          "După ce te-ai asigurat că intrările tale au ajuns în Open Password, îți poți șterge datele din aplicația veche."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Treci de la Proton Pass",
+      "short": "Mută intrările tale din Proton Pass în Open Password.",
+      "metaTitle": "Alternativă la Proton Pass: treci de la Proton Pass la Open Password",
+      "metaDescription": "Cum îți muți parolele salvate în Proton Pass în Open Password? Exporți, imporți și ștergi fișierul exportat. Gratuit, open source și fără server.",
+      "h1": "Treci de la Proton Pass la Open Password.",
+      "lead": "Open Password îți poate importa intrările din Proton Pass. Trecerea durează trei pași.",
+      "sections": [
+        {
+          "h": "1. Exportă din Proton Pass",
+          "p": "Folosește opțiunea de export din Proton Pass pentru a-ți salva parolele într-un fișier. Acest fișier nu este, de obicei, criptat, așa că păstrează-l într-un loc sigur."
+        },
+        {
+          "h": "2. Importă în Open Password",
+          "p": "În secțiunea de import a Open Password, alege Proton Pass ca sursă și selectează fișierul pe care l-ai exportat. Intrările tale sunt adăugate în seif și criptate pe dispozitivul tău."
+        },
+        {
+          "h": "3. Șterge fișierul exportat",
+          "p": "După ce importul s-a încheiat, nu uita să ștergi fișierul de export necriptat de pe calculator."
+        }
+      ],
+      "faq": [
+        [
+          "Vor fi mutate toate intrările mele din Proton Pass?",
+          "Open Password acceptă importul din Proton Pass. Îți recomandăm să verifici câteva intrări după import."
+        ],
+        [
+          "Ar trebui să șterg aplicația veche după trecere?",
+          "După ce te-ai asigurat că intrările tale au ajuns în Open Password, îți poți șterge datele din aplicația veche."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Treci de la Chrome",
+      "short": "Mută intrările tale din Chrome în Open Password.",
+      "metaTitle": "Alternativă la Chrome: treci de la Chrome la Open Password",
+      "metaDescription": "Cum îți muți parolele salvate în Chrome în Open Password? Exporți, imporți și ștergi fișierul exportat. Gratuit, open source și fără server.",
+      "h1": "Treci de la Chrome la Open Password.",
+      "lead": "Open Password îți poate importa intrările din Chrome. Trecerea durează trei pași.",
+      "sections": [
+        {
+          "h": "1. Exportă din Chrome",
+          "p": "Folosește opțiunea de export din Chrome pentru a-ți salva parolele într-un fișier. Acest fișier nu este, de obicei, criptat, așa că păstrează-l într-un loc sigur."
+        },
+        {
+          "h": "2. Importă în Open Password",
+          "p": "În secțiunea de import a Open Password, alege Chrome ca sursă și selectează fișierul pe care l-ai exportat. Intrările tale sunt adăugate în seif și criptate pe dispozitivul tău."
+        },
+        {
+          "h": "3. Șterge fișierul exportat",
+          "p": "După ce importul s-a încheiat, nu uita să ștergi fișierul de export necriptat de pe calculator."
+        }
+      ],
+      "faq": [
+        [
+          "Vor fi mutate toate intrările mele din Chrome?",
+          "Open Password acceptă importul din Chrome. Îți recomandăm să verifici câteva intrări după import."
+        ],
+        [
+          "Ar trebui să șterg aplicația veche după trecere?",
+          "După ce te-ai asigurat că intrările tale au ajuns în Open Password, îți poți șterge datele din aplicația veche."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Treci de la Edge",
+      "short": "Mută intrările tale din Edge în Open Password.",
+      "metaTitle": "Alternativă la Edge: treci de la Edge la Open Password",
+      "metaDescription": "Cum îți muți parolele salvate în Edge în Open Password? Exporți, imporți și ștergi fișierul exportat. Gratuit, open source și fără server.",
+      "h1": "Treci de la Edge la Open Password.",
+      "lead": "Open Password îți poate importa intrările din Edge. Trecerea durează trei pași.",
+      "sections": [
+        {
+          "h": "1. Exportă din Edge",
+          "p": "Folosește opțiunea de export din Edge pentru a-ți salva parolele într-un fișier. Acest fișier nu este, de obicei, criptat, așa că păstrează-l într-un loc sigur."
+        },
+        {
+          "h": "2. Importă în Open Password",
+          "p": "În secțiunea de import a Open Password, alege Edge ca sursă și selectează fișierul pe care l-ai exportat. Intrările tale sunt adăugate în seif și criptate pe dispozitivul tău."
+        },
+        {
+          "h": "3. Șterge fișierul exportat",
+          "p": "După ce importul s-a încheiat, nu uita să ștergi fișierul de export necriptat de pe calculator."
+        }
+      ],
+      "faq": [
+        [
+          "Vor fi mutate toate intrările mele din Edge?",
+          "Open Password acceptă importul din Edge. Îți recomandăm să verifici câteva intrări după import."
+        ],
+        [
+          "Ar trebui să șterg aplicația veche după trecere?",
+          "După ce te-ai asigurat că intrările tale au ajuns în Open Password, îți poți șterge datele din aplicația veche."
+        ]
+      ]
+    }
+  ]
+}

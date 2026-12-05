@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Biztonság",
+  "menuIntro": "A mesterjelszó soha nem hagyja el az eszközét.",
+  "metaTitle": "Biztonság és titkosítás | Open Password",
+  "metaDescription": "Az Open Password AES-256-GCM-mel titkosítja a széfjét, és a kulcsot PBKDF2-vel 600 000 körben állítja elő. Nincs szerver, nincs fiók. Önön kívül senki nem nyithatja ki.",
+  "h1": "Ön tartja a kulcsot, a széf zárva marad.",
+  "lead": "A széfje az Ön eszközén titkosítódik a mesterjelszavából előállított kulccsal. Csak ezután kerül mentésre bárhová is.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Titkosítás",
+      "short": "AES-256-GCM és PBKDF2 600 000 körrel.",
+      "metaTitle": "AES-256-GCM titkosítás és PBKDF2 | Open Password",
+      "metaDescription": "Az Open Password AES-256-GCM-mel titkosítja a széfjét. A kulcsot PBKDF2-vel 600 000 körben állítja elő a mesterjelszavából, az eszközén, még a mentés előtt.",
+      "h1": "Előbb titkosítás, aztán mentés.",
+      "lead": "A széfje az Ön eszközén titkosítódik a mesterjelszavából előállított kulccsal. Csak ezután kerül mentésre bárhová is.",
+      "sections": [
+        {
+          "h": "A kulcs: PBKDF2, 600 000 kör",
+          "p": "A mesterjelszavát nem használja közvetlenül kulcsként. A kulcsot PBKDF2 segítségével 600 000 körben állítja elő belőle. Ezek a körök minden találgatást lassúvá és költségessé tesznek bárki számára, aki megpróbálja kitalálni a mesterjelszavát."
+        },
+        {
+          "h": "A széf: AES-256-GCM",
+          "p": "A széf ezzel a kulccsal AES-256-GCM használatával titkosított. A GCM mód azt is ellenőrzi, hogy a titkosított adatok módosultak-e, így a megváltoztatott széf észrevehető."
+        },
+        {
+          "h": "A titkosítás az Ön eszközén történik",
+          "p": "Mindez az Ön eszközén zajlik. A tárhelyre csak titkosított fájlok kerülnek, legyen az böngésző vagy saját szerver."
+        }
+      ],
+      "faq": [
+        [
+          "Eltárolódik bárhol a mesterjelszavam?",
+          "Nem. A mesterjelszava soha nem hagyja el az eszközét, és sehol sincs eltárolva."
+        ],
+        [
+          "Mire való a 600 000 PBKDF2-kör?",
+          "Szándékosan lassítja a kulcs előállítását, ami sokkal nehezebbé teszi a mesterjelszó próbálgatással történő kitalálását."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Szerver nélküli felépítés",
+      "short": "Nincs szerver, nincs fiók, senki nem nyithatja ki.",
+      "metaTitle": "Szerver nélküli jelszókezelő | Open Password",
+      "metaDescription": "Az Open Password mögött nincs szerver és nincs fiókrendszer. A mesterjelszava nem hagyja el az eszközét, és Önön kívül senki – még a fejlesztő sem – nyithatja ki a széfjét.",
+      "h1": "Nincs szerver. Nincs fiók. Csak Ön.",
+      "lead": "Az Open Password mögött nincs szerver és nincs fiókrendszer. Ezért Önön kívül senki sem nyithatja ki a széfjét, beleértve a fejlesztőt is.",
+      "sections": [
+        {
+          "h": "Nem kell fiókot létrehoznia",
+          "p": "Az Open Password használatához nem kell regisztrálnia. Megad egy mesterjelszót, és a széfje azzal nyílik."
+        },
+        {
+          "h": "A fejlesztő sem tudja kinyitni",
+          "p": "A mesterjelszava soha nem hagyja el az eszközét, és sehol sincs eltárolva, így a széfje kulcsa csak Önnél van. A fejlesztőnek nincs olyan széfje, amelyet kinyithatna."
+        },
+        {
+          "h": "Ennek ára van",
+          "p": "Ha elfelejti a mesterjelszavát, nincs mód a széfje helyreállítására. Nincs jelszó-visszaállító e-mail és nincs ügyfélszolgálat, ezért javasoljuk, hogy jegyezze fel a mesterjelszavát egy biztonságos helyre."
+        }
+      ],
+      "faq": [
+        [
+          "Mi történik, ha elfelejtem a mesterjelszavam?",
+          "A széfje helyreállítására nincs mód. Mivel a mesterjelszava sehol sincs eltárolva, senki sem tudja visszaállítani."
+        ],
+        [
+          "Kell fiókot létrehoznom?",
+          "Nem. Mögötte nincs szerver és nincs fiókrendszer."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Nyílt forráskód",
+      "short": "MIT licenc. Nincs reklám, nyomkövető és adatgyűjtés.",
+      "metaTitle": "Nyílt forráskódú jelszókezelő (MIT) | Open Password",
+      "metaDescription": "Az Open Password nyílt forráskódú jelszókezelő MIT licenc alatt. Nincs reklám, nyomkövető és adatgyűjtés. Bárki megvizsgálhatja a kódot.",
+      "h1": "Nyílt forráskód. Nincs reklám. Nincs nyomkövető.",
+      "lead": "Az Open Password nyílt forráskódú, MIT licenc alatt: nincs reklám, nincs nyomkövető, nincs adatgyűjtés.",
+      "sections": [
+        {
+          "h": "Bárki láthatja a kódot",
+          "p": "A nyílt forráskód azt jelenti, hogy bárki megvizsgálhatja, hogyan működik az Open Password. Ön vagy valaki, akiben megbízik, ellenőrizheti, hogy a titkosítás valóban azt teszi-e, amit állít."
+        },
+        {
+          "h": "Az MIT licenc",
+          "p": "Az MIT az egyik legmegengedőbb nyílt forráskódú licenc. Használhatja, módosíthatja és terjesztheti a kódot."
+        },
+        {
+          "h": "Nincs reklám, nyomkövető és adatgyűjtés",
+          "p": "Az Open Password nem követi Önt, nem gyűjt használati adatokat, és nem jelenít meg reklámokat. Ingyenes."
+        }
+      ],
+      "faq": [
+        [
+          "Az Open Password tényleg ingyenes?",
+          "Igen. Ez egy MIT licenc alatt álló, nyílt forráskódú projekt; nincs reklám, nyomkövető és adatgyűjtés."
+        ],
+        [
+          "Hol láthatom a forráskódot?",
+          "A forráskód nyílt. Az oldalon található GitHub-hivatkozáson keresztül érheti el."
+        ]
+      ]
+    }
+  ]
+}

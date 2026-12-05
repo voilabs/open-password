@@ -1,0 +1,39 @@
+---
+title: "Khóa truy cập (Passkey) là gì và hoạt động ra sao? Hướng dẫn ngắn về đăng nhập không mật khẩu"
+description: "Khóa truy cập cho phép bạn đăng nhập mà không cần gõ mật khẩu và chống lại lừa đảo giả mạo. Tìm hiểu cách hoạt động, lý do an toàn hơn và nơi lưu trữ."
+date: 2026-11-24
+tags: [khóa truy cập, bảo mật, hướng dẫn]
+---
+
+Khóa truy cập (passkey) là phương thức đăng nhập được tạo ra để thay thế mật khẩu. Chúng dựa trên chuẩn WebAuthn, được hậu thuẫn bởi Liên minh FIDO và các tập đoàn công nghệ lớn, và nhiều trang web lớn đã hỗ trợ phương thức này.
+
+## Nói ngắn gọn: khóa truy cập là gì?
+
+Khóa truy cập là một chiếc chìa khóa số bạn dùng cho một trang web **thay cho mật khẩu**. Bạn không cần gõ, không cần nhớ hay ghi chép lại. Khi đăng nhập, thiết bị sẽ yêu cầu bạn xác nhận bằng vân tay, nhận diện khuôn mặt hoặc khóa thiết bị, phần còn lại sẽ được khóa tự động xử lý.
+
+## Cách hoạt động
+
+Khóa truy cập sử dụng mật mã khóa công khai và gồm hai phần:
+
+- **Khóa công khai (public key)** được gửi cho trang web. Ngay cả khi bị lộ, tự nó cũng vô giá trị.
+- **Khóa riêng tư (private key)** nằm lại trên thiết bị của bạn hoặc trong trình quản lý mật khẩu và không bao giờ được gửi tới trang web.
+
+Khi bạn đăng nhập, trang web gửi một "thử thách", thiết bị của bạn ký vào đó bằng khóa riêng tư, rồi trang web kiểm tra chữ ký bằng khóa công khai. Vì không có bí mật nào được chia sẻ chung, kẻ tấn công dù đánh cắp được cơ sở dữ liệu của trang web cũng không thể đăng nhập dưới danh nghĩa của bạn.
+
+## Vì sao an toàn hơn mật khẩu?
+
+1. **Chống lừa đảo (phishing):** khóa truy cập chỉ hoạt động trên đúng tên miền nơi nó được tạo. Bạn không thể vô tình trao nó cho một trang web giả mạo.
+2. **Không thể đoán:** không có thành phần nào trong đó do con người tự nghĩ ra.
+3. **Không bao giờ trùng lặp:** một cặp khóa riêng biệt được tạo cho mỗi trang web.
+
+<Callout>
+Khóa truy cập an toàn hơn mật khẩu rất nhiều, nhưng chưa phải trang web nào cũng hỗ trợ. Chúng ta vẫn sẽ dùng song song cả hai trong một thời gian.
+</Callout>
+
+## Khóa truy cập của tôi được lưu ở đâu?
+
+Điều đó tùy thuộc vào ứng dụng bạn dùng. Open Password tạo khóa truy cập, dùng chúng để đăng nhập và lưu ngay cạnh các mật khẩu của bạn trong cùng một kho. Kho được mã hóa trên thiết bị của bạn và đặt tại nơi bạn chọn: trong trình duyệt, trong kho lưu trữ GitHub hoặc GitLab riêng tư, trên máy chủ WebDAV của riêng bạn hoặc trong ứng dụng máy tính.
+
+## Tóm tắt
+
+Khóa truy cập là cách đăng nhập không cần mật khẩu và chống lừa đảo. Chuyển sang dùng khóa truy cập trên những trang web đã hỗ trợ là một trong những cách đơn giản nhất để giúp tài khoản của bạn an toàn hơn.

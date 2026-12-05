@@ -1,0 +1,209 @@
+{
+  "slug": "tools",
+  "title": "Herramientas",
+  "menuIntro": "Genera contraseñas, comprueba filtraciones y crea códigos 2FA o notas cifradas. Todo funciona exclusivamente en tu navegador.",
+  "metaTitle": "Herramientas gratuitas de seguridad y contraseñas | Open Password",
+  "metaDescription": "Generador de passphrases, comprobador de contraseñas filtradas, análisis de seguridad de contraseñas, generador de códigos 2FA y QR, cifrado de texto AES-256-GCM y generador de nombres de usuario. Todo en el navegador.",
+  "h1": "Herramientas de seguridad que funcionan en tu navegador.",
+  "lead": "Sin servidores, sin registros, sin envío de datos. Herramientas prácticas para la seguridad diaria de tus contraseñas y cuentas.",
+  "items": [
+    {
+      "slug": "passphrase-generator",
+      "title": "Generador de passphrases",
+      "short": "Genera contraseñas maestras fuertes basadas en palabras fáciles de recordar.",
+      "metaTitle": "Generador de passphrases (contraseñas basadas en palabras) | Open Password",
+      "metaDescription": "Genera contraseñas maestras multipalabra, memorables y difíciles de descifrar con aleatoriedad criptográfica. Incluye estimación de entropía y tiempo de descifrado.",
+      "h1": "Generador de passphrases.",
+      "lead": "Genera contraseñas maestras formadas por palabras elegidas al azar, fáciles de escribir pero imposibles de adivinar.",
+      "sections": [
+        {
+          "h": "¿Por qué palabras en lugar de letras aleatorias?",
+          "p": "Solo necesitas recordar una contraseña maestra. Una passphrase de 6 palabras aleatorias es mucho más fácil de memorizar que una contraseña compleja de 12 caracteres y, además, tiene una entropía matemáticamente mayor."
+        },
+        {
+          "h": "Selección criptográficamente aleatoria",
+          "p": "Cada palabra se elige con igual probabilidad mediante el generador crypto.getRandomValues del navegador. A diferencia de las frases inventadas por personas, no hay ninguna relación semántica entre las palabras."
+        },
+        {
+          "h": "¿Dónde deberías usar tu contraseña maestra?",
+          "p": "Puedes usar el método de passphrase especialmente para la contraseña maestra de tu gestor de contraseñas, el cifrado de disco (FileVault, BitLocker) o tu cuenta de correo principal."
+        }
+      ],
+      "faq": [
+        [
+          "¿Cuántas palabras se consideran seguras para una passphrase?",
+          "Para cuentas cotidianas bastan 4 o 5 palabras; para bóvedas críticas como la contraseña maestra de un gestor de contraseñas se recomiendan al menos 5 o 6 palabras."
+        ],
+        [
+          "¿Son mejores las palabras en español o en inglés?",
+          "Ambas pueden ser seguras; lo importante es que las palabras se elijan de forma totalmente aleatoria a partir de una lista suficientemente amplia."
+        ]
+      ]
+    },
+    {
+      "slug": "breached-password-checker",
+      "title": "Comprobador de contraseñas filtradas",
+      "short": "Comprueba si tu contraseña aparece en filtraciones de datos sin enviarla.",
+      "metaTitle": "Comprobador de contraseñas filtradas (k-Anonimato) | Open Password",
+      "metaDescription": "Comprueba si tu contraseña aparece en filtraciones de datos conocidas protegiendo tu privacidad con el protocolo k-Anonimato de Have I Been Pwned.",
+      "h1": "Comprobador de contraseñas filtradas.",
+      "lead": "Consulta filtraciones de datos enviando solo el prefijo de 5 caracteres del hash, sin mandar tu contraseña a ningún servidor.",
+      "sections": [
+        {
+          "h": "¿Cómo funciona k-Anonimato?",
+          "p": "Tu navegador calcula el hash SHA-1 de la contraseña y envía al servidor únicamente los 5 primeros caracteres. El servidor devuelve todos los hashes filtrados que empiezan por esos 5 caracteres; la comprobación de coincidencias se realiza por completo en tu dispositivo."
+        },
+        {
+          "h": "¿Qué debes hacer si aparece en una filtración?",
+          "p": "Cambia de inmediato tu contraseña por una única y fuerte en todos los sitios donde hayas usado la misma. Los atacantes prueban automáticamente las contraseñas filtradas en otros sitios."
+        },
+        {
+          "h": "¿Que no aparezca en una filtración significa que es segura?",
+          "p": "No. Aunque una contraseña corta o predecible aún no haya entrado en las listas de filtraciones, puede descifrarse fácilmente mediante ataques de fuerza bruta."
+        }
+      ],
+      "faq": [
+        [
+          "¿Es seguro escribir aquí mi contraseña real?",
+          "Sí; gracias al protocolo k-Anonimato, ni la contraseña en sí ni su hash completo salen nunca de tu dispositivo. Aun así, cambiar una contraseña después de comprobarla siempre es una buena costumbre."
+        ],
+        [
+          "¿De dónde proceden los datos?",
+          "Las consultas se realizan a través del endpoint anónimo range de la API Pwned Passwords de Have I Been Pwned."
+        ]
+      ]
+    },
+    {
+      "slug": "password-strength-checker",
+      "title": "Análisis de seguridad de contraseñas",
+      "short": "Consulta la entropía, los patrones débiles y el tiempo de descifrado de una contraseña.",
+      "metaTitle": "Análisis de seguridad y tiempo de descifrado de contraseñas | Open Password",
+      "metaDescription": "Mide al instante en tu navegador la fortaleza de una contraseña según su longitud, variedad de caracteres y patrones conocidos.",
+      "h1": "Análisis de seguridad de contraseñas.",
+      "lead": "Comprueba en tu dispositivo qué tan resistente es una contraseña y qué patrones la debilitan.",
+      "sections": [
+        {
+          "h": "¿Por qué la longitud importa más que todo?",
+          "p": "Cada carácter añadido a una contraseña multiplica exponencialmente el número de combinaciones posibles. Una contraseña sencilla de 16 caracteres es muchísimo más fuerte que una muy compleja de 8."
+        },
+        {
+          "h": "¿Cómo debilitan los patrones conocidos a una contraseña?",
+          "p": "Las secuencias del teclado (qwerty), letras repetidas, años y palabras comunes son lo primero que se prueba en los diccionarios para descifrar contraseñas."
+        },
+        {
+          "h": "Una contraseña distinta para cada sitio",
+          "p": "Si usas una contraseña muy fuerte en varios sitios, una filtración de datos en uno de ellos pondrá en peligro todas tus demás cuentas."
+        }
+      ],
+      "faq": [
+        [
+          "¿Cuál es la longitud ideal de una contraseña?",
+          "Para la mayoría de las cuentas se recomiendan al menos 16 caracteres. Cuando usas un gestor de contraseñas, no necesitas memorizar contraseñas largas."
+        ],
+        [
+          "¿Se guarda la contraseña que escribo?",
+          "No. Todos los cálculos se realizan en la memoria del navegador y desaparecen al cerrar la página."
+        ]
+      ]
+    },
+    {
+      "slug": "totp-authenticator",
+      "title": "Generador de códigos 2FA (TOTP) y QR",
+      "short": "Genera un código 2FA en vivo y un QR a partir de una clave secreta o un enlace otpauth://.",
+      "metaTitle": "Generador de códigos 2FA (TOTP) y códigos QR | Open Password",
+      "metaDescription": "Genera en tu navegador un código de verificación 2FA de 6 dígitos en vivo y un código QR escaneable a partir de una clave secreta Base32 o un URI otpauth://.",
+      "h1": "Generador de códigos 2FA (TOTP) y QR.",
+      "lead": "Calcula códigos de autenticación en dos pasos al instante, verifica códigos y crea un código QR que puedas escanear desde el teléfono.",
+      "sections": [
+        {
+          "h": "¿Cómo funciona TOTP?",
+          "p": "Una contraseña de un solo uso basada en el tiempo (TOTP) combina la clave secreta compartida con la hora Unix actual mediante el algoritmo HMAC para generar un nuevo código de 6 dígitos cada 30 segundos."
+        },
+        {
+          "h": "Código QR y enlace otpauth://",
+          "p": "Al introducir tu clave secreta, la herramienta genera automáticamente un enlace otpauth:// estándar y un código QR escaneable para que puedas transferirlo fácilmente a tu dispositivo de respaldo."
+        },
+        {
+          "h": "Diferencia con Open Password",
+          "p": "Esta herramienta está pensada para pruebas y verificaciones puntuales. En el día a día puedes guardar tus códigos 2FA directamente en tu bóveda de Open Password junto con tus contraseñas."
+        }
+      ],
+      "faq": [
+        [
+          "¿Por qué mis códigos no coinciden con los del servidor?",
+          "Los códigos TOTP dependen del reloj del sistema de tu dispositivo. Si la hora de tu ordenador está desfasada más de unos segundos, los códigos pueden no coincidir."
+        ],
+        [
+          "¿Mi clave secreta se envía a algún servidor?",
+          "No. Tanto el cálculo HMAC como el dibujo del código QR se realizan íntegramente en tu navegador mediante la Web Crypto API."
+        ]
+      ]
+    },
+    {
+      "slug": "aes-encryptor",
+      "title": "Nota cifrada con AES-256-GCM",
+      "short": "Cifra un texto o contraseña sensible en el navegador y compártelo de forma segura.",
+      "metaTitle": "Cifrado de texto en el navegador con AES-256-GCM | Open Password",
+      "metaDescription": "Cifra cualquier texto, código de recuperación o contraseña en tu navegador con PBKDF2 y AES-256-GCM, y compártelo de modo que solo pueda abrirlo quien conozca la contraseña.",
+      "h1": "Nota cifrada con AES-256-GCM.",
+      "lead": "En lugar de enviar una contraseña o nota secreta en texto plano por correo o chat, cífrala en tu navegador.",
+      "sections": [
+        {
+          "h": "El mismo estándar de cifrado que Open Password",
+          "p": "La contraseña que introduces se convierte en una clave de 256 bits con PBKDF2-SHA256 en 600.000 rondas, y tu texto se cifra con una sal aleatoria mediante AES-256-GCM."
+        },
+        {
+          "h": "Flujo de compartición segura",
+          "p": "Puedes enviar el resultado cifrado (OP1:…) por tu aplicación de mensajería y comunicar la contraseña compartida por teléfono o por otro canal distinto."
+        },
+        {
+          "h": "Sal e IV únicos en cada cifrado",
+          "p": "Incluso si cifras el mismo texto dos veces con la misma contraseña, el resultado será completamente distinto cada vez porque se generan una sal y un IV aleatorios."
+        }
+      ],
+      "faq": [
+        [
+          "¿Puede otra persona descifrar el texto cifrado?",
+          "Nadie que no conozca la contraseña compartida podrá descifrar el texto, aunque tenga el resultado cifrado."
+        ],
+        [
+          "¿Esta herramienta guarda los textos en algún servidor?",
+          "No. Todos los datos generados por el cifrado están contenidos directamente en el texto OP1:; no hay ningún servidor."
+        ]
+      ]
+    },
+    {
+      "slug": "username-generator",
+      "title": "Generador de nombres de usuario y alias",
+      "short": "Genera un nombre de usuario único y un correo +alias para cada sitio.",
+      "metaTitle": "Generador de nombres de usuario y alias de correo | Open Password",
+      "metaDescription": "Genera nombres de usuario aleatorios y direcciones de correo +alias por servicio para aislar tus cuentas entre sí.",
+      "h1": "Generador de nombres de usuario y alias.",
+      "lead": "Usar el mismo nombre de usuario en todas partes vincula tus cuentas entre sí. Genera una identidad única para cada servicio.",
+      "sections": [
+        {
+          "h": "¿Por qué usar un nombre de usuario distinto en cada sitio?",
+          "p": "Usar el mismo nombre de usuario en varias plataformas facilita que relacionen tus perfiles de distintos sitios y abre la puerta a ataques de phishing."
+        },
+        {
+          "h": "El truco del correo +alias",
+          "p": "Las direcciones con el formato nombre+servicio@dominio.com llegan a tu bandeja principal en la mayoría de los proveedores de correo (Gmail, Outlook, Proton, iCloud). Si recibes spam en esa dirección, verás al instante quién filtró tus datos."
+        },
+        {
+          "h": "Úsalo junto con tu gestor de contraseñas",
+          "p": "Guarda el nombre de usuario único que generes junto con tu contraseña en tu bóveda de Open Password para no tener que memorizar ninguno."
+        }
+      ],
+      "faq": [
+        [
+          "¿Funciona +alias en todos los proveedores de correo?",
+          "Casi todos los proveedores modernos, incluidos Gmail, Outlook, Proton Mail, Fastmail e iCloud, admiten el etiquetado con +."
+        ],
+        [
+          "Algunos sitios no aceptan el signo +, ¿qué debo hacer?",
+          "Para esos sitios puedes usar el generador de nombres de usuario aleatorios o de dos palabras de la primera pestaña de la herramienta."
+        ]
+      ]
+    }
+  ]
+}

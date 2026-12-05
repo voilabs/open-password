@@ -1,0 +1,1156 @@
+{
+  "inlineEdit": {
+    "message": "Düzenle"
+  },
+  "genLength": {
+    "message": "Uzunluk"
+  },
+  "settingsHeading": {
+    "message": "Ayarlar"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "GitHub senkronizasyonlu ve TOTP destekli, istemci taraflı sıfır bilgi şifre yöneticisi."
+  },
+  "cmdOpenPopup": {
+    "message": "Open Password penceresini aç"
+  },
+  "cmdQuickAutofill": {
+    "message": "Aktif sekmede otomatik doldur"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Ayarlar"
+  },
+  "cancel": {
+    "message": "Vazgeç"
+  },
+  "ok": {
+    "message": "Tamam"
+  },
+  "close": {
+    "message": "Kapat"
+  },
+  "closeWithEsc": {
+    "message": "Kapat (Esc)"
+  },
+  "show": {
+    "message": "Göster"
+  },
+  "hide": {
+    "message": "Gizle"
+  },
+  "copy": {
+    "message": "Kopyala"
+  },
+  "copied": {
+    "message": "Kopyalandı"
+  },
+  "save": {
+    "message": "Kaydet"
+  },
+  "update": {
+    "message": "Güncelle"
+  },
+  "edit": {
+    "message": "Düzenle"
+  },
+  "delete": {
+    "message": "Sil"
+  },
+  "reset": {
+    "message": "Sıfırla"
+  },
+  "unlock": {
+    "message": "Kilidi aç"
+  },
+  "fill": {
+    "message": "Doldur"
+  },
+  "signIn": {
+    "message": "Giriş yap"
+  },
+  "useThisPassword": {
+    "message": "Bu şifreyi kullan"
+  },
+  "regenerate": {
+    "message": "Yeniden üret"
+  },
+  "excludeAmbiguous": {
+    "message": "Belirsizsiz"
+  },
+  "passwordStrengthAria": {
+    "message": "Şifre gücü: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Çok zayıf"
+  },
+  "strengthWeak": {
+    "message": "Zayıf"
+  },
+  "strengthMedium": {
+    "message": "Orta"
+  },
+  "strengthStrong": {
+    "message": "Güçlü"
+  },
+  "strengthVeryStrong": {
+    "message": "Çok güçlü"
+  },
+  "entropyBits": {
+    "message": "~$1 bit"
+  },
+  "inlineNoFields": {
+    "message": "Sayfada doldurulacak alan bulunamadı."
+  },
+  "inlineFilled": {
+    "message": "Dolduruldu"
+  },
+  "inlineTotpCopied": {
+    "message": "2FA kodu panoya kopyalandı"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · kilidi açın"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 hesap"
+  },
+  "inlineNoUsername": {
+    "message": "(kullanıcı adı yok)"
+  },
+  "inlineHideForSession": {
+    "message": "Bu oturumda $1 için gösterme"
+  },
+  "inlineOtherAccounts": {
+    "message": "Diğer hesaplar ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Şifre güncellendi"
+  },
+  "inlineSavedToVault": {
+    "message": "Kasaya kaydedildi"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Şifre güncellensin mi?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Şifre kaydedilsin mi?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Kaydetmek için master password"
+  },
+  "inlineNeverOnSite": {
+    "message": "Bu sitede asla"
+  },
+  "inlineNotNow": {
+    "message": "Şimdi değil"
+  },
+  "genNoPasswordField": {
+    "message": "Şifre alanı bulunamadı."
+  },
+  "genTitle": {
+    "message": "Güçlü şifre önerisi"
+  },
+  "genSubCopy": {
+    "message": "Doldurulur, panoya kopyalanır ve kayıt sırasında kaydedilir"
+  },
+  "genSubNoCopy": {
+    "message": "Doldurulur ve kayıt sırasında kaydedilir"
+  },
+  "genUsePasswordTitle": {
+    "message": "Bu şifreyi kullan"
+  },
+  "genFilled": {
+    "message": "Dolduruldu"
+  },
+  "genFilledAndCopied": {
+    "message": "Dolduruldu ve kopyalandı"
+  },
+  "genUse": {
+    "message": "Kullan"
+  },
+  "otpClickToFill": {
+    "message": "Doldurmak için tıkla"
+  },
+  "otpNoCodeField": {
+    "message": "Sayfada kod alanı bulunamadı."
+  },
+  "otpFilled": {
+    "message": "Kod dolduruldu"
+  },
+  "otpTitle": {
+    "message": "İki adımlı doğrulama kodu"
+  },
+  "otpMasterPwToView": {
+    "message": "Kodu görmek için master password"
+  },
+  "pkSavedToVault": {
+    "message": "Passkey kasaya kaydedildi"
+  },
+  "pkSignedIn": {
+    "message": "Passkey ile giriş yapıldı"
+  },
+  "pkSavePrompt": {
+    "message": "Passkey kaydedilsin mi?"
+  },
+  "pkSignInTitle": {
+    "message": "Passkey ile giriş yap"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · kasa kilitli"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Master password"
+  },
+  "pkSaveDescription": {
+    "message": "Passkey şifrelenerek kasanıza kaydedilir ve tüm cihazlarınızla senkronlanır."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Başka cihaz kullan"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "Bu site için kasada passkey yok."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Başka cihaz veya güvenlik anahtarı kullan"
+  },
+  "totpSecondsLeft": {
+    "message": "$1 saniye kaldı"
+  },
+  "totpSecondsShort": {
+    "message": "$1s"
+  },
+  "totpCopyCode": {
+    "message": "2FA kodunu kopyala"
+  },
+  "storageLocalTitle": {
+    "message": "Bu cihaz"
+  },
+  "storageLocalSub": {
+    "message": "Senkron yok"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Private repo"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / kendi sunucun"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Masaüstü"
+  },
+  "storageDesktopSub": {
+    "message": "Yerel sunucu eşleme"
+  },
+  "storageLocalNotice": {
+    "message": "Kasa yalnızca bu tarayıcıda, şifreli olarak saklanır. Başka cihazla senkronlanmaz; tarayıcı verisini silersen kasa da silinir."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Private repo"
+  },
+  "storageRepoPlaceholder": {
+    "message": "kullanici/kasa"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Fine-grained token"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: Read & write"
+  },
+  "storageBranchLabel": {
+    "message": "Branch"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "GitLab adresi"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Private proje"
+  },
+  "storageGitlabProjectHint": {
+    "message": "grup/proje"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Project access token"
+  },
+  "storageGitlabTokenHint": {
+    "message": "api kapsamı, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "Klasör adresi"
+  },
+  "storageUsernameLabel": {
+    "message": "Kullanıcı adı"
+  },
+  "storagePasswordLabel": {
+    "message": "Şifre"
+  },
+  "storageWebdavPassHint": {
+    "message": "mümkünse uygulama şifresi"
+  },
+  "storageDesktopNotice": {
+    "message": "Masaüstü uygulaması kapalıyken yerel şifreli önbellekle çalışmaya devam eder; uygulama açıldığında otomatik eşler."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "Yerel sunucu adresi"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Eşleştirme anahtarı"
+  },
+  "storageOptionalHint": {
+    "message": "isteğe bağlı"
+  },
+  "storageCurrentBadge": {
+    "message": "Şu anki"
+  },
+  "storageOriginDenied": {
+    "message": "$1 adresine erişim izni verilmedi."
+  },
+  "storageChangeTitle": {
+    "message": "Depolamayı değiştir"
+  },
+  "storageCurrentLabel": {
+    "message": "Şu an:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Kasa $1 depolamasına taşınsın mı?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "Senkronizasyon kapanır; kasa yalnızca bu cihazda kalır. Eski depolamadaki şifreli kopya silinmez."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Tüm şifreli kayıtlar yeni depolamaya yüklenir. Eski depolamadaki kopya silinmez; diğer cihazlarını da yeni depolamaya bağlaman gerekir."
+  },
+  "storageMoveAction": {
+    "message": "Taşı"
+  },
+  "storageMasterPwHint": {
+    "message": "onay için"
+  },
+  "storageMoving": {
+    "message": "Taşınıyor…"
+  },
+  "storageMoveButton": {
+    "message": "Kasayı taşı"
+  },
+  "resetDeviceTitle": {
+    "message": "Bu cihaz sıfırlansın mı?"
+  },
+  "resetDeviceMsg": {
+    "message": "Bu cihazdaki yerel önbellek ve ayarlar silinir. Uzak depolamadaki kasa etkilenmez; aynı ayarlar ve master password ile tekrar bağlanabilirsin."
+  },
+  "vaultLocked": {
+    "message": "Kasa kilitli"
+  },
+  "desktopOnline": {
+    "message": "● Masaüstü sunucusu bağlı"
+  },
+  "desktopOffline": {
+    "message": "○ Masaüstü çevrimdışı (yerel önbellek)"
+  },
+  "derivingKey": {
+    "message": "Anahtar türetiliyor (600.000 PBKDF2 turu)…"
+  },
+  "resetThisDevice": {
+    "message": "Bu cihazı sıfırla"
+  },
+  "setupPasswordsMismatch": {
+    "message": "Şifreler eşleşmiyor."
+  },
+  "setupZeroKnowledge": {
+    "message": "Sıfır bilgi şifre yöneticisi"
+  },
+  "setupStorageLocation": {
+    "message": "Depolama yeri"
+  },
+  "setupCryptoNote": {
+    "message": "Tüm veriler cihazınızda şifrelenir."
+  },
+  "setupTitle": {
+    "message": "$1 kurulumu"
+  },
+  "setupNewVault": {
+    "message": "Yeni kasa"
+  },
+  "setupExistingVault": {
+    "message": "Mevcut kasa"
+  },
+  "setupMasterPwHint": {
+    "message": "en az 12 karakter"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Master password (tekrar)"
+  },
+  "setupMasterPwWarning": {
+    "message": "Master password hiçbir yere gönderilmez ve kurtarılamaz. Unutursanız verilere erişilemez."
+  },
+  "setupDerivingKey": {
+    "message": "Anahtar türetiliyor…"
+  },
+  "setupCreateVault": {
+    "message": "Kasayı oluştur"
+  },
+  "setupConnectVault": {
+    "message": "Kasaya bağlan"
+  },
+  "healthTitle": {
+    "message": "Şifre sağlığı"
+  },
+  "healthAnalyzedCount": {
+    "message": "$1 şifreli kayıt analiz edildi"
+  },
+  "healthWeakTitle": {
+    "message": "Zayıf şifreler ($1)"
+  },
+  "healthNoWeak": {
+    "message": "Zayıf şifre bulunamadı."
+  },
+  "healthReusedTitle": {
+    "message": "Tekrar kullanılan şifreler ($1 grup)"
+  },
+  "healthNoReused": {
+    "message": "Tüm şifreler benzersiz."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 hesap aynı şifreyi kullanıyor"
+  },
+  "healthMissing2faTitle": {
+    "message": "2FA (TOTP / Passkey) eksik ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "Tüm hesaplarda 2FA veya Passkey var."
+  },
+  "healthEditArrow": {
+    "message": "Düzenle →"
+  },
+  "editorNotTotpQr": {
+    "message": "Bulunan QR kod bir 2FA (otpauth) kodu değil."
+  },
+  "editorNoActiveTab": {
+    "message": "Etkin sekme bulunamadı."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Başlık"
+  },
+  "editorRemoveFavorite": {
+    "message": "Favoriden çıkar"
+  },
+  "editorAddFavorite": {
+    "message": "Favorilere ekle"
+  },
+  "editorUsernameLabel": {
+    "message": "Kullanıcı adı / e-posta"
+  },
+  "editorGeneratePassword": {
+    "message": "Şifre üret"
+  },
+  "editorWebsitesLabel": {
+    "message": "Web siteleri"
+  },
+  "editorWebsitesHint": {
+    "message": "her satıra bir adres"
+  },
+  "editorTotpLabel": {
+    "message": "İki adımlı doğrulama"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// veya Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "Ekrandan QR tara"
+  },
+  "editorScanQrPage": {
+    "message": "Sayfadaki QR kodu tara"
+  },
+  "editorPickQrPage": {
+    "message": "veya sayfada QR'ı seç / etrafına alan çiz"
+  },
+  "editorNotesLabel": {
+    "message": "Not"
+  },
+  "editorAddToVault": {
+    "message": "Kasaya ekle"
+  },
+  "filterAll": {
+    "message": "Tüm kayıtlar"
+  },
+  "filterFav": {
+    "message": "Favoriler"
+  },
+  "filterTotp": {
+    "message": "İki adımlı doğrulama"
+  },
+  "filterTrash": {
+    "message": "Çöp kutusu"
+  },
+  "sortUpdated": {
+    "message": "Son güncellenen"
+  },
+  "sortTitle": {
+    "message": "Ada göre"
+  },
+  "sortCreated": {
+    "message": "Oluşturulma"
+  },
+  "relJustNow": {
+    "message": "az önce"
+  },
+  "detailRestore": {
+    "message": "Geri yükle"
+  },
+  "detailPermanentDelete": {
+    "message": "Kalıcı sil"
+  },
+  "detailMore": {
+    "message": "Diğer"
+  },
+  "detailCopyPassword": {
+    "message": "Şifreyi kopyala"
+  },
+  "detailUsername": {
+    "message": "Kullanıcı adı"
+  },
+  "detailPasskey": {
+    "message": "Passkey"
+  },
+  "detailTotp": {
+    "message": "Tek kullanımlık kod"
+  },
+  "detailPasswordStrength": {
+    "message": "Şifre gücü"
+  },
+  "detailWebsite": {
+    "message": "Web sitesi"
+  },
+  "detailOpenInNewTab": {
+    "message": "Yeni sekmede aç"
+  },
+  "detailPasswordHistory": {
+    "message": "Şifre geçmişi ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Kopyalamak için tıklayın"
+  },
+  "detailLastModified": {
+    "message": "Son değişiklik"
+  },
+  "detailCreated": {
+    "message": "Oluşturulma"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "\"$1\" kalıcı olarak silinsin mi?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "\"$1\" çöp kutusuna taşınsın mı?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "Kayıt kalıcı olarak silinir. Bu işlem geri alınamaz."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "Kayıt çöp kutusuna taşınır; daha sonra geri yükleyebilir veya kalıcı olarak silebilirsin."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "Çöpe taşı"
+  },
+  "ctxFillPage": {
+    "message": "Sayfaya doldur"
+  },
+  "ctxCopyUsername": {
+    "message": "Kullanıcı adını kopyala"
+  },
+  "ctxCopyTotp": {
+    "message": "2FA kodunu kopyala"
+  },
+  "ctxOpenSite": {
+    "message": "Siteyi aç"
+  },
+  "vaultNewEntry": {
+    "message": "Yeni kayıt"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Kayıtlarda ara"
+  },
+  "vaultMenu": {
+    "message": "Menü"
+  },
+  "vaultDesktopConnected": {
+    "message": "Masaüstü bağlı"
+  },
+  "vaultLastSync": {
+    "message": "Son senkron $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Henüz senkronlanmadı"
+  },
+  "vaultSyncNow": {
+    "message": "Şimdi senkronize et"
+  },
+  "vaultLock": {
+    "message": "Kilitle"
+  },
+  "vaultSettings": {
+    "message": "Ayarlar"
+  },
+  "vaultAutoSubmit": {
+    "message": "Doldurunca otomatik gönder"
+  },
+  "vaultFilterAria": {
+    "message": "Filtre"
+  },
+  "vaultTagsGroup": {
+    "message": "Etiketler"
+  },
+  "vaultSortAria": {
+    "message": "Sıralama"
+  },
+  "vaultSortTitle": {
+    "message": "Sıralama: $1"
+  },
+  "vaultForThisSite": {
+    "message": "Bu site için"
+  },
+  "vaultResultsCount": {
+    "message": "Sonuçlar · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Eşleşen kayıt yok"
+  },
+  "vaultNoEntries": {
+    "message": "Henüz kayıt yok"
+  },
+  "vaultTabGenerator": {
+    "message": "Şifre üret"
+  },
+  "vaultTabSecurity": {
+    "message": "Güvenlik"
+  },
+  "vaultGenSubtitle": {
+    "message": "Cihazında, kriptografik rastgelelikle üretilir"
+  },
+  "vaultSelectEntry": {
+    "message": "Bir kayıt seçin"
+  },
+  "vaultOrAddNew": {
+    "message": "veya + ile yeni bir tane ekleyin"
+  },
+  "optionsCloseTab": {
+    "message": "Sekmeyi kapat"
+  },
+  "settingsBackToVault": {
+    "message": "← Kasaya dön"
+  },
+  "settingsTabGeneral": {
+    "message": "Genel"
+  },
+  "settingsTabSecurity": {
+    "message": "Güvenlik"
+  },
+  "settingsTabImport": {
+    "message": "İçe Aktar"
+  },
+  "settingsTabExport": {
+    "message": "Dışa Aktar"
+  },
+  "settingsTabStorage": {
+    "message": "Depolama"
+  },
+  "settingsTabDevice": {
+    "message": "Cihaz"
+  },
+  "autoLockNever": {
+    "message": "Kilitleyene kadar (kapalı)"
+  },
+  "autoLock1m": {
+    "message": "1 dakika"
+  },
+  "autoLock5m": {
+    "message": "5 dakika"
+  },
+  "autoLock15m": {
+    "message": "15 dakika"
+  },
+  "autoLock30m": {
+    "message": "30 dakika"
+  },
+  "autoLock60m": {
+    "message": "60 dakika"
+  },
+  "clipOff": {
+    "message": "Kapalı"
+  },
+  "clip15s": {
+    "message": "15 saniye"
+  },
+  "clip30s": {
+    "message": "30 saniye"
+  },
+  "clip60s": {
+    "message": "60 saniye"
+  },
+  "settingsImportEmpty": {
+    "message": "Dosyada içe aktarılacak kayıt bulunamadı."
+  },
+  "settingsImportSuccess": {
+    "message": "$1 kayıt başarıyla içe aktarıldı."
+  },
+  "settingsNewPwTooShort": {
+    "message": "Yeni master password en az 12 karakter olmalı."
+  },
+  "settingsNewPwMismatch": {
+    "message": "Yeni şifreler eşleşmiyor."
+  },
+  "settingsRekeySuccess": {
+    "message": "Master password güncellendi ve kasa yeniden şifrelendi."
+  },
+  "settingsResetMsg": {
+    "message": "Tarayıcıdaki şifreli önbellek ve oturum temizlenir. Uzak depolamadaki (GitHub, GitLab, WebDAV veya Masaüstü) kasa silinmez; yerel kasa kullanıyorsanız kayıtlar kalıcı olarak silinir."
+  },
+  "settingsResetConfirm": {
+    "message": "Cihazı sıfırla"
+  },
+  "settingsLocalVault": {
+    "message": "Yerel kasa"
+  },
+  "settingsTheme": {
+    "message": "Tema"
+  },
+  "settingsThemeAuto": {
+    "message": "Otomatik"
+  },
+  "settingsThemeDark": {
+    "message": "Koyu"
+  },
+  "settingsThemeLight": {
+    "message": "Açık"
+  },
+  "settingsAutofill": {
+    "message": "Otomatik doldurma"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Giriş bilgilerini doldur"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Kayıtlı kullanıcı adı ve şifreleri sayfa içi kartla hızlıca doldur."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "2FA (TOTP) doldur"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "İki adımlı doğrulama alanlarında tek kullanımlık kodu otomatik öner."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "2FA kodunu otomatik kopyala"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "Giriş doldurulduktan sonra varsa 2FA kodunu panoya kopyala."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Kullanıcı adı ve şifre doldurulunca giriş düğmesine otomatik bas."
+  },
+  "settingsAutoSave": {
+    "message": "Otomatik kaydetme"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Kaydetme ve güncelleme uyarısı göster"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Yeni giriş veya şifre değişikliği algılandığında kasaya kaydetmeyi sor."
+  },
+  "settingsAutoSuggest": {
+    "message": "Otomatik öneri"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Kayıt formlarında şifre öner"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Yeni şifre alanlarında güçlü şifre üretici kartını göster."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Üretilen şifreyi kopyala"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Sayfa içi üreticiden doldurulan şifreyi otomatik olarak panoya kopyala."
+  },
+  "settingsPasskeys": {
+    "message": "Passkeys"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Passkey kaydet"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Web siteleri yeni passkey oluşturmak istediğinde kasaya kaydetmeyi öner."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Passkey ile giriş yap"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Kayıtlı passkey'lerle tek tıkla kimlik doğrulamayı öner."
+  },
+  "settingsAppearance": {
+    "message": "Görünüm"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Site simgelerini (favicon) göster"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Tarayıcının yerel önbelleğinden kayıtların site ikonlarını göster."
+  },
+  "settingsPauseListTitle": {
+    "message": "Duraklatma listesi"
+  },
+  "settingsPauseListSub": {
+    "message": "Otomatik doldurma, öneri ve kaydetmenin çalışmayacağı alan adları"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://ornek.com"
+  },
+  "settingsAddDomain": {
+    "message": "Alan adı ekle"
+  },
+  "settingsRemoveHostAria": {
+    "message": "$1 kaldır"
+  },
+  "settingsShortcuts": {
+    "message": "Klavye kısayolları"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Atanmamış"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Kısayolları yapılandır"
+  },
+  "settingsAutoLock": {
+    "message": "Otomatik kilitleme"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "Siz kilitleyene kadar (tarayıcı kapansa bile) kasa açık kalır."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "Belirlenen süre hareketsiz kalınca kasa otomatik kilitlenir."
+  },
+  "settingsAutoLockAria": {
+    "message": "Otomatik kilitleme süresi"
+  },
+  "settingsClipboardClear": {
+    "message": "Pano otomatik temizleme"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Kopyalanan şifre veya TOTP kodu süre dolunca panodan silinir."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Pano temizleme süresi"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Master password değiştir"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Mevcut master password"
+  },
+  "settingsNewMasterPw": {
+    "message": "Yeni master password"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Yeni şifre (tekrar)"
+  },
+  "settingsImportTitle": {
+    "message": "Başka bir şifre yöneticisinden içe aktar"
+  },
+  "settingsImportDesc": {
+    "message": "Proton Pass (CSV veya şifresiz JSON), Bitwarden, Chrome / Edge veya Open Password dışa aktarma dosyanızı seçin. TOTP kodları ve kasa etiketleri otomatik aktarılır."
+  },
+  "settingsChooseFile": {
+    "message": "Dosya seç (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Kasayı dışa aktar ($1 kayıt)"
+  },
+  "settingsExportDesc": {
+    "message": "Tüm kayıtlarınız şifresiz CSV veya JSON dosyası olarak indirilir. Dışa aktardığınız dosyayı güvenli bir yerde saklayın."
+  },
+  "settingsDownloadCsv": {
+    "message": "CSV olarak indir"
+  },
+  "settingsDownloadJson": {
+    "message": "JSON olarak indir"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Depolama ve senkronizasyon"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "Kasayı GitHub, GitLab, WebDAV, Masaüstü veya yerel depolamaya taşıyabilirsiniz."
+  },
+  "settingsDangerZone": {
+    "message": "Tehlikeli bölge"
+  },
+  "settingsResetDesc": {
+    "message": "Tarayıcıdaki yerel önbelleği ve kayıtlı yapılandırmayı temizler."
+  },
+  "errMasterPwMin": {
+    "message": "Master password en az 12 karakter olmalı."
+  },
+  "errNoVaultHere": {
+    "message": "Bu depolamada henüz kasa yok. \"Yeni kasa oluştur\"u seç ya da kasayı Open Password masaüstü uygulamasında \"A folder\" seçeneğiyle oluştur."
+  },
+  "errLocalOnlyNew": {
+    "message": "\"Yalnızca bu cihaz\" seçeneğinde mevcut kasaya bağlanılamaz."
+  },
+  "errNoWriteAccess": {
+    "message": "Bu hesabın depolamaya yazma yetkisi yok."
+  },
+  "errNoWriteAccessNew": {
+    "message": "Bu hesabın yeni depolamaya yazma yetkisi yok."
+  },
+  "errTargetVaultExists": {
+    "message": "Seçilen depolamada zaten bir kasa var. Boş bir repo/klasör seçin."
+  },
+  "errEntryNotFound": {
+    "message": "Kayıt bulunamadı."
+  },
+  "errTabUrlReadFailed": {
+    "message": "Sekme adresi okunamadı. Sayfayı yenileyip tekrar deneyin."
+  },
+  "errEntrySiteMismatch": {
+    "message": "Bu kayıt mevcut sitenin adresiyle eşleşmiyor."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "Güvenlik için yalnızca HTTPS sayfalarda otomatik doldurma yapılır."
+  },
+  "errPasskeyNotFound": {
+    "message": "Passkey bulunamadı."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "Bu passkey site tarafından kabul edilmiyor."
+  },
+  "errPageNotAutofillable": {
+    "message": "Bu sayfada otomatik doldurma kullanılamaz."
+  },
+  "errAutoLockRange": {
+    "message": "0 (kapalı) veya 1-240 dakika arası olmalı."
+  },
+  "errClipboardRange": {
+    "message": "0 (kapalı) veya 10-300 saniye arası olmalı."
+  },
+  "errInvalidDomain": {
+    "message": "Geçerli bir alan adı girin (ör. ornek.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "Bu kayıtta 2FA yok."
+  },
+  "errQrNotFoundInArea": {
+    "message": "Seçilen alanda QR kod bulunamadı. Biraz daha geniş bir alan seçmeyi deneyin."
+  },
+  "errQrCaptureFailed": {
+    "message": "Ekran görüntüsü alınamadı. Eklenti simgesine tıklayıp tekrar deneyin."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "Bu sayfanın ekran görüntüsü alınamadı. (Chrome iç sayfalarında çalışmaz.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "Geçersiz ekran görüntüsü verisi."
+  },
+  "errBackgroundNoResponse": {
+    "message": "Arka plan servisinden yanıt alınamadı."
+  },
+  "qrPickerTip": {
+    "message": "QR kodu tıklayın veya etrafına bir alan çizin · Esc iptal"
+  },
+  "vaultDefaultName": {
+    "message": "Kişisel"
+  },
+  "errVaultDefaultRemove": {
+    "message": "İlk kasa yalnızca cihaz sıfırlanarak kaldırılabilir."
+  },
+  "vaultsTitle": {
+    "message": "Kasalar"
+  },
+  "vaultsAdd": {
+    "message": "Kasa ekle"
+  },
+  "vaultsAddHint": {
+    "message": "Başka bir kasa bağla; örneğin aynı depolamada paylaşılan bir ekip kasası."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Kasa adı, ör. Ekip"
+  },
+  "vaultsRemove": {
+    "message": "Bu cihazdan kaldır"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "“$NAME$” bu cihazdan kaldırılsın mı? Depolamadaki veriler silinmez.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Yeniden adlandır"
+  },
+  "vaultsNotSetUp": {
+    "message": "Kurulmadı"
+  },
+  "vaultsCancelAdd": {
+    "message": "Vazgeç"
+  },
+  "vaultsActive": {
+    "message": "Etkin"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "Tüm kasalarda ara"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "Kasa değiştirince diğerleri açık kalır; giriş bilgileri açık olan tüm kasalardan doldurulur."
+  },
+  "inlineSaveLogin": {
+    "message": "Hesabı kaydet"
+  },
+  "inlineUpdateLogin": {
+    "message": "Hesabı güncelle"
+  },
+  "inlineVault": {
+    "message": "Kasa"
+  },
+  "inlinePasswordLabel": {
+    "message": "Şifre"
+  },
+  "inlineMoreOptions": {
+    "message": "Diğer seçenekler"
+  },
+  "vaultsAll": {
+    "message": "Tümü"
+  },
+  "vaultsOpen": {
+    "message": "Açık"
+  },
+  "vaultsLocked": {
+    "message": "Kilitli"
+  },
+  "vaultsCount": {
+    "message": "$1 kayıt"
+  },
+  "vaultsSwitchTo": {
+    "message": "Geç"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Bu cihaza bağlı kasalar. Yeni kayıtlar, başka bir kasa seçmediğin sürece varsayılan kasaya gider. Her kasanın kendi depolaması ve ana şifresi var; diğer tüm ayarlar ortak."
+  },
+  "vaultsBehavior": {
+    "message": "Davranış"
+  },
+  "vaultsCountDevice": {
+    "message": "Bu cihazda $1 kasa"
+  },
+  "vaultsDefault": {
+    "message": "Varsayılan"
+  },
+  "vaultsMakeDefault": {
+    "message": "Varsayılan yap"
+  },
+  "pkSaveTo": {
+    "message": "Passkey kaydet"
+  },
+  "inlineAccount": {
+    "message": "Hesap"
+  },
+  "inlineSite": {
+    "message": "Site"
+  },
+  "detailEmail": {
+    "message": "E-posta"
+  },
+  "editorPasskeysLabel": {
+    "message": "Passkey'ler"
+  },
+  "editorPasskeysHint": {
+    "message": "Silme, kaydettiğinde uygulanır. Eklemek için siteye gidip hesap ayarlarından passkey oluştur; otomatik olarak buraya kaydedilir."
+  },
+  "editorPasskeysEmpty": {
+    "message": "Bu hesapta passkey yok"
+  },
+  "editorPasskeyRemove": {
+    "message": "Passkey'i sil"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "Bu passkey artık Open Password üzerinden $1 için çalışmayacak. Sitenin hesap ayarlarından da kaldırmayı unutma."
+  },
+  "editorPasskeyAdd": {
+    "message": "Passkey eklemek için siteyi aç"
+  },
+  "emptyVaultTitle": {
+    "message": "Kasayı boşalt"
+  },
+  "emptyVaultDesc": {
+    "message": "Bir kasadaki tüm kayıtları, çöp kutusu dahil kalıcı olarak siler. Senkronize depolama da boşaltılır."
+  },
+  "emptyVaultButton": {
+    "message": "Boşalt…"
+  },
+  "emptyStepWarn": {
+    "message": "Uyarı"
+  },
+  "emptyStepName": {
+    "message": "Kasa adı"
+  },
+  "emptyStepPassword": {
+    "message": "Ana şifre"
+  },
+  "emptyWarn1": {
+    "message": "Bu kasadaki tüm girişler, notlar, 2FA kodları ve passkey'ler kalıcı olarak silinir."
+  },
+  "emptyWarn2": {
+    "message": "Silme işlemi kasanın depolamasına senkronize edilir; diğer cihazlar ve ekip üyeleri de bu kayıtları kaybeder."
+  },
+  "emptyWarn3": {
+    "message": "Bu işlem geri alınamaz. İhtiyacın olabilecek bir şey varsa önce dışa aktararak yedek al."
+  },
+  "emptyTypeName": {
+    "message": "Devam etmek için kasanın adını yaz: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Onaylamak için $1 kasasının ana şifresini gir."
+  },
+  "emptyNext": {
+    "message": "İleri"
+  },
+  "emptyConfirm": {
+    "message": "Kasayı boşalt"
+  },
+  "emptyNameMismatch": {
+    "message": "Kasa adı eşleşmiyor."
+  },
+  "emptyVaultDone": {
+    "message": "Kasa boşaltıldı."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Favicon'ları güncelle"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Site ikonlarını yeniden yükler. İkonlar Chrome'un kendi önbelleğinden gelir; hâlâ görünmüyorsa siteyi bir kez ziyaret et."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Favicon'lar güncellendi."
+  },
+  "settingsLanguage": {
+    "message": "Dil"
+  },
+  "settingsLanguageDesc": {
+    "message": "Eklenti arayüzünün dili."
+  },
+  "settingsLanguageAuto": {
+    "message": "Otomatik (tarayıcı dili)"
+  }
+}

@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "Sửa"
+  },
+  "genLength": {
+    "message": "Độ dài"
+  },
+  "settingsHeading": {
+    "message": "Cài đặt"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Trình quản lý mật khẩu zero-knowledge phía máy khách với đồng bộ GitHub và TOTP."
+  },
+  "cmdOpenPopup": {
+    "message": "Mở Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "Tự động điền trong tab đang hoạt động"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Cài đặt"
+  },
+  "cancel": {
+    "message": "Hủy"
+  },
+  "ok": {
+    "message": "OK"
+  },
+  "close": {
+    "message": "Đóng"
+  },
+  "closeWithEsc": {
+    "message": "Đóng (Esc)"
+  },
+  "show": {
+    "message": "Hiện"
+  },
+  "hide": {
+    "message": "Ẩn"
+  },
+  "copy": {
+    "message": "Sao chép"
+  },
+  "copied": {
+    "message": "Đã sao chép"
+  },
+  "save": {
+    "message": "Lưu"
+  },
+  "update": {
+    "message": "Cập nhật"
+  },
+  "edit": {
+    "message": "Sửa"
+  },
+  "delete": {
+    "message": "Xóa"
+  },
+  "reset": {
+    "message": "Đặt lại"
+  },
+  "unlock": {
+    "message": "Mở khóa"
+  },
+  "fill": {
+    "message": "Điền"
+  },
+  "signIn": {
+    "message": "Đăng nhập"
+  },
+  "useThisPassword": {
+    "message": "Dùng mật khẩu này"
+  },
+  "regenerate": {
+    "message": "Tạo lại"
+  },
+  "excludeAmbiguous": {
+    "message": "Bỏ ký tự dễ nhầm"
+  },
+  "passwordStrengthAria": {
+    "message": "Độ mạnh mật khẩu: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Rất yếu"
+  },
+  "strengthWeak": {
+    "message": "Yếu"
+  },
+  "strengthMedium": {
+    "message": "Trung bình"
+  },
+  "strengthStrong": {
+    "message": "Mạnh"
+  },
+  "strengthVeryStrong": {
+    "message": "Rất mạnh"
+  },
+  "entropyBits": {
+    "message": "~$1 bit"
+  },
+  "inlineNoFields": {
+    "message": "Không tìm thấy trường nào có thể điền trên trang này."
+  },
+  "inlineFilled": {
+    "message": "Đã điền"
+  },
+  "inlineTotpCopied": {
+    "message": "Đã sao chép mã 2FA vào bộ nhớ tạm"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · mở khóa"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 tài khoản"
+  },
+  "inlineNoUsername": {
+    "message": "(không có tên người dùng)"
+  },
+  "inlineHideForSession": {
+    "message": "Không hiển thị cho $1 trong phiên này"
+  },
+  "inlineOtherAccounts": {
+    "message": "Tài khoản khác ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Đã cập nhật mật khẩu"
+  },
+  "inlineSavedToVault": {
+    "message": "Đã lưu vào kho"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Cập nhật mật khẩu?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Lưu mật khẩu?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Mật khẩu chính để lưu"
+  },
+  "inlineNeverOnSite": {
+    "message": "Không bao giờ trên trang này"
+  },
+  "inlineNotNow": {
+    "message": "Để sau"
+  },
+  "genNoPasswordField": {
+    "message": "Không tìm thấy trường mật khẩu."
+  },
+  "genTitle": {
+    "message": "Gợi ý mật khẩu mạnh"
+  },
+  "genSubCopy": {
+    "message": "Điền, sao chép vào bộ nhớ tạm và lưu khi đăng ký"
+  },
+  "genSubNoCopy": {
+    "message": "Điền và lưu khi đăng ký"
+  },
+  "genUsePasswordTitle": {
+    "message": "Dùng mật khẩu này"
+  },
+  "genFilled": {
+    "message": "Đã điền"
+  },
+  "genFilledAndCopied": {
+    "message": "Đã điền và sao chép"
+  },
+  "genUse": {
+    "message": "Dùng"
+  },
+  "otpClickToFill": {
+    "message": "Nhấp để điền"
+  },
+  "otpNoCodeField": {
+    "message": "Không tìm thấy trường mã trên trang này."
+  },
+  "otpFilled": {
+    "message": "Đã điền mã"
+  },
+  "otpTitle": {
+    "message": "Mã xác thực hai yếu tố"
+  },
+  "otpMasterPwToView": {
+    "message": "Mật khẩu chính để xem mã"
+  },
+  "pkSavedToVault": {
+    "message": "Đã lưu khóa truy cập vào kho"
+  },
+  "pkSignedIn": {
+    "message": "Đã đăng nhập bằng khóa truy cập"
+  },
+  "pkSavePrompt": {
+    "message": "Lưu khóa truy cập?"
+  },
+  "pkSignInTitle": {
+    "message": "Đăng nhập bằng khóa truy cập"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · kho bị khóa"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Mật khẩu chính"
+  },
+  "pkSaveDescription": {
+    "message": "Khóa truy cập được mã hóa, lưu vào kho và đồng bộ trên mọi thiết bị của bạn."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Dùng thiết bị khác"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "Kho không có khóa truy cập cho trang này."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Dùng thiết bị khác hoặc khóa bảo mật"
+  },
+  "totpSecondsLeft": {
+    "message": "Còn $1 giây"
+  },
+  "totpSecondsShort": {
+    "message": "$1 giây"
+  },
+  "totpCopyCode": {
+    "message": "Sao chép mã 2FA"
+  },
+  "storageLocalTitle": {
+    "message": "Thiết bị này"
+  },
+  "storageLocalSub": {
+    "message": "Không đồng bộ"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Kho riêng tư"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / tự lưu trữ"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Máy tính"
+  },
+  "storageDesktopSub": {
+    "message": "Đồng bộ máy chủ cục bộ"
+  },
+  "storageLocalNotice": {
+    "message": "Kho chỉ được lưu mã hóa trong trình duyệt này. Kho không đồng bộ sang thiết bị khác; xóa dữ liệu trình duyệt sẽ xóa kho."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Kho riêng tư"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Token chi tiết"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: đọc và ghi"
+  },
+  "storageBranchLabel": {
+    "message": "Nhánh"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "URL GitLab"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Dự án riêng tư"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Token truy cập dự án"
+  },
+  "storageGitlabTokenHint": {
+    "message": "phạm vi api, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "URL thư mục"
+  },
+  "storageUsernameLabel": {
+    "message": "Tên người dùng"
+  },
+  "storagePasswordLabel": {
+    "message": "Mật khẩu"
+  },
+  "storageWebdavPassHint": {
+    "message": "nên dùng mật khẩu ứng dụng"
+  },
+  "storageDesktopNotice": {
+    "message": "Vẫn hoạt động với bộ nhớ đệm mã hóa cục bộ khi ứng dụng máy tính đóng; tự động đồng bộ khi mở."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "URL máy chủ cục bộ"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Token ghép nối"
+  },
+  "storageOptionalHint": {
+    "message": "tùy chọn"
+  },
+  "storageCurrentBadge": {
+    "message": "Hiện tại"
+  },
+  "storageOriginDenied": {
+    "message": "Quyền truy cập cho $1 đã bị từ chối."
+  },
+  "storageChangeTitle": {
+    "message": "Đổi nơi lưu trữ"
+  },
+  "storageCurrentLabel": {
+    "message": "Hiện tại:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Chuyển kho sang $1?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "Đồng bộ sẽ bị tắt; kho chỉ còn trên thiết bị này. Bản sao mã hóa ở nơi lưu trữ cũ không bị xóa."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Mọi mục mã hóa sẽ được tải lên nơi lưu trữ mới. Bản sao ở nơi cũ không bị xóa; bạn cần kết nối các thiết bị khác với nơi lưu trữ mới."
+  },
+  "storageMoveAction": {
+    "message": "Chuyển"
+  },
+  "storageMasterPwHint": {
+    "message": "để xác nhận"
+  },
+  "storageMoving": {
+    "message": "Đang chuyển…"
+  },
+  "storageMoveButton": {
+    "message": "Chuyển kho"
+  },
+  "resetDeviceTitle": {
+    "message": "Đặt lại thiết bị này?"
+  },
+  "resetDeviceMsg": {
+    "message": "Bộ nhớ đệm cục bộ và cài đặt trên thiết bị này sẽ bị xóa. Kho trên nơi lưu trữ từ xa không bị ảnh hưởng; bạn có thể kết nối lại với cùng cài đặt và mật khẩu chính."
+  },
+  "vaultLocked": {
+    "message": "Kho đã khóa"
+  },
+  "desktopOnline": {
+    "message": "● Đã kết nối máy chủ máy tính"
+  },
+  "desktopOffline": {
+    "message": "○ Máy tính ngoại tuyến (bộ nhớ đệm cục bộ)"
+  },
+  "derivingKey": {
+    "message": "Đang tạo khóa (600.000 vòng PBKDF2)…"
+  },
+  "resetThisDevice": {
+    "message": "Đặt lại thiết bị này"
+  },
+  "setupPasswordsMismatch": {
+    "message": "Mật khẩu không khớp."
+  },
+  "setupZeroKnowledge": {
+    "message": "Trình quản lý mật khẩu không tiết lộ dữ liệu"
+  },
+  "setupStorageLocation": {
+    "message": "Nơi lưu trữ"
+  },
+  "setupCryptoNote": {
+    "message": "Mọi dữ liệu được mã hóa trên thiết bị của bạn."
+  },
+  "setupTitle": {
+    "message": "Thiết lập $1"
+  },
+  "setupNewVault": {
+    "message": "Kho mới"
+  },
+  "setupExistingVault": {
+    "message": "Kho hiện có"
+  },
+  "setupMasterPwHint": {
+    "message": "ít nhất 12 ký tự"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Mật khẩu chính (nhập lại)"
+  },
+  "setupMasterPwWarning": {
+    "message": "Mật khẩu chính không bao giờ được gửi đi đâu và không thể khôi phục. Nếu quên, bạn sẽ không truy cập được dữ liệu."
+  },
+  "setupDerivingKey": {
+    "message": "Đang tạo khóa…"
+  },
+  "setupCreateVault": {
+    "message": "Tạo kho"
+  },
+  "setupConnectVault": {
+    "message": "Kết nối kho"
+  },
+  "healthTitle": {
+    "message": "Sức khỏe mật khẩu"
+  },
+  "healthAnalyzedCount": {
+    "message": "Đã phân tích $1 mục"
+  },
+  "healthWeakTitle": {
+    "message": "Mật khẩu yếu ($1)"
+  },
+  "healthNoWeak": {
+    "message": "Không có mật khẩu yếu."
+  },
+  "healthReusedTitle": {
+    "message": "Mật khẩu dùng lại ($1 nhóm)"
+  },
+  "healthNoReused": {
+    "message": "Mọi mật khẩu đều khác nhau."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 tài khoản dùng chung mật khẩu"
+  },
+  "healthMissing2faTitle": {
+    "message": "Thiếu 2FA ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "Mọi tài khoản đều có 2FA hoặc khóa truy cập."
+  },
+  "healthEditArrow": {
+    "message": "Sửa →"
+  },
+  "editorNotTotpQr": {
+    "message": "Mã QR tìm thấy không phải mã 2FA (otpauth)."
+  },
+  "editorNoActiveTab": {
+    "message": "Không tìm thấy thẻ đang mở."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Tiêu đề"
+  },
+  "editorRemoveFavorite": {
+    "message": "Bỏ khỏi mục yêu thích"
+  },
+  "editorAddFavorite": {
+    "message": "Thêm vào mục yêu thích"
+  },
+  "editorUsernameLabel": {
+    "message": "Tên người dùng"
+  },
+  "editorGeneratePassword": {
+    "message": "Tạo mật khẩu"
+  },
+  "editorWebsitesLabel": {
+    "message": "Trang web"
+  },
+  "editorWebsitesHint": {
+    "message": "mỗi dòng một địa chỉ"
+  },
+  "editorTotpLabel": {
+    "message": "Xác thực hai yếu tố"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// hoặc Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "Quét QR trên màn hình"
+  },
+  "editorScanQrPage": {
+    "message": "Quét mã QR trên trang"
+  },
+  "editorPickQrPage": {
+    "message": "hoặc chọn QR trên trang / khoanh vùng quanh nó"
+  },
+  "editorNotesLabel": {
+    "message": "Ghi chú"
+  },
+  "editorAddToVault": {
+    "message": "Thêm vào kho"
+  },
+  "filterAll": {
+    "message": "Tất cả mục"
+  },
+  "filterFav": {
+    "message": "Yêu thích"
+  },
+  "filterTotp": {
+    "message": "Xác thực hai yếu tố"
+  },
+  "filterTrash": {
+    "message": "Thùng rác"
+  },
+  "sortUpdated": {
+    "message": "Cập nhật gần nhất"
+  },
+  "sortTitle": {
+    "message": "Theo tên"
+  },
+  "sortCreated": {
+    "message": "Ngày tạo"
+  },
+  "relJustNow": {
+    "message": "vừa xong"
+  },
+  "detailRestore": {
+    "message": "Khôi phục"
+  },
+  "detailPermanentDelete": {
+    "message": "Xóa vĩnh viễn"
+  },
+  "detailMore": {
+    "message": "Thêm"
+  },
+  "detailCopyPassword": {
+    "message": "Sao chép mật khẩu"
+  },
+  "detailUsername": {
+    "message": "Tên người dùng"
+  },
+  "detailPasskey": {
+    "message": "Khóa truy cập"
+  },
+  "detailTotp": {
+    "message": "Mã dùng một lần"
+  },
+  "detailPasswordStrength": {
+    "message": "Độ mạnh mật khẩu"
+  },
+  "detailWebsite": {
+    "message": "Trang web"
+  },
+  "detailOpenInNewTab": {
+    "message": "Mở trong thẻ mới"
+  },
+  "detailPasswordHistory": {
+    "message": "Lịch sử mật khẩu ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Nhấp để sao chép"
+  },
+  "detailLastModified": {
+    "message": "Sửa lần cuối"
+  },
+  "detailCreated": {
+    "message": "Đã tạo"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "Xóa vĩnh viễn \"$1\"?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "Chuyển \"$1\" vào thùng rác?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "Mục sẽ bị xóa vĩnh viễn. Không thể hoàn tác."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "Mục sẽ được chuyển vào thùng rác; bạn có thể khôi phục hoặc xóa vĩnh viễn sau."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "Chuyển vào thùng rác"
+  },
+  "ctxFillPage": {
+    "message": "Điền trên trang"
+  },
+  "ctxCopyUsername": {
+    "message": "Sao chép tên người dùng"
+  },
+  "ctxCopyTotp": {
+    "message": "Sao chép mã 2FA"
+  },
+  "ctxOpenSite": {
+    "message": "Mở trang"
+  },
+  "vaultNewEntry": {
+    "message": "Mục mới"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Tìm mục"
+  },
+  "vaultMenu": {
+    "message": "Menu"
+  },
+  "vaultDesktopConnected": {
+    "message": "Đã kết nối máy tính"
+  },
+  "vaultLastSync": {
+    "message": "Đồng bộ lần cuối $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Chưa đồng bộ"
+  },
+  "vaultSyncNow": {
+    "message": "Đồng bộ ngay"
+  },
+  "vaultLock": {
+    "message": "Khóa"
+  },
+  "vaultSettings": {
+    "message": "Cài đặt"
+  },
+  "vaultAutoSubmit": {
+    "message": "Tự gửi sau khi điền"
+  },
+  "vaultFilterAria": {
+    "message": "Bộ lọc"
+  },
+  "vaultTagsGroup": {
+    "message": "Thẻ"
+  },
+  "vaultSortAria": {
+    "message": "Sắp xếp"
+  },
+  "vaultSortTitle": {
+    "message": "Sắp xếp: $1"
+  },
+  "vaultForThisSite": {
+    "message": "Cho trang này"
+  },
+  "vaultResultsCount": {
+    "message": "Kết quả · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Không có mục phù hợp"
+  },
+  "vaultNoEntries": {
+    "message": "Chưa có mục nào"
+  },
+  "vaultTabGenerator": {
+    "message": "Tạo mật khẩu"
+  },
+  "vaultTabSecurity": {
+    "message": "Bảo mật"
+  },
+  "vaultGenSubtitle": {
+    "message": "Tạo trên thiết bị của bạn với tính ngẫu nhiên mật mã"
+  },
+  "vaultSelectEntry": {
+    "message": "Chọn một mục"
+  },
+  "vaultOrAddNew": {
+    "message": "hoặc thêm mục mới bằng +"
+  },
+  "optionsCloseTab": {
+    "message": "Đóng thẻ"
+  },
+  "settingsBackToVault": {
+    "message": "← Quay lại kho"
+  },
+  "settingsTabGeneral": {
+    "message": "Chung"
+  },
+  "settingsTabSecurity": {
+    "message": "Bảo mật"
+  },
+  "settingsTabImport": {
+    "message": "Nhập"
+  },
+  "settingsTabExport": {
+    "message": "Xuất"
+  },
+  "settingsTabStorage": {
+    "message": "Lưu trữ"
+  },
+  "settingsTabDevice": {
+    "message": "Thiết bị"
+  },
+  "autoLockNever": {
+    "message": "Đến khi khóa (tắt)"
+  },
+  "autoLock1m": {
+    "message": "1 phút"
+  },
+  "autoLock5m": {
+    "message": "5 phút"
+  },
+  "autoLock15m": {
+    "message": "15 phút"
+  },
+  "autoLock30m": {
+    "message": "30 phút"
+  },
+  "autoLock60m": {
+    "message": "60 phút"
+  },
+  "clipOff": {
+    "message": "Tắt"
+  },
+  "clip15s": {
+    "message": "15 giây"
+  },
+  "clip30s": {
+    "message": "30 giây"
+  },
+  "clip60s": {
+    "message": "60 giây"
+  },
+  "settingsImportEmpty": {
+    "message": "Không có mục nào để nhập trong tệp."
+  },
+  "settingsImportSuccess": {
+    "message": "Đã nhập thành công $1 mục."
+  },
+  "settingsNewPwTooShort": {
+    "message": "Mật khẩu chính mới phải có ít nhất 12 ký tự."
+  },
+  "settingsNewPwMismatch": {
+    "message": "Mật khẩu mới không khớp."
+  },
+  "settingsRekeySuccess": {
+    "message": "Đã cập nhật mật khẩu chính và mã hóa lại kho."
+  },
+  "settingsResetMsg": {
+    "message": "Bộ nhớ đệm mã hóa và phiên trong trình duyệt sẽ bị xóa. Kho trên nơi lưu trữ từ xa (GitHub, GitLab, WebDAV hoặc Máy tính) không bị xóa; nếu dùng kho cục bộ, các mục sẽ bị xóa vĩnh viễn."
+  },
+  "settingsResetConfirm": {
+    "message": "Đặt lại thiết bị"
+  },
+  "settingsLocalVault": {
+    "message": "Kho cục bộ"
+  },
+  "settingsTheme": {
+    "message": "Giao diện"
+  },
+  "settingsThemeAuto": {
+    "message": "Tự động"
+  },
+  "settingsThemeDark": {
+    "message": "Tối"
+  },
+  "settingsThemeLight": {
+    "message": "Sáng"
+  },
+  "settingsAutofill": {
+    "message": "Tự động điền"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Điền thông tin đăng nhập"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Điền nhanh tên người dùng và mật khẩu đã lưu bằng thẻ trên trang."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "Điền 2FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Tự động gợi ý mã dùng một lần trong các trường xác thực hai yếu tố."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "Tự sao chép mã 2FA"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "Sao chép mã 2FA vào bộ nhớ tạm sau khi điền đăng nhập, nếu có."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Tự nhấn nút đăng nhập sau khi điền tên người dùng và mật khẩu."
+  },
+  "settingsAutoSave": {
+    "message": "Tự động lưu"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Hiện lời nhắc lưu và cập nhật"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Hỏi lưu vào kho khi phát hiện đăng nhập mới hoặc đổi mật khẩu."
+  },
+  "settingsAutoSuggest": {
+    "message": "Gợi ý mật khẩu"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Gợi ý mật khẩu trên biểu mẫu đăng ký"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Hiện thẻ tạo mật khẩu mạnh trên các trường mật khẩu mới."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Sao chép mật khẩu đã tạo"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Tự sao chép vào bộ nhớ tạm các mật khẩu được trình tạo trên trang điền."
+  },
+  "settingsPasskeys": {
+    "message": "Khóa truy cập"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Lưu khóa truy cập"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Đề nghị lưu vào kho khi trang web muốn tạo khóa truy cập mới."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Đăng nhập bằng khóa truy cập"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Đề nghị xác thực một lần nhấp bằng khóa truy cập đã lưu."
+  },
+  "settingsAppearance": {
+    "message": "Hiển thị"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Hiện biểu tượng trang (favicon)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Hiển thị biểu tượng trang từ bộ nhớ đệm cục bộ của trình duyệt."
+  },
+  "settingsPauseListTitle": {
+    "message": "Danh sách tạm dừng"
+  },
+  "settingsPauseListSub": {
+    "message": "Các tên miền không chạy tự động điền, gợi ý và tự động lưu"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "Thêm tên miền"
+  },
+  "settingsRemoveHostAria": {
+    "message": "Xóa $1"
+  },
+  "settingsShortcuts": {
+    "message": "Phím tắt"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Chưa gán"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Cấu hình phím tắt"
+  },
+  "settingsAutoLock": {
+    "message": "Tự động khóa"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "Kho vẫn mở cho đến khi bạn khóa (kể cả khi đóng trình duyệt)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "Kho tự động khóa sau khoảng thời gian không hoạt động đã đặt."
+  },
+  "settingsAutoLockAria": {
+    "message": "Thời gian tự động khóa"
+  },
+  "settingsClipboardClear": {
+    "message": "Tự xóa bộ nhớ tạm"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Mật khẩu hoặc mã TOTP đã sao chép sẽ bị xóa khỏi bộ nhớ tạm sau thời gian chờ."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Thời gian xóa bộ nhớ tạm"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Đổi mật khẩu chính"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Mật khẩu chính hiện tại"
+  },
+  "settingsNewMasterPw": {
+    "message": "Mật khẩu chính mới"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Mật khẩu mới (nhập lại)"
+  },
+  "settingsImportTitle": {
+    "message": "Nhập từ trình quản lý mật khẩu khác"
+  },
+  "settingsImportDesc": {
+    "message": "Chọn tệp xuất từ Proton Pass (CSV hoặc JSON không mã hóa), Bitwarden, Chrome / Edge hoặc Open Password. Mã TOTP và thẻ được nhập tự động."
+  },
+  "settingsChooseFile": {
+    "message": "Chọn tệp (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Xuất kho ($1 mục)"
+  },
+  "settingsExportDesc": {
+    "message": "Mọi mục được tải xuống dưới dạng tệp CSV hoặc JSON không mã hóa. Hãy cất tệp ở nơi an toàn."
+  },
+  "settingsDownloadCsv": {
+    "message": "Tải xuống CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "Tải xuống JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Lưu trữ và đồng bộ"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "Bạn có thể chuyển kho sang GitHub, GitLab, WebDAV, Máy tính hoặc lưu trữ cục bộ."
+  },
+  "settingsDangerZone": {
+    "message": "Vùng nguy hiểm"
+  },
+  "settingsResetDesc": {
+    "message": "Xóa bộ nhớ đệm cục bộ và cấu hình đã lưu trong trình duyệt."
+  },
+  "errMasterPwMin": {
+    "message": "Mật khẩu chính phải có ít nhất 12 ký tự."
+  },
+  "errLocalOnlyNew": {
+    "message": "Tùy chọn \"Thiết bị này\" chỉ dùng được khi tạo kho mới."
+  },
+  "errNoWriteAccess": {
+    "message": "Tài khoản này không có quyền ghi vào nơi lưu trữ."
+  },
+  "errNoWriteAccessNew": {
+    "message": "Tài khoản này không có quyền ghi vào nơi lưu trữ mới."
+  },
+  "errTargetVaultExists": {
+    "message": "Nơi lưu trữ đã chọn đã có kho. Hãy chọn kho mã hoặc thư mục trống."
+  },
+  "errEntryNotFound": {
+    "message": "Không tìm thấy mục."
+  },
+  "errTabUrlReadFailed": {
+    "message": "Không đọc được URL của thẻ. Hãy tải lại trang và thử lại."
+  },
+  "errEntrySiteMismatch": {
+    "message": "Mục này không khớp với địa chỉ trang hiện tại."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "Vì lý do bảo mật, tự động điền chỉ hoạt động trên trang HTTPS."
+  },
+  "errPasskeyNotFound": {
+    "message": "Không tìm thấy khóa truy cập."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "Khóa truy cập này không nằm trong danh sách cho phép của trang."
+  },
+  "errPageNotAutofillable": {
+    "message": "Không thể điền trên trang này."
+  },
+  "errAutoLockRange": {
+    "message": "Phải là 0 (tắt) hoặc từ 1 đến 240 phút."
+  },
+  "errClipboardRange": {
+    "message": "Phải là 0 (tắt) hoặc từ 10 đến 300 giây."
+  },
+  "errInvalidDomain": {
+    "message": "Nhập tên miền hợp lệ (ví dụ: example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "Mục này không có 2FA."
+  },
+  "errQrNotFoundInArea": {
+    "message": "Không tìm thấy mã QR trong vùng đã chọn."
+  },
+  "errQrCaptureFailed": {
+    "message": "Không chụp được màn hình. Nhấp vào biểu tượng tiện ích và thử lại."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "Không chụp được màn hình trang này. (Không hoạt động trên trang nội bộ của Chrome.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "Dữ liệu ảnh chụp màn hình không hợp lệ."
+  },
+  "errBackgroundNoResponse": {
+    "message": "Dịch vụ nền không phản hồi."
+  },
+  "qrPickerTip": {
+    "message": "Nhấp vào mã QR hoặc vẽ vùng chọn · Esc để hủy"
+  },
+  "vaultDefaultName": {
+    "message": "Cá nhân"
+  },
+  "errVaultDefaultRemove": {
+    "message": "Chỉ có thể xóa kho đầu tiên bằng cách đặt lại thiết bị."
+  },
+  "vaultsTitle": {
+    "message": "Kho"
+  },
+  "vaultsAdd": {
+    "message": "Thêm kho"
+  },
+  "vaultsAddHint": {
+    "message": "Kết nối kho khác, ví dụ kho nhóm dùng chung trên cùng nơi lưu trữ."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Tên kho, ví dụ: Nhóm"
+  },
+  "vaultsRemove": {
+    "message": "Xóa khỏi thiết bị này"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "Xóa “$NAME$” khỏi thiết bị này? Dữ liệu trên nơi lưu trữ không bị xóa.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Đổi tên"
+  },
+  "vaultsNotSetUp": {
+    "message": "Chưa thiết lập"
+  },
+  "vaultsCancelAdd": {
+    "message": "Hủy"
+  },
+  "vaultsActive": {
+    "message": "Đang dùng"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "Tìm trong mọi kho"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "Khi chuyển kho, các kho khác vẫn mở và thông tin đăng nhập được điền từ mọi kho đang mở."
+  },
+  "inlineSaveLogin": {
+    "message": "Lưu đăng nhập"
+  },
+  "inlineUpdateLogin": {
+    "message": "Cập nhật đăng nhập"
+  },
+  "inlineVault": {
+    "message": "Kho"
+  },
+  "inlinePasswordLabel": {
+    "message": "Mật khẩu"
+  },
+  "inlineMoreOptions": {
+    "message": "Tùy chọn khác"
+  },
+  "vaultsAll": {
+    "message": "Tất cả"
+  },
+  "vaultsOpen": {
+    "message": "Đang mở"
+  },
+  "vaultsLocked": {
+    "message": "Đã khóa"
+  },
+  "vaultsCount": {
+    "message": "$1 mục"
+  },
+  "vaultsSwitchTo": {
+    "message": "Chuyển"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Các kho đã kết nối với thiết bị này. Mục mới được lưu vào kho mặc định trừ khi bạn chọn kho khác. Mỗi kho có nơi lưu trữ và mật khẩu chính riêng; mọi cài đặt khác dùng chung."
+  },
+  "vaultsBehavior": {
+    "message": "Hành vi"
+  },
+  "vaultsCountDevice": {
+    "message": "$1 kho trên thiết bị này"
+  },
+  "vaultsDefault": {
+    "message": "Mặc định"
+  },
+  "vaultsMakeDefault": {
+    "message": "Đặt làm mặc định"
+  },
+  "pkSaveTo": {
+    "message": "Lưu khóa truy cập"
+  },
+  "inlineAccount": {
+    "message": "Tài khoản"
+  },
+  "inlineSite": {
+    "message": "Trang"
+  },
+  "detailEmail": {
+    "message": "Email"
+  },
+  "editorPasskeysLabel": {
+    "message": "Khóa truy cập"
+  },
+  "editorPasskeysHint": {
+    "message": "Việc xóa có hiệu lực khi bạn lưu. Để thêm, hãy mở trang và tạo khóa truy cập trong cài đặt tài khoản; khóa sẽ tự động được lưu ở đây."
+  },
+  "editorPasskeysEmpty": {
+    "message": "Tài khoản này chưa có khóa truy cập"
+  },
+  "editorPasskeyRemove": {
+    "message": "Xóa khóa truy cập"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "Khóa truy cập này sẽ không còn dùng được cho $1 qua Open Password. Hãy xóa cả trong cài đặt tài khoản của trang."
+  },
+  "editorPasskeyAdd": {
+    "message": "Mở trang để thêm khóa truy cập"
+  },
+  "emptyVaultTitle": {
+    "message": "Dọn sạch kho"
+  },
+  "emptyVaultDesc": {
+    "message": "Xóa vĩnh viễn mọi mục trong kho, kể cả thùng rác. Nơi lưu trữ được đồng bộ cũng bị dọn sạch."
+  },
+  "emptyVaultButton": {
+    "message": "Dọn sạch…"
+  },
+  "emptyStepWarn": {
+    "message": "Cảnh báo"
+  },
+  "emptyStepName": {
+    "message": "Tên kho"
+  },
+  "emptyStepPassword": {
+    "message": "Mật khẩu chính"
+  },
+  "emptyWarn1": {
+    "message": "Mọi thông tin đăng nhập, ghi chú, mã 2FA và khóa truy cập trong kho này sẽ bị xóa vĩnh viễn."
+  },
+  "emptyWarn2": {
+    "message": "Việc xóa được đồng bộ với nơi lưu trữ, nên các thiết bị khác và thành viên nhóm cũng mất các mục này."
+  },
+  "emptyWarn3": {
+    "message": "Không thể hoàn tác. Hãy xuất bản sao lưu trước nếu bạn có thể cần thứ gì đó."
+  },
+  "emptyTypeName": {
+    "message": "Để tiếp tục, hãy nhập tên kho: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Nhập mật khẩu chính của $1 để xác nhận."
+  },
+  "emptyNext": {
+    "message": "Tiếp"
+  },
+  "emptyConfirm": {
+    "message": "Dọn sạch kho"
+  },
+  "emptyNameMismatch": {
+    "message": "Tên kho không khớp."
+  },
+  "emptyVaultDone": {
+    "message": "Đã dọn sạch kho."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Làm mới favicon"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Tải lại biểu tượng trang. Biểu tượng lấy từ bộ nhớ đệm của Chrome; hãy truy cập trang một lần nếu vẫn chưa thấy biểu tượng."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Đã làm mới favicon."
+  },
+  "settingsLanguage": {
+    "message": "Ngôn ngữ"
+  },
+  "settingsLanguageDesc": {
+    "message": "Ngôn ngữ giao diện của tiện ích."
+  },
+  "settingsLanguageAuto": {
+    "message": "Tự động (ngôn ngữ trình duyệt)"
+  }
+}

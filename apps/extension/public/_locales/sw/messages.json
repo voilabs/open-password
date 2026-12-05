@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "Hariri"
+  },
+  "genLength": {
+    "message": "Urefu"
+  },
+  "settingsHeading": {
+    "message": "Mipangilio"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Kidhibiti cha nenosiri cha zero-knowledge upande wa mteja chenye usawazishaji wa GitHub na TOTP."
+  },
+  "cmdOpenPopup": {
+    "message": "Fungua Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "Jaza kiotomatiki kwenye kichupo kinachotumika"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Mipangilio"
+  },
+  "cancel": {
+    "message": "Ghairi"
+  },
+  "ok": {
+    "message": "Sawa"
+  },
+  "close": {
+    "message": "Funga"
+  },
+  "closeWithEsc": {
+    "message": "Funga (Esc)"
+  },
+  "show": {
+    "message": "Onyesha"
+  },
+  "hide": {
+    "message": "Ficha"
+  },
+  "copy": {
+    "message": "Nakili"
+  },
+  "copied": {
+    "message": "Imenakiliwa"
+  },
+  "save": {
+    "message": "Hifadhi"
+  },
+  "update": {
+    "message": "Sasisha"
+  },
+  "edit": {
+    "message": "Hariri"
+  },
+  "delete": {
+    "message": "Futa"
+  },
+  "reset": {
+    "message": "Weka upya"
+  },
+  "unlock": {
+    "message": "Fungua"
+  },
+  "fill": {
+    "message": "Jaza"
+  },
+  "signIn": {
+    "message": "Ingia"
+  },
+  "useThisPassword": {
+    "message": "Tumia nenosiri hili"
+  },
+  "regenerate": {
+    "message": "Tengeneza tena"
+  },
+  "excludeAmbiguous": {
+    "message": "Bila herufi zinazofanana"
+  },
+  "passwordStrengthAria": {
+    "message": "Nguvu ya nenosiri: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Dhaifu sana"
+  },
+  "strengthWeak": {
+    "message": "Dhaifu"
+  },
+  "strengthMedium": {
+    "message": "Wastani"
+  },
+  "strengthStrong": {
+    "message": "Imara"
+  },
+  "strengthVeryStrong": {
+    "message": "Imara sana"
+  },
+  "entropyBits": {
+    "message": "~biti $1"
+  },
+  "inlineNoFields": {
+    "message": "Hakuna sehemu za kujaza kwenye ukurasa huu."
+  },
+  "inlineFilled": {
+    "message": "Imejazwa"
+  },
+  "inlineTotpCopied": {
+    "message": "Msimbo wa 2FA umenakiliwa kwenye ubao wa kunakili"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · fungua"
+  },
+  "inlineAccountsCount": {
+    "message": "Akaunti $1"
+  },
+  "inlineNoUsername": {
+    "message": "(hakuna jina la mtumiaji)"
+  },
+  "inlineHideForSession": {
+    "message": "Usionyeshe kwa $1 katika kipindi hiki"
+  },
+  "inlineOtherAccounts": {
+    "message": "Akaunti nyingine ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Nenosiri limesasishwa"
+  },
+  "inlineSavedToVault": {
+    "message": "Imehifadhiwa kwenye hazina"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Sasisha nenosiri?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Hifadhi nenosiri?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Nenosiri kuu ili kuhifadhi"
+  },
+  "inlineNeverOnSite": {
+    "message": "Kamwe kwenye tovuti hii"
+  },
+  "inlineNotNow": {
+    "message": "Si sasa"
+  },
+  "genNoPasswordField": {
+    "message": "Sehemu ya nenosiri haikupatikana."
+  },
+  "genTitle": {
+    "message": "Pendekezo la nenosiri thabiti"
+  },
+  "genSubCopy": {
+    "message": "Hujaza, hunakili kwenye ubao wa kunakili na kuhifadhi wakati wa kujisajili"
+  },
+  "genSubNoCopy": {
+    "message": "Hujaza na kuhifadhi wakati wa kujisajili"
+  },
+  "genUsePasswordTitle": {
+    "message": "Tumia nenosiri hili"
+  },
+  "genFilled": {
+    "message": "Imejazwa"
+  },
+  "genFilledAndCopied": {
+    "message": "Imejazwa na kunakiliwa"
+  },
+  "genUse": {
+    "message": "Tumia"
+  },
+  "otpClickToFill": {
+    "message": "Bofya ili kujaza"
+  },
+  "otpNoCodeField": {
+    "message": "Sehemu ya msimbo haikupatikana kwenye ukurasa huu."
+  },
+  "otpFilled": {
+    "message": "Msimbo umejazwa"
+  },
+  "otpTitle": {
+    "message": "Msimbo wa uthibitishaji wa hatua mbili"
+  },
+  "otpMasterPwToView": {
+    "message": "Nenosiri kuu ili kuona msimbo"
+  },
+  "pkSavedToVault": {
+    "message": "Ufunguo wa siri umehifadhiwa kwenye hazina"
+  },
+  "pkSignedIn": {
+    "message": "Umeingia kwa ufunguo wa siri"
+  },
+  "pkSavePrompt": {
+    "message": "Hifadhi ufunguo wa siri?"
+  },
+  "pkSignInTitle": {
+    "message": "Ingia kwa ufunguo wa siri"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · kasha limefungwa"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Nenosiri kuu"
+  },
+  "pkSaveDescription": {
+    "message": "Ufunguo wa siri husimbwa kwa njia fiche, huhifadhiwa kwenye hazina yako na kusawazishwa kwenye vifaa vyako vyote."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Tumia kifaa kingine"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "Hakuna ufunguo wa siri wa tovuti hii kwenye hazina."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Tumia kifaa kingine au ufunguo wa usalama"
+  },
+  "totpSecondsLeft": {
+    "message": "Sekunde $1 zimebaki"
+  },
+  "totpSecondsShort": {
+    "message": "sek $1"
+  },
+  "totpCopyCode": {
+    "message": "Nakili msimbo wa 2FA"
+  },
+  "storageLocalTitle": {
+    "message": "Kifaa hiki"
+  },
+  "storageLocalSub": {
+    "message": "Bila kusawazisha"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Hazina ya msimbo ya faragha"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / seva yako"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Kompyuta"
+  },
+  "storageDesktopSub": {
+    "message": "Usawazishaji na seva ya ndani"
+  },
+  "storageLocalNotice": {
+    "message": "Hazina huhifadhiwa kwa njia fiche kwenye kivinjari hiki pekee. Haisawazishwi na vifaa vingine; kufuta data ya kivinjari kutafuta hazina."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Hazina ya msimbo ya faragha"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Tokeni ya kina"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: kusoma na kuandika"
+  },
+  "storageBranchLabel": {
+    "message": "Tawi"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "Anwani ya GitLab"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Mradi wa faragha"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Tokeni ya kufikia mradi"
+  },
+  "storageGitlabTokenHint": {
+    "message": "upeo wa api, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "Anwani ya folda"
+  },
+  "storageUsernameLabel": {
+    "message": "Jina la mtumiaji"
+  },
+  "storagePasswordLabel": {
+    "message": "Nenosiri"
+  },
+  "storageWebdavPassHint": {
+    "message": "ikiwezekana nenosiri la programu"
+  },
+  "storageDesktopNotice": {
+    "message": "Huendelea kufanya kazi kwa akiba ya ndani iliyosimbwa wakati programu ya kompyuta imefungwa; husawazisha yenyewe ikifunguliwa."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "Anwani ya seva ya ndani"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Tokeni ya kuoanisha"
+  },
+  "storageOptionalHint": {
+    "message": "si lazima"
+  },
+  "storageCurrentBadge": {
+    "message": "Ya sasa"
+  },
+  "storageOriginDenied": {
+    "message": "Ruhusa ya ufikiaji imekataliwa kwa $1."
+  },
+  "storageChangeTitle": {
+    "message": "Badilisha hifadhi"
+  },
+  "storageCurrentLabel": {
+    "message": "Ya sasa:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Hamishia kasha kwenda $1?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "Usawazishaji utazimwa; hazina itabaki kwenye kifaa hiki pekee. Nakala iliyosimbwa kwenye hifadhi ya zamani haitafutwa."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Vipengee vyote vilivyosimbwa vitapakiwa kwenye hifadhi mpya. Nakala ya zamani haitafutwa; utahitaji kuunganisha vifaa vyako vingine na hifadhi mpya."
+  },
+  "storageMoveAction": {
+    "message": "Hamisha"
+  },
+  "storageMasterPwHint": {
+    "message": "ili kuthibitisha"
+  },
+  "storageMoving": {
+    "message": "Inahamisha…"
+  },
+  "storageMoveButton": {
+    "message": "Hamisha hazina"
+  },
+  "resetDeviceTitle": {
+    "message": "Weka upya kifaa hiki?"
+  },
+  "resetDeviceMsg": {
+    "message": "Akiba ya ndani na mipangilio ya kifaa hiki itafutwa. Hazina kwenye hifadhi ya mbali haiathiriwi; unaweza kuunganisha tena kwa mipangilio na nenosiri kuu sawa."
+  },
+  "vaultLocked": {
+    "message": "Kasha limefungwa"
+  },
+  "desktopOnline": {
+    "message": "● Seva ya kompyuta imeunganishwa"
+  },
+  "desktopOffline": {
+    "message": "○ Kompyuta iko nje ya mtandao (akiba ya ndani)"
+  },
+  "derivingKey": {
+    "message": "Inaunda ufunguo (mizunguko 600,000 ya PBKDF2)…"
+  },
+  "resetThisDevice": {
+    "message": "Weka upya kifaa hiki"
+  },
+  "setupPasswordsMismatch": {
+    "message": "Manenosiri hayalingani."
+  },
+  "setupZeroKnowledge": {
+    "message": "Kidhibiti cha manenosiri kisichojua data yako"
+  },
+  "setupStorageLocation": {
+    "message": "Mahali pa kuhifadhi"
+  },
+  "setupCryptoNote": {
+    "message": "Data yote husimbwa kwa njia fiche kwenye kifaa chako."
+  },
+  "setupTitle": {
+    "message": "Usanidi wa $1"
+  },
+  "setupNewVault": {
+    "message": "Hazina mpya"
+  },
+  "setupExistingVault": {
+    "message": "Hazina iliyopo"
+  },
+  "setupMasterPwHint": {
+    "message": "angalau herufi 12"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Nenosiri kuu (rudia)"
+  },
+  "setupMasterPwWarning": {
+    "message": "Nenosiri kuu halitumwi popote na haliwezi kurejeshwa. Ukilisahau, hutaweza kufikia data yako."
+  },
+  "setupDerivingKey": {
+    "message": "Inaunda ufunguo…"
+  },
+  "setupCreateVault": {
+    "message": "Unda hazina"
+  },
+  "setupConnectVault": {
+    "message": "Unganisha na hazina"
+  },
+  "healthTitle": {
+    "message": "Afya ya nenosiri"
+  },
+  "healthAnalyzedCount": {
+    "message": "Maingizo $1 yamechanganuliwa"
+  },
+  "healthWeakTitle": {
+    "message": "Nenosiri dhaifu ($1)"
+  },
+  "healthNoWeak": {
+    "message": "Hakuna manenosiri dhaifu yaliyopatikana."
+  },
+  "healthReusedTitle": {
+    "message": "Nenosiri zilizotumika tena (vikundi $1)"
+  },
+  "healthNoReused": {
+    "message": "Manenosiri yote ni ya kipekee."
+  },
+  "healthReusedGroupCount": {
+    "message": "Akaunti $1 zinatumia nenosiri moja"
+  },
+  "healthMissing2faTitle": {
+    "message": "Inakosa 2FA ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "Akaunti zote zina 2FA au ufunguo wa siri."
+  },
+  "healthEditArrow": {
+    "message": "Hariri →"
+  },
+  "editorNotTotpQr": {
+    "message": "Msimbo wa QR uliopatikana si msimbo wa 2FA (otpauth)."
+  },
+  "editorNoActiveTab": {
+    "message": "Kichupo kinachotumika hakikupatikana."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Kichwa"
+  },
+  "editorRemoveFavorite": {
+    "message": "Ondoa kwenye vipendwa"
+  },
+  "editorAddFavorite": {
+    "message": "Ongeza kwenye vipendwa"
+  },
+  "editorUsernameLabel": {
+    "message": "Jina la mtumiaji"
+  },
+  "editorGeneratePassword": {
+    "message": "Tengeneza nenosiri"
+  },
+  "editorWebsitesLabel": {
+    "message": "Tovuti"
+  },
+  "editorWebsitesHint": {
+    "message": "anwani moja kwa kila mstari"
+  },
+  "editorTotpLabel": {
+    "message": "Uthibitishaji wa hatua mbili"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// au Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "Changanua QR kwenye skrini"
+  },
+  "editorScanQrPage": {
+    "message": "Changanua msimbo wa QR kwenye ukurasa"
+  },
+  "editorPickQrPage": {
+    "message": "au chagua QR kwenye ukurasa / chora eneo kuizunguka"
+  },
+  "editorNotesLabel": {
+    "message": "Madokezo"
+  },
+  "editorAddToVault": {
+    "message": "Ongeza kwenye hazina"
+  },
+  "filterAll": {
+    "message": "Vipengee vyote"
+  },
+  "filterFav": {
+    "message": "Vipendwa"
+  },
+  "filterTotp": {
+    "message": "Uthibitishaji wa hatua mbili"
+  },
+  "filterTrash": {
+    "message": "Tupio"
+  },
+  "sortUpdated": {
+    "message": "Ilisasishwa mwisho"
+  },
+  "sortTitle": {
+    "message": "Kwa jina"
+  },
+  "sortCreated": {
+    "message": "Imeundwa"
+  },
+  "relJustNow": {
+    "message": "sasa hivi"
+  },
+  "detailRestore": {
+    "message": "Rejesha"
+  },
+  "detailPermanentDelete": {
+    "message": "Futa kabisa"
+  },
+  "detailMore": {
+    "message": "Zaidi"
+  },
+  "detailCopyPassword": {
+    "message": "Nakili nenosiri"
+  },
+  "detailUsername": {
+    "message": "Jina la mtumiaji"
+  },
+  "detailPasskey": {
+    "message": "Ufunguo wa siri"
+  },
+  "detailTotp": {
+    "message": "Msimbo wa mara moja"
+  },
+  "detailPasswordStrength": {
+    "message": "Uthabiti wa nenosiri"
+  },
+  "detailWebsite": {
+    "message": "Tovuti"
+  },
+  "detailOpenInNewTab": {
+    "message": "Fungua kwenye kichupo kipya"
+  },
+  "detailPasswordHistory": {
+    "message": "Historia ya nenosiri ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Bofya ili kunakili"
+  },
+  "detailLastModified": {
+    "message": "Ilibadilishwa mwisho"
+  },
+  "detailCreated": {
+    "message": "Imeundwa"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "Futa \"$1\" kabisa?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "Hamishia \"$1\" kwenye taka?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "Kipengee kitafutwa kabisa. Kitendo hiki hakiwezi kutenduliwa."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "Kipengee kitahamishiwa kwenye tupio; unaweza kukirejesha au kukifuta kabisa baadaye."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "Hamishia kwenye tupio"
+  },
+  "ctxFillPage": {
+    "message": "Jaza kwenye ukurasa"
+  },
+  "ctxCopyUsername": {
+    "message": "Nakili jina la mtumiaji"
+  },
+  "ctxCopyTotp": {
+    "message": "Nakili msimbo wa 2FA"
+  },
+  "ctxOpenSite": {
+    "message": "Fungua tovuti"
+  },
+  "vaultNewEntry": {
+    "message": "Kipengee kipya"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Tafuta vipengee"
+  },
+  "vaultMenu": {
+    "message": "Menyu"
+  },
+  "vaultDesktopConnected": {
+    "message": "Kompyuta imeunganishwa"
+  },
+  "vaultLastSync": {
+    "message": "Ilisawazishwa mwisho $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Bado haijasawazishwa"
+  },
+  "vaultSyncNow": {
+    "message": "Sawazisha sasa"
+  },
+  "vaultLock": {
+    "message": "Funga"
+  },
+  "vaultSettings": {
+    "message": "Mipangilio"
+  },
+  "vaultAutoSubmit": {
+    "message": "Tuma kiotomatiki baada ya kujaza"
+  },
+  "vaultFilterAria": {
+    "message": "Kichujio"
+  },
+  "vaultTagsGroup": {
+    "message": "Lebo"
+  },
+  "vaultSortAria": {
+    "message": "Panga"
+  },
+  "vaultSortTitle": {
+    "message": "Panga: $1"
+  },
+  "vaultForThisSite": {
+    "message": "Kwa tovuti hii"
+  },
+  "vaultResultsCount": {
+    "message": "Matokeo · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Hakuna vipengee vinavyolingana"
+  },
+  "vaultNoEntries": {
+    "message": "Bado hakuna vipengee"
+  },
+  "vaultTabGenerator": {
+    "message": "Tengeneza nenosiri"
+  },
+  "vaultTabSecurity": {
+    "message": "Usalama"
+  },
+  "vaultGenSubtitle": {
+    "message": "Hutengenezwa kwenye kifaa chako kwa nasibu ya kriptografia"
+  },
+  "vaultSelectEntry": {
+    "message": "Chagua kipengee"
+  },
+  "vaultOrAddNew": {
+    "message": "au ongeza kipya kwa +"
+  },
+  "optionsCloseTab": {
+    "message": "Funga kichupo"
+  },
+  "settingsBackToVault": {
+    "message": "← Rudi kwenye hazina"
+  },
+  "settingsTabGeneral": {
+    "message": "Jumla"
+  },
+  "settingsTabSecurity": {
+    "message": "Usalama"
+  },
+  "settingsTabImport": {
+    "message": "Leta"
+  },
+  "settingsTabExport": {
+    "message": "Hamisha nje"
+  },
+  "settingsTabStorage": {
+    "message": "Hifadhi"
+  },
+  "settingsTabDevice": {
+    "message": "Kifaa"
+  },
+  "autoLockNever": {
+    "message": "Hadi ifungwe (imezimwa)"
+  },
+  "autoLock1m": {
+    "message": "Dakika 1"
+  },
+  "autoLock5m": {
+    "message": "Dakika 5"
+  },
+  "autoLock15m": {
+    "message": "Dakika 15"
+  },
+  "autoLock30m": {
+    "message": "Dakika 30"
+  },
+  "autoLock60m": {
+    "message": "Dakika 60"
+  },
+  "clipOff": {
+    "message": "Imezimwa"
+  },
+  "clip15s": {
+    "message": "Sekunde 15"
+  },
+  "clip30s": {
+    "message": "Sekunde 30"
+  },
+  "clip60s": {
+    "message": "Sekunde 60"
+  },
+  "settingsImportEmpty": {
+    "message": "Hakuna vipengee vya kuleta kwenye faili."
+  },
+  "settingsImportSuccess": {
+    "message": "Maingizo $1 yameingizwa kikamilifu."
+  },
+  "settingsNewPwTooShort": {
+    "message": "Nenosiri kuu jipya lazima liwe na angalau herufi 12."
+  },
+  "settingsNewPwMismatch": {
+    "message": "Manenosiri mapya hayalingani."
+  },
+  "settingsRekeySuccess": {
+    "message": "Nenosiri kuu limesasishwa na hazina imesimbwa upya."
+  },
+  "settingsResetMsg": {
+    "message": "Akiba iliyosimbwa na kipindi kwenye kivinjari vitafutwa. Hazina kwenye hifadhi ya mbali (GitHub, GitLab, WebDAV au Kompyuta) haifutwi; ukitumia hazina ya ndani, vipengee vitafutwa kabisa."
+  },
+  "settingsResetConfirm": {
+    "message": "Weka upya kifaa"
+  },
+  "settingsLocalVault": {
+    "message": "Hazina ya ndani"
+  },
+  "settingsTheme": {
+    "message": "Mandhari"
+  },
+  "settingsThemeAuto": {
+    "message": "Kiotomatiki"
+  },
+  "settingsThemeDark": {
+    "message": "Giza"
+  },
+  "settingsThemeLight": {
+    "message": "Mwanga"
+  },
+  "settingsAutofill": {
+    "message": "Ujazaji kiotomatiki"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Jaza vitambulisho vya kuingia"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Jaza haraka majina ya watumiaji na manenosiri yaliyohifadhiwa kwa kadi iliyo kwenye ukurasa."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "Jaza 2FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Pendekeza misimbo ya mara moja kiotomatiki kwenye sehemu za uthibitishaji wa hatua mbili."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "Nakili msimbo wa 2FA kiotomatiki"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "Nakili msimbo wa 2FA kwenye ubao wa kunakili baada ya kujaza, ikiwa upo."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Bofya kitufe cha kuingia kiotomatiki baada ya kujaza jina la mtumiaji na nenosiri."
+  },
+  "settingsAutoSave": {
+    "message": "Hifadhi kiotomatiki"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Onyesha ombi la kuhifadhi na kusasisha"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Uliza kuhifadhi kwenye hazina wakati kuingia kupya au mabadiliko ya nenosiri yanapogunduliwa."
+  },
+  "settingsAutoSuggest": {
+    "message": "Mapendekezo ya manenosiri"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Pendekeza manenosiri kwenye fomu za usajili"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Onyesha kadi ya kutengeneza nenosiri thabiti kwenye sehemu za nenosiri jipya."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Nakili nenosiri lililotengenezwa"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Nakili kiotomatiki kwenye ubao wa kunakili manenosiri yaliyojazwa na kitengenezaji cha ukurasa."
+  },
+  "settingsPasskeys": {
+    "message": "Funguo za siri"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Hifadhi funguo za siri"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Pendekeza kuhifadhi kwenye hazina wakati tovuti inataka kuunda ufunguo mpya wa siri."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Ingia kwa ufunguo wa siri"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Pendekeza uthibitishaji wa mbofyo mmoja kwa funguo za siri zilizohifadhiwa."
+  },
+  "settingsAppearance": {
+    "message": "Mwonekano"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Onyesha aikoni za tovuti (favicon)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Onyesha aikoni za tovuti kutoka kwenye akiba ya ndani ya kivinjari."
+  },
+  "settingsPauseListTitle": {
+    "message": "Orodha ya kusitisha"
+  },
+  "settingsPauseListSub": {
+    "message": "Vikoa ambapo ujazaji kiotomatiki, mapendekezo na uhifadhi kiotomatiki havifanyi kazi"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "Ongeza kikoa"
+  },
+  "settingsRemoveHostAria": {
+    "message": "Ondoa $1"
+  },
+  "settingsShortcuts": {
+    "message": "Mikato ya kibodi"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Haijawekwa"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Sanidi mikato"
+  },
+  "settingsAutoLock": {
+    "message": "Kufunga kiotomatiki"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "Hazina hubaki wazi hadi uifunge (hata kivinjari kikifungwa)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "Hazina hujifunga yenyewe baada ya muda uliowekwa wa kutotumika."
+  },
+  "settingsAutoLockAria": {
+    "message": "Muda hadi kufunga kiotomatiki"
+  },
+  "settingsClipboardClear": {
+    "message": "Futa ubao wa kunakili kiotomatiki"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Manenosiri au misimbo ya TOTP iliyonakiliwa huondolewa kwenye ubao wa kunakili muda ukiisha."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Muda hadi kufuta ubao wa kunakili"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Badilisha nenosiri kuu"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Nenosiri kuu la sasa"
+  },
+  "settingsNewMasterPw": {
+    "message": "Nenosiri kuu jipya"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Nenosiri jipya (rudia)"
+  },
+  "settingsImportTitle": {
+    "message": "Leta kutoka kidhibiti kingine cha manenosiri"
+  },
+  "settingsImportDesc": {
+    "message": "Chagua faili la kuhamisha kutoka Proton Pass (CSV au JSON isiyosimbwa), Bitwarden, Chrome / Edge au Open Password. Misimbo ya TOTP na lebo huletwa kiotomatiki."
+  },
+  "settingsChooseFile": {
+    "message": "Chagua faili (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Hamisha kasha (maingizo $1)"
+  },
+  "settingsExportDesc": {
+    "message": "Vipengee vyote hupakuliwa kama faili la CSV au JSON lisilosimbwa. Hifadhi faili mahali salama."
+  },
+  "settingsDownloadCsv": {
+    "message": "Pakua kama CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "Pakua kama JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Hifadhi na usawazishaji"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "Unaweza kuhamisha hazina kwenda GitHub, GitLab, WebDAV, Kompyuta au hifadhi ya ndani."
+  },
+  "settingsDangerZone": {
+    "message": "Eneo la hatari"
+  },
+  "settingsResetDesc": {
+    "message": "Hufuta akiba ya ndani na usanidi uliohifadhiwa kwenye kivinjari."
+  },
+  "errMasterPwMin": {
+    "message": "Nenosiri kuu lazima liwe na angalau herufi 12."
+  },
+  "errLocalOnlyNew": {
+    "message": "Chaguo la \"Kifaa hiki\" linaweza kutumika tu wakati wa kuunda hazina mpya."
+  },
+  "errNoWriteAccess": {
+    "message": "Akaunti hii haina ruhusa ya kuandika kwenye hifadhi."
+  },
+  "errNoWriteAccessNew": {
+    "message": "Akaunti hii haina ruhusa ya kuandika kwenye hifadhi mpya."
+  },
+  "errTargetVaultExists": {
+    "message": "Tayari kuna hazina kwenye hifadhi iliyochaguliwa. Chagua hazina ya msimbo au folda tupu."
+  },
+  "errEntryNotFound": {
+    "message": "Kipengee hakikupatikana."
+  },
+  "errTabUrlReadFailed": {
+    "message": "Imeshindwa kusoma anwani ya kichupo. Onyesha upya ukurasa na ujaribu tena."
+  },
+  "errEntrySiteMismatch": {
+    "message": "Kipengee hiki hakilingani na anwani ya tovuti ya sasa."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "Kwa usalama, ujazaji kiotomatiki hufanya kazi kwenye kurasa za HTTPS pekee."
+  },
+  "errPasskeyNotFound": {
+    "message": "Ufunguo wa siri haukupatikana."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "Ufunguo huu wa siri haumo kwenye orodha inayoruhusiwa na tovuti."
+  },
+  "errPageNotAutofillable": {
+    "message": "Haiwezekani kujaza kwenye ukurasa huu."
+  },
+  "errAutoLockRange": {
+    "message": "Lazima iwe 0 (imezimwa) au kati ya dakika 1 na 240."
+  },
+  "errClipboardRange": {
+    "message": "Lazima iwe 0 (imezimwa) au kati ya sekunde 10 na 300."
+  },
+  "errInvalidDomain": {
+    "message": "Weka kikoa sahihi (k.m. example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "Kipengee hiki hakina 2FA."
+  },
+  "errQrNotFoundInArea": {
+    "message": "Hakuna msimbo wa QR uliopatikana kwenye eneo lililochaguliwa."
+  },
+  "errQrCaptureFailed": {
+    "message": "Imeshindwa kupiga picha ya skrini. Bofya aikoni ya kiendelezi na ujaribu tena."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "Imeshindwa kupiga picha ya ukurasa huu. (Haifanyi kazi kwenye kurasa za ndani za Chrome.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "Data ya picha ya skrini si sahihi."
+  },
+  "errBackgroundNoResponse": {
+    "message": "Huduma ya chinichini haijajibu."
+  },
+  "qrPickerTip": {
+    "message": "Bofya msimbo wa QR au chora eneo · Esc kughairi"
+  },
+  "vaultDefaultName": {
+    "message": "Binafsi"
+  },
+  "errVaultDefaultRemove": {
+    "message": "Hazina ya kwanza inaweza kuondolewa tu kwa kuweka upya kifaa."
+  },
+  "vaultsTitle": {
+    "message": "Hazina"
+  },
+  "vaultsAdd": {
+    "message": "Ongeza hazina"
+  },
+  "vaultsAddHint": {
+    "message": "Unganisha hazina nyingine, kwa mfano hazina ya timu inayoshirikiwa kwenye hifadhi ileile."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Jina la hazina, k.m. Timu"
+  },
+  "vaultsRemove": {
+    "message": "Ondoa kwenye kifaa hiki"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "Ondoa “$NAME$” kwenye kifaa hiki? Data iliyo kwenye hifadhi yake haitafutwa.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Badilisha jina"
+  },
+  "vaultsNotSetUp": {
+    "message": "Haijawekwa"
+  },
+  "vaultsCancelAdd": {
+    "message": "Ghairi"
+  },
+  "vaultsActive": {
+    "message": "Inatumika"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "Tafuta kwenye hazina zote"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "Ukibadilisha hazina, zingine hubaki wazi, na vitambulisho vya kuingia hujazwa kutoka hazina zote zilizo wazi."
+  },
+  "inlineSaveLogin": {
+    "message": "Hifadhi kuingia"
+  },
+  "inlineUpdateLogin": {
+    "message": "Sasisha kuingia"
+  },
+  "inlineVault": {
+    "message": "Hazina"
+  },
+  "inlinePasswordLabel": {
+    "message": "Nenosiri"
+  },
+  "inlineMoreOptions": {
+    "message": "Chaguo zaidi"
+  },
+  "vaultsAll": {
+    "message": "Zote"
+  },
+  "vaultsOpen": {
+    "message": "Iko wazi"
+  },
+  "vaultsLocked": {
+    "message": "Imefungwa"
+  },
+  "vaultsCount": {
+    "message": "Vipengee $1"
+  },
+  "vaultsSwitchTo": {
+    "message": "Badilisha"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Hazina zilizounganishwa na kifaa hiki. Vipengee vipya huenda kwenye hazina chaguomsingi isipokuwa uchague nyingine. Kila hazina ina hifadhi na nenosiri kuu lake; mipangilio mingine yote inashirikiwa."
+  },
+  "vaultsBehavior": {
+    "message": "Tabia"
+  },
+  "vaultsCountDevice": {
+    "message": "Hazina $1 kwenye kifaa hiki"
+  },
+  "vaultsDefault": {
+    "message": "Chaguomsingi"
+  },
+  "vaultsMakeDefault": {
+    "message": "Fanya chaguomsingi"
+  },
+  "pkSaveTo": {
+    "message": "Hifadhi ufunguo wa siri"
+  },
+  "inlineAccount": {
+    "message": "Akaunti"
+  },
+  "inlineSite": {
+    "message": "Tovuti"
+  },
+  "detailEmail": {
+    "message": "Barua pepe"
+  },
+  "editorPasskeysLabel": {
+    "message": "Funguo za siri"
+  },
+  "editorPasskeysHint": {
+    "message": "Kuondoa kunatumika unapohifadhi. Ili kuongeza, fungua tovuti na uunde ufunguo wa siri kwenye mipangilio ya akaunti; utahifadhiwa hapa kiotomatiki."
+  },
+  "editorPasskeysEmpty": {
+    "message": "Akaunti hii haina funguo za siri"
+  },
+  "editorPasskeyRemove": {
+    "message": "Ondoa ufunguo wa siri"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "Ufunguo huu wa siri hautafanya kazi tena kwa $1 kupitia Open Password. Uondoe pia kwenye mipangilio ya akaunti ya tovuti."
+  },
+  "editorPasskeyAdd": {
+    "message": "Fungua tovuti ili kuongeza ufunguo wa siri"
+  },
+  "emptyVaultTitle": {
+    "message": "Safisha hazina"
+  },
+  "emptyVaultDesc": {
+    "message": "Hufuta kabisa vipengee vyote kwenye hazina, pamoja na tupio. Hifadhi iliyosawazishwa pia husafishwa."
+  },
+  "emptyVaultButton": {
+    "message": "Safisha…"
+  },
+  "emptyStepWarn": {
+    "message": "Onyo"
+  },
+  "emptyStepName": {
+    "message": "Jina la hazina"
+  },
+  "emptyStepPassword": {
+    "message": "Nenosiri kuu"
+  },
+  "emptyWarn1": {
+    "message": "Vitambulisho vyote vya kuingia, madokezo, misimbo ya 2FA na funguo za siri kwenye hazina hii vitafutwa kabisa."
+  },
+  "emptyWarn2": {
+    "message": "Ufutaji husawazishwa na hifadhi, hivyo vifaa vingine na wanatimu pia hupoteza vipengee hivi."
+  },
+  "emptyWarn3": {
+    "message": "Hili haliwezi kutenduliwa. Hamisha nakala rudufu kwanza ikiwa huenda ukahitaji kitu."
+  },
+  "emptyTypeName": {
+    "message": "Ili kuendelea, andika jina la hazina: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Weka nenosiri kuu la $1 ili kuthibitisha."
+  },
+  "emptyNext": {
+    "message": "Endelea"
+  },
+  "emptyConfirm": {
+    "message": "Safisha hazina"
+  },
+  "emptyNameMismatch": {
+    "message": "Jina la hazina halilingani."
+  },
+  "emptyVaultDone": {
+    "message": "Hazina imesafishwa."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Onyesha upya aikoni"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Hupakia upya aikoni za tovuti. Hutoka kwenye akiba ya Chrome; ikiwa aikoni bado haipo, tembelea tovuti mara moja."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Aikoni zimeonyeshwa upya."
+  },
+  "settingsLanguage": {
+    "message": "Lugha"
+  },
+  "settingsLanguageDesc": {
+    "message": "Lugha ya kiolesura cha kiendelezi."
+  },
+  "settingsLanguageAuto": {
+    "message": "Kiotomatiki (lugha ya kivinjari)"
+  }
+}

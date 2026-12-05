@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "Open Password este un manager de parole gratuit și open source. Îți criptează parolele, cheile de acces și codurile 2FA pe dispozitiv; în spate nu există server sau sistem de conturi."
+  },
+  "common": {
+    "download": "Descarcă gratuit",
+    "downloadShort": "Descarcă",
+    "howProtected": "Cum este protejat",
+    "readMore": "Citește mai departe",
+    "seeAll": "Vezi tot",
+    "home": "Prima pagină",
+    "faq": "Întrebări frecvente",
+    "faqLines": ["Întrebări", "frecvente."],
+    "faqAbbr": "FAQ",
+    "faqLong": "Întrebări frecvente",
+    "otherTopics": "{group}: alte subiecte",
+    "freeOpen": "Gratuit și open source",
+    "ctaLine": "Gratuit. Open source.",
+    "ctaYours": "Al tău.",
+    "sourceCode": "Cod sursă",
+    "blog": "Blog",
+    "language": "Limbă",
+    "languages": "{n} de limbi",
+    "mainMenu": "Meniu principal",
+    "mobileMenu": "Meniu mobil",
+    "openMenu": "Deschide meniul",
+    "closeMenu": "Închide meniul",
+    "breadcrumb": "Locația ta"
+  },
+  "footer": {
+    "tagline": "Manager de parole gratuit, open source și fără server. Parolele tale sunt doar ale tale.",
+    "license": "Licență MIT. Fără reclame, fără trackere, fără colectare de date."
+  },
+  "home": {
+    "metaTitle": "Open Password: manager de parole gratuit, open source, fără server",
+    "metaDescription": "Păstrează parolele, cheile de acces și codurile 2FA într-un singur seif. Seiful este criptat pe dispozitivul tău cu AES-256-GCM. Fără server, cont sau reclame.",
+    "heroLines": ["Seiful îl", "deschizi tu."],
+    "heroLead": "Parole, chei de acces și coduri 2FA într-un singur seif, criptat pe dispozitivul tău. Fără server, fără cont, gratuit și open source.",
+    "facts": ["criptare GCM", "runde PBKDF2", "de limbi disponibile"],
+    "featuresLines": ["Totul într-un", "singur seif."],
+    "featuresLead": "Parole, chei de acces și coduri 2FA. Toate în același loc, cu aceeași criptare.",
+    "features": [
+      ["Completează automat", "Pe paginile de autentificare îți completează contul cu un card mic și îți propune să salvezi autentificările noi."],
+      ["Propune parole puternice", "Generează parole imposibil de ghicit în formularele de înregistrare."],
+      ["Chei de acces", "Creează chei de acces și te autentifică cu ele."],
+      ["Coduri 2FA", "Păstrează codurile și le poți adăuga chiar și dintr-un cod QR de pe pagină."],
+      ["Mai multe seifuri", "Seif personal, seif de echipă: fiecare stă în propria stocare."],
+      ["Audit al parolelor", "Găsește parolele slabe, refolosite sau fără 2FA."]
+    ],
+    "securityLines": ["Parola principală", "nu părăsește", "dispozitivul."],
+    "securityLead": "De aceea nimeni nu îți poate deschide seiful, nici dezvoltatorul. Există și un preț: dacă uiți parola principală, nu există nicio cale de recuperare.",
+    "steps": [
+      ["Parola principală", "Rămâne pe dispozitivul tău și nu este salvată nicăieri."],
+      ["PBKDF2", "Cheia este derivată în 600.000 de runde."],
+      ["Cheia", "Trăiește doar în această sesiune, în memorie."],
+      ["AES-256-GCM", "Seiful este criptat cu această cheie."],
+      ["Fișier criptat", "Abia după aceea este salvat."]
+    ],
+    "storageLines": ["Alegi tu unde", "stă seiful."],
+    "storage": [
+      ["În acest browser", "Nu ajunge nicăieri, seiful rămâne doar în acest browser."],
+      ["În depozitul tău", "Într-un depozit privat GitHub sau GitLab."],
+      ["Pe serverul tău", "Pe un server WebDAV, precum Nextcloud sau Synology."],
+      ["Pe desktop", "În aplicația Open Password de pe calculatorul tău."]
+    ],
+    "storageNote": "Indiferent ce alegi, acolo ajung doar fișiere criptate.",
+    "platformsLines": ["Peste tot", "lângă tine."],
+    "platforms": [
+      ["Extensie de browser", "Pentru Chrome, Edge și Brave."],
+      ["Android și iOS", "Se deschide cu Face ID sau amprentă și se leagă de completarea automată a telefonului."],
+      ["Aplicație desktop", "Păstrează-ți seiful pe calculator."]
+    ],
+    "closeLines": ["Gratuit.", "Open source.", "Al tău."],
+    "closeText": "Open source cu licență MIT. Fără reclame, fără trackere, fără colectare de date. Importă din Bitwarden, Proton Pass, Chrome și Edge."
+  },
+  "autofill": {
+    "lines": ["Pe pagina de login,", "mereu lângă tine."],
+    "lead": "Se deschide un card mic, alegi contul, iar restul îl face el. Când te autentifici într-un cont nou, îți propune să îl salvezi.",
+    "replay": "Redă din nou",
+    "formTitle": "Autentifică-te cu github.com",
+    "email": "E-mail",
+    "password": "Parolă",
+    "signIn": "Autentifică-te",
+    "signedIn": "Autentificat",
+    "fill": "Completează",
+    "filled": "Completat",
+    "account": "utilizator@exemplu.com"
+  },
+  "import": {
+    "lines": ["Mutarea durează", "un minut."],
+    "lead": "Importă din Bitwarden, Proton Pass, Chrome și Edge; exportă ca CSV sau JSON.",
+    "label": "Se poate importa din: {list}"
+  },
+  "homeFaq": [
+    ["Ce se întâmplă dacă uit parola principală?", "Nu există nicio cale de a-ți recupera seiful. Parola principală nu este salvată nicăieri, așa că nici dezvoltatorul, nici altcineva nu o poate reseta."],
+    ["Unde sunt păstrate datele mele?", "Unde alegi tu: în acest browser, într-un depozit privat GitHub sau GitLab, pe propriul server WebDAV sau în aplicația desktop. Acolo ajung doar fișiere criptate."],
+    ["Trebuie să îmi fac cont?", "Nu. În spate nu există server sau sistem de conturi; setezi doar o parolă principală."],
+    ["Chiar este gratuit?", "Da. Open Password este un proiect open source cu licență MIT, fără reclame, trackere sau colectare de date."],
+    ["Pe ce dispozitive funcționează?", "Există extensie pentru Chrome, Edge și Brave, aplicație pentru Android și iOS și aplicație desktop. Este disponibil în 52 de limbi."]
+  ],
+  "faqPage": {
+    "metaTitle": "Întrebări frecvente | Open Password",
+    "metaDescription": "Întrebări frecvente despre Open Password: parola principală uitată, criptare, stocare, platforme, chei de acces, 2FA și migrare.",
+    "h1": "Întrebări frecvente.",
+    "lead": "Tot ce te-ai putea întreba despre parola principală, criptare, stocare, platforme și migrare."
+  },
+  "blog": {
+    "title": "Blog",
+    "metaTitle": "Blog: ghiduri despre securitatea parolelor | Open Password",
+    "lead": "Articole simple și practice despre parole, chei de acces, autentificarea în doi pași și criptare.",
+    "latest": "Ultimul articol",
+    "all": "Toate articolele",
+    "read": "Citește",
+    "min": "min de citit",
+    "more": "Alte articole",
+    "cta": "Ține-ți parolele în propriul seif.",
+    "note": "Notă"
+  },
+  "generator": {
+    "title": "Generator de parole",
+    "note": "Parola este generată în browserul tău, cu numere aleatorii criptografice, și nu este trimisă nicăieri.",
+    "length": "Lungime",
+    "ambiguous": "Exclude caracterele ambigue",
+    "copy": "Copiază",
+    "copied": "Copiat",
+    "again": "Generează din nou",
+    "bits": "~$1 biți",
+    "strength": ["Foarte slabă", "Slabă", "Medie", "Puternică", "Foarte puternică"],
+    "crack": {
+      "label": "Timp de spargere la 10 miliarde de încercări pe secundă",
+      "units": ["secunde", "minute", "ore", "zile", "ani", "milioane de ani"],
+      "forever": "mai mult decât vârsta universului"
+    }
+  }
+}

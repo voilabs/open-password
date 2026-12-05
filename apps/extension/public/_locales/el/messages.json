@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "Επεξεργασία"
+  },
+  "genLength": {
+    "message": "Μήκος"
+  },
+  "settingsHeading": {
+    "message": "Ρυθμίσεις"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Διαχειριστής κωδικών πρόσβασης μηδενικής γνώσης με συγχρονισμό GitHub και TOTP."
+  },
+  "cmdOpenPopup": {
+    "message": "Άνοιγμα Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "Αυτόματη συμπλήρωση στην ενεργή καρτέλα"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Ρυθμίσεις"
+  },
+  "cancel": {
+    "message": "Ακύρωση"
+  },
+  "ok": {
+    "message": "OK"
+  },
+  "close": {
+    "message": "Κλείσιμο"
+  },
+  "closeWithEsc": {
+    "message": "Κλείσιμο (Esc)"
+  },
+  "show": {
+    "message": "Εμφάνιση"
+  },
+  "hide": {
+    "message": "Απόκρυψη"
+  },
+  "copy": {
+    "message": "Αντιγραφή"
+  },
+  "copied": {
+    "message": "Αντιγράφηκε"
+  },
+  "save": {
+    "message": "Αποθήκευση"
+  },
+  "update": {
+    "message": "Ενημέρωση"
+  },
+  "edit": {
+    "message": "Επεξεργασία"
+  },
+  "delete": {
+    "message": "Διαγραφή"
+  },
+  "reset": {
+    "message": "Επαναφορά"
+  },
+  "unlock": {
+    "message": "Ξεκλείδωμα"
+  },
+  "fill": {
+    "message": "Συμπλήρωση"
+  },
+  "signIn": {
+    "message": "Σύνδεση"
+  },
+  "useThisPassword": {
+    "message": "Χρήση αυτού του κωδικού"
+  },
+  "regenerate": {
+    "message": "Επαναδημιουργία"
+  },
+  "excludeAmbiguous": {
+    "message": "Χωρίς παρόμοιους χαρακτήρες"
+  },
+  "passwordStrengthAria": {
+    "message": "Ισχύς κωδικού: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Πολύ αδύναμος"
+  },
+  "strengthWeak": {
+    "message": "Αδύναμος"
+  },
+  "strengthMedium": {
+    "message": "Μέτριος"
+  },
+  "strengthStrong": {
+    "message": "Ισχυρός"
+  },
+  "strengthVeryStrong": {
+    "message": "Πολύ ισχυρός"
+  },
+  "entropyBits": {
+    "message": "~$1 bit"
+  },
+  "inlineNoFields": {
+    "message": "Δεν βρέθηκαν πεδία για συμπλήρωση σε αυτή τη σελίδα."
+  },
+  "inlineFilled": {
+    "message": "Συμπληρώθηκε"
+  },
+  "inlineTotpCopied": {
+    "message": "Ο κωδικός 2FA αντιγράφηκε στο πρόχειρο"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · ξεκλείδωμα"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 λογαριασμοί"
+  },
+  "inlineNoUsername": {
+    "message": "(χωρίς όνομα χρήστη)"
+  },
+  "inlineHideForSession": {
+    "message": "Να μην εμφανίζεται για $1 σε αυτή τη συνεδρία"
+  },
+  "inlineOtherAccounts": {
+    "message": "Άλλοι λογαριασμοί ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Ο κωδικός πρόσβασης ενημερώθηκε"
+  },
+  "inlineSavedToVault": {
+    "message": "Αποθηκεύτηκε στο θησαυροφυλάκιο"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Ενημέρωση κωδικού πρόσβασης;"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Αποθήκευση κωδικού πρόσβασης;"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Κύριος κωδικός για αποθήκευση"
+  },
+  "inlineNeverOnSite": {
+    "message": "Ποτέ σε αυτόν τον ιστότοπο"
+  },
+  "inlineNotNow": {
+    "message": "Όχι τώρα"
+  },
+  "genNoPasswordField": {
+    "message": "Δεν βρέθηκε πεδίο κωδικού πρόσβασης."
+  },
+  "genTitle": {
+    "message": "Πρόταση ισχυρού κωδικού"
+  },
+  "genSubCopy": {
+    "message": "Συμπληρώνει, αντιγράφει στο πρόχειρο και αποθηκεύει κατά την εγγραφή"
+  },
+  "genSubNoCopy": {
+    "message": "Συμπληρώνει και αποθηκεύει κατά την εγγραφή"
+  },
+  "genUsePasswordTitle": {
+    "message": "Χρήση αυτού του κωδικού"
+  },
+  "genFilled": {
+    "message": "Συμπληρώθηκε"
+  },
+  "genFilledAndCopied": {
+    "message": "Συμπληρώθηκε και αντιγράφηκε"
+  },
+  "genUse": {
+    "message": "Χρήση"
+  },
+  "otpClickToFill": {
+    "message": "Κάντε κλικ για συμπλήρωση"
+  },
+  "otpNoCodeField": {
+    "message": "Δεν βρέθηκε πεδίο κωδικού σε αυτή τη σελίδα."
+  },
+  "otpFilled": {
+    "message": "Ο κωδικός συμπληρώθηκε"
+  },
+  "otpTitle": {
+    "message": "Κωδικός ελέγχου ταυτότητας δύο παραγόντων"
+  },
+  "otpMasterPwToView": {
+    "message": "Κύριος κωδικός για προβολή του κωδικού"
+  },
+  "pkSavedToVault": {
+    "message": "Το κλειδί πρόσβασης αποθηκεύτηκε στο θησαυροφυλάκιο"
+  },
+  "pkSignedIn": {
+    "message": "Συνδεθήκατε με κλειδί πρόσβασης"
+  },
+  "pkSavePrompt": {
+    "message": "Αποθήκευση κλειδιού πρόσβασης;"
+  },
+  "pkSignInTitle": {
+    "message": "Σύνδεση με κλειδί πρόσβασης"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · κλειδωμένο"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Κύριος κωδικός"
+  },
+  "pkSaveDescription": {
+    "message": "Το κλειδί πρόσβασης κρυπτογραφείται, αποθηκεύεται στο θησαυροφυλάκιο και συγχρονίζεται σε όλες τις συσκευές σας."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Χρήση άλλης συσκευής"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "Δεν υπάρχει κλειδί πρόσβασης για αυτόν τον ιστότοπο στο θησαυροφυλάκιο."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Χρήση άλλης συσκευής ή κλειδιού ασφαλείας"
+  },
+  "totpSecondsLeft": {
+    "message": "$1 δευτερόλεπτα απομένουν"
+  },
+  "totpSecondsShort": {
+    "message": "$1 δ"
+  },
+  "totpCopyCode": {
+    "message": "Αντιγραφή κωδικού 2FA"
+  },
+  "storageLocalTitle": {
+    "message": "Αυτή η συσκευή"
+  },
+  "storageLocalSub": {
+    "message": "Χωρίς συγχρονισμό"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Ιδιωτικό αποθετήριο"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / δικός σας διακομιστής"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Επιφάνεια εργασίας"
+  },
+  "storageDesktopSub": {
+    "message": "Συγχρονισμός με τοπικό διακομιστή"
+  },
+  "storageLocalNotice": {
+    "message": "Το θησαυροφυλάκιο αποθηκεύεται κρυπτογραφημένο μόνο σε αυτό το πρόγραμμα περιήγησης. Δεν συγχρονίζεται με άλλες συσκευές· η διαγραφή των δεδομένων περιήγησης θα το διαγράψει."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Ιδιωτικό αποθετήριο"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Λεπτομερές διακριτικό"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: ανάγνωση και εγγραφή"
+  },
+  "storageBranchLabel": {
+    "message": "Κλάδος"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "Διεύθυνση GitLab"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Ιδιωτικό έργο"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Διακριτικό πρόσβασης έργου"
+  },
+  "storageGitlabTokenHint": {
+    "message": "εύρος api, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "Διεύθυνση φακέλου"
+  },
+  "storageUsernameLabel": {
+    "message": "Όνομα χρήστη"
+  },
+  "storagePasswordLabel": {
+    "message": "Κωδικός πρόσβασης"
+  },
+  "storageWebdavPassHint": {
+    "message": "κατά προτίμηση κωδικός εφαρμογής"
+  },
+  "storageDesktopNotice": {
+    "message": "Συνεχίζει να λειτουργεί με την τοπική κρυπτογραφημένη κρυφή μνήμη όταν η εφαρμογή είναι κλειστή· συγχρονίζεται αυτόματα όταν ανοίξει."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "Διεύθυνση τοπικού διακομιστή"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Διακριτικό σύζευξης"
+  },
+  "storageOptionalHint": {
+    "message": "προαιρετικό"
+  },
+  "storageCurrentBadge": {
+    "message": "Τρέχον"
+  },
+  "storageOriginDenied": {
+    "message": "Δεν δόθηκε άδεια πρόσβασης για το $1."
+  },
+  "storageChangeTitle": {
+    "message": "Αλλαγή αποθήκευσης"
+  },
+  "storageCurrentLabel": {
+    "message": "Τρέχον:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Μεταφορά θησαυροφυλακίου στο $1;"
+  },
+  "storageMoveLocalMsg": {
+    "message": "Ο συγχρονισμός θα απενεργοποιηθεί· το θησαυροφυλάκιο θα μείνει μόνο σε αυτή τη συσκευή. Το κρυπτογραφημένο αντίγραφο στην παλιά αποθήκευση δεν θα διαγραφεί."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Όλα τα κρυπτογραφημένα στοιχεία θα μεταφορτωθούν στη νέα αποθήκευση. Το παλιό αντίγραφο δεν θα διαγραφεί· θα χρειαστεί να συνδέσετε τις άλλες συσκευές στη νέα αποθήκευση."
+  },
+  "storageMoveAction": {
+    "message": "Μετακίνηση"
+  },
+  "storageMasterPwHint": {
+    "message": "για επιβεβαίωση"
+  },
+  "storageMoving": {
+    "message": "Μετακίνηση…"
+  },
+  "storageMoveButton": {
+    "message": "Μετακίνηση θησαυροφυλακίου"
+  },
+  "resetDeviceTitle": {
+    "message": "Επαναφορά αυτής της συσκευής;"
+  },
+  "resetDeviceMsg": {
+    "message": "Η τοπική κρυφή μνήμη και οι ρυθμίσεις αυτής της συσκευής θα διαγραφούν. Το θησαυροφυλάκιο στην απομακρυσμένη αποθήκευση δεν επηρεάζεται· μπορείτε να συνδεθείτε ξανά με τις ίδιες ρυθμίσεις και τον ίδιο κύριο κωδικό."
+  },
+  "vaultLocked": {
+    "message": "Θησαυροφυλάκιο κλειδωμένο"
+  },
+  "desktopOnline": {
+    "message": "● Ο διακομιστής επιφάνειας εργασίας συνδέθηκε"
+  },
+  "desktopOffline": {
+    "message": "○ Επιφάνεια εργασίας εκτός σύνδεσης (τοπική μνήμη)"
+  },
+  "derivingKey": {
+    "message": "Δημιουργία κλειδιού (600.000 γύροι PBKDF2)…"
+  },
+  "resetThisDevice": {
+    "message": "Επαναφορά αυτής της συσκευής"
+  },
+  "setupPasswordsMismatch": {
+    "message": "Οι κωδικοί δεν ταιριάζουν."
+  },
+  "setupZeroKnowledge": {
+    "message": "Διαχείριση κωδικών μηδενικής γνώσης"
+  },
+  "setupStorageLocation": {
+    "message": "Τοποθεσία αποθήκευσης"
+  },
+  "setupCryptoNote": {
+    "message": "Όλα τα δεδομένα κρυπτογραφούνται στη συσκευή σας."
+  },
+  "setupTitle": {
+    "message": "Ρύθμιση $1"
+  },
+  "setupNewVault": {
+    "message": "Νέο θησαυροφυλάκιο"
+  },
+  "setupExistingVault": {
+    "message": "Υπάρχον θησαυροφυλάκιο"
+  },
+  "setupMasterPwHint": {
+    "message": "τουλάχιστον 12 χαρακτήρες"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Κύριος κωδικός (ξανά)"
+  },
+  "setupMasterPwWarning": {
+    "message": "Ο κύριος κωδικός δεν αποστέλλεται πουθενά και δεν μπορεί να ανακτηθεί. Αν τον ξεχάσετε, δεν θα έχετε πρόσβαση στα δεδομένα σας."
+  },
+  "setupDerivingKey": {
+    "message": "Δημιουργία κλειδιού…"
+  },
+  "setupCreateVault": {
+    "message": "Δημιουργία θησαυροφυλακίου"
+  },
+  "setupConnectVault": {
+    "message": "Σύνδεση σε θησαυροφυλάκιο"
+  },
+  "healthTitle": {
+    "message": "Υγεία κωδικών"
+  },
+  "healthAnalyzedCount": {
+    "message": "Αναλύθηκαν $1 καταχωρίσεις"
+  },
+  "healthWeakTitle": {
+    "message": "Αδύναμοι κωδικοί ($1)"
+  },
+  "healthNoWeak": {
+    "message": "Δεν βρέθηκαν αδύναμοι κωδικοί."
+  },
+  "healthReusedTitle": {
+    "message": "Επαναχρησιμοποιημένοι κωδικοί ($1 ομάδες)"
+  },
+  "healthNoReused": {
+    "message": "Όλοι οι κωδικοί είναι μοναδικοί."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 λογαριασμοί χρησιμοποιούν τον ίδιο κωδικό"
+  },
+  "healthMissing2faTitle": {
+    "message": "Λείπει 2FA ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "Όλοι οι λογαριασμοί έχουν 2FA ή κλειδί πρόσβασης."
+  },
+  "healthEditArrow": {
+    "message": "Επεξεργασία →"
+  },
+  "editorNotTotpQr": {
+    "message": "Ο κωδικός QR που βρέθηκε δεν είναι κωδικός 2FA (otpauth)."
+  },
+  "editorNoActiveTab": {
+    "message": "Δεν βρέθηκε ενεργή καρτέλα."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Τίτλος"
+  },
+  "editorRemoveFavorite": {
+    "message": "Αφαίρεση από τα αγαπημένα"
+  },
+  "editorAddFavorite": {
+    "message": "Προσθήκη στα αγαπημένα"
+  },
+  "editorUsernameLabel": {
+    "message": "Όνομα χρήστη"
+  },
+  "editorGeneratePassword": {
+    "message": "Δημιουργία κωδικού"
+  },
+  "editorWebsitesLabel": {
+    "message": "Ιστότοποι"
+  },
+  "editorWebsitesHint": {
+    "message": "μία διεύθυνση ανά γραμμή"
+  },
+  "editorTotpLabel": {
+    "message": "Έλεγχος ταυτότητας δύο παραγόντων"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// ή Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "Σάρωση QR από την οθόνη"
+  },
+  "editorScanQrPage": {
+    "message": "Σάρωση κωδικού QR στη σελίδα"
+  },
+  "editorPickQrPage": {
+    "message": "ή επιλέξτε το QR στη σελίδα / σχεδιάστε περιοχή γύρω του"
+  },
+  "editorNotesLabel": {
+    "message": "Σημειώσεις"
+  },
+  "editorAddToVault": {
+    "message": "Προσθήκη στο θησαυροφυλάκιο"
+  },
+  "filterAll": {
+    "message": "Όλα τα στοιχεία"
+  },
+  "filterFav": {
+    "message": "Αγαπημένα"
+  },
+  "filterTotp": {
+    "message": "Έλεγχος δύο παραγόντων"
+  },
+  "filterTrash": {
+    "message": "Κάδος"
+  },
+  "sortUpdated": {
+    "message": "Τελευταία ενημέρωση"
+  },
+  "sortTitle": {
+    "message": "Κατά όνομα"
+  },
+  "sortCreated": {
+    "message": "Δημιουργία"
+  },
+  "relJustNow": {
+    "message": "μόλις τώρα"
+  },
+  "detailRestore": {
+    "message": "Επαναφορά"
+  },
+  "detailPermanentDelete": {
+    "message": "Οριστική διαγραφή"
+  },
+  "detailMore": {
+    "message": "Περισσότερα"
+  },
+  "detailCopyPassword": {
+    "message": "Αντιγραφή κωδικού"
+  },
+  "detailUsername": {
+    "message": "Όνομα χρήστη"
+  },
+  "detailPasskey": {
+    "message": "Κλειδί πρόσβασης"
+  },
+  "detailTotp": {
+    "message": "Κωδικός μίας χρήσης"
+  },
+  "detailPasswordStrength": {
+    "message": "Ισχύς κωδικού"
+  },
+  "detailWebsite": {
+    "message": "Ιστότοπος"
+  },
+  "detailOpenInNewTab": {
+    "message": "Άνοιγμα σε νέα καρτέλα"
+  },
+  "detailPasswordHistory": {
+    "message": "Ιστορικό κωδικών ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Κάντε κλικ για αντιγραφή"
+  },
+  "detailLastModified": {
+    "message": "Τελευταία αλλαγή"
+  },
+  "detailCreated": {
+    "message": "Δημιουργήθηκε"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "Οριστική διαγραφή του \"$1\";"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "Μετακίνηση του \"$1\" στα απορρίμματα;"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "Το στοιχείο θα διαγραφεί οριστικά. Η ενέργεια δεν αναιρείται."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "Το στοιχείο θα μετακινηθεί στον κάδο· μπορείτε αργότερα να το επαναφέρετε ή να το διαγράψετε οριστικά."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "Μετακίνηση στον κάδο"
+  },
+  "ctxFillPage": {
+    "message": "Συμπλήρωση στη σελίδα"
+  },
+  "ctxCopyUsername": {
+    "message": "Αντιγραφή ονόματος χρήστη"
+  },
+  "ctxCopyTotp": {
+    "message": "Αντιγραφή κωδικού 2FA"
+  },
+  "ctxOpenSite": {
+    "message": "Άνοιγμα ιστότοπου"
+  },
+  "vaultNewEntry": {
+    "message": "Νέο στοιχείο"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Αναζήτηση στοιχείων"
+  },
+  "vaultMenu": {
+    "message": "Μενού"
+  },
+  "vaultDesktopConnected": {
+    "message": "Επιφάνεια εργασίας συνδεδεμένη"
+  },
+  "vaultLastSync": {
+    "message": "Τελευταίος συγχρονισμός $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Δεν έχει συγχρονιστεί ακόμη"
+  },
+  "vaultSyncNow": {
+    "message": "Συγχρονισμός τώρα"
+  },
+  "vaultLock": {
+    "message": "Κλείδωμα"
+  },
+  "vaultSettings": {
+    "message": "Ρυθμίσεις"
+  },
+  "vaultAutoSubmit": {
+    "message": "Αυτόματη υποβολή μετά τη συμπλήρωση"
+  },
+  "vaultFilterAria": {
+    "message": "Φίλτρο"
+  },
+  "vaultTagsGroup": {
+    "message": "Ετικέτες"
+  },
+  "vaultSortAria": {
+    "message": "Ταξινόμηση"
+  },
+  "vaultSortTitle": {
+    "message": "Ταξινόμηση: $1"
+  },
+  "vaultForThisSite": {
+    "message": "Για αυτόν τον ιστότοπο"
+  },
+  "vaultResultsCount": {
+    "message": "Αποτελέσματα · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Δεν υπάρχουν αντίστοιχα στοιχεία"
+  },
+  "vaultNoEntries": {
+    "message": "Δεν υπάρχουν ακόμη στοιχεία"
+  },
+  "vaultTabGenerator": {
+    "message": "Δημιουργία κωδικού"
+  },
+  "vaultTabSecurity": {
+    "message": "Ασφάλεια"
+  },
+  "vaultGenSubtitle": {
+    "message": "Δημιουργείται στη συσκευή σας με κρυπτογραφική τυχαιότητα"
+  },
+  "vaultSelectEntry": {
+    "message": "Επιλέξτε στοιχείο"
+  },
+  "vaultOrAddNew": {
+    "message": "ή προσθέστε νέο με +"
+  },
+  "optionsCloseTab": {
+    "message": "Κλείσιμο καρτέλας"
+  },
+  "settingsBackToVault": {
+    "message": "← Πίσω στο θησαυροφυλάκιο"
+  },
+  "settingsTabGeneral": {
+    "message": "Γενικά"
+  },
+  "settingsTabSecurity": {
+    "message": "Ασφάλεια"
+  },
+  "settingsTabImport": {
+    "message": "Εισαγωγή"
+  },
+  "settingsTabExport": {
+    "message": "Εξαγωγή"
+  },
+  "settingsTabStorage": {
+    "message": "Αποθήκευση"
+  },
+  "settingsTabDevice": {
+    "message": "Συσκευή"
+  },
+  "autoLockNever": {
+    "message": "Μέχρι το κλείδωμα (ανενεργό)"
+  },
+  "autoLock1m": {
+    "message": "1 λεπτό"
+  },
+  "autoLock5m": {
+    "message": "5 λεπτά"
+  },
+  "autoLock15m": {
+    "message": "15 λεπτά"
+  },
+  "autoLock30m": {
+    "message": "30 λεπτά"
+  },
+  "autoLock60m": {
+    "message": "60 λεπτά"
+  },
+  "clipOff": {
+    "message": "Ανενεργό"
+  },
+  "clip15s": {
+    "message": "15 δευτερόλεπτα"
+  },
+  "clip30s": {
+    "message": "30 δευτερόλεπτα"
+  },
+  "clip60s": {
+    "message": "60 δευτερόλεπτα"
+  },
+  "settingsImportEmpty": {
+    "message": "Δεν βρέθηκαν στοιχεία για εισαγωγή στο αρχείο."
+  },
+  "settingsImportSuccess": {
+    "message": "Εισήχθησαν $1 καταχωρίσεις."
+  },
+  "settingsNewPwTooShort": {
+    "message": "Ο νέος κύριος κωδικός πρέπει να έχει τουλάχιστον 12 χαρακτήρες."
+  },
+  "settingsNewPwMismatch": {
+    "message": "Οι νέοι κωδικοί δεν ταιριάζουν."
+  },
+  "settingsRekeySuccess": {
+    "message": "Ο κύριος κωδικός ενημερώθηκε και το θησαυροφυλάκιο κρυπτογραφήθηκε ξανά."
+  },
+  "settingsResetMsg": {
+    "message": "Η κρυπτογραφημένη κρυφή μνήμη και η συνεδρία στο πρόγραμμα περιήγησης θα διαγραφούν. Το θησαυροφυλάκιο στην απομακρυσμένη αποθήκευση (GitHub, GitLab, WebDAV ή Επιφάνεια εργασίας) δεν διαγράφεται· σε τοπικό θησαυροφυλάκιο τα στοιχεία θα διαγραφούν οριστικά."
+  },
+  "settingsResetConfirm": {
+    "message": "Επαναφορά συσκευής"
+  },
+  "settingsLocalVault": {
+    "message": "Τοπικό θησαυροφυλάκιο"
+  },
+  "settingsTheme": {
+    "message": "Θέμα"
+  },
+  "settingsThemeAuto": {
+    "message": "Αυτόματο"
+  },
+  "settingsThemeDark": {
+    "message": "Σκούρο"
+  },
+  "settingsThemeLight": {
+    "message": "Φωτεινό"
+  },
+  "settingsAutofill": {
+    "message": "Αυτόματη συμπλήρωση"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Συμπλήρωση στοιχείων σύνδεσης"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Γρήγορη συμπλήρωση αποθηκευμένων ονομάτων χρήστη και κωδικών με την κάρτα της σελίδας."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "Συμπλήρωση 2FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Αυτόματη πρόταση κωδικών μίας χρήσης σε πεδία ελέγχου δύο παραγόντων."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "Αυτόματη αντιγραφή κωδικού 2FA"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "Αντιγραφή του κωδικού 2FA στο πρόχειρο μετά τη συμπλήρωση σύνδεσης, αν υπάρχει."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Αυτόματο κλικ στο κουμπί σύνδεσης μετά τη συμπλήρωση ονόματος χρήστη και κωδικού."
+  },
+  "settingsAutoSave": {
+    "message": "Αυτόματη αποθήκευση"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Εμφάνιση ερώτησης αποθήκευσης και ενημέρωσης"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Ερώτηση για αποθήκευση όταν εντοπίζεται νέα σύνδεση ή αλλαγή κωδικού."
+  },
+  "settingsAutoSuggest": {
+    "message": "Προτάσεις κωδικών"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Πρόταση κωδικών σε φόρμες εγγραφής"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Εμφάνιση της κάρτας δημιουργίας ισχυρού κωδικού στα πεδία νέου κωδικού."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Αντιγραφή δημιουργημένου κωδικού"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Αυτόματη αντιγραφή στο πρόχειρο των κωδικών που συμπληρώνει η γεννήτρια της σελίδας."
+  },
+  "settingsPasskeys": {
+    "message": "Κλειδιά πρόσβασης"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Αποθήκευση κλειδιών πρόσβασης"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Προσφορά αποθήκευσης όταν ένας ιστότοπος ζητά τη δημιουργία νέου κλειδιού πρόσβασης."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Σύνδεση με κλειδί πρόσβασης"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Προσφορά ελέγχου ταυτότητας με ένα κλικ με αποθηκευμένα κλειδιά πρόσβασης."
+  },
+  "settingsAppearance": {
+    "message": "Εμφάνιση"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Εμφάνιση εικονιδίων ιστότοπων (favicon)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Εμφάνιση εικονιδίων ιστότοπων από την τοπική κρυφή μνήμη του προγράμματος περιήγησης."
+  },
+  "settingsPauseListTitle": {
+    "message": "Λίστα παύσης"
+  },
+  "settingsPauseListSub": {
+    "message": "Τομείς όπου δεν εκτελούνται αυτόματη συμπλήρωση, προτάσεις και αυτόματη αποθήκευση"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "Προσθήκη τομέα"
+  },
+  "settingsRemoveHostAria": {
+    "message": "Αφαίρεση $1"
+  },
+  "settingsShortcuts": {
+    "message": "Συντομεύσεις πληκτρολογίου"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Δεν έχει οριστεί"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Ρύθμιση συντομεύσεων"
+  },
+  "settingsAutoLock": {
+    "message": "Αυτόματο κλείδωμα"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "Το θησαυροφυλάκιο μένει ξεκλείδωτο μέχρι να το κλειδώσετε (ακόμη κι αν κλείσει το πρόγραμμα περιήγησης)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "Το θησαυροφυλάκιο κλειδώνει αυτόματα μετά το ορισμένο διάστημα αδράνειας."
+  },
+  "settingsAutoLockAria": {
+    "message": "Χρόνος έως το αυτόματο κλείδωμα"
+  },
+  "settingsClipboardClear": {
+    "message": "Αυτόματη εκκαθάριση προχείρου"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Οι αντιγραμμένοι κωδικοί και οι κωδικοί TOTP αφαιρούνται από το πρόχειρο μετά τη λήξη του χρόνου."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Χρόνος έως την εκκαθάριση προχείρου"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Αλλαγή κύριου κωδικού"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Τρέχων κύριος κωδικός"
+  },
+  "settingsNewMasterPw": {
+    "message": "Νέος κύριος κωδικός"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Νέος κωδικός (ξανά)"
+  },
+  "settingsImportTitle": {
+    "message": "Εισαγωγή από άλλη διαχείριση κωδικών"
+  },
+  "settingsImportDesc": {
+    "message": "Επιλέξτε το αρχείο εξαγωγής από Proton Pass (CSV ή μη κρυπτογραφημένο JSON), Bitwarden, Chrome / Edge ή Open Password. Οι κωδικοί TOTP και οι ετικέτες εισάγονται αυτόματα."
+  },
+  "settingsChooseFile": {
+    "message": "Επιλογή αρχείου (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Εξαγωγή ($1 καταχωρίσεις)"
+  },
+  "settingsExportDesc": {
+    "message": "Όλα τα στοιχεία λαμβάνονται ως μη κρυπτογραφημένο αρχείο CSV ή JSON. Φυλάξτε το σε ασφαλές μέρος."
+  },
+  "settingsDownloadCsv": {
+    "message": "Λήψη ως CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "Λήψη ως JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Αποθήκευση και συγχρονισμός"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "Μπορείτε να μετακινήσετε το θησαυροφυλάκιο σε GitHub, GitLab, WebDAV, Επιφάνεια εργασίας ή τοπική αποθήκευση."
+  },
+  "settingsDangerZone": {
+    "message": "Επικίνδυνη ζώνη"
+  },
+  "settingsResetDesc": {
+    "message": "Διαγράφει την τοπική κρυφή μνήμη και τις αποθηκευμένες ρυθμίσεις στο πρόγραμμα περιήγησης."
+  },
+  "errMasterPwMin": {
+    "message": "Ο κύριος κωδικός πρέπει να έχει τουλάχιστον 12 χαρακτήρες."
+  },
+  "errLocalOnlyNew": {
+    "message": "Η επιλογή «Αυτή η συσκευή» είναι διαθέσιμη μόνο κατά τη δημιουργία νέου θησαυροφυλακίου."
+  },
+  "errNoWriteAccess": {
+    "message": "Αυτός ο λογαριασμός δεν έχει δικαίωμα εγγραφής στην αποθήκευση."
+  },
+  "errNoWriteAccessNew": {
+    "message": "Αυτός ο λογαριασμός δεν έχει δικαίωμα εγγραφής στη νέα αποθήκευση."
+  },
+  "errTargetVaultExists": {
+    "message": "Υπάρχει ήδη θησαυροφυλάκιο στην επιλεγμένη αποθήκευση. Επιλέξτε κενό αποθετήριο ή φάκελο."
+  },
+  "errEntryNotFound": {
+    "message": "Το στοιχείο δεν βρέθηκε."
+  },
+  "errTabUrlReadFailed": {
+    "message": "Δεν ήταν δυνατή η ανάγνωση της διεύθυνσης της καρτέλας. Ανανεώστε τη σελίδα και δοκιμάστε ξανά."
+  },
+  "errEntrySiteMismatch": {
+    "message": "Αυτό το στοιχείο δεν αντιστοιχεί στη διεύθυνση του τρέχοντος ιστότοπου."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "Για λόγους ασφαλείας, η αυτόματη συμπλήρωση λειτουργεί μόνο σε σελίδες HTTPS."
+  },
+  "errPasskeyNotFound": {
+    "message": "Το κλειδί πρόσβασης δεν βρέθηκε."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "Αυτό το κλειδί πρόσβασης δεν περιλαμβάνεται στη λίστα που επιτρέπει ο ιστότοπος."
+  },
+  "errPageNotAutofillable": {
+    "message": "Δεν είναι δυνατή η συμπλήρωση σε αυτή τη σελίδα."
+  },
+  "errAutoLockRange": {
+    "message": "Πρέπει να είναι 0 (ανενεργό) ή από 1 έως 240 λεπτά."
+  },
+  "errClipboardRange": {
+    "message": "Πρέπει να είναι 0 (ανενεργό) ή από 10 έως 300 δευτερόλεπτα."
+  },
+  "errInvalidDomain": {
+    "message": "Εισαγάγετε έγκυρο τομέα (π.χ. example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "Αυτό το στοιχείο δεν έχει 2FA."
+  },
+  "errQrNotFoundInArea": {
+    "message": "Δεν βρέθηκε κωδικός QR στην επιλεγμένη περιοχή."
+  },
+  "errQrCaptureFailed": {
+    "message": "Δεν ήταν δυνατή η λήψη στιγμιότυπου. Κάντε κλικ στο εικονίδιο της επέκτασης και δοκιμάστε ξανά."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "Δεν ήταν δυνατή η λήψη στιγμιότυπου αυτής της σελίδας. (Δεν λειτουργεί σε εσωτερικές σελίδες του Chrome.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "Μη έγκυρα δεδομένα στιγμιότυπου."
+  },
+  "errBackgroundNoResponse": {
+    "message": "Η υπηρεσία παρασκηνίου δεν αποκρίνεται."
+  },
+  "qrPickerTip": {
+    "message": "Κάντε κλικ στον κωδικό QR ή σύρετε μια περιοχή · Esc ακύρωση"
+  },
+  "vaultDefaultName": {
+    "message": "Προσωπικό"
+  },
+  "errVaultDefaultRemove": {
+    "message": "Το πρώτο θησαυροφυλάκιο αφαιρείται μόνο με επαναφορά της συσκευής."
+  },
+  "vaultsTitle": {
+    "message": "Θησαυροφυλάκια"
+  },
+  "vaultsAdd": {
+    "message": "Προσθήκη θησαυροφυλακίου"
+  },
+  "vaultsAddHint": {
+    "message": "Συνδέστε άλλο θησαυροφυλάκιο, π.χ. ένα ομαδικό που μοιράζεται στην ίδια αποθήκευση."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Όνομα, π.χ. Ομάδα"
+  },
+  "vaultsRemove": {
+    "message": "Αφαίρεση από αυτή τη συσκευή"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "Αφαίρεση του «$NAME$» από αυτή τη συσκευή; Τα δεδομένα στην αποθήκευση δεν διαγράφονται.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Μετονομασία"
+  },
+  "vaultsNotSetUp": {
+    "message": "Δεν έχει ρυθμιστεί"
+  },
+  "vaultsCancelAdd": {
+    "message": "Ακύρωση"
+  },
+  "vaultsActive": {
+    "message": "Ενεργό"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "Αναζήτηση σε όλα τα θησαυροφυλάκια"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "Κατά την εναλλαγή, τα άλλα θησαυροφυλάκια μένουν ξεκλείδωτα και τα στοιχεία σύνδεσης συμπληρώνονται από όλα τα ξεκλείδωτα."
+  },
+  "inlineSaveLogin": {
+    "message": "Αποθήκευση σύνδεσης"
+  },
+  "inlineUpdateLogin": {
+    "message": "Ενημέρωση σύνδεσης"
+  },
+  "inlineVault": {
+    "message": "Θησαυροφυλάκιο"
+  },
+  "inlinePasswordLabel": {
+    "message": "Κωδικός πρόσβασης"
+  },
+  "inlineMoreOptions": {
+    "message": "Περισσότερες επιλογές"
+  },
+  "vaultsAll": {
+    "message": "Όλα"
+  },
+  "vaultsOpen": {
+    "message": "Ξεκλείδωτο"
+  },
+  "vaultsLocked": {
+    "message": "Κλειδωμένο"
+  },
+  "vaultsCount": {
+    "message": "$1 στοιχεία"
+  },
+  "vaultsSwitchTo": {
+    "message": "Εναλλαγή"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Θησαυροφυλάκια συνδεδεμένα σε αυτή τη συσκευή. Τα νέα στοιχεία αποθηκεύονται στο προεπιλεγμένο, εκτός αν επιλέξετε άλλο. Κάθε θησαυροφυλάκιο έχει δική του αποθήκευση και κύριο κωδικό· όλες οι άλλες ρυθμίσεις είναι κοινές."
+  },
+  "vaultsBehavior": {
+    "message": "Συμπεριφορά"
+  },
+  "vaultsCountDevice": {
+    "message": "$1 θησαυροφυλάκια σε αυτή τη συσκευή"
+  },
+  "vaultsDefault": {
+    "message": "Προεπιλογή"
+  },
+  "vaultsMakeDefault": {
+    "message": "Ορισμός ως προεπιλογή"
+  },
+  "pkSaveTo": {
+    "message": "Αποθήκευση κλειδιού πρόσβασης"
+  },
+  "inlineAccount": {
+    "message": "Λογαριασμός"
+  },
+  "inlineSite": {
+    "message": "Ιστότοπος"
+  },
+  "detailEmail": {
+    "message": "Email"
+  },
+  "editorPasskeysLabel": {
+    "message": "Κλειδιά πρόσβασης"
+  },
+  "editorPasskeysHint": {
+    "message": "Η αφαίρεση εφαρμόζεται κατά την αποθήκευση. Για προσθήκη, ανοίξτε τον ιστότοπο και δημιουργήστε κλειδί πρόσβασης στις ρυθμίσεις λογαριασμού· θα αποθηκευτεί εδώ αυτόματα."
+  },
+  "editorPasskeysEmpty": {
+    "message": "Δεν υπάρχουν κλειδιά πρόσβασης για αυτόν τον λογαριασμό"
+  },
+  "editorPasskeyRemove": {
+    "message": "Αφαίρεση κλειδιού πρόσβασης"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "Αυτό το κλειδί πρόσβασης δεν θα λειτουργεί πλέον για $1 μέσω του Open Password. Αφαιρέστε το και από τις ρυθμίσεις λογαριασμού του ιστότοπου."
+  },
+  "editorPasskeyAdd": {
+    "message": "Άνοιγμα ιστότοπου για προσθήκη κλειδιού πρόσβασης"
+  },
+  "emptyVaultTitle": {
+    "message": "Άδειασμα θησαυροφυλακίου"
+  },
+  "emptyVaultDesc": {
+    "message": "Διαγράφει οριστικά όλα τα στοιχεία ενός θησαυροφυλακίου, μαζί με τον κάδο. Αδειάζει επίσης η συγχρονισμένη αποθήκευση."
+  },
+  "emptyVaultButton": {
+    "message": "Άδειασμα…"
+  },
+  "emptyStepWarn": {
+    "message": "Προειδοποίηση"
+  },
+  "emptyStepName": {
+    "message": "Όνομα θησαυροφυλακίου"
+  },
+  "emptyStepPassword": {
+    "message": "Κύριος κωδικός"
+  },
+  "emptyWarn1": {
+    "message": "Όλες οι συνδέσεις, οι σημειώσεις, οι κωδικοί 2FA και τα κλειδιά πρόσβασης αυτού του θησαυροφυλακίου διαγράφονται οριστικά."
+  },
+  "emptyWarn2": {
+    "message": "Η διαγραφή συγχρονίζεται με την αποθήκευση, άρα και άλλες συσκευές και μέλη της ομάδας χάνουν αυτά τα στοιχεία."
+  },
+  "emptyWarn3": {
+    "message": "Η ενέργεια δεν αναιρείται. Εξαγάγετε πρώτα αντίγραφο ασφαλείας αν ίσως χρειαστείτε κάτι."
+  },
+  "emptyTypeName": {
+    "message": "Για να συνεχίσετε, πληκτρολογήστε το όνομα του θησαυροφυλακίου: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Εισαγάγετε τον κύριο κωδικό του $1 για επιβεβαίωση."
+  },
+  "emptyNext": {
+    "message": "Επόμενο"
+  },
+  "emptyConfirm": {
+    "message": "Άδειασμα θησαυροφυλακίου"
+  },
+  "emptyNameMismatch": {
+    "message": "Το όνομα του θησαυροφυλακίου δεν ταιριάζει."
+  },
+  "emptyVaultDone": {
+    "message": "Το θησαυροφυλάκιο άδειασε."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Ανανέωση favicon"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Φορτώνει ξανά τα εικονίδια ιστότοπων. Προέρχονται από την κρυφή μνήμη του Chrome· αν λείπει ακόμη κάποιο, επισκεφθείτε τον ιστότοπο μία φορά."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Τα favicon ανανεώθηκαν."
+  },
+  "settingsLanguage": {
+    "message": "Γλώσσα"
+  },
+  "settingsLanguageDesc": {
+    "message": "Γλώσσα της διεπαφής της επέκτασης."
+  },
+  "settingsLanguageAuto": {
+    "message": "Αυτόματα (γλώσσα προγράμματος περιήγησης)"
+  }
+}

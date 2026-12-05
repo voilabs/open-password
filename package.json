@@ -1,0 +1,35 @@
+{
+  "name": "open-password",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Open-source, client-side password manager with encrypted sync, desktop and mobile apps, browser extension and CLI.",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "apps/extension"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w apps/extension",
+    "build": "npm run build -w apps/extension",
+    "build:firefox": "npm run build:firefox -w apps/extension",
+    "test-site": "npm run test-site -w apps/extension",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p src/core && npm run typecheck -w apps/extension",
+    "test": "vitest run && npm run test -w apps/extension",
+    "test:core": "vitest run",
+    "cli": "node apps/cli/dist/open-password.mjs",
+    "test:desktop": "vitest run tests/core/desktop tests/core/auto-sync.test.ts tests/core/sync-inflight-edit.test.ts",
+    "desktop": "npm --prefix apps/desktop run tauri dev",
+    "build:desktop": "npm --prefix apps/desktop run tauri build",
+    "build:cli": "node apps/cli/build.mjs",
+    "desktop:server": "node apps/cli/dist/open-password.mjs serve",
+    "package:release": "node scripts/package-release.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

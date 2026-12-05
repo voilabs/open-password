@@ -1,0 +1,23 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <application>
+    <!-- Sistem autofill servisi (Ayarlar → Otomatik doldurma hizmeti) -->
+    <service
+      android:name="app.openpassword.autofill.OpAutofillService"
+      android:label="Open Password"
+      android:exported="true"
+      android:permission="android.permission.BIND_AUTOFILL_SERVICE">
+      <intent-filter>
+        <action android:name="android.service.autofill.AutofillService" />
+      </intent-filter>
+      <meta-data android:name="android.autofill" android:resource="@xml/op_autofill_service" />
+    </service>
+
+    <!-- Seçilen öneri için biyometri onayı (şeffaf) -->
+    <activity
+      android:name="app.openpassword.autofill.AutofillAuthActivity"
+      android:exported="false"
+      android:excludeFromRecents="true"
+      android:noHistory="true"
+      android:theme="@style/OpAutofillTranslucent" />
+  </application>
+</manifest>

@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM ja PBKDF2: miten holviasi suojaava salaus toimii"
+description: "Miten pääsalasanastasi muodostetaan avain, mihin 600 000 kierrosta tarvitaan ja miten AES-256-GCM suojaa holviasi – selitettynä selkeästi."
+date: 2026-11-03
+tags: [salaus, tietoturva, tekniikka]
+---
+
+Salasanojen hallintaohjelmia markkinoidaan usein ilmauksilla kuten "sotilastason salaus", mutta harvoin kerrotaan, mitä se käytännössä tarkoittaa. Näin Open Password suojaa holvisi kahdessa vaiheessa: ensin johdetaan avain ja sitten holvi salataan.
+
+## Vaihe 1: pääsalasanan muuntaminen avaimeksi (PBKDF2)
+
+Pääsalasanaasi ei käytetä sellaisenaan salausavaimena. Se muunnetaan ensin avaimeksi PBKDF2-nimisellä algoritmilla. PBKDF2 toistaa tämän laskennan tarkoituksella **monta kertaa**; Open Passwordissa kierrosten määrä on **600 000 kierrosta**.
+
+Miksi niin monta? Jos hyökkääjä saa holvitiedostosi käsiinsä, hän voi yrittää vain arvata pääsalasanasi. Kun jokainen arvaus vaatii 600 000 kierrosta laskentaa, hyökkääjän sekunnissa tekemien arvausten määrä romahtaa. Sinulle se on niin lyhyt viive, ettet edes huomaa sitä avatessasi holvisi.
+
+<Callout>
+OWASP suosittelee vähintään 600 000 kierrosta PBKDF2-HMAC-SHA256-algoritmille. Kierrokset hidastavat hyökkäystä, mutta eivät yksin pelasta heikkoa pääsalasanaa; pääsalasanasi täytyy silti olla pitkä.
+</Callout>
+
+## Vaihe 2: holvin salaaminen (AES-256-GCM)
+
+Johdetulla avaimella holvi salataan käyttäen **AES-256-GCM**-menetelmää:
+
+- **AES** on maailman laajimmin käytetty salausstandardi.
+- **256** on avaimen pituus (256 bittiä). Nykyisellä tietämyksellä sen murtaminen raa'alla voimalla ei ole käytännössä mahdollista.
+- **GCM**-tila tarkistaa tietojen salaamisen lisäksi myös sen, **onko niitä muutettu**. Jos joku peukaloi salattua holvia, se huomataan, kun avaat sen.
+
+## Kaikki tapahtuu laitteellasi
+
+Molemmat vaiheet tapahtuvat omalla laitteellasi. Tallennuspaikkaan – olipa se selaimesi, GitHub tai oma palvelimesi – lähtee vain salattuja tiedostoja. Pääsalasanasi ei koskaan poistu laitteeltasi, eikä sitä tallenneta minnekään.
+
+## Yhteenveto
+
+PBKDF2 tekee pääsalasanasi arvaamisesta hidasta, ja AES-256-GCM tekee holvistasi lukukelvottoman ja suojaa sitä peukaloinnilta. Yhdessä ne varmistavat, ettei kukaan muu kuin sinä voi avata sitä.

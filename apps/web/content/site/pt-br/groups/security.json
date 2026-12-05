@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Segurança",
+  "menuIntro": "Sua senha mestra nunca sai do dispositivo.",
+  "metaTitle": "Segurança e criptografia | Open Password",
+  "metaDescription": "O Open Password criptografa o cofre com AES-256-GCM e deriva a chave com PBKDF2 em 600.000 rodadas. Sem servidor nem conta: só você abre o cofre.",
+  "h1": "A chave é sua, o cofre é trancado.",
+  "lead": "O cofre é criptografado no seu dispositivo, com uma chave derivada da sua senha mestra. Só depois disso ele é salvo em algum lugar.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Criptografia",
+      "short": "AES-256-GCM e PBKDF2 com 600.000 rodadas.",
+      "metaTitle": "Criptografia AES-256-GCM e PBKDF2 | Open Password",
+      "metaDescription": "O Open Password criptografa o cofre com AES-256-GCM; a chave é derivada da senha mestra com PBKDF2 em 600.000 rodadas. A criptografia ocorre no seu dispositivo antes de salvar.",
+      "h1": "Primeiro criptografa, depois salva.",
+      "lead": "O cofre é criptografado no seu dispositivo, com uma chave derivada da sua senha mestra. Só depois disso ele é salvo em algum lugar.",
+      "sections": [
+        {
+          "h": "A chave: PBKDF2, 600.000 rodadas",
+          "p": "Sua senha mestra não é usada diretamente como chave. Com o PBKDF2, uma chave é derivada em 600.000 rodadas. Essas rodadas deixam cada tentativa de quem quer adivinhar sua senha mestra cara e lenta."
+        },
+        {
+          "h": "O cofre: AES-256-GCM",
+          "p": "O cofre é criptografado com essa chave usando AES-256-GCM. O modo GCM também verifica se os dados criptografados foram alterados, então um cofre adulterado é percebido."
+        },
+        {
+          "h": "A criptografia acontece no seu dispositivo",
+          "p": "Todo esse processo acontece no seu dispositivo. Para o armazenamento, seja o navegador ou o seu próprio servidor, só vão arquivos criptografados."
+        }
+      ],
+      "faq": [
+        [
+          "Minha senha mestra fica guardada em algum lugar?",
+          "Não. Sua senha mestra nunca sai do dispositivo e não é guardada em lugar nenhum."
+        ],
+        [
+          "Para que servem as 600.000 rodadas do PBKDF2?",
+          "Elas tornam a derivação da chave propositalmente lenta, o que dificulta muito descobrir a senha mestra por tentativa e erro."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Arquitetura sem servidor",
+      "short": "Sem servidor, sem conta, ninguém consegue abrir.",
+      "metaTitle": "Gerenciador de senhas sem servidor | Open Password",
+      "metaDescription": "O Open Password não tem servidor nem sistema de contas por trás. Sua senha mestra não sai do dispositivo e ninguém além de você, nem o desenvolvedor, abre o cofre.",
+      "h1": "Sem servidor. Sem conta. Só você.",
+      "lead": "O Open Password não tem servidor nem sistema de contas por trás. Por isso ninguém além de você consegue abrir o cofre, nem mesmo o desenvolvedor.",
+      "sections": [
+        {
+          "h": "Você não cria conta",
+          "p": "Para usar o Open Password você não precisa se cadastrar. Você define uma senha mestra, e o cofre abre com ela."
+        },
+        {
+          "h": "Nem o desenvolvedor consegue abrir",
+          "p": "Como sua senha mestra não sai do dispositivo nem é guardada em lugar nenhum, a chave do cofre existe só com você. O desenvolvedor não tem nenhum cofre que possa abrir."
+        },
+        {
+          "h": "Isso tem um custo",
+          "p": "Se você esquecer a senha mestra, não há como recuperar o cofre. Não existe e-mail de redefinição nem suporte que resolva; recomendamos anotar a senha mestra em um lugar seguro."
+        }
+      ],
+      "faq": [
+        [
+          "O que acontece se eu esquecer a senha mestra?",
+          "Não há como recuperar o cofre. Como a senha mestra não é guardada em lugar nenhum, ninguém consegue redefini-la."
+        ],
+        [
+          "Preciso criar uma conta?",
+          "Não. Não há servidor nem sistema de contas por trás."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Código aberto",
+      "short": "Licença MIT; sem anúncios, rastreadores nem coleta de dados.",
+      "metaTitle": "Gerenciador de senhas de código aberto (MIT) | Open Password",
+      "metaDescription": "O Open Password é um gerenciador de senhas de código aberto com licença MIT. Sem anúncios, rastreadores nem coleta de dados; qualquer pessoa pode examinar o código.",
+      "h1": "Código aberto. Sem anúncios. Sem rastreadores.",
+      "lead": "O Open Password é de código aberto, com licença MIT: sem anúncios, rastreadores nem coleta de dados.",
+      "sections": [
+        {
+          "h": "Qualquer pessoa pode ver o código",
+          "p": "Ser de código aberto significa que qualquer pessoa pode examinar como o Open Password funciona. Você, ou alguém em quem confia, pode conferir se a criptografia é feita como se diz."
+        },
+        {
+          "h": "Licença MIT",
+          "p": "A MIT é uma das licenças de código aberto mais livres. Você pode usar, modificar e distribuir o código."
+        },
+        {
+          "h": "Sem anúncios, rastreadores nem coleta de dados",
+          "p": "O Open Password não rastreia você, não coleta dados de uso e não mostra anúncios. É gratuito."
+        }
+      ],
+      "faq": [
+        [
+          "O Open Password é gratuito mesmo?",
+          "Sim. É um projeto de código aberto com licença MIT, sem anúncios, rastreadores nem coleta de dados."
+        ],
+        [
+          "Onde vejo o código-fonte?",
+          "O código-fonte é aberto; você chega a ele pelo link do GitHub no site."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+---
+title: "Kas yra dviejų veiksnių autentifikavimas (2FA)? Kodėl verta jį įjungti jau šiandien"
+description: "2FA apsaugo jūsų paskyrą net tada, kai nuteka slaptažodis. Kaip veikia patvirtinimo kodai, SMS ir autentifikavimo programėlių palyginimas bei kodėl svarbūs atkūrimo kodai."
+date: 2026-11-19
+tags: [2fa, saugumas, gidas]
+---
+
+Slaptažodžiai nuteka. Svetainės duomenų bazė pavagiama arba netyčia įvedate savo slaptažodį netikrame puslapyje. Dviejų veiksnių autentifikavimas (2FA) yra antrasis užraktas, suveikiantis būtent tada: net jei jūsų slaptažodis jau žinomas kitiems, be antrojo žingsnio į jūsų paskyrą niekas nepateks.
+
+## Kaip veikia 2FA?
+
+Prisijungiant šalia slaptažodžio paprašoma antro patvirtinimo. Dažniausia forma – **šešių skaitmenų kodas**, kuris keičiasi kas 30 sekundžių. Šie kodai paremti standartu, vadinamu TOTP: nustatymo metu svetainė ir jūsų programa pasidalija slaptu raktu (paprastai per QR kodą). Vėliau abi pusės iš to rakto ir esamo laiko apskaičiuoja tą patį kodą.
+
+## SMS ar autentifikavimo programėlė?
+
+- **SMS kodai** yra geriau nei nieko, tačiau jūsų telefono numeris gali būti perkeltas kitam asmeniui pasinaudojus SIM kortelės sukeitimo sukčiavimu (SIM-swap).
+- **Autentifikavimo programėlės** (TOTP) generuoja kodus jūsų telefone arba slaptažodžių tvarkyklėje; tinklu niekas nekeliauja, todėl jos yra saugesnės.
+- **Prieigos raktai ir saugos raktai** yra atspariausi sukčiavimui (phishing) variantai.
+
+<Callout>
+Kur tik galite, vietoj SMS naudokite autentifikavimo programėlę arba prieigos raktą.
+</Callout>
+
+## Nepamirškite atkūrimo kodų
+
+Įjungus 2FA, svetainės dažniausiai pateikia rinkinį **atkūrimo kodų**. Jei pamestumėte telefoną, jie leis vėl patekti į paskyrą. Laikykite juos kur nors saugiai – puiki vieta tam yra jūsų slaptažodžių tvarkyklės saugios pastabos.
+
+## 2FA su „Open Password“
+
+„Open Password“ saugo jūsų 2FA kodus ir netgi gali juos pridėti tiesiai iš QR kodo puslapyje, todėl nereikia traukti telefono ir skenuoti atskira programėle. Kodai laikomi šalia paskyros, kuriai priklauso, su tuo pačiu šifravimu. Slaptažodžių būklės tikrinimas taip pat suranda paskyras, kuriose 2FA nėra įjungtas.
+
+## Santrauka
+
+1. Dar šiandien įjunkite 2FA savo svarbiausiose paskyrose (el. paštas, bankas, darbas).
+2. Vietoj SMS rinkitės autentifikavimo programėlę arba prieigos raktą.
+3. Saugokite atkūrimo kodus patikimoje vietoje.

@@ -1,0 +1,36 @@
+---
+title: "Hva er tofaktorautentisering (2FA)? Hvorfor du bør slå det på i dag"
+description: "2FA beskytter kontoen din selv om passordet lekkes. Slik fungerer engangskoder, SMS kontra autentiseringsapper, og hvorfor gjenopprettingskoder er viktige."
+date: 2026-11-19
+tags: [2fa, sikkerhet, guide]
+---
+
+Passord lekker ut. Et nettsteds database blir stjålet, eller du skriver inn passordet ditt på en falsk side. Tofaktorautentisering (2FA) er den andre låsen som slår inn da: selv om passordet ditt er på avveie, kommer ingen inn på kontoen din uten det andre steget.
+
+## Hvordan fungerer 2FA?
+
+Når du logger inn, blir du bedt om en ekstra bekreftelse ved siden av passordet ditt. Den vanligste formen er en **sekssifret kode** som endrer seg hvert 30. sekund. Disse kodene kommer fra en standard som kalles TOTP: under oppsettet deles en hemmelig nøkkel mellom nettstedet og appen din (vanligvis via en QR-kode). Etter det beregner begge sider den samme koden ut fra den nøkkelen og det gjeldende tidspunktet.
+
+## SMS eller autentiseringsapp?
+
+- **SMS-koder** er bedre enn ingenting, men telefonnummeret ditt kan flyttes til noen andre gjennom SIM-kortsvindel (SIM-swapping).
+- **Autentiseringsapper** (TOTP) genererer koder på telefonen din eller i passordbehandleren din; ingenting sendes over nettet, så de er tryggere.
+- **Tilgangsnøkler og sikkerhetsnøkler** er de alternativene som beskytter best mot phishing.
+
+<Callout>
+Der du har muligheten, bør du bruke en autentiseringsapp eller en tilgangsnøkkel i stedet for SMS.
+</Callout>
+
+## Ikke glem gjenopprettingskodene
+
+Når du slår på 2FA, gir nettstedene deg vanligvis et sett med **gjenopprettingskoder**. Hvis du mister telefonen din, er det disse som får deg inn på kontoen igjen. Oppbevar dem et trygt sted; de sikre notatene i passordbehandleren din er et godt valg.
+
+## 2FA med Open Password
+
+Open Password lagrer 2FA-kodene dine og kan til og med legge dem til direkte fra QR-koden på siden, slik at du slipper å ta frem telefonen og skanne den med en egen app. Kodene ligger ved siden av kontoen de hører til, med den samme krypteringen. Sjekken for passordhelse finner også kontoer som ikke har slått på 2FA.
+
+## Oppsummering
+
+1. Slå på 2FA for de viktigste kontoene dine (e-post, bank, jobb) i dag.
+2. Velg en autentiseringsapp eller en tilgangsnøkkel fremfor SMS.
+3. Oppbevar gjenopprettingskodene dine et trygt sted.

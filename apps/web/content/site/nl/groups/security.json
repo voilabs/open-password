@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Beveiliging",
+  "menuIntro": "Je hoofdwachtwoord verlaat je apparaat nooit.",
+  "metaTitle": "Beveiliging en versleuteling | Open Password",
+  "metaDescription": "Open Password versleutelt je kluis met AES-256-GCM en leidt de sleutel af met PBKDF2 in 600.000 ronden. Geen server, geen account: alleen jij opent je kluis.",
+  "h1": "De sleutel is van jou, de kluis zit op slot.",
+  "lead": "Je kluis wordt op je apparaat versleuteld met een sleutel die uit je hoofdwachtwoord wordt afgeleid. Pas daarna wordt hij ergens opgeslagen.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Versleuteling",
+      "short": "AES-256-GCM en PBKDF2 met 600.000 ronden.",
+      "metaTitle": "AES-256-GCM-versleuteling en PBKDF2 | Open Password",
+      "metaDescription": "Open Password versleutelt je kluis met AES-256-GCM. De sleutel wordt met PBKDF2 in 600.000 ronden uit je hoofdwachtwoord afgeleid, op je apparaat en vóór het opslaan.",
+      "h1": "Eerst versleutelen, dan opslaan.",
+      "lead": "Je kluis wordt op je apparaat versleuteld met een sleutel die uit je hoofdwachtwoord wordt afgeleid. Pas daarna wordt hij ergens opgeslagen.",
+      "sections": [
+        {
+          "h": "De sleutel: PBKDF2, 600.000 ronden",
+          "p": "Je hoofdwachtwoord wordt niet rechtstreeks als sleutel gebruikt. Met PBKDF2 wordt in 600.000 ronden een sleutel afgeleid. Die ronden maken elke poging van iemand die je hoofdwachtwoord probeert te raden duur en traag."
+        },
+        {
+          "h": "De kluis: AES-256-GCM",
+          "p": "De kluis wordt met deze sleutel versleuteld met AES-256-GCM. De GCM-modus controleert ook of de versleutelde gegevens zijn gewijzigd, dus een kluis waarmee is geknoeid, valt op."
+        },
+        {
+          "h": "Versleuteld op je apparaat",
+          "p": "Dit hele proces gebeurt op je apparaat. Naar de opslag gaan alleen versleutelde bestanden, of dat nu je browser is of je eigen server."
+        }
+      ],
+      "faq": [
+        [
+          "Wordt mijn hoofdwachtwoord ergens opgeslagen?",
+          "Nee. Je hoofdwachtwoord verlaat je apparaat nooit en wordt nergens opgeslagen."
+        ],
+        [
+          "Waar dienen de 600.000 ronden van PBKDF2 voor?",
+          "Ze vertragen het afleiden van de sleutel bewust. Daardoor is het hoofdwachtwoord veel moeilijker te achterhalen door te proberen."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Serverloze architectuur",
+      "short": "Geen server, geen account, niemand kan erbij.",
+      "metaTitle": "Serverloze wachtwoordbeheerder | Open Password",
+      "metaDescription": "Achter Open Password zit geen server of accountsysteem. Je hoofdwachtwoord verlaat je apparaat niet; niemand opent je kluis behalve jij, de ontwikkelaar ook niet.",
+      "h1": "Geen server. Geen account. Alleen jij.",
+      "lead": "Achter Open Password zit geen server of accountsysteem. Daarom kan niemand je kluis openen behalve jij, ook de ontwikkelaar niet.",
+      "sections": [
+        {
+          "h": "Je maakt geen account aan",
+          "p": "Om Open Password te gebruiken hoef je je niet te registreren. Je stelt een hoofdwachtwoord in en je kluis gaat daarmee open."
+        },
+        {
+          "h": "Ook de ontwikkelaar kan niet in je kluis",
+          "p": "Je hoofdwachtwoord verlaat je apparaat niet en wordt nergens opgeslagen. Daarom heb alleen jij de sleutel van je kluis. De ontwikkelaar heeft geen kluis in handen die hij kan openen."
+        },
+        {
+          "h": "Dit heeft een prijs",
+          "p": "Vergeet je je hoofdwachtwoord, dan is er geen manier om je kluis te herstellen. Er is geen resetmail en geen helpdesk. We raden aan je hoofdwachtwoord op een veilige plek te noteren."
+        }
+      ],
+      "faq": [
+        [
+          "Wat gebeurt er als ik mijn hoofdwachtwoord vergeet?",
+          "Er is geen manier om je kluis te herstellen. Je hoofdwachtwoord wordt nergens opgeslagen, dus niemand kan het resetten."
+        ],
+        [
+          "Moet ik een account aanmaken?",
+          "Nee. Er is geen server of accountsysteem."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Open source",
+      "short": "MIT-licentie; geen advertenties, trackers of gegevensverzameling.",
+      "metaTitle": "Open source wachtwoordbeheerder (MIT) | Open Password",
+      "metaDescription": "Open Password is een open source wachtwoordbeheerder met een MIT-licentie. Geen advertenties, trackers of gegevensverzameling; iedereen kan de code bekijken.",
+      "h1": "Open source. Geen advertenties. Geen trackers.",
+      "lead": "Open Password is open source onder de MIT-licentie: geen advertenties, trackers of gegevensverzameling.",
+      "sections": [
+        {
+          "h": "Iedereen kan de code zien",
+          "p": "Open source betekent dat iedereen kan nagaan hoe Open Password werkt. Je kunt zelf, of iemand die je vertrouwt, controleren of de versleuteling doet wat er beloofd wordt."
+        },
+        {
+          "h": "MIT-licentie",
+          "p": "MIT is een van de meest vrije open source licenties. Je mag de code gebruiken, aanpassen en verspreiden."
+        },
+        {
+          "h": "Geen advertenties, trackers of gegevensverzameling",
+          "p": "Open Password volgt je niet, verzamelt geen gebruiksgegevens en toont geen advertenties. Het is gratis."
+        }
+      ],
+      "faq": [
+        [
+          "Is Open Password echt gratis?",
+          "Ja. Het is een open source project met een MIT-licentie, zonder advertenties, trackers of gegevensverzameling."
+        ],
+        [
+          "Waar vind ik de broncode?",
+          "De broncode is openbaar. Je vindt hem via de GitHub-link op de site."
+        ]
+      ]
+    }
+  ]
+}

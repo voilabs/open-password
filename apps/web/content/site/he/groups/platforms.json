@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "פלטפורמות",
+  "menuIntro": "בדפדפן, בטלפון, במחשב.",
+  "metaTitle": "פלטפורמות: דפדפן, Android, iOS, שולחן עבודה | Open Password",
+  "metaDescription": "Open Password פועל כתוסף ל-Chrome, Edge ו-Brave, כיישום ל-Android ול-iOS וכיישום לשולחן העבודה. זמין ב-52 שפות.",
+  "h1": "בכל מקום שבו אתם נמצאים.",
+  "lead": "תוסף ל-Chrome, Edge ו-Brave, יישום ל-Android ול-iOS ויישום לשולחן העבודה. ב-52 שפות.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "תוסף לדפדפן",
+      "short": "עבור Chrome, Edge ו-Brave.",
+      "metaTitle": "תוסף מנהל סיסמאות ל-Chrome, Edge ו-Brave | Open Password",
+      "metaDescription": "התוסף של Open Password לדפדפן עובד ב-Chrome, Edge ו-Brave. הוא ממלא את החשבון שלך בדפי התחברות ומציע סיסמאות חזקות בטפסי הרשמה.",
+      "h1": "בדפדפן שלך, בכל התחברות.",
+      "lead": "התוסף של Open Password עובד ב-Chrome, Edge ו-Brave.",
+      "sections": [
+        {
+          "h": "בדפי התחברות והרשמה",
+          "p": "בדפי התחברות התוסף ממלא את החשבון שלך באמצעות כרטיס קטן ומציע לשמור התחברויות חדשות. בטפסי הרשמה הוא מציע סיסמה חזקה."
+        },
+        {
+          "h": "מפתחות גישה ואימות דו-שלבי",
+          "p": "התוסף יוצר מפתחות גישה ומתחבר באמצעותם. הוא יכול אפילו להוסיף קודי 2FA מקוד QR שבדף."
+        },
+        {
+          "h": "איפה הכספת שלך נשמרת",
+          "p": "עם התוסף אפשר לשמור את הכספת בדפדפן הזה בלבד, במאגר פרטי או בשרת ה-WebDAV שלך."
+        }
+      ],
+      "faq": [
+        [
+          "האם יש תמיכה ב-Firefox?",
+          "כרגע התוסף מיועד ל-Chrome, Edge ו-Brave."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "נפתח בטביעת אצבע ומתחבר למילוי האוטומטי.",
+      "metaTitle": "מנהל סיסמאות ל-Android | Open Password",
+      "metaDescription": "היישום של Open Password ל-Android נפתח באמצעות טביעת אצבע ומתחבר למילוי האוטומטי של הטלפון שלך. חינמי ובקוד פתוח.",
+      "h1": "נגיעה אחת ב-Android.",
+      "lead": "היישום ל-Android נפתח באמצעות טביעת אצבע ומתחבר למילוי האוטומטי של הטלפון שלך.",
+      "sections": [
+        {
+          "h": "פתיחה בטביעת אצבע",
+          "p": "פותחים את הכספת עם טביעת האצבע שלך, בלי להקליד את הסיסמה הראשית בכל פעם."
+        },
+        {
+          "h": "מילוי אוטומטי באפליקציות",
+          "p": "Open Password מתחבר למילוי האוטומטי של הטלפון שלך. משתמשים באותה כספת במסכי ההתחברות של האפליקציות שלך."
+        },
+        {
+          "h": "אותה כספת בכל מכשיר",
+          "p": "אם הכספת נשמרת במאגר או בשרת WebDAV, אפשר להשתמש באותה כספת במחשב ובטלפון."
+        }
+      ],
+      "faq": [
+        [
+          "האם היישום ל-Android עולה כסף?",
+          "לא, הוא חינמי ובקוד פתוח."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "נפתח ב-Face ID ומתחבר למילוי האוטומטי.",
+      "metaTitle": "מנהל סיסמאות ל-iPhone | Open Password",
+      "metaDescription": "היישום של Open Password ל-iOS נפתח באמצעות Face ID ומתחבר למילוי האוטומטי של ה-iPhone. חינמי ובקוד פתוח.",
+      "h1": "פתיחה ב-Face ID ב-iPhone.",
+      "lead": "היישום ל-iOS נפתח באמצעות Face ID ומתחבר למילוי האוטומטי של הטלפון שלך.",
+      "sections": [
+        {
+          "h": "פתיחה ב-Face ID",
+          "p": "פותחים את הכספת עם Face ID, בלי להקליד את הסיסמה הראשית בכל פעם."
+        },
+        {
+          "h": "מילוי אוטומטי באפליקציות",
+          "p": "Open Password מתחבר למילוי האוטומטי של ה-iPhone. משתמשים באותה כספת ב-Safari ובאפליקציות."
+        },
+        {
+          "h": "אותה כספת בכל מכשיר",
+          "p": "אם הכספת נשמרת במאגר או בשרת WebDAV, אפשר להשתמש באותה כספת במחשב ובטלפון."
+        }
+      ],
+      "faq": [
+        [
+          "האם היישום ל-iOS עולה כסף?",
+          "לא, הוא חינמי ובקוד פתוח."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "יישום לשולחן העבודה",
+      "short": "שמרו את הכספת במחשב שלכם.",
+      "metaTitle": "יישום מנהל סיסמאות לשולחן העבודה | Open Password",
+      "metaDescription": "היישום של Open Password לשולחן העבודה שומר את הכספת במחשב שלך. חינמי, בקוד פתוח וללא שרת.",
+      "h1": "במחשב שלך, הכספת שלך.",
+      "lead": "היישום לשולחן העבודה שומר את הכספת במחשב שלך.",
+      "sections": [
+        {
+          "h": "מאוחסנת במחשב שלך",
+          "p": "היישום לשולחן העבודה הוא אפשרות אחסון עבור הכספת שלך: הכספת נשארת במחשב שלך, מוצפנת."
+        },
+        {
+          "h": "יחד עם כספות אחרות",
+          "p": "אפשר להשתמש בכספת שולחן העבודה לצד כספות שנשמרות במאגר או בשרת WebDAV."
+        },
+        {
+          "h": "חינמי ובקוד פתוח",
+          "p": "גם היישום לשולחן העבודה מופץ ברישיון MIT, בלי פרסומות, בלי מעקב ובלי איסוף נתונים."
+        }
+      ],
+      "faq": [
+        [
+          "האם היישום לשולחן העבודה עולה כסף?",
+          "לא, הוא חינמי ובקוד פתוח."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

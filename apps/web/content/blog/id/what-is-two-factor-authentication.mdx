@@ -1,0 +1,36 @@
+---
+title: "Apa itu autentikasi dua faktor (2FA)? Mengapa Anda harus mengaktifkannya hari ini"
+description: "2FA melindungi akun Anda bahkan saat kata sandi Anda bocor. Cara kerja kode verifikasi, SMS dibandingkan aplikasi autentikator, dan mengapa kode pemulihan penting."
+date: 2026-11-19
+tags: [2fa, keamanan, panduan]
+---
+
+Kata sandi bisa bocor. Database sebuah situs dicuri, atau Anda mengetikkan kata sandi di halaman palsu. Autentikasi dua faktor (2FA) adalah kunci pengaman kedua yang bekerja saat itu terjadi: meskipun kata sandi Anda tersebar, tidak ada yang bisa masuk ke akun Anda tanpa langkah kedua.
+
+## Bagaimana cara kerja 2FA?
+
+Saat Anda masuk, bukti kedua diminta di samping kata sandi Anda. Bentuk yang paling umum adalah **kode enam digit** yang berubah setiap 30 detik. Kode ini berasal dari standar bernama TOTP: saat pengaturan, sebuah kunci rahasia dibagikan antara situs dan aplikasi Anda (biasanya melalui kode QR). Setelah itu, kedua sisi menghitung kode yang sama dari kunci tersebut dan waktu saat ini.
+
+## SMS atau aplikasi autentikator?
+
+- **Kode SMS** lebih baik daripada tidak sama sekali, tetapi nomor telepon Anda bisa dipindahkan ke orang lain melalui penipuan pengambilalihan SIM (SIM-swap).
+- **Aplikasi autentikator** (TOTP) menghasilkan kode di ponsel atau di pengelola kata sandi Anda; tidak ada yang dikirim lewat jaringan seluler, sehingga lebih aman.
+- **Kunci sandi dan kunci keamanan fisik** adalah pilihan yang paling tahan terhadap phishing.
+
+<Callout>
+Jika memungkinkan, gunakan aplikasi autentikator atau kunci sandi alih-alih SMS.
+</Callout>
+
+## Jangan lupakan kode pemulihan
+
+Saat Anda mengaktifkan 2FA, situs biasanya memberi Anda sekumpulan **kode pemulihan**. Jika ponsel Anda hilang, kode-kode inilah yang membawa Anda kembali ke akun Anda. Simpan di tempat yang aman; catatan aman di pengelola kata sandi Anda adalah tempat yang tepat.
+
+## 2FA bersama Open Password
+
+Open Password menyimpan kode 2FA Anda dan bahkan dapat menambahkannya langsung dari kode QR di halaman web, sehingga Anda tidak perlu mengeluarkan ponsel dan memindainya dengan aplikasi terpisah. Kode-kode tersebut tersimpan di samping akun yang bersangkutan, dengan enkripsi yang sama. Pemeriksaan kesehatan kata sandi juga menemukan akun-akun yang belum mengaktifkan 2FA.
+
+## Ringkasan
+
+1. Aktifkan 2FA untuk akun penting Anda (email, bank, pekerjaan) hari ini.
+2. Utamakan aplikasi autentikator atau kunci sandi dibandingkan SMS.
+3. Simpan kode pemulihan Anda di tempat yang aman.

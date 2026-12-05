@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "Open Password ni kidhibiti cha nenosiri cha bure na chanzo huria. Husimba manenosiri yako, funguo za siri na misimbo ya 2FA kwa njia fiche kwenye kifaa chako, bila seva wala mfumo wa akaunti nyuma yake."
+  },
+  "common": {
+    "download": "Pakua bure",
+    "downloadShort": "Pakua",
+    "howProtected": "Jinsi inavyolindwa",
+    "readMore": "Soma zaidi",
+    "seeAll": "Ona zote",
+    "home": "Mwanzo",
+    "faq": "Maswali ya mara kwa mara",
+    "faqLines": ["Maswali", "yanayoulizwa mara kwa mara."],
+    "faqAbbr": "Maswali",
+    "faqLong": "Maswali yanayoulizwa mara kwa mara",
+    "otherTopics": "{group}: mada zaidi",
+    "freeOpen": "Bure na chanzo huria",
+    "ctaLine": "Bure. Chanzo huria.",
+    "ctaYours": "Chako.",
+    "sourceCode": "Msimbo chanzo",
+    "blog": "Blogu",
+    "language": "Lugha",
+    "languages": "Lugha {n}",
+    "mainMenu": "Menyu kuu",
+    "mobileMenu": "Menyu ya simu",
+    "openMenu": "Fungua menyu",
+    "closeMenu": "Funga menyu",
+    "breadcrumb": "Njia ya ukurasa"
+  },
+  "footer": {
+    "tagline": "Kidhibiti cha nenosiri cha bure, chanzo huria, kisicho na seva. Manenosiri yako ni yako peke yako.",
+    "license": "Leseni ya MIT. Hakuna matangazo, hakuna wafuatiliaji, hakuna ukusanyaji wa data."
+  },
+  "home": {
+    "metaTitle": "Open Password: kidhibiti cha nenosiri cha bure, chanzo huria, kisicho na seva",
+    "metaDescription": "Weka manenosiri yako, funguo za siri na misimbo ya 2FA katika hazina moja. Husimbwa kwa njia fiche kwenye kifaa chako kwa AES-256-GCM. Bila seva, bila akaunti, bila matangazo.",
+    "heroLines": ["Unashikilia", "ufunguo."],
+    "heroLead": "Manenosiri, funguo za siri na misimbo ya 2FA katika hazina moja, yaliyosimbwa kwa njia fiche kwenye kifaa chako. Bila seva, bila akaunti, bure na chanzo huria.",
+    "facts": ["Usimbaji fiche wa GCM", "Mizunguko ya PBKDF2", "lugha zinazopatikana"],
+    "featuresLines": ["Kila kitu", "katika hazina moja."],
+    "featuresLead": "Manenosiri, funguo za siri na misimbo ya 2FA. Yote mahali pamoja, kwa usimbaji fiche uleule.",
+    "features": [
+      ["Hukujazia kiotomatiki", "Kadi ndogo kwenye kurasa za kuingia hujaza akaunti yako na kupendekeza kuhifadhi maingizo mapya."],
+      ["Hupendekeza manenosiri imara", "Hutengeneza manenosiri yasiyotabirika kwenye fomu za kujisajili."],
+      ["Funguo za siri", "Huunda funguo za siri na kuingia nazo."],
+      ["Misimbo ya 2FA", "Huhifadhi misimbo yako na inaweza hata kuiongeza kutoka kwa msimbo wa QR ulio kwenye ukurasa."],
+      ["Hazina nyingi", "Hazina ya kibinafsi, hazina ya timu: kila moja hukaa katika hifadhi yake yenyewe."],
+      ["Afya ya nenosiri", "Hupata manenosiri dhaifu na yanayotumika tena, pamoja na akaunti zisizo na 2FA."]
+    ],
+    "securityLines": ["Nenosiri lako", "kuu halitoki", "kwenye kifaa chako."],
+    "securityLead": "Ndiyo maana hakuna mtu mwingine isipokuwa wewe anayeweza kufungua hazina yako, akiwemo msanidi programu. Kuna gharama pia: ukisahau nenosiri lako kuu, hakuna njia ya kulirejesha.",
+    "steps": [
+      ["Nenosiri kuu", "Hukaa kwenye kifaa chako na halihifadhiwi popote."],
+      ["PBKDF2", "Ufunguo huundwa kwa mizunguko 600,000."],
+      ["Ufunguo", "Hukaa kwenye kumbukumbu, kwa kipindi hiki pekee."],
+      ["AES-256-GCM", "Hazina husimbwa kwa njia fiche kwa ufunguo huu."],
+      ["Faili iliyosimbwa", "Baada ya hapo tu ndipo huhifadhiwa."]
+    ],
+    "storageLines": ["Unachagua", "mahali inapokaa."],
+    "storage": [
+      ["Katika kivinjari hiki", "Haiendi popote. Hazina hukaa katika kivinjari hiki pekee."],
+      ["Katika hazina yako ya msimbo", "Hazina ya msimbo ya faragha ya GitHub au GitLab."],
+      ["Kwenye seva yako mwenyewe", "Seva ya WebDAV kama vile Nextcloud au Synology."],
+      ["Kwenye kompyuta", "Katika programu ya Open Password kwenye kompyuta yako."]
+    ],
+    "storageNote": "Chochote utakachochagua, faili zilizosimbwa kwa njia fiche pekee ndizo huenda huko.",
+    "platformsLines": ["Kila mahali", "ulipo."],
+    "platforms": [
+      ["Kiendelezi cha kivinjari", "Kwa Chrome, Edge na Brave."],
+      ["Android na iOS", "Hufunguliwa kwa Face ID au alama ya kidole na kuunganishwa na ujazaji kiotomatiki wa simu yako."],
+      ["Programu ya kompyuta", "Weka hazina yako kwenye kompyuta yako."]
+    ],
+    "closeLines": ["Bure.", "Chanzo huria.", "Chako."],
+    "closeText": "Chanzo huria chini ya leseni ya MIT. Hakuna matangazo, hakuna wafuatiliaji, hakuna ukusanyaji wa data. Huleta data kutoka Bitwarden, Proton Pass, Chrome na Edge."
+  },
+  "autofill": {
+    "lines": ["Kwenye kila ukurasa wa kuingia,", "papo hapo."],
+    "lead": "Kadi ndogo hufunguka, unachagua akaunti yako, nayo hukamilisha mengine. Unapoingia mahali papya, hupendekeza kuhifadhi maingizo hayo.",
+    "replay": "Cheza tena",
+    "formTitle": "Ingia kwenye github.com",
+    "email": "Barua pepe",
+    "password": "Nenosiri",
+    "signIn": "Ingia",
+    "signedIn": "Umeingia",
+    "fill": "Jaza",
+    "filled": "Imejazwa",
+    "account": "user@example.com"
+  },
+  "import": {
+    "lines": ["Kuhamia", "huchukua dakika moja."],
+    "lead": "Huleta data kutoka Bitwarden, Proton Pass, Chrome na Edge, na kuhamisha kama CSV au JSON.",
+    "label": "Unaweza kuleta kutoka: {list}"
+  },
+  "homeFaq": [
+    ["Nini hutokea nikisahau nenosiri langu kuu?", "Hakuna njia ya kurejesha hazina yako. Nenosiri lako kuu halihifadhiwi popote, hivyo si msanidi programu wala mtu mwingine yeyote anayeweza kuliweka upya."],
+    ["Data yangu inahifadhiwa wapi?", "Popote unapochagua: katika kivinjari hiki, katika hazina yako ya msimbo ya faragha ya GitHub au GitLab, kwenye seva yako mwenyewe ya WebDAV au katika programu ya kompyuta. Faili zilizosimbwa kwa njia fiche pekee ndizo huenda huko."],
+    ["Je, ninahitaji kuunda akaunti?", "Hapana. Hakuna seva wala mfumo wa akaunti nyuma yake. Unaweka nenosiri kuu tu."],
+    ["Je, ni bure kweli?", "Ndiyo. Open Password ni mradi wa chanzo huria chini ya leseni ya MIT, bila matangazo, bila wafuatiliaji na bila ukusanyaji wa data."],
+    ["Inafanya kazi kwenye vifaa gani?", "Kuna kiendelezi cha Chrome, Edge na Brave, programu ya Android na iOS, na programu ya kompyuta. Inapatikana katika lugha 52."]
+  ],
+  "faqPage": {
+    "metaTitle": "Maswali yanayoulizwa mara kwa mara | Open Password",
+    "metaDescription": "Maswali yanayoulizwa mara kwa mara kuhusu Open Password: kusahau nenosiri kuu, usimbaji fiche, hifadhi, majukwaa, funguo za siri, 2FA na kuhamia.",
+    "h1": "Maswali yanayoulizwa mara kwa mara.",
+    "lead": "Kila kitu unachoweza kujiuliza kuhusu nenosiri kuu, usimbaji fiche, hifadhi, majukwaa na kuhamia."
+  },
+  "blog": {
+    "title": "Blogu",
+    "metaTitle": "Blogu: miongozo ya usalama wa nenosiri | Open Password",
+    "lead": "Maandishi rahisi na ya vitendo kuhusu manenosiri, funguo za siri, uthibitishaji wa hatua mbili na usimbaji fiche.",
+    "latest": "Makala ya hivi karibuni",
+    "all": "Makala zote",
+    "read": "Soma",
+    "min": "dakika za kusoma",
+    "more": "Makala zaidi",
+    "cta": "Weka manenosiri yako katika hazina yako mwenyewe.",
+    "note": "Kumbuka"
+  },
+  "generator": {
+    "title": "Kizalishaji cha nenosiri",
+    "note": "Nenosiri hutengenezwa katika kivinjari chako kwa nasibu ya kriptografia na halitumwi popote.",
+    "length": "Urefu",
+    "ambiguous": "Bila herufi zinazofanana",
+    "copy": "Nakili",
+    "copied": "Imenakiliwa",
+    "again": "Tengeneza tena",
+    "bits": "~biti $1",
+    "strength": ["Dhaifu sana", "Dhaifu", "Wastani", "Imara", "Imara sana"],
+    "crack": {
+      "label": "Muda wa kulivunja kwa majaribio bilioni 10 kwa sekunde",
+      "units": ["sekunde", "dakika", "saa", "siku", "miaka", "miaka milioni"],
+      "forever": "muda mrefu kuliko umri wa ulimwengu"
+    }
+  }
+}

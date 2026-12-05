@@ -1,0 +1,254 @@
+{
+  "site": {
+    "description": "Open Password ücretsiz ve açık kaynak bir şifre yöneticisi. Şifreleri, passkey'leri ve 2FA kodlarını cihazında şifreler; arkasında sunucu ya da hesap sistemi yoktur."
+  },
+  "common": {
+    "download": "Ücretsiz indir",
+    "downloadShort": "İndir",
+    "howProtected": "Nasıl korunuyor",
+    "readMore": "Devamını oku",
+    "seeAll": "Tümünü gör",
+    "home": "Ana sayfa",
+    "faq": "Sık sorulanlar",
+    "faqLines": [
+      "Sık",
+      "sorulanlar."
+    ],
+    "faqAbbr": "SSS",
+    "faqLong": "Sık sorulan sorular",
+    "otherTopics": "{group}: diğer konular",
+    "freeOpen": "Ücretsiz ve açık kaynak",
+    "ctaLine": "Ücretsiz. Açık kaynak.",
+    "ctaYours": "Senin.",
+    "sourceCode": "Kaynak kodu",
+    "blog": "Blog",
+    "language": "Dil",
+    "languages": "{n} dil",
+    "mainMenu": "Ana menü",
+    "mobileMenu": "Mobil menü",
+    "openMenu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat",
+    "breadcrumb": "Konum"
+  },
+  "footer": {
+    "tagline": "Ücretsiz, açık kaynak ve sunucusuz şifre yöneticisi. Şifrelerin yalnızca senindir.",
+    "license": "MIT lisanslı. Reklam, izleyici ya da veri toplama yok."
+  },
+  "home": {
+    "metaTitle": "Open Password: ücretsiz, açık kaynak ve sunucusuz şifre yöneticisi",
+    "metaDescription": "Şifrelerini, passkey'lerini ve 2FA kodlarını tek kasada sakla. Kasan cihazında AES-256-GCM ile şifrelenir; sunucu yok, hesap yok, reklam yok.",
+    "heroLines": [
+      "Kasanı",
+      "sen açarsın."
+    ],
+    "heroLead": "Şifre, passkey ve 2FA kodu tek kasada, cihazında şifreli. Sunucu yok, hesap yok, ücretsiz ve açık kaynak.",
+    "facts": [
+      "GCM ile şifreleme",
+      "PBKDF2 turu",
+      "dilde kullanılabilir"
+    ],
+    "featuresLines": [
+      "Bir kasada",
+      "hepsi."
+    ],
+    "featuresLead": "Şifre, passkey ve 2FA kodu. Hepsi aynı yerde, aynı şifrelemeyle.",
+    "features": [
+      [
+        "Kendisi doldurur",
+        "Giriş sayfalarında küçük bir kartla hesabını doldurur, yeni girişleri kaydetmeyi önerir."
+      ],
+      [
+        "Güçlü şifre önerir",
+        "Kayıt formlarında tahmin edilemez şifreler üretir."
+      ],
+      [
+        "Passkey",
+        "Passkey oluşturur ve onlarla giriş yapar."
+      ],
+      [
+        "2FA kodları",
+        "Kodları saklar, sayfadaki QR koddan bile ekleyebilir."
+      ],
+      [
+        "Birden fazla kasa",
+        "Kişisel kasa, ekip kasası: her biri kendi depolamasında durur."
+      ],
+      [
+        "Şifre denetimi",
+        "Zayıf, tekrar kullanılmış ya da 2FA'sı olmayan şifreleri bulur."
+      ]
+    ],
+    "securityLines": [
+      "Ana parolan",
+      "cihazından",
+      "hiç çıkmaz."
+    ],
+    "securityLead": "Bu yüzden kasayı senden başka kimse açamaz, geliştirici de dahil. Bedeli de var: ana parolanı unutursan kurtaracak bir yol yok.",
+    "steps": [
+      [
+        "Ana parola",
+        "Cihazında kalır, hiçbir yerde saklanmaz."
+      ],
+      [
+        "PBKDF2",
+        "600.000 turda anahtar türetilir."
+      ],
+      [
+        "Anahtar",
+        "Sadece bu oturumda, bellekte yaşar."
+      ],
+      [
+        "AES-256-GCM",
+        "Kasa bu anahtarla şifrelenir."
+      ],
+      [
+        "Şifreli dosya",
+        "Ancak bundan sonra kaydedilir."
+      ]
+    ],
+    "storageLines": [
+      "Kasan nerede",
+      "dursun, sen seç."
+    ],
+    "storage": [
+      [
+        "Bu tarayıcıda",
+        "Hiçbir yere gitmez, kasa yalnızca bu tarayıcıda durur."
+      ],
+      [
+        "Kendi deponda",
+        "Özel GitHub ya da GitLab deponda."
+      ],
+      [
+        "Kendi sunucunda",
+        "Nextcloud, Synology gibi WebDAV sunucunda."
+      ],
+      [
+        "Masaüstünde",
+        "Bilgisayarındaki Open Password uygulamasında."
+      ]
+    ],
+    "storageNote": "Hangisini seçersen seç, oraya sadece şifreli dosyalar gider.",
+    "platformsLines": [
+      "Her yerde",
+      "yanında."
+    ],
+    "platforms": [
+      [
+        "Tarayıcı eklentisi",
+        "Chrome, Edge ve Brave için."
+      ],
+      [
+        "Android ve iOS",
+        "Face ID ya da parmak iziyle açılır, telefonun otomatik doldurmasına bağlanır."
+      ],
+      [
+        "Masaüstü uygulaması",
+        "Windows, macOS ve Linux. Kasan seçtiğin klasörde, USB bellekte bile."
+      ],
+      [
+        "Komut satırı",
+        "opw komutu: terminalde, sunucuda, betiklerde."
+      ]
+    ],
+    "closeLines": [
+      "Ücretsiz.",
+      "Açık kaynak.",
+      "Senin."
+    ],
+    "closeText": "MIT lisansıyla açık kaynak. Reklam, izleyici ya da veri toplama yok. Bitwarden, Proton Pass, Chrome ve Edge'den içe aktarır."
+  },
+  "autofill": {
+    "lines": [
+      "Giriş sayfasında",
+      "hep yanında."
+    ],
+    "lead": "Küçük bir kart açılır, hesabını seçersin, gerisini o halleder. Yeni bir giriş yaptığında da kaydetmeyi önerir.",
+    "replay": "Tekrar oynat",
+    "formTitle": "github.com ile giriş yap",
+    "email": "E-posta",
+    "password": "Şifre",
+    "signIn": "Giriş yap",
+    "signedIn": "Giriş yapıldı",
+    "fill": "Doldur",
+    "filled": "Dolduruldu",
+    "account": "kullanici@ornek.com"
+  },
+  "import": {
+    "lines": [
+      "Taşınması",
+      "bir dakika."
+    ],
+    "lead": "Bitwarden, Proton Pass, Chrome ve Edge'den içe aktarır; CSV veya JSON olarak dışa aktarır.",
+    "label": "İçe aktarılabilenler: {list}"
+  },
+  "homeFaq": [
+    [
+      "Ana parolamı unutursam ne olur?",
+      "Kasanı kurtaracak bir yol yok. Ana parolan hiçbir yerde saklanmadığı için ne geliştirici ne de başka biri onu sıfırlayabilir."
+    ],
+    [
+      "Verilerim nerede duruyor?",
+      "Nerede istersen: bu tarayıcıda, özel GitHub ya da GitLab deponda, kendi WebDAV sunucunda ya da masaüstü uygulamasında. Oraya sadece şifreli dosyalar gider."
+    ],
+    [
+      "Hesap açmam gerekiyor mu?",
+      "Hayır. Arkasında bir sunucu ya da hesap sistemi yok; sadece bir ana parola belirlersin."
+    ],
+    [
+      "Gerçekten ücretsiz mi?",
+      "Evet. Open Password MIT lisanslı açık kaynak bir proje; reklam, izleyici ya da veri toplama yok."
+    ],
+    [
+      "Hangi cihazlarda çalışır?",
+      "Chrome, Edge ve Brave eklentisi, Android ve iOS uygulaması ve masaüstü uygulaması var. 52 dilde kullanılabilir."
+    ]
+  ],
+  "faqPage": {
+    "metaTitle": "Sık sorulan sorular | Open Password",
+    "metaDescription": "Open Password hakkında sık sorulan sorular: ana parolayı unutmak, şifreleme, depolama, platformlar, passkey, 2FA ve geçiş.",
+    "h1": "Sık sorulan sorular.",
+    "lead": "Ana parola, şifreleme, depolama, platformlar ve geçiş hakkında aklına gelebilecek her şey."
+  },
+  "blog": {
+    "title": "Blog",
+    "metaTitle": "Blog: şifre güvenliği rehberleri | Open Password",
+    "lead": "Şifreler, passkey'ler, iki adımlı doğrulama ve şifreleme üzerine sade, uygulanabilir yazılar.",
+    "latest": "Son yazı",
+    "all": "Bütün yazılar",
+    "read": "Oku",
+    "min": "dk okuma",
+    "more": "Diğer yazılar",
+    "cta": "Şifrelerini kendi kasanda tut.",
+    "note": "Not"
+  },
+  "generator": {
+    "title": "Şifre üretici",
+    "note": "Şifre tarayıcında, kriptografik rastgele sayılarla üretilir ve hiçbir yere gönderilmez.",
+    "length": "Uzunluk",
+    "ambiguous": "Karışan karakterleri çıkar",
+    "copy": "Kopyala",
+    "copied": "Kopyalandı",
+    "again": "Yeniden üret",
+    "bits": "~$1 bit",
+    "strength": [
+      "Çok zayıf",
+      "Zayıf",
+      "Orta",
+      "Güçlü",
+      "Çok güçlü"
+    ],
+    "crack": {
+      "label": "Saniyede 10 milyar denemeyle kırılma süresi",
+      "units": [
+        "saniye",
+        "dakika",
+        "saat",
+        "gün",
+        "yıl",
+        "milyon yıl"
+      ],
+      "forever": "evrenin yaşından uzun"
+    }
+  }
+}

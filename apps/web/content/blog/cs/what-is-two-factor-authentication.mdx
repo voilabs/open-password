@@ -1,0 +1,36 @@
+---
+title: "Co je dvoufázové ověření (2FA)? Proč byste si ho měli zapnout ještě dnes"
+description: "Dvoufázové ověření (2FA) chrání váš účet, i když vaše heslo unikne. Jak fungují ověřovací kódy, SMS vs. ověřovací aplikace a proč záleží na záložních kódech."
+date: 2026-11-19
+tags: [2fa, bezpečnost, průvodce]
+---
+
+Hesla unikají. Databáze webu je ukradena, nebo své heslo zadáte na falešnou stránku. Dvoufázové ověření (2FA) je druhý zámek, který v tu chvíli zasáhne: i když se vaše heslo dostane ven, bez druhého kroku se do vašeho účtu nikdo nedostane.
+
+## Jak 2FA funguje?
+
+Při přihlášení se po vás vedle hesla vyžaduje druhý důkaz. Nejběžnější podobou je **šestimístný kód**, který se každých 30 sekund mění. Tyto kódy vycházejí ze standardu TOTP: při nastavení se mezi webem a vaší aplikací sdílí tajný klíč (obvykle pomocí QR kódu). Poté obě strany z tohoto klíče a aktuálního času vypočítávají stejný kód.
+
+## SMS, nebo ověřovací aplikace?
+
+- **SMS kódy** jsou lepší než nic, ale vaše telefonní číslo může být přeneseno na někoho jiného prostřednictvím podvodu zvaného SIM swap.
+- **Ověřovací aplikace** (TOTP) generují kódy ve vašem telefonu nebo ve správci hesel; po síti nic neputuje, takže jsou bezpečnější.
+- **Přístupové klíče a bezpečnostní klíče** jsou nejodolnější možností vůči phishingu.
+
+<Callout>
+Kdekoliv je to možné, použijte místo SMS ověřovací aplikaci nebo přístupový klíč.
+</Callout>
+
+## Nezapomeňte na záložní kódy
+
+Když zapnete 2FA, weby vám obvykle dají sadu **záložních (obnovovacích) kódů**. Pokud ztratíte telefon, tyto kódy vás dostanou zpět do účtu. Uložte si je na bezpečné místo; dobrým místem jsou zabezpečené poznámky ve vašem správci hesel.
+
+## 2FA v Open Password
+
+Open Password vaše kódy 2FA ukládá a dokáže je dokonce přidat přímo z QR kódu na stránce, takže nemusíte vytahovat telefon a skenovat ho samostatnou aplikací. Kódy jsou uloženy vedle účtu, ke kterému patří, se stejným šifrováním. Kontrola zdraví hesel také najde účty, které nemají zapnuté 2FA.
+
+## Shrnutí
+
+1. Zapněte si 2FA u svých důležitých účtů (e-mail, banka, práce) ještě dnes.
+2. Upřednostněte ověřovací aplikaci nebo přístupový klíč před SMS.
+3. Uložte si záložní kódy na bezpečné místo.

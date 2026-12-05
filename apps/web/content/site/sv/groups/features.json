@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Funktioner",
+  "menuIntro": "Lösenord, nycklar och 2FA-koder i ett valv.",
+  "metaTitle": "Funktioner | Open Password lösenordshanterare",
+  "metaDescription": "Autofyll, nycklar (passkeys), 2FA-koder, lösenordsgenerator, lösenordshälsa och flera valv. Alla funktioner i Open Password på en sida.",
+  "h1": "Allt i ett valv.",
+  "lead": "Open Password sparar dina lösenord, nycklar och 2FA-koder i ett enda valv och fyller i dem åt dig när du loggar in på webbplatser.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Autofyll",
+      "short": "Fyller i ditt konto på inloggningssidor med ett klick.",
+      "metaTitle": "Autofyll av lösenord | Open Password",
+      "metaDescription": "Open Password fyller i ditt konto med ett litet kort på inloggningssidor och föreslår att spara nya inloggningar. Fungerar på Chrome, Edge, Brave, Android och iOS.",
+      "h1": "Låt inloggningarna fylla i sig själva.",
+      "lead": "När du kommer till en inloggningssida öppnas ett litet kort. Du väljer ditt konto och Open Password sköter resten.",
+      "sections": [
+        {
+          "h": "Ett litet kort på inloggningssidor",
+          "p": "När du vill logga in på en webbplats visar Open Password matchande konton från ditt valv i ett litet kort. När du väljer ett fylls fälten för användarnamn och lösenord i åt dig, så du behöver inte kopiera och klistra in lösenordet."
+        },
+        {
+          "h": "Föreslår att spara nya inloggningar",
+          "p": "När du loggar in på en webbplats som inte finns i ditt valv erbjuder sig Open Password att spara inloggningen. Ditt valv fylls på efter hand."
+        },
+        {
+          "h": "I webbläsaren och på telefonen",
+          "p": "Autofyll fungerar i tillägget för Chrome, Edge och Brave. Appen för Android och iOS kopplas till telefonens eget autofyll, så att du använder samma valv även i appar."
+        }
+      ],
+      "faq": [
+        [
+          "Vilka webbläsare fungerar autofyll i?",
+          "Det finns ett webbläsartillägg för Chrome, Edge och Brave."
+        ],
+        [
+          "Fyller det i automatiskt på telefonen också?",
+          "Ja. Appen för Android och iOS kopplas till telefonens autofyll."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Nycklar",
+      "short": "Skapar nycklar (passkeys) och loggar in med dem.",
+      "metaTitle": "Hantering av nycklar (passkeys) | Open Password",
+      "metaDescription": "Open Password skapar nycklar (passkeys) och loggar in med dem. Dina nycklar ligger i samma valv som dina lösenord, krypterade på din enhet.",
+      "h1": "Inloggning utan lösenord, samma valv.",
+      "lead": "Open Password skapar nycklar (passkeys) och loggar in med dem. Dina nycklar ligger bredvid dina lösenord, med samma kryptering.",
+      "sections": [
+        {
+          "h": "Vad är en passkey?",
+          "p": "En passkey (nyckel) låter dig logga in utan att skriva något lösenord. I stället för ett lösenord visar du vem du är för webbplatsen med en kryptografisk nyckel på din enhet, så den kan inte gissas eller återanvändas på en annan webbplats."
+        },
+        {
+          "h": "Skapa, spara, logga in",
+          "p": "På en webbplats som stöder passkeys kan Open Password skapa en ny nyckel och använda den vid senare inloggningar. Nyckeln sparas i ditt valv, så den är inte låst till en enskild enhet."
+        },
+        {
+          "h": "Samma kryptering som resten av valvet",
+          "p": "Nycklarna krypteras på din enhet, precis som lösenorden. Var du än förvarar ditt valv hamnar bara krypterade filer där."
+        }
+      ],
+      "faq": [
+        [
+          "Var lagras mina nycklar?",
+          "I det valv du har valt, krypterade på din enhet: i webbläsaren, ett privat repo, din egen server eller skrivbordsappen."
+        ],
+        [
+          "Måste jag ta bort mitt lösenord för att använda en nyckel?",
+          "Nej. Du kan ha både ett lösenord och en nyckel i samma valv."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "2FA-koder",
+      "short": "Sparar koder för tvåstegsverifiering och lägger till dem från en QR-kod.",
+      "metaTitle": "Hanterare för 2FA-koder och autentiserare | Open Password",
+      "metaDescription": "Open Password sparar koder för tvåstegsverifiering (2FA) och kan även lägga till dem från en QR-kod på sidan. Koderna ligger i samma valv som dina lösenord.",
+      "h1": "Alla dina 2FA-koder i ett valv.",
+      "lead": "Open Password sparar dina koder för tvåstegsverifiering och kan även lägga till dem från en QR-kod på sidan.",
+      "sections": [
+        {
+          "h": "Vad är tvåstegsverifiering?",
+          "p": "Tvåstegsverifiering (2FA) ber om ett andra bevis utöver ditt lösenord: vanligtvis en sexsiffrig kod som ändras var 30:e sekund. Även om ditt lösenord blir stulet kan ingen ta sig in på ditt konto utan den koden."
+        },
+        {
+          "h": "Lägg till från en QR-kod i ett steg",
+          "p": "När en webbplats visar en QR-kod under inställningen av 2FA kan Open Password läsa av den direkt från sidan och lägga till den. Du behöver inte ta fram telefonen och skanna med en separat app."
+        },
+        {
+          "h": "Bredvid ditt lösenord",
+          "p": "Dina 2FA-koder ligger bredvid motsvarande konto och skyddas av samma kryptering. Lösenordshälsa hittar dessutom konton som saknar 2FA."
+        }
+      ],
+      "faq": [
+        [
+          "Är det säkert att ha 2FA-koder på samma ställe som lösenord?",
+          "Valvet krypteras med AES-256-GCM med en nyckel som härleds från ditt huvudlösenord, och ditt huvudlösenord lämnar aldrig din enhet."
+        ],
+        [
+          "Hur lägger jag till en QR-kod?",
+          "Under inställningen av 2FA kan Open Password läsa av QR-koden som visas på sidan direkt."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Lösenordsgenerator",
+      "short": "Föreslår starka lösenord i registreringsformulär.",
+      "metaTitle": "Generator för starka lösenord | Open Password",
+      "metaDescription": "Open Password föreslår starka lösenord som inte går att gissa i registreringsformulär och sparar dem i ditt valv. Att ha olika lösenord för varje webbplats blir enkelt.",
+      "h1": "Ett nytt lösenord för varje webbplats.",
+      "lead": "I registreringsformulär föreslår Open Password ett starkt lösenord. Du behöver inte komma ihåg det. Ditt valv gör det.",
+      "sections": [
+        {
+          "h": "Varför ett unikt lösenord för varje webbplats?",
+          "p": "Om du använder samma lösenord på flera webbplatser utsätter en läcka på en webbplats även dina andra konton. Ett eget slumpmässigt lösenord för varje webbplats bryter den kedjan."
+        },
+        {
+          "h": "Ett förslag när du registrerar dig",
+          "p": "När du skapar ett konto på en webbplats föreslår Open Password ett starkt lösenord i lösenordsfältet. När du godkänner det fylls det i formuläret och sparas i ditt valv."
+        },
+        {
+          "h": "Det enda lösenordet du behöver komma ihåg",
+          "p": "Alla slumpmässiga lösenord stannar i ditt valv. Det enda du behöver hålla i huvudet är ditt huvudlösenord."
+        }
+      ],
+      "faq": [
+        [
+          "Kan jag ändra det föreslagna lösenordet?",
+          "Ja. Du behöver inte använda förslaget, utan kan spara vilket lösenord du vill."
+        ],
+        [
+          "Ställer generatorn även in mitt huvudlösenord?",
+          "Nej. Du väljer själv ditt huvudlösenord, och det sparas ingenstans."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Lösenordshälsa",
+      "short": "Hittar svaga lösenord, återanvända lösenord och konton utan 2FA.",
+      "metaTitle": "Säkerhetskontroll av lösenord | Open Password",
+      "metaDescription": "Open Password hittar svaga och återanvända lösenord i ditt valv, samt konton utan 2FA. Den visar vilket konto som bör stärkas först.",
+      "h1": "Hitta de svaga länkarna.",
+      "lead": "Open Password hittar de svaga och återanvända lösenorden i ditt valv, samt de konton som saknar 2FA.",
+      "sections": [
+        {
+          "h": "Svaga lösenord",
+          "p": "Korta eller lättgissade lösenord är det första angripare prövar. Lösenordshälsa listar dem, och du kan ersätta dem med starka lösenord från lösenordsgeneratorn."
+        },
+        {
+          "h": "Återanvända lösenord",
+          "p": "Att använda samma lösenord på flera konton gör att en enda läcka sprider sig till många av dem. Lösenordshälsa visar vilka konton som delar lösenord."
+        },
+        {
+          "h": "Konton utan 2FA",
+          "p": "Konton där tvåstegsverifiering är avstängd är oskyddade så snart lösenordet har stulits. Lösenordshälsa flaggar även de här kontona."
+        }
+      ],
+      "faq": [
+        [
+          "Skickar kontrollen mina lösenord till någon server?",
+          "Det finns ingen server bakom Open Password. Ditt valv är krypterat på din enhet."
+        ],
+        [
+          "Vad bör jag göra efter kontrollen?",
+          "Börja med att byta lösenord på de listade kontona och slå på 2FA där det är möjligt."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Flera valv",
+      "short": "Ha ett personligt valv och ett teamvalv sida vid sida.",
+      "metaTitle": "Personliga valv och teamvalv | Open Password",
+      "metaDescription": "Open Password håller flera valv sida vid sida, till exempel ett personligt valv och ett teamvalv. Varje valv ligger i sin egen lagring.",
+      "h1": "Ett personligt valv, ett teamvalv.",
+      "lead": "Ha flera valv sida vid sida. Varje valv ligger i sin egen lagring, åtskilt från de andra.",
+      "sections": [
+        {
+          "h": "Håll dem isär, använd dem tillsammans",
+          "p": "Skapa ett separat valv för att hålla jobbkonton borta från privata konton. Du använder alla från samma app, men de blandas aldrig."
+        },
+        {
+          "h": "Varje valv i sin egen lagring",
+          "p": "Ditt personliga valv kan stanna i den här webbläsaren medan ditt teamvalv ligger i ett delat GitHub-repo eller på en WebDAV-server. Du bestämmer var varje valv bor."
+        },
+        {
+          "h": "Samma kryptering",
+          "p": "Oavsett vilket valv det gäller krypteras allt som skickas till lagringen på din enhet först."
+        }
+      ],
+      "faq": [
+        [
+          "Hur många valv kan jag ha?",
+          "Du kan ha flera valv sida vid sida, vart och ett i sin egen lagring."
+        ],
+        [
+          "Hur delar jag ett teamvalv?",
+          "Lägg teamvalvet i en lagring som teamet når, till exempel ett privat GitHub- eller GitLab-repo."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Import och export",
+      "short": "Flytta över från Bitwarden, Proton Pass, Chrome och Edge.",
+      "metaTitle": "Importera och exportera lösenord | Open Password",
+      "metaDescription": "Open Password importerar från Bitwarden, Proton Pass, Chrome och Edge, och exporterar som CSV eller JSON. Att byta lösenordshanterare tar bara några minuter.",
+      "h1": "Flytten tar en minut.",
+      "lead": "Open Password importerar från Bitwarden, Proton Pass, Chrome och Edge, och exporterar som CSV eller JSON.",
+      "sections": [
+        {
+          "h": "Källor som stöds",
+          "p": "Du kan ta med filen du exporterade från Bitwarden, Proton Pass, Chrome eller Edge till Open Password. Vi har skrivit en egen flyttguide för varje källa."
+        },
+        {
+          "h": "Du är inte inlåst",
+          "p": "Du kan exportera ditt valv som CSV eller JSON när som helst. Dina data är alltid i dina händer."
+        },
+        {
+          "h": "Ta hand om den exporterade filen",
+          "p": "Exporterade filer är vanligtvis inte krypterade. Kom ihåg att ta bort filen när importen är klar."
+        }
+      ],
+      "faq": [
+        [
+          "Vilka appar kan jag importera från?",
+          "Bitwarden, Proton Pass, Chrome och Edge."
+        ],
+        [
+          "Vilka format kan jag exportera till?",
+          "CSV eller JSON."
+        ]
+      ]
+    }
+  ]
+}

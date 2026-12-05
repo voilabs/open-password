@@ -1,0 +1,36 @@
+---
+title: "O que é a autenticação de dois fatores (2FA)? Porque a deve ativar hoje"
+description: "A 2FA protege a sua conta mesmo quando a palavra-passe fica exposta. Como funcionam os códigos de verificação, SMS versus aplicações de autenticação e porque importam os códigos de recuperação."
+date: 2026-11-19
+tags: [2fa, segurança, guia]
+---
+
+As palavras-passe acabam por escapar. A base de dados de um sítio é roubada ou escreve a sua palavra-passe numa página falsa. A autenticação de dois fatores (2FA) é a segunda fechadura que entra em ação nessa altura: mesmo que a sua palavra-passe seja conhecida, ninguém entra na sua conta sem o segundo passo.
+
+## Como funciona a 2FA?
+
+Quando inicia sessão, é pedida uma segunda prova além da palavra-passe. A forma mais comum é um **código de seis dígitos** que muda a cada 30 segundos. Estes códigos vêm de uma norma chamada TOTP: durante a configuração, é partilhada uma chave secreta entre o sítio e a sua aplicação (normalmente através de um código QR). Depois disso, ambos os lados calculam o mesmo código a partir dessa chave e da hora atual.
+
+## SMS ou uma aplicação de autenticação?
+
+- **Códigos por SMS** são melhores do que nada, mas o seu número de telemóvel pode ser transferido para outra pessoa através de fraude de troca de cartão SIM (SIM-swap).
+- **Aplicações de autenticação** (TOTP) geram códigos no seu telemóvel ou no seu gestor de palavras-passe; nada viaja pela rede, por isso são mais seguras.
+- **Chaves de acesso e chaves de segurança** são as opções mais resistentes ao phishing.
+
+<Callout>
+Sempre que puder, use uma aplicação de autenticação ou uma chave de acesso em vez de SMS.
+</Callout>
+
+## Não se esqueça dos códigos de recuperação
+
+Quando ativa a 2FA, os sítios costumam dar-lhe um conjunto de **códigos de recuperação**. Se perder o telemóvel, são estes códigos que lhe devolvem o acesso à conta. Guarde-os num local seguro; as notas seguras do seu gestor de palavras-passe são um bom sítio.
+
+## 2FA com o Open Password
+
+O Open Password guarda os seus códigos 2FA e consegue até adicioná-los a partir do código QR na página, para não ter de tirar o telemóvel do bolso e lê-lo com outra aplicação. Os códigos ficam junto à conta a que pertencem, com a mesma cifragem. A verificação de palavras-passe também encontra contas que não têm a 2FA ativada.
+
+## Resumo
+
+1. Ative hoje a 2FA nas suas contas importantes (e-mail, banco, trabalho).
+2. Prefira uma aplicação de autenticação ou uma chave de acesso em vez de SMS.
+3. Guarde os seus códigos de recuperação num local seguro.

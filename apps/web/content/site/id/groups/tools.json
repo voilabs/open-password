@@ -1,0 +1,209 @@
+{
+  "slug": "tools",
+  "title": "Alat",
+  "menuIntro": "Buat kata sandi, periksa kebocoran data, hasilkan kode 2FA atau catatan terenkripsi. Semuanya berjalan sepenuhnya di peramban Anda.",
+  "metaTitle": "Alat keamanan dan kata sandi gratis | Open Password",
+  "metaDescription": "Pembuat passphrase, pemeriksa kata sandi bocor, analisis kekuatan kata sandi, pembuat kode dan QR 2FA, enkripsi teks AES-256-GCM, dan pembuat nama pengguna. Semuanya di peramban.",
+  "h1": "Alat keamanan yang berjalan di peramban Anda.",
+  "lead": "Tanpa server, tanpa pencatatan, tanpa pengiriman data. Alat praktis untuk keamanan kata sandi dan akun harian Anda.",
+  "items": [
+    {
+      "slug": "passphrase-generator",
+      "title": "Pembuat passphrase",
+      "short": "Buat kata sandi utama berbasis kata yang kuat dan mudah diingat.",
+      "metaTitle": "Pembuat passphrase (kata sandi berbasis kata) | Open Password",
+      "metaDescription": "Buat kata sandi utama multi-kata yang mudah diingat dan sulit dibobol dengan keacakan kriptografis. Dilengkapi perkiraan entropi dan waktu pembobolan.",
+      "h1": "Pembuat passphrase.",
+      "lead": "Buat kata sandi utama yang terdiri dari kata-kata pilihan acak, mudah diketik tetapi mustahil ditebak.",
+      "sections": [
+        {
+          "h": "Mengapa kata-kata alih-alih huruf acak?",
+          "p": "Anda perlu mengingat satu kata sandi utama. Sebuah passphrase yang terdiri dari 6 kata acak jauh lebih mudah diingat dibandingkan kata sandi rumit 12 karakter, sekaligus memiliki entropi yang secara matematis lebih tinggi."
+        },
+        {
+          "h": "Pemilihan acak secara kriptografis",
+          "p": "Setiap kata dipilih dengan peluang yang sama menggunakan generator crypto.getRandomValues milik peramban. Berbeda dengan kalimat buatan manusia, tidak ada hubungan makna antar kata."
+        },
+        {
+          "h": "Di mana Anda sebaiknya menggunakan kata sandi utama?",
+          "p": "Anda dapat menggunakan metode passphrase terutama untuk kata sandi utama pengelola kata sandi, enkripsi disk (FileVault, BitLocker), atau akun email utama Anda."
+        }
+      ],
+      "faq": [
+        [
+          "Berapa kata dalam sebuah passphrase yang dianggap aman?",
+          "Untuk akun harian, 4-5 kata sudah cukup; untuk brankas penting seperti kata sandi utama pengelola kata sandi, disarankan minimal 5-6 kata."
+        ],
+        [
+          "Lebih baik kata bahasa Indonesia atau bahasa Inggris?",
+          "Keduanya bisa sama amannya; yang terpenting adalah kata-kata tersebut dipilih sepenuhnya secara acak dari daftar kata yang cukup luas."
+        ]
+      ]
+    },
+    {
+      "slug": "breached-password-checker",
+      "title": "Pemeriksa kata sandi bocor",
+      "short": "Periksa apakah kata sandi Anda pernah muncul dalam kebocoran data tanpa mengirimnya.",
+      "metaTitle": "Pemeriksa kata sandi bocor (k-Anonymity) | Open Password",
+      "metaDescription": "Periksa apakah kata sandi Anda ada dalam kebocoran data yang diketahui sambil menjaga privasi Anda melalui protokol k-Anonymity Have I Been Pwned.",
+      "h1": "Pemeriksa kata sandi bocor.",
+      "lead": "Periksa kebocoran data hanya dengan awalan hash 5 karakter, tanpa pernah mengirim kata sandi Anda ke server mana pun.",
+      "sections": [
+        {
+          "h": "Bagaimana cara kerja k-Anonymity?",
+          "p": "Peramban Anda menghitung hash SHA-1 dari kata sandi dan hanya mengirim 5 karakter pertamanya ke server. Server mengembalikan semua hash kebocoran yang diawali dengan 5 karakter tersebut; pencocokan dilakukan sepenuhnya di perangkat Anda."
+        },
+        {
+          "h": "Apa yang harus dilakukan jika muncul dalam kebocoran?",
+          "p": "Segera ganti kata sandi Anda dengan kata sandi yang unik dan kuat di semua situs tempat Anda menggunakan kata sandi yang sama. Penyerang mencoba kata sandi yang bocor secara otomatis di situs lain."
+        },
+        {
+          "h": "Jika tidak ditemukan dalam kebocoran, apakah berarti aman?",
+          "p": "Tidak. Kata sandi yang pendek atau mudah ditebak tetap bisa dibobol dengan mudah melalui serangan brute-force meskipun belum masuk ke daftar kebocoran."
+        }
+      ],
+      "faq": [
+        [
+          "Apakah aman mengetik kata sandi asli saya di sini?",
+          "Ya; sesuai protokol k-Anonymity, kata sandi itu sendiri atau hash lengkapnya tidak pernah keluar dari perangkat Anda. Meski demikian, memperbarui kata sandi setelah memeriksanya selalu menjadi kebiasaan terbaik."
+        ],
+        [
+          "Dari mana data berasal?",
+          "Kueri dilakukan melalui endpoint range anonim milik API Pwned Passwords dari Have I Been Pwned."
+        ]
+      ]
+    },
+    {
+      "slug": "password-strength-checker",
+      "title": "Analisis kekuatan kata sandi",
+      "short": "Lihat entropi, pola lemah, dan perkiraan waktu pembobolan kata sandi Anda.",
+      "metaTitle": "Analisis kekuatan kata sandi dan waktu pembobolan | Open Password",
+      "metaDescription": "Ukur seberapa kuat sebuah kata sandi berdasarkan panjang, variasi karakter, dan pola yang diketahui secara langsung di peramban.",
+      "h1": "Analisis kekuatan kata sandi.",
+      "lead": "Uji seberapa tangguh sebuah kata sandi dan pola apa saja yang melemahkannya langsung di perangkat Anda.",
+      "sections": [
+        {
+          "h": "Mengapa panjang lebih penting dari segalanya?",
+          "p": "Setiap karakter baru yang ditambahkan ke kata sandi melipatgandakan jumlah kemungkinan kombinasi secara eksponensial. Kata sandi sederhana sepanjang 16 karakter berkali-kali lebih kuat daripada kata sandi rumit 8 karakter."
+        },
+        {
+          "h": "Bagaimana pola yang diketahui melemahkan kata sandi?",
+          "p": "Urutan papan ketik (qwerty), huruf yang berulang, angka tahun, dan kata-kata umum menjadi hal pertama yang dicoba dalam kamus pembobolan kata sandi."
+        },
+        {
+          "h": "Kata sandi berbeda untuk setiap situs",
+          "p": "Jika Anda menggunakan kata sandi yang sangat kuat di lebih dari satu situs, kebocoran data di satu situs akan membahayakan seluruh akun Anda yang lain."
+        }
+      ],
+      "faq": [
+        [
+          "Berapa panjang kata sandi yang ideal?",
+          "Untuk sebagian besar akun, disarankan minimal 16 karakter. Saat menggunakan pengelola kata sandi, Anda tidak perlu menghafal kata sandi yang panjang."
+        ],
+        [
+          "Apakah kata sandi yang saya ketik disimpan?",
+          "Tidak. Semua perhitungan dilakukan di memori peramban dan hilang saat halaman ditutup."
+        ]
+      ]
+    },
+    {
+      "slug": "totp-authenticator",
+      "title": "Pembuat kode 2FA (TOTP) dan QR",
+      "short": "Buat kode 2FA dan QR secara langsung dari kunci rahasia atau tautan otpauth://.",
+      "metaTitle": "Pembuat kode 2FA (TOTP) dan kode QR | Open Password",
+      "metaDescription": "Buat kode verifikasi 2FA 6 digit secara langsung dan kode QR yang dapat dipindai dari kunci rahasia Base32 atau URI otpauth:// di peramban Anda.",
+      "h1": "Pembuat kode 2FA (TOTP) dan QR.",
+      "lead": "Hitung kode autentikasi dua faktor secara real-time, verifikasi kode, dan buat kode QR yang dapat Anda pindai dari ponsel Anda.",
+      "sections": [
+        {
+          "h": "Bagaimana cara kerja TOTP?",
+          "p": "Kata sandi sekali pakai berbasis waktu (TOTP) menggabungkan kunci rahasia bersama dengan waktu Unix saat ini menggunakan algoritma HMAC untuk menghasilkan kode 6 digit baru setiap 30 detik."
+        },
+        {
+          "h": "Kode QR dan tautan otpauth://",
+          "p": "Saat Anda memasukkan kunci rahasia, alat ini secara otomatis membuat tautan otpauth:// standar dan kode QR yang dapat dipindai, sehingga Anda dapat memindahkannya ke perangkat cadangan dengan mudah."
+        },
+        {
+          "h": "Perbedaannya dengan Open Password",
+          "p": "Alat ini ditujukan untuk pengujian dan verifikasi sekali pakai. Untuk penggunaan sehari-hari, Anda dapat menyimpan kode 2FA langsung di dalam brankas Open Password Anda bersama kata sandi Anda."
+        }
+      ],
+      "faq": [
+        [
+          "Mengapa kode saya tidak cocok dengan kode di server?",
+          "Kode TOTP bergantung pada jam sistem perangkat Anda. Jika jam komputer Anda meleset lebih dari beberapa detik, kode mungkin tidak cocok."
+        ],
+        [
+          "Apakah kunci rahasia saya dikirim ke server?",
+          "Tidak. Baik perhitungan HMAC maupun pembuatan kode QR dilakukan sepenuhnya di peramban Anda menggunakan Web Crypto API."
+        ]
+      ]
+    },
+    {
+      "slug": "aes-encryptor",
+      "title": "Catatan terenkripsi AES-256-GCM",
+      "short": "Enkripsi teks atau kata sandi sensitif di peramban dan bagikan dengan aman.",
+      "metaTitle": "Enkripsi teks AES-256-GCM di peramban | Open Password",
+      "metaDescription": "Enkripsi teks, kode pemulihan, atau kata sandi apa pun dengan PBKDF2 dan AES-256-GCM di peramban Anda, lalu bagikan dalam format yang hanya dapat dibuka oleh pemilik kata sandinya.",
+      "h1": "Catatan terenkripsi AES-256-GCM.",
+      "lead": "Alih-alih mengirim kata sandi atau catatan rahasia sebagai teks biasa melalui email atau obrolan, enkripsi terlebih dahulu di peramban Anda.",
+      "sections": [
+        {
+          "h": "Standar enkripsi yang sama dengan Open Password",
+          "p": "Kata sandi yang Anda masukkan diubah menjadi kunci 256-bit melalui PBKDF2-SHA256 dalam 600.000 putaran, dan teks Anda dienkripsi menggunakan AES-256-GCM dengan salt acak."
+        },
+        {
+          "h": "Alur berbagi yang aman",
+          "p": "Anda dapat mengirim hasil terenkripsi (OP1:…) melalui aplikasi perpesanan, lalu menyampaikan kata sandi berbaginya melalui telepon atau saluran lain yang terpisah."
+        },
+        {
+          "h": "Salt dan IV unik di setiap enkripsi",
+          "p": "Bahkan jika Anda mengenkripsi teks yang sama dua kali dengan kata sandi yang sama, hasilnya akan benar-benar berbeda karena salt dan IV acak dibuat setiap kali."
+        }
+      ],
+      "faq": [
+        [
+          "Bisakah orang lain mendekripsi teks terenkripsi?",
+          "Tidak seorang pun yang tidak mengetahui kata sandi berbagi dapat mendekripsi teks tersebut, meskipun mereka memiliki hasil enkripsinya."
+        ],
+        [
+          "Apakah alat ini menyimpan teks di server?",
+          "Tidak. Semua data hasil enkripsi berada langsung di dalam teks OP1:; tidak ada server yang terlibat."
+        ]
+      ]
+    },
+    {
+      "slug": "username-generator",
+      "title": "Pembuat nama pengguna dan alias",
+      "short": "Buat nama pengguna unik dan email +alias untuk setiap situs.",
+      "metaTitle": "Pembuat nama pengguna dan alias email | Open Password",
+      "metaDescription": "Buat nama pengguna acak dan alamat email +alias khusus per layanan untuk mengisolasi akun Anda satu sama lain.",
+      "h1": "Pembuat nama pengguna dan alias.",
+      "lead": "Menggunakan nama pengguna yang sama di mana-mana menghubungkan akun Anda satu sama lain. Buat identitas unik untuk setiap layanan.",
+      "sections": [
+        {
+          "h": "Mengapa menggunakan nama pengguna yang berbeda di setiap situs?",
+          "p": "Menggunakan nama pengguna yang sama di beberapa platform memudahkan pencocokan profil Anda di berbagai situs dan meningkatkan risiko serangan phishing."
+        },
+        {
+          "h": "Trik email +alias",
+          "p": "Alamat berformat nama+layanan@domain.com tetap masuk ke kotak masuk utama Anda di sebagian besar penyedia email (Gmail, Outlook, Proton, iCloud). Jika spam masuk ke alamat tersebut, Anda langsung tahu siapa yang membocorkan data Anda."
+        },
+        {
+          "h": "Gunakan bersama pengelola kata sandi",
+          "p": "Simpan nama pengguna unik yang Anda buat bersama kata sandi Anda di brankas Open Password, sehingga Anda tidak perlu menghafal satu pun."
+        }
+      ],
+      "faq": [
+        [
+          "Apakah +alias berfungsi di semua penyedia email?",
+          "Hampir semua penyedia modern termasuk Gmail, Outlook, Proton Mail, Fastmail, dan iCloud mendukung pelabelan dengan tanda +."
+        ],
+        [
+          "Beberapa situs menolak tanda +, apa yang harus saya lakukan?",
+          "Untuk situs semacam itu, Anda dapat menggunakan pembuat nama pengguna acak atau dua kata pada tab pertama alat ini."
+        ]
+      ]
+    }
+  ]
+}

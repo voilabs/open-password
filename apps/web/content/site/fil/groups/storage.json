@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Storage",
+  "menuIntro": "Ikaw ang pipili kung saan nakatira ang iyong vault.",
+  "metaTitle": "Piliin kung saan nakaimbak ang iyong vault | Open Password",
+  "metaDescription": "Maaaring itago ng Open Password ang iyong vault sa browser na ito, sa pribado mong GitHub o GitLab repository, sa sarili mong WebDAV server tulad ng Nextcloud o Synology, o sa desktop app.",
+  "h1": "Ikaw ang pipili kung saan nakatira ang iyong vault.",
+  "lead": "Alinman ang piliin mo, mga naka-encrypt na file lang ang napupunta roon.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "Sa browser na ito",
+      "short": "Hindi napupunta kahit saan. Nananatili sa browser na ito ang vault.",
+      "metaTitle": "Itago ang iyong vault sa browser | Open Password",
+      "metaDescription": "Maaaring itago ng Open Password ang iyong vault sa browser na ito lang. Hindi ipinapadala kahit saan ang vault at nananatiling naka-encrypt sa iyong device.",
+      "h1": "Ang iyong vault, sa browser na ito lang.",
+      "lead": "Ang pinakasimpleng opsyon: hindi napupunta kahit saan ang vault mo at nananatili sa browser na ito, naka-encrypt.",
+      "sections": [
+        {
+          "h": "Walang kailangang i-set up",
+          "p": "Hindi mo kailangan ng hiwalay na account, repository, o server. Kapag na-install mo na ang extension at naitakda ang iyong master password, magagawa na sa browser na ito ang iyong vault."
+        },
+        {
+          "h": "Para kanino ito?",
+          "p": "Kung sa iisang computer at sa iisang browser ka lang nagtatrabaho, ito ang pinakasimpleng opsyon."
+        },
+        {
+          "h": "Maaari kang lumipat pagkatapos",
+          "p": "Kung gugustuhin mo sa hinaharap na gamitin ang iyong vault sa ibang mga device, maaari mo itong i-export at lumipat sa ibang storage."
+        }
+      ],
+      "faq": [
+        [
+          "Nagsi-sync ba sa ibang mga device ang vault sa browser?",
+          "Sa opsyong ito, nananatili lang sa browser na ito ang vault. Para sa maraming device, maaari kang pumili ng repository o WebDAV server."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub o GitLab",
+      "short": "Itago ito sa sarili mong pribadong repository.",
+      "metaTitle": "Itago ang iyong password vault sa GitHub o GitLab | Open Password",
+      "metaDescription": "Maaaring itago ng Open Password ang iyong vault sa sarili mong pribadong GitHub o GitLab repository. Mga naka-encrypt na file lang ang ipinapadala sa repository.",
+      "h1": "Ang iyong vault, sa sarili mong repository.",
+      "lead": "Itago ang iyong vault sa sarili mong pribadong GitHub o GitLab repository. Mga naka-encrypt na file lang ang napupunta roon.",
+      "sections": [
+        {
+          "h": "Lugar na ginagamit mo na",
+          "p": "Maraming developer ang gumagamit na ng GitHub o GitLab. Ang paglalagay ng vault mo sa isang pribadong repository ay nagbibigay-daan na ilipat ito sa pagitan ng mga device nang hindi umaasa sa ibang serbisyo."
+        },
+        {
+          "h": "Mga naka-encrypt na file lang sa repository",
+          "p": "Ine-encrypt muna sa iyong device ang lahat ng ipinapadala sa repository. Kahit ang sinumang may access sa repository ay hindi mababasa ang laman nito."
+        },
+        {
+          "h": "Tiyaking pribado ang repository",
+          "p": "Kahit naka-encrypt ang mga file, inirerekomenda naming panatilihing nasa pribadong repository ang iyong vault."
+        }
+      ],
+      "faq": [
+        [
+          "Makikita ba ng sinumang may access sa repository ang mga password ko?",
+          "Hindi. Mga file lang na naka-encrypt gamit ang AES-256-GCM sa iyong device ang ipinapadala sa repository."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "Sarili mong WebDAV server",
+      "short": "Sa sarili mong server, tulad ng Nextcloud o Synology.",
+      "metaTitle": "Itago ang iyong password vault sa Nextcloud o Synology | Open Password",
+      "metaDescription": "Maaaring itago ng Open Password ang iyong vault sa sarili mong WebDAV server, tulad ng Nextcloud o Synology. Mga naka-encrypt na file lang ang ipinapadala sa server.",
+      "h1": "Ang iyong vault, sa sarili mong server.",
+      "lead": "Gamitin ang sarili mong WebDAV server, tulad ng Nextcloud o Synology. Nananatiling ganap na nasa iyong kontrol ang iyong vault.",
+      "sections": [
+        {
+          "h": "Ano ang WebDAV?",
+          "p": "Ang WebDAV ay isang karaniwang pamantayan para sa pagbabasa at pagsusulat ng mga file sa isang server. Maraming sistema, kabilang ang Nextcloud at Synology, ang sumusuporta rito."
+        },
+        {
+          "h": "Iyong hardware, iyong mga patakaran",
+          "p": "Nananatili sa sarili mong server ang iyong vault, kaya hindi ka nakadepende sa imprastraktura ng ikatlong kumpanya."
+        },
+        {
+          "h": "Mga naka-encrypt na file lang sa server",
+          "p": "Kahit sa sarili mong server, ine-encrypt muna sa iyong device ang lahat ng ipinapadala roon."
+        }
+      ],
+      "faq": [
+        [
+          "Sa aling mga WebDAV server ito gumagana?",
+          "Sa mga server na sumusuporta sa WebDAV, tulad ng Nextcloud at Synology."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Desktop app",
+      "short": "Itago ito sa app sa iyong computer.",
+      "metaTitle": "Password vault sa desktop | Open Password",
+      "metaDescription": "Maaaring itago ng Open Password ang iyong vault sa desktop app sa iyong computer. Nananatiling naka-encrypt sa iyong device ang vault.",
+      "h1": "Ang iyong vault, sa iyong computer.",
+      "lead": "Itago ang iyong vault sa Open Password desktop app sa iyong computer.",
+      "sections": [
+        {
+          "h": "Nasa iyong computer, naka-encrypt",
+          "p": "Iniimbak ng desktop app ang iyong vault sa iyong computer. Gaya ng dati, naka-encrypt sa iyong device ang vault."
+        },
+        {
+          "h": "Hiwalay sa browser",
+          "p": "Hindi nakatali sa iisang browser ang iyong vault. Nakatira ito sa app sa iyong computer."
+        },
+        {
+          "h": "Kasabay ng iba mo pang mga vault",
+          "p": "Magagamit mo ang iyong desktop vault kasama ng mga vault na nakatago sa ibang storage."
+        }
+      ],
+      "faq": [
+        [
+          "May bayad ba ang desktop app?",
+          "Wala. Ang Open Password ay libre at open-source."
+        ]
+      ]
+    }
+  ]
+}

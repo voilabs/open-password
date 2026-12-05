@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "Plateformes",
+  "menuIntro": "Dans le navigateur, sur le téléphone, sur l'ordinateur.",
+  "metaTitle": "Plateformes : navigateur, Android, iOS, bureau | Open Password",
+  "metaDescription": "Open Password existe en extension Chrome, Edge et Brave, en application Android et iOS et en application de bureau. Disponible en 52 langues.",
+  "h1": "Partout, avec vous.",
+  "lead": "Extension Chrome, Edge et Brave, application Android et iOS, application de bureau. En 52 langues.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "Extension de navigateur",
+      "short": "Pour Chrome, Edge et Brave.",
+      "metaTitle": "Extension gestionnaire de mots de passe Chrome, Edge, Brave | Open Password",
+      "metaDescription": "L'extension Open Password fonctionne dans Chrome, Edge et Brave. Elle remplit votre compte sur les pages de connexion et propose des mots de passe robustes.",
+      "h1": "Dans votre navigateur, à chaque connexion.",
+      "lead": "L'extension Open Password fonctionne dans Chrome, Edge et Brave.",
+      "sections": [
+        {
+          "h": "Sur les pages de connexion et d'inscription",
+          "p": "Sur les pages de connexion, l'extension remplit votre compte avec une petite carte et propose d'enregistrer les nouvelles connexions. Dans les formulaires d'inscription, elle propose un mot de passe robuste."
+        },
+        {
+          "h": "Passkeys et 2FA",
+          "p": "L'extension crée des passkeys et vous connecte avec. Elle peut même ajouter des codes 2FA depuis le QR code de la page."
+        },
+        {
+          "h": "Où garder votre coffre",
+          "p": "Avec l'extension, vous pouvez garder votre coffre uniquement dans ce navigateur, dans un dépôt privé ou sur votre serveur WebDAV."
+        }
+      ],
+      "faq": [
+        [
+          "Firefox est-il pris en charge ?",
+          "Pour l'instant, l'extension existe pour Chrome, Edge et Brave."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "Se déverrouille par empreinte et se branche sur le remplissage automatique.",
+      "metaTitle": "Gestionnaire de mots de passe Android | Open Password",
+      "metaDescription": "L'application Android d'Open Password se déverrouille par empreinte digitale et se branche sur le remplissage automatique du téléphone. Gratuite et open source.",
+      "h1": "Un geste sur Android.",
+      "lead": "L'application Android se déverrouille par empreinte digitale et se branche sur le remplissage automatique du téléphone.",
+      "sections": [
+        {
+          "h": "Déverrouillage par empreinte",
+          "p": "Vous ouvrez votre coffre avec votre empreinte, sans retaper votre mot de passe principal à chaque fois."
+        },
+        {
+          "h": "Remplissage automatique dans les applications",
+          "p": "Open Password se branche sur le remplissage automatique du téléphone. Vous utilisez le même coffre sur les écrans de connexion des applications."
+        },
+        {
+          "h": "Le même coffre sur chaque appareil",
+          "p": "Si vous gardez votre coffre dans un dépôt ou sur un serveur WebDAV, vous pouvez utiliser le même coffre sur votre ordinateur et votre téléphone."
+        }
+      ],
+      "faq": [
+        [
+          "L'application Android est-elle payante ?",
+          "Non, elle est gratuite et open source."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "Se déverrouille avec Face ID et se branche sur le remplissage automatique.",
+      "metaTitle": "Gestionnaire de mots de passe iPhone | Open Password",
+      "metaDescription": "L'application iOS d'Open Password se déverrouille avec Face ID et se branche sur le remplissage automatique de l'iPhone. Gratuite et open source.",
+      "h1": "Face ID sur iPhone.",
+      "lead": "L'application iOS se déverrouille avec Face ID et se branche sur le remplissage automatique du téléphone.",
+      "sections": [
+        {
+          "h": "Déverrouillage avec Face ID",
+          "p": "Vous ouvrez votre coffre avec Face ID, sans retaper votre mot de passe principal à chaque fois."
+        },
+        {
+          "h": "Remplissage automatique dans les applications",
+          "p": "Open Password se branche sur le remplissage automatique de l'iPhone ; vous utilisez le même coffre dans Safari et dans les applications."
+        },
+        {
+          "h": "Le même coffre sur chaque appareil",
+          "p": "Si vous gardez votre coffre dans un dépôt ou sur un serveur WebDAV, vous pouvez utiliser le même coffre sur votre ordinateur et votre téléphone."
+        }
+      ],
+      "faq": [
+        [
+          "L'application iOS est-elle payante ?",
+          "Non, elle est gratuite et open source."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "Application de bureau",
+      "short": "Gardez votre coffre sur votre ordinateur.",
+      "metaTitle": "Application de bureau de gestion de mots de passe | Open Password",
+      "metaDescription": "L'application de bureau Open Password garde votre coffre sur votre ordinateur. Gratuite, open source et sans serveur.",
+      "h1": "Sur votre ordinateur, votre propre coffre.",
+      "lead": "L'application de bureau garde votre coffre sur votre ordinateur.",
+      "sections": [
+        {
+          "h": "Stocké sur votre ordinateur",
+          "p": "L'application de bureau est une option de stockage pour votre coffre : il reste sur votre ordinateur, chiffré."
+        },
+        {
+          "h": "Avec vos autres coffres",
+          "p": "Vous pouvez utiliser le coffre du bureau avec vos coffres d'un dépôt ou d'un serveur WebDAV."
+        },
+        {
+          "h": "Gratuite et open source",
+          "p": "L'application de bureau est aussi sous licence MIT, sans publicité, sans traceurs et sans collecte de données."
+        }
+      ],
+      "faq": [
+        [
+          "L'application de bureau est-elle payante ?",
+          "Non, elle est gratuite et open source."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

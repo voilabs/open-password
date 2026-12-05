@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Funkcije",
+  "menuIntro": "Gesla, ključi za dostop in kode 2FA v enem trezorju.",
+  "metaTitle": "Funkcije | Upravitelj gesel Open Password",
+  "metaDescription": "Samodejno izpolnjevanje, ključi za dostop, kode 2FA, generator gesel, zdravje gesel in več trezorjev. Vse funkcije Open Password na eni strani.",
+  "h1": "Vse v enem trezorju.",
+  "lead": "Open Password hrani vaša gesla, ključe za dostop in kode 2FA v enem trezorju ter jih izpolni namesto vas, ko se prijavljate na spletna mesta.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Samodejno izpolnjevanje",
+      "short": "Z enim dotikom izpolni vaš račun na prijavnih straneh.",
+      "metaTitle": "Samodejno izpolnjevanje gesel | Open Password",
+      "metaDescription": "Open Password izpolni vaš račun z majhno kartico na prijavnih straneh in ponudi shranjevanje novih prijav. Deluje v Chromu, Edgu, Bravu, Androidu in iOS.",
+      "h1": "Naj se prijave izpolnijo same.",
+      "lead": "Ko pridete na prijavno stran, se odpre majhna kartica. Izberete svoj račun, ostalo pa opravi Open Password.",
+      "sections": [
+        {
+          "h": "Majhna kartica na prijavnih straneh",
+          "p": "Ko se želite prijaviti na spletno mesto, vam Open Password v majhni kartici prikaže ujemajoče se račune iz vašega trezorja. Ko enega izberete, se polji za uporabniško ime in geslo izpolnita namesto vas, zato gesla ni treba kopirati in lepiti."
+        },
+        {
+          "h": "Ponudi shranjevanje novih prijav",
+          "p": "Ko se prijavite na spletno mesto, ki ga še ni v vašem trezorju, vam Open Password ponudi shranjevanje prijave. Vaš trezor se sproti polni sam."
+        },
+        {
+          "h": "V brskalniku in v telefonu",
+          "p": "Samodejno izpolnjevanje deluje v razširitvi za Chrome, Edge in Brave. Aplikacija za Android in iOS se poveže s samodejnim izpolnjevanjem v vašem telefonu, zato isti trezor uporabljate tudi v aplikacijah."
+        }
+      ],
+      "faq": [
+        [
+          "V katerih brskalnikih deluje samodejno izpolnjevanje?",
+          "Na voljo je razširitev za brskalnike Chrome, Edge in Brave."
+        ],
+        [
+          "Ali samodejno izpolnjuje tudi v telefonu?",
+          "Da. Aplikacija za Android in iOS se poveže s samodejnim izpolnjevanjem v vašem telefonu."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Ključi za dostop",
+      "short": "Ustvarja ključe za dostop in se z njimi prijavlja.",
+      "metaTitle": "Upravitelj ključev za dostop | Open Password",
+      "metaDescription": "Open Password ustvarja ključe za dostop in se z njimi prijavlja. Vaši ključi za dostop so v istem trezorju kot vaša gesla, šifrirani v vaši napravi.",
+      "h1": "Prijava brez gesla, isti trezor.",
+      "lead": "Open Password ustvarja ključe za dostop in se z njimi prijavlja. Vaši ključi za dostop so poleg vaših gesel, z enakim šifriranjem.",
+      "sections": [
+        {
+          "h": "Kaj je ključ za dostop?",
+          "p": "Ključ za dostop vam omogoča prijavo brez vnašanja gesla. Namesto z geslom svojo identiteto spletnemu mestu dokažete s ključem v vaši napravi, zato ga ni mogoče uganiti ali ponovno uporabiti na drugem spletnem mestu."
+        },
+        {
+          "h": "Ustvarite, shranite, prijavite se",
+          "p": "Na spletnem mestu, ki podpira ključe za dostop, lahko Open Password ustvari nov ključ za dostop in ga uporabi za poznejše prijave. Ključ za dostop je shranjen v vašem trezorju, zato ni vezan na eno samo napravo."
+        },
+        {
+          "h": "Enako šifriranje kot preostali trezor",
+          "p": "Ključi za dostop se šifrirajo v vaši napravi, prav tako kot gesla. Kjerkoli hranite svoj trezor, tja potujejo le šifrirane datoteke."
+        }
+      ],
+      "faq": [
+        [
+          "Kje so shranjeni moji ključi za dostop?",
+          "V trezorju, ki ste ga izbrali, šifrirani v vaši napravi: v brskalniku, zasebnem repozitoriju, na lastnem strežniku ali v namizni aplikaciji."
+        ],
+        [
+          "Ali moram za uporabo ključa za dostop izbrisati geslo?",
+          "Ne. V istem trezorju lahko hranite tako geslo kot ključ za dostop."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "Kode 2FA",
+      "short": "Hrani kode za dvofaktorsko preverjanje in jih doda iz kode QR.",
+      "metaTitle": "Upravitelj kod 2FA in avtentifikator | Open Password",
+      "metaDescription": "Open Password hrani kode za dvofaktorsko preverjanje (2FA) in jih lahko doda celo iz kode QR na strani. Vaše kode so v istem trezorju kot vaša gesla.",
+      "h1": "Vse vaše kode 2FA v enem trezorju.",
+      "lead": "Open Password hrani vaše kode za dvofaktorsko preverjanje in jih lahko doda celo iz kode QR na strani.",
+      "sections": [
+        {
+          "h": "Kaj je dvofaktorsko preverjanje?",
+          "p": "Dvofaktorsko preverjanje (2FA) poleg gesla zahteva še drugi dokaz: običajno šestmestno kodo, ki se zamenja vsakih 30 sekund. Tudi če vam ukradejo geslo, brez te kode nihče ne more vstopiti v vaš račun."
+        },
+        {
+          "h": "Dodajanje iz kode QR v enem koraku",
+          "p": "Ko spletno mesto med nastavitvijo 2FA prikaže kodo QR, jo Open Password lahko prebere neposredno s strani in doda. Ni vam treba vzeti telefona in je skenirati z ločeno aplikacijo."
+        },
+        {
+          "h": "Poleg vašega gesla",
+          "p": "Vaše kode 2FA so poleg ustreznega računa in so zaščitene z enakim šifriranjem. Zdravje gesel poišče tudi račune, ki nimajo vklopljenega 2FA."
+        }
+      ],
+      "faq": [
+        [
+          "Ali je varno hraniti kode 2FA na istem mestu kot gesla?",
+          "Trezor je šifriran z AES-256-GCM s ključem, izpeljanim iz vašega glavnega gesla, vaše glavno geslo pa nikoli ne zapusti vaše naprave."
+        ],
+        [
+          "Kako dodam kodo QR?",
+          "Med nastavitvijo 2FA lahko Open Password neposredno prebere kodo QR, prikazano na strani."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Generator gesel",
+      "short": "Predlaga močna gesla v obrazcih za registracijo.",
+      "metaTitle": "Generator močnih gesel | Open Password",
+      "metaDescription": "Open Password v obrazcih za registracijo predlaga močna gesla, ki jih ni mogoče uganiti, in jih shrani v vaš trezor. Uporaba drugega gesla za vsako spletno mesto postane preprosta.",
+      "h1": "Novo geslo za vsako spletno mesto.",
+      "lead": "V obrazcih za registracijo Open Password predlaga močno geslo. Ni si ga treba zapomniti. Za to poskrbi vaš trezor.",
+      "sections": [
+        {
+          "h": "Zakaj drugo geslo za vsako spletno mesto?",
+          "p": "Če na več spletnih mestih uporabljate isto geslo, uhajanje podatkov na enem mestu ogrozi tudi vaše druge račune. Ločeno naključno geslo za vsako spletno mesto to verigo prekine."
+        },
+        {
+          "h": "Predlog ob registraciji",
+          "p": "Ko ustvarjate račun na spletnem mestu, Open Password v polju za geslo predlaga močno geslo. Ko ga sprejmete, se vpiše v obrazec in shrani v vaš trezor."
+        },
+        {
+          "h": "Edino geslo, ki si ga morate zapomniti",
+          "p": "Vsa ta naključna gesla ostanejo v vašem trezorju. Edina stvar, ki si jo morate zapomniti, je vaše glavno geslo."
+        }
+      ],
+      "faq": [
+        [
+          "Ali lahko predlagano geslo spremenim?",
+          "Da. Predloga vam ni treba uporabiti. Shranite lahko katerokoli geslo želite."
+        ],
+        [
+          "Ali generator določi tudi moje glavno geslo?",
+          "Ne. Glavno geslo izberete sami in ni shranjeno nikjer."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Zdravje gesel",
+      "short": "Poišče šibka, ponovno uporabljena gesla in račune brez 2FA.",
+      "metaTitle": "Preverjanje varnosti gesel | Open Password",
+      "metaDescription": "Open Password v vašem trezorju poišče šibka in ponovno uporabljena gesla ter račune brez 2FA. Pokaže, kateri račun najprej okrepiti.",
+      "h1": "Poiščite šibke člene.",
+      "lead": "Open Password poišče šibka in ponovno uporabljena gesla v vašem trezorju ter račune, ki nimajo 2FA.",
+      "sections": [
+        {
+          "h": "Šibka gesla",
+          "p": "Kratka gesla ali gesla, ki jih je lahko uganiti, so prva na udaru napadalcev. Zdravje gesel jih navede, vi pa jih lahko zamenjate z močnimi iz generatorja gesel."
+        },
+        {
+          "h": "Ponovno uporabljena gesla",
+          "p": "Uporaba istega gesla pri več računih razširi eno samo uhajanje na veliko računov. Zdravje gesel združi račune, ki si delijo isto geslo."
+        },
+        {
+          "h": "Računi brez 2FA",
+          "p": "Računi z izklopljenim dvofaktorskim preverjanjem so ob kraji gesla nezaščiteni. Zdravje gesel označi tudi te račune."
+        }
+      ],
+      "faq": [
+        [
+          "Ali preverjanje pošlje moja gesla na strežnik?",
+          "V ozadju Open Password ni strežnika. Vaš trezor je šifriran v vaši napravi."
+        ],
+        [
+          "Kaj naj storim po preverjanju?",
+          "Najbolje je, da najprej zamenjate geslo pri navedenih računih in, kjer je mogoče, vklopite 2FA."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Več trezorjev",
+      "short": "Imate lahko osebni in ekipni trezor enega poleg drugega.",
+      "metaTitle": "Osebni in ekipni trezorji | Open Password",
+      "metaDescription": "Open Password hrani več trezorjev vzporedno, na primer osebni trezor in ekipni trezor. Vsak trezor živi v svoji shrambi.",
+      "h1": "Osebni trezor, ekipni trezor.",
+      "lead": "Hranite več trezorjev vzporedno. Vsak živi v svoji shrambi, ločeno od drugih.",
+      "sections": [
+        {
+          "h": "Ločeni, a v uporabi skupaj",
+          "p": "Ustvarite ločen trezor, da ločite službene račune od osebnih. Vse uporabljate iz iste aplikacije, vendar se nikoli ne pomešajo."
+        },
+        {
+          "h": "Vsak trezor v svoji shrambi",
+          "p": "Vaš osebni trezor lahko ostane v tem brskalniku, medtem ko ekipni trezor živi v skupnem repozitoriju GitHub ali na strežniku WebDAV. Vi odločate, kje živi posamezen trezor."
+        },
+        {
+          "h": "Enako šifriranje",
+          "p": "Ne glede na to, za kateri trezor gre, je vse, kar se pošlje v shrambo, najprej šifrirano v vaši napravi."
+        }
+      ],
+      "faq": [
+        [
+          "Koliko trezorjev imam lahko?",
+          "Vzporedno lahko hranite več trezorjev, vsakega v svoji shrambi."
+        ],
+        [
+          "Kako delim ekipni trezor?",
+          "Ekipni trezor shranite v shrambo, do katere ima dostop vaša ekipa, na primer v zasebni repozitorij GitHub ali GitLab."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Uvoz in izvoz",
+      "short": "Prenesite podatke iz Bitwardna, Proton Passa, Chroma in Edga.",
+      "metaTitle": "Uvoz in izvoz gesel | Open Password",
+      "metaDescription": "Open Password uvaža iz Bitwardna, Proton Passa, Chroma in Edga ter izvaža kot CSV ali JSON. Zamenjava upravitelja gesel traja le nekaj minut.",
+      "h1": "Selitev traja le minuto.",
+      "lead": "Open Password uvaža iz Bitwardna, Proton Passa, Chroma in Edga ter izvaža kot CSV ali JSON.",
+      "sections": [
+        {
+          "h": "Podprti viri",
+          "p": "Datoteko, ki ste jo izvozili iz Bitwardna, Proton Passa, Chroma ali Edga, lahko uvozite v Open Password. Za vsak vir smo pripravili ločen vodnik za prehod."
+        },
+        {
+          "h": "Niste vezani na enega ponudnika",
+          "p": "Svoj trezor lahko kadarkoli izvozite kot CSV ali JSON. Vaši podatki so vedno v vaših rokah."
+        },
+        {
+          "h": "Pazite na izvoženo datoteko",
+          "p": "Izvožene datoteke običajno niso šifrirane. Po končanem uvozu ne pozabite izbrisati datoteke."
+        }
+      ],
+      "faq": [
+        [
+          "Iz katerih aplikacij lahko uvažam?",
+          "Iz Bitwardna, Proton Passa, Chroma in Edga."
+        ],
+        [
+          "V katere oblike lahko izvažam?",
+          "V CSV ali JSON."
+        ]
+      ]
+    }
+  ]
+}

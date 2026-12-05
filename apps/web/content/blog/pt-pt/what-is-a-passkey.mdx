@@ -1,0 +1,39 @@
+---
+title: "O que é uma chave de acesso e como funciona? Um guia breve para iniciar sessão sem palavra-passe"
+description: "Uma chave de acesso permite iniciar sessão sem escrever uma palavra-passe e resiste ao phishing. Veja como funciona, porque é mais segura e onde fica guardada."
+date: 2026-11-24
+tags: [chaves de acesso, segurança, guia]
+---
+
+As chaves de acesso (passkeys) são um método de início de sessão criado para substituir as palavras-passe. Baseiam-se na norma WebAuthn, apoiada pela FIDO Alliance e pelas grandes empresas tecnológicas, e muitos sítios importantes já as suportam.
+
+## Em resumo: o que é uma chave de acesso?
+
+Uma chave de acesso é uma chave digital que usa num sítio **em vez de uma palavra-passe**. Não a escreve, não a memoriza nem a aponta em papel. Quando inicia sessão, o seu dispositivo pede-lhe para confirmar com a impressão digital, reconhecimento facial ou o bloqueio do dispositivo, e a chave trata do resto.
+
+## Como funciona?
+
+Uma chave de acesso usa criptografia de chave pública e tem duas partes:
+
+- **A chave pública** é entregue ao sítio. Mesmo que fique exposta, é inútil por si só.
+- **A chave privada** fica no seu dispositivo ou no seu gestor de palavras-passe e nunca é enviada para o sítio.
+
+Quando inicia sessão, o sítio envia um "desafio", o seu dispositivo assina-o com a chave privada e o sítio verifica a assinatura com a chave pública. Como não existe um segredo partilhado, um atacante que roube a base de dados do sítio continua sem conseguir iniciar sessão como se fosse você.
+
+## Porque é mais segura do que uma palavra-passe?
+
+1. **Resistente ao phishing:** uma chave de acesso só funciona no domínio para o qual foi criada. Não a pode entregar "por engano" a um sítio falso.
+2. **Impossível de adivinhar:** nada nela foi inventado por uma pessoa.
+3. **Nunca reutilizada:** é criada uma chave separada para cada sítio.
+
+<Callout>
+As chaves de acesso são muito mais seguras do que as palavras-passe, mas nem todos os sítios as suportam ainda. Vamos continuar a usar ambas lado a lado durante algum tempo.
+</Callout>
+
+## Onde ficam guardadas as minhas chaves de acesso?
+
+Isso depende da aplicação que utilizar. O Open Password cria chaves de acesso, inicia sessão com elas e guarda-as junto às suas palavras-passe no mesmo cofre. O cofre é cifrado no seu dispositivo e fica onde escolher: no seu navegador, num repositório privado do GitHub ou do GitLab, no seu próprio servidor WebDAV ou na aplicação para computador.
+
+## Resumo
+
+Uma chave de acesso é uma forma de iniciar sessão sem palavra-passe e resistente ao phishing. Mudar para chaves de acesso nos sítios que as suportam é uma das maneiras mais fáceis de tornar as suas contas mais seguras.

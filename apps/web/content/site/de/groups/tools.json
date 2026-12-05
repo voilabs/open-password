@@ -1,0 +1,279 @@
+{
+  "slug": "tools",
+  "title": "Tools",
+  "menuIntro": "Authentifizierungssysteme im Browser ausprobieren und testen.",
+  "metaTitle": "Kostenlose Tools zum Testen der Authentifizierung | Open Password",
+  "metaDescription": "WebAuthn-Passkey-Test, TOTP- und HOTP-Generator, JWT-Decoder, PKCE-Generator, PBKDF2-Ableitung, Passwort-Stärke und Basic Auth. Alles läuft im Browser, nichts wird gesendet.",
+  "h1": "Authentifizierung testen.",
+  "lead": "Von Passkey bis TOTP, von JWT bis PKCE: Probieren Sie Authentifizierungssysteme einzeln aus. Jedes Tool läuft in Ihrem Browser, Ihre Eingaben werden an keinen Server gesendet.",
+  "items": [
+    {
+      "slug": "webauthn-passkey-tester",
+      "title": "WebAuthn-Passkey-Test",
+      "short": "Passkey erstellen, anmelden und die Antwort Feld für Feld ansehen.",
+      "metaTitle": "WebAuthn-Passkey-Test: Registrierung und Login | Open Password",
+      "metaDescription": "Erstellen Sie im Browser einen Passkey mit WebAuthn und melden Sie sich damit an. clientDataJSON, authenticatorData-Flags, Algorithmus und Zähler auf einen Blick.",
+      "h1": "Testen Sie Ihren Passkey.",
+      "lead": "Erstellen Sie auf Ihrem Gerät einen Passkey und melden Sie sich damit an. Das Tool dekodiert die Antwort des Browsers und erklärt jedes Feld.",
+      "sections": [
+        {
+          "h": "Registrierung: navigator.credentials.create",
+          "p": "Bei der Registrierung erzeugt die Website eine zufällige Challenge, und der Browser fordert vom Authenticator des Geräts ein neues Schlüsselpaar an. Der private Schlüssel bleibt auf dem Gerät. Die Website erhält nur den öffentlichen Schlüssel und signierte Daten."
+        },
+        {
+          "h": "Anmeldung: navigator.credentials.get",
+          "p": "Bei der Anmeldung sendet die Website eine neue Challenge, und der Authenticator signiert sie mit dem privaten Schlüssel. Die Website prüft die Signatur mit dem öffentlichen Schlüssel, den sie bei der Registrierung erhalten hat. Ein Passwort kommt dabei an keiner Stelle vor."
+        },
+        {
+          "h": "Was die Flags bedeuten",
+          "p": "In authenticatorData zeigt UP, dass der Nutzer anwesend ist, UV, dass seine Identität bestätigt wurde (Fingerabdruck, PIN), und BE und BS, dass der Passkey sicherbar und synchronisiert ist."
+        }
+      ],
+      "faq": [
+        [
+          "Sendet dieses Tool meinen Passkey irgendwohin?",
+          "Nein. Registrierung und Anmeldung laufen vollständig in Ihrem Browser, die Antworten werden nur auf dieser Seite dekodiert. Eine serverseitige Prüfung findet nicht statt."
+        ],
+        [
+          "Wie lösche ich den erstellten Test-Passkey?",
+          "Löschen Sie den Passkey dort, wo Sie ihn gespeichert haben: in den Passwort-Einstellungen des Browsers, im Passwort-Manager des Telefons oder im Open-Password-Tresor."
+        ],
+        [
+          "Warum bekomme ich einen Fehler?",
+          "WebAuthn funktioniert nur über HTTPS oder auf localhost. Wenn Sie den Vorgang abbrechen oder Ihr Gerät keinen Authenticator hat, sehen Sie einen NotAllowedError."
+        ]
+      ]
+    },
+    {
+      "slug": "totp-generator",
+      "title": "TOTP-Generator",
+      "short": "Aus einem geheimen Schlüssel 6-stellige 2FA-Codes erzeugen und prüfen.",
+      "metaTitle": "TOTP-Generator und Testtool (RFC 6238) | Open Password",
+      "metaDescription": "TOTP-Code aus einem Base32-Schlüssel oder otpauth://-Link erzeugen. Intervall, Stellenzahl und Algorithmus ändern, Code prüfen. Läuft im Browser.",
+      "h1": "2FA-Codes erzeugen.",
+      "lead": "Geben Sie einen geheimen Schlüssel ein, und das Tool erzeugt den TOTP-Code, der sich alle 30 Sekunden erneuert. Ideal, um die eigene 2FA-Einrichtung zu testen.",
+      "sections": [
+        {
+          "h": "So funktioniert TOTP",
+          "p": "TOTP verbindet den geheimen Schlüssel per HMAC mit der Nummer des aktuellen Zeitfensters und kürzt das Ergebnis auf 6 Stellen. Ihr Telefon und der Server kennen denselben Schlüssel und dieselbe Uhrzeit und kommen deshalb auf denselben Code."
+        },
+        {
+          "h": "otpauth://-Links",
+          "p": "Der QR-Code, den Sie bei der 2FA-Einrichtung scannen, ist in Wahrheit ein otpauth://-Link. Er enthält den geheimen Schlüssel, den Kontonamen, die Stellenzahl und das Intervall. Das Tool kann diesen Link direkt lesen."
+        },
+        {
+          "h": "Schützen Sie Ihren geheimen Schlüssel",
+          "p": "Wer den geheimen Schlüssel kennt, kann Ihre Codes erzeugen. Dieses Tool sendet den Schlüssel nirgendwohin, aber bewahren Sie die Schlüssel Ihrer echten Konten nur in einem Tresor auf, dem Sie vertrauen."
+        }
+      ],
+      "faq": [
+        [
+          "Warum stimmt mein Code nicht mit dem auf meinem Telefon überein?",
+          "Meist gehen die Uhren der Geräte unterschiedlich. Prüfen Sie außerdem, ob Algorithmus, Stellenzahl und Intervall zur Einrichtung passen."
+        ],
+        [
+          "Welche Algorithmen werden unterstützt?",
+          "SHA-1, SHA-256 und SHA-512. Die meisten Websites verwenden SHA-1, 6 Stellen und 30 Sekunden."
+        ]
+      ]
+    },
+    {
+      "slug": "hotp-generator",
+      "title": "HOTP-Generator",
+      "short": "Zählerbasierte Einmalcodes erzeugen.",
+      "metaTitle": "HOTP-Generator (RFC 4226) | Open Password",
+      "metaDescription": "HOTP-Code aus geheimem Schlüssel und Zählerwert erzeugen und die nächsten Codes auflisten. Zählerbasierte Einmalpasswörter im Browser testen.",
+      "h1": "Codes per Zähler erzeugen.",
+      "lead": "HOTP nutzt statt der Zeit einen Zähler. Geben Sie Schlüssel und Zähler ein, und das Tool zeigt den Code für diesen Zähler und die nächsten Codes.",
+      "sections": [
+        {
+          "h": "Der Unterschied zwischen HOTP und TOTP",
+          "p": "TOTP ändert sich alle 30 Sekunden. HOTP hängt dagegen von einem Zähler ab, der bei jeder Verwendung steigt. Ein Code bleibt gültig, bis er benutzt wird."
+        },
+        {
+          "h": "Synchronisationsfenster",
+          "p": "Erzeugt das Gerät einen Code, steigt der Zähler, aber wird der Code nicht verwendet, kann der Server zurückbleiben. Server akzeptieren deshalb meist auch die nächsten Zählerwerte."
+        },
+        {
+          "h": "Wo es vorkommt",
+          "p": "HOTP begegnet Ihnen heute eher in Hardware-Schlüsseln und einigen Unternehmenssystemen. Der Algorithmus selbst ist auch die Grundlage von TOTP."
+        }
+      ],
+      "faq": [
+        [
+          "Ist HOTP oder TOTP sicherer?",
+          "Beide beruhen auf demselben HMAC. TOTP-Codes verfallen schnell, ein gestohlener Code ist deshalb nur kurz nutzbar."
+        ],
+        [
+          "Warum ist der Zähler wichtig?",
+          "Der Code wird vollständig aus Schlüssel und Zähler abgeleitet. Derselbe Zähler ergibt immer denselben Code."
+        ]
+      ]
+    },
+    {
+      "slug": "jwt-decoder",
+      "title": "JWT-Decoder",
+      "short": "Header, Payload und Ablaufzeit eines Tokens lesen.",
+      "metaTitle": "JWT-Decoder und HS256-Signaturprüfung | Open Password",
+      "metaDescription": "Header und Payload eines JSON Web Tokens dekodieren, exp, iat und nbf als lesbares Datum anzeigen und die HS256-Signatur prüfen. Das Token wird nicht gesendet.",
+      "h1": "JWT öffnen und lesen.",
+      "lead": "Fügen Sie ein JSON Web Token ein, und Header, Payload und Signatur erscheinen getrennt. Zeitangaben werden als lesbares Datum angezeigt, auf Wunsch prüfen Sie die HS256-Signatur.",
+      "sections": [
+        {
+          "h": "Drei Teile, zwei Punkte",
+          "p": "Ein JWT besteht aus drei durch Punkte getrennten Base64URL-Teilen: Der Header nennt den Algorithmus, die Payload enthält die Aussagen (Claims), und der letzte Teil trägt die Signatur über beide."
+        },
+        {
+          "h": "Die Payload ist nicht verschlüsselt",
+          "p": "Der Inhalt eines JWT ist nur kodiert, nicht verschlüsselt. Wer das Token in die Hände bekommt, kann es lesen. Legen Sie deshalb keine Passwörter oder Geheimnisse hinein."
+        },
+        {
+          "h": "Zeiten und Signatur",
+          "p": "exp zeigt den Ablauf des Tokens, iat die Ausstellungszeit und nbf den Zeitpunkt, ab dem es gültig ist. Vertrauen Sie einem Token nie, ohne die Signatur zu prüfen."
+        }
+      ],
+      "faq": [
+        [
+          "Wird mein Token an einen Server gesendet?",
+          "Nein. Dekodierung und Signaturprüfung laufen in Ihrem Browser über die Web Crypto API."
+        ],
+        [
+          "Welche Signaturen kann ich prüfen?",
+          "Das Tool prüft HS256-, HS384- und HS512-Signaturen mit einem geheimen Schlüssel. Bei Signaturen mit öffentlichem Schlüssel wie RS256 wird die Payload nur dekodiert."
+        ]
+      ]
+    },
+    {
+      "slug": "pkce-generator",
+      "title": "OAuth-PKCE-Generator",
+      "short": "code_verifier und S256-code_challenge erzeugen.",
+      "metaTitle": "OAuth-2.0-PKCE: Code Verifier und Challenge erzeugen | Open Password",
+      "metaDescription": "PKCE-code_verifier und S256-code_challenge für OAuth 2.0 und OpenID Connect erzeugen, samt Beispiel für die Autorisierungs-URL. Im Browser.",
+      "h1": "PKCE-Paar erzeugen.",
+      "lead": "Erzeugen Sie das Paar aus code_verifier und code_challenge, das Sie beim Testen eines OAuth-Ablaufs brauchen, mit einem Klick und sehen Sie, wie es in die Autorisierungsanfrage gehört.",
+      "sections": [
+        {
+          "h": "Was PKCE löst",
+          "p": "PKCE verhindert, dass jemand, der den Autorisierungscode unterwegs abfängt, ihn verwenden kann. Die App erzeugt zuerst einen geheimen Verifier und legt nur dessen Hash in die Anfrage."
+        },
+        {
+          "h": "Die S256-Transformation",
+          "p": "Die code_challenge ist der SHA-256-Hash des code_verifier in Base64URL. Beim Einlösen des Codes sendet die App den Verifier selbst, und der Server prüft, ob der Hash übereinstimmt."
+        },
+        {
+          "h": "Bei jeder Anfrage ein neues Paar",
+          "p": "Der Verifier muss für jede Autorisierungsanfrage neu und zufällig erzeugt werden. Dieses Tool erzeugt ihn mit kryptografischem Zufall und einer Länge zwischen 43 und 128 Zeichen."
+        }
+      ],
+      "faq": [
+        [
+          "Warum S256 statt der Methode plain?",
+          "Bei plain ist die Challenge der Verifier selbst und unterwegs sichtbar. S256 sollte immer bevorzugt werden."
+        ],
+        [
+          "Ist PKCE nur etwas für mobile Apps?",
+          "Nein. Aktuelle OAuth-Empfehlungen sehen PKCE für alle Clients vor, auch für Server-Anwendungen mit geheimem Schlüssel."
+        ]
+      ]
+    },
+    {
+      "slug": "pbkdf2-key-derivation",
+      "title": "PBKDF2-Schlüsselableitung",
+      "short": "Aus einem Passwort einen Schlüssel ableiten und die Wirkung der Rundenzahl messen.",
+      "metaTitle": "PBKDF2-Schlüsselableitung und Geschwindigkeitstest | Open Password",
+      "metaDescription": "PBKDF2-HMAC-SHA256-Schlüssel aus Passwort, Salt und Rundenzahl ableiten. Messen Sie, wie lange 600.000 Runden dauern und wie sehr sie Angreifer bremsen.",
+      "h1": "Die Rundenzahl spüren.",
+      "lead": "Geben Sie ein Passwort und ein Salt ein und wählen Sie die Rundenzahl. Das Tool leitet den Schlüssel ab und misst, wie lange das auf Ihrem Gerät dauert. Open Password nutzt beim Öffnen Ihres Tresors 600.000 Runden.",
+      "sections": [
+        {
+          "h": "Warum langsam gut ist",
+          "p": "PBKDF2 wiederholt dieselbe Arbeit absichtlich viele Male. Beim Öffnen Ihres Tresors merken Sie davon nichts, für einen Angreifer, der Millionen von Passwörtern ausprobiert, wird aber jeder Versuch teuer."
+        },
+        {
+          "h": "Wozu das Salt dient",
+          "p": "Das Salt sorgt dafür, dass dasselbe Passwort in jedem Tresor einen anderen Schlüssel ergibt. Vorab berechnete Tabellen sind damit nutzlos."
+        },
+        {
+          "h": "Die Rundenzahl allein reicht nicht",
+          "p": "Runden bremsen den Angriff, können ein schwaches Master-Passwort aber nicht retten. Ein langes, unvorhersehbares Master-Passwort ist immer die erste Verteidigung."
+        }
+      ],
+      "faq": [
+        [
+          "Wie viele Runden sollte ich verwenden?",
+          "OWASP empfiehlt für PBKDF2-HMAC-SHA256 mindestens 600.000 Runden. Open Password verwendet diese Zahl ebenfalls."
+        ],
+        [
+          "Sollte ich mit diesem Tool mein echtes Master-Passwort ausprobieren?",
+          "Nicht nötig. Auch wenn das Tool nichts sendet: Gewöhnen Sie sich an, Ihre echten Passwörter nicht in Testtools einzugeben."
+        ]
+      ]
+    },
+    {
+      "slug": "password-strength-checker",
+      "title": "Passwort-Stärke-Test",
+      "short": "Messen, wie widerstandsfähig ein Passwort ist.",
+      "metaTitle": "Passwort-Stärke-Test: Wie sicher ist Ihr Passwort? | Open Password",
+      "metaDescription": "Prüfen Sie Länge, Zeichenvielfalt, Wiederholungen und bekannte Muster Ihres Passworts und sehen Sie die geschätzte Knackzeit. Das Passwort bleibt im Browser.",
+      "h1": "Wie stark ist Ihr Passwort?",
+      "lead": "Geben Sie ein Passwort ein, und das Tool prüft Länge, Zeichenvielfalt, wiederholte und aufeinanderfolgende Zeichen sowie bekannte Muster.",
+      "sections": [
+        {
+          "h": "Länge zählt vor allem",
+          "p": "Jedes zusätzliche Zeichen vervielfacht die Zahl der Möglichkeiten. Ein zufälliges Passwort mit 16 Zeichen ist deutlich widerstandsfähiger als ein kompliziertes mit 8 Zeichen."
+        },
+        {
+          "h": "Muster schwächen",
+          "p": "123456, qwertz, Jahreszahlen oder wiederholte Buchstaben probieren Angreifer zuerst. Das Tool erkennt solche Muster und wertet das Passwort ab."
+        },
+        {
+          "h": "Am besten: gar nicht merken",
+          "p": "Wirklich starke Passwörter sind zufällig und kaum zu merken. Ein Passwort-Manager erzeugt für jede Website ein eigenes, zufälliges Passwort und speichert es."
+        }
+      ],
+      "faq": [
+        [
+          "Wird das eingegebene Passwort irgendwohin gesendet?",
+          "Nein. Alle Prüfungen laufen auf dieser Seite in Ihrem Browser."
+        ],
+        [
+          "Ist die Knackzeit genau?",
+          "Nein, sie ist eine grobe Schätzung. Die tatsächliche Zeit hängt von der Hardware des Angreifers ab und davon, wie die Website das Passwort speichert."
+        ]
+      ]
+    },
+    {
+      "slug": "basic-auth-generator",
+      "title": "Basic-Auth-Header",
+      "short": "Aus Benutzername und Passwort einen Authorization-Header erzeugen.",
+      "metaTitle": "HTTP-Basic-Auth-Header erzeugen und dekodieren | Open Password",
+      "metaDescription": "HTTP-Basic-Authorization-Header aus Benutzername und Passwort erzeugen oder einen vorhandenen Header dekodieren. Mit curl-Beispiel, im Browser.",
+      "h1": "Basic-Auth-Header bauen.",
+      "lead": "Geben Sie Benutzername und Passwort ein, und das Tool liefert den Authorization-Header und einen fertigen curl-Befehl. Sie können auch einen vorhandenen Header einfügen und dekodieren.",
+      "sections": [
+        {
+          "h": "Einfach, aber nicht verschlüsselt",
+          "p": "Basic Auth verbindet Benutzername und Passwort mit einem Doppelpunkt und kodiert sie mit Base64. Base64 ist keine Verschlüsselung: Jeder, der den Header sieht, kann ihn zurückwandeln."
+        },
+        {
+          "h": "Nur über HTTPS",
+          "p": "Deshalb darf Basic Auth nur über eine HTTPS-Verbindung verwendet werden. Sonst ist das Passwort im Netz im Klartext lesbar."
+        },
+        {
+          "h": "Wo es vorkommt",
+          "p": "Testumgebungen, interne Tools, manche APIs und WebDAV-Server nutzen Basic Auth. Verwenden Sie wenn möglich statt Ihres Passworts ein App-spezifisches Passwort oder ein Token."
+        }
+      ],
+      "faq": [
+        [
+          "Darf der Benutzername einen Doppelpunkt enthalten?",
+          "Nein. Basic Auth trennt am ersten Doppelpunkt, deshalb ist er im Benutzernamen nicht erlaubt. Im Passwort ist er möglich."
+        ],
+        [
+          "Machen Umlaute Probleme?",
+          "Das Tool kodiert den Text als UTF-8. Die meisten aktuellen Server lesen das korrekt."
+        ]
+      ]
+    }
+  ]
+}

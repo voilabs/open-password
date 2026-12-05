@@ -1,0 +1,36 @@
+---
+title: "Què és l'autenticació en dos passos (2FA)? Per què l'hauries d'activar avui mateix"
+description: "La 2FA protegeix el teu compte fins i tot quan es filtra la contrasenya. Com funcionen els codis de verificació, SMS davant d'aplicacions d'autenticació i per què importen els codis de recuperació."
+date: 2026-11-19
+tags: [2fa, seguretat, guia]
+---
+
+Les contrasenyes es filtren. Es roba la base de dades d'un lloc web o escrius la teva contrasenya en una pàgina falsa. L'autenticació en dos passos (2FA) és el segon pany que entra en joc aleshores: fins i tot si la teva contrasenya ha sortit a la llum, ningú no pot entrar al teu compte sense el segon pas.
+
+## Com funciona la 2FA?
+
+Quan inicies sessió, se't demana una segona prova al costat de la contrasenya. La forma més habitual és un **codi de sis dígits** que canvia cada 30 segons. Aquests codis provenen d'un estàndard anomenat TOTP: durant la configuració es comparteix una clau secreta entre el lloc web i la teva aplicació (normalment mitjançant un codi QR). A partir d'aquí, totes dues parts calculen el mateix codi amb aquesta clau i l'hora actual.
+
+## SMS o una aplicació d'autenticació?
+
+- **Els codis per SMS** són millors que res, però el teu número de telèfon es pot traspassar a una altra persona mitjançant un frau de duplicat de SIM (SIM-swap).
+- **Les aplicacions d'autenticació** (TOTP) generen codis al teu telèfon o al teu gestor de contrasenyes; no viatja res per la xarxa, així que són més segures.
+- **Les claus d'accés i les claus de seguretat** són les opcions més resistents al phishing.
+
+<Callout>
+Sempre que puguis, fes servir una aplicació d'autenticació o una clau d'accés en lloc d'SMS.
+</Callout>
+
+## No t'oblidis dels codis de recuperació
+
+Quan actives la 2FA, els llocs web solen donar-te un conjunt de **codis de recuperació**. Si perds el telèfon, aquests codis et permeten tornar a entrar al teu compte. Desa'ls en un lloc segur; les notes segures del teu gestor de contrasenyes en són un bon lloc.
+
+## La 2FA amb Open Password
+
+Open Password desa els teus codis 2FA i fins i tot els pot afegir des del codi QR de la pàgina, de manera que no hagis de treure el telèfon i escanejar-lo amb una aplicació a part. Els codis queden al costat del compte al qual pertanyen, amb el mateix xifratge. La comprovació de salut de les contrasenyes també detecta els comptes que no tenen la 2FA activada.
+
+## Resum
+
+1. Activa la 2FA als teus comptes importants (correu electrònic, banc, feina) avui mateix.
+2. Prefereix una aplicació d'autenticació o una clau d'accés abans que l'SMS.
+3. Desa els teus codis de recuperació en un lloc segur.

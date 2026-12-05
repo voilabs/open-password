@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM és PBKDF2: hogyan működik a széfedet védő titkosítás?"
+description: "Hogyan lesz a mesterjelszavadból kulcs, mire való a 600 000 kör, és hogyan védi a széfedet az AES-256-GCM – közérthetően elmagyarázva."
+date: 2026-11-03
+tags: [titkosítás, biztonság, technikai]
+---
+
+A jelszókezelőket gyakran olyan kifejezésekkel reklámozzák, mint a „katonai szintű titkosítás”, miközben alig árulják el, mit is jelent ez valójában. Az Open Password két lépésben védi a széfedet: először előállít egy kulcsot, majd titkosítja magát a széfet.
+
+## 1. lépés: kulcs előállítása a mesterjelszóból (PBKDF2)
+
+A mesterjelszavad nem közvetlenül szolgál titkosítási kulcsként. Először egy PBKDF2 nevű algoritmus alakítja át kulccsá. A PBKDF2 szándékosan **nagyon sokszor** megismétli ezt a műveletet; az Open Password esetében ez **600 000 kör**.
+
+Miért van szükség ennyire sokra? Ha egy támadó megszerzi a széffájlodat, csak annyit tehet, hogy megpróbálja kitalálni a mesterjelszavadat. Mivel minden egyes próbálkozáshoz 600 000 kört kell lefuttatnia, a másodpercenként kipróbálható tippek száma drasztikusan visszaesik. Számodra viszont ez a késleltetés észrevehetetlenül rövid marad, amikor megnyitod a széfedet.
+
+<Callout>
+Az OWASP legalább 600 000 kört javasol a PBKDF2-HMAC-SHA256 használatához. A sok kör lassítja a támadást, de önmagában nem ment meg egy gyenge mesterjelszót – a mesterjelszavadnak továbbra is hosszúnak kell lennie.
+</Callout>
+
+## 2. lépés: a széf titkosítása (AES-256-GCM)
+
+Az előállított kulccsal a széfet az **AES-256-GCM** szabvánnyal titkosítjuk:
+
+- Az **AES** a világ legelterjedtebb titkosítási szabványa.
+- A **256** a kulcs hosszát jelenti (256 bit). Mai tudásunk szerint ennek nyers erővel való feltörése a gyakorlatban kivitelezhetetlen.
+- A **GCM** mód az adatok titkosítása mellett **azt is ellenőrzi, hogy módosították-e őket**. Ha valaki belenyúl a titkosított széfbe, az a megnyitáskor azonnal kiderül.
+
+## Minden a saját eszközödön történik
+
+Mindkét lépés a te eszközödön zajlik. A tárhelyre – legyen az a böngésződ, a GitHub vagy a saját szervered – kizárólag titkosított fájlok kerülnek. A mesterjelszavad soha nem hagyja el az eszközödet, és sehol sem tárolódik.
+
+## Összefoglalás
+
+A PBKDF2 lelassítja a mesterjelszavad találgatását, az AES-256-GCM pedig olvashatatlanná és manipulációra érzékennyé teszi a széfedet. Együtt biztosítják, hogy rajtad kívül senki ne nyithassa ki.

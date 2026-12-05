@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM ve PBKDF2: kasanı koruyan şifreleme nasıl çalışır?"
+description: "Ana parolan nasıl bir anahtara dönüşür, 600.000 tur ne işe yarar ve AES-256-GCM kasanı nasıl korur? Teknik terimleri sade bir dille anlatıyoruz."
+date: 2026-11-03
+tags: [şifreleme, güvenlik, teknik]
+---
+
+Şifre yöneticileri "askeri düzeyde şifreleme" gibi laflarla tanıtılır ama ne anlama geldiği pek anlatılmaz. Open Password'ün kasayı nasıl koruduğunu iki adımda anlatalım: önce anahtar türetilir, sonra kasa şifrelenir.
+
+## 1. Adım: ana paroladan anahtar türetmek (PBKDF2)
+
+Ana parolan doğrudan şifreleme anahtarı olarak kullanılmaz. Önce PBKDF2 adlı bir algoritmayla bir anahtara dönüştürülür. PBKDF2 bu dönüşümü kasıtlı olarak **çok kez** tekrarlar; Open Password'de bu sayı **600.000 tur**.
+
+Neden bu kadar? Çünkü bir saldırgan kasa dosyanı ele geçirirse yapabileceği tek şey ana parolanı tahmin etmeye çalışmaktır. Her tahmin için 600.000 tur hesaplaması gerektiğinden saniyede deneyebileceği tahmin sayısı ciddi şekilde düşer. Senin için bu, kasanı açarken fark etmeyeceğin kadar kısa bir gecikmedir.
+
+<Callout>
+OWASP, PBKDF2-HMAC-SHA256 için en az 600.000 tur öneriyor. Turlar saldırıyı yavaşlatır, ama zayıf bir ana parolayı tek başına kurtaramaz; ana parolan yine de uzun olmalı.
+</Callout>
+
+## 2. Adım: kasayı şifrelemek (AES-256-GCM)
+
+Türetilen anahtarla kasa **AES-256-GCM** kullanılarak şifrelenir:
+
+- **AES**, dünyada en yaygın kullanılan şifreleme standardıdır.
+- **256**, anahtarın uzunluğudur (256 bit). Bugünkü bilgiyle kaba kuvvetle kırılması pratikte mümkün değildir.
+- **GCM** kipi, veriyi şifrelemenin yanında **değiştirilip değiştirilmediğini de denetler**. Biri şifreli kasaya dokunursa, açarken bu fark edilir.
+
+## Hepsi cihazında olur
+
+Bu iki adımın ikisi de cihazında yapılır. Depolamaya, ister tarayıcı ister GitHub ister kendi sunucun olsun, yalnızca şifrelenmiş dosyalar gider. Ana parolan hiçbir zaman cihazından çıkmaz ve hiçbir yerde saklanmaz.
+
+## Özet
+
+PBKDF2 ana parolanı tahmin etmeyi yavaşlatır, AES-256-GCM kasanı okunamaz ve kurcalanamaz kılar. İkisi birlikte, kasanı senden başka kimsenin açamamasını sağlar.

@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Armazenamento",
+  "menuIntro": "Escolha onde fica o cofre.",
+  "metaTitle": "Escolha onde guardar o cofre | Open Password",
+  "metaDescription": "O Open Password guarda o cofre neste navegador, no seu repositório privado do GitHub ou GitLab, num servidor WebDAV como Nextcloud ou Synology, ou na aplicação para computador.",
+  "h1": "Escolha onde fica o cofre.",
+  "lead": "Seja qual for a opção, só ficheiros cifrados lá chegam.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "Neste navegador",
+      "short": "Não vai para lado nenhum: o cofre fica neste navegador.",
+      "metaTitle": "Guardar o cofre no navegador | Open Password",
+      "metaDescription": "O Open Password pode guardar o cofre apenas neste navegador. O cofre não é enviado para lado nenhum e fica cifrado no seu dispositivo.",
+      "h1": "O cofre só neste navegador.",
+      "lead": "A opção mais simples: o cofre não vai para lado nenhum e fica, cifrado, neste navegador.",
+      "sections": [
+        {
+          "h": "Sem configuração",
+          "p": "Não é preciso conta, repositório nem servidor. Ao instalar a extensão e definir a palavra-passe mestra, o cofre é criado neste navegador."
+        },
+        {
+          "h": "Para quem é?",
+          "p": "Se trabalha num só computador e num só navegador, esta é a opção mais simples."
+        },
+        {
+          "h": "Pode mudar mais tarde",
+          "p": "Se no futuro quiser usar o cofre noutros dispositivos, pode exportá-lo e passar para outro armazenamento."
+        }
+      ],
+      "faq": [
+        [
+          "O cofre do navegador sincroniza com outros dispositivos?",
+          "Nesta opção, o cofre fica apenas neste navegador. Para vários dispositivos, pode escolher um repositório ou um servidor WebDAV."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub ou GitLab",
+      "short": "Fica no seu próprio repositório privado.",
+      "metaTitle": "Guardar o cofre de palavras-passe no GitHub ou GitLab | Open Password",
+      "metaDescription": "O Open Password pode guardar o cofre no seu repositório privado do GitHub ou do GitLab. Para o repositório só vão ficheiros cifrados.",
+      "h1": "O cofre, no seu repositório.",
+      "lead": "Guarde o cofre no seu repositório privado do GitHub ou do GitLab. Só ficheiros cifrados lá chegam.",
+      "sections": [
+        {
+          "h": "Um sítio que já usa",
+          "p": "Muitos programadores já usam o GitHub ou o GitLab. Manter o cofre num repositório privado permite levá-lo entre dispositivos sem confiar noutro serviço."
+        },
+        {
+          "h": "No repositório, só ficheiros cifrados",
+          "p": "Tudo o que vai para o repositório é primeiro cifrado no seu dispositivo. Mesmo quem tiver acesso ao repositório não consegue ler o conteúdo."
+        },
+        {
+          "h": "Confirme que o repositório é privado",
+          "p": "Apesar de os ficheiros estarem cifrados, recomendamos que guarde o cofre num repositório privado (private)."
+        }
+      ],
+      "faq": [
+        [
+          "Quem tiver acesso ao repositório pode ver as minhas palavras-passe?",
+          "Não. Para o repositório só vão ficheiros cifrados com AES-256-GCM no seu dispositivo."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "O seu servidor WebDAV",
+      "short": "No seu servidor, como Nextcloud ou Synology.",
+      "metaTitle": "Guardar o cofre no Nextcloud ou Synology | Open Password",
+      "metaDescription": "O Open Password pode guardar o cofre no seu servidor WebDAV, como Nextcloud ou Synology. Para o servidor só vão ficheiros cifrados.",
+      "h1": "O cofre, no seu servidor.",
+      "lead": "Use o seu servidor WebDAV, como Nextcloud ou Synology. O cofre fica totalmente sob o seu controlo.",
+      "sections": [
+        {
+          "h": "O que é o WebDAV?",
+          "p": "O WebDAV é um padrão muito usado para ler e escrever ficheiros num servidor. Muitos sistemas, como Nextcloud e Synology, suportam-no."
+        },
+        {
+          "h": "O seu equipamento, as suas regras",
+          "p": "O cofre fica no seu servidor e não depende da infraestrutura de uma terceira empresa."
+        },
+        {
+          "h": "No servidor, só ficheiros cifrados",
+          "p": "Mesmo sendo o seu servidor, tudo o que lá chega é primeiro cifrado no seu dispositivo."
+        }
+      ],
+      "faq": [
+        [
+          "Com que servidores WebDAV funciona?",
+          "Com servidores que suportem WebDAV, como Nextcloud e Synology."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Aplicação para computador",
+      "short": "Fica na aplicação do seu computador.",
+      "metaTitle": "Cofre de palavras-passe no computador | Open Password",
+      "metaDescription": "O Open Password pode guardar o cofre na aplicação para computador. O cofre fica cifrado no seu dispositivo.",
+      "h1": "O cofre, no seu computador.",
+      "lead": "Mantenha o cofre na aplicação Open Password do seu computador.",
+      "sections": [
+        {
+          "h": "No computador, cifrado",
+          "p": "A aplicação para computador guarda o cofre no seu computador. O cofre é cifrado no dispositivo, como sempre."
+        },
+        {
+          "h": "Independente do navegador",
+          "p": "O cofre não fica preso a um único navegador; fica na aplicação do seu computador."
+        },
+        {
+          "h": "Lado a lado com outros cofres",
+          "p": "Pode usar o cofre do computador em conjunto com os que tem noutros armazenamentos."
+        }
+      ],
+      "faq": [
+        [
+          "A aplicação para computador é paga?",
+          "Não. O Open Password é gratuito e de código aberto."
+        ]
+      ]
+    }
+  ]
+}

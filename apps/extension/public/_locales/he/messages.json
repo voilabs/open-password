@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "עריכה"
+  },
+  "genLength": {
+    "message": "אורך"
+  },
+  "settingsHeading": {
+    "message": "הגדרות"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "מנהל סיסמאות אפס-ידע בצד הלקוח עם סנכרון GitHub ואימות דו-שלבי."
+  },
+  "cmdOpenPopup": {
+    "message": "פתח את Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "מילוי אוטומטי בכרטיסייה הפעילה"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — הגדרות"
+  },
+  "cancel": {
+    "message": "ביטול"
+  },
+  "ok": {
+    "message": "אישור"
+  },
+  "close": {
+    "message": "סגור"
+  },
+  "closeWithEsc": {
+    "message": "סגור (Esc)"
+  },
+  "show": {
+    "message": "הצג"
+  },
+  "hide": {
+    "message": "הסתר"
+  },
+  "copy": {
+    "message": "העתק"
+  },
+  "copied": {
+    "message": "הועתק"
+  },
+  "save": {
+    "message": "שמור"
+  },
+  "update": {
+    "message": "עדכן"
+  },
+  "edit": {
+    "message": "ערוך"
+  },
+  "delete": {
+    "message": "מחק"
+  },
+  "reset": {
+    "message": "אפס"
+  },
+  "unlock": {
+    "message": "בטל נעילה"
+  },
+  "fill": {
+    "message": "מלא"
+  },
+  "signIn": {
+    "message": "התחבר"
+  },
+  "useThisPassword": {
+    "message": "השתמש בסיסמה זו"
+  },
+  "regenerate": {
+    "message": "צור מחדש"
+  },
+  "excludeAmbiguous": {
+    "message": "ללא תווים דומים"
+  },
+  "passwordStrengthAria": {
+    "message": "חוזק סיסמה: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "חלשה מאוד"
+  },
+  "strengthWeak": {
+    "message": "חלשה"
+  },
+  "strengthMedium": {
+    "message": "בינונית"
+  },
+  "strengthStrong": {
+    "message": "חזקה"
+  },
+  "strengthVeryStrong": {
+    "message": "חזקה מאוד"
+  },
+  "entropyBits": {
+    "message": "~$1 סיביות"
+  },
+  "inlineNoFields": {
+    "message": "לא נמצאו בדף זה שדות למילוי."
+  },
+  "inlineFilled": {
+    "message": "מולא"
+  },
+  "inlineTotpCopied": {
+    "message": "קוד ה-2FA הועתק ללוח"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · בטל נעילה"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 חשבונות"
+  },
+  "inlineNoUsername": {
+    "message": "(ללא שם משתמש)"
+  },
+  "inlineHideForSession": {
+    "message": "אל תציג עבור $1 בהפעלה זו"
+  },
+  "inlineOtherAccounts": {
+    "message": "חשבונות נוספים ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "הסיסמה עודכנה"
+  },
+  "inlineSavedToVault": {
+    "message": "נשמר בכספת"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "לעדכן את הסיסמה?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "לשמור את הסיסמה?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "סיסמה ראשית לשמירה"
+  },
+  "inlineNeverOnSite": {
+    "message": "אף פעם באתר הזה"
+  },
+  "inlineNotNow": {
+    "message": "לא עכשיו"
+  },
+  "genNoPasswordField": {
+    "message": "שדה הסיסמה לא נמצא."
+  },
+  "genTitle": {
+    "message": "הצעת סיסמה חזקה"
+  },
+  "genSubCopy": {
+    "message": "ממלא, מעתיק ללוח ושומר בהרשמה"
+  },
+  "genSubNoCopy": {
+    "message": "ממלא ושומר בהרשמה"
+  },
+  "genUsePasswordTitle": {
+    "message": "להשתמש בסיסמה זו"
+  },
+  "genFilled": {
+    "message": "מולא"
+  },
+  "genFilledAndCopied": {
+    "message": "מולא והועתק"
+  },
+  "genUse": {
+    "message": "שימוש"
+  },
+  "otpClickToFill": {
+    "message": "לחצו למילוי"
+  },
+  "otpNoCodeField": {
+    "message": "שדה הקוד לא נמצא בדף זה."
+  },
+  "otpFilled": {
+    "message": "הקוד מולא"
+  },
+  "otpTitle": {
+    "message": "קוד אימות דו-שלבי"
+  },
+  "otpMasterPwToView": {
+    "message": "סיסמה ראשית להצגת הקוד"
+  },
+  "pkSavedToVault": {
+    "message": "מפתח הגישה נשמר בכספת"
+  },
+  "pkSignedIn": {
+    "message": "התחברת עם מפתח גישה"
+  },
+  "pkSavePrompt": {
+    "message": "לשמור את מפתח הגישה?"
+  },
+  "pkSignInTitle": {
+    "message": "התחברות עם מפתח גישה"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · הכספת נעולה"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "סיסמה ראשית"
+  },
+  "pkSaveDescription": {
+    "message": "מפתח הגישה מוצפן, נשמר בכספת ומסונכרן בין כל המכשירים שלך."
+  },
+  "pkUseAnotherDevice": {
+    "message": "שימוש במכשיר אחר"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "אין בכספת מפתח גישה לאתר הזה."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "שימוש במכשיר אחר או במפתח אבטחה"
+  },
+  "totpSecondsLeft": {
+    "message": "נותרו $1 שניות"
+  },
+  "totpSecondsShort": {
+    "message": "$1 שנ׳"
+  },
+  "totpCopyCode": {
+    "message": "העתקת קוד 2FA"
+  },
+  "storageLocalTitle": {
+    "message": "המכשיר הזה"
+  },
+  "storageLocalSub": {
+    "message": "ללא סנכרון"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "מאגר פרטי"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / אירוח עצמי"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "שולחן עבודה"
+  },
+  "storageDesktopSub": {
+    "message": "סנכרון עם שרת מקומי"
+  },
+  "storageLocalNotice": {
+    "message": "הכספת נשמרת מוצפנת רק בדפדפן הזה. היא לא מסונכרנת למכשירים אחרים; ניקוי נתוני הדפדפן ימחק את הכספת."
+  },
+  "storageGithubRepoLabel": {
+    "message": "מאגר פרטי"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "אסימון מפורט"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: קריאה וכתיבה"
+  },
+  "storageBranchLabel": {
+    "message": "ענף"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "כתובת GitLab"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "פרויקט פרטי"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "אסימון גישה לפרויקט"
+  },
+  "storageGitlabTokenHint": {
+    "message": "היקף api, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "כתובת התיקייה"
+  },
+  "storageUsernameLabel": {
+    "message": "שם משתמש"
+  },
+  "storagePasswordLabel": {
+    "message": "סיסמה"
+  },
+  "storageWebdavPassHint": {
+    "message": "עדיף סיסמת אפליקציה"
+  },
+  "storageDesktopNotice": {
+    "message": "ממשיך לעבוד עם המטמון המקומי המוצפן כשאפליקציית שולחן העבודה סגורה; מסתנכרן אוטומטית כשהיא נפתחת."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "כתובת השרת המקומי"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "אסימון צימוד"
+  },
+  "storageOptionalHint": {
+    "message": "רשות"
+  },
+  "storageCurrentBadge": {
+    "message": "נוכחי"
+  },
+  "storageOriginDenied": {
+    "message": "לא ניתנה הרשאת גישה עבור $1."
+  },
+  "storageChangeTitle": {
+    "message": "שינוי האחסון"
+  },
+  "storageCurrentLabel": {
+    "message": "נוכחי:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "להעביר את הכספת לאחסון $1?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "הסנכרון יכובה; הכספת תישאר רק במכשיר הזה. העותק המוצפן באחסון הישן לא יימחק."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "כל הפריטים המוצפנים יועלו לאחסון החדש. העותק הישן לא יימחק; יהיה צורך לחבר את המכשירים האחרים לאחסון החדש."
+  },
+  "storageMoveAction": {
+    "message": "העברה"
+  },
+  "storageMasterPwHint": {
+    "message": "לאישור"
+  },
+  "storageMoving": {
+    "message": "מעביר…"
+  },
+  "storageMoveButton": {
+    "message": "העברת הכספת"
+  },
+  "resetDeviceTitle": {
+    "message": "לאפס את המכשיר הזה?"
+  },
+  "resetDeviceMsg": {
+    "message": "המטמון המקומי וההגדרות במכשיר הזה יימחקו. הכספת באחסון המרוחק לא תושפע; אפשר להתחבר מחדש עם אותן הגדרות ואותה סיסמה ראשית."
+  },
+  "vaultLocked": {
+    "message": "הכספת נעולה"
+  },
+  "desktopOnline": {
+    "message": "● שרת שולחן העבודה מחובר"
+  },
+  "desktopOffline": {
+    "message": "○ שולחן העבודה לא מקוון (מטמון מקומי)"
+  },
+  "derivingKey": {
+    "message": "יוצר מפתח (600,000 סבבי PBKDF2)…"
+  },
+  "resetThisDevice": {
+    "message": "איפוס המכשיר הזה"
+  },
+  "setupPasswordsMismatch": {
+    "message": "הסיסמאות לא תואמות."
+  },
+  "setupZeroKnowledge": {
+    "message": "מנהל סיסמאות ללא חשיפת מידע"
+  },
+  "setupStorageLocation": {
+    "message": "מיקום האחסון"
+  },
+  "setupCryptoNote": {
+    "message": "כל הנתונים מוצפנים במכשיר שלך."
+  },
+  "setupTitle": {
+    "message": "הגדרת $1"
+  },
+  "setupNewVault": {
+    "message": "כספת חדשה"
+  },
+  "setupExistingVault": {
+    "message": "כספת קיימת"
+  },
+  "setupMasterPwHint": {
+    "message": "לפחות 12 תווים"
+  },
+  "setupMasterPwConfirm": {
+    "message": "סיסמה ראשית (שוב)"
+  },
+  "setupMasterPwWarning": {
+    "message": "הסיסמה הראשית לא נשלחת לשום מקום ואי אפשר לשחזר אותה. אם תשכחו אותה, לא תהיה גישה לנתונים."
+  },
+  "setupDerivingKey": {
+    "message": "יוצר מפתח…"
+  },
+  "setupCreateVault": {
+    "message": "יצירת כספת"
+  },
+  "setupConnectVault": {
+    "message": "התחברות לכספת"
+  },
+  "healthTitle": {
+    "message": "תקינות סיסמאות"
+  },
+  "healthAnalyzedCount": {
+    "message": "נותחו $1 רשומות עם סיסמה"
+  },
+  "healthWeakTitle": {
+    "message": "סיסמאות חלשות ($1)"
+  },
+  "healthNoWeak": {
+    "message": "לא נמצאו סיסמאות חלשות."
+  },
+  "healthReusedTitle": {
+    "message": "סיסמאות בשימוש חוזר ($1 קבוצות)"
+  },
+  "healthNoReused": {
+    "message": "כל הסיסמאות ייחודיות."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 חשבונות משתמשים באותה סיסמה"
+  },
+  "healthMissing2faTitle": {
+    "message": "חסר אימות דו-שלבי ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "לכל החשבונות יש 2FA או מפתח גישה."
+  },
+  "healthEditArrow": {
+    "message": "עריכה ←"
+  },
+  "editorNotTotpQr": {
+    "message": "קוד ה-QR שנמצא אינו קוד 2FA (otpauth)."
+  },
+  "editorNoActiveTab": {
+    "message": "לא נמצאה כרטיסייה פעילה."
+  },
+  "editorTitlePlaceholder": {
+    "message": "כותרת"
+  },
+  "editorRemoveFavorite": {
+    "message": "הסרה מהמועדפים"
+  },
+  "editorAddFavorite": {
+    "message": "הוספה למועדפים"
+  },
+  "editorUsernameLabel": {
+    "message": "שם משתמש"
+  },
+  "editorGeneratePassword": {
+    "message": "יצירת סיסמה"
+  },
+  "editorWebsitesLabel": {
+    "message": "אתרים"
+  },
+  "editorWebsitesHint": {
+    "message": "כתובת אחת בכל שורה"
+  },
+  "editorTotpLabel": {
+    "message": "אימות דו-שלבי"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// או Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "סריקת QR מהמסך"
+  },
+  "editorScanQrPage": {
+    "message": "סריקת קוד QR בדף"
+  },
+  "editorPickQrPage": {
+    "message": "או בחרו QR בדף / סמנו אזור סביבו"
+  },
+  "editorNotesLabel": {
+    "message": "הערות"
+  },
+  "editorAddToVault": {
+    "message": "הוספה לכספת"
+  },
+  "filterAll": {
+    "message": "כל הפריטים"
+  },
+  "filterFav": {
+    "message": "מועדפים"
+  },
+  "filterTotp": {
+    "message": "אימות דו-שלבי"
+  },
+  "filterTrash": {
+    "message": "אשפה"
+  },
+  "sortUpdated": {
+    "message": "עודכן לאחרונה"
+  },
+  "sortTitle": {
+    "message": "לפי שם"
+  },
+  "sortCreated": {
+    "message": "תאריך יצירה"
+  },
+  "relJustNow": {
+    "message": "הרגע"
+  },
+  "detailRestore": {
+    "message": "שחזור"
+  },
+  "detailPermanentDelete": {
+    "message": "מחיקה לצמיתות"
+  },
+  "detailMore": {
+    "message": "עוד"
+  },
+  "detailCopyPassword": {
+    "message": "העתקת סיסמה"
+  },
+  "detailUsername": {
+    "message": "שם משתמש"
+  },
+  "detailPasskey": {
+    "message": "מפתח גישה"
+  },
+  "detailTotp": {
+    "message": "קוד חד-פעמי"
+  },
+  "detailPasswordStrength": {
+    "message": "חוזק הסיסמה"
+  },
+  "detailWebsite": {
+    "message": "אתר"
+  },
+  "detailOpenInNewTab": {
+    "message": "פתיחה בכרטיסייה חדשה"
+  },
+  "detailPasswordHistory": {
+    "message": "היסטוריית סיסמאות ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "לחצו להעתקה"
+  },
+  "detailLastModified": {
+    "message": "שונה לאחרונה"
+  },
+  "detailCreated": {
+    "message": "נוצר"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "למחוק את \"$1\" לצמיתות?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "להעביר את \"$1\" לאשפה?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "הפריט יימחק לצמיתות. אי אפשר לבטל פעולה זו."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "הפריט יועבר לאשפה; אפשר לשחזר אותו או למחוק אותו לצמיתות מאוחר יותר."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "העברה לאשפה"
+  },
+  "ctxFillPage": {
+    "message": "מילוי בדף"
+  },
+  "ctxCopyUsername": {
+    "message": "העתקת שם משתמש"
+  },
+  "ctxCopyTotp": {
+    "message": "העתקת קוד 2FA"
+  },
+  "ctxOpenSite": {
+    "message": "פתיחת האתר"
+  },
+  "vaultNewEntry": {
+    "message": "פריט חדש"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "חיפוש פריטים"
+  },
+  "vaultMenu": {
+    "message": "תפריט"
+  },
+  "vaultDesktopConnected": {
+    "message": "שולחן העבודה מחובר"
+  },
+  "vaultLastSync": {
+    "message": "סנכרון אחרון $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "עדיין לא סונכרן"
+  },
+  "vaultSyncNow": {
+    "message": "סנכרון עכשיו"
+  },
+  "vaultLock": {
+    "message": "נעילה"
+  },
+  "vaultSettings": {
+    "message": "הגדרות"
+  },
+  "vaultAutoSubmit": {
+    "message": "שליחה אוטומטית אחרי מילוי"
+  },
+  "vaultFilterAria": {
+    "message": "סינון"
+  },
+  "vaultTagsGroup": {
+    "message": "תגיות"
+  },
+  "vaultSortAria": {
+    "message": "מיון"
+  },
+  "vaultSortTitle": {
+    "message": "מיון: $1"
+  },
+  "vaultForThisSite": {
+    "message": "לאתר הזה"
+  },
+  "vaultResultsCount": {
+    "message": "תוצאות · $1"
+  },
+  "vaultNoMatches": {
+    "message": "אין פריטים תואמים"
+  },
+  "vaultNoEntries": {
+    "message": "אין עדיין פריטים"
+  },
+  "vaultTabGenerator": {
+    "message": "יצירת סיסמה"
+  },
+  "vaultTabSecurity": {
+    "message": "אבטחה"
+  },
+  "vaultGenSubtitle": {
+    "message": "נוצרת במכשיר שלך באקראיות קריפטוגרפית"
+  },
+  "vaultSelectEntry": {
+    "message": "בחרו פריט"
+  },
+  "vaultOrAddNew": {
+    "message": "או הוסיפו חדש עם +"
+  },
+  "optionsCloseTab": {
+    "message": "סגירת הכרטיסייה"
+  },
+  "settingsBackToVault": {
+    "message": "→ חזרה לכספת"
+  },
+  "settingsTabGeneral": {
+    "message": "כללי"
+  },
+  "settingsTabSecurity": {
+    "message": "אבטחה"
+  },
+  "settingsTabImport": {
+    "message": "ייבוא"
+  },
+  "settingsTabExport": {
+    "message": "ייצוא"
+  },
+  "settingsTabStorage": {
+    "message": "אחסון"
+  },
+  "settingsTabDevice": {
+    "message": "מכשיר"
+  },
+  "autoLockNever": {
+    "message": "עד לנעילה (כבוי)"
+  },
+  "autoLock1m": {
+    "message": "דקה אחת"
+  },
+  "autoLock5m": {
+    "message": "5 דקות"
+  },
+  "autoLock15m": {
+    "message": "15 דקות"
+  },
+  "autoLock30m": {
+    "message": "30 דקות"
+  },
+  "autoLock60m": {
+    "message": "60 דקות"
+  },
+  "clipOff": {
+    "message": "כבוי"
+  },
+  "clip15s": {
+    "message": "15 שניות"
+  },
+  "clip30s": {
+    "message": "30 שניות"
+  },
+  "clip60s": {
+    "message": "60 שניות"
+  },
+  "settingsImportEmpty": {
+    "message": "לא נמצאו בקובץ פריטים לייבוא."
+  },
+  "settingsImportSuccess": {
+    "message": "$1 רשומות יובאו בהצלחה."
+  },
+  "settingsNewPwTooShort": {
+    "message": "הסיסמה הראשית החדשה חייבת לכלול לפחות 12 תווים."
+  },
+  "settingsNewPwMismatch": {
+    "message": "הסיסמאות החדשות לא תואמות."
+  },
+  "settingsRekeySuccess": {
+    "message": "הסיסמה הראשית עודכנה והכספת הוצפנה מחדש."
+  },
+  "settingsResetMsg": {
+    "message": "המטמון המוצפן וההפעלה בדפדפן יימחקו. הכספת באחסון המרוחק (GitHub, GitLab, WebDAV או שולחן עבודה) לא תימחק; בכספת מקומית הפריטים יימחקו לצמיתות."
+  },
+  "settingsResetConfirm": {
+    "message": "איפוס המכשיר"
+  },
+  "settingsLocalVault": {
+    "message": "כספת מקומית"
+  },
+  "settingsTheme": {
+    "message": "ערכת נושא"
+  },
+  "settingsThemeAuto": {
+    "message": "אוטומטי"
+  },
+  "settingsThemeDark": {
+    "message": "כהה"
+  },
+  "settingsThemeLight": {
+    "message": "בהיר"
+  },
+  "settingsAutofill": {
+    "message": "מילוי אוטומטי"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "מילוי פרטי התחברות"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "מילוי מהיר של שמות משתמש וסיסמאות שמורים דרך הכרטיס בדף."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "מילוי 2FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "הצעה אוטומטית של קודים חד-פעמיים בשדות אימות דו-שלבי."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "העתקה אוטומטית של קוד 2FA"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "העתקת קוד ה-2FA ללוח אחרי מילוי ההתחברות, אם קיים."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "לחיצה אוטומטית על כפתור ההתחברות אחרי מילוי שם המשתמש והסיסמה."
+  },
+  "settingsAutoSave": {
+    "message": "שמירה אוטומטית"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "הצגת בקשה לשמירה ולעדכון"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "לשאול על שמירה בכספת כשמזוהה התחברות חדשה או שינוי סיסמה."
+  },
+  "settingsAutoSuggest": {
+    "message": "הצעות סיסמה"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "הצעת סיסמאות בטופסי הרשמה"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "הצגת כרטיס מחולל הסיסמאות החזקות בשדות סיסמה חדשה."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "העתקת הסיסמה שנוצרה"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "העתקה אוטומטית ללוח של סיסמאות שהמחולל בדף מילא."
+  },
+  "settingsPasskeys": {
+    "message": "מפתחות גישה"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "שמירת מפתחות גישה"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "הצעה לשמור בכספת כשאתר מבקש ליצור מפתח גישה חדש."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "התחברות עם מפתח גישה"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "הצעת אימות בלחיצה אחת עם מפתחות גישה שמורים."
+  },
+  "settingsAppearance": {
+    "message": "מראה"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "הצגת סמלי אתרים (favicon)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "הצגת סמלי אתרים מהמטמון המקומי של הדפדפן."
+  },
+  "settingsPauseListTitle": {
+    "message": "רשימת השהיה"
+  },
+  "settingsPauseListSub": {
+    "message": "דומיינים שבהם לא פועלים מילוי אוטומטי, הצעות ושמירה אוטומטית"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "הוספת דומיין"
+  },
+  "settingsRemoveHostAria": {
+    "message": "הסר את $1"
+  },
+  "settingsShortcuts": {
+    "message": "קיצורי מקלדת"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "לא הוקצה"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "הגדרת קיצורים"
+  },
+  "settingsAutoLock": {
+    "message": "נעילה אוטומטית"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "הכספת נשארת פתוחה עד שתנעלו אותה (גם אם הדפדפן נסגר)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "הכספת ננעלת אוטומטית אחרי זמן חוסר הפעילות שהוגדר."
+  },
+  "settingsAutoLockAria": {
+    "message": "זמן עד נעילה אוטומטית"
+  },
+  "settingsClipboardClear": {
+    "message": "ניקוי אוטומטי של הלוח"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "סיסמאות וקודי TOTP שהועתקו יוסרו מהלוח בתום הזמן."
+  },
+  "settingsClipboardClearAria": {
+    "message": "זמן עד ניקוי הלוח"
+  },
+  "settingsChangeMasterPw": {
+    "message": "שינוי הסיסמה הראשית"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "הסיסמה הראשית הנוכחית"
+  },
+  "settingsNewMasterPw": {
+    "message": "סיסמה ראשית חדשה"
+  },
+  "settingsNewPwRepeat": {
+    "message": "סיסמה חדשה (שוב)"
+  },
+  "settingsImportTitle": {
+    "message": "ייבוא ממנהל סיסמאות אחר"
+  },
+  "settingsImportDesc": {
+    "message": "בחרו קובץ ייצוא מ-Proton Pass (CSV או JSON לא מוצפן), Bitwarden, Chrome / Edge או Open Password. קודי TOTP ותגיות מיובאים אוטומטית."
+  },
+  "settingsChooseFile": {
+    "message": "בחירת קובץ (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "ייצוא כספת ($1 רשומות)"
+  },
+  "settingsExportDesc": {
+    "message": "כל הפריטים יורדים כקובץ CSV או JSON לא מוצפן. שמרו את הקובץ במקום בטוח."
+  },
+  "settingsDownloadCsv": {
+    "message": "הורדה כ-CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "הורדה כ-JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "אחסון וסנכרון"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "אפשר להעביר את הכספת ל-GitHub, GitLab, WebDAV, שולחן עבודה או אחסון מקומי."
+  },
+  "settingsDangerZone": {
+    "message": "אזור מסוכן"
+  },
+  "settingsResetDesc": {
+    "message": "מנקה את המטמון המקומי ואת התצורה השמורה בדפדפן."
+  },
+  "errMasterPwMin": {
+    "message": "הסיסמה הראשית חייבת לכלול לפחות 12 תווים."
+  },
+  "errLocalOnlyNew": {
+    "message": "אפשר להשתמש באפשרות \"המכשיר הזה\" רק כשיוצרים כספת חדשה."
+  },
+  "errNoWriteAccess": {
+    "message": "לחשבון זה אין הרשאת כתיבה לאחסון."
+  },
+  "errNoWriteAccessNew": {
+    "message": "לחשבון זה אין הרשאת כתיבה לאחסון החדש."
+  },
+  "errTargetVaultExists": {
+    "message": "באחסון שנבחר כבר קיימת כספת. בחרו מאגר או תיקייה ריקים."
+  },
+  "errEntryNotFound": {
+    "message": "הפריט לא נמצא."
+  },
+  "errTabUrlReadFailed": {
+    "message": "לא ניתן לקרוא את כתובת הכרטיסייה. רעננו את הדף ונסו שוב."
+  },
+  "errEntrySiteMismatch": {
+    "message": "פריט זה לא תואם לכתובת האתר הנוכחי."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "מטעמי אבטחה, מילוי אוטומטי פועל רק בדפי HTTPS."
+  },
+  "errPasskeyNotFound": {
+    "message": "מפתח הגישה לא נמצא."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "מפתח גישה זה לא נמצא ברשימה המותרת של האתר."
+  },
+  "errPageNotAutofillable": {
+    "message": "אי אפשר למלא בדף זה."
+  },
+  "errAutoLockRange": {
+    "message": "הערך חייב להיות 0 (כבוי) או בין 1 ל-240 דקות."
+  },
+  "errClipboardRange": {
+    "message": "הערך חייב להיות 0 (כבוי) או בין 10 ל-300 שניות."
+  },
+  "errInvalidDomain": {
+    "message": "הזינו דומיין תקין (למשל example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "לפריט זה אין 2FA."
+  },
+  "errQrNotFoundInArea": {
+    "message": "לא נמצא קוד QR באזור שנבחר."
+  },
+  "errQrCaptureFailed": {
+    "message": "לא ניתן לצלם את המסך. לחצו על סמל התוסף ונסו שוב."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "לא ניתן לצלם את הדף הזה. (לא פועל בדפים הפנימיים של Chrome.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "נתוני צילום המסך לא תקינים."
+  },
+  "errBackgroundNoResponse": {
+    "message": "שירות הרקע לא מגיב."
+  },
+  "qrPickerTip": {
+    "message": "לחץ על קוד ה-QR או סמן אזור · Esc לביטול"
+  },
+  "vaultDefaultName": {
+    "message": "אישי"
+  },
+  "errVaultDefaultRemove": {
+    "message": "אפשר להסיר את הכספת הראשונה רק באיפוס המכשיר."
+  },
+  "vaultsTitle": {
+    "message": "כספות"
+  },
+  "vaultsAdd": {
+    "message": "הוספת כספת"
+  },
+  "vaultsAddHint": {
+    "message": "חברו כספת נוספת, למשל כספת צוות שמשותפת באותו אחסון."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "שם הכספת, למשל צוות"
+  },
+  "vaultsRemove": {
+    "message": "הסרה מהמכשיר הזה"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "להסיר את \"$NAME$\" מהמכשיר הזה? הנתונים באחסון לא יימחקו.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "שינוי שם"
+  },
+  "vaultsNotSetUp": {
+    "message": "לא הוגדרה"
+  },
+  "vaultsCancelAdd": {
+    "message": "ביטול"
+  },
+  "vaultsActive": {
+    "message": "פעילה"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "חיפוש בכל הכספות"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "במעבר בין כספות, האחרות נשארות פתוחות ופרטי ההתחברות ממולאים מכל הכספות הפתוחות."
+  },
+  "inlineSaveLogin": {
+    "message": "שמירת התחברות"
+  },
+  "inlineUpdateLogin": {
+    "message": "עדכון התחברות"
+  },
+  "inlineVault": {
+    "message": "כספת"
+  },
+  "inlinePasswordLabel": {
+    "message": "סיסמה"
+  },
+  "inlineMoreOptions": {
+    "message": "אפשרויות נוספות"
+  },
+  "vaultsAll": {
+    "message": "הכול"
+  },
+  "vaultsOpen": {
+    "message": "פתוחה"
+  },
+  "vaultsLocked": {
+    "message": "נעולה"
+  },
+  "vaultsCount": {
+    "message": "$1 פריטים"
+  },
+  "vaultsSwitchTo": {
+    "message": "מעבר"
+  },
+  "vaultsSettingsDesc": {
+    "message": "כספות שמחוברות למכשיר הזה. פריטים חדשים נשמרים בכספת ברירת המחדל, אלא אם תבחרו אחרת. לכל כספת אחסון וסיסמה ראשית משלה; כל שאר ההגדרות משותפות."
+  },
+  "vaultsBehavior": {
+    "message": "התנהגות"
+  },
+  "vaultsCountDevice": {
+    "message": "$1 כספות במכשיר הזה"
+  },
+  "vaultsDefault": {
+    "message": "ברירת מחדל"
+  },
+  "vaultsMakeDefault": {
+    "message": "הגדרה כברירת מחדל"
+  },
+  "pkSaveTo": {
+    "message": "שמירת מפתח גישה"
+  },
+  "inlineAccount": {
+    "message": "חשבון"
+  },
+  "inlineSite": {
+    "message": "אתר"
+  },
+  "detailEmail": {
+    "message": "אימייל"
+  },
+  "editorPasskeysLabel": {
+    "message": "מפתחות גישה"
+  },
+  "editorPasskeysHint": {
+    "message": "ההסרה נכנסת לתוקף בשמירה. כדי להוסיף, פתחו את האתר וצרו מפתח גישה בהגדרות החשבון; הוא יישמר כאן אוטומטית."
+  },
+  "editorPasskeysEmpty": {
+    "message": "אין מפתחות גישה לחשבון זה"
+  },
+  "editorPasskeyRemove": {
+    "message": "הסרת מפתח גישה"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "מפתח גישה זה לא יעבוד יותר עבור $1 דרך Open Password. הסירו אותו גם בהגדרות החשבון באתר."
+  },
+  "editorPasskeyAdd": {
+    "message": "פתיחת האתר להוספת מפתח גישה"
+  },
+  "emptyVaultTitle": {
+    "message": "ריקון הכספת"
+  },
+  "emptyVaultDesc": {
+    "message": "מוחק לצמיתות את כל הפריטים בכספת, כולל האשפה. גם האחסון המסונכרן מתרוקן."
+  },
+  "emptyVaultButton": {
+    "message": "ריקון…"
+  },
+  "emptyStepWarn": {
+    "message": "אזהרה"
+  },
+  "emptyStepName": {
+    "message": "שם הכספת"
+  },
+  "emptyStepPassword": {
+    "message": "סיסמה ראשית"
+  },
+  "emptyWarn1": {
+    "message": "כל פרטי ההתחברות, ההערות, קודי ה-2FA ומפתחות הגישה בכספת יימחקו לצמיתות."
+  },
+  "emptyWarn2": {
+    "message": "המחיקה מסונכרנת לאחסון, כך שגם מכשירים אחרים וחברי צוות יאבדו את הפריטים האלה."
+  },
+  "emptyWarn3": {
+    "message": "אי אפשר לבטל זאת. אם ייתכן שתצטרכו משהו, ייצאו גיבוי קודם."
+  },
+  "emptyTypeName": {
+    "message": "כדי להמשיך, הקלידו את שם הכספת: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "הזינו את הסיסמה הראשית של $1 לאישור."
+  },
+  "emptyNext": {
+    "message": "הבא"
+  },
+  "emptyConfirm": {
+    "message": "ריקון הכספת"
+  },
+  "emptyNameMismatch": {
+    "message": "שם הכספת לא תואם."
+  },
+  "emptyVaultDone": {
+    "message": "הכספת רוקנה."
+  },
+  "settingsRefreshFavicons": {
+    "message": "רענון סמלי אתרים"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "טוען מחדש את סמלי האתרים. הם מגיעים מהמטמון של Chrome; אם סמל עדיין חסר, בקרו באתר פעם אחת."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "סמלי האתרים רועננו."
+  },
+  "settingsLanguage": {
+    "message": "שפה"
+  },
+  "settingsLanguageDesc": {
+    "message": "שפת ממשק התוסף."
+  },
+  "settingsLanguageAuto": {
+    "message": "אוטומטי (שפת הדפדפן)"
+  }
+}

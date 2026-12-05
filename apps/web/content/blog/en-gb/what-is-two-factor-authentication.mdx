@@ -1,0 +1,36 @@
+---
+title: "What is two-factor authentication (2FA)? Why you should turn it on today"
+description: "2FA protects your account even when your password leaks. How verification codes work, SMS versus authenticator apps, and why recovery codes matter."
+date: 2026-11-19
+tags: [2fa, security, guide]
+---
+
+Passwords leak. A site's database gets stolen, or you type your password into a fake page. Two-factor authentication (2FA) is the second lock that kicks in then: even if your password is out, nobody gets into your account without the second step.
+
+## How does 2FA work?
+
+When you sign in, a second proof is asked for next to your password. The most common form is a **six-digit code** that changes every 30 seconds. These codes come from a standard called TOTP: during setup a secret key is shared between the site and your app (usually through a QR code). After that both sides compute the same code from that key and the current time.
+
+## SMS or an authenticator app?
+
+- **SMS codes** are better than nothing, but your phone number can be moved to someone else through SIM-swap fraud.
+- **Authenticator apps** (TOTP) generate codes on your phone or in your password manager; nothing travels over the network, so they are safer.
+- **Passkeys and security keys** are the most phishing-resistant options.
+
+<Callout>
+Where you can, use an authenticator app or a passkey instead of SMS.
+</Callout>
+
+## Don't forget recovery codes
+
+When you turn on 2FA, sites usually give you a set of **recovery codes**. If you lose your phone, these get you back into your account. Keep them somewhere safe; your password manager's secure notes are a good place.
+
+## 2FA with Open Password
+
+Open Password stores your 2FA codes and can even add them from the QR code on the page, so you don't need to pull out your phone and scan it with a separate app. The codes sit next to the account they belong to, with the same encryption. The password health check also finds accounts that don't have 2FA turned on.
+
+## Summary
+
+1. Turn on 2FA for your important accounts (email, bank, work) today.
+2. Prefer an authenticator app or a passkey over SMS.
+3. Keep your recovery codes somewhere safe.

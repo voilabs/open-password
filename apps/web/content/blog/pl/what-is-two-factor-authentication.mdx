@@ -1,0 +1,36 @@
+---
+title: "Czym jest uwierzytelnianie dwuskładnikowe (2FA)? Dlaczego warto włączyć je już dziś"
+description: "2FA chroni Twoje konto nawet wtedy, gdy hasło wycieknie. Jak działają kody weryfikacyjne, SMS kontra aplikacja uwierzytelniająca i dlaczego kody zapasowe są ważne."
+date: 2026-11-19
+tags: [2fa, bezpieczeństwo, poradnik]
+---
+
+Hasła wyciekają. Baza danych strony zostaje wykradziona albo wpisujesz hasło na fałszywej stronie. Uwierzytelnianie dwuskładnikowe (2FA) to drugi zamek, który włącza się właśnie wtedy: nawet jeśli Twoje hasło jest znane, nikt nie wejdzie na konto bez drugiego kroku.
+
+## Jak działa 2FA?
+
+Podczas logowania oprócz hasła wymagane jest drugie potwierdzenie. Najpopularniejszą formą jest **sześciocyfrowy kod**, który zmienia się co 30 sekund. Kody te pochodzą ze standardu o nazwie TOTP: podczas konfiguracji strona i aplikacja wymieniają się tajnym kluczem (zazwyczaj za pomocą kodu QR). Następnie obie strony wyliczają ten sam kod z tego klucza i aktualnego czasu.
+
+## SMS czy aplikacja uwierzytelniająca?
+
+- **Kody SMS** są lepsze niż nic, ale Twój numer telefonu może zostać przejęty przez oszustwo typu SIM-swap.
+- **Aplikacje uwierzytelniające** (TOTP) generują kody na telefonie lub w menedżerze haseł; nic nie podróżuje przez sieć komórkową, więc są bezpieczniejsze.
+- **Klucze dostępu i klucze sprzętowe** to opcje najbardziej odporne na phishing.
+
+<Callout>
+Tam, gdzie to możliwe, zamiast SMS-ów korzystaj z aplikacji uwierzytelniającej lub klucza dostępu.
+</Callout>
+
+## Nie zapomnij o kodach zapasowych
+
+Gdy włączasz 2FA, serwisy zazwyczaj podają zestaw **kodów zapasowych** (recovery codes). Jeśli zgubisz telefon, pozwolą Ci one odzyskać dostęp do konta. Trzymaj je w bezpiecznym miejscu — bezpieczne notatki w menedżerze haseł świetnie się do tego nadają.
+
+## 2FA w Open Password
+
+Open Password przechowuje Twoje kody 2FA, a nawet potrafi dodać je z kodu QR widocznego na stronie, dzięki czemu nie musisz wyjmować telefonu i skanować go osobną aplikacją. Kody znajdują się obok konta, do którego należą, z tym samym szyfrowaniem. Sprawdzanie bezpieczeństwa haseł wykrywa również konta, które nie mają włączonego 2FA.
+
+## Podsumowanie
+
+1. Włącz 2FA na swoich najważniejszych kontach (poczta, bank, praca) już dziś.
+2. Wybieraj aplikację uwierzytelniającą lub klucz dostępu zamiast SMS-a.
+3. Przechowuj kody zapasowe w bezpiecznym miejscu.

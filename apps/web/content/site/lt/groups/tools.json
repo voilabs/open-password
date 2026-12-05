@@ -1,0 +1,279 @@
+{
+  "slug": "tools",
+  "title": "Įrankiai",
+  "menuIntro": "Išbandykite autentifikavimo sistemas savo naršyklėje.",
+  "metaTitle": "Nemokami autentifikavimo testavimo įrankiai | Open Password",
+  "metaDescription": "WebAuthn prieigos raktų tikrintuvas, TOTP ir HOTP kodų generatoriai, JWT dekoderis, PKCE generatorius, PBKDF2 rakto išvedimas, slaptažodžio stiprumo ir Basic Auth įrankiai. Visi veikia naršyklėje, niekas nesiunčiama.",
+  "h1": "Išbandykite autentifikavimą.",
+  "lead": "Nuo prieigos raktų iki TOTP, nuo JWT iki PKCE – išbandykite autentifikavimo sistemas po vieną. Kiekvienas įrankis veikia jūsų naršyklėje, ir niekas, ką įvedate, nepatenka į serverį.",
+  "items": [
+    {
+      "slug": "webauthn-passkey-tester",
+      "title": "WebAuthn prieigos raktų tikrintuvas",
+      "short": "Sukurkite prieigos raktą, prisijunkite ir išnagrinėkite atsaką laukas po lauko.",
+      "metaTitle": "WebAuthn prieigos raktų testavimo įrankis: išbandykite registraciją ir prisijungimą | Open Password",
+      "metaDescription": "Sukurkite prieigos raktą naudodami WebAuthn savo naršyklėje ir prisijunkite juo. Iškart matykite clientDataJSON, authenticatorData žymas, algoritmą ir skaitiklį.",
+      "h1": "Išbandykite savo prieigos raktą.",
+      "lead": "Sukurkite prieigos raktą savo įrenginyje, o tada juo prisijunkite. Įrankis dekoduoja naršyklės grąžintą atsaką ir paaiškina kiekvieną lauką.",
+      "sections": [
+        {
+          "h": "Registracija: navigator.credentials.create",
+          "p": "Registruojantis svetainė sugeneruoja atsitiktinį iššūkį, o naršyklė paprašo jūsų įrenginio autentifikatoriaus sukurti naują raktų porą. Privatusis raktas lieka įrenginyje; svetainei perduodamas tik viešasis raktas ir pasirašyti duomenys."
+        },
+        {
+          "h": "Prisijungimas: navigator.credentials.get",
+          "p": "Prisijungiant svetainė atsiunčia naują iššūkį, o autentifikatorius jį pasirašo privačiuoju raktu. Svetainė patikrina parašą naudodama registracijos metu gautą viešąjį raktą. Jokio slaptažodžio nereikia nei viename žingsnyje."
+        },
+        {
+          "h": "Ką reiškia žymos",
+          "p": "Lauke authenticatorData žyma UP reiškia, kad naudotojas dalyvauja, UV reiškia, kad jo tapatybė buvo patvirtinta (piršto atspaudu, PIN), o BE ir BS reiškia, kad prieigos raktas tinkamas atsarginei kopijai ir ji yra sukurta, t. y. sinchronizuojama."
+        }
+      ],
+      "faq": [
+        [
+          "Ar šis įrankis kur nors siunčia mano prieigos raktą?",
+          "Ne. Registracija ir prisijungimas vyksta tik jūsų naršyklėje, o atsakai dekoduojami tik šiame puslapyje. Serverio pusėje joks tikrinimas nevyksta."
+        ],
+        [
+          "Kaip ištrinti sukurtą bandomąjį prieigos raktą?",
+          "Galite jį ištrinti ten, kur išsaugojote: naršyklės slaptažodžių nustatymuose, telefono slaptažodžių tvarkyklėje arba savo Open Password saugykloje."
+        ],
+        [
+          "Kodėl gaunu klaidą?",
+          "WebAuthn veikia tik per HTTPS arba localhost. Jei atšaukiate operaciją arba jūsų įrenginyje nėra autentifikatoriaus, matysite klaidą NotAllowedError."
+        ]
+      ]
+    },
+    {
+      "slug": "totp-generator",
+      "title": "TOTP kodų generatorius",
+      "short": "Sugeneruokite ir patikrinkite 6 skaitmenų 2FA kodą iš slaptojo rakto.",
+      "metaTitle": "TOTP kodų generatorius ir testavimo įrankis (RFC 6238) | Open Password",
+      "metaDescription": "Sugeneruokite TOTP kodą iš Base32 slaptojo rakto arba otpauth:// nuorodos. Keiskite periodą, skaitmenų skaičių bei algoritmą ir patikrinkite kodą. Veikia jūsų naršyklėje.",
+      "h1": "Generuokite 2FA kodus.",
+      "lead": "Įveskite slaptąjį raktą ir įrankis sugeneruos TOTP kodą, kuris atnaujinamas kas 30 sekundžių. Puikiai tinka jūsų pačių 2FA sąrankai išbandyti.",
+      "sections": [
+        {
+          "h": "Kaip veikia TOTP",
+          "p": "TOTP sujungia slaptąjį raktą su dabartinio laiko žingsnio numeriu naudodamas HMAC ir sutrumpina rezultatą iki 6 skaitmenų. Jūsų telefonas ir serveris žino tą patį raktą ir tą patį laiką, todėl gauna tą patį kodą."
+        },
+        {
+          "h": "otpauth:// nuorodos",
+          "p": "QR kodas, kurį nuskaitote nustatydami 2FA, iš tikrųjų yra otpauth:// nuoroda. Joje yra slaptasis raktas, paskyros pavadinimas, skaitmenų skaičius ir periodas. Įrankis gali perskaityti šią nuorodą tiesiogiai."
+        },
+        {
+          "h": "Saugokite savo slaptąjį raktą",
+          "p": "Bet kas, žinantis slaptąjį raktą, gali sugeneruoti jūsų kodus. Šis įrankis rakto niekur nesiunčia, tačiau tikrų paskyrų raktus laikykite tik patikimoje saugykloje."
+        }
+      ],
+      "faq": [
+        [
+          "Kodėl mano kodas nesutampa su esančiu telefone?",
+          "Dažniausiai skiriasi įrenginių laikrodžiai. Taip pat įsitikinkite, kad algoritmas, skaitmenų skaičius ir periodas sutampa su nustatymu."
+        ],
+        [
+          "Kurie algoritmai palaikomi?",
+          "SHA-1, SHA-256 ir SHA-512. Dauguma svetainių naudoja SHA-1, 6 skaitmenis ir 30 sekundžių."
+        ]
+      ]
+    },
+    {
+      "slug": "hotp-generator",
+      "title": "HOTP kodų generatorius",
+      "short": "Generuokite skaitikliu pagrįstus vienkartinius kodus.",
+      "metaTitle": "HOTP kodų generatorius (RFC 4226) | Open Password",
+      "metaDescription": "Sugeneruokite HOTP kodą iš slaptojo rakto ir skaitiklio reikšmės bei pamatykite kitus kodus. Išbandykite skaitikliu pagrįstus vienkartinius slaptažodžius naršyklėje.",
+      "h1": "Generuokite kodus su skaitikliu.",
+      "lead": "HOTP vietoj laiko naudoja skaitiklį. Įveskite raktą bei skaitiklį ir įrankis parodys kodą šiam skaitikliui bei kelis kitus.",
+      "sections": [
+        {
+          "h": "Skirtumas tarp HOTP ir TOTP",
+          "p": "TOTP keičiasi kas 30 sekundžių. HOTP priklauso nuo skaitiklio, kuris didėja po kiekvieno panaudojimo, o kodas galioja tol, kol jį panaudojate."
+        },
+        {
+          "h": "Pakartotinio sinchronizavimo langas",
+          "p": "Kiekvieną kartą įrenginiui sugeneravus kodą skaitiklis padidėja, tačiau jei kodas nepanaudojamas, serveris gali atsilikti. Todėl serveriai paprastai priima ir kelis kitus skaitiklius."
+        },
+        {
+          "h": "Kur tai naudojama",
+          "p": "Šiandien HOTP dažniausiai sutinkamas aparatiniuose raktuose ir kai kuriose įmonių sistemose. Pats algoritmas taip pat yra TOTP pagrindas."
+        }
+      ],
+      "faq": [
+        [
+          "Kas saugiau – HOTP ar TOTP?",
+          "Abiejų pagrindas yra tas pats HMAC. TOTP kodai greitai nustoja galioti, todėl pavogtas kodas tinka trumpesnį laiką."
+        ],
+        [
+          "Kodėl svarbus skaitiklis?",
+          "Kodas išvedamas tik iš rakto ir skaitiklio. Tas pats skaitiklis visada duoda tą patį kodą."
+        ]
+      ]
+    },
+    {
+      "slug": "jwt-decoder",
+      "title": "JWT dekoderis",
+      "short": "Perskaitykite prieigos rakto antraštę, naudingąjį krūvį ir galiojimą.",
+      "metaTitle": "JWT dekoderis ir HS256 parašo patikra | Open Password",
+      "metaDescription": "Dekoduokite JSON Web Token antraštę ir naudingąjį krūvį, paverskite exp, iat ir nbf į įskaitomas datas ir patikrinkite HS256 parašą slaptuoju raktu. Prieigos raktas niekur nesiunčiamas.",
+      "h1": "Atverkite ir perskaitykite JWT.",
+      "lead": "Įklijuokite JSON Web Token ir atskirai matykite antraštę, naudingąjį krūvį bei parašą. Laikai paverčiami įskaitomomis datomis, o jei norite, galite patikrinti ir HS256 parašą.",
+      "sections": [
+        {
+          "h": "Trys dalys, du taškai",
+          "p": "JWT yra trys Base64URL dalys, atskirtos taškais: antraštėje laikomas algoritmas, naudingajame krūvyje – teiginiai (claims), o paskutinėje dalyje – parašas pirmųjų dviejų dalių pagrindu."
+        },
+        {
+          "h": "Naudingasis krūvis nėra užšifruotas",
+          "p": "JWT naudingasis krūvis yra tik užkoduotas, ne užšifruotas. Bet kas, gavęs prieigos raktą, gali jį perskaityti, todėl niekada nedėkite į vidų slaptažodžių ar paslapčių."
+        },
+        {
+          "h": "Laikai ir parašas",
+          "p": "exp rodo, kada prieigos raktas nustoja galioti, iat – kada jis išduotas, o nbf – nuo kada tampa galiojančiu. Niekada nepasitikėkite prieigos raktu nepatikrinę jo parašo."
+        }
+      ],
+      "faq": [
+        [
+          "Ar mano prieigos raktas siunčiamas į serverį?",
+          "Ne. Dekodavimas ir parašo tikrinimas vyksta jūsų naršyklėje, naudojant Web Crypto API."
+        ],
+        [
+          "Kuriuos parašus galiu patikrinti?",
+          "Šis įrankis slaptuoju raktu patikrina HS256, HS384 ir HS512 parašus. Viešojo rakto parašams, pavyzdžiui, RS256, naudingasis krūvis tik dekoduojamas."
+        ]
+      ]
+    },
+    {
+      "slug": "pkce-generator",
+      "title": "OAuth PKCE generatorius",
+      "short": "Sugeneruokite code_verifier ir S256 code_challenge.",
+      "metaTitle": "OAuth 2.0 PKCE code verifier ir challenge generatorius | Open Password",
+      "metaDescription": "Sugeneruokite PKCE code_verifier ir S256 code_challenge, skirtus OAuth 2.0 ir OpenID Connect. Su pavyzdiniu autorizavimo URL, jūsų naršyklėje.",
+      "h1": "Sugeneruokite PKCE porą.",
+      "lead": "Vienu spustelėjimu sugeneruokite code_verifier ir code_challenge porą, kurios reikia testuojant OAuth eigą, ir pažiūrėkite, kaip ji patenka į autorizavimo užklausą.",
+      "sections": [
+        {
+          "h": "Ką išsprendžia PKCE",
+          "p": "PKCE neleidžia perėmusiam autorizavimo kodą asmeniui juo pasinaudoti. Programa pirmiausia sugeneruoja slaptą tikrintuvą (verifier) ir į užklausą įdeda tik jo maišos reikšmę."
+        },
+        {
+          "h": "S256 transformacija",
+          "p": "code_challenge yra code_verifier SHA-256 maišos Base64URL forma. Keisdama kodą programa išsiunčia patį tikrintuvą, o serveris patikrina, ar maišos sutampa."
+        },
+        {
+          "h": "Nauja pora kiekvienai užklausai",
+          "p": "Tikrintuvas turėtų būti sugeneruojamas iš naujo ir atsitiktinai kiekvienai autorizavimo užklausai. Šis įrankis jį generuoja naudodamas kriptografinį atsitiktinumą, nuo 43 iki 128 simbolių ilgio."
+        }
+      ],
+      "faq": [
+        [
+          "Kodėl S256, o ne plain metodas?",
+          "Naudojant plain metodą, iššūkis yra pats tikrintuvas ir gali būti matomas perdavimo metu. Visais atvejais reikėtų rinktis S256."
+        ],
+        [
+          "Ar PKCE skirtas tik mobiliosioms programėlėms?",
+          "Ne. Dabartinės OAuth rekomendacijos pataria naudoti PKCE visiems klientams, įskaitant serverio programas, turinčias kliento paslaptį."
+        ]
+      ]
+    },
+    {
+      "slug": "pbkdf2-key-derivation",
+      "title": "PBKDF2 rakto išvedimas",
+      "short": "Išveskite raktą iš slaptažodžio ir išmatuokite ciklų skaičiaus poveikį.",
+      "metaTitle": "PBKDF2 rakto išvedimas ir spartos testas | Open Password",
+      "metaDescription": "Išveskite PBKDF2-HMAC-SHA256 raktą iš slaptažodžio, druskos ir ciklų skaičiaus. Išmatuokite, kiek jūsų įrenginyje užtrunka 600 000 ciklų, ir pamatykite, kiek jie sulėtina užpuoliką.",
+      "h1": "Pajuskite ciklų skaičių.",
+      "lead": "Įveskite slaptažodį bei druską ir pasirinkite ciklų skaičių. Įrankis išves raktą ir išmatuos, kiek tai užtrunka jūsų įrenginyje. Open Password tai atlieka su 600 000 ciklų atrakindama jūsų saugyklą.",
+      "sections": [
+        {
+          "h": "Kodėl lėtai yra gerai",
+          "p": "PBKDF2 sąmoningai kartoja tą patį darbą daug kartų. Jūs to beveik nepastebite atidarydami saugyklą, tačiau užpuolikui, bandančiam milijonus slaptažodžių, kiekvienas spėjimas tampa brangus."
+        },
+        {
+          "h": "Ką daro druska",
+          "p": "Druska (salt) lemia, kad tas pats slaptažodis kiekvienoje saugykloje sukuria skirtingą raktą. Dėl to iš anksto apskaičiuotos lentelės tampa bevertės."
+        },
+        {
+          "h": "Vien ciklų nepakanka",
+          "p": "Ciklai sulėtina ataką, bet negali išgelbėti silpno pagrindinio slaptažodžio. Ilgas, neatspėjamas pagrindinis slaptažodis visada yra pirmoji gynybos linija."
+        }
+      ],
+      "faq": [
+        [
+          "Kiek ciklų turėčiau naudoti?",
+          "OWASP rekomenduoja bent 600 000 ciklų PBKDF2-HMAC-SHA256 algoritmui. Open Password taip pat naudoja šį skaičių."
+        ],
+        [
+          "Ar turėčiau su šiuo įrankiu išbandyti savo tikrąjį pagrindinį slaptažodį?",
+          "Nėra reikalo. Nors įrankis nieko niekur nesiunčia, išsiugdykite įprotį nevesti tikrųjų slaptažodžių į testavimo įrankius."
+        ]
+      ]
+    },
+    {
+      "slug": "password-strength-checker",
+      "title": "Slaptažodžio stiprumo tikrintuvas",
+      "short": "Įvertinkite, kiek atsparus yra slaptažodis.",
+      "metaTitle": "Slaptažodžio stiprumo tikrintuvas: kiek saugus jūsų slaptažodis? | Open Password",
+      "metaDescription": "Patikrinkite slaptažodžio ilgį, simbolių įvairovę, pasikartojimus bei žinomas sekas ir pamatykite numatomą nulaužimo laiką. Slaptažodis niekada nepalieka jūsų naršyklės.",
+      "h1": "Kiek stiprus jūsų slaptažodis?",
+      "lead": "Įveskite slaptažodį ir įrankis patikrins jo ilgį, simbolių įvairovę, pasikartojančius bei nuoseklius simbolius ir žinomas sekas.",
+      "sections": [
+        {
+          "h": "Ilgis – pirmoje vietoje",
+          "p": "Kiekvienas papildomas simbolis padaugina galimų variantų skaičių. Atsitiktinis 16 simbolių slaptažodis yra daug stipresnis už sudėtingą 8 simbolių slaptažodį."
+        },
+        {
+          "h": "Sekos mažina stiprumą",
+          "p": "123456, qwerty, metai ir pasikartojančios raidės yra pirmieji dalykai, kuriuos bando užpuolikai. Įrankis suranda šias sekas ir sumažina įvertinimą."
+        },
+        {
+          "h": "Geriausia: niekada jo neįsiminti",
+          "p": "Iš tiesų stiprūs slaptažodžiai yra atsitiktiniai ir jų neįmanoma įsiminti. Slaptažodžių tvarkyklė sugeneruoja ir saugo atskirą atsitiktinį slaptažodį kiekvienai svetainei."
+        }
+      ],
+      "faq": [
+        [
+          "Ar įvestas slaptažodis kur nors siunčiamas?",
+          "Ne. Visos patikros vyksta šiame puslapyje, jūsų naršyklėje."
+        ],
+        [
+          "Ar nulaužimo laikas yra tikslus?",
+          "Ne, tai apytikris įvertis. Tikrasis laikas priklauso nuo užpuoliko įrangos ir to, kaip svetainė saugo slaptažodį."
+        ]
+      ]
+    },
+    {
+      "slug": "basic-auth-generator",
+      "title": "Basic Auth antraštė",
+      "short": "Sugeneruokite Authorization antraštę iš naudotojo vardo ir slaptažodžio.",
+      "metaTitle": "HTTP Basic Auth antraštės generatorius ir dekoderis | Open Password",
+      "metaDescription": "Sugeneruokite HTTP Basic Authorization antraštę iš naudotojo vardo ir slaptažodžio arba dekoduokite esamą. Su curl pavyzdžiu, jūsų naršyklėje.",
+      "h1": "Sukurkite Basic Auth antraštę.",
+      "lead": "Įveskite naudotojo vardą bei slaptažodį ir įrankis pateiks Authorization antraštę bei paruoštą curl komandą. Taip pat galite įklijuoti esamą antraštę ir ją dekoduoti.",
+      "sections": [
+        {
+          "h": "Paprasta, bet neužšifruota",
+          "p": "Basic Auth sujungia naudotojo vardą ir slaptažodį dvitaškiu ir užkoduoja juos Base64 formatu. Base64 nėra šifravimas: bet kas, matantis antraštę, gali ją atkurti."
+        },
+        {
+          "h": "Tik per HTTPS",
+          "p": "Todėl Basic Auth turėtų būti naudojamas tik per HTTPS ryšį. Priešingu atveju slaptažodį tinkle galima perskaityti paprastu tekstu."
+        },
+        {
+          "h": "Kur tai sutinkama",
+          "p": "Testavimo aplinkose, vidiniuose įrankiuose, kai kuriose API ir WebDAV serveriuose naudojamas Basic Auth. Kai tik įmanoma, vietoj savo slaptažodžio naudokite programai skirtą slaptažodį arba prieigos raktą."
+        }
+      ],
+      "faq": [
+        [
+          "Ar naudotojo varde gali būti dvitaškis?",
+          "Ne. Basic Auth atskiria ties pirmuoju dvitaškiu, todėl naudotojo varde jo būti negali. Slaptažodyje gali."
+        ],
+        [
+          "Ar ne ASCII simboliai sukelia problemų?",
+          "Įrankis užkoduoja tekstą kaip UTF-8. Dauguma šiuolaikinių serverių tai perskaito teisingai."
+        ]
+      ]
+    }
+  ]
+}

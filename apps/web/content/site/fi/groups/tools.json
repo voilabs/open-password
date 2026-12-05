@@ -1,0 +1,279 @@
+{
+  "slug": "tools",
+  "title": "Työkalut",
+  "menuIntro": "Kokeile ja testaa tunnistautumisjärjestelmiä selaimessasi.",
+  "metaTitle": "Ilmaiset tunnistautumisen testaustyökalut | Open Password",
+  "metaDescription": "WebAuthn-pääsyavaintestaaja, TOTP- ja HOTP-koodigeneraattorit, JWT-purkaja, PKCE-generaattori, PBKDF2-avainjohdanta, salasanan vahvuus- ja Basic Auth -työkalut. Kaikki toimivat selaimessasi, mitään ei lähetetä.",
+  "h1": "Testaa tunnistautumista.",
+  "lead": "Pääsyavaimista TOTP:hen, JWT:stä PKCE:hen – kokeile tunnistautumisjärjestelmiä yksi kerrallaan. Jokainen työkalu toimii selaimessasi, eikä mikään syöttämäsi lähde palvelimelle.",
+  "items": [
+    {
+      "slug": "webauthn-passkey-tester",
+      "title": "WebAuthn-pääsyavaintestaaja",
+      "short": "Luo pääsyavain, kirjaudu sisään, tarkastele vastausta kenttä kerrallaan.",
+      "metaTitle": "WebAuthn-pääsyavaimen testityökalu: kokeile rekisteröintiä ja kirjautumista | Open Password",
+      "metaDescription": "Luo pääsyavain WebAuthnilla selaimessasi ja kirjaudu sillä sisään. Näe clientDataJSON, authenticatorData-liput, algoritmi ja laskuri välittömästi.",
+      "h1": "Testaa pääsyavaintasi.",
+      "lead": "Luo pääsyavain laitteellasi ja kirjaudu sillä sisään. Työkalu purkaa selaimen palauttaman vastauksen ja selittää jokaisen kentän.",
+      "sections": [
+        {
+          "h": "Rekisteröinti: navigator.credentials.create",
+          "p": "Rekisteröinnissä sivusto luo satunnaisen haasteen, ja selain pyytää laitteesi todentajalta uutta avainparia. Yksityinen avain pysyy laitteella; vain julkinen avain ja allekirjoitetut tiedot menevät sivustolle."
+        },
+        {
+          "h": "Kirjautuminen: navigator.credentials.get",
+          "p": "Kirjautumisessa sivusto lähettää uuden haasteen ja todentaja allekirjoittaa sen yksityisellä avaimella. Sivusto tarkistaa allekirjoituksen rekisteröinnissä saamallaan julkisella avaimella. Salasanaa ei tarvita missään vaiheessa."
+        },
+        {
+          "h": "Mitä liput tarkoittavat",
+          "p": "authenticatorData-rakenteessa UP tarkoittaa, että käyttäjä on paikalla, UV tarkoittaa, että hänen henkilöllisyytensä on vahvistettu (sormenjälki, PIN), ja BE sekä BS tarkoittavat, että pääsyavain on varmuuskopioitavissa ja varmuuskopioitu eli synkronoitu."
+        }
+      ],
+      "faq": [
+        [
+          "Lähettääkö tämä työkalu pääsyavaimeni jonnekin?",
+          "Ei. Rekisteröinti ja kirjautuminen tapahtuvat kokonaan selaimessasi, ja vastaukset puretaan vain tällä sivulla. Palvelinpuolen vahvistusta ei tehdä."
+        ],
+        [
+          "Miten poistan luomani testipääsyavaimen?",
+          "Voit poistaa sen sieltä, minne tallensit sen: selaimesi salasana-asetuksista, puhelimesi salasanojen hallinnasta tai Open Password -holvistasi."
+        ],
+        [
+          "Miksi saan virheen?",
+          "WebAuthn toimii vain HTTPS-yhteydellä tai localhostissa. Jos perut toiminnon tai laitteellasi ei ole todentajaa, näet virheen NotAllowedError."
+        ]
+      ]
+    },
+    {
+      "slug": "totp-generator",
+      "title": "TOTP-koodigeneraattori",
+      "short": "Luo ja tarkista 6-numeroinen 2FA-koodi salaisesta avaimesta.",
+      "metaTitle": "TOTP-koodigeneraattori ja testityökalu (RFC 6238) | Open Password",
+      "metaDescription": "Luo TOTP-koodi Base32-salaisesta avaimesta tai otpauth://-linkistä. Vaihda jaksoa, numeroita ja algoritmia ja tarkista koodi. Toimii selaimessasi.",
+      "h1": "Luo 2FA-koodeja.",
+      "lead": "Syötä salainen avain, niin työkalu luo 30 sekunnin välein päivittyvän TOTP-koodin. Ihanteellinen oman 2FA-asetuksesi testaamiseen.",
+      "sections": [
+        {
+          "h": "Miten TOTP toimii",
+          "p": "TOTP yhdistää salaisen avaimen ja nykyisen aikajakson numeron HMAC:n avulla ja lyhentää tuloksen 6 numeroon. Puhelimesi ja palvelin tietävät saman avaimen ja saman ajan, joten ne päätyvät samaan koodiin."
+        },
+        {
+          "h": "otpauth://-linkit",
+          "p": "QR-koodi, jonka skannaat 2FA:ta käyttöön ottaessasi, on todellisuudessa otpauth://-linkki. Se sisältää salaisen avaimen, tilin nimen, numeroiden määrän ja jakson. Työkalu osaa lukea tämän linkin suoraan."
+        },
+        {
+          "h": "Suojaa salainen avaimesi",
+          "p": "Kuka tahansa, joka tietää salaisen avaimen, voi luoda koodisi. Tämä työkalu ei lähetä avainta minnekään, mutta säilytä oikeiden tiliesi avaimet vain holvissa, johon luotat."
+        }
+      ],
+      "faq": [
+        [
+          "Miksi koodini ei täsmää puhelimessani olevan kanssa?",
+          "Useimmiten laitteiden kellot eroavat toisistaan. Varmista myös, että algoritmi, numeroiden määrä ja jakso ovat samat kuin käyttöönotossa."
+        ],
+        [
+          "Mitkä algoritmit ovat tuettuja?",
+          "SHA-1, SHA-256 ja SHA-512. Useimmat sivustot käyttävät SHA-1:tä, 6 numeroa ja 30 sekuntia."
+        ]
+      ]
+    },
+    {
+      "slug": "hotp-generator",
+      "title": "HOTP-koodigeneraattori",
+      "short": "Luo laskuripohjaisia kertakäyttökoodeja.",
+      "metaTitle": "HOTP-koodigeneraattori (RFC 4226) | Open Password",
+      "metaDescription": "Luo HOTP-koodi salaisesta avaimesta ja laskurin arvosta sekä listaa seuraavat koodit. Testaa laskuripohjaisia kertakäyttösalasanoja selaimessasi.",
+      "h1": "Luo koodeja laskurilla.",
+      "lead": "HOTP käyttää ajan sijaan laskuria. Syötä avain ja laskuri, niin työkalu näyttää kyseisen laskurin koodin ja muutaman seuraavan.",
+      "sections": [
+        {
+          "h": "HOTP:n ja TOTP:n ero",
+          "p": "TOTP vaihtuu 30 sekunnin välein. HOTP riippuu laskurista, joka kasvaa jokaisella käyttökerralla, ja koodi pysyy voimassa kunnes käytät sen."
+        },
+        {
+          "h": "Synkronointi-ikkuna",
+          "p": "Joka kerta kun laite luo koodin, laskuri kasvaa, mutta jos koodia ei käytetä, palvelin voi jäädä jälkeen. Siksi palvelimet hyväksyvät yleensä myös muutaman seuraavan laskurin arvon."
+        },
+        {
+          "h": "Missä sitä käytetään",
+          "p": "Nykyään HOTP:hen törmää lähinnä laitteistopohjaisissa avaimissa ja joissakin yritysjärjestelmissä. Itse algoritmi on myös TOTP:n perusta."
+        }
+      ],
+      "faq": [
+        [
+          "Onko HOTP vai TOTP turvallisempi?",
+          "Molemmat käyttävät samaa HMAC-perustaa. TOTP-koodit vanhenevat nopeasti, joten varastettu koodi on käyttökelpoinen lyhyemmän aikaa."
+        ],
+        [
+          "Miksi laskurilla on merkitystä?",
+          "Koodi johdetaan kokonaan avaimesta ja laskurista. Sama laskuri antaa aina saman koodin."
+        ]
+      ]
+    },
+    {
+      "slug": "jwt-decoder",
+      "title": "JWT-purkaja",
+      "short": "Lue tokenin otsake, sisältö ja vanhenemisaika.",
+      "metaTitle": "JWT-purkaja ja HS256-allekirjoituksen tarkistus | Open Password",
+      "metaDescription": "Pura JSON Web Tokenin otsake ja sisältö, muunna exp, iat ja nbf luettaviksi päivämääriksi ja tarkista HS256-allekirjoitus salaisella avaimella. Tokenia ei lähetetä minnekään.",
+      "h1": "Avaa ja lue JWT.",
+      "lead": "Liitä JSON Web Token ja näe otsake, sisältö ja allekirjoitus erikseen. Ajat muunnetaan luettaviksi päivämääriksi, ja halutessasi voit tarkistaa HS256-allekirjoituksen.",
+      "sections": [
+        {
+          "h": "Kolme osaa, kaksi pistettä",
+          "p": "JWT on kolme pisteillä erotettua Base64URL-osaa: otsake sisältää algoritmin, sisältö sisältää väitteet ja viimeinen osa sisältää kahden ensimmäisen päälle tehdyn allekirjoituksen."
+        },
+        {
+          "h": "Sisältöä ei ole salattu",
+          "p": "JWT:n sisältö on vain koodattu, ei salattu. Kuka tahansa tokenin käsiinsä saava voi lukea sen, joten älä koskaan laita sinne salasanoja tai salaisuuksia."
+        },
+        {
+          "h": "Ajat ja allekirjoitus",
+          "p": "exp kertoo milloin token vanhenee, iat milloin se myönnettiin ja nbf milloin se tulee voimaan. Älä koskaan luota tokeniin tarkistamatta sen allekirjoitusta."
+        }
+      ],
+      "faq": [
+        [
+          "Lähteekö tokenini palvelimelle?",
+          "Ei. Purkaminen ja allekirjoituksen tarkistus tapahtuvat selaimessasi Web Crypto API:n avulla."
+        ],
+        [
+          "Mitä allekirjoituksia voin tarkistaa?",
+          "Tämä työkalu tarkistaa HS256-, HS384- ja HS512-allekirjoitukset salaisella avaimella. Julkisen avaimen allekirjoituksista, kuten RS256:sta, puretaan vain sisältö."
+        ]
+      ]
+    },
+    {
+      "slug": "pkce-generator",
+      "title": "OAuth PKCE -generaattori",
+      "short": "Luo code_verifier ja S256 code_challenge.",
+      "metaTitle": "OAuth 2.0 PKCE code verifier- ja challenge-generaattori | Open Password",
+      "metaDescription": "Luo PKCE code_verifier ja S256 code_challenge OAuth 2.0- ja OpenID Connect -käyttöön. Mukana esimerkkivaltuutusosoite, selaimessasi.",
+      "h1": "Luo PKCE-pari.",
+      "lead": "Luo OAuth-kulun testaamisessa tarvitsemasi code_verifier- ja code_challenge-pari yhdellä napsautuksella ja katso, miten se menee valtuutuspyyntöön.",
+      "sections": [
+        {
+          "h": "Minkä ongelman PKCE ratkaisee",
+          "p": "PKCE estää valtuutuskoodin kaapannutta tahoa käyttämästä sitä. Sovellus luo ensin salaisen verifier-arvon ja laittaa pyyntöön vain sen tiivisteen."
+        },
+        {
+          "h": "S256-muunnos",
+          "p": "code_challenge on code_verifier-arvon SHA-256-tiiviste Base64URL-muodossa. Koodia vaihdettaessa sovellus lähettää itse verifier-arvon, ja palvelin tarkistaa, että tiiviste täsmää."
+        },
+        {
+          "h": "Uusi pari joka pyynnölle",
+          "p": "Verifier tulee luoda uutena ja satunnaisena jokaista valtuutuspyyntöä varten. Tämä työkalu luo sen kryptografisella satunnaisuudella, 43–128 merkin pituisena."
+        }
+      ],
+      "faq": [
+        [
+          "Miksi S256 plain-menetelmän sijaan?",
+          "plain-menetelmässä challenge on itse verifier ja se voidaan nähdä matkalla. S256:ta tulee suosia aina."
+        ],
+        [
+          "Onko PKCE vain mobiilisovelluksille?",
+          "Ei. Nykyiset OAuth-suositukset neuvovat käyttämään PKCE:tä kaikissa asiakkaissa, myös palvelinpuolen sovelluksissa, joilla on client secret."
+        ]
+      ]
+    },
+    {
+      "slug": "pbkdf2-key-derivation",
+      "title": "PBKDF2-avainjohdanta",
+      "short": "Johda avain salasanasta ja mittaa kierrosten vaikutus.",
+      "metaTitle": "PBKDF2-avainjohdanta ja nopeustesti | Open Password",
+      "metaDescription": "Johda PBKDF2-HMAC-SHA256-avain salasanasta, suolasta ja kierrosten määrästä. Mittaa kuinka kauan 600 000 kierrosta kestää laitteellasi ja katso kuinka paljon ne hidastavat hyökkääjää.",
+      "h1": "Koe kierrosten määrä.",
+      "lead": "Syötä salasana ja suola ja valitse kierrosten määrä. Työkalu johtaa avaimen ja mittaa kuinka kauan se kestää laitteellasi. Open Password tekee tämän 600 000 kierroksella avatessaan holvisi.",
+      "sections": [
+        {
+          "h": "Miksi hidas on hyvä",
+          "p": "PBKDF2 toistaa saman työn tarkoituksella monta kertaa. Et huomaa sitä avatessasi holviasi, mutta miljoonia salasanoja kokeilevalle hyökkääjälle jokaisesta arvauksesta tulee kallista."
+        },
+        {
+          "h": "Mitä suola tekee",
+          "p": "Suola saa saman salasanan tuottamaan eri avaimen jokaisessa holvissa. Tämä tekee valmiiksi lasketuista taulukoista hyödyttömiä."
+        },
+        {
+          "h": "Kierrokset eivät yksin riitä",
+          "p": "Kierrokset hidastavat hyökkäystä, mutta ne eivät voi pelastaa heikkoa pääsalasanaa. Pitkä, arvaamaton pääsalasana on aina ensimmäinen puolustuslinja."
+        }
+      ],
+      "faq": [
+        [
+          "Kuinka monta kierrosta minun pitäisi käyttää?",
+          "OWASP suosittelee vähintään 600 000 kierrosta PBKDF2-HMAC-SHA256:lle. Open Password käyttää myös tätä määrää."
+        ],
+        [
+          "Pitäisikö minun kokeilla oikeaa pääsalasanaani tällä työkalulla?",
+          "Ei ole tarvetta. Vaikka työkalu ei lähetä mitään, ota tavaksi olla kirjoittamatta oikeita salasanojasi testityökaluihin."
+        ]
+      ]
+    },
+    {
+      "slug": "password-strength-checker",
+      "title": "Salasanan vahvuuden tarkistin",
+      "short": "Mittaa, kuinka kestävä salasana on.",
+      "metaTitle": "Salasanan vahvuuden tarkistin: kuinka turvallinen salasanasi on? | Open Password",
+      "metaDescription": "Tarkista salasanan pituus, merkkien monipuolisuus, toistot ja tunnetut kuviot sekä näe arvioitu murtoaika. Salasana ei koskaan poistu selaimestasi.",
+      "h1": "Kuinka vahva salasanasi on?",
+      "lead": "Kirjoita salasana, niin työkalu tarkistaa sen pituuden, merkkien monipuolisuuden, toistuvat ja peräkkäiset merkit sekä tunnetut kuviot.",
+      "sections": [
+        {
+          "h": "Pituus tulee ensin",
+          "p": "Jokainen lisämerkki moninkertaistaa kokeiltavien vaihtoehtojen määrän. Satunnainen 16 merkin salasana on paljon vahvempi kuin monimutkainen 8 merkin salasana."
+        },
+        {
+          "h": "Kuviot heikentävät vahvuutta",
+          "p": "123456, qwerty, vuosiluvut ja toistuvat kirjaimet ovat ensimmäisiä asioita, joita hyökkääjät kokeilevat. Työkalu löytää nämä kuviot ja laskee pisteitä."
+        },
+        {
+          "h": "Kaikkein parasta: älä koskaan muista sitä",
+          "p": "Todella vahvat salasanat ovat satunnaisia ja mahdottomia painaa mieleen. Salasanojen hallinta luo ja tallentaa erillisen satunnaisen salasanan jokaiselle sivustolle."
+        }
+      ],
+      "faq": [
+        [
+          "Lähetetäänkö kirjoittamani salasana jonnekin?",
+          "Ei. Kaikki tarkistukset suoritetaan tällä sivulla, selaimessasi."
+        ],
+        [
+          "Onko murtoaika tarkka?",
+          "Ei, se on karkea arvio. Todellinen aika riippuu hyökkääjän laitteistosta ja siitä, miten sivusto tallentaa salasanan."
+        ]
+      ]
+    },
+    {
+      "slug": "basic-auth-generator",
+      "title": "Basic Auth -otsake",
+      "short": "Luo Authorization-otsake käyttäjänimestä ja salasanasta.",
+      "metaTitle": "HTTP Basic Auth -otsakkeen generaattori ja purkaja | Open Password",
+      "metaDescription": "Luo HTTP Basic Authorization -otsake käyttäjänimestä ja salasanasta tai pura olemassa oleva otsake. Mukana curl-esimerkki, selaimessasi.",
+      "h1": "Muodosta Basic Auth -otsake.",
+      "lead": "Syötä käyttäjänimi ja salasana, niin työkalu antaa sinulle Authorization-otsakkeen ja valmiin curl-komennon. Voit myös liittää olemassa olevan otsakkeen ja purkaa sen.",
+      "sections": [
+        {
+          "h": "Yksinkertainen, mutta ei salattu",
+          "p": "Basic Auth yhdistää käyttäjänimen ja salasanan kaksoispisteellä ja koodaa ne Base64-muotoon. Base64 ei ole salausta: kuka tahansa otsakkeen näkevä voi purkaa sen."
+        },
+        {
+          "h": "Vain HTTPS:n yli",
+          "p": "Siksi Basic Authia tulisi käyttää vain HTTPS-yhteyden yli. Muuten salasana voidaan lukea selväkielisenä verkosta."
+        },
+        {
+          "h": "Missä siihen törmää",
+          "p": "Testiympäristöt, sisäiset työkalut, jotkin rajapinnat ja WebDAV-palvelimet käyttävät Basic Authia. Aina kun voit, käytä sovelluskohtaista salasanaa tai tokenia oman salasanasi sijaan."
+        }
+      ],
+      "faq": [
+        [
+          "Voiko käyttäjänimessä olla kaksoispiste?",
+          "Ei. Basic Auth katkaisee ensimmäisestä kaksoispisteestä, joten käyttäjänimessä ei voi olla sellaista. Salasanassa voi."
+        ],
+        [
+          "Aiheuttavatko muut kuin ASCII-merkit ongelmia?",
+          "Työkalu koodaa tekstin UTF-8-muotoon. Useimmat nykyiset palvelimet lukevat tämän oikein."
+        ]
+      ]
+    }
+  ]
+}

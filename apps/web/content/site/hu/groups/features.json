@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Funkciók",
+  "menuIntro": "Jelszavak, hozzáférési kulcsok és 2FA-kódok egyetlen széfben.",
+  "metaTitle": "Funkciók | Open Password jelszókezelő",
+  "metaDescription": "Automatikus kitöltés, hozzáférési kulcsok, 2FA-kódok, jelszógenerátor, jelszó-egészség és több széf. Az Open Password összes funkciója egy oldalon.",
+  "h1": "Minden egyetlen széfben.",
+  "lead": "Az Open Password egyetlen széfben tárolja a jelszavait, hozzáférési kulcsait és 2FA-kódjait, és kitölti azokat Ön helyett, amikor webhelyekre jelentkezik be.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Automatikus kitöltés",
+      "short": "Egy érintéssel kitölti a fiókját a bejelentkezési oldalakon.",
+      "metaTitle": "Jelszavak automatikus kitöltése | Open Password",
+      "metaDescription": "Az Open Password a bejelentkezési oldalakon egy kis kártyával kitölti a fiókját, és felajánlja az új bejelentkezések mentését. Működik Chrome-ban, Edge-ben, Brave-ben, Androidon és iOS-en.",
+      "h1": "A bejelentkezések töltődjenek ki maguktól.",
+      "lead": "Amikor bejelentkezési oldalra ér, megjelenik egy kis kártya. Kiválasztja a fiókját, és az Open Password elvégzi a többit.",
+      "sections": [
+        {
+          "h": "Kis kártya a bejelentkezési oldalakon",
+          "p": "Amikor be szeretne jelentkezni egy webhelyre, az Open Password egy kis kártyán megjeleníti a széfben található egyező fiókokat. Amint kiválaszt egyet, a felhasználónév és a jelszó mezője automatikusan kitöltődik, így nem kell másolnia és beillesztenie a jelszót."
+        },
+        {
+          "h": "Felajánlja az új bejelentkezések mentését",
+          "p": "Amikor olyan webhelyre jelentkezik be, amely még nincs a széfjében, az Open Password felajánlja a bejelentkezési adatok mentését. A széfje menet közben feltöltődik."
+        },
+        {
+          "h": "Böngészőben és telefonon egyaránt",
+          "p": "Az automatikus kitöltés működik a Chrome-, Edge- és Brave-bővítményben. Az Android- és iOS-alkalmazás pedig a telefon saját automatikus kitöltéséhez kapcsolódik, így az alkalmazásokban is ugyanazt a széfet használhatja."
+        }
+      ],
+      "faq": [
+        [
+          "Mely böngészőkben működik az automatikus kitöltés?",
+          "Chrome-hoz, Edge-hez és Brave-hez érhető el böngészőbővítmény."
+        ],
+        [
+          "A telefonomon is működik az automatikus kitöltés?",
+          "Igen. Az Android- és iOS-alkalmazás a telefon saját automatikus kitöltési rendszeréhez kapcsolódik."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Hozzáférési kulcsok",
+      "short": "Hozzáférési kulcsokat hoz létre, és azokkal jelentkezik be.",
+      "metaTitle": "Hozzáférési kulcsok kezelése | Open Password",
+      "metaDescription": "Az Open Password hozzáférési kulcsokat hoz létre, és bejelentkezik velük. A hozzáférési kulcsok ugyanabban a széfben vannak, mint a jelszavai, az eszközén titkosítva.",
+      "h1": "Jelszó nélküli bejelentkezés, ugyanaz a széf.",
+      "lead": "Az Open Password hozzáférési kulcsokat hoz létre, és azokkal jelentkezik be. A hozzáférési kulcsai a jelszavai mellett kapnak helyet, ugyanazzal a titkosítással.",
+      "sections": [
+        {
+          "h": "Mi az a hozzáférési kulcs?",
+          "p": "A hozzáférési kulcs egy olyan kulcs, amellyel jelszó beírása nélkül jelentkezhet be. Jelszó helyett az eszközén tárolt kulccsal igazolja kilétét a webhely felé, így az nem találgatható ki, és nem használható fel újra másik oldalon."
+        },
+        {
+          "h": "Létrehozás, tárolás, bejelentkezés",
+          "p": "Egy hozzáférési kulcsokat támogató webhelyen az Open Password képes új hozzáférési kulcsot létrehozni, és azt a későbbi bejelentkezéseknél használni. A kulcs a széfjében tárolódik, így nem kötődik egyetlen eszközhöz."
+        },
+        {
+          "h": "Ugyanaz a titkosítás, mint a széf többi részénél",
+          "p": "A hozzáférési kulcsok az eszközén titkosítva vannak, akárcsak a jelszavak. Bárhol is tárolja a széfjét, oda csak titkosított fájlok kerülnek."
+        }
+      ],
+      "faq": [
+        [
+          "Hol tárolódnak a hozzáférési kulcsaim?",
+          "Az Ön által választott széfben, az eszközén titkosítva: a böngészőben, egy privát tárolóban, saját szerveren vagy az asztali alkalmazásban."
+        ],
+        [
+          "Törölnöm kell a jelszavamat, ha hozzáférési kulcsot használok?",
+          "Nem. Ugyanabban a széfben a jelszót és a hozzáférési kulcsot is megtarthatja."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "2FA-kódok",
+      "short": "Tárolja a kétlépcsős kódokat, és QR-kódból is hozzáadja őket.",
+      "metaTitle": "2FA-kódkezelő és hitelesítő | Open Password",
+      "metaDescription": "Az Open Password tárolja a kétlépcsős azonosítási (2FA) kódokat, és akár az oldalon látható QR-kódból is hozzáadhatja őket. A kódok ugyanabban a széfben vannak, mint a jelszavai.",
+      "h1": "Minden 2FA-kódja egyetlen széfben.",
+      "lead": "Az Open Password tárolja a kétlépcsős azonosítási kódjait, és akár az oldalon látható QR-kódból is képes hozzáadni őket.",
+      "sections": [
+        {
+          "h": "Mi az a kétlépcsős azonosítás?",
+          "p": "A kétlépcsős azonosítás (2FA) a jelszó mellett egy második igazolást is kér: általában egy hatjegyű kódot, amely 30 másodpercenként változik. Még ha ellopják is a jelszavát, e kód nélkül senki nem tud belépni a fiókjába."
+        },
+        {
+          "h": "Hozzáadás QR-kódból egyetlen lépésben",
+          "p": "Amikor egy webhely a 2FA beállítása során QR-kódot jelenít meg, az Open Password közvetlenül az oldalról be tudja olvasni és hozzá tudja adni. Nem kell elővennie a telefonját, hogy külön alkalmazással szkennelje be."
+        },
+        {
+          "h": "Közvetlenül a jelszava mellett",
+          "p": "A 2FA-kódjai a hozzájuk tartozó fiók mellett vannak, és ugyanaz a titkosítás védi őket. A jelszó-egészség azt is megtalálja, ha egy fióknál nincs beállítva 2FA."
+        }
+      ],
+      "faq": [
+        [
+          "Biztonságos a 2FA-kódokat ugyanott tárolni, mint a jelszavakat?",
+          "A széf AES-256-GCM-mel van titkosítva a mesterjelszavából előállított kulccsal, a mesterjelszava pedig soha nem hagyja el az eszközét."
+        ],
+        [
+          "Hogyan adhatok hozzá QR-kódot?",
+          "A 2FA beállításakor az Open Password közvetlenül az oldalon megjelenő QR-kódot is be tudja olvasni."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Jelszógenerátor",
+      "short": "Erős jelszavakat javasol a regisztrációs űrlapokon.",
+      "metaTitle": "Erős jelszó generálása | Open Password",
+      "metaDescription": "Az Open Password erős, kitalálhatatlan jelszavakat javasol a regisztrációs űrlapokon, és elmenti őket a széfjébe. Így könnyű minden webhelyen más jelszót használni.",
+      "h1": "Új jelszó minden webhelyre.",
+      "lead": "A regisztrációs űrlapokon az Open Password erős jelszót javasol. Önnek nem kell megjegyeznie – a széfje megteszi Ön helyett.",
+      "sections": [
+        {
+          "h": "Miért legyen minden webhelyen más jelszó?",
+          "p": "Ha több oldalon ugyanazt a jelszót használja, egyetlen oldal adatszivárgása a többi fiókját is veszélybe sodorja. Ha minden webhelyhez külön véletlenszerű jelszót használ, megszakítja ezt a láncolatot."
+        },
+        {
+          "h": "Javaslat regisztrációkor",
+          "p": "Amikor új fiókot hoz létre egy webhelyen, az Open Password erős jelszót javasol a jelszómezőben. Ha elfogadja, beírja az űrlapba és elmenti a széfjébe."
+        },
+        {
+          "h": "Az egyetlen jelszó, amit meg kell jegyeznie",
+          "p": "Az összes véletlenszerű jelszó a széfjében marad. Az egyetlen dolog, amit fejben kell tartania, a mesterjelszava."
+        }
+      ],
+      "faq": [
+        [
+          "Módosíthatom a javasolt jelszót?",
+          "Igen. Nem kötelező a javaslatot használni, bármilyen tetszőleges jelszót elmenthet."
+        ],
+        [
+          "A generátor állítja be a mesterjelszavamat is?",
+          "Nem. A mesterjelszavát Ön választja meg, és sehol sincs eltárolva."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Jelszó-egészség",
+      "short": "Megtalálja a gyenge, újrahasznált és 2FA nélküli jelszavakat.",
+      "metaTitle": "Jelszóbiztonsági ellenőrzés | Open Password",
+      "metaDescription": "Az Open Password megtalálja a széfben lévő gyenge és újrahasznált jelszavakat, valamint a 2FA nélküli fiókokat. Megmutatja, melyik fiókot érdemes először megerősíteni.",
+      "h1": "Találja meg a gyenge pontokat.",
+      "lead": "Az Open Password megtalálja a széfjében lévő gyenge és újrahasznált jelszavakat, valamint azokat a fiókokat, amelyekhez nincs 2FA.",
+      "sections": [
+        {
+          "h": "Gyenge jelszavak",
+          "p": "A rövid vagy könnyen kitalálható jelszavakkal próbálkoznak először a támadók. A jelszó-egészség kilistázza ezeket, Ön pedig a jelszógenerátor erős jelszavaival lecserélheti őket."
+        },
+        {
+          "h": "Újrahasznált jelszavak",
+          "p": "Ha több fióknál ugyanazt a jelszót használja, egyetlen szivárgás több fiókot is érinthet. A jelszó-egészség együtt mutatja az azonos jelszót használó fiókokat."
+        },
+        {
+          "h": "2FA nélküli fiókok",
+          "p": "A kikapcsolt kétlépcsős azonosítású fiókok védtelenné válnak, ha a jelszó kiszivárog. A jelszó-egészség ezeket a fiókokat is megjelöli."
+        }
+      ],
+      "faq": [
+        [
+          "Elküldi az ellenőrzés a jelszavaimat egy szerverre?",
+          "Az Open Password mögött nincs szerver. A széfje az Ön eszközén titkosított."
+        ],
+        [
+          "Mit tegyek az ellenőrzés után?",
+          "A legjobb első lépés, ha lecseréli a felsorolt fiókok jelszavát, és ahol lehet, bekapcsolja a kétlépcsős azonosítást (2FA)."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Több széf",
+      "short": "Tartson személyes széfet és csapatszéfet egymás mellett.",
+      "metaTitle": "Személyes és csapatszéfek | Open Password",
+      "metaDescription": "Az Open Password több széfet is kezel egymás mellett, például egy személyes és egy csapatszéfet. Minden széf a saját tárhelyén van.",
+      "h1": "Személyes széf, csapatszéf.",
+      "lead": "Tartson több széfet egymás mellett. Mindegyik a saját tárhelyén él, a többitől elkülönítve.",
+      "sections": [
+        {
+          "h": "Külön tartva, együtt használva",
+          "p": "Hozzon létre külön széfet, hogy a munkahelyi fiókokat elkülönítse a személyesektől. Ugyanabból az alkalmazásból használhatja mindegyiket, mégsem keverednek."
+        },
+        {
+          "h": "Minden széf a saját tárhelyén",
+          "p": "A személyes széfje maradhat ebben a böngészőben, míg a csapatszéf egy megosztott GitHub-tárolóban vagy egy WebDAV-szerveren van. Ön dönti el, melyik széf hol legyen."
+        },
+        {
+          "h": "Ugyanaz a titkosítás",
+          "p": "Bármelyik széfről legyen is szó, a tárhelyre küldött minden adat előbb az Ön eszközén titkosítódik."
+        }
+      ],
+      "faq": [
+        [
+          "Hány széfem lehet?",
+          "Egymás mellett több széfet is tarthat, mindegyiket a saját tárhelyén."
+        ],
+        [
+          "Hogyan oszthatok meg egy csapatszéfet?",
+          "Tárolja a csapatszéfet olyan tárhelyen, amelyet a csapata is elér, például egy privát GitHub- vagy GitLab-tárolóban."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Importálás és exportálás",
+      "short": "Átállás Bitwardenből, Proton Passból, Chrome-ból és Edge-ből.",
+      "metaTitle": "Jelszavak importálása és exportálása | Open Password",
+      "metaDescription": "Az Open Password importál Bitwardenből, Proton Passból, Chrome-ból és Edge-ből, és exportál CSV vagy JSON formátumban. A jelszókezelő-váltás perceket vesz igénybe.",
+      "h1": "Az átállás egy perc.",
+      "lead": "Az Open Password importál Bitwardenből, Proton Passból, Chrome-ból és Edge-ből, és exportál CSV vagy JSON formátumban.",
+      "sections": [
+        {
+          "h": "Támogatott források",
+          "p": "A Bitwardenből, Proton Passból, Chrome-ból vagy Edge-ből exportált fájlt beimportálhatja az Open Passwordbe. Minden forráshoz külön átállási útmutatót írtunk."
+        },
+        {
+          "h": "Nincs bezárva",
+          "p": "Széfjét bármikor exportálhatja CSV vagy JSON formátumban. Az adatai mindig az Ön kezében maradnak."
+        },
+        {
+          "h": "Vigyázzon az exportált fájlra",
+          "p": "Az exportált fájlok általában nincsenek titkosítva. Ne felejtse el törölni a fájlt, amint az importálás befejeződött."
+        }
+      ],
+      "faq": [
+        [
+          "Melyik alkalmazásokból tudok importálni?",
+          "Bitwardenből, Proton Passból, Chrome-ból és Edge-ből."
+        ],
+        [
+          "Milyen formátumokba tudok exportálni?",
+          "CSV vagy JSON formátumba."
+        ]
+      ]
+    }
+  ]
+}

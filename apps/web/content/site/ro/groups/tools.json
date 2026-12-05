@@ -1,0 +1,279 @@
+{
+  "slug": "tools",
+  "title": "Instrumente",
+  "menuIntro": "Încearcă și testează sistemele de autentificare în browserul tău.",
+  "metaTitle": "Instrumente gratuite pentru testarea autentificării | Open Password",
+  "metaDescription": "Tester de chei de acces WebAuthn, generatoare de coduri TOTP și HOTP, decodor JWT, generator PKCE, derivare PBKDF2, verificator de putere a parolei și instrumente Basic Auth. Toate rulează în browserul tău, nimic nu este trimis.",
+  "h1": "Testează autentificarea.",
+  "lead": "De la chei de acces la TOTP, de la JWT la PKCE, încearcă sistemele de autentificare pe rând. Fiecare instrument rulează în browserul tău și nimic din ce introduci nu ajunge la un server.",
+  "items": [
+    {
+      "slug": "webauthn-passkey-tester",
+      "title": "Tester de chei de acces WebAuthn",
+      "short": "Creează o cheie de acces, autentifică-te și inspectează răspunsul câmp cu câmp.",
+      "metaTitle": "Instrument de test WebAuthn pentru chei de acces: încearcă înregistrarea și autentificarea | Open Password",
+      "metaDescription": "Creează o cheie de acces cu WebAuthn în browserul tău și autentifică-te cu ea. Vezi instantaneu clientDataJSON, flagurile authenticatorData, algoritmul și contorul.",
+      "h1": "Testează-ți cheia de acces.",
+      "lead": "Creează o cheie de acces pe dispozitivul tău, apoi autentifică-te cu ea. Instrumentul decodează răspunsul returnat de browser și explică fiecare câmp.",
+      "sections": [
+        {
+          "h": "Înregistrare: navigator.credentials.create",
+          "p": "La înregistrare, site-ul generează o provocare aleatorie, iar browserul cere autentificatorului de pe dispozitivul tău o nouă pereche de chei. Cheia privată rămâne pe dispozitiv; doar cheia publică și datele semnate ajung la site."
+        },
+        {
+          "h": "Autentificare: navigator.credentials.get",
+          "p": "La autentificare, site-ul trimite o provocare nouă, iar autentificatorul o semnează cu cheia privată. Site-ul verifică semnătura cu cheia publică primită la înregistrare. Nu este implicată nicio parolă la niciun pas."
+        },
+        {
+          "h": "Ce înseamnă flagurile",
+          "p": "În authenticatorData, UP înseamnă că utilizatorul este prezent, UV înseamnă că identitatea i-a fost verificată (amprentă, PIN), iar BE și BS înseamnă că cheia de acces poate fi salvată în backup și este salvată în backup, adică sincronizată."
+        }
+      ],
+      "faq": [
+        [
+          "Acest instrument îmi trimite cheia de acces undeva?",
+          "Nu. Înregistrarea și autentificarea au loc în întregime în browserul tău, iar răspunsurile sunt decodate doar pe această pagină. Nu se face nicio verificare pe server."
+        ],
+        [
+          "Cum șterg cheia de acces de test pe care am creat-o?",
+          "O poți șterge de unde ai salvat-o: setările de parole ale browserului, managerul de parole al telefonului sau seiful tău Open Password."
+        ],
+        [
+          "De ce primesc o eroare?",
+          "WebAuthn funcționează doar prin HTTPS sau pe localhost. Dacă anulezi operațiunea sau dispozitivul tău nu are un autentificator, vei vedea o eroare NotAllowedError."
+        ]
+      ]
+    },
+    {
+      "slug": "totp-generator",
+      "title": "Generator de coduri TOTP",
+      "short": "Generează și verifică un cod 2FA din 6 cifre dintr-o cheie secretă.",
+      "metaTitle": "Generator de coduri TOTP și instrument de test (RFC 6238) | Open Password",
+      "metaDescription": "Generează un cod TOTP dintr-o cheie secretă Base32 sau un link otpauth://. Schimbă perioada, cifrele și algoritmul și verifică un cod. Rulează în browserul tău.",
+      "h1": "Generează coduri 2FA.",
+      "lead": "Introdu o cheie secretă, iar instrumentul generează un cod TOTP care se reîmprospătează la fiecare 30 de secunde. Ideal pentru testarea propriei configurări 2FA.",
+      "sections": [
+        {
+          "h": "Cum funcționează TOTP",
+          "p": "TOTP combină cheia secretă cu numărul intervalului de timp curent folosind HMAC și scurtează rezultatul la 6 cifre. Telefonul tău și serverul cunosc aceeași cheie și aceeași oră, așa că ajung la același cod."
+        },
+        {
+          "h": "Linkuri otpauth://",
+          "p": "Codul QR pe care îl scanezi când configurezi 2FA este, de fapt, un link otpauth://. Conține cheia secretă, numele contului, numărul de cifre și perioada. Instrumentul poate citi direct acest link."
+        },
+        {
+          "h": "Protejează-ți cheia secretă",
+          "p": "Oricine cunoaște cheia secretă îți poate genera codurile. Acest instrument nu trimite cheia nicăieri, dar păstrează cheile conturilor tale reale doar într-un seif în care ai încredere."
+        }
+      ],
+      "faq": [
+        [
+          "De ce codul meu nu se potrivește cu cel de pe telefon?",
+          "Cel mai adesea ceasurile dispozitivelor diferă. Asigură-te și că algoritmul, numărul de cifre și perioada sunt aceleași ca la configurare."
+        ],
+        [
+          "Ce algoritmi sunt acceptați?",
+          "SHA-1, SHA-256 și SHA-512. Majoritatea site-urilor folosesc SHA-1, 6 cifre și 30 de secunde."
+        ]
+      ]
+    },
+    {
+      "slug": "hotp-generator",
+      "title": "Generator de coduri HOTP",
+      "short": "Generează coduri unice bazate pe contor.",
+      "metaTitle": "Generator de coduri HOTP (RFC 4226) | Open Password",
+      "metaDescription": "Generează un cod HOTP dintr-o cheie secretă și o valoare de contor și listează codurile următoare. Testează parolele unice bazate pe contor în browserul tău.",
+      "h1": "Generează coduri cu un contor.",
+      "lead": "HOTP folosește un contor în locul timpului. Introdu cheia și contorul, iar instrumentul îți arată codul pentru acel contor și următoarele câteva.",
+      "sections": [
+        {
+          "h": "Diferența dintre HOTP și TOTP",
+          "p": "TOTP se schimbă la fiecare 30 de secunde. HOTP depinde de un contor care crește la fiecare utilizare, iar un cod rămâne valid până când îl folosești."
+        },
+        {
+          "h": "Fereastra de resincronizare",
+          "p": "De fiecare dată când dispozitivul generează un cod, contorul crește, dar dacă codul nu este folosit, serverul poate rămâne în urmă. De aceea serverele acceptă de obicei și următoarele câteva valori ale contorului."
+        },
+        {
+          "h": "Unde este folosit",
+          "p": "Astăzi întâlnești HOTP mai ales în cheile hardware și în unele sisteme enterprise. Algoritmul în sine stă și la baza TOTP."
+        }
+      ],
+      "faq": [
+        [
+          "Este mai sigur HOTP sau TOTP?",
+          "Ambele folosesc aceeași bază HMAC. Codurile TOTP expiră repede, deci un cod furat este util pentru un timp mai scurt."
+        ],
+        [
+          "De ce contează contorul?",
+          "Codul este derivat în întregime din cheie și contor. Același contor dă întotdeauna același cod."
+        ]
+      ]
+    },
+    {
+      "slug": "jwt-decoder",
+      "title": "Decodor JWT",
+      "short": "Citește antetul, conținutul și expirarea unui token.",
+      "metaTitle": "Decodor JWT și verificare a semnăturii HS256 | Open Password",
+      "metaDescription": "Decodează antetul și conținutul unui JSON Web Token, transformă exp, iat și nbf în date lizibile și verifică o semnătură HS256 cu o cheie secretă. Tokenul nu este trimis nicăieri.",
+      "h1": "Deschide și citește un JWT.",
+      "lead": "Lipește un JSON Web Token și vezi separat antetul, conținutul și semnătura. Timpii sunt transformați în date lizibile și poți verifica semnătura HS256 dacă dorești.",
+      "sections": [
+        {
+          "h": "Trei părți, două puncte",
+          "p": "Un JWT este alcătuit din trei părți Base64URL separate prin puncte: antetul conține algoritmul, conținutul (payload) conține afirmațiile (claims), iar ultima parte conține semnătura peste primele două."
+        },
+        {
+          "h": "Conținutul nu este criptat",
+          "p": "Conținutul unui JWT este doar codificat, nu criptat. Oricine pune mâna pe token îl poate citi, așa că nu pune niciodată parole sau secrete în interior."
+        },
+        {
+          "h": "Timpii și semnătura",
+          "p": "exp arată când expiră tokenul, iat când a fost emis și nbf de când devine valabil. Nu avea niciodată încredere într-un token fără să îi verifici semnătura."
+        }
+      ],
+      "faq": [
+        [
+          "Tokenul meu ajunge la un server?",
+          "Nu. Decodarea și verificarea semnăturii au loc în browserul tău, cu Web Crypto API."
+        ],
+        [
+          "Ce semnături pot verifica?",
+          "Acest instrument verifică semnături HS256, HS384 și HS512 cu o cheie secretă. Pentru semnăturile cu cheie publică, precum RS256, conținutul este doar decodat."
+        ]
+      ]
+    },
+    {
+      "slug": "pkce-generator",
+      "title": "Generator OAuth PKCE",
+      "short": "Generează un code_verifier și un code_challenge S256.",
+      "metaTitle": "Generator de code_verifier și code_challenge OAuth 2.0 PKCE | Open Password",
+      "metaDescription": "Generează un code_verifier PKCE și un code_challenge S256 pentru OAuth 2.0 și OpenID Connect. Cu un exemplu de URL de autorizare, în browserul tău.",
+      "h1": "Generează o pereche PKCE.",
+      "lead": "Generează cu un singur clic perechea code_verifier și code_challenge de care ai nevoie când testezi un flux OAuth și vezi cum intră în cererea de autorizare.",
+      "sections": [
+        {
+          "h": "Ce rezolvă PKCE",
+          "p": "PKCE împiedică pe cineva care interceptează codul de autorizare să îl folosească. Aplicația generează mai întâi un verifier secret și pune în cerere doar hash-ul acestuia."
+        },
+        {
+          "h": "Transformarea S256",
+          "p": "code_challenge este forma Base64URL a hash-ului SHA-256 al lui code_verifier. La schimbul codului, aplicația trimite verifier-ul propriu-zis, iar serverul verifică dacă hash-ul se potrivește."
+        },
+        {
+          "h": "O pereche nouă pentru fiecare cerere",
+          "p": "Verifier-ul trebuie generat din nou și aleatoriu pentru fiecare cerere de autorizare. Acest instrument îl generează cu aleatoriu criptografic, între 43 și 128 de caractere lungime."
+        }
+      ],
+      "faq": [
+        [
+          "De ce S256 în locul metodei plain?",
+          "Cu metoda plain, challenge-ul este verifier-ul însuși și poate fi văzut în tranzit. S256 trebuie preferat în orice caz."
+        ],
+        [
+          "PKCE este doar pentru aplicații mobile?",
+          "Nu. Recomandările actuale OAuth sfătuiesc folosirea PKCE cu toți clienții, inclusiv aplicațiile pe server care au un client secret."
+        ]
+      ]
+    },
+    {
+      "slug": "pbkdf2-key-derivation",
+      "title": "Derivare de cheie PBKDF2",
+      "short": "Derivă o cheie dintr-o parolă și măsoară efectul rundelor.",
+      "metaTitle": "Derivare de cheie PBKDF2 și test de viteză | Open Password",
+      "metaDescription": "Derivă o cheie PBKDF2-HMAC-SHA256 dintr-o parolă, un salt și un număr de runde. Măsoară cât durează 600.000 de runde pe dispozitivul tău și vezi cât de mult încetinesc un atacator.",
+      "h1": "Simte numărul de runde.",
+      "lead": "Introdu o parolă și un salt și alege numărul de runde. Instrumentul derivă cheia și măsoară cât durează pe dispozitivul tău. Open Password face acest lucru cu 600.000 de runde când îți deschide seiful.",
+      "sections": [
+        {
+          "h": "De ce lent este bine",
+          "p": "PBKDF2 repetă intenționat aceeași muncă de multe ori. Tu nu observi asta când îți deschizi seiful, dar pentru un atacator care încearcă milioane de parole fiecare încercare devine costisitoare."
+        },
+        {
+          "h": "Ce face salt-ul",
+          "p": "Un salt face ca aceeași parolă să producă o cheie diferită în fiecare seif. Asta face tabelele precalculate inutile."
+        },
+        {
+          "h": "Rundele nu sunt de ajuns",
+          "p": "Rundele încetinesc un atac, dar nu pot salva o parolă principală slabă. O parolă principală lungă, imposibil de ghicit, este întotdeauna prima linie de apărare."
+        }
+      ],
+      "faq": [
+        [
+          "Câte runde ar trebui să folosesc?",
+          "OWASP recomandă cel puțin 600.000 de runde pentru PBKDF2-HMAC-SHA256. Open Password folosește și el acest număr."
+        ],
+        [
+          "Ar trebui să îmi încerc parola principală reală cu acest instrument?",
+          "Nu este nevoie. Chiar dacă instrumentul nu trimite nimic, fă-ți un obicei din a nu tasta parolele reale în instrumente de test."
+        ]
+      ]
+    },
+    {
+      "slug": "password-strength-checker",
+      "title": "Verificator de putere a parolei",
+      "short": "Măsoară cât de rezistentă este o parolă.",
+      "metaTitle": "Verificator de putere a parolei: cât de sigură este parola ta? | Open Password",
+      "metaDescription": "Verifică lungimea unei parole, varietatea caracterelor, repetițiile și tiparele cunoscute și vezi timpul estimat de spargere. Parola nu părăsește niciodată browserul tău.",
+      "h1": "Cât de puternică este parola ta?",
+      "lead": "Tastează o parolă, iar instrumentul îi verifică lungimea, varietatea caracterelor, caracterele repetate și secvențiale și tiparele cunoscute.",
+      "sections": [
+        {
+          "h": "Lungimea este pe primul loc",
+          "p": "Fiecare caracter în plus înmulțește numărul de posibilități de încercat. O parolă aleatorie de 16 caractere este mult mai puternică decât una complicată de 8 caractere."
+        },
+        {
+          "h": "Tiparele scad puterea",
+          "p": "123456, qwerty, anii și literele repetate sunt primele lucruri pe care le încearcă atacatorii. Instrumentul găsește aceste tipare și scade scorul."
+        },
+        {
+          "h": "Cel mai bine: să nu o ții minte deloc",
+          "p": "Parolele cu adevărat puternice sunt aleatorii și imposibil de memorat. Un manager de parole generează și păstrează o parolă aleatorie separată pentru fiecare site."
+        }
+      ],
+      "faq": [
+        [
+          "Parola pe care o tastez este trimisă undeva?",
+          "Nu. Toate verificările rulează pe această pagină, în browserul tău."
+        ],
+        [
+          "Timpul de spargere este exact?",
+          "Nu, este o estimare brută. Timpul real depinde de hardware-ul atacatorului și de modul în care site-ul stochează parola."
+        ]
+      ]
+    },
+    {
+      "slug": "basic-auth-generator",
+      "title": "Antet Basic Auth",
+      "short": "Generează un antet Authorization dintr-un nume de utilizator și o parolă.",
+      "metaTitle": "Generator și decodor de antet HTTP Basic Auth | Open Password",
+      "metaDescription": "Generează un antet HTTP Basic Authorization dintr-un nume de utilizator și o parolă sau decodează unul existent. Cu un exemplu curl, în browserul tău.",
+      "h1": "Construiește un antet Basic Auth.",
+      "lead": "Introdu un nume de utilizator și o parolă, iar instrumentul îți oferă antetul Authorization și o comandă curl gata de folosit. Poți lipi și un antet existent ca să îl decodezi.",
+      "sections": [
+        {
+          "h": "Simplu, dar necriptat",
+          "p": "Basic Auth unește numele de utilizator și parola cu două puncte și le codifică în Base64. Base64 nu este criptare: oricine vede antetul îl poate inversa."
+        },
+        {
+          "h": "Doar prin HTTPS",
+          "p": "De aceea Basic Auth trebuie folosit doar printr-o conexiune HTTPS. Altfel, parola poate fi citită în text clar în rețea."
+        },
+        {
+          "h": "Unde îl întâlnești",
+          "p": "Mediile de test, instrumentele interne, unele API-uri și serverele WebDAV folosesc Basic Auth. Când poți, folosește o parolă specifică aplicației sau un token în locul propriei tale parole."
+        }
+      ],
+      "faq": [
+        [
+          "Un nume de utilizator poate conține două puncte?",
+          "Nu. Basic Auth împarte la primele două puncte, deci un nume de utilizator nu poate conține acest caracter. O parolă poate."
+        ],
+        [
+          "Caracterele non-ASCII pun probleme?",
+          "Instrumentul codifică textul ca UTF-8. Majoritatea serverelor actuale citesc corect acest format."
+        ]
+      ]
+    }
+  ]
+}

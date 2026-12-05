@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Mga Feature",
+  "menuIntro": "Mga password, passkey, at 2FA code sa iisang vault.",
+  "metaTitle": "Mga Feature | Open Password password manager",
+  "metaDescription": "Autofill, mga passkey, mga 2FA code, password generator, kalusugan ng password, at maraming vault. Lahat ng feature ng Open Password sa iisang page.",
+  "h1": "Lahat sa isang vault.",
+  "lead": "Iniingatan ng Open Password ang iyong mga password, passkey, at 2FA code sa iisang vault at pinupunan ang mga ito para sa iyo kapag nag-sign in ka sa mga site.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Autofill",
+      "short": "Pinupunan ang iyong account sa mga login page sa isang tap.",
+      "metaTitle": "Autofill ng password | Open Password",
+      "metaDescription": "Pinupunan ng Open Password ang iyong account gamit ang maliit na card sa mga login page at nag-aalok na mag-save ng mga bagong login. Gumagana sa Chrome, Edge, Brave, Android, at iOS.",
+      "h1": "Hayaang mapunan nang mag-isa ang mga login.",
+      "lead": "Pagdating mo sa isang login page, magbubukas ang isang maliit na card. Pipiliin mo ang iyong account at ang Open Password na ang bahala sa iba.",
+      "sections": [
+        {
+          "h": "Maliit na card sa mga login page",
+          "p": "Kapag gusto mong mag-sign in sa isang site, ipinapakita ng Open Password ang mga tumutugmang account mula sa iyong vault sa isang maliit na card. Kapag pumili ka ng isa, pupunan na para sa iyo ang mga field ng username at password, kaya hindi na kailangang mag-copy at mag-paste ng password."
+        },
+        {
+          "h": "Nag-aalok na mag-save ng mga bagong login",
+          "p": "Kapag nag-sign in ka sa isang site na wala sa iyong vault, mag-aalok ang Open Password na i-save ang login. Kusang napupuno ang vault mo habang ginagamit mo ito."
+        },
+        {
+          "h": "Sa browser at sa iyong telepono",
+          "p": "Gumagana ang autofill sa extension para sa Chrome, Edge, at Brave. Kumokonekta naman ang Android at iOS app sa sariling autofill ng iyong telepono, kaya parehong vault din ang magagamit mo sa mga app."
+        }
+      ],
+      "faq": [
+        [
+          "Sa aling mga browser gumagana ang autofill?",
+          "May browser extension para sa Chrome, Edge, at Brave."
+        ],
+        [
+          "Nag-o-autofill din ba ito sa telepono ko?",
+          "Oo. Nakakonekta ang Android at iOS app sa autofill ng iyong telepono."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Mga passkey",
+      "short": "Gumagawa ng mga passkey at nag-sa-sign in gamit ang mga ito.",
+      "metaTitle": "Passkey manager | Open Password",
+      "metaDescription": "Gumagawa ang Open Password ng mga passkey at ginagamit ang mga ito sa pag-sign in. Nasa parehong vault ng iyong mga password ang mga passkey mo, at naka-encrypt sa iyong device.",
+      "h1": "Pag-sign in nang walang password, sa parehong vault.",
+      "lead": "Gumagawa ang Open Password ng mga passkey at ginagamit ang mga ito sa pag-sign in. Katabi ng iyong mga password ang mga passkey mo, na may parehong encryption.",
+      "sections": [
+        {
+          "h": "Ano ang passkey?",
+          "p": "Ang passkey ay isang key na nagbibigay-daan sa iyong mag-sign in nang hindi nagta-type ng password. Sa halip na password, pinapatunayan mo sa site kung sino ka gamit ang isang key na nakatago sa iyong device, kaya hindi ito mahuhulaan o magagamit muli sa ibang site."
+        },
+        {
+          "h": "Gumawa, mag-imbak, mag-sign in",
+          "p": "Sa isang site na sumusuporta sa mga passkey, makakagawa ang Open Password ng bagong passkey at magagamit ito sa mga susunod na pag-sign in. Naka-save ang passkey sa iyong vault, kaya hindi ito nakatali sa iisang device lang."
+        },
+        {
+          "h": "Parehong encryption tulad ng iba pang laman ng vault",
+          "p": "Ine-encrypt sa iyong device ang mga passkey, tulad ng mga password. Saan mo man itago ang iyong vault, mga naka-encrypt na file lang ang napupunta roon."
+        }
+      ],
+      "faq": [
+        [
+          "Saan nakaimbak ang mga passkey ko?",
+          "Sa vault na pinili mo, naka-encrypt sa iyong device: sa browser, sa isang pribadong repository, sa sarili mong server, o sa desktop app."
+        ],
+        [
+          "Kailangan ko bang burahin ang password ko para makagamit ng passkey?",
+          "Hindi. Puwede mong itago ang parehong password at passkey sa iisang vault."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "Mga 2FA code",
+      "short": "Iniimbak ang mga two-factor code at idinaragdag ang mga ito mula sa QR code.",
+      "metaTitle": "2FA code manager at authenticator | Open Password",
+      "metaDescription": "Iniimbak ng Open Password ang mga two-factor authentication (2FA) code at kaya ring idagdag ang mga ito mula sa QR code sa page. Nasa parehong vault ng mga password mo ang iyong mga code.",
+      "h1": "Lahat ng iyong 2FA code sa iisang vault.",
+      "lead": "Iniimbak ng Open Password ang iyong mga two-factor authentication code at kaya ring idagdag ang mga ito mula sa QR code sa page.",
+      "sections": [
+        {
+          "h": "Ano ang two-factor authentication?",
+          "p": "Humihingi ang two-factor authentication (2FA) ng pangalawang patunay bukod sa iyong password: kadalasan ay anim na digit na code na nagbabago bawat 30 segundo. Kahit manakaw ang password mo, walang makakapasok sa iyong account kung wala ang code na ito."
+        },
+        {
+          "h": "Idagdag mula sa QR code sa isang hakbang",
+          "p": "Kapag nagpakita ang isang site ng QR code habang sine-set up ang 2FA, mababasa ito ng Open Password mula sa page at maidaragdag ito. Hindi mo na kailangang ilabas ang iyong telepono at i-scan ito gamit ang hiwalay na app."
+        },
+        {
+          "h": "Katabi ng iyong password",
+          "p": "Nasa tabi ng katugmang account ang iyong mga 2FA code at pinoprotektahan ng parehong encryption. Nahahanap din ng kalusugan ng password ang mga account na walang 2FA."
+        }
+      ],
+      "faq": [
+        [
+          "Ligtas bang itago ang mga 2FA code sa parehong lugar ng mga password?",
+          "Naka-encrypt ang vault gamit ang AES-256-GCM gamit ang key na ginawa mula sa iyong master password, at hindi kailanman umaalis sa iyong device ang master password mo."
+        ],
+        [
+          "Paano ako magdaragdag ng QR code?",
+          "Habang sine-set up ang 2FA, direktang mababasa ng Open Password ang QR code na ipinapakita sa page."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Password generator",
+      "short": "Nagmumungkahi ng malalakas na password sa mga sign-up form.",
+      "metaTitle": "Generator ng malakas na password | Open Password",
+      "metaDescription": "Nagmumungkahi ang Open Password ng malalakas at hindi mahuhulaang password sa mga sign-up form at sine-save ang mga ito sa iyong vault. Nagiging madali ang paggamit ng ibang password para sa bawat site.",
+      "h1": "Bagong password para sa bawat site.",
+      "lead": "Sa mga sign-up form, nagmumungkahi ang Open Password ng malakas na password. Hindi mo ito kailangang tandaan. Ang vault mo ang tatanda nito.",
+      "sections": [
+        {
+          "h": "Bakit ibang password para sa bawat site?",
+          "p": "Kung parehong password ang ginagamit mo sa maraming site, ang pagtagas ng data sa isang site ay naglalantad din sa iba mo pang account. Pinupuksa ng hiwalay na random na password para sa bawat site ang panganib na iyon."
+        },
+        {
+          "h": "Mungkahi kapag nag-sign up ka",
+          "p": "Kapag gumagawa ka ng account sa isang site, magmumungkahi ang Open Password ng malakas na password sa field ng password. Kapag tinanggap mo, pupunan ito sa form at ise-save sa iyong vault."
+        },
+        {
+          "h": "Ang nag-iisang password na kailangan mong tandaan",
+          "p": "Nananatili sa iyong vault ang lahat ng random na password na iyon. Ang tanging kailangan mong tandaan ay ang iyong master password."
+        }
+      ],
+      "faq": [
+        [
+          "Maaari ko bang palitan ang iminungkahing password?",
+          "Oo. Hindi mo kailangang gamitin ang mungkahi. Maaari kang mag-save ng kahit anong password na gusto mo."
+        ],
+        [
+          "Ang generator din ba ang nagtatakda ng master password ko?",
+          "Hindi. Ikaw mismo ang pipili ng iyong master password, at hindi ito sine-save kahit saan."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Kalusugan ng password",
+      "short": "Nahahanap ang mahihina, paulit-ulit na ginamit, at walang 2FA na password.",
+      "metaTitle": "Pagsusuri ng seguridad ng password | Open Password",
+      "metaDescription": "Nahahanap ng Open Password ang mahihina at paulit-ulit na ginamit na password sa iyong vault, at ang mga account na walang 2FA. Ipinapakita nito kung aling account ang unang dapat palakasin.",
+      "h1": "Hanapin ang mga kahinaan.",
+      "lead": "Nahahanap ng Open Password ang mahihina at paulit-ulit na ginamit na password sa iyong vault, at ang mga account na walang 2FA.",
+      "sections": [
+        {
+          "h": "Mahihinang password",
+          "p": "Ang maiikli o madaling hulaang password ang unang sinusubukan ng mga attacker. Inililista ito ng kalusugan ng password, at maaari mong palitan ang mga ito ng malalakas na password mula sa password generator."
+        },
+        {
+          "h": "Paulit-ulit na ginamit na password",
+          "p": "Ang paggamit ng parehong password sa maraming account ay nagkakalat ng iisang pagtagas sa marami sa kanila. Ipinapakita ng kalusugan ng password nang magkakasama ang mga account na may parehong password."
+        },
+        {
+          "h": "Mga account na walang 2FA",
+          "p": "Nasa panganib ang mga account na nakapatay ang two-factor authentication kapag nanakaw ang password. Minamarkahan din ng kalusugan ng password ang mga account na ito."
+        }
+      ],
+      "faq": [
+        [
+          "Ipinapadala ba sa server ang mga password ko kapag sinusuri?",
+          "Walang server sa likod ng Open Password. Naka-encrypt sa iyong device ang vault mo."
+        ],
+        [
+          "Ano ang dapat kong gawin pagkatapos ng pagsusuri?",
+          "Pinakamainam na simulan ang pagpapalit ng password sa mga nakalistang account at, kung maaari, i-on ang 2FA."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Maraming vault",
+      "short": "Panatilihin nang magkatabi ang personal na vault at vault ng team.",
+      "metaTitle": "Personal na vault at vault ng team | Open Password",
+      "metaDescription": "Pinapanatili ng Open Password ang ilang vault nang magkatabi, tulad ng personal na vault at vault ng team. Nakatira sa sarili nitong storage ang bawat vault.",
+      "h1": "Personal na vault, vault ng team.",
+      "lead": "Panatilihin nang magkatabi ang maraming vault. Nakatira sa sarili nitong storage ang bawat isa, hiwalay sa iba.",
+      "sections": [
+        {
+          "h": "Paghiwalayin sila, gamitin nang sabay",
+          "p": "Gumawa ng hiwalay na vault para maihiwalay ang mga pang-trabahong account sa mga personal. Ginagamit mo ang lahat ng ito mula sa iisang app, pero hindi kailanman naghahalo."
+        },
+        {
+          "h": "Bawat vault sa sarili nitong storage",
+          "p": "Maaaring manatili sa browser na ito ang iyong personal na vault habang nasa nakabahaging GitHub repository o WebDAV server naman ang vault ng team mo. Ikaw ang magpapasya kung saan nakalagay ang bawat vault."
+        },
+        {
+          "h": "Parehong encryption",
+          "p": "Alinmang vault ito, ine-encrypt muna sa iyong device ang lahat ng ipinapadala sa storage."
+        }
+      ],
+      "faq": [
+        [
+          "Ilang vault ang puwede kong magkaroon?",
+          "Maaari kang magpanatili ng ilang vault nang magkatabi, bawat isa ay nasa sarili nitong storage."
+        ],
+        [
+          "Paano ako magbabahagi ng vault ng team?",
+          "Ilagay ang vault ng team sa storage na maaabot ng team mo, tulad ng pribadong GitHub o GitLab repository."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Pag-import at pag-export",
+      "short": "Lumipat mula sa Bitwarden, Proton Pass, Chrome, at Edge.",
+      "metaTitle": "Mag-import at mag-export ng mga password | Open Password",
+      "metaDescription": "Nag-i-import ang Open Password mula sa Bitwarden, Proton Pass, Chrome, at Edge, at nag-e-export bilang CSV o JSON. Ilang minuto lang ang paglipat ng password manager.",
+      "h1": "Isang minuto lang ang paglipat.",
+      "lead": "Nag-i-import ang Open Password mula sa Bitwarden, Proton Pass, Chrome, at Edge, at nag-e-export bilang CSV o JSON.",
+      "sections": [
+        {
+          "h": "Mga sinusuportahang pinagmulan",
+          "p": "Maaari mong dalhin sa Open Password ang file na in-export mo mula sa Bitwarden, Proton Pass, Chrome, o Edge. Nagsulat kami ng hiwalay na gabay sa paglipat para sa bawat isa."
+        },
+        {
+          "h": "Hindi ka nakakulong",
+          "p": "Maaari mong i-export ang iyong vault bilang CSV o JSON anumang oras. Laging nasa kamay mo ang iyong data."
+        },
+        {
+          "h": "Ingatan ang na-export na file",
+          "p": "Karaniwang hindi naka-encrypt ang mga na-export na file. Tandaang burahin ang file kapag tapos na ang pag-import."
+        }
+      ],
+      "faq": [
+        [
+          "Mula sa aling mga app ako puwedeng mag-import?",
+          "Bitwarden, Proton Pass, Chrome, at Edge."
+        ],
+        [
+          "Sa aling mga format ako puwedeng mag-export?",
+          "CSV o JSON."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "O Open Password é um gestor de palavras-passe gratuito e de código aberto. Cifra palavras-passe, chaves de acesso e códigos 2FA no seu dispositivo, sem servidor nem sistema de contas."
+  },
+  "common": {
+    "download": "Descarregar gratuitamente",
+    "downloadShort": "Descarregar",
+    "howProtected": "Como é protegido",
+    "readMore": "Ler mais",
+    "seeAll": "Ver tudo",
+    "home": "Página inicial",
+    "faq": "Perguntas frequentes",
+    "faqLines": ["Perguntas", "frequentes."],
+    "faqAbbr": "FAQ",
+    "faqLong": "Perguntas frequentes",
+    "otherTopics": "{group}: outros temas",
+    "freeOpen": "Gratuito e de código aberto",
+    "ctaLine": "Gratuito. Código aberto.",
+    "ctaYours": "Seu.",
+    "sourceCode": "Código-fonte",
+    "blog": "Blogue",
+    "language": "Idioma",
+    "languages": "{n} idiomas",
+    "mainMenu": "Menu principal",
+    "mobileMenu": "Menu para telemóvel",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu",
+    "breadcrumb": "Localização"
+  },
+  "footer": {
+    "tagline": "Gestor de palavras-passe gratuito, de código aberto e sem servidor. As suas palavras-passe são só suas.",
+    "license": "Licença MIT. Sem publicidade, sem rastreadores e sem recolha de dados."
+  },
+  "home": {
+    "metaTitle": "Open Password: gestor de palavras-passe gratuito",
+    "metaDescription": "Guarde palavras-passe, chaves de acesso e códigos 2FA num só cofre. O cofre é cifrado no dispositivo com AES-256-GCM. Sem servidor, sem conta, sem anúncios.",
+    "heroLines": ["A chave do cofre", "fica consigo."],
+    "heroLead": "Palavras-passe, chaves de acesso e códigos 2FA num só cofre, cifrado no seu dispositivo. Sem servidor, sem conta, gratuito e de código aberto.",
+    "facts": ["cifra em modo GCM", "iterações PBKDF2", "idiomas disponíveis"],
+    "featuresLines": ["Tudo", "num só cofre."],
+    "featuresLead": "Palavras-passe, chaves de acesso e códigos 2FA. Tudo no mesmo sítio, com a mesma cifragem.",
+    "features": [
+      ["Preenche por si", "Nas páginas de início de sessão, preenche a conta com um pequeno cartão e sugere guardar os novos inícios de sessão."],
+      ["Sugere palavras-passe fortes", "Gera palavras-passe imprevisíveis nos formulários de registo."],
+      ["Chaves de acesso", "Cria chaves de acesso e inicia sessão com elas."],
+      ["Códigos 2FA", "Guarda os códigos e consegue até adicioná-los a partir do código QR da página."],
+      ["Vários cofres", "Cofre pessoal, cofre de equipa: cada um fica no seu próprio armazenamento."],
+      ["Verificação de palavras-passe", "Encontra palavras-passe fracas, repetidas ou sem 2FA."]
+    ],
+    "securityLines": ["A palavra-passe", "mestra nunca sai", "do dispositivo."],
+    "securityLead": "Por isso, ninguém além de si consegue abrir o cofre, nem sequer o programador. Há um preço: se se esquecer da palavra-passe mestra, não há forma de recuperar o cofre.",
+    "steps": [
+      ["Palavra-passe mestra", "Fica no seu dispositivo e não é guardada em lado nenhum."],
+      ["PBKDF2", "A chave é derivada em 600.000 iterações."],
+      ["Chave", "Existe apenas durante esta sessão, na memória."],
+      ["AES-256-GCM", "O cofre é cifrado com esta chave."],
+      ["Ficheiro cifrado", "Só depois disto é que é guardado."]
+    ],
+    "storageLines": ["Escolha onde", "fica o cofre."],
+    "storage": [
+      ["Neste navegador", "Não vai para lado nenhum: o cofre fica apenas neste navegador."],
+      ["No seu repositório", "No seu repositório privado do GitHub ou do GitLab."],
+      ["No seu servidor", "No seu servidor WebDAV, como Nextcloud ou Synology."],
+      ["No computador", "Na aplicação Open Password do seu computador."]
+    ],
+    "storageNote": "Seja qual for a opção, só ficheiros cifrados lá chegam.",
+    "platformsLines": ["Consigo", "em todo o lado."],
+    "platforms": [
+      ["Extensão para navegador", "Para Chrome, Edge e Brave."],
+      ["Android e iOS", "Abre com Face ID ou impressão digital e liga-se ao preenchimento automático do telemóvel."],
+      ["Aplicação para computador", "Mantenha o cofre no seu computador."]
+    ],
+    "closeLines": ["Gratuito.", "Código aberto.", "Seu."],
+    "closeText": "Código aberto com licença MIT. Sem publicidade, sem rastreadores e sem recolha de dados. Importa do Bitwarden, Proton Pass, Chrome e Edge."
+  },
+  "autofill": {
+    "lines": ["Em cada início", "de sessão, ao seu lado."],
+    "lead": "Abre-se um pequeno cartão, escolhe a conta e o resto fica por conta dele. Quando iniciar sessão num sítio novo, sugere também guardá-lo.",
+    "replay": "Repetir",
+    "formTitle": "Iniciar sessão no github.com",
+    "email": "E-mail",
+    "password": "Palavra-passe",
+    "signIn": "Iniciar sessão",
+    "signedIn": "Sessão iniciada",
+    "fill": "Preencher",
+    "filled": "Preenchido",
+    "account": "utilizador@exemplo.pt"
+  },
+  "import": {
+    "lines": ["Mudar de gestor", "leva um minuto."],
+    "lead": "Importa do Bitwarden, Proton Pass, Chrome e Edge; exporta em CSV ou JSON.",
+    "label": "Pode importar de: {list}"
+  },
+  "homeFaq": [
+    ["O que acontece se me esquecer da palavra-passe mestra?", "Não há forma de recuperar o cofre. Como a palavra-passe mestra não é guardada em lado nenhum, nem o programador nem qualquer outra pessoa a pode repor."],
+    ["Onde ficam os meus dados?", "Onde preferir: neste navegador, no seu repositório privado do GitHub ou do GitLab, no seu servidor WebDAV ou na aplicação para computador. Só ficheiros cifrados lá chegam."],
+    ["Preciso de criar uma conta?", "Não. Não existe servidor nem sistema de contas por trás; basta definir uma palavra-passe mestra."],
+    ["É mesmo gratuito?", "Sim. O Open Password é um projeto de código aberto com licença MIT, sem publicidade, sem rastreadores e sem recolha de dados."],
+    ["Em que dispositivos funciona?", "Há extensão para Chrome, Edge e Brave, aplicação para Android e iOS e aplicação para computador. Está disponível em 52 idiomas."]
+  ],
+  "faqPage": {
+    "metaTitle": "Perguntas frequentes | Open Password",
+    "metaDescription": "Perguntas frequentes sobre o Open Password: esquecer a palavra-passe mestra, cifragem, armazenamento, plataformas, chaves de acesso, 2FA e migração.",
+    "h1": "Perguntas frequentes.",
+    "lead": "Tudo o que lhe possa ocorrer sobre a palavra-passe mestra, a cifragem, o armazenamento, as plataformas e a migração."
+  },
+  "blog": {
+    "title": "Blogue",
+    "metaTitle": "Blogue: guias de segurança de palavras-passe | Open Password",
+    "lead": "Textos simples e práticos sobre palavras-passe, chaves de acesso, autenticação de dois fatores e cifragem.",
+    "latest": "Último artigo",
+    "all": "Todos os artigos",
+    "read": "Ler",
+    "min": "min de leitura",
+    "more": "Mais artigos",
+    "cta": "Guarde as suas palavras-passe no seu próprio cofre.",
+    "note": "Nota"
+  },
+  "generator": {
+    "title": "Gerador de palavras-passe",
+    "note": "A palavra-passe é gerada no seu navegador, com números aleatórios criptográficos, e não é enviada para lado nenhum.",
+    "length": "Comprimento",
+    "ambiguous": "Excluir carateres ambíguos",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "again": "Gerar de novo",
+    "bits": "~$1 bits",
+    "strength": ["Muito fraca", "Fraca", "Média", "Forte", "Muito forte"],
+    "crack": {
+      "label": "Tempo para quebrar a 10 mil milhões de tentativas por segundo",
+      "units": ["segundos", "minutos", "horas", "dias", "anos", "milhões de anos"],
+      "forever": "mais do que a idade do universo"
+    }
+  }
+}

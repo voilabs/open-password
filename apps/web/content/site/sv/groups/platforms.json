@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "Plattformar",
+  "menuIntro": "I webbläsaren, på telefonen, på datorn.",
+  "metaTitle": "Plattformar: webbläsare, Android, iOS, skrivbord | Open Password",
+  "metaDescription": "Open Password körs som tillägg för Chrome, Edge och Brave, app för Android och iOS samt skrivbordsapp. Tillgängligt på 52 språk.",
+  "h1": "Överallt där du är.",
+  "lead": "Ett tillägg för Chrome, Edge och Brave, en app för Android och iOS samt en skrivbordsapp. På 52 språk.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "Webbläsartillägg",
+      "short": "För Chrome, Edge och Brave.",
+      "metaTitle": "Lösenordshanterare som tillägg för Chrome, Edge och Brave | Open Password",
+      "metaDescription": "Webbläsartillägget Open Password fungerar i Chrome, Edge och Brave. Det fyller i ditt konto på inloggningssidor och föreslår starka lösenord i registreringsformulär.",
+      "h1": "I webbläsaren, vid varje inloggning.",
+      "lead": "Open Password-tillägget fungerar i Chrome, Edge och Brave.",
+      "sections": [
+        {
+          "h": "På inloggnings- och registreringssidor",
+          "p": "På inloggningssidor fyller tillägget i ditt konto med ett litet kort och erbjuder sig att spara nya inloggningar. I registreringsformulär föreslår det ett starkt lösenord."
+        },
+        {
+          "h": "Nycklar och 2FA",
+          "p": "Tillägget skapar nycklar (passkeys) och loggar in med dem. Det kan till och med lägga till 2FA-koder från en QR-kod på sidan."
+        },
+        {
+          "h": "Var ditt valv ligger",
+          "p": "Med tillägget kan du ha ditt valv enbart i den här webbläsaren, i ett privat repo eller på din egen WebDAV-server."
+        }
+      ],
+      "faq": [
+        [
+          "Stöds Firefox?",
+          "För närvarande finns tillägget för Chrome, Edge och Brave."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "Öppnas med fingeravtryck och kopplas till autofyll.",
+      "metaTitle": "Lösenordshanterare för Android | Open Password",
+      "metaDescription": "Android-appen Open Password låses upp med fingeravtryck och kopplas till telefonens autofyll. Gratis och öppen källkod.",
+      "h1": "Ett tryck på Android.",
+      "lead": "Android-appen låses upp med fingeravtryck och kopplas till telefonens autofyll.",
+      "sections": [
+        {
+          "h": "Lås upp med fingeravtryck",
+          "p": "Du öppnar ditt valv med ditt fingeravtryck, utan att skriva in huvudlösenordet varje gång."
+        },
+        {
+          "h": "Autofyll i appar",
+          "p": "Open Password kopplas till telefonens autofyll. Du använder samma valv på inloggningsskärmarna i dina appar."
+        },
+        {
+          "h": "Samma valv på alla enheter",
+          "p": "Om du förvarar ditt valv i ett repo eller på en WebDAV-server kan du använda samma valv på datorn och telefonen."
+        }
+      ],
+      "faq": [
+        [
+          "Kostar Android-appen något?",
+          "Nej, den är gratis och har öppen källkod."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "Öppnas med Face ID och kopplas till autofyll.",
+      "metaTitle": "Lösenordshanterare för iPhone | Open Password",
+      "metaDescription": "iOS-appen Open Password låses upp med Face ID och kopplas till iPhonens autofyll. Gratis och öppen källkod.",
+      "h1": "Lås upp med Face ID på iPhone.",
+      "lead": "iOS-appen låses upp med Face ID och kopplas till telefonens autofyll.",
+      "sections": [
+        {
+          "h": "Lås upp med Face ID",
+          "p": "Du öppnar ditt valv med Face ID, utan att skriva in huvudlösenordet varje gång."
+        },
+        {
+          "h": "Autofyll i appar",
+          "p": "Open Password kopplas till iPhonens autofyll. Du använder samma valv i Safari och i appar."
+        },
+        {
+          "h": "Samma valv på alla enheter",
+          "p": "Om du förvarar ditt valv i ett repo eller på en WebDAV-server kan du använda samma valv på datorn och telefonen."
+        }
+      ],
+      "faq": [
+        [
+          "Kostar iOS-appen något?",
+          "Nej, den är gratis och har öppen källkod."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "Skrivbordsapp",
+      "short": "Ha ditt valv på din dator.",
+      "metaTitle": "Skrivbordsapp för lösenordshantering | Open Password",
+      "metaDescription": "Skrivbordsappen Open Password förvarar ditt valv på din dator. Gratis, öppen källkod och utan server.",
+      "h1": "På din dator, ditt eget valv.",
+      "lead": "Skrivbordsappen förvarar ditt valv på din dator.",
+      "sections": [
+        {
+          "h": "Sparat på din dator",
+          "p": "Skrivbordsappen är ett lagringsalternativ för ditt valv: valvet stannar på din dator, krypterat."
+        },
+        {
+          "h": "Tillsammans med andra valv",
+          "p": "Du kan använda ditt skrivbordsvalv sida vid sida med valv som ligger i ett repo eller på en WebDAV-server."
+        },
+        {
+          "h": "Gratis och öppen källkod",
+          "p": "Även skrivbordsappen har MIT-licens, utan annonser, utan spårning och utan datainsamling."
+        }
+      ],
+      "faq": [
+        [
+          "Kostar skrivbordsappen något?",
+          "Nej, den är gratis och har öppen källkod."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

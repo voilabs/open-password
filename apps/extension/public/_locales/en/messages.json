@@ -1,0 +1,1156 @@
+{
+  "inlineEdit": {
+    "message": "Edit"
+  },
+  "genLength": {
+    "message": "Length"
+  },
+  "settingsHeading": {
+    "message": "Settings"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Client-side, zero-knowledge password manager with GitHub sync and TOTP."
+  },
+  "cmdOpenPopup": {
+    "message": "Open Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "Autofill in active tab"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Settings"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "ok": {
+    "message": "OK"
+  },
+  "close": {
+    "message": "Close"
+  },
+  "closeWithEsc": {
+    "message": "Close (Esc)"
+  },
+  "show": {
+    "message": "Show"
+  },
+  "hide": {
+    "message": "Hide"
+  },
+  "copy": {
+    "message": "Copy"
+  },
+  "copied": {
+    "message": "Copied"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "update": {
+    "message": "Update"
+  },
+  "edit": {
+    "message": "Edit"
+  },
+  "delete": {
+    "message": "Delete"
+  },
+  "reset": {
+    "message": "Reset"
+  },
+  "unlock": {
+    "message": "Unlock"
+  },
+  "fill": {
+    "message": "Fill"
+  },
+  "signIn": {
+    "message": "Sign in"
+  },
+  "useThisPassword": {
+    "message": "Use this password"
+  },
+  "regenerate": {
+    "message": "Regenerate"
+  },
+  "excludeAmbiguous": {
+    "message": "No ambiguous"
+  },
+  "passwordStrengthAria": {
+    "message": "Password strength: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Very weak"
+  },
+  "strengthWeak": {
+    "message": "Weak"
+  },
+  "strengthMedium": {
+    "message": "Medium"
+  },
+  "strengthStrong": {
+    "message": "Strong"
+  },
+  "strengthVeryStrong": {
+    "message": "Very strong"
+  },
+  "entropyBits": {
+    "message": "~$1 bits"
+  },
+  "inlineNoFields": {
+    "message": "No fillable fields found on this page."
+  },
+  "inlineFilled": {
+    "message": "Filled"
+  },
+  "inlineTotpCopied": {
+    "message": "2FA code copied to clipboard"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · unlock"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 accounts"
+  },
+  "inlineNoUsername": {
+    "message": "(no username)"
+  },
+  "inlineHideForSession": {
+    "message": "Don't show for $1 this session"
+  },
+  "inlineOtherAccounts": {
+    "message": "Other accounts ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Password updated"
+  },
+  "inlineSavedToVault": {
+    "message": "Saved to vault"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Update password?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Save password?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Master password to save"
+  },
+  "inlineNeverOnSite": {
+    "message": "Never on this site"
+  },
+  "inlineNotNow": {
+    "message": "Not now"
+  },
+  "genNoPasswordField": {
+    "message": "Password field not found."
+  },
+  "genTitle": {
+    "message": "Strong password suggestion"
+  },
+  "genSubCopy": {
+    "message": "Fills, copies to clipboard, and saves on sign-up"
+  },
+  "genSubNoCopy": {
+    "message": "Fills and saves on sign-up"
+  },
+  "genUsePasswordTitle": {
+    "message": "Use this password"
+  },
+  "genFilled": {
+    "message": "Filled"
+  },
+  "genFilledAndCopied": {
+    "message": "Filled and copied"
+  },
+  "genUse": {
+    "message": "Use"
+  },
+  "otpClickToFill": {
+    "message": "Click to fill"
+  },
+  "otpNoCodeField": {
+    "message": "Code field not found on this page."
+  },
+  "otpFilled": {
+    "message": "Code filled"
+  },
+  "otpTitle": {
+    "message": "Two-factor authentication code"
+  },
+  "otpMasterPwToView": {
+    "message": "Master password to view code"
+  },
+  "pkSavedToVault": {
+    "message": "Passkey saved to vault"
+  },
+  "pkSignedIn": {
+    "message": "Signed in with passkey"
+  },
+  "pkSavePrompt": {
+    "message": "Save passkey?"
+  },
+  "pkSignInTitle": {
+    "message": "Sign in with passkey"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · vault locked"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Master password"
+  },
+  "pkSaveDescription": {
+    "message": "The passkey is encrypted and saved to your vault and synced across your devices."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Use another device"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "No passkey in vault for this site."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Use another device or security key"
+  },
+  "totpSecondsLeft": {
+    "message": "$1 seconds left"
+  },
+  "totpSecondsShort": {
+    "message": "$1s"
+  },
+  "totpCopyCode": {
+    "message": "Copy 2FA code"
+  },
+  "storageLocalTitle": {
+    "message": "This device"
+  },
+  "storageLocalSub": {
+    "message": "No sync"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Private repo"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / self-hosted"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Desktop"
+  },
+  "storageDesktopSub": {
+    "message": "Local server sync"
+  },
+  "storageLocalNotice": {
+    "message": "The vault is stored encrypted only in this browser. It is not synced to other devices; clearing browser data will delete the vault."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Private repo"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Fine-grained token"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: Read & write"
+  },
+  "storageBranchLabel": {
+    "message": "Branch"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "GitLab URL"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Private project"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Project access token"
+  },
+  "storageGitlabTokenHint": {
+    "message": "api scope, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "Folder URL"
+  },
+  "storageUsernameLabel": {
+    "message": "Username"
+  },
+  "storagePasswordLabel": {
+    "message": "Password"
+  },
+  "storageWebdavPassHint": {
+    "message": "app password if possible"
+  },
+  "storageDesktopNotice": {
+    "message": "Continues working with the local encrypted cache when the desktop app is closed; syncs automatically when opened."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "Local server URL"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Pairing token"
+  },
+  "storageOptionalHint": {
+    "message": "optional"
+  },
+  "storageCurrentBadge": {
+    "message": "Current"
+  },
+  "storageOriginDenied": {
+    "message": "Access permission was not granted for $1."
+  },
+  "storageChangeTitle": {
+    "message": "Change storage"
+  },
+  "storageCurrentLabel": {
+    "message": "Current:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Move vault to $1 storage?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "Sync will be turned off; the vault will remain only on this device. The encrypted copy on the old storage will not be deleted."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "All encrypted entries will be uploaded to the new storage. The copy on the old storage will not be deleted; you will need to connect your other devices to the new storage."
+  },
+  "storageMoveAction": {
+    "message": "Move"
+  },
+  "storageMasterPwHint": {
+    "message": "to confirm"
+  },
+  "storageMoving": {
+    "message": "Moving…"
+  },
+  "storageMoveButton": {
+    "message": "Move vault"
+  },
+  "resetDeviceTitle": {
+    "message": "Reset this device?"
+  },
+  "resetDeviceMsg": {
+    "message": "Local cache and settings on this device will be deleted. The vault on remote storage is not affected; you can reconnect with the same settings and master password."
+  },
+  "vaultLocked": {
+    "message": "Vault locked"
+  },
+  "desktopOnline": {
+    "message": "● Desktop server connected"
+  },
+  "desktopOffline": {
+    "message": "○ Desktop offline (local cache)"
+  },
+  "derivingKey": {
+    "message": "Deriving key (600,000 PBKDF2 rounds)…"
+  },
+  "resetThisDevice": {
+    "message": "Reset this device"
+  },
+  "setupPasswordsMismatch": {
+    "message": "Passwords do not match."
+  },
+  "setupZeroKnowledge": {
+    "message": "Zero-knowledge password manager"
+  },
+  "setupStorageLocation": {
+    "message": "Storage location"
+  },
+  "setupCryptoNote": {
+    "message": "All data is encrypted on your device."
+  },
+  "setupTitle": {
+    "message": "$1 setup"
+  },
+  "setupNewVault": {
+    "message": "New vault"
+  },
+  "setupExistingVault": {
+    "message": "Existing vault"
+  },
+  "setupMasterPwHint": {
+    "message": "at least 12 characters"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Master password (repeat)"
+  },
+  "setupMasterPwWarning": {
+    "message": "Your master password is never sent anywhere and cannot be recovered. If you forget it, your data cannot be accessed."
+  },
+  "setupDerivingKey": {
+    "message": "Deriving key…"
+  },
+  "setupCreateVault": {
+    "message": "Create vault"
+  },
+  "setupConnectVault": {
+    "message": "Connect to vault"
+  },
+  "healthTitle": {
+    "message": "Password health"
+  },
+  "healthAnalyzedCount": {
+    "message": "$1 entries with passwords analyzed"
+  },
+  "healthWeakTitle": {
+    "message": "Weak passwords ($1)"
+  },
+  "healthNoWeak": {
+    "message": "No weak passwords found."
+  },
+  "healthReusedTitle": {
+    "message": "Reused passwords ($1 groups)"
+  },
+  "healthNoReused": {
+    "message": "All passwords are unique."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 accounts use the same password"
+  },
+  "healthMissing2faTitle": {
+    "message": "Missing 2FA (TOTP / Passkey) ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "All accounts have 2FA or a Passkey."
+  },
+  "healthEditArrow": {
+    "message": "Edit →"
+  },
+  "editorNotTotpQr": {
+    "message": "The found QR code is not a 2FA (otpauth) code."
+  },
+  "editorNoActiveTab": {
+    "message": "Active tab not found."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Title"
+  },
+  "editorRemoveFavorite": {
+    "message": "Remove from favorites"
+  },
+  "editorAddFavorite": {
+    "message": "Add to favorites"
+  },
+  "editorUsernameLabel": {
+    "message": "Username / email"
+  },
+  "editorGeneratePassword": {
+    "message": "Generate password"
+  },
+  "editorWebsitesLabel": {
+    "message": "Websites"
+  },
+  "editorWebsitesHint": {
+    "message": "one address per line"
+  },
+  "editorTotpLabel": {
+    "message": "Two-factor authentication"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// or Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "Scan QR from screen"
+  },
+  "editorScanQrPage": {
+    "message": "Scan QR code on page"
+  },
+  "editorPickQrPage": {
+    "message": "or select QR on page / draw area around it"
+  },
+  "editorNotesLabel": {
+    "message": "Notes"
+  },
+  "editorAddToVault": {
+    "message": "Add to vault"
+  },
+  "filterAll": {
+    "message": "All entries"
+  },
+  "filterFav": {
+    "message": "Favorites"
+  },
+  "filterTotp": {
+    "message": "Two-factor auth"
+  },
+  "filterTrash": {
+    "message": "Trash"
+  },
+  "sortUpdated": {
+    "message": "Last updated"
+  },
+  "sortTitle": {
+    "message": "By name"
+  },
+  "sortCreated": {
+    "message": "Created"
+  },
+  "relJustNow": {
+    "message": "just now"
+  },
+  "detailRestore": {
+    "message": "Restore"
+  },
+  "detailPermanentDelete": {
+    "message": "Delete permanently"
+  },
+  "detailMore": {
+    "message": "More"
+  },
+  "detailCopyPassword": {
+    "message": "Copy password"
+  },
+  "detailUsername": {
+    "message": "Username"
+  },
+  "detailPasskey": {
+    "message": "Passkey"
+  },
+  "detailTotp": {
+    "message": "One-time code"
+  },
+  "detailPasswordStrength": {
+    "message": "Password strength"
+  },
+  "detailWebsite": {
+    "message": "Website"
+  },
+  "detailOpenInNewTab": {
+    "message": "Open in new tab"
+  },
+  "detailPasswordHistory": {
+    "message": "Password history ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Click to copy"
+  },
+  "detailLastModified": {
+    "message": "Last modified"
+  },
+  "detailCreated": {
+    "message": "Created"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "Permanently delete \"$1\"?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "Move \"$1\" to trash?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "The entry will be permanently deleted. This action cannot be undone."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "The entry will be moved to trash; you can restore or permanently delete it later."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "Move to trash"
+  },
+  "ctxFillPage": {
+    "message": "Fill on page"
+  },
+  "ctxCopyUsername": {
+    "message": "Copy username"
+  },
+  "ctxCopyTotp": {
+    "message": "Copy 2FA code"
+  },
+  "ctxOpenSite": {
+    "message": "Open site"
+  },
+  "vaultNewEntry": {
+    "message": "New entry"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Search entries"
+  },
+  "vaultMenu": {
+    "message": "Menu"
+  },
+  "vaultDesktopConnected": {
+    "message": "Desktop connected"
+  },
+  "vaultLastSync": {
+    "message": "Last sync $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Not synced yet"
+  },
+  "vaultSyncNow": {
+    "message": "Sync now"
+  },
+  "vaultLock": {
+    "message": "Lock"
+  },
+  "vaultSettings": {
+    "message": "Settings"
+  },
+  "vaultAutoSubmit": {
+    "message": "Auto-submit on fill"
+  },
+  "vaultFilterAria": {
+    "message": "Filter"
+  },
+  "vaultTagsGroup": {
+    "message": "Tags"
+  },
+  "vaultSortAria": {
+    "message": "Sort"
+  },
+  "vaultSortTitle": {
+    "message": "Sort: $1"
+  },
+  "vaultForThisSite": {
+    "message": "For this site"
+  },
+  "vaultResultsCount": {
+    "message": "Results · $1"
+  },
+  "vaultNoMatches": {
+    "message": "No matching entries"
+  },
+  "vaultNoEntries": {
+    "message": "No entries yet"
+  },
+  "vaultTabGenerator": {
+    "message": "Generate password"
+  },
+  "vaultTabSecurity": {
+    "message": "Security"
+  },
+  "vaultGenSubtitle": {
+    "message": "Generated on your device with cryptographic randomness"
+  },
+  "vaultSelectEntry": {
+    "message": "Select an entry"
+  },
+  "vaultOrAddNew": {
+    "message": "or add a new one with +"
+  },
+  "optionsCloseTab": {
+    "message": "Close tab"
+  },
+  "settingsBackToVault": {
+    "message": "← Back to vault"
+  },
+  "settingsTabGeneral": {
+    "message": "General"
+  },
+  "settingsTabSecurity": {
+    "message": "Security"
+  },
+  "settingsTabImport": {
+    "message": "Import"
+  },
+  "settingsTabExport": {
+    "message": "Export"
+  },
+  "settingsTabStorage": {
+    "message": "Storage"
+  },
+  "settingsTabDevice": {
+    "message": "Device"
+  },
+  "autoLockNever": {
+    "message": "Until locked (off)"
+  },
+  "autoLock1m": {
+    "message": "1 minute"
+  },
+  "autoLock5m": {
+    "message": "5 minutes"
+  },
+  "autoLock15m": {
+    "message": "15 minutes"
+  },
+  "autoLock30m": {
+    "message": "30 minutes"
+  },
+  "autoLock60m": {
+    "message": "60 minutes"
+  },
+  "clipOff": {
+    "message": "Off"
+  },
+  "clip15s": {
+    "message": "15 seconds"
+  },
+  "clip30s": {
+    "message": "30 seconds"
+  },
+  "clip60s": {
+    "message": "60 seconds"
+  },
+  "settingsImportEmpty": {
+    "message": "No entries found to import in file."
+  },
+  "settingsImportSuccess": {
+    "message": "$1 entries imported successfully."
+  },
+  "settingsNewPwTooShort": {
+    "message": "New master password must be at least 12 characters."
+  },
+  "settingsNewPwMismatch": {
+    "message": "New passwords do not match."
+  },
+  "settingsRekeySuccess": {
+    "message": "Master password updated and vault re-encrypted."
+  },
+  "settingsResetMsg": {
+    "message": "Encrypted cache and session in the browser will be cleared. The vault on remote storage (GitHub, GitLab, WebDAV, or Desktop) is not deleted; if you use a local vault, entries will be permanently deleted."
+  },
+  "settingsResetConfirm": {
+    "message": "Reset device"
+  },
+  "settingsLocalVault": {
+    "message": "Local vault"
+  },
+  "settingsTheme": {
+    "message": "Theme"
+  },
+  "settingsThemeAuto": {
+    "message": "Auto"
+  },
+  "settingsThemeDark": {
+    "message": "Dark"
+  },
+  "settingsThemeLight": {
+    "message": "Light"
+  },
+  "settingsAutofill": {
+    "message": "Autofill"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Fill login credentials"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Quickly fill saved usernames and passwords with the inline card."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "Fill 2FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Automatically suggest one-time codes in two-factor authentication fields."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "Auto-copy 2FA code"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "Copy the 2FA code to clipboard after filling login if available."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Automatically click the sign-in button after filling username and password."
+  },
+  "settingsAutoSave": {
+    "message": "Autosave"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Show save and update prompt"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Ask to save to vault when a new login or password change is detected."
+  },
+  "settingsAutoSuggest": {
+    "message": "Password suggestions"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Suggest passwords on sign-up forms"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Show the strong password generator card on new password fields."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Copy generated password"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Automatically copy passwords filled from the inline generator to clipboard."
+  },
+  "settingsPasskeys": {
+    "message": "Passkeys"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Save passkeys"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Offer to save to vault when websites request creating a new passkey."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Sign in with passkey"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Offer one-click authentication with saved passkeys."
+  },
+  "settingsAppearance": {
+    "message": "Appearance"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Show site icons (favicons)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Display entry site icons from the browser's local cache."
+  },
+  "settingsPauseListTitle": {
+    "message": "Pause list"
+  },
+  "settingsPauseListSub": {
+    "message": "Domains where autofill, suggestions, and autosave will not run"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "Add domain"
+  },
+  "settingsRemoveHostAria": {
+    "message": "Remove $1"
+  },
+  "settingsShortcuts": {
+    "message": "Keyboard shortcuts"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Not assigned"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Configure shortcuts"
+  },
+  "settingsAutoLock": {
+    "message": "Auto-lock"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "The vault stays unlocked until you lock it (even if the browser closes)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "The vault automatically locks after the set period of inactivity."
+  },
+  "settingsAutoLockAria": {
+    "message": "Auto-lock duration"
+  },
+  "settingsClipboardClear": {
+    "message": "Auto-clear clipboard"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Copied passwords or TOTP codes are removed from the clipboard after the timeout."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Clipboard clear duration"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Change master password"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Current master password"
+  },
+  "settingsNewMasterPw": {
+    "message": "New master password"
+  },
+  "settingsNewPwRepeat": {
+    "message": "New password (repeat)"
+  },
+  "settingsImportTitle": {
+    "message": "Import from another password manager"
+  },
+  "settingsImportDesc": {
+    "message": "Select your Proton Pass (CSV or unencrypted JSON), Bitwarden, Chrome / Edge, or Open Password export file. TOTP codes and vault tags are imported automatically."
+  },
+  "settingsChooseFile": {
+    "message": "Choose file (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Export vault ($1 entries)"
+  },
+  "settingsExportDesc": {
+    "message": "All your entries are downloaded as an unencrypted CSV or JSON file. Store the exported file in a safe place."
+  },
+  "settingsDownloadCsv": {
+    "message": "Download as CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "Download as JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Storage and sync"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "You can move the vault to GitHub, GitLab, WebDAV, Desktop, or local storage."
+  },
+  "settingsDangerZone": {
+    "message": "Danger zone"
+  },
+  "settingsResetDesc": {
+    "message": "Clears local cache and saved configuration in the browser."
+  },
+  "errMasterPwMin": {
+    "message": "Master password must be at least 12 characters."
+  },
+  "errNoVaultHere": {
+    "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "errLocalOnlyNew": {
+    "message": "\"This device\" option can only be used when creating a new vault."
+  },
+  "errNoWriteAccess": {
+    "message": "This account does not have write permission to the storage."
+  },
+  "errNoWriteAccessNew": {
+    "message": "This account does not have write permission to the new storage."
+  },
+  "errTargetVaultExists": {
+    "message": "A vault already exists in the selected storage. Please choose an empty repo or folder."
+  },
+  "errEntryNotFound": {
+    "message": "Entry not found."
+  },
+  "errTabUrlReadFailed": {
+    "message": "Could not read tab URL. Refresh the page and try again."
+  },
+  "errEntrySiteMismatch": {
+    "message": "This entry does not match the current site's address."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "For security, autofill only works on HTTPS pages."
+  },
+  "errPasskeyNotFound": {
+    "message": "Passkey not found."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "This passkey is not in the site's allowed list."
+  },
+  "errPageNotAutofillable": {
+    "message": "Cannot fill on this page."
+  },
+  "errAutoLockRange": {
+    "message": "Must be 0 (off) or between 1 and 240 minutes."
+  },
+  "errClipboardRange": {
+    "message": "Must be 0 (off) or between 10 and 300 seconds."
+  },
+  "errInvalidDomain": {
+    "message": "Enter a valid domain (e.g. example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "This entry has no 2FA."
+  },
+  "errQrNotFoundInArea": {
+    "message": "No QR code found in the selected area."
+  },
+  "errQrCaptureFailed": {
+    "message": "Could not take screenshot. Click the extension icon and try again."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "Could not take screenshot of this page. (Does not work on Chrome internal pages.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "Invalid screenshot data."
+  },
+  "errBackgroundNoResponse": {
+    "message": "No response received from background service."
+  },
+  "qrPickerTip": {
+    "message": "Click the QR code or draw an area around it · Esc to cancel"
+  },
+  "vaultDefaultName": {
+    "message": "Personal"
+  },
+  "errVaultDefaultRemove": {
+    "message": "The first vault can only be removed by resetting the device."
+  },
+  "vaultsTitle": {
+    "message": "Vaults"
+  },
+  "vaultsAdd": {
+    "message": "Add vault"
+  },
+  "vaultsAddHint": {
+    "message": "Connect another vault, for example a team vault shared over the same storage."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Vault name, e.g. Team"
+  },
+  "vaultsRemove": {
+    "message": "Remove from this device"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "Remove “$NAME$” from this device? Data in its storage is not deleted.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Rename"
+  },
+  "vaultsNotSetUp": {
+    "message": "Not set up"
+  },
+  "vaultsCancelAdd": {
+    "message": "Cancel"
+  },
+  "vaultsActive": {
+    "message": "Active"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "Search all vaults"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "Switching vaults keeps the others unlocked, and logins are filled from every unlocked vault."
+  },
+  "inlineSaveLogin": {
+    "message": "Save login"
+  },
+  "inlineUpdateLogin": {
+    "message": "Update login"
+  },
+  "inlineVault": {
+    "message": "Vault"
+  },
+  "inlinePasswordLabel": {
+    "message": "Password"
+  },
+  "inlineMoreOptions": {
+    "message": "More options"
+  },
+  "vaultsAll": {
+    "message": "All"
+  },
+  "vaultsOpen": {
+    "message": "Unlocked"
+  },
+  "vaultsLocked": {
+    "message": "Locked"
+  },
+  "vaultsCount": {
+    "message": "$1 items"
+  },
+  "vaultsSwitchTo": {
+    "message": "Switch"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Vaults connected to this device. New items go to the default vault unless you pick another one. Each vault has its own storage and master password; all other settings are shared."
+  },
+  "vaultsBehavior": {
+    "message": "Behavior"
+  },
+  "vaultsCountDevice": {
+    "message": "$1 vaults on this device"
+  },
+  "vaultsDefault": {
+    "message": "Default"
+  },
+  "vaultsMakeDefault": {
+    "message": "Make default"
+  },
+  "pkSaveTo": {
+    "message": "Save passkey"
+  },
+  "inlineAccount": {
+    "message": "Account"
+  },
+  "inlineSite": {
+    "message": "Site"
+  },
+  "detailEmail": {
+    "message": "Email"
+  },
+  "editorPasskeysLabel": {
+    "message": "Passkeys"
+  },
+  "editorPasskeysHint": {
+    "message": "Removing a passkey takes effect when you save. To add one, open the site and create a passkey in its account settings; it is saved here automatically."
+  },
+  "editorPasskeysEmpty": {
+    "message": "No passkeys for this account"
+  },
+  "editorPasskeyRemove": {
+    "message": "Remove passkey"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "This passkey will no longer work for $1 from Open Password. Also remove it from the site's account settings."
+  },
+  "editorPasskeyAdd": {
+    "message": "Open site to add a passkey"
+  },
+  "emptyVaultTitle": {
+    "message": "Empty vault"
+  },
+  "emptyVaultDesc": {
+    "message": "Permanently deletes every item in a vault, including the trash. Synced storage is emptied too."
+  },
+  "emptyVaultButton": {
+    "message": "Empty…"
+  },
+  "emptyStepWarn": {
+    "message": "Warning"
+  },
+  "emptyStepName": {
+    "message": "Vault name"
+  },
+  "emptyStepPassword": {
+    "message": "Master password"
+  },
+  "emptyWarn1": {
+    "message": "Every login, note, 2FA code and passkey in this vault is deleted permanently."
+  },
+  "emptyWarn2": {
+    "message": "The deletion syncs to the vault's storage, so other devices and team members lose these items too."
+  },
+  "emptyWarn3": {
+    "message": "This cannot be undone. Export a backup first if you might need anything."
+  },
+  "emptyTypeName": {
+    "message": "To continue, type the vault name: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Enter the master password of $1 to confirm."
+  },
+  "emptyNext": {
+    "message": "Next"
+  },
+  "emptyConfirm": {
+    "message": "Empty vault"
+  },
+  "emptyNameMismatch": {
+    "message": "The vault name does not match."
+  },
+  "emptyVaultDone": {
+    "message": "The vault was emptied."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Refresh favicons"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Reloads site icons. Icons come from Chrome's own cache, so visit a site once if its icon is still missing."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Favicons refreshed."
+  },
+  "settingsLanguage": {
+    "message": "Language"
+  },
+  "settingsLanguageDesc": {
+    "message": "Language of the extension interface."
+  },
+  "settingsLanguageAuto": {
+    "message": "Automatic (browser language)"
+  }
+}

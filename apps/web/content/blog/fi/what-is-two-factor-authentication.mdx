@@ -1,0 +1,36 @@
+---
+title: "Mikä on kaksivaiheinen tunnistautuminen (2FA)? Miksi se kannattaa ottaa käyttöön jo tänään"
+description: "2FA suojaa tilisi silloinkin, kun salasanasi vuotaa. Miten vahvistuskoodit toimivat, tekstiviesti vastaan todennussovellus ja miksi palautuskoodit ovat tärkeitä."
+date: 2026-11-19
+tags: [2fa, tietoturva, opas]
+---
+
+Salasanat vuotavat. Sivuston tietokanta varastetaan, tai kirjoitat salasanasi huijaussivulle. Kaksivaiheinen tunnistautuminen (2FA) on toinen lukko, joka astuu kuvaan juuri silloin: vaikka salasanasi olisi vuotanut, kukaan ei pääse tilillesi ilman toista vaihetta.
+
+## Miten 2FA toimii?
+
+Kirjautuessasi sinulta pyydetään salasanan lisäksi toinen vahvistus. Yleisin muoto on **kuusinumeroinen koodi**, joka vaihtuu 30 sekunnin välein. Nämä koodit perustuvat TOTP-standardiin: käyttöönoton yhteydessä sivusto ja sovelluksesi jakavat salaisen avaimen (yleensä QR-koodin kautta). Sen jälkeen molemmat osapuolet laskevat saman koodin tuosta avaimesta ja kellonajasta.
+
+## Tekstiviesti vai todennussovellus?
+
+- **Tekstiviestikoodit** ovat parempia kuin ei mitään, mutta puhelinnumerosi voidaan kaapata SIM-vaihtohuijauksella (SIM-swap).
+- **Todennussovellukset** (TOTP) luovat koodit puhelimessasi tai salasanojen hallinnassasi; mitään ei kulje verkon yli, joten ne ovat turvallisempia.
+- **Pääsyavaimet ja turva-avaimet** ovat parhaita suojautumaan tietojenkalastelulta.
+
+<Callout>
+Käytä aina kun mahdollista todennussovellusta tai pääsyavainta tekstiviestien sijaan.
+</Callout>
+
+## Älä unohda palautuskoodeja
+
+Kun otat 2FA:n käyttöön, sivustot antavat yleensä joukon **palautuskoodeja**. Jos kadotat puhelimesi, pääset niiden avulla takaisin tilillesi. Säilytä ne turvallisessa paikassa; salasanojen hallinnan suojatut muistiinpanot ovat hyvä paikka.
+
+## 2FA Open Passwordilla
+
+Open Password säilyttää 2FA-koodisi ja osaa jopa lisätä ne suoraan sivulla olevasta QR-koodista, joten sinun ei tarvitse kaivaa puhelinta esiin ja skannata sitä erillisellä sovelluksella. Koodit sijaitsevat samassa paikassa sen tilin kanssa, johon ne kuuluvat, samalla salauksella suojattuina. Salasanojen kunnon tarkistus löytää myös tilit, joilla 2FA ei ole vielä käytössä.
+
+## Yhteenveto
+
+1. Ota 2FA käyttöön tärkeillä tileilläsi (sähköposti, pankki, työ) jo tänään.
+2. Suosi todennussovellusta tai pääsyavainta tekstiviestin sijaan.
+3. Säilytä palautuskoodisi turvallisessa paikassa.

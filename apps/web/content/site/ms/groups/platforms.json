@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "Platform",
+  "menuIntro": "Dalam pelayar, pada telefon anda, pada komputer anda.",
+  "metaTitle": "Platform: pelayar, Android, iOS, desktop | Open Password",
+  "metaDescription": "Open Password berjalan sebagai sambungan Chrome, Edge dan Brave, aplikasi Android dan iOS serta aplikasi desktop. Tersedia dalam 52 bahasa.",
+  "h1": "Di mana-mana sahaja anda berada.",
+  "lead": "Sambungan Chrome, Edge dan Brave, aplikasi Android dan iOS serta aplikasi desktop. Dalam 52 bahasa.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "Sambungan pelayar",
+      "short": "Untuk Chrome, Edge dan Brave.",
+      "metaTitle": "Sambungan pengurus kata laluan Chrome, Edge dan Brave | Open Password",
+      "metaDescription": "Sambungan pelayar Open Password berfungsi dalam Chrome, Edge dan Brave. Ia mengisi akaun anda pada halaman log masuk dan mencadangkan kata laluan kuat pada borang pendaftaran.",
+      "h1": "Dalam pelayar anda, pada setiap log masuk.",
+      "lead": "Sambungan Open Password berfungsi dalam Chrome, Edge dan Brave.",
+      "sections": [
+        {
+          "h": "Pada halaman log masuk dan pendaftaran",
+          "p": "Pada halaman log masuk, sambungan mengisi akaun anda dengan kad kecil dan mencadangkan untuk menyimpan log masuk baharu. Pada borang pendaftaran, ia mencadangkan kata laluan yang kuat."
+        },
+        {
+          "h": "Kunci laluan dan 2FA",
+          "p": "Sambungan ini mencipta kunci laluan dan log masuk dengannya. Ia juga boleh menambah kod 2FA daripada kod QR pada halaman."
+        },
+        {
+          "h": "Di mana peti besi anda disimpan",
+          "p": "Dengan sambungan ini, anda boleh menyimpan peti besi anda dalam pelayar ini sahaja, dalam repositori peribadi atau pada pelayan WebDAV anda sendiri."
+        }
+      ],
+      "faq": [
+        [
+          "Adakah Firefox disokong?",
+          "Buat masa ini sambungan ini adalah untuk Chrome, Edge dan Brave."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "Dibuka dengan cap jari dan disambungkan kepada isi automatik.",
+      "metaTitle": "Pengurus kata laluan Android | Open Password",
+      "metaDescription": "Aplikasi Android Open Password dibuka dengan cap jari dan bersambung ke isi automatik telefon anda. Percuma dan sumber terbuka.",
+      "h1": "Satu sentuhan pada Android.",
+      "lead": "Aplikasi Android dibuka dengan cap jari dan bersambung ke isi automatik telefon anda.",
+      "sections": [
+        {
+          "h": "Buka kunci dengan cap jari",
+          "p": "Anda membuka peti besi anda dengan cap jari, tanpa menaip kata laluan induk anda setiap kali."
+        },
+        {
+          "h": "Isi automatik dalam aplikasi",
+          "p": "Open Password bersambung ke isi automatik telefon anda. Anda menggunakan peti besi yang sama pada skrin log masuk aplikasi anda."
+        },
+        {
+          "h": "Peti besi yang sama pada setiap peranti",
+          "p": "Jika anda menyimpan peti besi anda dalam repositori atau pada pelayan WebDAV, anda boleh menggunakan peti besi yang sama pada komputer dan telefon anda."
+        }
+      ],
+      "faq": [
+        [
+          "Adakah aplikasi Android berbayar?",
+          "Tidak, ia percuma dan sumber terbuka."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "Dibuka dengan Face ID dan disambungkan kepada isi automatik.",
+      "metaTitle": "Pengurus kata laluan iPhone | Open Password",
+      "metaDescription": "Aplikasi iOS Open Password dibuka dengan Face ID dan bersambung ke isi automatik iPhone. Percuma dan sumber terbuka.",
+      "h1": "Buka kunci dengan Face ID pada iPhone.",
+      "lead": "Aplikasi iOS dibuka dengan Face ID dan bersambung ke isi automatik telefon anda.",
+      "sections": [
+        {
+          "h": "Buka kunci dengan Face ID",
+          "p": "Anda membuka peti besi anda dengan Face ID, tanpa menaip kata laluan induk anda setiap kali."
+        },
+        {
+          "h": "Isi automatik dalam aplikasi",
+          "p": "Open Password bersambung ke isi automatik iPhone. Anda menggunakan peti besi yang sama dalam Safari dan dalam aplikasi."
+        },
+        {
+          "h": "Peti besi yang sama pada setiap peranti",
+          "p": "Jika anda menyimpan peti besi anda dalam repositori atau pada pelayan WebDAV, anda boleh menggunakan peti besi yang sama pada komputer dan telefon anda."
+        }
+      ],
+      "faq": [
+        [
+          "Adakah aplikasi iOS berbayar?",
+          "Tidak, ia percuma dan sumber terbuka."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "Aplikasi desktop",
+      "short": "Simpan peti besi anda pada komputer anda.",
+      "metaTitle": "Aplikasi pengurus kata laluan desktop | Open Password",
+      "metaDescription": "Aplikasi desktop Open Password menyimpan peti besi anda pada komputer anda. Percuma, sumber terbuka dan tanpa pelayan.",
+      "h1": "Pada komputer anda, peti besi anda sendiri.",
+      "lead": "Aplikasi desktop menyimpan peti besi anda pada komputer anda.",
+      "sections": [
+        {
+          "h": "Disimpan pada komputer anda",
+          "p": "Aplikasi desktop ialah pilihan storan untuk peti besi anda: peti besi kekal pada komputer anda dalam keadaan tersulit."
+        },
+        {
+          "h": "Bersama-sama dengan peti besi lain",
+          "p": "Anda boleh menggunakan peti besi desktop anda bersebelahan dengan peti besi yang disimpan dalam repositori atau pada pelayan WebDAV."
+        },
+        {
+          "h": "Percuma dan sumber terbuka",
+          "p": "Aplikasi desktop juga berlesen MIT, tanpa iklan, penjejak atau pengumpulan data."
+        }
+      ],
+      "faq": [
+        [
+          "Adakah aplikasi desktop berbayar?",
+          "Tidak, ia percuma dan sumber terbuka."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

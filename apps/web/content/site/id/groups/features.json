@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Fitur",
+  "menuIntro": "Kata sandi, kunci sandi, dan kode 2FA dalam satu brankas.",
+  "metaTitle": "Fitur | Pengelola kata sandi Open Password",
+  "metaDescription": "Isi otomatis, kunci sandi, kode 2FA, pembuat kata sandi, kesehatan kata sandi, dan beberapa brankas. Semua fitur Open Password dalam satu halaman.",
+  "h1": "Semua dalam satu brankas.",
+  "lead": "Open Password menyimpan kata sandi, kunci sandi, dan kode 2FA Anda dalam satu brankas dan mengisinya untuk Anda saat masuk ke situs.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Isi otomatis",
+      "short": "Mengisi akun Anda di halaman masuk dengan satu ketukan.",
+      "metaTitle": "Isi otomatis kata sandi | Open Password",
+      "metaDescription": "Open Password mengisi akun Anda lewat kartu kecil di halaman masuk dan menawarkan untuk menyimpan login baru. Berfungsi di Chrome, Edge, Brave, Android, dan iOS.",
+      "h1": "Biarkan login terisi sendiri.",
+      "lead": "Saat Anda membuka halaman masuk, kartu kecil akan muncul. Anda memilih akun Anda dan Open Password mengerjakan sisanya.",
+      "sections": [
+        {
+          "h": "Kartu kecil di halaman masuk",
+          "p": "Saat Anda ingin masuk ke suatu situs, Open Password menampilkan akun yang cocok dari brankas Anda dalam kartu kecil. Saat Anda memilih salah satu, kolom nama pengguna dan kata sandi langsung terisi, sehingga tidak perlu menyalin dan menempel kata sandi."
+        },
+        {
+          "h": "Menawarkan untuk menyimpan login baru",
+          "p": "Saat Anda masuk ke situs yang belum ada di brankas Anda, Open Password menawarkan untuk menyimpan login tersebut. Brankas Anda terisi seiring pemakaian."
+        },
+        {
+          "h": "Di peramban dan di ponsel Anda",
+          "p": "Isi otomatis berfungsi di ekstensi Chrome, Edge, dan Brave. Aplikasi Android dan iOS terhubung ke isi otomatis bawaan ponsel Anda, sehingga Anda menggunakan brankas yang sama di dalam aplikasi juga."
+        }
+      ],
+      "faq": [
+        [
+          "Di peramban apa saja isi otomatis berfungsi?",
+          "Tersedia ekstensi peramban untuk Chrome, Edge, dan Brave."
+        ],
+        [
+          "Apakah isi otomatis berfungsi di ponsel saya juga?",
+          "Ya. Aplikasi Android dan iOS terhubung ke isi otomatis ponsel Anda."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Kunci sandi",
+      "short": "Membuat kunci sandi dan masuk dengannya.",
+      "metaTitle": "Pengelola kunci sandi | Open Password",
+      "metaDescription": "Open Password membuat kunci sandi dan masuk dengannya. Kunci sandi Anda berada di brankas yang sama dengan kata sandi Anda, terenkripsi di perangkat Anda.",
+      "h1": "Masuk tanpa kata sandi, brankas yang sama.",
+      "lead": "Open Password membuat kunci sandi dan masuk dengannya. Kunci sandi Anda berada tepat di samping kata sandi Anda, dengan enkripsi yang sama.",
+      "sections": [
+        {
+          "h": "Apa itu kunci sandi?",
+          "p": "Kunci sandi adalah kunci yang memungkinkan Anda masuk tanpa mengetik kata sandi. Alih-alih kata sandi, Anda membuktikan identitas Anda ke situs dengan kunci yang tersimpan di perangkat Anda, sehingga tidak dapat ditebak atau dipakai ulang di situs lain."
+        },
+        {
+          "h": "Buat, simpan, masuk",
+          "p": "Di situs yang mendukung kunci sandi, Open Password dapat membuat kunci sandi baru dan menggunakannya untuk masuk di kemudian hari. Kunci sandi disimpan di brankas Anda, sehingga tidak terikat pada satu perangkat saja."
+        },
+        {
+          "h": "Enkripsi yang sama dengan isi brankas lainnya",
+          "p": "Kunci sandi dienkripsi di perangkat Anda, sama seperti kata sandi. Di mana pun Anda menyimpan brankas, hanya file terenkripsi yang dikirim ke sana."
+        }
+      ],
+      "faq": [
+        [
+          "Di mana kunci sandi saya disimpan?",
+          "Di brankas yang Anda pilih, terenkripsi di perangkat Anda: di peramban, repositori pribadi, server Anda sendiri, atau aplikasi desktop."
+        ],
+        [
+          "Apakah saya harus menghapus kata sandi untuk memakai kunci sandi?",
+          "Tidak. Anda dapat menyimpan kata sandi dan kunci sandi sekaligus di brankas yang sama."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "Kode 2FA",
+      "short": "Menyimpan kode dua faktor dan menambahkannya dari kode QR.",
+      "metaTitle": "Pengelola kode 2FA dan autentikator | Open Password",
+      "metaDescription": "Open Password menyimpan kode autentikasi dua faktor (2FA) dan bahkan dapat menambahkannya dari kode QR di halaman. Kode Anda berada di brankas yang sama dengan kata sandi Anda.",
+      "h1": "Semua kode 2FA Anda dalam satu brankas.",
+      "lead": "Open Password menyimpan kode autentikasi dua faktor Anda dan bahkan dapat menambahkannya dari kode QR di halaman.",
+      "sections": [
+        {
+          "h": "Apa itu autentikasi dua faktor?",
+          "p": "Autentikasi dua faktor (2FA) meminta bukti kedua selain kata sandi Anda: biasanya berupa kode enam digit yang berubah setiap 30 detik. Sekalipun kata sandi Anda dicuri, tidak ada yang bisa masuk ke akun Anda tanpa kode ini."
+        },
+        {
+          "h": "Tambahkan dari kode QR dalam satu langkah",
+          "p": "Saat situs menampilkan kode QR selama penyiapan 2FA, Open Password dapat membacanya langsung dari halaman dan menambahkannya. Anda tidak perlu mengeluarkan ponsel dan memindainya dengan aplikasi terpisah."
+        },
+        {
+          "h": "Di samping kata sandi Anda",
+          "p": "Kode 2FA Anda berada di samping akun yang sesuai dan dilindungi oleh enkripsi yang sama. Kesehatan kata sandi juga menemukan akun yang belum memiliki 2FA."
+        }
+      ],
+      "faq": [
+        [
+          "Apakah aman menyimpan kode 2FA di tempat yang sama dengan kata sandi?",
+          "Brankas dienkripsi dengan AES-256-GCM menggunakan kunci yang diturunkan dari kata sandi utama Anda, dan kata sandi utama Anda tidak pernah keluar dari perangkat Anda."
+        ],
+        [
+          "Bagaimana cara menambahkan kode QR?",
+          "Selama penyiapan 2FA, Open Password dapat membaca kode QR yang ditampilkan di halaman secara langsung."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Pembuat kata sandi",
+      "short": "Menyarankan kata sandi kuat di formulir pendaftaran.",
+      "metaTitle": "Pembuat kata sandi kuat | Open Password",
+      "metaDescription": "Open Password menyarankan kata sandi yang kuat dan sulit ditebak di formulir pendaftaran serta menyimpannya ke brankas Anda. Menggunakan kata sandi berbeda untuk tiap situs menjadi mudah.",
+      "h1": "Kata sandi baru untuk setiap situs.",
+      "lead": "Di formulir pendaftaran, Open Password menyarankan kata sandi yang kuat. Anda tidak perlu mengingatnya. Brankas Anda yang mengingatnya.",
+      "sections": [
+        {
+          "h": "Mengapa perlu kata sandi berbeda untuk setiap situs?",
+          "p": "Jika Anda menggunakan kata sandi yang sama di beberapa situs, kebocoran di satu situs akan membahayakan akun Anda yang lain juga. Kata sandi acak terpisah untuk setiap situs memutus rantai tersebut."
+        },
+        {
+          "h": "Saran saat Anda mendaftar",
+          "p": "Saat Anda membuat akun di suatu situs, Open Password menyarankan kata sandi kuat di kolom kata sandi. Saat Anda menerimanya, kata sandi itu diisi ke formulir dan disimpan ke brankas Anda."
+        },
+        {
+          "h": "Satu-satunya kata sandi yang perlu Anda ingat",
+          "p": "Semua kata sandi acak itu tersimpan di brankas Anda. Satu-satunya hal yang perlu Anda ingat adalah kata sandi utama Anda."
+        }
+      ],
+      "faq": [
+        [
+          "Bisakah saya mengubah kata sandi yang disarankan?",
+          "Ya. Anda tidak harus menggunakan saran tersebut. Anda dapat menyimpan kata sandi apa pun yang Anda inginkan."
+        ],
+        [
+          "Apakah pembuat kata sandi juga menentukan kata sandi utama saya?",
+          "Tidak. Anda memilih sendiri kata sandi utama Anda, dan itu tidak disimpan di mana pun."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Kesehatan kata sandi",
+      "short": "Menemukan kata sandi yang lemah, dipakai ulang, dan tanpa 2FA.",
+      "metaTitle": "Pemeriksaan keamanan kata sandi | Open Password",
+      "metaDescription": "Open Password menemukan kata sandi yang lemah dan dipakai ulang di brankas Anda, serta akun tanpa 2FA. Fitur ini menunjukkan akun mana yang harus diperkuat lebih dulu.",
+      "h1": "Temukan titik lemahnya.",
+      "lead": "Open Password menemukan kata sandi yang lemah dan dipakai ulang di brankas Anda, serta akun yang belum memiliki 2FA.",
+      "sections": [
+        {
+          "h": "Kata sandi lemah",
+          "p": "Kata sandi yang pendek atau mudah ditebak adalah yang pertama dicoba oleh penyerang. Kesehatan kata sandi mencatatnya dalam daftar, dan Anda dapat menggantinya dengan kata sandi kuat dari pembuat kata sandi."
+        },
+        {
+          "h": "Kata sandi yang dipakai ulang",
+          "p": "Menggunakan kata sandi yang sama di beberapa akun menyebarkan satu kebocoran ke banyak akun. Kesehatan kata sandi menampilkan akun-akun yang berbagi kata sandi yang sama."
+        },
+        {
+          "h": "Akun tanpa 2FA",
+          "p": "Akun dengan autentikasi dua faktor yang dimatikan akan rentan begitu kata sandinya dicuri. Kesehatan kata sandi juga menandai akun-akun ini."
+        }
+      ],
+      "faq": [
+        [
+          "Apakah pemeriksaan ini mengirim kata sandi saya ke server?",
+          "Tidak ada server di balik Open Password. Brankas Anda dienkripsi di perangkat Anda."
+        ],
+        [
+          "Apa yang harus saya lakukan setelah pemeriksaan?",
+          "Langkah awal terbaik adalah mengubah kata sandi pada akun yang terdaftar dan, jika memungkinkan, mengaktifkan 2FA."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Beberapa brankas",
+      "short": "Simpan brankas pribadi dan brankas tim berdampingan.",
+      "metaTitle": "Brankas pribadi dan tim | Open Password",
+      "metaDescription": "Open Password menyimpan beberapa brankas secara berdampingan, seperti brankas pribadi dan brankas tim. Setiap brankas berada di penyimpanannya sendiri.",
+      "h1": "Brankas pribadi, brankas tim.",
+      "lead": "Simpan beberapa brankas secara berdampingan. Masing-masing berada di penyimpanannya sendiri, terpisah dari yang lain.",
+      "sections": [
+        {
+          "h": "Pisahkan penyimpanannya, gunakan bersama",
+          "p": "Buat brankas terpisah untuk memisahkan akun kerja dari akun pribadi. Anda menggunakan semuanya dari aplikasi yang sama, tetapi isinya tidak pernah bercampur."
+        },
+        {
+          "h": "Setiap brankas di penyimpanannya sendiri",
+          "p": "Brankas pribadi Anda dapat tetap berada di peramban ini sementara brankas tim Anda berada di repositori GitHub bersama atau di server WebDAV. Anda yang menentukan di mana setiap brankas disimpan."
+        },
+        {
+          "h": "Enkripsi yang sama",
+          "p": "Brankas mana pun itu, semua yang dikirim ke penyimpanan dienkripsi di perangkat Anda terlebih dahulu."
+        }
+      ],
+      "faq": [
+        [
+          "Berapa banyak brankas yang bisa saya miliki?",
+          "Anda dapat menyimpan beberapa brankas secara berdampingan, masing-masing di penyimpanannya sendiri."
+        ],
+        [
+          "Bagaimana cara membagikan brankas tim?",
+          "Simpan brankas tim di penyimpanan yang dapat diakses tim Anda, seperti repositori GitHub atau GitLab pribadi."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Impor dan ekspor",
+      "short": "Pindah dari Bitwarden, Proton Pass, Chrome, dan Edge.",
+      "metaTitle": "Impor dan ekspor kata sandi | Open Password",
+      "metaDescription": "Open Password mengimpor dari Bitwarden, Proton Pass, Chrome, dan Edge, serta mengekspor sebagai CSV atau JSON. Berpindah pengelola kata sandi hanya butuh beberapa menit.",
+      "h1": "Pindah hanya butuh semenit.",
+      "lead": "Open Password mengimpor dari Bitwarden, Proton Pass, Chrome, dan Edge, serta mengekspor sebagai CSV atau JSON.",
+      "sections": [
+        {
+          "h": "Sumber yang didukung",
+          "p": "Anda dapat memasukkan file yang diekspor dari Bitwarden, Proton Pass, Chrome, atau Edge ke dalam Open Password. Kami telah menulis panduan migrasi terpisah untuk setiap sumber."
+        },
+        {
+          "h": "Anda tidak terkunci pada satu aplikasi",
+          "p": "Anda dapat mengekspor brankas Anda sebagai CSV atau JSON kapan saja. Data Anda selalu berada di tangan Anda."
+        },
+        {
+          "h": "Jaga keamanan file yang diekspor",
+          "p": "File yang diekspor biasanya tidak terenkripsi. Ingatlah untuk menghapus file tersebut setelah proses impor selesai."
+        }
+      ],
+      "faq": [
+        [
+          "Dari aplikasi apa saja saya bisa mengimpor?",
+          "Bitwarden, Proton Pass, Chrome, dan Edge."
+        ],
+        [
+          "Format apa saja yang tersedia untuk ekspor?",
+          "CSV atau JSON."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "Open Password er en gratis passordbehandler med åpen kildekode. Den krypterer passord, tilgangsnøkler og 2FA-koder på enheten din, uten server eller kontosystem."
+  },
+  "common": {
+    "download": "Last ned gratis",
+    "downloadShort": "Last ned",
+    "howProtected": "Slik er det beskyttet",
+    "readMore": "Les mer",
+    "seeAll": "Se alle",
+    "home": "Hjem",
+    "faq": "Ofte stilte spørsmål",
+    "faqLines": ["Ofte stilte", "spørsmål."],
+    "faqAbbr": "FAQ",
+    "faqLong": "Ofte stilte spørsmål",
+    "otherTopics": "{group}: flere emner",
+    "freeOpen": "Gratis og åpen kildekode",
+    "ctaLine": "Gratis. Åpen kildekode.",
+    "ctaYours": "Ditt.",
+    "sourceCode": "Kildekode",
+    "blog": "Blogg",
+    "language": "Språk",
+    "languages": "{n} språk",
+    "mainMenu": "Hovedmeny",
+    "mobileMenu": "Mobilmeny",
+    "openMenu": "Åpne meny",
+    "closeMenu": "Lukk meny",
+    "breadcrumb": "Brødsmulesti"
+  },
+  "footer": {
+    "tagline": "En gratis, serverløs passordbehandler med åpen kildekode. Passordene dine er bare dine.",
+    "license": "MIT-lisensiert. Ingen annonser, ingen sporing, ingen datainnsamling."
+  },
+  "home": {
+    "metaTitle": "Open Password: gratis, serverløs passordbehandler med åpen kildekode",
+    "metaDescription": "Oppbevar passord, tilgangsnøkler og 2FA-koder i ett hvelv. Det krypteres på enheten din med AES-256-GCM. Ingen server, ingen konto, ingen annonser.",
+    "heroLines": ["Du holder", "nøkkelen."],
+    "heroLead": "Passord, tilgangsnøkler og 2FA-koder i ett hvelv, kryptert på enheten din. Ingen server, ingen konto, gratis og åpen kildekode.",
+    "facts": ["GCM-kryptering", "PBKDF2-runder", "tilgjengelige språk"],
+    "featuresLines": ["Alt", "i ett hvelv."],
+    "featuresLead": "Passord, tilgangsnøkler og 2FA-koder. Alt på ett sted, med samme kryptering.",
+    "features": [
+      ["Fyller ut for deg", "Et lite kort på innloggingssider fyller ut kontoen din og tilbyr å lagre nye innlogginger."],
+      ["Foreslår sterke passord", "Genererer ugjettelige passord i registreringsskjemaer."],
+      ["Tilgangsnøkler", "Oppretter tilgangsnøkler og logger inn med dem."],
+      ["2FA-koder", "Lagrer kodene dine og kan til og med legge dem til fra en QR-kode på siden."],
+      ["Flere hvelv", "Et personlig hvelv, et teamhvelv: hvert hvelv ligger på sitt eget lagringssted."],
+      ["Passordhelse", "Finner svake og gjenbrukte passord, samt kontoer uten 2FA."]
+    ],
+    "securityLines": ["Hovedpassordet", "forlater aldri", "enheten din."],
+    "securityLead": "Derfor kan ingen andre enn du åpne hvelvet ditt, heller ikke utvikleren. Det har også en pris: hvis du glemmer hovedpassordet, finnes det ingen måte å gjenopprette det på.",
+    "steps": [
+      ["Hovedpassord", "Blir på enheten din og lagres ingen steder."],
+      ["PBKDF2", "En nøkkel utledes i 600 000 runder."],
+      ["Nøkkel", "Lever kun i minnet, bare for denne økten."],
+      ["AES-256-GCM", "Hvelvet krypteres med denne nøkkelen."],
+      ["Kryptert fil", "Først da lagres den."]
+    ],
+    "storageLines": ["Du velger", "hvor det ligger."],
+    "storage": [
+      ["I denne nettleseren", "Sendes ingen steder. Hvelvet blir kun i denne nettleseren."],
+      ["I ditt eget repository", "Et privat GitHub- eller GitLab-repository."],
+      ["På din egen server", "En WebDAV-server som Nextcloud eller Synology."],
+      ["På skrivebordet", "I Open Password-appen på datamaskinen din."]
+    ],
+    "storageNote": "Uansett hva du velger, sendes bare krypterte filer dit.",
+    "platformsLines": ["Overalt", "der du er."],
+    "platforms": [
+      ["Nettleserutvidelse", "For Chrome, Edge og Brave."],
+      ["Android og iOS", "Låses opp med Face ID eller fingeravtrykk og kobles til telefonens autoutfylling."],
+      ["Skrivebordsapp", "Ha hvelvet på datamaskinen din."]
+    ],
+    "closeLines": ["Gratis.", "Åpen kildekode.", "Ditt."],
+    "closeText": "Åpen kildekode under MIT-lisensen. Ingen annonser, ingen sporing, ingen datainnsamling. Importerer fra Bitwarden, Proton Pass, Chrome og Edge."
+  },
+  "autofill": {
+    "lines": ["På hver innloggingsside,", "rett der."],
+    "lead": "Et lite kort åpnes, du velger kontoen din, og den gjør resten. Når du logger inn et nytt sted, tilbyr den å lagre innloggingen.",
+    "replay": "Spill av på nytt",
+    "formTitle": "Logg inn på github.com",
+    "email": "E-post",
+    "password": "Passord",
+    "signIn": "Logg inn",
+    "signedIn": "Logget inn",
+    "fill": "Fyll ut",
+    "filled": "Fylt ut",
+    "account": "bruker@eksempel.no"
+  },
+  "import": {
+    "lines": ["Å bytte over", "tar et minutt."],
+    "lead": "Importerer fra Bitwarden, Proton Pass, Chrome og Edge, og eksporterer som CSV eller JSON.",
+    "label": "Du kan importere fra: {list}"
+  },
+  "homeFaq": [
+    ["Hva skjer hvis jeg glemmer hovedpassordet?", "Det finnes ingen måte å gjenopprette hvelvet på. Hovedpassordet ditt lagres ingen steder, så verken utvikleren eller noen andre kan tilbakestille det."],
+    ["Hvor lagres dataene mine?", "Der du velger: i denne nettleseren, i ditt private GitHub- eller GitLab-repository, på din egen WebDAV-server eller i skrivebordsappen. Bare krypterte filer sendes dit."],
+    ["Må jeg opprette en konto?", "Nei. Det finnes ingen server eller kontosystem bak. Du bare velger et hovedpassord."],
+    ["Er det virkelig gratis?", "Ja. Open Password er et åpen kildekode-prosjekt under MIT-lisensen, uten annonser, uten sporing og uten datainnsamling."],
+    ["Hvilke enheter fungerer det på?", "Det finnes en utvidelse for Chrome, Edge og Brave, en app for Android og iOS, og en skrivebordsapp. Den er tilgjengelig på 52 språk."]
+  ],
+  "faqPage": {
+    "metaTitle": "Ofte stilte spørsmål | Open Password",
+    "metaDescription": "Ofte stilte spørsmål om Open Password: å glemme hovedpassordet, kryptering, lagring, plattformer, tilgangsnøkler, 2FA og å bytte.",
+    "h1": "Ofte stilte spørsmål.",
+    "lead": "Alt du måtte lure på om hovedpassord, kryptering, lagring, plattformer og å bytte."
+  },
+  "blog": {
+    "title": "Blogg",
+    "metaTitle": "Blogg: veiledninger for passordsikkerhet | Open Password",
+    "lead": "Enkle, praktiske artikler om passord, tilgangsnøkler, tofaktorautentisering og kryptering.",
+    "latest": "Siste innlegg",
+    "all": "Alle innlegg",
+    "read": "Les",
+    "min": "min lesing",
+    "more": "Flere innlegg",
+    "cta": "Hold passordene dine i ditt eget hvelv.",
+    "note": "Merk"
+  },
+  "generator": {
+    "title": "Passordgenerator",
+    "note": "Passordet genereres i nettleseren din med kryptografisk tilfeldige tall og sendes ingen steder.",
+    "length": "Lengde",
+    "ambiguous": "Utelukk tvetydige tegn",
+    "copy": "Kopier",
+    "copied": "Kopiert",
+    "again": "Generer på nytt",
+    "bits": "~$1 biter",
+    "strength": ["Svært svakt", "Svakt", "Middels", "Sterkt", "Svært sterkt"],
+    "crack": {
+      "label": "Tid å knekke med 10 milliarder gjetninger per sekund",
+      "units": ["sekunder", "minutter", "timer", "dager", "år", "millioner år"],
+      "forever": "lenger enn universets alder"
+    }
+  }
+}

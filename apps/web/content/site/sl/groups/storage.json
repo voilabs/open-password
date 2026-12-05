@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Shranjevanje",
+  "menuIntro": "Vi izberete, kje živi vaš trezor.",
+  "metaTitle": "Izberite, kje je shranjen vaš trezor | Open Password",
+  "metaDescription": "Open Password lahko hrani vaš trezor v tem brskalniku, v vašem zasebnem repozitoriju GitHub ali GitLab, na vašem strežniku WebDAV, kot sta Nextcloud ali Synology, ali v namizni aplikaciji.",
+  "h1": "Vi izberete, kje živi vaš trezor.",
+  "lead": "Ne glede na to, kaj izberete, tja potujejo le šifrirane datoteke.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "V tem brskalniku",
+      "short": "Ne gre nikamor. Trezor ostane v tem brskalniku.",
+      "metaTitle": "Shranite svoj trezor v brskalniku | Open Password",
+      "metaDescription": "Open Password lahko hrani vaš trezor samo v tem brskalniku. Trezor se ne pošilja nikamor in ostane šifriran v vaši napravi.",
+      "h1": "Vaš trezor, samo v tem brskalniku.",
+      "lead": "Najpreprostejša možnost: vaš trezor ne gre nikamor in ostane šifriran v tem brskalniku.",
+      "sections": [
+        {
+          "h": "Brez nastavljanja",
+          "p": "Ne potrebujete ločenega računa, repozitorija ali strežnika. Ko namestite razširitev in nastavite glavno geslo, je vaš trezor ustvarjen v tem brskalniku."
+        },
+        {
+          "h": "Za koga je primerno?",
+          "p": "Če delate v enem računalniku in v enem brskalniku, je to najpreprostejša možnost."
+        },
+        {
+          "h": "Pozneje se lahko premaknete",
+          "p": "Če boste pozneje želeli uporabljati svoj trezor v drugih napravah, ga lahko izvozite in preklopite na drugo shrambo."
+        }
+      ],
+      "faq": [
+        [
+          "Ali se trezor v brskalniku sinhronizira z drugimi napravami?",
+          "Pri tej možnosti trezor ostane samo v tem brskalniku. Za več naprav lahko izberete repozitorij ali strežnik WebDAV."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub ali GitLab",
+      "short": "Hranite ga v lastnem zasebnem repozitoriju.",
+      "metaTitle": "Shranite svoj trezor gesel na GitHub ali GitLab | Open Password",
+      "metaDescription": "Open Password lahko hrani vaš trezor v vašem zasebnem repozitoriju GitHub ali GitLab. V repozitorij se pošljejo le šifrirane datoteke.",
+      "h1": "Vaš trezor, v vašem lastnem repozitoriju.",
+      "lead": "Hranite svoj trezor v lastnem zasebnem repozitoriju GitHub ali GitLab. Tja potujejo le šifrirane datoteke.",
+      "sections": [
+        {
+          "h": "Mesto, ki ga že uporabljate",
+          "p": "Veliko razvijalcev že uporablja GitHub ali GitLab. Shranjevanje trezorja v zasebnem repozitoriju omogoča prenos med napravami, ne da bi morali zaupati ločeni storitvi."
+        },
+        {
+          "h": "V repozitoriju so le šifrirane datoteke",
+          "p": "Vse, kar se pošlje v repozitorij, je najprej šifrirano v vaši napravi. Niti nekdo z dostopom do repozitorija ne more prebrati vsebine."
+        },
+        {
+          "h": "Prepričajte se, da je repozitorij zaseben",
+          "p": "Čeprav so datoteke šifrirane, priporočamo, da svoj trezor hranite v zasebnem repozitoriju."
+        }
+      ],
+      "faq": [
+        [
+          "Ali lahko nekdo z dostopom do repozitorija vidi moja gesla?",
+          "Ne. V repozitorij se pošljejo samo datoteke, šifrirane z AES-256-GCM v vaši napravi."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "Vaš lasten strežnik WebDAV",
+      "short": "Na lastnem strežniku, kot sta Nextcloud ali Synology.",
+      "metaTitle": "Shranite svoj trezor gesel na Nextcloud ali Synology | Open Password",
+      "metaDescription": "Open Password lahko hrani vaš trezor na vašem strežniku WebDAV, kot sta Nextcloud ali Synology. Na strežnik se pošljejo le šifrirane datoteke.",
+      "h1": "Vaš trezor, na vašem lastnem strežniku.",
+      "lead": "Uporabite svoj strežnik WebDAV, kot sta Nextcloud ali Synology. Vaš trezor ostane popolnoma pod vašim nadzorom.",
+      "sections": [
+        {
+          "h": "Kaj je WebDAV?",
+          "p": "WebDAV je razširjen standard za branje in pisanje datotek na strežniku. Podpirajo ga številni sistemi, vključno z Nextcloudom in Synologyjem."
+        },
+        {
+          "h": "Vaša strojna oprema, vaša pravila",
+          "p": "Vaš trezor ostane na vašem strežniku, zato niste odvisni od infrastrukture tretjega podjetja."
+        },
+        {
+          "h": "Na strežniku so le šifrirane datoteke",
+          "p": "Tudi na vašem lastnem strežniku je vse, kar se pošlje tja, najprej šifrirano v vaši napravi."
+        }
+      ],
+      "faq": [
+        [
+          "S katerimi strežniki WebDAV deluje?",
+          "S strežniki, ki podpirajo WebDAV, kot sta Nextcloud in Synology."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Namizna aplikacija",
+      "short": "Hranite ga v aplikaciji v računalniku.",
+      "metaTitle": "Trezor gesel na namizju | Open Password",
+      "metaDescription": "Open Password lahko hrani vaš trezor v namizni aplikaciji v vašem računalniku. Trezor ostane šifriran v vaši napravi.",
+      "h1": "Vaš trezor, v vašem računalniku.",
+      "lead": "Hranite svoj trezor v namizni aplikaciji Open Password v vašem računalniku.",
+      "sections": [
+        {
+          "h": "V vašem računalniku, šifriran",
+          "p": "Namizna aplikacija hrani vaš trezor v vašem računalniku. Kot vedno je trezor šifriran v vaši napravi."
+        },
+        {
+          "h": "Neodvisen od brskalnika",
+          "p": "Vaš trezor ni vezan na en sam brskalnik. Živi v aplikaciji v vašem računalniku."
+        },
+        {
+          "h": "Vzporedno z vašimi drugimi trezorji",
+          "p": "Svoj namizni trezor lahko uporabljate skupaj s trezorji, shranjenimi v drugi shrambi."
+        }
+      ],
+      "faq": [
+        [
+          "Ali namizna aplikacija kaj stane?",
+          "Ne. Open Password je brezplačen in odprtokoden."
+        ]
+      ]
+    }
+  ]
+}

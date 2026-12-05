@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "Edit"
+  },
+  "genLength": {
+    "message": "Panjang"
+  },
+  "settingsHeading": {
+    "message": "Tetapan"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Pengurus kata laluan zero-knowledge pihak klien dengan penyegerakan GitHub dan TOTP."
+  },
+  "cmdOpenPopup": {
+    "message": "Buka Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "Autoisi dalam tab aktif"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Tetapan"
+  },
+  "cancel": {
+    "message": "Batal"
+  },
+  "ok": {
+    "message": "OK"
+  },
+  "close": {
+    "message": "Tutup"
+  },
+  "closeWithEsc": {
+    "message": "Tutup (Esc)"
+  },
+  "show": {
+    "message": "Tunjuk"
+  },
+  "hide": {
+    "message": "Sembunyi"
+  },
+  "copy": {
+    "message": "Salin"
+  },
+  "copied": {
+    "message": "Disalin"
+  },
+  "save": {
+    "message": "Simpan"
+  },
+  "update": {
+    "message": "Kemas kini"
+  },
+  "edit": {
+    "message": "Edit"
+  },
+  "delete": {
+    "message": "Padam"
+  },
+  "reset": {
+    "message": "Tetapkan semula"
+  },
+  "unlock": {
+    "message": "Buka kunci"
+  },
+  "fill": {
+    "message": "Isi"
+  },
+  "signIn": {
+    "message": "Log masuk"
+  },
+  "useThisPassword": {
+    "message": "Guna kata laluan ini"
+  },
+  "regenerate": {
+    "message": "Jana semula"
+  },
+  "excludeAmbiguous": {
+    "message": "Tanpa aksara mengelirukan"
+  },
+  "passwordStrengthAria": {
+    "message": "Kekuatan kata laluan: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Sangat lemah"
+  },
+  "strengthWeak": {
+    "message": "Lemah"
+  },
+  "strengthMedium": {
+    "message": "Sederhana"
+  },
+  "strengthStrong": {
+    "message": "Kuat"
+  },
+  "strengthVeryStrong": {
+    "message": "Sangat kuat"
+  },
+  "entropyBits": {
+    "message": "~$1 bit"
+  },
+  "inlineNoFields": {
+    "message": "Tiada medan yang boleh diisi di halaman ini."
+  },
+  "inlineFilled": {
+    "message": "Diisi"
+  },
+  "inlineTotpCopied": {
+    "message": "Kod 2FA disalin ke papan keratan"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · buka kunci"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 akaun"
+  },
+  "inlineNoUsername": {
+    "message": "(tiada nama pengguna)"
+  },
+  "inlineHideForSession": {
+    "message": "Jangan tunjuk untuk $1 sesi ini"
+  },
+  "inlineOtherAccounts": {
+    "message": "Akaun lain ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Kata laluan dikemas kini"
+  },
+  "inlineSavedToVault": {
+    "message": "Disimpan ke peti besi"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Kemas kini kata laluan?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Simpan kata laluan?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Kata laluan induk untuk menyimpan"
+  },
+  "inlineNeverOnSite": {
+    "message": "Jangan sekali-kali di laman ini"
+  },
+  "inlineNotNow": {
+    "message": "Bukan sekarang"
+  },
+  "genNoPasswordField": {
+    "message": "Medan kata laluan tidak ditemui."
+  },
+  "genTitle": {
+    "message": "Cadangan kata laluan kukuh"
+  },
+  "genSubCopy": {
+    "message": "Mengisi, menyalin ke papan keratan dan menyimpan semasa mendaftar"
+  },
+  "genSubNoCopy": {
+    "message": "Mengisi dan menyimpan semasa mendaftar"
+  },
+  "genUsePasswordTitle": {
+    "message": "Guna kata laluan ini"
+  },
+  "genFilled": {
+    "message": "Diisi"
+  },
+  "genFilledAndCopied": {
+    "message": "Diisi dan disalin"
+  },
+  "genUse": {
+    "message": "Guna"
+  },
+  "otpClickToFill": {
+    "message": "Klik untuk mengisi"
+  },
+  "otpNoCodeField": {
+    "message": "Medan kod tidak ditemui di halaman ini."
+  },
+  "otpFilled": {
+    "message": "Kod diisi"
+  },
+  "otpTitle": {
+    "message": "Kod pengesahan dua faktor"
+  },
+  "otpMasterPwToView": {
+    "message": "Kata laluan induk untuk melihat kod"
+  },
+  "pkSavedToVault": {
+    "message": "Kunci laluan disimpan ke peti besi"
+  },
+  "pkSignedIn": {
+    "message": "Log masuk dengan kunci laluan"
+  },
+  "pkSavePrompt": {
+    "message": "Simpan kunci laluan?"
+  },
+  "pkSignInTitle": {
+    "message": "Log masuk dengan kunci laluan"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · peti besi dikunci"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Kata laluan utama"
+  },
+  "pkSaveDescription": {
+    "message": "Kunci laluan disulitkan, disimpan ke peti besi dan diselaraskan merentas semua peranti anda."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Guna peranti lain"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "Tiada kunci laluan untuk laman ini dalam peti besi."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Guna peranti lain atau kunci keselamatan"
+  },
+  "totpSecondsLeft": {
+    "message": "$1 saat berbaki"
+  },
+  "totpSecondsShort": {
+    "message": "$1 s"
+  },
+  "totpCopyCode": {
+    "message": "Salin kod 2FA"
+  },
+  "storageLocalTitle": {
+    "message": "Peranti ini"
+  },
+  "storageLocalSub": {
+    "message": "Tiada penyelarasan"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Repo peribadi"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / pelayan sendiri"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Desktop"
+  },
+  "storageDesktopSub": {
+    "message": "Penyelarasan pelayan setempat"
+  },
+  "storageLocalNotice": {
+    "message": "Peti besi disimpan dalam bentuk tersulit hanya dalam pelayar ini. Ia tidak diselaraskan ke peranti lain; mengosongkan data pelayar akan memadamkan peti besi."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Repo peribadi"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Token terperinci"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: baca & tulis"
+  },
+  "storageBranchLabel": {
+    "message": "Cabang"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "URL GitLab"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Projek peribadi"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Token akses projek"
+  },
+  "storageGitlabTokenHint": {
+    "message": "skop api, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "URL folder"
+  },
+  "storageUsernameLabel": {
+    "message": "Nama pengguna"
+  },
+  "storagePasswordLabel": {
+    "message": "Kata laluan"
+  },
+  "storageWebdavPassHint": {
+    "message": "sebaiknya kata laluan aplikasi"
+  },
+  "storageDesktopNotice": {
+    "message": "Terus berfungsi dengan cache tersulit setempat apabila aplikasi desktop ditutup; menyelaras secara automatik apabila dibuka."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "URL pelayan setempat"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Token pasangan"
+  },
+  "storageOptionalHint": {
+    "message": "pilihan"
+  },
+  "storageCurrentBadge": {
+    "message": "Semasa"
+  },
+  "storageOriginDenied": {
+    "message": "Kebenaran akses tidak diberikan untuk $1."
+  },
+  "storageChangeTitle": {
+    "message": "Tukar storan"
+  },
+  "storageCurrentLabel": {
+    "message": "Semasa:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Pindah peti besi ke $1?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "Penyelarasan akan dimatikan; peti besi hanya kekal pada peranti ini. Salinan tersulit dalam storan lama tidak dipadam."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Semua entri tersulit akan dimuat naik ke storan baharu. Salinan dalam storan lama tidak dipadam; anda perlu menyambungkan peranti lain ke storan baharu."
+  },
+  "storageMoveAction": {
+    "message": "Alih"
+  },
+  "storageMasterPwHint": {
+    "message": "untuk mengesahkan"
+  },
+  "storageMoving": {
+    "message": "Mengalih…"
+  },
+  "storageMoveButton": {
+    "message": "Alih peti besi"
+  },
+  "resetDeviceTitle": {
+    "message": "Tetapkan semula peranti ini?"
+  },
+  "resetDeviceMsg": {
+    "message": "Cache setempat dan tetapan pada peranti ini akan dipadam. Peti besi dalam storan jauh tidak terjejas; anda boleh menyambung semula dengan tetapan dan kata laluan induk yang sama."
+  },
+  "vaultLocked": {
+    "message": "Peti besi dikunci"
+  },
+  "desktopOnline": {
+    "message": "● Pelayan desktop disambungkan"
+  },
+  "desktopOffline": {
+    "message": "○ Desktop luar talian (cache setempat)"
+  },
+  "derivingKey": {
+    "message": "Menjana kunci (600,000 pusingan PBKDF2)…"
+  },
+  "resetThisDevice": {
+    "message": "Tetapkan semula peranti ini"
+  },
+  "setupPasswordsMismatch": {
+    "message": "Kata laluan tidak sepadan."
+  },
+  "setupZeroKnowledge": {
+    "message": "Pengurus kata laluan tanpa pengetahuan"
+  },
+  "setupStorageLocation": {
+    "message": "Lokasi storan"
+  },
+  "setupCryptoNote": {
+    "message": "Semua data disulitkan pada peranti anda."
+  },
+  "setupTitle": {
+    "message": "Persediaan $1"
+  },
+  "setupNewVault": {
+    "message": "Peti besi baharu"
+  },
+  "setupExistingVault": {
+    "message": "Peti besi sedia ada"
+  },
+  "setupMasterPwHint": {
+    "message": "sekurang-kurangnya 12 aksara"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Kata laluan induk (ulang)"
+  },
+  "setupMasterPwWarning": {
+    "message": "Kata laluan induk tidak pernah dihantar ke mana-mana dan tidak boleh dipulihkan. Jika anda terlupa, data anda tidak boleh diakses."
+  },
+  "setupDerivingKey": {
+    "message": "Menjana kunci…"
+  },
+  "setupCreateVault": {
+    "message": "Cipta peti besi"
+  },
+  "setupConnectVault": {
+    "message": "Sambung ke peti besi"
+  },
+  "healthTitle": {
+    "message": "Kesihatan kata laluan"
+  },
+  "healthAnalyzedCount": {
+    "message": "$1 entri dianalisis"
+  },
+  "healthWeakTitle": {
+    "message": "Kata laluan lemah ($1)"
+  },
+  "healthNoWeak": {
+    "message": "Tiada kata laluan lemah ditemui."
+  },
+  "healthReusedTitle": {
+    "message": "Kata laluan diguna semula ($1 kumpulan)"
+  },
+  "healthNoReused": {
+    "message": "Semua kata laluan adalah unik."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 akaun guna kata laluan sama"
+  },
+  "healthMissing2faTitle": {
+    "message": "Tiada 2FA ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "Semua akaun mempunyai 2FA atau kunci laluan."
+  },
+  "healthEditArrow": {
+    "message": "Edit →"
+  },
+  "editorNotTotpQr": {
+    "message": "Kod QR yang ditemui bukan kod 2FA (otpauth)."
+  },
+  "editorNoActiveTab": {
+    "message": "Tab aktif tidak ditemui."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Tajuk"
+  },
+  "editorRemoveFavorite": {
+    "message": "Buang daripada kegemaran"
+  },
+  "editorAddFavorite": {
+    "message": "Tambah ke kegemaran"
+  },
+  "editorUsernameLabel": {
+    "message": "Nama pengguna"
+  },
+  "editorGeneratePassword": {
+    "message": "Jana kata laluan"
+  },
+  "editorWebsitesLabel": {
+    "message": "Laman web"
+  },
+  "editorWebsitesHint": {
+    "message": "satu alamat bagi setiap baris"
+  },
+  "editorTotpLabel": {
+    "message": "Pengesahan dua faktor"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// atau Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "Imbas QR dari skrin"
+  },
+  "editorScanQrPage": {
+    "message": "Imbas kod QR pada halaman"
+  },
+  "editorPickQrPage": {
+    "message": "atau pilih QR pada halaman / lukis kawasan di sekelilingnya"
+  },
+  "editorNotesLabel": {
+    "message": "Nota"
+  },
+  "editorAddToVault": {
+    "message": "Tambah ke peti besi"
+  },
+  "filterAll": {
+    "message": "Semua entri"
+  },
+  "filterFav": {
+    "message": "Kegemaran"
+  },
+  "filterTotp": {
+    "message": "Pengesahan dua faktor"
+  },
+  "filterTrash": {
+    "message": "Tong sampah"
+  },
+  "sortUpdated": {
+    "message": "Terakhir dikemas kini"
+  },
+  "sortTitle": {
+    "message": "Mengikut nama"
+  },
+  "sortCreated": {
+    "message": "Dicipta"
+  },
+  "relJustNow": {
+    "message": "baru sahaja"
+  },
+  "detailRestore": {
+    "message": "Pulihkan"
+  },
+  "detailPermanentDelete": {
+    "message": "Padam kekal"
+  },
+  "detailMore": {
+    "message": "Lagi"
+  },
+  "detailCopyPassword": {
+    "message": "Salin kata laluan"
+  },
+  "detailUsername": {
+    "message": "Nama pengguna"
+  },
+  "detailPasskey": {
+    "message": "Kunci laluan"
+  },
+  "detailTotp": {
+    "message": "Kod sekali guna"
+  },
+  "detailPasswordStrength": {
+    "message": "Kekuatan kata laluan"
+  },
+  "detailWebsite": {
+    "message": "Laman web"
+  },
+  "detailOpenInNewTab": {
+    "message": "Buka dalam tab baharu"
+  },
+  "detailPasswordHistory": {
+    "message": "Sejarah kata laluan ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Klik untuk menyalin"
+  },
+  "detailLastModified": {
+    "message": "Terakhir diubah"
+  },
+  "detailCreated": {
+    "message": "Dicipta"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "Padam \"$1\" secara kekal?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "Alih \"$1\" ke sampah?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "Entri akan dipadam secara kekal. Tindakan ini tidak boleh dibuat asal."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "Entri akan dialihkan ke tong sampah; anda boleh memulihkan atau memadamnya secara kekal kemudian."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "Alih ke tong sampah"
+  },
+  "ctxFillPage": {
+    "message": "Isi pada halaman"
+  },
+  "ctxCopyUsername": {
+    "message": "Salin nama pengguna"
+  },
+  "ctxCopyTotp": {
+    "message": "Salin kod 2FA"
+  },
+  "ctxOpenSite": {
+    "message": "Buka laman"
+  },
+  "vaultNewEntry": {
+    "message": "Entri baharu"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Cari entri"
+  },
+  "vaultMenu": {
+    "message": "Menu"
+  },
+  "vaultDesktopConnected": {
+    "message": "Desktop disambungkan"
+  },
+  "vaultLastSync": {
+    "message": "Penyelarasan terakhir $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Belum diselaraskan"
+  },
+  "vaultSyncNow": {
+    "message": "Selaraskan sekarang"
+  },
+  "vaultLock": {
+    "message": "Kunci"
+  },
+  "vaultSettings": {
+    "message": "Tetapan"
+  },
+  "vaultAutoSubmit": {
+    "message": "Hantar automatik selepas mengisi"
+  },
+  "vaultFilterAria": {
+    "message": "Penapis"
+  },
+  "vaultTagsGroup": {
+    "message": "Tag"
+  },
+  "vaultSortAria": {
+    "message": "Isih"
+  },
+  "vaultSortTitle": {
+    "message": "Susun: $1"
+  },
+  "vaultForThisSite": {
+    "message": "Untuk laman ini"
+  },
+  "vaultResultsCount": {
+    "message": "Keputusan · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Tiada entri yang sepadan"
+  },
+  "vaultNoEntries": {
+    "message": "Belum ada entri"
+  },
+  "vaultTabGenerator": {
+    "message": "Jana kata laluan"
+  },
+  "vaultTabSecurity": {
+    "message": "Keselamatan"
+  },
+  "vaultGenSubtitle": {
+    "message": "Dijana pada peranti anda dengan rawak kriptografi"
+  },
+  "vaultSelectEntry": {
+    "message": "Pilih entri"
+  },
+  "vaultOrAddNew": {
+    "message": "atau tambah yang baharu dengan +"
+  },
+  "optionsCloseTab": {
+    "message": "Tutup tab"
+  },
+  "settingsBackToVault": {
+    "message": "← Kembali ke peti besi"
+  },
+  "settingsTabGeneral": {
+    "message": "Umum"
+  },
+  "settingsTabSecurity": {
+    "message": "Keselamatan"
+  },
+  "settingsTabImport": {
+    "message": "Import"
+  },
+  "settingsTabExport": {
+    "message": "Eksport"
+  },
+  "settingsTabStorage": {
+    "message": "Storan"
+  },
+  "settingsTabDevice": {
+    "message": "Peranti"
+  },
+  "autoLockNever": {
+    "message": "Sehingga dikunci (mati)"
+  },
+  "autoLock1m": {
+    "message": "1 minit"
+  },
+  "autoLock5m": {
+    "message": "5 minit"
+  },
+  "autoLock15m": {
+    "message": "15 minit"
+  },
+  "autoLock30m": {
+    "message": "30 minit"
+  },
+  "autoLock60m": {
+    "message": "60 minit"
+  },
+  "clipOff": {
+    "message": "Mati"
+  },
+  "clip15s": {
+    "message": "15 saat"
+  },
+  "clip30s": {
+    "message": "30 saat"
+  },
+  "clip60s": {
+    "message": "60 saat"
+  },
+  "settingsImportEmpty": {
+    "message": "Tiada entri untuk diimport dalam fail."
+  },
+  "settingsImportSuccess": {
+    "message": "$1 entri berjaya diimport."
+  },
+  "settingsNewPwTooShort": {
+    "message": "Kata laluan induk baharu mesti sekurang-kurangnya 12 aksara."
+  },
+  "settingsNewPwMismatch": {
+    "message": "Kata laluan baharu tidak sepadan."
+  },
+  "settingsRekeySuccess": {
+    "message": "Kata laluan induk dikemas kini dan peti besi disulitkan semula."
+  },
+  "settingsResetMsg": {
+    "message": "Cache tersulit dan sesi dalam pelayar akan dikosongkan. Peti besi dalam storan jauh (GitHub, GitLab, WebDAV atau Desktop) tidak dipadam; jika menggunakan peti besi setempat, entri akan dipadam secara kekal."
+  },
+  "settingsResetConfirm": {
+    "message": "Tetapkan semula peranti"
+  },
+  "settingsLocalVault": {
+    "message": "Peti besi setempat"
+  },
+  "settingsTheme": {
+    "message": "Tema"
+  },
+  "settingsThemeAuto": {
+    "message": "Auto"
+  },
+  "settingsThemeDark": {
+    "message": "Gelap"
+  },
+  "settingsThemeLight": {
+    "message": "Cerah"
+  },
+  "settingsAutofill": {
+    "message": "Isi automatik"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Isi butiran log masuk"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Isi nama pengguna dan kata laluan yang disimpan dengan pantas menggunakan kad pada halaman."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "Isi 2FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Cadangkan kod sekali guna secara automatik dalam medan pengesahan dua faktor."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "Salin kod 2FA secara automatik"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "Salin kod 2FA ke papan keratan selepas mengisi log masuk, jika ada."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Klik butang log masuk secara automatik selepas mengisi nama pengguna dan kata laluan."
+  },
+  "settingsAutoSave": {
+    "message": "Simpan automatik"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Tunjukkan gesaan simpan dan kemas kini"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Tanya untuk menyimpan ke peti besi apabila log masuk baharu atau perubahan kata laluan dikesan."
+  },
+  "settingsAutoSuggest": {
+    "message": "Cadangan kata laluan"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Cadangkan kata laluan dalam borang pendaftaran"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Tunjukkan kad penjana kata laluan kukuh pada medan kata laluan baharu."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Salin kata laluan yang dijana"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Salin kata laluan yang diisi oleh penjana pada halaman ke papan keratan secara automatik."
+  },
+  "settingsPasskeys": {
+    "message": "Kunci laluan"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Simpan kunci laluan"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Tawarkan untuk menyimpan ke peti besi apabila laman web mahu mencipta kunci laluan baharu."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Log masuk dengan kunci laluan"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Tawarkan pengesahan sekali klik dengan kunci laluan yang disimpan."
+  },
+  "settingsAppearance": {
+    "message": "Penampilan"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Tunjukkan ikon laman (favicon)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Paparkan ikon laman daripada cache setempat pelayar."
+  },
+  "settingsPauseListTitle": {
+    "message": "Senarai jeda"
+  },
+  "settingsPauseListSub": {
+    "message": "Domain di mana isi automatik, cadangan dan simpan automatik tidak berjalan"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "Tambah domain"
+  },
+  "settingsRemoveHostAria": {
+    "message": "Buang $1"
+  },
+  "settingsShortcuts": {
+    "message": "Pintasan papan kekunci"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Tidak ditetapkan"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Konfigurasikan pintasan"
+  },
+  "settingsAutoLock": {
+    "message": "Kunci automatik"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "Peti besi kekal terbuka sehingga anda menguncinya (walaupun pelayar ditutup)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "Peti besi dikunci secara automatik selepas tempoh tidak aktif yang ditetapkan."
+  },
+  "settingsAutoLockAria": {
+    "message": "Tempoh kunci automatik"
+  },
+  "settingsClipboardClear": {
+    "message": "Kosongkan papan keratan secara automatik"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Kata laluan atau kod TOTP yang disalin dibuang daripada papan keratan selepas tamat masa."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Tempoh mengosongkan papan keratan"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Tukar kata laluan induk"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Kata laluan induk semasa"
+  },
+  "settingsNewMasterPw": {
+    "message": "Kata laluan induk baharu"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Kata laluan baharu (ulang)"
+  },
+  "settingsImportTitle": {
+    "message": "Import daripada pengurus kata laluan lain"
+  },
+  "settingsImportDesc": {
+    "message": "Pilih fail eksport Proton Pass (CSV atau JSON tidak disulitkan), Bitwarden, Chrome / Edge atau Open Password. Kod TOTP dan tag diimport secara automatik."
+  },
+  "settingsChooseFile": {
+    "message": "Pilih fail (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Eksport peti besi ($1 entri)"
+  },
+  "settingsExportDesc": {
+    "message": "Semua entri dimuat turun sebagai fail CSV atau JSON yang tidak disulitkan. Simpan fail di tempat yang selamat."
+  },
+  "settingsDownloadCsv": {
+    "message": "Muat turun sebagai CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "Muat turun sebagai JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Storan dan penyelarasan"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "Anda boleh mengalihkan peti besi ke GitHub, GitLab, WebDAV, Desktop atau storan setempat."
+  },
+  "settingsDangerZone": {
+    "message": "Zon bahaya"
+  },
+  "settingsResetDesc": {
+    "message": "Mengosongkan cache setempat dan konfigurasi tersimpan dalam pelayar."
+  },
+  "errMasterPwMin": {
+    "message": "Kata laluan induk mesti sekurang-kurangnya 12 aksara."
+  },
+  "errLocalOnlyNew": {
+    "message": "Pilihan \"Peranti ini\" hanya boleh digunakan semasa mencipta peti besi baharu."
+  },
+  "errNoWriteAccess": {
+    "message": "Akaun ini tiada kebenaran menulis ke storan."
+  },
+  "errNoWriteAccessNew": {
+    "message": "Akaun ini tiada kebenaran menulis ke storan baharu."
+  },
+  "errTargetVaultExists": {
+    "message": "Peti besi sudah wujud dalam storan yang dipilih. Pilih repo atau folder kosong."
+  },
+  "errEntryNotFound": {
+    "message": "Entri tidak ditemui."
+  },
+  "errTabUrlReadFailed": {
+    "message": "Tidak dapat membaca URL tab. Muat semula halaman dan cuba lagi."
+  },
+  "errEntrySiteMismatch": {
+    "message": "Entri ini tidak sepadan dengan alamat laman semasa."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "Demi keselamatan, isi automatik hanya berfungsi pada halaman HTTPS."
+  },
+  "errPasskeyNotFound": {
+    "message": "Kunci laluan tidak ditemui."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "Kunci laluan ini tiada dalam senarai yang dibenarkan oleh laman."
+  },
+  "errPageNotAutofillable": {
+    "message": "Tidak boleh mengisi pada halaman ini."
+  },
+  "errAutoLockRange": {
+    "message": "Mesti 0 (mati) atau antara 1 hingga 240 minit."
+  },
+  "errClipboardRange": {
+    "message": "Mesti 0 (mati) atau antara 10 hingga 300 saat."
+  },
+  "errInvalidDomain": {
+    "message": "Masukkan domain yang sah (cth. example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "Entri ini tiada 2FA."
+  },
+  "errQrNotFoundInArea": {
+    "message": "Tiada kod QR ditemui dalam kawasan yang dipilih."
+  },
+  "errQrCaptureFailed": {
+    "message": "Tidak dapat mengambil tangkapan skrin. Klik ikon sambungan dan cuba lagi."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "Tidak dapat mengambil tangkapan skrin halaman ini. (Tidak berfungsi pada halaman dalaman Chrome.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "Data tangkapan skrin tidak sah."
+  },
+  "errBackgroundNoResponse": {
+    "message": "Tiada respons daripada perkhidmatan latar belakang."
+  },
+  "qrPickerTip": {
+    "message": "Klik kod QR atau lukis kawasan · Esc untuk batal"
+  },
+  "vaultDefaultName": {
+    "message": "Peribadi"
+  },
+  "errVaultDefaultRemove": {
+    "message": "Peti besi pertama hanya boleh dibuang dengan menetapkan semula peranti."
+  },
+  "vaultsTitle": {
+    "message": "Peti besi"
+  },
+  "vaultsAdd": {
+    "message": "Tambah peti besi"
+  },
+  "vaultsAddHint": {
+    "message": "Sambungkan peti besi lain, contohnya peti besi pasukan yang dikongsi dalam storan yang sama."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Nama peti besi, cth. Pasukan"
+  },
+  "vaultsRemove": {
+    "message": "Buang daripada peranti ini"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "Buang “$NAME$” daripada peranti ini? Data dalam storannya tidak dipadam.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Namakan semula"
+  },
+  "vaultsNotSetUp": {
+    "message": "Belum disediakan"
+  },
+  "vaultsCancelAdd": {
+    "message": "Batal"
+  },
+  "vaultsActive": {
+    "message": "Aktif"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "Cari dalam semua peti besi"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "Apabila menukar peti besi, yang lain kekal terbuka dan log masuk diisi daripada semua peti besi yang terbuka."
+  },
+  "inlineSaveLogin": {
+    "message": "Simpan log masuk"
+  },
+  "inlineUpdateLogin": {
+    "message": "Kemas kini log masuk"
+  },
+  "inlineVault": {
+    "message": "Peti besi"
+  },
+  "inlinePasswordLabel": {
+    "message": "Kata laluan"
+  },
+  "inlineMoreOptions": {
+    "message": "Lagi pilihan"
+  },
+  "vaultsAll": {
+    "message": "Semua"
+  },
+  "vaultsOpen": {
+    "message": "Terbuka"
+  },
+  "vaultsLocked": {
+    "message": "Dikunci"
+  },
+  "vaultsCount": {
+    "message": "$1 item"
+  },
+  "vaultsSwitchTo": {
+    "message": "Tukar"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Peti besi yang disambungkan ke peranti ini. Item baharu disimpan ke peti besi lalai melainkan anda memilih yang lain. Setiap peti besi mempunyai storan dan kata laluan induk sendiri; tetapan lain dikongsi."
+  },
+  "vaultsBehavior": {
+    "message": "Tingkah laku"
+  },
+  "vaultsCountDevice": {
+    "message": "$1 peti besi pada peranti ini"
+  },
+  "vaultsDefault": {
+    "message": "Lalai"
+  },
+  "vaultsMakeDefault": {
+    "message": "Jadikan lalai"
+  },
+  "pkSaveTo": {
+    "message": "Simpan kunci laluan"
+  },
+  "inlineAccount": {
+    "message": "Akaun"
+  },
+  "inlineSite": {
+    "message": "Laman"
+  },
+  "detailEmail": {
+    "message": "E-mel"
+  },
+  "editorPasskeysLabel": {
+    "message": "Kunci laluan"
+  },
+  "editorPasskeysHint": {
+    "message": "Pembuangan berkuat kuasa apabila anda menyimpan. Untuk menambah, buka laman dan cipta kunci laluan dalam tetapan akaun; ia disimpan di sini secara automatik."
+  },
+  "editorPasskeysEmpty": {
+    "message": "Tiada kunci laluan untuk akaun ini"
+  },
+  "editorPasskeyRemove": {
+    "message": "Buang kunci laluan"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "Kunci laluan ini tidak akan berfungsi lagi untuk $1 melalui Open Password. Buang juga dalam tetapan akaun laman."
+  },
+  "editorPasskeyAdd": {
+    "message": "Buka laman untuk menambah kunci laluan"
+  },
+  "emptyVaultTitle": {
+    "message": "Kosongkan peti besi"
+  },
+  "emptyVaultDesc": {
+    "message": "Memadam secara kekal semua item dalam peti besi, termasuk tong sampah. Storan yang diselaraskan juga dikosongkan."
+  },
+  "emptyVaultButton": {
+    "message": "Kosongkan…"
+  },
+  "emptyStepWarn": {
+    "message": "Amaran"
+  },
+  "emptyStepName": {
+    "message": "Nama peti besi"
+  },
+  "emptyStepPassword": {
+    "message": "Kata laluan induk"
+  },
+  "emptyWarn1": {
+    "message": "Semua log masuk, nota, kod 2FA dan kunci laluan dalam peti besi ini dipadam secara kekal."
+  },
+  "emptyWarn2": {
+    "message": "Pemadaman diselaraskan ke storan, jadi peranti lain dan ahli pasukan juga kehilangan item ini."
+  },
+  "emptyWarn3": {
+    "message": "Tindakan ini tidak boleh dibuat asal. Eksport sandaran dahulu jika anda mungkin memerlukan sesuatu."
+  },
+  "emptyTypeName": {
+    "message": "Untuk meneruskan, taip nama peti besi: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Masukkan kata laluan induk $1 untuk mengesahkan."
+  },
+  "emptyNext": {
+    "message": "Seterusnya"
+  },
+  "emptyConfirm": {
+    "message": "Kosongkan peti besi"
+  },
+  "emptyNameMismatch": {
+    "message": "Nama peti besi tidak sepadan."
+  },
+  "emptyVaultDone": {
+    "message": "Peti besi telah dikosongkan."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Segar semula favicon"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Memuat semula ikon laman. Ikon diambil daripada cache Chrome; lawati laman sekali jika ikonnya masih tiada."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Favicon disegar semula."
+  },
+  "settingsLanguage": {
+    "message": "Bahasa"
+  },
+  "settingsLanguageDesc": {
+    "message": "Bahasa antara muka sambungan."
+  },
+  "settingsLanguageAuto": {
+    "message": "Automatik (bahasa pelayar)"
+  }
+}

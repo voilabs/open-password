@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Fonctionnalités",
+  "menuIntro": "Mots de passe, passkeys et codes 2FA dans un seul coffre.",
+  "metaTitle": "Fonctionnalités | Gestionnaire Open Password",
+  "metaDescription": "Remplissage automatique, passkeys, codes 2FA, générateur, santé des mots de passe et plusieurs coffres. Toutes les fonctionnalités d'Open Password en une page.",
+  "h1": "Tout dans un seul coffre.",
+  "lead": "Open Password garde vos mots de passe, passkeys et codes 2FA dans un seul coffre et les remplit à votre place quand vous vous connectez aux sites.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Remplissage automatique",
+      "short": "Remplit votre compte sur les pages de connexion en un geste.",
+      "metaTitle": "Remplissage automatique des mots de passe | Open Password",
+      "metaDescription": "Open Password remplit votre compte sur les pages de connexion avec une petite carte et propose d'enregistrer les nouveaux identifiants. Chrome, Edge, Brave, Android, iOS.",
+      "h1": "Des connexions qui se remplissent seules.",
+      "lead": "Sur une page de connexion, une petite carte s'ouvre : vous choisissez votre compte et Open Password s'occupe du reste.",
+      "sections": [
+        {
+          "h": "Une petite carte sur les pages de connexion",
+          "p": "Quand vous voulez vous connecter à un site, Open Password affiche les comptes correspondants de votre coffre dans une petite carte. En choisissant un compte, le nom d'utilisateur et le mot de passe sont remplis pour vous, sans copier-coller."
+        },
+        {
+          "h": "Il propose d'enregistrer les nouvelles connexions",
+          "p": "Quand vous vous connectez à un site absent de votre coffre, Open Password propose d'enregistrer cette connexion. Votre coffre se remplit ainsi au fil de votre usage."
+        },
+        {
+          "h": "Dans le navigateur et sur le téléphone",
+          "p": "Le remplissage automatique fonctionne dans l'extension pour Chrome, Edge et Brave. L'application Android et iOS se branche sur le remplissage automatique du téléphone, et vous utilisez le même coffre dans les applications."
+        }
+      ],
+      "faq": [
+        [
+          "Sur quels navigateurs le remplissage automatique fonctionne-t-il ?",
+          "Il existe une extension pour Chrome, Edge et Brave."
+        ],
+        [
+          "Remplit-il aussi les identifiants sur le téléphone ?",
+          "Oui. L'application Android et iOS se branche sur le remplissage automatique du téléphone."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Passkeys",
+      "short": "Crée des passkeys et vous connecte avec.",
+      "metaTitle": "Gestionnaire de passkeys | Open Password",
+      "metaDescription": "Open Password crée des passkeys et vous connecte avec. Vos passkeys restent dans le même coffre que vos mots de passe, chiffrés sur votre appareil.",
+      "h1": "Connexion sans mot de passe, dans le même coffre.",
+      "lead": "Open Password crée des passkeys et vous connecte avec. Vos passkeys restent à côté de vos mots de passe, avec le même chiffrement.",
+      "sections": [
+        {
+          "h": "Qu'est-ce qu'un passkey ?",
+          "p": "Un passkey est une clé qui permet de se connecter sans taper de mot de passe. Au lieu d'un mot de passe, vous prouvez votre identité au site avec une clé conservée sur votre appareil : elle ne peut pas être devinée ni réutilisée sur un autre site."
+        },
+        {
+          "h": "Créer, stocker, se connecter",
+          "p": "Sur un site compatible, Open Password peut créer un nouveau passkey et l'utiliser pour les connexions suivantes. Votre passkey est enregistré dans votre coffre : il n'est donc pas lié à un seul appareil."
+        },
+        {
+          "h": "Le même chiffrement que le reste du coffre",
+          "p": "Comme les mots de passe, les passkeys sont chiffrés sur votre appareil. Quel que soit l'endroit où vous stockez le coffre, seuls des fichiers chiffrés y sont envoyés."
+        }
+      ],
+      "faq": [
+        [
+          "Où sont stockés mes passkeys ?",
+          "Dans le coffre que vous avez choisi, chiffrés sur votre appareil : dans le navigateur, dans un dépôt privé, sur votre serveur ou dans l'application de bureau."
+        ],
+        [
+          "Dois-je supprimer mon mot de passe pour utiliser un passkey ?",
+          "Non. Vous pouvez garder à la fois un mot de passe et un passkey dans le même coffre."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "Codes 2FA",
+      "short": "Stocke les codes de double authentification, ajout par QR code.",
+      "metaTitle": "Gestionnaire de codes 2FA et authentificateur | Open Password",
+      "metaDescription": "Open Password stocke vos codes de double authentification (2FA) et peut même les ajouter depuis le QR code de la page. Vos codes restent dans le même coffre.",
+      "h1": "Tous vos codes 2FA dans un seul coffre.",
+      "lead": "Open Password stocke vos codes de double authentification et peut même les ajouter depuis le QR code de la page.",
+      "sections": [
+        {
+          "h": "Qu'est-ce que la double authentification ?",
+          "p": "La double authentification (2FA) demande une seconde preuve en plus du mot de passe : en général un code à six chiffres qui change toutes les 30 secondes. Même si votre mot de passe est volé, on ne peut pas accéder à votre compte sans ce code."
+        },
+        {
+          "h": "Ajout par QR code en une étape",
+          "p": "Quand un site affiche un QR code pour configurer la 2FA, Open Password peut le lire directement sur la page et l'ajouter. Pas besoin de sortir votre téléphone pour le scanner avec une autre application."
+        },
+        {
+          "h": "Au même endroit que votre mot de passe",
+          "p": "Vos codes 2FA restent à côté du compte concerné et sont protégés par le même chiffrement. La santé des mots de passe repère aussi pour vous les comptes sans 2FA."
+        }
+      ],
+      "faq": [
+        [
+          "Est-il sûr de garder les codes 2FA avec les mots de passe ?",
+          "Le coffre est chiffré en AES-256-GCM avec une clé dérivée de votre mot de passe principal, qui ne quitte jamais votre appareil."
+        ],
+        [
+          "Comment ajouter un QR code ?",
+          "Lors de la configuration de la 2FA, Open Password peut lire directement le QR code affiché sur la page."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Générateur de mots de passe",
+      "short": "Propose des mots de passe robustes dans les formulaires d'inscription.",
+      "metaTitle": "Générateur de mots de passe robustes | Open Password",
+      "metaDescription": "Open Password propose des mots de passe robustes et impossibles à deviner dans les formulaires d'inscription, puis les enregistre dans votre coffre.",
+      "h1": "Un nouveau mot de passe pour chaque site.",
+      "lead": "Dans les formulaires d'inscription, Open Password propose un mot de passe robuste. Vous n'avez rien à retenir : votre coffre s'en souvient.",
+      "sections": [
+        {
+          "h": "Pourquoi un mot de passe différent par site ?",
+          "p": "Si vous utilisez le même mot de passe sur plusieurs sites, la fuite d'un seul site expose aussi vos autres comptes. Un mot de passe aléatoire et distinct pour chaque site brise cette chaîne."
+        },
+        {
+          "h": "Une suggestion à l'inscription",
+          "p": "Quand vous créez un compte sur un site, Open Password propose un mot de passe robuste dans le champ prévu. Si vous l'acceptez, il est saisi dans le formulaire et enregistré dans votre coffre."
+        },
+        {
+          "h": "Le seul mot de passe à retenir",
+          "p": "Tous ces mots de passe aléatoires restent dans votre coffre. La seule chose à garder en tête, c'est votre mot de passe principal."
+        }
+      ],
+      "faq": [
+        [
+          "Puis-je modifier le mot de passe proposé ?",
+          "Oui, vous n'êtes pas obligé d'utiliser la suggestion : vous pouvez enregistrer le mot de passe de votre choix."
+        ],
+        [
+          "Le générateur définit-il aussi mon mot de passe principal ?",
+          "Non. Vous choisissez vous-même votre mot de passe principal, et il n'est stocké nulle part."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Santé des mots de passe",
+      "short": "Repère les mots de passe faibles, réutilisés ou sans 2FA.",
+      "metaTitle": "Audit de sécurité des mots de passe | Open Password",
+      "metaDescription": "Open Password repère dans votre coffre les mots de passe faibles, réutilisés ou sans 2FA, et vous montre quel compte renforcer en premier.",
+      "h1": "Repérez les maillons faibles.",
+      "lead": "Open Password repère dans votre coffre les mots de passe faibles, réutilisés ou sans 2FA.",
+      "sections": [
+        {
+          "h": "Mots de passe faibles",
+          "p": "Les mots de passe courts ou faciles à deviner sont les premiers essayés. L'audit les liste, et vous les remplacez par un mot de passe robuste grâce au générateur."
+        },
+        {
+          "h": "Mots de passe réutilisés",
+          "p": "Utiliser le même mot de passe sur plusieurs comptes propage une seule fuite à tous ces comptes. L'audit regroupe les comptes qui partagent le même mot de passe."
+        },
+        {
+          "h": "Comptes sans 2FA",
+          "p": "Les comptes sans double authentification sont sans défense dès que le mot de passe est volé. L'audit les signale aussi."
+        }
+      ],
+      "faq": [
+        [
+          "L'audit envoie-t-il mes mots de passe à un serveur ?",
+          "Open Password n'a pas de serveur : votre coffre est chiffré sur votre appareil."
+        ],
+        [
+          "Que faire après l'audit ?",
+          "Le mieux est de changer le mot de passe des comptes listés et, si possible, d'activer la 2FA."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Plusieurs coffres",
+      "short": "Gardez coffre personnel et coffre d'équipe côte à côte.",
+      "metaTitle": "Coffre personnel et coffre d'équipe | Open Password",
+      "metaDescription": "Open Password garde plusieurs coffres côte à côte, comme un coffre personnel et un coffre d'équipe. Chaque coffre reste dans son propre stockage.",
+      "h1": "Un coffre personnel, un coffre d'équipe.",
+      "lead": "Gardez plusieurs coffres côte à côte. Chacun reste dans son propre stockage, séparé des autres.",
+      "sections": [
+        {
+          "h": "Séparés, mais utilisés ensemble",
+          "p": "Créez un coffre à part pour séparer vos comptes professionnels de vos comptes personnels. Vous les utilisez tous depuis la même application, sans qu'ils se mélangent."
+        },
+        {
+          "h": "Chaque coffre dans son propre stockage",
+          "p": "Votre coffre personnel peut rester dans ce navigateur pendant que votre coffre d'équipe vit dans un dépôt GitHub partagé ou sur un serveur WebDAV. Vous décidez de l'emplacement pour chaque coffre."
+        },
+        {
+          "h": "Le même chiffrement",
+          "p": "Quel que soit le coffre, tout ce qui part vers le stockage est d'abord chiffré sur votre appareil."
+        }
+      ],
+      "faq": [
+        [
+          "Combien de coffres puis-je créer ?",
+          "Vous pouvez garder plusieurs coffres côte à côte, chacun dans son propre stockage."
+        ],
+        [
+          "Comment partager un coffre d'équipe ?",
+          "Vous pouvez garder le coffre d'équipe dans un stockage accessible à l'équipe, par exemple un dépôt GitHub ou GitLab privé."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Import et export",
+      "short": "Migrez depuis Bitwarden, Proton Pass, Chrome et Edge.",
+      "metaTitle": "Importer et exporter ses mots de passe | Open Password",
+      "metaDescription": "Open Password importe depuis Bitwarden, Proton Pass, Chrome et Edge et exporte en CSV ou JSON. Changer de gestionnaire de mots de passe prend quelques minutes.",
+      "h1": "Migrer prend une minute.",
+      "lead": "Open Password importe depuis Bitwarden, Proton Pass, Chrome et Edge, et exporte en CSV ou JSON.",
+      "sections": [
+        {
+          "h": "Sources prises en charge",
+          "p": "Vous pouvez importer dans Open Password un fichier exporté depuis Bitwarden, Proton Pass, Chrome ou Edge. Nous avons préparé un guide de migration pour chaque source."
+        },
+        {
+          "h": "Vous n'êtes pas enfermé",
+          "p": "Vous pouvez exporter votre coffre en CSV ou JSON quand vous le voulez. Vos données restent toujours entre vos mains."
+        },
+        {
+          "h": "Attention au fichier exporté",
+          "p": "Les fichiers exportés ne sont généralement pas chiffrés. Pensez à supprimer ce fichier une fois l'import terminé."
+        }
+      ],
+      "faq": [
+        [
+          "Depuis quelles applications puis-je importer ?",
+          "Bitwarden, Proton Pass, Chrome et Edge."
+        ],
+        [
+          "Dans quels formats puis-je exporter ?",
+          "CSV ou JSON."
+        ]
+      ]
+    }
+  ]
+}

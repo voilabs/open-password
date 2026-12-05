@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "ಸಂಪಾದಿಸಿ"
+  },
+  "genLength": {
+    "message": "ಉದ್ದ"
+  },
+  "settingsHeading": {
+    "message": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "GitHub ಸಿಂಕ್ ಮತ್ತು TOTP ಜೊತೆಗಿನ ಕ್ಲೈಂಟ್-ಸೈಡ್ ಶೂನ್ಯ-ಜ್ಞಾನದ ಪಾಸ್‌ವರ್ಡ್ ನಿರ್ವಾಹಕ."
+  },
+  "cmdOpenPopup": {
+    "message": "Open Password ತೆರೆಯಿರಿ"
+  },
+  "cmdQuickAutofill": {
+    "message": "ಸಕ್ರಿಯ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ಸ್ವಯಂ ಭರ್ತಿ ಮಾಡಿ"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+  },
+  "cancel": {
+    "message": "ರದ್ದುಮಾಡಿ"
+  },
+  "ok": {
+    "message": "ಸರಿ"
+  },
+  "close": {
+    "message": "ಮುಚ್ಚಿ"
+  },
+  "closeWithEsc": {
+    "message": "ಮುಚ್ಚಿ (Esc)"
+  },
+  "show": {
+    "message": "ತೋರಿಸಿ"
+  },
+  "hide": {
+    "message": "ಮರೆಮಾಡಿ"
+  },
+  "copy": {
+    "message": "ನಕಲಿಸಿ"
+  },
+  "copied": {
+    "message": "ನಕಲಿಸಲಾಗಿದೆ"
+  },
+  "save": {
+    "message": "ಉಳಿಸಿ"
+  },
+  "update": {
+    "message": "ನವೀಕರಿಸಿ"
+  },
+  "edit": {
+    "message": "ಸಂಪಾದಿಸಿ"
+  },
+  "delete": {
+    "message": "ಅಳಿಸಿ"
+  },
+  "reset": {
+    "message": "ಮರುಹೊಂದಿಸಿ"
+  },
+  "unlock": {
+    "message": "ಅನ್‌ಲಾಕ್ ಮಾಡಿ"
+  },
+  "fill": {
+    "message": "ಭರ್ತಿ ಮಾಡಿ"
+  },
+  "signIn": {
+    "message": "ಸೈನ್ ಇನ್"
+  },
+  "useThisPassword": {
+    "message": "ಈ ಪಾಸ್‌ವರ್ಡ್ ಬಳಸಿ"
+  },
+  "regenerate": {
+    "message": "ಮತ್ತೆ ರಚಿಸಿ"
+  },
+  "excludeAmbiguous": {
+    "message": "ಒಂದೇ ರೀತಿ ಕಾಣುವ ಅಕ್ಷರಗಳು ಬೇಡ"
+  },
+  "passwordStrengthAria": {
+    "message": "ಪಾಸ್‌ವರ್ಡ್ ಸಾಮರ್ಥ್ಯ: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "ಅತ್ಯಂತ ದುರ್ಬಲ"
+  },
+  "strengthWeak": {
+    "message": "ದುರ್ಬಲ"
+  },
+  "strengthMedium": {
+    "message": "ಮಧ್ಯಮ"
+  },
+  "strengthStrong": {
+    "message": "ಬಲವಾದ"
+  },
+  "strengthVeryStrong": {
+    "message": "ಅತ್ಯಂತ ಬಲವಾದ"
+  },
+  "entropyBits": {
+    "message": "~$1 ಬಿಟ್"
+  },
+  "inlineNoFields": {
+    "message": "ಈ ಪುಟದಲ್ಲಿ ತುಂಬಬಹುದಾದ ಯಾವುದೇ ಫೀಲ್ಡ್ ಕಂಡುಬಂದಿಲ್ಲ."
+  },
+  "inlineFilled": {
+    "message": "ಭರ್ತಿ ಮಾಡಲಾಗಿದೆ"
+  },
+  "inlineTotpCopied": {
+    "message": "2FA ಕೋಡ್ ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ ನಕಲಿಸಲಾಗಿದೆ"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · ಅನ್‌ಲಾಕ್ ಮಾಡಿ"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 ಖಾತೆಗಳು"
+  },
+  "inlineNoUsername": {
+    "message": "(ಬಳಕೆದಾರ ಹೆಸರು ಇಲ್ಲ)"
+  },
+  "inlineHideForSession": {
+    "message": "ಈ ಸೆಷನ್‌ನಲ್ಲಿ $1 ಗಾಗಿ ತೋರಿಸಬೇಡಿ"
+  },
+  "inlineOtherAccounts": {
+    "message": "ಇತರೆ ಖಾತೆಗಳು ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "ಪಾಸ್‌ವರ್ಡ್ ಅಪ್‌ಡೇಟ್ ಆಗಿದೆ"
+  },
+  "inlineSavedToVault": {
+    "message": "ವಾಲ್ಟ್‌ನಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "ಪಾಸ್‌ವರ್ಡ್ ಅಪ್‌ಡೇಟ್ ಮಾಡಬೇಕೆ?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "ಪಾಸ್‌ವರ್ಡ್ ಉಳಿಸಬೇಕೆ?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "ಉಳಿಸಲು ಮಾಸ್ಟರ್ ಪಾಸ್‌ವರ್ಡ್"
+  },
+  "inlineNeverOnSite": {
+    "message": "ಈ ಸೈಟ್‌ನಲ್ಲಿ ಎಂದಿಗೂ ಬೇಡ"
+  },
+  "inlineNotNow": {
+    "message": "ಈಗ ಬೇಡ"
+  },
+  "genNoPasswordField": {
+    "message": "ಪಾಸ್‌ವರ್ಡ್ ಫೀಲ್ಡ್ ಕಂಡುಬಂದಿಲ್ಲ."
+  },
+  "genTitle": {
+    "message": "ಬಲವಾದ ಪಾಸ್‌ವರ್ಡ್ ಸಲಹೆ"
+  },
+  "genSubCopy": {
+    "message": "ತುಂಬುತ್ತದೆ, ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ ನಕಲಿಸುತ್ತದೆ ಮತ್ತು ಸೈನ್ ಅಪ್ ವೇಳೆ ಉಳಿಸುತ್ತದೆ"
+  },
+  "genSubNoCopy": {
+    "message": "ತುಂಬುತ್ತದೆ ಮತ್ತು ಸೈನ್ ಅಪ್ ವೇಳೆ ಉಳಿಸುತ್ತದೆ"
+  },
+  "genUsePasswordTitle": {
+    "message": "ಈ ಪಾಸ್‌ವರ್ಡ್ ಬಳಸಿ"
+  },
+  "genFilled": {
+    "message": "ತುಂಬಲಾಗಿದೆ"
+  },
+  "genFilledAndCopied": {
+    "message": "ತುಂಬಿ ನಕಲಿಸಲಾಗಿದೆ"
+  },
+  "genUse": {
+    "message": "ಬಳಸಿ"
+  },
+  "otpClickToFill": {
+    "message": "ತುಂಬಲು ಕ್ಲಿಕ್ ಮಾಡಿ"
+  },
+  "otpNoCodeField": {
+    "message": "ಈ ಪುಟದಲ್ಲಿ ಕೋಡ್ ಫೀಲ್ಡ್ ಕಂಡುಬಂದಿಲ್ಲ."
+  },
+  "otpFilled": {
+    "message": "ಕೋಡ್ ತುಂಬಲಾಗಿದೆ"
+  },
+  "otpTitle": {
+    "message": "ಎರಡು-ಹಂತದ ದೃಢೀಕರಣ ಕೋಡ್"
+  },
+  "otpMasterPwToView": {
+    "message": "ಕೋಡ್ ನೋಡಲು ಮಾಸ್ಟರ್ ಪಾಸ್‌ವರ್ಡ್"
+  },
+  "pkSavedToVault": {
+    "message": "ಪಾಸ್‌ಕೀ ವಾಲ್ಟ್‌ನಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ"
+  },
+  "pkSignedIn": {
+    "message": "ಪಾಸ್‌ಕೀ ಮೂಲಕ ಸೈನ್ ಇನ್ ಆಗಿದೆ"
+  },
+  "pkSavePrompt": {
+    "message": "ಪಾಸ್‌ಕೀ ಉಳಿಸಬೇಕೆ?"
+  },
+  "pkSignInTitle": {
+    "message": "ಪಾಸ್‌ಕೀ ಮೂಲಕ ಸೈನ್ ಇನ್ ಮಾಡಿ"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · ವಾಲ್ಟ್ ಲಾಕ್ ಆಗಿದೆ"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "ಮಾಸ್ಟರ್ ಪಾಸ್‌ವರ್ಡ್"
+  },
+  "pkSaveDescription": {
+    "message": "ಪಾಸ್‌ಕೀ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಆಗಿ ನಿಮ್ಮ ವಾಲ್ಟ್‌ನಲ್ಲಿ ಉಳಿಯುತ್ತದೆ ಮತ್ತು ನಿಮ್ಮ ಎಲ್ಲಾ ಸಾಧನಗಳಲ್ಲಿ ಸಿಂಕ್ ಆಗುತ್ತದೆ."
+  },
+  "pkUseAnotherDevice": {
+    "message": "ಬೇರೆ ಸಾಧನ ಬಳಸಿ"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "ವಾಲ್ಟ್‌ನಲ್ಲಿ ಈ ಸೈಟ್‌ಗೆ ಪಾಸ್‌ಕೀ ಇಲ್ಲ."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "ಬೇರೆ ಸಾಧನ ಅಥವಾ ಭದ್ರತಾ ಕೀ ಬಳಸಿ"
+  },
+  "totpSecondsLeft": {
+    "message": "$1 ಸೆಕೆಂಡುಗಳು ಬಾಕಿ ಇವೆ"
+  },
+  "totpSecondsShort": {
+    "message": "$1 ಸೆ"
+  },
+  "totpCopyCode": {
+    "message": "2FA ಕೋಡ್ ನಕಲಿಸಿ"
+  },
+  "storageLocalTitle": {
+    "message": "ಈ ಸಾಧನ"
+  },
+  "storageLocalSub": {
+    "message": "ಸಿಂಕ್ ಇಲ್ಲ"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "ಖಾಸಗಿ ರೆಪೊಸಿಟರಿ"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / ಸ್ವಂತ ಸರ್ವರ್"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "ಡೆಸ್ಕ್‌ಟಾಪ್"
+  },
+  "storageDesktopSub": {
+    "message": "ಸ್ಥಳೀಯ ಸರ್ವರ್ ಸಿಂಕ್"
+  },
+  "storageLocalNotice": {
+    "message": "ವಾಲ್ಟ್ ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಮಾತ್ರ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಆಗಿ ಸಂಗ್ರಹವಾಗಿದೆ. ಇದು ಇತರ ಸಾಧನಗಳಿಗೆ ಸಿಂಕ್ ಆಗುವುದಿಲ್ಲ; ಬ್ರೌಸರ್ ಡೇಟಾ ತೆರವುಗೊಳಿಸಿದರೆ ವಾಲ್ಟ್ ಅಳಿಸಲಾಗುತ್ತದೆ."
+  },
+  "storageGithubRepoLabel": {
+    "message": "ಖಾಸಗಿ ರೆಪೊಸಿಟರಿ"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "ಫೈನ್-ಗ್ರೇನ್ಡ್ ಟೋಕನ್"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: ಓದು ಮತ್ತು ಬರೆ"
+  },
+  "storageBranchLabel": {
+    "message": "ಬ್ರಾಂಚ್"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "GitLab URL"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "ಖಾಸಗಿ ಪ್ರಾಜೆಕ್ಟ್"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "ಪ್ರಾಜೆಕ್ಟ್ ಪ್ರವೇಶ ಟೋಕನ್"
+  },
+  "storageGitlabTokenHint": {
+    "message": "api ವ್ಯಾಪ್ತಿ, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "ಫೋಲ್ಡರ್ URL"
+  },
+  "storageUsernameLabel": {
+    "message": "ಬಳಕೆದಾರ ಹೆಸರು"
+  },
+  "storagePasswordLabel": {
+    "message": "ಪಾಸ್‌ವರ್ಡ್"
+  },
+  "storageWebdavPassHint": {
+    "message": "ಸಾಧ್ಯವಾದರೆ ಆ್ಯಪ್ ಪಾಸ್‌ವರ್ಡ್"
+  },
+  "storageDesktopNotice": {
+    "message": "ಡೆಸ್ಕ್‌ಟಾಪ್ ಆ್ಯಪ್ ಮುಚ್ಚಿದಾಗ ಸ್ಥಳೀಯ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಿದ ಕ್ಯಾಶ್‌ನೊಂದಿಗೆ ಕೆಲಸ ಮುಂದುವರಿಯುತ್ತದೆ; ತೆರೆದಾಗ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಸಿಂಕ್ ಆಗುತ್ತದೆ."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "ಸ್ಥಳೀಯ ಸರ್ವರ್ URL"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "ಜೋಡಿಸುವ ಟೋಕನ್"
+  },
+  "storageOptionalHint": {
+    "message": "ಐಚ್ಛಿಕ"
+  },
+  "storageCurrentBadge": {
+    "message": "ಪ್ರಸ್ತುತ"
+  },
+  "storageOriginDenied": {
+    "message": "$1 ಗೆ ಪ್ರವೇಶ ಅನುಮತಿ ನಿರಾಕರಿಸಲಾಗಿದೆ."
+  },
+  "storageChangeTitle": {
+    "message": "ಸಂಗ್ರಹಣೆ ಬದಲಿಸಿ"
+  },
+  "storageCurrentLabel": {
+    "message": "ಪ್ರಸ್ತುತ:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "ವಾಲ್ಟ್ ಅನ್ನು $1 ಗೆ ಸರಿಸಬೇಕೆ?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "ಸಿಂಕ್ ಆಫ್ ಆಗುತ್ತದೆ; ವಾಲ್ಟ್ ಈ ಸಾಧನದಲ್ಲಿ ಮಾತ್ರ ಉಳಿಯುತ್ತದೆ. ಹಳೆಯ ಸಂಗ್ರಹಣೆಯ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಿದ ಪ್ರತಿಯನ್ನು ಅಳಿಸಲಾಗುವುದಿಲ್ಲ."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "ಎಲ್ಲಾ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಿದ ನಮೂದುಗಳು ಹೊಸ ಸಂಗ್ರಹಣೆಗೆ ಅಪ್‌ಲೋಡ್ ಆಗುತ್ತವೆ. ಹಳೆಯ ಪ್ರತಿ ಅಳಿಸಲಾಗುವುದಿಲ್ಲ; ನಿಮ್ಮ ಇತರ ಸಾಧನಗಳನ್ನು ಹೊಸ ಸಂಗ್ರಹಣೆಗೆ ಸಂಪರ್ಕಿಸಬೇಕು."
+  },
+  "storageMoveAction": {
+    "message": "ಸರಿಸಿ"
+  },
+  "storageMasterPwHint": {
+    "message": "ದೃಢೀಕರಿಸಲು"
+  },
+  "storageMoving": {
+    "message": "ಸರಿಸಲಾಗುತ್ತಿದೆ…"
+  },
+  "storageMoveButton": {
+    "message": "ವಾಲ್ಟ್ ಸರಿಸಿ"
+  },
+  "resetDeviceTitle": {
+    "message": "ಈ ಸಾಧನವನ್ನು ರೀಸೆಟ್ ಮಾಡಬೇಕೆ?"
+  },
+  "resetDeviceMsg": {
+    "message": "ಈ ಸಾಧನದ ಸ್ಥಳೀಯ ಕ್ಯಾಶ್ ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಅಳಿಸಲಾಗುತ್ತದೆ. ರಿಮೋಟ್ ಸಂಗ್ರಹಣೆಯ ವಾಲ್ಟ್‌ಗೆ ಪರಿಣಾಮವಿಲ್ಲ; ಅದೇ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು ಮಾಸ್ಟರ್ ಪಾಸ್‌ವರ್ಡ್‌ನಿಂದ ಮತ್ತೆ ಸಂಪರ್ಕಿಸಬಹುದು."
+  },
+  "vaultLocked": {
+    "message": "ವಾಲ್ಟ್ ಲಾಕ್ ಆಗಿದೆ"
+  },
+  "desktopOnline": {
+    "message": "● ಡೆಸ್ಕ್‌ಟಾಪ್ ಸರ್ವರ್ ಸಂಪರ್ಕಗೊಂಡಿದೆ"
+  },
+  "desktopOffline": {
+    "message": "○ ಡೆಸ್ಕ್‌ಟಾಪ್ ಆಫ್‌ಲೈನ್ (ಸ್ಥಳೀಯ ಕ್ಯಾಶ್)"
+  },
+  "derivingKey": {
+    "message": "ಕೀ ರಚಿಸಲಾಗುತ್ತಿದೆ (600,000 PBKDF2 ಸುತ್ತುಗಳು)…"
+  },
+  "resetThisDevice": {
+    "message": "ಈ ಸಾಧನವನ್ನು ರೀಸೆಟ್ ಮಾಡಿ"
+  },
+  "setupPasswordsMismatch": {
+    "message": "ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ."
+  },
+  "setupZeroKnowledge": {
+    "message": "ಶೂನ್ಯ-ಜ್ಞಾನ ಪಾಸ್‌ವರ್ಡ್ ಮ್ಯಾನೇಜರ್"
+  },
+  "setupStorageLocation": {
+    "message": "ಸಂಗ್ರಹಣೆ ಸ್ಥಳ"
+  },
+  "setupCryptoNote": {
+    "message": "ಎಲ್ಲಾ ಡೇಟಾ ನಿಮ್ಮ ಸಾಧನದಲ್ಲೇ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಆಗುತ್ತದೆ."
+  },
+  "setupTitle": {
+    "message": "$1 ಸೆಟಪ್"
+  },
+  "setupNewVault": {
+    "message": "ಹೊಸ ವಾಲ್ಟ್"
+  },
+  "setupExistingVault": {
+    "message": "ಇರುವ ವಾಲ್ಟ್"
+  },
+  "setupMasterPwHint": {
+    "message": "ಕನಿಷ್ಠ 12 ಅಕ್ಷರಗಳು"
+  },
+  "setupMasterPwConfirm": {
+    "message": "ಮಾಸ್ಟರ್ ಪಾಸ್‌ವರ್ಡ್ (ಮತ್ತೊಮ್ಮೆ)"
+  },
+  "setupMasterPwWarning": {
+    "message": "ನಿಮ್ಮ ಮಾಸ್ಟರ್ ಪಾಸ್‌ವರ್ಡ್ ಎಲ್ಲಿಗೂ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ ಮತ್ತು ಮರುಪಡೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ. ಮರೆತರೆ ನಿಮ್ಮ ಡೇಟಾ ಪ್ರವೇಶಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ."
+  },
+  "setupDerivingKey": {
+    "message": "ಕೀ ರಚಿಸಲಾಗುತ್ತಿದೆ…"
+  },
+  "setupCreateVault": {
+    "message": "ವಾಲ್ಟ್ ರಚಿಸಿ"
+  },
+  "setupConnectVault": {
+    "message": "ವಾಲ್ಟ್‌ಗೆ ಸಂಪರ್ಕಿಸಿ"
+  },
+  "healthTitle": {
+    "message": "ಪಾಸ್‌ವರ್ಡ್ ಆರೋಗ್ಯ"
+  },
+  "healthAnalyzedCount": {
+    "message": "$1 ನಮೂದುಗಳನ್ನು ವಿಶ್ಲೇಷಿಸಲಾಗಿದೆ"
+  },
+  "healthWeakTitle": {
+    "message": "ದುರ್ಬಲ ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ($1)"
+  },
+  "healthNoWeak": {
+    "message": "ದುರ್ಬಲ ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ಕಂಡುಬಂದಿಲ್ಲ."
+  },
+  "healthReusedTitle": {
+    "message": "ಮರುಬಳಕೆಯ ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ($1 ಗುಂಪುಗಳು)"
+  },
+  "healthNoReused": {
+    "message": "ಎಲ್ಲಾ ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ವಿಭಿನ್ನವಾಗಿವೆ."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 ಖಾತೆಗಳು ಒಂದೇ ಪಾಸ್‌ವರ್ಡ್ ಬಳಸುತ್ತವೆ"
+  },
+  "healthMissing2faTitle": {
+    "message": "2FA ಇಲ್ಲ ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "ಎಲ್ಲಾ ಖಾತೆಗಳಲ್ಲಿ 2FA ಅಥವಾ ಪಾಸ್‌ಕೀ ಇದೆ."
+  },
+  "healthEditArrow": {
+    "message": "ಸಂಪಾದಿಸಿ →"
+  },
+  "editorNotTotpQr": {
+    "message": "ಕಂಡುಬಂದ QR ಕೋಡ್ 2FA (otpauth) ಕೋಡ್ ಅಲ್ಲ."
+  },
+  "editorNoActiveTab": {
+    "message": "ಸಕ್ರಿಯ ಟ್ಯಾಬ್ ಕಂಡುಬಂದಿಲ್ಲ."
+  },
+  "editorTitlePlaceholder": {
+    "message": "ಶೀರ್ಷಿಕೆ"
+  },
+  "editorRemoveFavorite": {
+    "message": "ಮೆಚ್ಚಿನವುಗಳಿಂದ ತೆಗೆದುಹಾಕಿ"
+  },
+  "editorAddFavorite": {
+    "message": "ಮೆಚ್ಚಿನವುಗಳಿಗೆ ಸೇರಿಸಿ"
+  },
+  "editorUsernameLabel": {
+    "message": "ಬಳಕೆದಾರ ಹೆಸರು"
+  },
+  "editorGeneratePassword": {
+    "message": "ಪಾಸ್‌ವರ್ಡ್ ರಚಿಸಿ"
+  },
+  "editorWebsitesLabel": {
+    "message": "ವೆಬ್‌ಸೈಟ್‌ಗಳು"
+  },
+  "editorWebsitesHint": {
+    "message": "ಪ್ರತಿ ಸಾಲಿಗೆ ಒಂದು ವಿಳಾಸ"
+  },
+  "editorTotpLabel": {
+    "message": "ಎರಡು-ಹಂತದ ದೃಢೀಕರಣ"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// ಅಥವಾ Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "ಪರದೆಯಿಂದ QR ಸ್ಕ್ಯಾನ್ ಮಾಡಿ"
+  },
+  "editorScanQrPage": {
+    "message": "ಪುಟದಲ್ಲಿನ QR ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ"
+  },
+  "editorPickQrPage": {
+    "message": "ಅಥವಾ ಪುಟದಲ್ಲಿ QR ಆಯ್ಕೆಮಾಡಿ / ಅದರ ಸುತ್ತ ಪ್ರದೇಶ ಎಳೆಯಿರಿ"
+  },
+  "editorNotesLabel": {
+    "message": "ಟಿಪ್ಪಣಿಗಳು"
+  },
+  "editorAddToVault": {
+    "message": "ವಾಲ್ಟ್‌ಗೆ ಸೇರಿಸಿ"
+  },
+  "filterAll": {
+    "message": "ಎಲ್ಲಾ ನಮೂದುಗಳು"
+  },
+  "filterFav": {
+    "message": "ಮೆಚ್ಚಿನವು"
+  },
+  "filterTotp": {
+    "message": "ಎರಡು-ಹಂತದ ದೃಢೀಕರಣ"
+  },
+  "filterTrash": {
+    "message": "ಕಸದ ಬುಟ್ಟಿ"
+  },
+  "sortUpdated": {
+    "message": "ಇತ್ತೀಚೆಗೆ ಅಪ್‌ಡೇಟ್"
+  },
+  "sortTitle": {
+    "message": "ಹೆಸರಿನ ಪ್ರಕಾರ"
+  },
+  "sortCreated": {
+    "message": "ರಚಿಸಿದ ದಿನಾಂಕ"
+  },
+  "relJustNow": {
+    "message": "ಈಗಷ್ಟೇ"
+  },
+  "detailRestore": {
+    "message": "ಮರುಸ್ಥಾಪಿಸಿ"
+  },
+  "detailPermanentDelete": {
+    "message": "ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಿ"
+  },
+  "detailMore": {
+    "message": "ಇನ್ನಷ್ಟು"
+  },
+  "detailCopyPassword": {
+    "message": "ಪಾಸ್‌ವರ್ಡ್ ನಕಲಿಸಿ"
+  },
+  "detailUsername": {
+    "message": "ಬಳಕೆದಾರ ಹೆಸರು"
+  },
+  "detailPasskey": {
+    "message": "ಪಾಸ್‌ಕೀ"
+  },
+  "detailTotp": {
+    "message": "ಒಂದು ಬಾರಿಯ ಕೋಡ್"
+  },
+  "detailPasswordStrength": {
+    "message": "ಪಾಸ್‌ವರ್ಡ್ ಬಲ"
+  },
+  "detailWebsite": {
+    "message": "ವೆಬ್‌ಸೈಟ್"
+  },
+  "detailOpenInNewTab": {
+    "message": "ಹೊಸ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ"
+  },
+  "detailPasswordHistory": {
+    "message": "ಪಾಸ್‌ವರ್ಡ್ ಇತಿಹಾಸ ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "ನಕಲಿಸಲು ಕ್ಲಿಕ್ ಮಾಡಿ"
+  },
+  "detailLastModified": {
+    "message": "ಕೊನೆಯ ಬದಲಾವಣೆ"
+  },
+  "detailCreated": {
+    "message": "ರಚಿಸಲಾಗಿದೆ"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "\"$1\" ಅನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಬೇಕೆ?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "\"$1\" ಅನ್ನು ಕಸಕ್ಕೆ ಸರಿಸಬೇಕೆ?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "ನಮೂದನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲಾಗುತ್ತದೆ. ಇದನ್ನು ರದ್ದುಗೊಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "ನಮೂದು ಕಸದ ಬುಟ್ಟಿಗೆ ಹೋಗುತ್ತದೆ; ನಂತರ ಮರುಸ್ಥಾಪಿಸಬಹುದು ಅಥವಾ ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಬಹುದು."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "ಕಸದ ಬುಟ್ಟಿಗೆ ಸರಿಸಿ"
+  },
+  "ctxFillPage": {
+    "message": "ಪುಟದಲ್ಲಿ ತುಂಬಿ"
+  },
+  "ctxCopyUsername": {
+    "message": "ಬಳಕೆದಾರ ಹೆಸರು ನಕಲಿಸಿ"
+  },
+  "ctxCopyTotp": {
+    "message": "2FA ಕೋಡ್ ನಕಲಿಸಿ"
+  },
+  "ctxOpenSite": {
+    "message": "ಸೈಟ್ ತೆರೆಯಿರಿ"
+  },
+  "vaultNewEntry": {
+    "message": "ಹೊಸ ನಮೂದು"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "ನಮೂದುಗಳನ್ನು ಹುಡುಕಿ"
+  },
+  "vaultMenu": {
+    "message": "ಮೆನು"
+  },
+  "vaultDesktopConnected": {
+    "message": "ಡೆಸ್ಕ್‌ಟಾಪ್ ಸಂಪರ್ಕಗೊಂಡಿದೆ"
+  },
+  "vaultLastSync": {
+    "message": "ಕೊನೆಯ ಸಿಂಕ್ $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "ಇನ್ನೂ ಸಿಂಕ್ ಆಗಿಲ್ಲ"
+  },
+  "vaultSyncNow": {
+    "message": "ಈಗ ಸಿಂಕ್ ಮಾಡಿ"
+  },
+  "vaultLock": {
+    "message": "ಲಾಕ್ ಮಾಡಿ"
+  },
+  "vaultSettings": {
+    "message": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+  },
+  "vaultAutoSubmit": {
+    "message": "ತುಂಬಿದ ನಂತರ ಸ್ವಯಂ ಸಲ್ಲಿಸಿ"
+  },
+  "vaultFilterAria": {
+    "message": "ಫಿಲ್ಟರ್"
+  },
+  "vaultTagsGroup": {
+    "message": "ಟ್ಯಾಗ್‌ಗಳು"
+  },
+  "vaultSortAria": {
+    "message": "ವಿಂಗಡಿಸಿ"
+  },
+  "vaultSortTitle": {
+    "message": "ವಿಂಗಡಿಸಿ: $1"
+  },
+  "vaultForThisSite": {
+    "message": "ಈ ಸೈಟ್‌ಗಾಗಿ"
+  },
+  "vaultResultsCount": {
+    "message": "ಫಲಿತಾಂಶಗಳು · $1"
+  },
+  "vaultNoMatches": {
+    "message": "ಹೊಂದುವ ನಮೂದುಗಳಿಲ್ಲ"
+  },
+  "vaultNoEntries": {
+    "message": "ಇನ್ನೂ ನಮೂದುಗಳಿಲ್ಲ"
+  },
+  "vaultTabGenerator": {
+    "message": "ಪಾಸ್‌ವರ್ಡ್ ರಚಿಸಿ"
+  },
+  "vaultTabSecurity": {
+    "message": "ಭದ್ರತೆ"
+  },
+  "vaultGenSubtitle": {
+    "message": "ನಿಮ್ಮ ಸಾಧನದಲ್ಲೇ ಕ್ರಿಪ್ಟೋಗ್ರಾಫಿಕ್ ಯಾದೃಚ್ಛಿಕತೆಯಿಂದ ರಚಿಸಲಾಗಿದೆ"
+  },
+  "vaultSelectEntry": {
+    "message": "ಒಂದು ನಮೂದನ್ನು ಆಯ್ಕೆಮಾಡಿ"
+  },
+  "vaultOrAddNew": {
+    "message": "ಅಥವಾ + ಮೂಲಕ ಹೊಸದನ್ನು ಸೇರಿಸಿ"
+  },
+  "optionsCloseTab": {
+    "message": "ಟ್ಯಾಬ್ ಮುಚ್ಚಿ"
+  },
+  "settingsBackToVault": {
+    "message": "← ವಾಲ್ಟ್‌ಗೆ ಹಿಂತಿರುಗಿ"
+  },
+  "settingsTabGeneral": {
+    "message": "ಸಾಮಾನ್ಯ"
+  },
+  "settingsTabSecurity": {
+    "message": "ಭದ್ರತೆ"
+  },
+  "settingsTabImport": {
+    "message": "ಆಮದು"
+  },
+  "settingsTabExport": {
+    "message": "ರಫ್ತು"
+  },
+  "settingsTabStorage": {
+    "message": "ಸಂಗ್ರಹಣೆ"
+  },
+  "settingsTabDevice": {
+    "message": "ಸಾಧನ"
+  },
+  "autoLockNever": {
+    "message": "ಲಾಕ್ ಮಾಡುವವರೆಗೆ (ಆಫ್)"
+  },
+  "autoLock1m": {
+    "message": "1 ನಿಮಿಷ"
+  },
+  "autoLock5m": {
+    "message": "5 ನಿಮಿಷಗಳು"
+  },
+  "autoLock15m": {
+    "message": "15 ನಿಮಿಷಗಳು"
+  },
+  "autoLock30m": {
+    "message": "30 ನಿಮಿಷಗಳು"
+  },
+  "autoLock60m": {
+    "message": "60 ನಿಮಿಷಗಳು"
+  },
+  "clipOff": {
+    "message": "ಆಫ್"
+  },
+  "clip15s": {
+    "message": "15 ಸೆಕೆಂಡುಗಳು"
+  },
+  "clip30s": {
+    "message": "30 ಸೆಕೆಂಡುಗಳು"
+  },
+  "clip60s": {
+    "message": "60 ಸೆಕೆಂಡುಗಳು"
+  },
+  "settingsImportEmpty": {
+    "message": "ಫೈಲ್‌ನಲ್ಲಿ ಆಮದು ಮಾಡಲು ನಮೂದುಗಳಿಲ್ಲ."
+  },
+  "settingsImportSuccess": {
+    "message": "$1 ನಮೂದುಗಳನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಆಮದು ಮಾಡಲಾಗಿದೆ."
+  },
+  "settingsNewPwTooShort": {
+    "message": "ಹೊಸ ಮಾಸ್ಟರ್ ಪಾಸ್‌ವರ್ಡ್ ಕನಿಷ್ಠ 12 ಅಕ್ಷರಗಳಿರಬೇಕು."
+  },
+  "settingsNewPwMismatch": {
+    "message": "ಹೊಸ ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ."
+  },
+  "settingsRekeySuccess": {
+    "message": "ಮಾಸ್ಟರ್ ಪಾಸ್‌ವರ್ಡ್ ಅಪ್‌ಡೇಟ್ ಆಗಿದೆ ಮತ್ತು ವಾಲ್ಟ್ ಮತ್ತೆ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಆಗಿದೆ."
+  },
+  "settingsResetMsg": {
+    "message": "ಬ್ರೌಸರ್‌ನ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಿದ ಕ್ಯಾಶ್ ಮತ್ತು ಸೆಷನ್ ತೆರವುಗೊಳ್ಳುತ್ತದೆ. ರಿಮೋಟ್ ಸಂಗ್ರಹಣೆಯ (GitHub, GitLab, WebDAV ಅಥವಾ ಡೆಸ್ಕ್‌ಟಾಪ್) ವಾಲ್ಟ್ ಅಳಿಸಲಾಗುವುದಿಲ್ಲ; ಸ್ಥಳೀಯ ವಾಲ್ಟ್ ಆಗಿದ್ದರೆ ನಮೂದುಗಳು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲ್ಪಡುತ್ತವೆ."
+  },
+  "settingsResetConfirm": {
+    "message": "ಸಾಧನ ರೀಸೆಟ್ ಮಾಡಿ"
+  },
+  "settingsLocalVault": {
+    "message": "ಸ್ಥಳೀಯ ವಾಲ್ಟ್"
+  },
+  "settingsTheme": {
+    "message": "ಥೀಮ್"
+  },
+  "settingsThemeAuto": {
+    "message": "ಸ್ವಯಂ"
+  },
+  "settingsThemeDark": {
+    "message": "ಗಾಢ"
+  },
+  "settingsThemeLight": {
+    "message": "ತಿಳಿ"
+  },
+  "settingsAutofill": {
+    "message": "ಸ್ವಯಂ ತುಂಬುವಿಕೆ"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "ಲಾಗಿನ್ ವಿವರ ತುಂಬಿ"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "ಪುಟದಲ್ಲಿನ ಕಾರ್ಡ್ ಮೂಲಕ ಉಳಿಸಿದ ಬಳಕೆದಾರ ಹೆಸರು ಮತ್ತು ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ವೇಗವಾಗಿ ತುಂಬಿ."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "2FA (TOTP) ತುಂಬಿ"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "ಎರಡು-ಹಂತದ ದೃಢೀಕರಣ ಫೀಲ್ಡ್‌ಗಳಲ್ಲಿ ಒಂದು ಬಾರಿಯ ಕೋಡ್‌ಗಳನ್ನು ಸ್ವಯಂ ಸೂಚಿಸಿ."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "2FA ಕೋಡ್ ಸ್ವಯಂ ನಕಲಿಸಿ"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "ಲಾಗಿನ್ ತುಂಬಿದ ನಂತರ 2FA ಕೋಡ್ ಇದ್ದರೆ ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ ನಕಲಿಸಿ."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "ಬಳಕೆದಾರ ಹೆಸರು ಮತ್ತು ಪಾಸ್‌ವರ್ಡ್ ತುಂಬಿದ ನಂತರ ಸೈನ್-ಇನ್ ಬಟನ್ ಸ್ವಯಂ ಒತ್ತಿ."
+  },
+  "settingsAutoSave": {
+    "message": "ಸ್ವಯಂ ಉಳಿಸುವಿಕೆ"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "ಉಳಿಸು ಮತ್ತು ಅಪ್‌ಡೇಟ್ ಪ್ರಾಂಪ್ಟ್ ತೋರಿಸಿ"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "ಹೊಸ ಲಾಗಿನ್ ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್ ಬದಲಾವಣೆ ಕಂಡಾಗ ವಾಲ್ಟ್‌ನಲ್ಲಿ ಉಳಿಸಬೇಕೆ ಎಂದು ಕೇಳಿ."
+  },
+  "settingsAutoSuggest": {
+    "message": "ಪಾಸ್‌ವರ್ಡ್ ಸಲಹೆಗಳು"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "ಸೈನ್-ಅಪ್ ಫಾರ್ಮ್‌ಗಳಲ್ಲಿ ಪಾಸ್‌ವರ್ಡ್ ಸೂಚಿಸಿ"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "ಹೊಸ ಪಾಸ್‌ವರ್ಡ್ ಫೀಲ್ಡ್‌ಗಳಲ್ಲಿ ಬಲವಾದ ಪಾಸ್‌ವರ್ಡ್ ಜನರೇಟರ್ ಕಾರ್ಡ್ ತೋರಿಸಿ."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "ರಚಿಸಿದ ಪಾಸ್‌ವರ್ಡ್ ನಕಲಿಸಿ"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "ಪುಟದ ಜನರೇಟರ್ ತುಂಬಿದ ಪಾಸ್‌ವರ್ಡ್‌ಗಳನ್ನು ಸ್ವಯಂ ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ ನಕಲಿಸಿ."
+  },
+  "settingsPasskeys": {
+    "message": "ಪಾಸ್‌ಕೀಗಳು"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "ಪಾಸ್‌ಕೀಗಳನ್ನು ಉಳಿಸಿ"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "ವೆಬ್‌ಸೈಟ್ ಹೊಸ ಪಾಸ್‌ಕೀ ರಚಿಸಲು ಬಯಸಿದಾಗ ವಾಲ್ಟ್‌ನಲ್ಲಿ ಉಳಿಸಲು ಸೂಚಿಸಿ."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "ಪಾಸ್‌ಕೀ ಮೂಲಕ ಸೈನ್ ಇನ್"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "ಉಳಿಸಿದ ಪಾಸ್‌ಕೀಗಳೊಂದಿಗೆ ಒಂದೇ ಕ್ಲಿಕ್ ದೃಢೀಕರಣ ನೀಡಿ."
+  },
+  "settingsAppearance": {
+    "message": "ರೂಪ"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "ಸೈಟ್ ಐಕಾನ್‌ಗಳನ್ನು (favicon) ತೋರಿಸಿ"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "ಬ್ರೌಸರ್‌ನ ಸ್ಥಳೀಯ ಕ್ಯಾಶ್‌ನಿಂದ ಸೈಟ್ ಐಕಾನ್‌ಗಳನ್ನು ತೋರಿಸಿ."
+  },
+  "settingsPauseListTitle": {
+    "message": "ವಿರಾಮ ಪಟ್ಟಿ"
+  },
+  "settingsPauseListSub": {
+    "message": "ಸ್ವಯಂ ತುಂಬುವಿಕೆ, ಸಲಹೆ ಮತ್ತು ಸ್ವಯಂ ಉಳಿಸುವಿಕೆ ಕೆಲಸ ಮಾಡದ ಡೊಮೇನ್‌ಗಳು"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "ಡೊಮೇನ್ ಸೇರಿಸಿ"
+  },
+  "settingsRemoveHostAria": {
+    "message": "$1 ತೆಗೆದುಹಾಕಿ"
+  },
+  "settingsShortcuts": {
+    "message": "ಕೀಬೋರ್ಡ್ ಶಾರ್ಟ್‌ಕಟ್‌ಗಳು"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "ನಿಯೋಜಿಸಿಲ್ಲ"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "ಶಾರ್ಟ್‌ಕಟ್ ಹೊಂದಿಸಿ"
+  },
+  "settingsAutoLock": {
+    "message": "ಸ್ವಯಂ ಲಾಕ್"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "ನೀವು ಲಾಕ್ ಮಾಡುವವರೆಗೆ ವಾಲ್ಟ್ ತೆರೆದೇ ಇರುತ್ತದೆ (ಬ್ರೌಸರ್ ಮುಚ್ಚಿದರೂ)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "ನಿಗದಿತ ನಿಷ್ಕ್ರಿಯ ಸಮಯದ ನಂತರ ವಾಲ್ಟ್ ಸ್ವಯಂ ಲಾಕ್ ಆಗುತ್ತದೆ."
+  },
+  "settingsAutoLockAria": {
+    "message": "ಸ್ವಯಂ ಲಾಕ್ ಸಮಯ"
+  },
+  "settingsClipboardClear": {
+    "message": "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್ ಸ್ವಯಂ ತೆರವು"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "ನಕಲಿಸಿದ ಪಾಸ್‌ವರ್ಡ್ ಅಥವಾ TOTP ಕೋಡ್‌ಗಳನ್ನು ಸಮಯ ಮುಗಿದ ಬಳಿಕ ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ನಿಂದ ತೆಗೆಯಲಾಗುತ್ತದೆ."
+  },
+  "settingsClipboardClearAria": {
+    "message": "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್ ತೆರವು ಸಮಯ"
+  },
+  "settingsChangeMasterPw": {
+    "message": "ಮಾಸ್ಟರ್ ಪಾಸ್‌ವರ್ಡ್ ಬದಲಿಸಿ"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "ಪ್ರಸ್ತುತ ಮಾಸ್ಟರ್ ಪಾಸ್‌ವರ್ಡ್"
+  },
+  "settingsNewMasterPw": {
+    "message": "ಹೊಸ ಮಾಸ್ಟರ್ ಪಾಸ್‌ವರ್ಡ್"
+  },
+  "settingsNewPwRepeat": {
+    "message": "ಹೊಸ ಪಾಸ್‌ವರ್ಡ್ (ಮತ್ತೊಮ್ಮೆ)"
+  },
+  "settingsImportTitle": {
+    "message": "ಬೇರೆ ಪಾಸ್‌ವರ್ಡ್ ಮ್ಯಾನೇಜರ್‌ನಿಂದ ಆಮದು"
+  },
+  "settingsImportDesc": {
+    "message": "Proton Pass (CSV ಅಥವಾ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡದ JSON), Bitwarden, Chrome / Edge ಅಥವಾ Open Password ರಫ್ತು ಫೈಲ್ ಆಯ್ಕೆಮಾಡಿ. TOTP ಕೋಡ್‌ಗಳು ಮತ್ತು ಟ್ಯಾಗ್‌ಗಳು ಸ್ವಯಂ ಆಮದಾಗುತ್ತವೆ."
+  },
+  "settingsChooseFile": {
+    "message": "ಫೈಲ್ ಆಯ್ಕೆಮಾಡಿ (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "ವಾಲ್ಟ್ ರಫ್ತು ಮಾಡಿ ($1 ನಮೂದುಗಳು)"
+  },
+  "settingsExportDesc": {
+    "message": "ಎಲ್ಲಾ ನಮೂದುಗಳು ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡದ CSV ಅಥವಾ JSON ಫೈಲ್ ಆಗಿ ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತವೆ. ಫೈಲ್ ಅನ್ನು ಸುರಕ್ಷಿತ ಸ್ಥಳದಲ್ಲಿ ಇಡಿ."
+  },
+  "settingsDownloadCsv": {
+    "message": "CSV ಆಗಿ ಡೌನ್‌ಲೋಡ್"
+  },
+  "settingsDownloadJson": {
+    "message": "JSON ಆಗಿ ಡೌನ್‌ಲೋಡ್"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "ಸಂಗ್ರಹಣೆ ಮತ್ತು ಸಿಂಕ್"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "ವಾಲ್ಟ್ ಅನ್ನು GitHub, GitLab, WebDAV, ಡೆಸ್ಕ್‌ಟಾಪ್ ಅಥವಾ ಸ್ಥಳೀಯ ಸಂಗ್ರಹಣೆಗೆ ಸರಿಸಬಹುದು."
+  },
+  "settingsDangerZone": {
+    "message": "ಅಪಾಯ ವಲಯ"
+  },
+  "settingsResetDesc": {
+    "message": "ಬ್ರೌಸರ್‌ನ ಸ್ಥಳೀಯ ಕ್ಯಾಶ್ ಮತ್ತು ಉಳಿಸಿದ ಸಂರಚನೆಯನ್ನು ತೆರವುಗೊಳಿಸುತ್ತದೆ."
+  },
+  "errMasterPwMin": {
+    "message": "ಮಾಸ್ಟರ್ ಪಾಸ್‌ವರ್ಡ್ ಕನಿಷ್ಠ 12 ಅಕ್ಷರಗಳಿರಬೇಕು."
+  },
+  "errLocalOnlyNew": {
+    "message": "\"ಈ ಸಾಧನ\" ಆಯ್ಕೆಯನ್ನು ಹೊಸ ವಾಲ್ಟ್ ರಚಿಸುವಾಗ ಮಾತ್ರ ಬಳಸಬಹುದು."
+  },
+  "errNoWriteAccess": {
+    "message": "ಈ ಖಾತೆಗೆ ಸಂಗ್ರಹಣೆಯಲ್ಲಿ ಬರೆಯುವ ಅನುಮತಿ ಇಲ್ಲ."
+  },
+  "errNoWriteAccessNew": {
+    "message": "ಈ ಖಾತೆಗೆ ಹೊಸ ಸಂಗ್ರಹಣೆಯಲ್ಲಿ ಬರೆಯುವ ಅನುಮತಿ ಇಲ್ಲ."
+  },
+  "errTargetVaultExists": {
+    "message": "ಆಯ್ದ ಸಂಗ್ರಹಣೆಯಲ್ಲಿ ಈಗಾಗಲೇ ವಾಲ್ಟ್ ಇದೆ. ಖಾಲಿ ರೆಪೊಸಿಟರಿ ಅಥವಾ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ."
+  },
+  "errEntryNotFound": {
+    "message": "ನಮೂದು ಕಂಡುಬಂದಿಲ್ಲ."
+  },
+  "errTabUrlReadFailed": {
+    "message": "ಟ್ಯಾಬ್ URL ಓದಲಾಗಲಿಲ್ಲ. ಪುಟ ರಿಫ್ರೆಶ್ ಮಾಡಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+  },
+  "errEntrySiteMismatch": {
+    "message": "ಈ ನಮೂದು ಪ್ರಸ್ತುತ ಸೈಟ್ ವಿಳಾಸಕ್ಕೆ ಹೊಂದುವುದಿಲ್ಲ."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "ಭದ್ರತೆಗಾಗಿ ಸ್ವಯಂ ತುಂಬುವಿಕೆ HTTPS ಪುಟಗಳಲ್ಲಿ ಮಾತ್ರ ಕೆಲಸ ಮಾಡುತ್ತದೆ."
+  },
+  "errPasskeyNotFound": {
+    "message": "ಪಾಸ್‌ಕೀ ಕಂಡುಬಂದಿಲ್ಲ."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "ಈ ಪಾಸ್‌ಕೀ ಸೈಟ್‌ನ ಅನುಮತಿ ಪಟ್ಟಿಯಲ್ಲಿಲ್ಲ."
+  },
+  "errPageNotAutofillable": {
+    "message": "ಈ ಪುಟದಲ್ಲಿ ತುಂಬಲು ಸಾಧ್ಯವಿಲ್ಲ."
+  },
+  "errAutoLockRange": {
+    "message": "0 (ಆಫ್) ಅಥವಾ 1 ರಿಂದ 240 ನಿಮಿಷಗಳ ನಡುವೆ ಇರಬೇಕು."
+  },
+  "errClipboardRange": {
+    "message": "0 (ಆಫ್) ಅಥವಾ 10 ರಿಂದ 300 ಸೆಕೆಂಡುಗಳ ನಡುವೆ ಇರಬೇಕು."
+  },
+  "errInvalidDomain": {
+    "message": "ಮಾನ್ಯ ಡೊಮೇನ್ ನಮೂದಿಸಿ (ಉದಾ. example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "ಈ ನಮೂದಿಗೆ 2FA ಇಲ್ಲ."
+  },
+  "errQrNotFoundInArea": {
+    "message": "ಆಯ್ದ ಪ್ರದೇಶದಲ್ಲಿ QR ಕೋಡ್ ಕಂಡುಬಂದಿಲ್ಲ."
+  },
+  "errQrCaptureFailed": {
+    "message": "ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ತೆಗೆಯಲಾಗಲಿಲ್ಲ. ವಿಸ್ತರಣೆ ಐಕಾನ್ ಕ್ಲಿಕ್ ಮಾಡಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "ಈ ಪುಟದ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ತೆಗೆಯಲಾಗಲಿಲ್ಲ. (Chrome ಆಂತರಿಕ ಪುಟಗಳಲ್ಲಿ ಕೆಲಸ ಮಾಡುವುದಿಲ್ಲ.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಡೇಟಾ ಅಮಾನ್ಯವಾಗಿದೆ."
+  },
+  "errBackgroundNoResponse": {
+    "message": "ಹಿನ್ನೆಲೆ ಸೇವೆಯಿಂದ ಪ್ರತಿಕ್ರಿಯೆ ಇಲ್ಲ."
+  },
+  "qrPickerTip": {
+    "message": "QR ಕೋಡ್ ಕ್ಲಿಕ್ ಮಾಡಿ ಅಥವಾ ಪ್ರದೇಶವನ್ನು ಎಳೆಯಿರಿ · ರದ್ದುಗೊಳಿಸಲು Esc"
+  },
+  "vaultDefaultName": {
+    "message": "ವೈಯಕ್ತಿಕ"
+  },
+  "errVaultDefaultRemove": {
+    "message": "ಮೊದಲ ವಾಲ್ಟ್ ಅನ್ನು ಸಾಧನ ರೀಸೆಟ್ ಮಾಡುವ ಮೂಲಕ ಮಾತ್ರ ತೆಗೆದುಹಾಕಬಹುದು."
+  },
+  "vaultsTitle": {
+    "message": "ವಾಲ್ಟ್‌ಗಳು"
+  },
+  "vaultsAdd": {
+    "message": "ವಾಲ್ಟ್ ಸೇರಿಸಿ"
+  },
+  "vaultsAddHint": {
+    "message": "ಇನ್ನೊಂದು ವಾಲ್ಟ್ ಸಂಪರ್ಕಿಸಿ, ಉದಾಹರಣೆಗೆ ಅದೇ ಸಂಗ್ರಹಣೆಯಲ್ಲಿ ಹಂಚಿದ ತಂಡ ವಾಲ್ಟ್."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "ವಾಲ್ಟ್ ಹೆಸರು, ಉದಾ. ತಂಡ"
+  },
+  "vaultsRemove": {
+    "message": "ಈ ಸಾಧನದಿಂದ ತೆಗೆದುಹಾಕಿ"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "“$NAME$” ಅನ್ನು ಈ ಸಾಧನದಿಂದ ತೆಗೆದುಹಾಕಬೇಕೆ? ಅದರ ಸಂಗ್ರಹಣೆಯ ಡೇಟಾ ಅಳಿಸಲಾಗುವುದಿಲ್ಲ.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "ಮರುಹೆಸರಿಸಿ"
+  },
+  "vaultsNotSetUp": {
+    "message": "ಹೊಂದಿಸಿಲ್ಲ"
+  },
+  "vaultsCancelAdd": {
+    "message": "ರದ್ದುಮಾಡಿ"
+  },
+  "vaultsActive": {
+    "message": "ಸಕ್ರಿಯ"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "ಎಲ್ಲಾ ವಾಲ್ಟ್‌ಗಳಲ್ಲಿ ಹುಡುಕಿ"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "ವಾಲ್ಟ್ ಬದಲಿಸಿದಾಗ ಇತರವು ತೆರೆದೇ ಇರುತ್ತವೆ, ಮತ್ತು ಲಾಗಿನ್‌ಗಳು ಎಲ್ಲಾ ತೆರೆದ ವಾಲ್ಟ್‌ಗಳಿಂದ ತುಂಬಲ್ಪಡುತ್ತವೆ."
+  },
+  "inlineSaveLogin": {
+    "message": "ಲಾಗಿನ್ ಉಳಿಸಿ"
+  },
+  "inlineUpdateLogin": {
+    "message": "ಲಾಗಿನ್ ಅಪ್‌ಡೇಟ್ ಮಾಡಿ"
+  },
+  "inlineVault": {
+    "message": "ವಾಲ್ಟ್"
+  },
+  "inlinePasswordLabel": {
+    "message": "ಪಾಸ್‌ವರ್ಡ್"
+  },
+  "inlineMoreOptions": {
+    "message": "ಇನ್ನಷ್ಟು ಆಯ್ಕೆಗಳು"
+  },
+  "vaultsAll": {
+    "message": "ಎಲ್ಲಾ"
+  },
+  "vaultsOpen": {
+    "message": "ತೆರೆದಿದೆ"
+  },
+  "vaultsLocked": {
+    "message": "ಲಾಕ್ ಆಗಿದೆ"
+  },
+  "vaultsCount": {
+    "message": "$1 ಐಟಂಗಳು"
+  },
+  "vaultsSwitchTo": {
+    "message": "ಬದಲಿಸಿ"
+  },
+  "vaultsSettingsDesc": {
+    "message": "ಈ ಸಾಧನಕ್ಕೆ ಸಂಪರ್ಕಗೊಂಡ ವಾಲ್ಟ್‌ಗಳು. ನೀವು ಬೇರೊಂದನ್ನು ಆಯ್ಕೆ ಮಾಡದಿದ್ದರೆ ಹೊಸ ಐಟಂಗಳು ಡೀಫಾಲ್ಟ್ ವಾಲ್ಟ್‌ಗೆ ಹೋಗುತ್ತವೆ. ಪ್ರತಿ ವಾಲ್ಟ್‌ಗೂ ಸ್ವಂತ ಸಂಗ್ರಹಣೆ ಮತ್ತು ಮಾಸ್ಟರ್ ಪಾಸ್‌ವರ್ಡ್ ಇರುತ್ತದೆ; ಉಳಿದ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಸಾಮಾನ್ಯ."
+  },
+  "vaultsBehavior": {
+    "message": "ನಡವಳಿಕೆ"
+  },
+  "vaultsCountDevice": {
+    "message": "ಈ ಸಾಧನದಲ್ಲಿ $1 ವಾಲ್ಟ್‌ಗಳು"
+  },
+  "vaultsDefault": {
+    "message": "ಡೀಫಾಲ್ಟ್"
+  },
+  "vaultsMakeDefault": {
+    "message": "ಡೀಫಾಲ್ಟ್ ಮಾಡಿ"
+  },
+  "pkSaveTo": {
+    "message": "ಪಾಸ್‌ಕೀ ಉಳಿಸಿ"
+  },
+  "inlineAccount": {
+    "message": "ಖಾತೆ"
+  },
+  "inlineSite": {
+    "message": "ಸೈಟ್"
+  },
+  "detailEmail": {
+    "message": "ಇಮೇಲ್"
+  },
+  "editorPasskeysLabel": {
+    "message": "ಪಾಸ್‌ಕೀಗಳು"
+  },
+  "editorPasskeysHint": {
+    "message": "ತೆಗೆದುಹಾಕುವಿಕೆ ಉಳಿಸಿದಾಗ ಜಾರಿಗೆ ಬರುತ್ತದೆ. ಸೇರಿಸಲು, ಸೈಟ್ ತೆರೆದು ಖಾತೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಪಾಸ್‌ಕೀ ರಚಿಸಿ; ಅದು ಇಲ್ಲಿ ಸ್ವಯಂ ಉಳಿಯುತ್ತದೆ."
+  },
+  "editorPasskeysEmpty": {
+    "message": "ಈ ಖಾತೆಗೆ ಪಾಸ್‌ಕೀಗಳಿಲ್ಲ"
+  },
+  "editorPasskeyRemove": {
+    "message": "ಪಾಸ್‌ಕೀ ತೆಗೆದುಹಾಕಿ"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "ಈ ಪಾಸ್‌ಕೀ ಇನ್ನು ಮುಂದೆ Open Password ಮೂಲಕ $1 ಗೆ ಕೆಲಸ ಮಾಡುವುದಿಲ್ಲ. ಸೈಟ್‌ನ ಖಾತೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಂದಲೂ ತೆಗೆದುಹಾಕಿ."
+  },
+  "editorPasskeyAdd": {
+    "message": "ಪಾಸ್‌ಕೀ ಸೇರಿಸಲು ಸೈಟ್ ತೆರೆಯಿರಿ"
+  },
+  "emptyVaultTitle": {
+    "message": "ವಾಲ್ಟ್ ಖಾಲಿ ಮಾಡಿ"
+  },
+  "emptyVaultDesc": {
+    "message": "ಕಸದ ಬುಟ್ಟಿ ಸೇರಿದಂತೆ ವಾಲ್ಟ್‌ನ ಎಲ್ಲಾ ಐಟಂಗಳನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸುತ್ತದೆ. ಸಿಂಕ್ ಆದ ಸಂಗ್ರಹಣೆಯೂ ಖಾಲಿಯಾಗುತ್ತದೆ."
+  },
+  "emptyVaultButton": {
+    "message": "ಖಾಲಿ ಮಾಡಿ…"
+  },
+  "emptyStepWarn": {
+    "message": "ಎಚ್ಚರಿಕೆ"
+  },
+  "emptyStepName": {
+    "message": "ವಾಲ್ಟ್ ಹೆಸರು"
+  },
+  "emptyStepPassword": {
+    "message": "ಮಾಸ್ಟರ್ ಪಾಸ್‌ವರ್ಡ್"
+  },
+  "emptyWarn1": {
+    "message": "ಈ ವಾಲ್ಟ್‌ನ ಎಲ್ಲಾ ಲಾಗಿನ್‌ಗಳು, ಟಿಪ್ಪಣಿಗಳು, 2FA ಕೋಡ್‌ಗಳು ಮತ್ತು ಪಾಸ್‌ಕೀಗಳು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲ್ಪಡುತ್ತವೆ."
+  },
+  "emptyWarn2": {
+    "message": "ಅಳಿಸುವಿಕೆ ಸಂಗ್ರಹಣೆಗೆ ಸಿಂಕ್ ಆಗುತ್ತದೆ, ಹಾಗಾಗಿ ಇತರ ಸಾಧನಗಳು ಮತ್ತು ತಂಡದ ಸದಸ್ಯರೂ ಈ ಐಟಂಗಳನ್ನು ಕಳೆದುಕೊಳ್ಳುತ್ತಾರೆ."
+  },
+  "emptyWarn3": {
+    "message": "ಇದನ್ನು ರದ್ದುಗೊಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ಏನಾದರೂ ಬೇಕಾಗಬಹುದು ಎಂದಾದರೆ ಮೊದಲು ಬ್ಯಾಕಪ್ ರಫ್ತು ಮಾಡಿ."
+  },
+  "emptyTypeName": {
+    "message": "ಮುಂದುವರಿಸಲು ವಾಲ್ಟ್ ಹೆಸರನ್ನು ಟೈಪ್ ಮಾಡಿ: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "ದೃಢೀಕರಿಸಲು $1 ರ ಮಾಸ್ಟರ್ ಪಾಸ್‌ವರ್ಡ್ ನಮೂದಿಸಿ."
+  },
+  "emptyNext": {
+    "message": "ಮುಂದೆ"
+  },
+  "emptyConfirm": {
+    "message": "ವಾಲ್ಟ್ ಖಾಲಿ ಮಾಡಿ"
+  },
+  "emptyNameMismatch": {
+    "message": "ವಾಲ್ಟ್ ಹೆಸರು ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ."
+  },
+  "emptyVaultDone": {
+    "message": "ವಾಲ್ಟ್ ಖಾಲಿ ಮಾಡಲಾಗಿದೆ."
+  },
+  "settingsRefreshFavicons": {
+    "message": "ಫೆವಿಕಾನ್‌ಗಳನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಿ"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "ಸೈಟ್ ಐಕಾನ್‌ಗಳನ್ನು ಮರುಲೋಡ್ ಮಾಡುತ್ತದೆ. ಐಕಾನ್‌ಗಳು Chrome ಕ್ಯಾಶ್‌ನಿಂದ ಬರುತ್ತವೆ; ಇನ್ನೂ ಕಾಣದಿದ್ದರೆ ಸೈಟ್‌ಗೆ ಒಮ್ಮೆ ಭೇಟಿ ನೀಡಿ."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "ಫೆವಿಕಾನ್‌ಗಳು ರಿಫ್ರೆಶ್ ಆಗಿವೆ."
+  },
+  "settingsLanguage": {
+    "message": "ಭಾಷೆ"
+  },
+  "settingsLanguageDesc": {
+    "message": "ವಿಸ್ತರಣೆ ಇಂಟರ್‌ಫೇಸ್‌ನ ಭಾಷೆ."
+  },
+  "settingsLanguageAuto": {
+    "message": "ಸ್ವಯಂ (ಬ್ರೌಸರ್ ಭಾಷೆ)"
+  }
+}

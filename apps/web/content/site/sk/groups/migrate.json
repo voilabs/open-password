@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Návody na prechod",
+  "menuIntro": "Prejdite zo svojho starého správcu hesiel za pár minút.",
+  "metaTitle": "Návody na zmenu správcu hesiel | Open Password",
+  "metaDescription": "Ako prejsť z Bitwarden, Proton Pass, Chrome alebo Edge na Open Password? Návody na prechod krok za krokom.",
+  "h1": "Prejdite zo svojho starého správcu hesiel.",
+  "lead": "Open Password importuje z Bitwarden, Proton Pass, Chrome a Edge. Návod krok za krokom pre každý z nich.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Prejsť z Bitwarden",
+      "short": "Preneste svoje záznamy z Bitwarden do Open Password.",
+      "metaTitle": "Alternatíva k Bitwarden: prechod z Bitwarden na Open Password",
+      "metaDescription": "Ako presunúť uložené heslá z Bitwarden do Open Password? Exportujte, importujte a odstráňte exportovaný súbor. Bezplatne, open source a bez servera.",
+      "h1": "Prejdite z Bitwarden na Open Password.",
+      "lead": "Open Password dokáže importovať vaše záznamy z Bitwarden. Prechod má tri kroky.",
+      "sections": [
+        {
+          "h": "1. Exportujte z Bitwarden",
+          "p": "Pomocou možnosti exportu v Bitwarden uložte svoje heslá do súboru. Tento súbor zvyčajne nie je zašifrovaný, preto ho uchovávajte na bezpečnom mieste."
+        },
+        {
+          "h": "2. Importujte do Open Password",
+          "p": "V sekcii importu v Open Password vyberte ako zdroj Bitwarden a zvoľte exportovaný súbor. Vaše záznamy sa pridajú do trezoru a zašifrujú na vašom zariadení."
+        },
+        {
+          "h": "3. Odstráňte exportovaný súbor",
+          "p": "Po dokončení importu nezabudnite zo svojho počítača odstrániť nezašifrovaný exportovaný súbor."
+        }
+      ],
+      "faq": [
+        [
+          "Prenesú sa všetky moje záznamy z Bitwarden?",
+          "Open Password podporuje import z Bitwarden. Po importe odporúčame skontrolovať niekoľko záznamov."
+        ],
+        [
+          "Mám po prechode odstrániť starú aplikáciu?",
+          "Keď si budete istí, že sa vaše záznamy preniesli do Open Password, môžete údaje zo starej aplikácie odstrániť."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Prejsť z Proton Pass",
+      "short": "Preneste svoje záznamy z Proton Pass do Open Password.",
+      "metaTitle": "Alternatíva k Proton Pass: prechod z Proton Pass na Open Password",
+      "metaDescription": "Ako presunúť uložené heslá z Proton Pass do Open Password? Exportujte, importujte a odstráňte exportovaný súbor. Bezplatne, open source a bez servera.",
+      "h1": "Prejdite z Proton Pass na Open Password.",
+      "lead": "Open Password dokáže importovať vaše záznamy z Proton Pass. Prechod má tri kroky.",
+      "sections": [
+        {
+          "h": "1. Exportujte z Proton Pass",
+          "p": "Pomocou možnosti exportu v Proton Pass uložte svoje heslá do súboru. Tento súbor zvyčajne nie je zašifrovaný, preto ho uchovávajte na bezpečnom mieste."
+        },
+        {
+          "h": "2. Importujte do Open Password",
+          "p": "V sekcii importu v Open Password vyberte ako zdroj Proton Pass a zvoľte exportovaný súbor. Vaše záznamy sa pridajú do trezoru a zašifrujú na vašom zariadení."
+        },
+        {
+          "h": "3. Odstráňte exportovaný súbor",
+          "p": "Po dokončení importu nezabudnite zo svojho počítača odstrániť nezašifrovaný exportovaný súbor."
+        }
+      ],
+      "faq": [
+        [
+          "Prenesú sa všetky moje záznamy z Proton Pass?",
+          "Open Password podporuje import z Proton Pass. Po importe odporúčame skontrolovať niekoľko záznamov."
+        ],
+        [
+          "Mám po prechode odstrániť starú aplikáciu?",
+          "Keď si budete istí, že sa vaše záznamy preniesli do Open Password, môžete údaje zo starej aplikácie odstrániť."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Prejsť z Chrome",
+      "short": "Preneste svoje záznamy z Chrome do Open Password.",
+      "metaTitle": "Alternatíva k Chrome: prechod z Chrome na Open Password",
+      "metaDescription": "Ako presunúť uložené heslá z Chrome do Open Password? Exportujte, importujte a odstráňte exportovaný súbor. Bezplatne, open source a bez servera.",
+      "h1": "Prejdite z Chrome na Open Password.",
+      "lead": "Open Password dokáže importovať vaše záznamy z Chrome. Prechod má tri kroky.",
+      "sections": [
+        {
+          "h": "1. Exportujte z Chrome",
+          "p": "Pomocou možnosti exportu v Chrome uložte svoje heslá do súboru. Tento súbor zvyčajne nie je zašifrovaný, preto ho uchovávajte na bezpečnom mieste."
+        },
+        {
+          "h": "2. Importujte do Open Password",
+          "p": "V sekcii importu v Open Password vyberte ako zdroj Chrome a zvoľte exportovaný súbor. Vaše záznamy sa pridajú do trezoru a zašifrujú na vašom zariadení."
+        },
+        {
+          "h": "3. Odstráňte exportovaný súbor",
+          "p": "Po dokončení importu nezabudnite zo svojho počítača odstrániť nezašifrovaný exportovaný súbor."
+        }
+      ],
+      "faq": [
+        [
+          "Prenesú sa všetky moje záznamy z Chrome?",
+          "Open Password podporuje import z Chrome. Po importe odporúčame skontrolovať niekoľko záznamov."
+        ],
+        [
+          "Mám po prechode odstrániť starú aplikáciu?",
+          "Keď si budete istí, že sa vaše záznamy preniesli do Open Password, môžete údaje zo starej aplikácie odstrániť."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Prejsť z Edge",
+      "short": "Preneste svoje záznamy z Edge do Open Password.",
+      "metaTitle": "Alternatíva k Edge: prechod z Edge na Open Password",
+      "metaDescription": "Ako presunúť uložené heslá z Edge do Open Password? Exportujte, importujte a odstráňte exportovaný súbor. Bezplatne, open source a bez servera.",
+      "h1": "Prejdite z Edge na Open Password.",
+      "lead": "Open Password dokáže importovať vaše záznamy z Edge. Prechod má tri kroky.",
+      "sections": [
+        {
+          "h": "1. Exportujte z Edge",
+          "p": "Pomocou možnosti exportu v Edge uložte svoje heslá do súboru. Tento súbor zvyčajne nie je zašifrovaný, preto ho uchovávajte na bezpečnom mieste."
+        },
+        {
+          "h": "2. Importujte do Open Password",
+          "p": "V sekcii importu v Open Password vyberte ako zdroj Edge a zvoľte exportovaný súbor. Vaše záznamy sa pridajú do trezoru a zašifrujú na vašom zariadení."
+        },
+        {
+          "h": "3. Odstráňte exportovaný súbor",
+          "p": "Po dokončení importu nezabudnite zo svojho počítača odstrániť nezašifrovaný exportovaný súbor."
+        }
+      ],
+      "faq": [
+        [
+          "Prenesú sa všetky moje záznamy z Edge?",
+          "Open Password podporuje import z Edge. Po importe odporúčame skontrolovať niekoľko záznamov."
+        ],
+        [
+          "Mám po prechode odstrániť starú aplikáciu?",
+          "Keď si budete istí, že sa vaše záznamy preniesli do Open Password, môžete údaje zo starej aplikácie odstrániť."
+        ]
+      ]
+    }
+  ]
+}

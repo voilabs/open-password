@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Lagring",
+  "menuIntro": "Du velger hvor hvelvet ditt ligger.",
+  "metaTitle": "Velg hvor hvelvet ditt lagres | Open Password",
+  "metaDescription": "Open Password kan oppbevare hvelvet ditt i denne nettleseren, i ditt private GitHub- eller GitLab-repository, på din egen WebDAV-server som Nextcloud eller Synology, eller i skrivebordsappen.",
+  "h1": "Du velger hvor hvelvet ditt ligger.",
+  "lead": "Uansett hva du velger, sendes bare krypterte filer dit.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "I denne nettleseren",
+      "short": "Sendes ingen steder. Hvelvet blir i denne nettleseren.",
+      "metaTitle": "Lagre hvelvet ditt i nettleseren | Open Password",
+      "metaDescription": "Open Password kan oppbevare hvelvet ditt kun i denne nettleseren. Hvelvet sendes ingen steder og forblir kryptert på enheten din.",
+      "h1": "Hvelvet ditt, bare i denne nettleseren.",
+      "lead": "Det enkleste valget: hvelvet ditt sendes ingen steder og blir i denne nettleseren, kryptert.",
+      "sections": [
+        {
+          "h": "Ingenting å sette opp",
+          "p": "Du trenger ingen egen konto, repository eller server. Så snart du installerer utvidelsen og setter hovedpassordet ditt, opprettes hvelvet i denne nettleseren."
+        },
+        {
+          "h": "Hvem er det for?",
+          "p": "Hvis du jobber på én datamaskin i én nettleser, er dette det enkleste alternativet."
+        },
+        {
+          "h": "Du kan flytte senere",
+          "p": "Hvis du senere vil bruke hvelvet ditt på andre enheter, kan du eksportere det og bytte til en annen lagring."
+        }
+      ],
+      "faq": [
+        [
+          "Synkroniseres et hvelv i nettleseren til andre enheter?",
+          "Med dette valget blir hvelvet kun i denne nettleseren. For flere enheter kan du velge et repository eller en WebDAV-server."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub eller GitLab",
+      "short": "Oppbevar det i ditt eget private repository.",
+      "metaTitle": "Lagre passordhvelvet ditt på GitHub eller GitLab | Open Password",
+      "metaDescription": "Open Password kan oppbevare hvelvet ditt i ditt eget private GitHub- eller GitLab-repository. Bare krypterte filer sendes til repositoriet.",
+      "h1": "Hvelvet ditt, i ditt eget repository.",
+      "lead": "Oppbevar hvelvet ditt i ditt eget private GitHub- eller GitLab-repository. Bare krypterte filer sendes dit.",
+      "sections": [
+        {
+          "h": "Et sted du allerede bruker",
+          "p": "Mange utviklere bruker allerede GitHub eller GitLab. Å oppbevare hvelvet i et privat repository lar deg flytte det mellom enheter uten å stole på en separat tjeneste."
+        },
+        {
+          "h": "Bare krypterte filer i repositoriet",
+          "p": "Alt som sendes til repositoriet krypteres på enheten din først. Selv noen med tilgang til repositoriet kan ikke lese innholdet."
+        },
+        {
+          "h": "Sørg for at repositoriet er privat",
+          "p": "Selv om filene er kryptert, anbefaler vi å oppbevare hvelvet ditt i et privat repository."
+        }
+      ],
+      "faq": [
+        [
+          "Kan noen med tilgang til repositoriet se passordene mine?",
+          "Nei. Bare filer kryptert med AES-256-GCM på enheten din sendes til repositoriet."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "Din egen WebDAV-server",
+      "short": "På din egen server, som Nextcloud eller Synology.",
+      "metaTitle": "Lagre passordhvelvet ditt på Nextcloud eller Synology | Open Password",
+      "metaDescription": "Open Password kan oppbevare hvelvet ditt på din egen WebDAV-server, som Nextcloud eller Synology. Bare krypterte filer sendes til serveren.",
+      "h1": "Hvelvet ditt, på din egen server.",
+      "lead": "Bruk din egen WebDAV-server, som Nextcloud eller Synology. Hvelvet ditt forblir helt under din kontroll.",
+      "sections": [
+        {
+          "h": "Hva er WebDAV?",
+          "p": "WebDAV er en vanlig standard for å lese og skrive filer på en server. Mange systemer, inkludert Nextcloud og Synology, støtter den."
+        },
+        {
+          "h": "Din maskinvare, dine regler",
+          "p": "Hvelvet ditt forblir på din egen server, så du er ikke avhengig av et tredje selskaps infrastruktur."
+        },
+        {
+          "h": "Bare krypterte filer på serveren",
+          "p": "Selv på din egen server krypteres alt som sendes dit på enheten din først."
+        }
+      ],
+      "faq": [
+        [
+          "Hvilke WebDAV-servere fungerer det med?",
+          "Servere som støtter WebDAV, som Nextcloud og Synology."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Skrivebordsapp",
+      "short": "Oppbevar det i appen på datamaskinen din.",
+      "metaTitle": "Passordhvelv på skrivebordet | Open Password",
+      "metaDescription": "Open Password kan oppbevare hvelvet ditt i skrivebordsappen på datamaskinen din. Hvelvet forblir kryptert på enheten din.",
+      "h1": "Hvelvet ditt, på datamaskinen din.",
+      "lead": "Oppbevar hvelvet ditt i Open Password skrivebordsappen på datamaskinen din.",
+      "sections": [
+        {
+          "h": "På datamaskinen din, kryptert",
+          "p": "Skrivebordsappen lagrer hvelvet ditt på datamaskinen din. Som alltid er hvelvet kryptert på enheten din."
+        },
+        {
+          "h": "Uavhengig av nettleseren",
+          "p": "Hvelvet ditt er ikke bundet til én enkelt nettleser. Det ligger i appen på datamaskinen din."
+        },
+        {
+          "h": "Side om side med de andre hvelvene dine",
+          "p": "Du kan bruke skrivebordshvelvet ditt sammen med hvelv som oppbevares på annen lagring."
+        }
+      ],
+      "faq": [
+        [
+          "Koster skrivebordsappen noe?",
+          "Nei. Open Password er gratis og åpen kildekode."
+        ]
+      ]
+    }
+  ]
+}

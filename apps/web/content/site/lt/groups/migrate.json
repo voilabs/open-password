@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Perkėlimo gidai",
+  "menuIntro": "Persikelkite iš senosios slaptažodžių tvarkyklės per kelias minutes.",
+  "metaTitle": "Slaptažodžių tvarkyklės pakeitimo gidai | Open Password",
+  "metaDescription": "Kaip pereiti iš Bitwarden, Proton Pass, Chrome ar Edge į Open Password? Žingsnis po žingsnio perkėlimo gidai.",
+  "h1": "Persikelkite iš senosios slaptažodžių tvarkyklės.",
+  "lead": "Open Password importuoja iš Bitwarden, Proton Pass, Chrome ir Edge. Žingsnis po žingsnio gidas kiekvienam šaltiniui.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Perėjimas iš Bitwarden",
+      "short": "Perkelkite savo Bitwarden įrašus į Open Password.",
+      "metaTitle": "Bitwarden alternatyva: pereikite iš Bitwarden į Open Password",
+      "metaDescription": "Kaip perkelti išsaugotus Bitwarden slaptažodžius į Open Password? Eksportuokite, importuokite ir ištrinkite eksportuotą failą. Nemokama, atvirojo kodo ir be serverio.",
+      "h1": "Pereikite iš Bitwarden į Open Password.",
+      "lead": "Open Password gali importuoti jūsų Bitwarden įrašus. Perėjimas trunka tris žingsnius.",
+      "sections": [
+        {
+          "h": "1. Eksportuokite iš Bitwarden",
+          "p": "Naudokite Bitwarden eksportavimo parinktį, kad išsaugotumėte slaptažodžius į failą. Šis failas paprastai nebūna užšifruotas, todėl laikykite jį saugioje vietoje."
+        },
+        {
+          "h": "2. Importuokite į Open Password",
+          "p": "Open Password importavimo skiltyje pasirinkite Bitwarden kaip šaltinį ir nurodykite eksportuotą failą. Jūsų įrašai bus pridėti prie saugyklos ir užšifruoti jūsų įrenginyje."
+        },
+        {
+          "h": "3. Ištrinkite eksportuotą failą",
+          "p": "Kai importavimas bus baigtas, nepamirškite iš kompiuterio ištrinti neužšifruoto eksporto failo."
+        }
+      ],
+      "faq": [
+        [
+          "Ar bus perkelti visi mano Bitwarden įrašai?",
+          "Open Password palaiko importavimą iš Bitwarden. Po importavimo rekomenduojame patikrinti kelis įrašus."
+        ],
+        [
+          "Ar po perėjimo turėčiau ištrinti senąją programą?",
+          "Kai įsitikinsite, kad jūsų įrašai sėkmingai atkeliavo į Open Password, galite ištrinti savo duomenis iš senosios programos."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Perėjimas iš Proton Pass",
+      "short": "Perkelkite savo Proton Pass įrašus į Open Password.",
+      "metaTitle": "Proton Pass alternatyva: pereikite iš Proton Pass į Open Password",
+      "metaDescription": "Kaip perkelti išsaugotus Proton Pass slaptažodžius į Open Password? Eksportuokite, importuokite ir ištrinkite eksportuotą failą. Nemokama, atvirojo kodo ir be serverio.",
+      "h1": "Pereikite iš Proton Pass į Open Password.",
+      "lead": "Open Password gali importuoti jūsų Proton Pass įrašus. Perėjimas trunka tris žingsnius.",
+      "sections": [
+        {
+          "h": "1. Eksportuokite iš Proton Pass",
+          "p": "Naudokite Proton Pass eksportavimo parinktį, kad išsaugotumėte slaptažodžius į failą. Šis failas paprastai nebūna užšifruotas, todėl laikykite jį saugioje vietoje."
+        },
+        {
+          "h": "2. Importuokite į Open Password",
+          "p": "Open Password importavimo skiltyje pasirinkite Proton Pass kaip šaltinį ir nurodykite eksportuotą failą. Jūsų įrašai bus pridėti prie saugyklos ir užšifruoti jūsų įrenginyje."
+        },
+        {
+          "h": "3. Ištrinkite eksportuotą failą",
+          "p": "Kai importavimas bus baigtas, nepamirškite iš kompiuterio ištrinti neužšifruoto eksporto failo."
+        }
+      ],
+      "faq": [
+        [
+          "Ar bus perkelti visi mano Proton Pass įrašai?",
+          "Open Password palaiko importavimą iš Proton Pass. Po importavimo rekomenduojame patikrinti kelis įrašus."
+        ],
+        [
+          "Ar po perėjimo turėčiau ištrinti senąją programą?",
+          "Kai įsitikinsite, kad jūsų įrašai sėkmingai atkeliavo į Open Password, galite ištrinti savo duomenis iš senosios programos."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Perėjimas iš Chrome",
+      "short": "Perkelkite savo Chrome įrašus į Open Password.",
+      "metaTitle": "Chrome alternatyva: pereikite iš Chrome į Open Password",
+      "metaDescription": "Kaip perkelti išsaugotus Chrome slaptažodžius į Open Password? Eksportuokite, importuokite ir ištrinkite eksportuotą failą. Nemokama, atvirojo kodo ir be serverio.",
+      "h1": "Pereikite iš Chrome į Open Password.",
+      "lead": "Open Password gali importuoti jūsų Chrome įrašus. Perėjimas trunka tris žingsnius.",
+      "sections": [
+        {
+          "h": "1. Eksportuokite iš Chrome",
+          "p": "Naudokite Chrome eksportavimo parinktį, kad išsaugotumėte slaptažodžius į failą. Šis failas paprastai nebūna užšifruotas, todėl laikykite jį saugioje vietoje."
+        },
+        {
+          "h": "2. Importuokite į Open Password",
+          "p": "Open Password importavimo skiltyje pasirinkite Chrome kaip šaltinį ir nurodykite eksportuotą failą. Jūsų įrašai bus pridėti prie saugyklos ir užšifruoti jūsų įrenginyje."
+        },
+        {
+          "h": "3. Ištrinkite eksportuotą failą",
+          "p": "Kai importavimas bus baigtas, nepamirškite iš kompiuterio ištrinti neužšifruoto eksporto failo."
+        }
+      ],
+      "faq": [
+        [
+          "Ar bus perkelti visi mano Chrome įrašai?",
+          "Open Password palaiko importavimą iš Chrome. Po importavimo rekomenduojame patikrinti kelis įrašus."
+        ],
+        [
+          "Ar po perėjimo turėčiau ištrinti senąją programą?",
+          "Kai įsitikinsite, kad jūsų įrašai sėkmingai atkeliavo į Open Password, galite ištrinti savo duomenis iš senosios programos."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Perėjimas iš Edge",
+      "short": "Perkelkite savo Edge įrašus į Open Password.",
+      "metaTitle": "Edge alternatyva: pereikite iš Edge į Open Password",
+      "metaDescription": "Kaip perkelti išsaugotus Edge slaptažodžius į Open Password? Eksportuokite, importuokite ir ištrinkite eksportuotą failą. Nemokama, atvirojo kodo ir be serverio.",
+      "h1": "Pereikite iš Edge į Open Password.",
+      "lead": "Open Password gali importuoti jūsų Edge įrašus. Perėjimas trunka tris žingsnius.",
+      "sections": [
+        {
+          "h": "1. Eksportuokite iš Edge",
+          "p": "Naudokite Edge eksportavimo parinktį, kad išsaugotumėte slaptažodžius į failą. Šis failas paprastai nebūna užšifruotas, todėl laikykite jį saugioje vietoje."
+        },
+        {
+          "h": "2. Importuokite į Open Password",
+          "p": "Open Password importavimo skiltyje pasirinkite Edge kaip šaltinį ir nurodykite eksportuotą failą. Jūsų įrašai bus pridėti prie saugyklos ir užšifruoti jūsų įrenginyje."
+        },
+        {
+          "h": "3. Ištrinkite eksportuotą failą",
+          "p": "Kai importavimas bus baigtas, nepamirškite iš kompiuterio ištrinti neužšifruoto eksporto failo."
+        }
+      ],
+      "faq": [
+        [
+          "Ar bus perkelti visi mano Edge įrašai?",
+          "Open Password palaiko importavimą iš Edge. Po importavimo rekomenduojame patikrinti kelis įrašus."
+        ],
+        [
+          "Ar po perėjimo turėčiau ištrinti senąją programą?",
+          "Kai įsitikinsite, kad jūsų įrašai sėkmingai atkeliavo į Open Password, galite ištrinti savo duomenis iš senosios programos."
+        ]
+      ]
+    }
+  ]
+}

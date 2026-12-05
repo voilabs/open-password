@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "Uredi"
+  },
+  "genLength": {
+    "message": "Dolžina"
+  },
+  "settingsHeading": {
+    "message": "Nastavitve"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Odjemalski upravitelj gesel brez znanja s sinhronizacijo GitHub in TOTP."
+  },
+  "cmdOpenPopup": {
+    "message": "Odpri Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "Samodejno izpolni v aktivnem zavihku"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Nastavitve"
+  },
+  "cancel": {
+    "message": "Prekliči"
+  },
+  "ok": {
+    "message": "V redu"
+  },
+  "close": {
+    "message": "Zapri"
+  },
+  "closeWithEsc": {
+    "message": "Zapri (Esc)"
+  },
+  "show": {
+    "message": "Prikaži"
+  },
+  "hide": {
+    "message": "Skrij"
+  },
+  "copy": {
+    "message": "Kopiraj"
+  },
+  "copied": {
+    "message": "Kopirano"
+  },
+  "save": {
+    "message": "Shrani"
+  },
+  "update": {
+    "message": "Posodobi"
+  },
+  "edit": {
+    "message": "Uredi"
+  },
+  "delete": {
+    "message": "Izbriši"
+  },
+  "reset": {
+    "message": "Ponastavi"
+  },
+  "unlock": {
+    "message": "Odkleni"
+  },
+  "fill": {
+    "message": "Izpolni"
+  },
+  "signIn": {
+    "message": "Prijava"
+  },
+  "useThisPassword": {
+    "message": "Uporabi to geslo"
+  },
+  "regenerate": {
+    "message": "Znova ustvari"
+  },
+  "excludeAmbiguous": {
+    "message": "Brez podobnih znakov"
+  },
+  "passwordStrengthAria": {
+    "message": "Moč gesla: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Zelo šibko"
+  },
+  "strengthWeak": {
+    "message": "Šibko"
+  },
+  "strengthMedium": {
+    "message": "Srednje"
+  },
+  "strengthStrong": {
+    "message": "Močno"
+  },
+  "strengthVeryStrong": {
+    "message": "Zelo močno"
+  },
+  "entropyBits": {
+    "message": "~$1 bitov"
+  },
+  "inlineNoFields": {
+    "message": "Na tej strani ni polj za izpolnjevanje."
+  },
+  "inlineFilled": {
+    "message": "Izpolnjeno"
+  },
+  "inlineTotpCopied": {
+    "message": "Koda 2FA je kopirana v odložišče"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · odkleni"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 računov"
+  },
+  "inlineNoUsername": {
+    "message": "(brez uporabniškega imena)"
+  },
+  "inlineHideForSession": {
+    "message": "Ne prikaži za $1 v tej seji"
+  },
+  "inlineOtherAccounts": {
+    "message": "Drugi računi ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Geslo je posodobljeno"
+  },
+  "inlineSavedToVault": {
+    "message": "Shranjeno v trezor"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Posodobim geslo?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Shranim geslo?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Glavno geslo za shranjevanje"
+  },
+  "inlineNeverOnSite": {
+    "message": "Nikoli na tem spletnem mestu"
+  },
+  "inlineNotNow": {
+    "message": "Ne zdaj"
+  },
+  "genNoPasswordField": {
+    "message": "Polja za geslo ni mogoče najti."
+  },
+  "genTitle": {
+    "message": "Predlog močnega gesla"
+  },
+  "genSubCopy": {
+    "message": "Izpolni, kopira v odložišče in shrani ob registraciji"
+  },
+  "genSubNoCopy": {
+    "message": "Izpolni in shrani ob registraciji"
+  },
+  "genUsePasswordTitle": {
+    "message": "Uporabi to geslo"
+  },
+  "genFilled": {
+    "message": "Izpolnjeno"
+  },
+  "genFilledAndCopied": {
+    "message": "Izpolnjeno in kopirano"
+  },
+  "genUse": {
+    "message": "Uporabi"
+  },
+  "otpClickToFill": {
+    "message": "Kliknite za izpolnitev"
+  },
+  "otpNoCodeField": {
+    "message": "Polja za kodo na tej strani ni mogoče najti."
+  },
+  "otpFilled": {
+    "message": "Koda je izpolnjena"
+  },
+  "otpTitle": {
+    "message": "Koda za dvofaktorsko preverjanje"
+  },
+  "otpMasterPwToView": {
+    "message": "Glavno geslo za prikaz kode"
+  },
+  "pkSavedToVault": {
+    "message": "Ključ za dostop je shranjen v trezor"
+  },
+  "pkSignedIn": {
+    "message": "Prijavljeni s ključem za dostop"
+  },
+  "pkSavePrompt": {
+    "message": "Shranim ključ za dostop?"
+  },
+  "pkSignInTitle": {
+    "message": "Prijava s ključem za dostop"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · trezor zaklenjen"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Glavno geslo"
+  },
+  "pkSaveDescription": {
+    "message": "Ključ za dostop se šifrira, shrani v trezor in sinhronizira v vseh vaših napravah."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Uporabi drugo napravo"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "V trezorju ni ključa za dostop za to spletno mesto."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Uporabi drugo napravo ali varnostni ključ"
+  },
+  "totpSecondsLeft": {
+    "message": "Preostalo $1 s"
+  },
+  "totpSecondsShort": {
+    "message": "$1 s"
+  },
+  "totpCopyCode": {
+    "message": "Kopiraj kodo 2FA"
+  },
+  "storageLocalTitle": {
+    "message": "Ta naprava"
+  },
+  "storageLocalSub": {
+    "message": "Brez sinhronizacije"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Zasebni repozitorij"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / lasten strežnik"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Namizje"
+  },
+  "storageDesktopSub": {
+    "message": "Sinhronizacija z lokalnim strežnikom"
+  },
+  "storageLocalNotice": {
+    "message": "Trezor je šifriran shranjen samo v tem brskalniku. Ne sinhronizira se z drugimi napravami; brisanje podatkov brskalnika izbriše trezor."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Zasebni repozitorij"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Podrobni žeton"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: branje in pisanje"
+  },
+  "storageBranchLabel": {
+    "message": "Veja"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "Naslov GitLab"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Zasebni projekt"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Žeton za dostop do projekta"
+  },
+  "storageGitlabTokenHint": {
+    "message": "obseg api, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "Naslov mape"
+  },
+  "storageUsernameLabel": {
+    "message": "Uporabniško ime"
+  },
+  "storagePasswordLabel": {
+    "message": "Geslo"
+  },
+  "storageWebdavPassHint": {
+    "message": "po možnosti geslo aplikacije"
+  },
+  "storageDesktopNotice": {
+    "message": "Ko je namizna aplikacija zaprta, deluje z lokalnim šifriranim predpomnilnikom; ob odprtju se samodejno sinhronizira."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "Naslov lokalnega strežnika"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Žeton za seznanjanje"
+  },
+  "storageOptionalHint": {
+    "message": "neobvezno"
+  },
+  "storageCurrentBadge": {
+    "message": "Trenutno"
+  },
+  "storageOriginDenied": {
+    "message": "Dostop do $1 ni bil dovoljen."
+  },
+  "storageChangeTitle": {
+    "message": "Spremeni shrambo"
+  },
+  "storageCurrentLabel": {
+    "message": "Trenutno:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Premakni trezor v $1?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "Sinhronizacija bo izklopljena; trezor bo ostal samo na tej napravi. Šifrirana kopija v stari shrambi ne bo izbrisana."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Vsi šifrirani vnosi bodo naloženi v novo shrambo. Stara kopija ne bo izbrisana; druge naprave boste morali povezati z novo shrambo."
+  },
+  "storageMoveAction": {
+    "message": "Premakni"
+  },
+  "storageMasterPwHint": {
+    "message": "za potrditev"
+  },
+  "storageMoving": {
+    "message": "Premikanje …"
+  },
+  "storageMoveButton": {
+    "message": "Premakni trezor"
+  },
+  "resetDeviceTitle": {
+    "message": "Ponastavim to napravo?"
+  },
+  "resetDeviceMsg": {
+    "message": "Lokalni predpomnilnik in nastavitve na tej napravi bodo izbrisani. Trezor v oddaljeni shrambi ostane nespremenjen; znova se lahko povežete z enakimi nastavitvami in glavnim geslom."
+  },
+  "vaultLocked": {
+    "message": "Trezor zaklenjen"
+  },
+  "desktopOnline": {
+    "message": "● Namizni strežnik je povezan"
+  },
+  "desktopOffline": {
+    "message": "○ Namizje ni povezano (lokalni predpomnilnik)"
+  },
+  "derivingKey": {
+    "message": "Ustvarjanje ključa (600.000 krogov PBKDF2) …"
+  },
+  "resetThisDevice": {
+    "message": "Ponastavi to napravo"
+  },
+  "setupPasswordsMismatch": {
+    "message": "Gesli se ne ujemata."
+  },
+  "setupZeroKnowledge": {
+    "message": "Upravitelj gesel brez vpogleda v podatke"
+  },
+  "setupStorageLocation": {
+    "message": "Mesto shranjevanja"
+  },
+  "setupCryptoNote": {
+    "message": "Vsi podatki se šifrirajo v vaši napravi."
+  },
+  "setupTitle": {
+    "message": "Nastavitev: $1"
+  },
+  "setupNewVault": {
+    "message": "Nov trezor"
+  },
+  "setupExistingVault": {
+    "message": "Obstoječi trezor"
+  },
+  "setupMasterPwHint": {
+    "message": "vsaj 12 znakov"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Glavno geslo (ponovno)"
+  },
+  "setupMasterPwWarning": {
+    "message": "Glavno geslo se nikamor ne pošlje in ga ni mogoče obnoviti. Če ga pozabite, ne boste mogli dostopati do podatkov."
+  },
+  "setupDerivingKey": {
+    "message": "Ustvarjanje ključa …"
+  },
+  "setupCreateVault": {
+    "message": "Ustvari trezor"
+  },
+  "setupConnectVault": {
+    "message": "Poveži se s trezorjem"
+  },
+  "healthTitle": {
+    "message": "Zdravje gesel"
+  },
+  "healthAnalyzedCount": {
+    "message": "Analiziranih $1 vnosov"
+  },
+  "healthWeakTitle": {
+    "message": "Šibka gesla ($1)"
+  },
+  "healthNoWeak": {
+    "message": "Šibka gesla niso bila najdena."
+  },
+  "healthReusedTitle": {
+    "message": "Ponovljena gesla ($1 skupin)"
+  },
+  "healthNoReused": {
+    "message": "Vsa gesla so edinstvena."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 računov uporablja isto geslo"
+  },
+  "healthMissing2faTitle": {
+    "message": "Manjka 2FA ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "Vsi računi imajo 2FA ali ključ za dostop."
+  },
+  "healthEditArrow": {
+    "message": "Uredi →"
+  },
+  "editorNotTotpQr": {
+    "message": "Najdena koda QR ni koda 2FA (otpauth)."
+  },
+  "editorNoActiveTab": {
+    "message": "Aktivnega zavihka ni mogoče najti."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Naslov"
+  },
+  "editorRemoveFavorite": {
+    "message": "Odstrani iz priljubljenih"
+  },
+  "editorAddFavorite": {
+    "message": "Dodaj med priljubljene"
+  },
+  "editorUsernameLabel": {
+    "message": "Uporabniško ime"
+  },
+  "editorGeneratePassword": {
+    "message": "Ustvari geslo"
+  },
+  "editorWebsitesLabel": {
+    "message": "Spletna mesta"
+  },
+  "editorWebsitesHint": {
+    "message": "en naslov na vrstico"
+  },
+  "editorTotpLabel": {
+    "message": "Dvofaktorsko preverjanje"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// ali Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "Skeniraj QR z zaslona"
+  },
+  "editorScanQrPage": {
+    "message": "Skeniraj kodo QR na strani"
+  },
+  "editorPickQrPage": {
+    "message": "ali izberite QR na strani / označite območje okrog njega"
+  },
+  "editorNotesLabel": {
+    "message": "Opombe"
+  },
+  "editorAddToVault": {
+    "message": "Dodaj v trezor"
+  },
+  "filterAll": {
+    "message": "Vsi vnosi"
+  },
+  "filterFav": {
+    "message": "Priljubljeno"
+  },
+  "filterTotp": {
+    "message": "Dvofaktorsko preverjanje"
+  },
+  "filterTrash": {
+    "message": "Koš"
+  },
+  "sortUpdated": {
+    "message": "Zadnja posodobitev"
+  },
+  "sortTitle": {
+    "message": "Po imenu"
+  },
+  "sortCreated": {
+    "message": "Ustvarjeno"
+  },
+  "relJustNow": {
+    "message": "pravkar"
+  },
+  "detailRestore": {
+    "message": "Obnovi"
+  },
+  "detailPermanentDelete": {
+    "message": "Trajno izbriši"
+  },
+  "detailMore": {
+    "message": "Več"
+  },
+  "detailCopyPassword": {
+    "message": "Kopiraj geslo"
+  },
+  "detailUsername": {
+    "message": "Uporabniško ime"
+  },
+  "detailPasskey": {
+    "message": "Ključ za dostop"
+  },
+  "detailTotp": {
+    "message": "Enkratna koda"
+  },
+  "detailPasswordStrength": {
+    "message": "Moč gesla"
+  },
+  "detailWebsite": {
+    "message": "Spletno mesto"
+  },
+  "detailOpenInNewTab": {
+    "message": "Odpri v novem zavihku"
+  },
+  "detailPasswordHistory": {
+    "message": "Zgodovina gesel ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Kliknite za kopiranje"
+  },
+  "detailLastModified": {
+    "message": "Zadnja sprememba"
+  },
+  "detailCreated": {
+    "message": "Ustvarjeno"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "Trajno izbrišem \"$1\"?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "Premaknem \"$1\" v koš?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "Vnos bo trajno izbrisan. Tega dejanja ni mogoče razveljaviti."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "Vnos bo premaknjen v koš; pozneje ga lahko obnovite ali trajno izbrišete."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "Premakni v koš"
+  },
+  "ctxFillPage": {
+    "message": "Izpolni na strani"
+  },
+  "ctxCopyUsername": {
+    "message": "Kopiraj uporabniško ime"
+  },
+  "ctxCopyTotp": {
+    "message": "Kopiraj kodo 2FA"
+  },
+  "ctxOpenSite": {
+    "message": "Odpri spletno mesto"
+  },
+  "vaultNewEntry": {
+    "message": "Nov vnos"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Iskanje vnosov"
+  },
+  "vaultMenu": {
+    "message": "Meni"
+  },
+  "vaultDesktopConnected": {
+    "message": "Namizje je povezano"
+  },
+  "vaultLastSync": {
+    "message": "Zadnja sinhronizacija $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Še ni sinhronizirano"
+  },
+  "vaultSyncNow": {
+    "message": "Sinhroniziraj zdaj"
+  },
+  "vaultLock": {
+    "message": "Zakleni"
+  },
+  "vaultSettings": {
+    "message": "Nastavitve"
+  },
+  "vaultAutoSubmit": {
+    "message": "Samodejno pošlji po izpolnitvi"
+  },
+  "vaultFilterAria": {
+    "message": "Filter"
+  },
+  "vaultTagsGroup": {
+    "message": "Oznake"
+  },
+  "vaultSortAria": {
+    "message": "Razvrsti"
+  },
+  "vaultSortTitle": {
+    "message": "Razvrsti: $1"
+  },
+  "vaultForThisSite": {
+    "message": "Za to spletno mesto"
+  },
+  "vaultResultsCount": {
+    "message": "Rezultati · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Ni ustreznih vnosov"
+  },
+  "vaultNoEntries": {
+    "message": "Še ni vnosov"
+  },
+  "vaultTabGenerator": {
+    "message": "Ustvari geslo"
+  },
+  "vaultTabSecurity": {
+    "message": "Varnost"
+  },
+  "vaultGenSubtitle": {
+    "message": "Ustvarjeno v vaši napravi s kriptografsko naključnostjo"
+  },
+  "vaultSelectEntry": {
+    "message": "Izberite vnos"
+  },
+  "vaultOrAddNew": {
+    "message": "ali dodajte novega s +"
+  },
+  "optionsCloseTab": {
+    "message": "Zapri zavihek"
+  },
+  "settingsBackToVault": {
+    "message": "← Nazaj v trezor"
+  },
+  "settingsTabGeneral": {
+    "message": "Splošno"
+  },
+  "settingsTabSecurity": {
+    "message": "Varnost"
+  },
+  "settingsTabImport": {
+    "message": "Uvoz"
+  },
+  "settingsTabExport": {
+    "message": "Izvoz"
+  },
+  "settingsTabStorage": {
+    "message": "Shramba"
+  },
+  "settingsTabDevice": {
+    "message": "Naprava"
+  },
+  "autoLockNever": {
+    "message": "Do zaklepa (izklopljeno)"
+  },
+  "autoLock1m": {
+    "message": "1 minuta"
+  },
+  "autoLock5m": {
+    "message": "5 minut"
+  },
+  "autoLock15m": {
+    "message": "15 minut"
+  },
+  "autoLock30m": {
+    "message": "30 minut"
+  },
+  "autoLock60m": {
+    "message": "60 minut"
+  },
+  "clipOff": {
+    "message": "Izklopljeno"
+  },
+  "clip15s": {
+    "message": "15 sekund"
+  },
+  "clip30s": {
+    "message": "30 sekund"
+  },
+  "clip60s": {
+    "message": "60 sekund"
+  },
+  "settingsImportEmpty": {
+    "message": "V datoteki ni vnosov za uvoz."
+  },
+  "settingsImportSuccess": {
+    "message": "Uspešno uvoženih $1 vnosov."
+  },
+  "settingsNewPwTooShort": {
+    "message": "Novo glavno geslo mora imeti vsaj 12 znakov."
+  },
+  "settingsNewPwMismatch": {
+    "message": "Novi gesli se ne ujemata."
+  },
+  "settingsRekeySuccess": {
+    "message": "Glavno geslo je posodobljeno, trezor pa znova šifriran."
+  },
+  "settingsResetMsg": {
+    "message": "Šifrirani predpomnilnik in seja v brskalniku bosta izbrisana. Trezor v oddaljeni shrambi (GitHub, GitLab, WebDAV ali Namizje) ne bo izbrisan; pri lokalnem trezorju bodo vnosi trajno izbrisani."
+  },
+  "settingsResetConfirm": {
+    "message": "Ponastavi napravo"
+  },
+  "settingsLocalVault": {
+    "message": "Lokalni trezor"
+  },
+  "settingsTheme": {
+    "message": "Tema"
+  },
+  "settingsThemeAuto": {
+    "message": "Samodejno"
+  },
+  "settingsThemeDark": {
+    "message": "Temna"
+  },
+  "settingsThemeLight": {
+    "message": "Svetla"
+  },
+  "settingsAutofill": {
+    "message": "Samodejno izpolnjevanje"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Izpolnjuj podatke za prijavo"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Hitro izpolnite shranjena uporabniška imena in gesla s kartico na strani."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "Izpolnjuj 2FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Samodejno predlagaj enkratne kode v poljih dvofaktorskega preverjanja."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "Samodejno kopiraj kodo 2FA"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "Po izpolnitvi prijave kopiraj kodo 2FA v odložišče, če obstaja."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Po izpolnitvi imena in gesla samodejno klikni gumb za prijavo."
+  },
+  "settingsAutoSave": {
+    "message": "Samodejno shranjevanje"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Prikaži poziv za shranjevanje in posodobitev"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Vprašaj za shranjevanje v trezor, ko je zaznana nova prijava ali sprememba gesla."
+  },
+  "settingsAutoSuggest": {
+    "message": "Predlogi gesel"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Predlagaj gesla v obrazcih za registracijo"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Prikaži kartico generatorja močnih gesel v poljih za novo geslo."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Kopiraj ustvarjeno geslo"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Samodejno kopiraj v odložišče gesla, ki jih izpolni generator na strani."
+  },
+  "settingsPasskeys": {
+    "message": "Ključi za dostop"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Shranjuj ključe za dostop"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Ponudi shranjevanje v trezor, ko spletno mesto želi ustvariti nov ključ za dostop."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Prijava s ključem za dostop"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Ponudi prijavo z enim klikom s shranjenimi ključi za dostop."
+  },
+  "settingsAppearance": {
+    "message": "Videz"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Prikaži ikone spletnih mest (favicon)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Prikaži ikone spletnih mest iz lokalnega predpomnilnika brskalnika."
+  },
+  "settingsPauseListTitle": {
+    "message": "Seznam premora"
+  },
+  "settingsPauseListSub": {
+    "message": "Domene, na katerih ne delujejo samodejno izpolnjevanje, predlogi in shranjevanje"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "Dodaj domeno"
+  },
+  "settingsRemoveHostAria": {
+    "message": "Odstrani $1"
+  },
+  "settingsShortcuts": {
+    "message": "Bližnjice na tipkovnici"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Ni dodeljeno"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Nastavi bližnjice"
+  },
+  "settingsAutoLock": {
+    "message": "Samodejno zaklepanje"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "Trezor ostane odklenjen, dokler ga ne zaklenete (tudi po zaprtju brskalnika)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "Trezor se samodejno zaklene po nastavljenem času nedejavnosti."
+  },
+  "settingsAutoLockAria": {
+    "message": "Čas do samodejnega zaklepa"
+  },
+  "settingsClipboardClear": {
+    "message": "Samodejno počisti odložišče"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Kopirana gesla in kode TOTP se po poteku časa odstranijo iz odložišča."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Čas do čiščenja odložišča"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Spremeni glavno geslo"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Trenutno glavno geslo"
+  },
+  "settingsNewMasterPw": {
+    "message": "Novo glavno geslo"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Novo geslo (ponovno)"
+  },
+  "settingsImportTitle": {
+    "message": "Uvoz iz drugega upravitelja gesel"
+  },
+  "settingsImportDesc": {
+    "message": "Izberite izvozno datoteko iz Proton Pass (CSV ali nešifriran JSON), Bitwarden, Chrome / Edge ali Open Password. Kode TOTP in oznake se uvozijo samodejno."
+  },
+  "settingsChooseFile": {
+    "message": "Izberi datoteko (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Izvozi trezor ($1 vnosov)"
+  },
+  "settingsExportDesc": {
+    "message": "Vsi vnosi se prenesejo kot nešifrirana datoteka CSV ali JSON. Shranite jo na varno mesto."
+  },
+  "settingsDownloadCsv": {
+    "message": "Prenesi kot CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "Prenesi kot JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Shramba in sinhronizacija"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "Trezor lahko premaknete na GitHub, GitLab, WebDAV, Namizje ali v lokalno shrambo."
+  },
+  "settingsDangerZone": {
+    "message": "Nevarno območje"
+  },
+  "settingsResetDesc": {
+    "message": "Počisti lokalni predpomnilnik in shranjeno konfiguracijo v brskalniku."
+  },
+  "errMasterPwMin": {
+    "message": "Glavno geslo mora imeti vsaj 12 znakov."
+  },
+  "errLocalOnlyNew": {
+    "message": "Možnost »Ta naprava« je na voljo samo pri ustvarjanju novega trezorja."
+  },
+  "errNoWriteAccess": {
+    "message": "Ta račun nima dovoljenja za pisanje v shrambo."
+  },
+  "errNoWriteAccessNew": {
+    "message": "Ta račun nima dovoljenja za pisanje v novo shrambo."
+  },
+  "errTargetVaultExists": {
+    "message": "V izbrani shrambi že obstaja trezor. Izberite prazen repozitorij ali mapo."
+  },
+  "errEntryNotFound": {
+    "message": "Vnosa ni mogoče najti."
+  },
+  "errTabUrlReadFailed": {
+    "message": "Naslova zavihka ni mogoče prebrati. Osvežite stran in poskusite znova."
+  },
+  "errEntrySiteMismatch": {
+    "message": "Ta vnos se ne ujema z naslovom trenutnega spletnega mesta."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "Zaradi varnosti samodejno izpolnjevanje deluje samo na straneh HTTPS."
+  },
+  "errPasskeyNotFound": {
+    "message": "Ključa za dostop ni mogoče najti."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "Ta ključ za dostop ni na seznamu, ki ga dovoli spletno mesto."
+  },
+  "errPageNotAutofillable": {
+    "message": "Na tej strani izpolnjevanje ni mogoče."
+  },
+  "errAutoLockRange": {
+    "message": "Vrednost mora biti 0 (izklopljeno) ali med 1 in 240 minutami."
+  },
+  "errClipboardRange": {
+    "message": "Vrednost mora biti 0 (izklopljeno) ali med 10 in 300 sekundami."
+  },
+  "errInvalidDomain": {
+    "message": "Vnesite veljavno domeno (npr. example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "Ta vnos nima 2FA."
+  },
+  "errQrNotFoundInArea": {
+    "message": "V izbranem območju ni kode QR."
+  },
+  "errQrCaptureFailed": {
+    "message": "Posnetka zaslona ni bilo mogoče narediti. Kliknite ikono razširitve in poskusite znova."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "Posnetka te strani ni bilo mogoče narediti. (Ne deluje na notranjih straneh Chroma.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "Neveljavni podatki posnetka zaslona."
+  },
+  "errBackgroundNoResponse": {
+    "message": "Storitev v ozadju se ne odziva."
+  },
+  "qrPickerTip": {
+    "message": "Kliknite kodo QR ali označite območje · Esc za preklic"
+  },
+  "vaultDefaultName": {
+    "message": "Osebno"
+  },
+  "errVaultDefaultRemove": {
+    "message": "Prvi trezor lahko odstranite samo s ponastavitvijo naprave."
+  },
+  "vaultsTitle": {
+    "message": "Trezorji"
+  },
+  "vaultsAdd": {
+    "message": "Dodaj trezor"
+  },
+  "vaultsAddHint": {
+    "message": "Povežite še en trezor, npr. ekipni trezor v isti shrambi."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Ime trezorja, npr. Ekipa"
+  },
+  "vaultsRemove": {
+    "message": "Odstrani iz te naprave"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "Odstranim »$NAME$« iz te naprave? Podatki v njegovi shrambi ne bodo izbrisani.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Preimenuj"
+  },
+  "vaultsNotSetUp": {
+    "message": "Ni nastavljeno"
+  },
+  "vaultsCancelAdd": {
+    "message": "Prekliči"
+  },
+  "vaultsActive": {
+    "message": "Aktiven"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "Išči v vseh trezorjih"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "Ob preklopu ostanejo drugi trezorji odklenjeni, prijave pa se izpolnjujejo iz vseh odklenjenih trezorjev."
+  },
+  "inlineSaveLogin": {
+    "message": "Shrani prijavo"
+  },
+  "inlineUpdateLogin": {
+    "message": "Posodobi prijavo"
+  },
+  "inlineVault": {
+    "message": "Trezor"
+  },
+  "inlinePasswordLabel": {
+    "message": "Geslo"
+  },
+  "inlineMoreOptions": {
+    "message": "Več možnosti"
+  },
+  "vaultsAll": {
+    "message": "Vse"
+  },
+  "vaultsOpen": {
+    "message": "Odklenjen"
+  },
+  "vaultsLocked": {
+    "message": "Zaklenjen"
+  },
+  "vaultsCount": {
+    "message": "Vnosi: $1"
+  },
+  "vaultsSwitchTo": {
+    "message": "Preklopi"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Trezorji, povezani s to napravo. Novi vnosi gredo v privzeti trezor, razen če izberete drugega. Vsak trezor ima lastno shrambo in glavno geslo; vse druge nastavitve so skupne."
+  },
+  "vaultsBehavior": {
+    "message": "Vedenje"
+  },
+  "vaultsCountDevice": {
+    "message": "Trezorji na tej napravi: $1"
+  },
+  "vaultsDefault": {
+    "message": "Privzeti"
+  },
+  "vaultsMakeDefault": {
+    "message": "Nastavi kot privzetega"
+  },
+  "pkSaveTo": {
+    "message": "Shrani ključ za dostop"
+  },
+  "inlineAccount": {
+    "message": "Račun"
+  },
+  "inlineSite": {
+    "message": "Spletno mesto"
+  },
+  "detailEmail": {
+    "message": "E-pošta"
+  },
+  "editorPasskeysLabel": {
+    "message": "Ključi za dostop"
+  },
+  "editorPasskeysHint": {
+    "message": "Odstranitev začne veljati ob shranjevanju. Za dodajanje odprite spletno mesto in ustvarite ključ za dostop v nastavitvah računa; samodejno se bo shranil sem."
+  },
+  "editorPasskeysEmpty": {
+    "message": "Ta račun nima ključev za dostop"
+  },
+  "editorPasskeyRemove": {
+    "message": "Odstrani ključ za dostop"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "Ta ključ za dostop ne bo več deloval za $1 prek Open Password. Odstranite ga tudi v nastavitvah računa na spletnem mestu."
+  },
+  "editorPasskeyAdd": {
+    "message": "Odpri spletno mesto za dodajanje ključa za dostop"
+  },
+  "emptyVaultTitle": {
+    "message": "Izprazni trezor"
+  },
+  "emptyVaultDesc": {
+    "message": "Trajno izbriše vse vnose v trezorju, vključno s košem. Tudi sinhronizirana shramba se izprazni."
+  },
+  "emptyVaultButton": {
+    "message": "Izprazni …"
+  },
+  "emptyStepWarn": {
+    "message": "Opozorilo"
+  },
+  "emptyStepName": {
+    "message": "Ime trezorja"
+  },
+  "emptyStepPassword": {
+    "message": "Glavno geslo"
+  },
+  "emptyWarn1": {
+    "message": "Vse prijave, opombe, kode 2FA in ključi za dostop v tem trezorju bodo trajno izbrisani."
+  },
+  "emptyWarn2": {
+    "message": "Brisanje se sinhronizira s shrambo, zato te vnose izgubijo tudi druge naprave in člani ekipe."
+  },
+  "emptyWarn3": {
+    "message": "Tega ni mogoče razveljaviti. Če bi lahko kaj potrebovali, najprej izvozite varnostno kopijo."
+  },
+  "emptyTypeName": {
+    "message": "Za nadaljevanje vpišite ime trezorja: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Za potrditev vnesite glavno geslo trezorja $1."
+  },
+  "emptyNext": {
+    "message": "Naprej"
+  },
+  "emptyConfirm": {
+    "message": "Izprazni trezor"
+  },
+  "emptyNameMismatch": {
+    "message": "Ime trezorja se ne ujema."
+  },
+  "emptyVaultDone": {
+    "message": "Trezor je izpraznjen."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Osveži ikone"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Znova naloži ikone spletnih mest. Prihajajo iz predpomnilnika Chroma; če ikona še vedno manjka, enkrat obiščite spletno mesto."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Ikone so osvežene."
+  },
+  "settingsLanguage": {
+    "message": "Jezik"
+  },
+  "settingsLanguageDesc": {
+    "message": "Jezik vmesnika razširitve."
+  },
+  "settingsLanguageAuto": {
+    "message": "Samodejno (jezik brskalnika)"
+  }
+}

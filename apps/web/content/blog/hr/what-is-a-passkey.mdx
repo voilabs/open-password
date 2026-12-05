@@ -1,0 +1,39 @@
+---
+title: "Što je pristupni ključ i kako radi? Kratak vodič za prijavu bez lozinke"
+description: "Pristupni ključ omogućuje vam prijavu bez upisivanja lozinke i otporan je na phishing. Evo kako radi, zašto je sigurniji i gdje se pohranjuje."
+date: 2026-11-24
+tags: [pristupni ključevi, sigurnost, vodič]
+---
+
+Pristupni ključevi (passkeys) način su prijave osmišljen da zamijeni lozinke. Temelje se na standardu WebAuthn, podržavaju ih FIDO Alliance i velike tehnološke tvrtke, a mnoge ih velike web-stranice već podržavaju.
+
+## Ukratko: što je pristupni ključ?
+
+Pristupni ključ je digitalni ključ koji koristite na web-stranici **umjesto lozinke**. Ne upisujete ga, ne pamtite i ne zapisujete. Prilikom prijave vaš uređaj traži potvrdu otiskom prsta, prepoznavanjem lica ili zaključavanjem uređaja, a ključ obavlja sve ostalo.
+
+## Kako radi?
+
+Pristupni ključ koristi kriptografiju javnog ključa i sastoji se od dvaju dijelova:
+
+- **Javni ključ** predaje se web-stranici. Čak i ako procuri, sam po sebi je beskoristan.
+- **Privatni ključ** ostaje na vašem uređaju ili u vašem upravitelju lozinki i nikada se ne šalje web-stranici.
+
+Kada se prijavljujete, web-stranica šalje „izazov“, vaš ga uređaj potpisuje privatnim ključem, a web-stranica provjerava potpis pomoću javnog ključa. Budući da nema zajedničke tajne, napadač koji ukrade bazu podataka web-stranice i dalje se ne može prijaviti kao vi.
+
+## Zašto je sigurniji od lozinke?
+
+1. **Otporan na phishing:** pristupni ključ radi samo na domeni za koju je stvoren. Ne možete ga „slučajno“ predati lažnoj web-stranici.
+2. **Nemoguće ga je pogoditi:** ništa u njemu nije smislio čovjek.
+3. **Nikada se ne ponavlja:** za svaku se web-stranicu stvara zaseban ključ.
+
+<Callout>
+Pristupni ključevi mnogo su sigurniji od lozinki, ali ih još uvijek ne podržava svaka web-stranica. Još neko vrijeme koristit ćemo oboje usporedno.
+</Callout>
+
+## Gdje se pohranjuju moji pristupni ključevi?
+
+To ovisi o aplikaciji koju koristite. Open Password stvara pristupne ključeve, prijavljuje se pomoću njih i čuva ih uz vaše lozinke u istom trezoru. Trezor je šifriran na vašem uređaju i nalazi se tamo gdje vi odaberete: u vašem pregledniku, u privatnom GitHub ili GitLab repozitoriju, na vašem vlastitom WebDAV poslužitelju ili u desktop aplikaciji.
+
+## Sažetak
+
+Pristupni ključ je način prijave bez lozinke i otporan na phishing. Prelazak na pristupne ključeve na web-stranicama koje ih podržavaju jedan je od najlakših načina da svoje račune učinite sigurnijima.

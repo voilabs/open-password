@@ -1,0 +1,39 @@
+---
+title: "Mi az a hozzáférési kulcs (passkey) és hogyan működik? Rövid útmutató a jelszó nélküli bejelentkezéshez"
+description: "A hozzáférési kulccsal jelszó begépelése nélkül jelentkezhetsz be, és ellenáll az adathalászatnak. Így működik, ezért biztonságosabb, és itt tárolódik."
+date: 2026-11-24
+tags: [hozzáférési kulcsok, biztonság, útmutató]
+---
+
+A hozzáférési kulcsok (passkey-k) olyan bejelentkezési megoldások, amelyek a jelszavak kiváltására készültek. A WebAuthn szabványra épülnek, a FIDO Alliance és a nagy technológiai cégek támogatják őket, és mára számos népszerű webhelyen elérhetők.
+
+## Röviden: mi az a hozzáférési kulcs?
+
+A hozzáférési kulcs egy digitális kulcs, amelyet **jelszó helyett** használsz egy webhelyen. Nem kell begépelned, megjegyezned vagy felírnod. Bejelentkezéskor az eszközöd csak egy megerősítést kér ujjlenyomattal, arcfelismeréssel vagy a készülék képernyőzárával, és a kulcs elvégzi a többit.
+
+## Hogyan működik?
+
+A hozzáférési kulcs nyilvános kulcsú titkosítást használ, és két részből áll:
+
+- A **nyilvános kulcs** a webhelyhez kerül. Ha ez ki is szivárog, önmagában használhatatlan.
+- A **privát kulcs** az eszközödön vagy a jelszókezelődben marad, és soha nem kerül elküldésre a webhelynek.
+
+Bejelentkezéskor a webhely küld egy „kihívást”, az eszközöd aláírja a privát kulccsal, a webhely pedig a nyilvános kulccsal ellenőrzi az aláírást. Mivel nincs közös titok, az a támadó, aki ellopja a webhely adatbázisát, még mindig nem tud belépni a nevedben.
+
+## Miért biztonságosabb a jelszónál?
+
+1. **Adathalászat-álló:** egy hozzáférési kulcs csak azon a domainen működik, amelyhez létrehozták. Nem tudod „véletlenül” átadni egy hamis weboldalnak.
+2. **Lehetetlen kitalálni:** semmi nincs benne, amit ember talált volna ki.
+3. **Sosem kerül újrahasznosításra:** minden egyes webhelyhez külön kulcs jön létre.
+
+<Callout>
+A hozzáférési kulcsok sokkal biztonságosabbak a jelszavaknál, de még nem minden oldal támogatja őket. Egy ideig mindkettőt párhuzamosan fogjuk használni.
+</Callout>
+
+## Hol tárolódnak a hozzáférési kulcsaim?
+
+Ez attól függ, milyen alkalmazást használsz. Az Open Password létrehozza a hozzáférési kulcsokat, bejelentkezik velük, és a jelszavaid mellett, ugyanabban a széfben őrzi őket. A széf az eszközödön titkosítva készül el, és ott él, ahol te választod: a böngésződben, egy privát GitHub- vagy GitLab-tárolóban, a saját WebDAV-szervereden vagy az asztali alkalmazásban.
+
+## Összefoglalás
+
+A hozzáférési kulcs jelszó nélküli, adathalászatnak ellenálló bejelentkezési mód. Ha azokon a webhelyeken áttérsz rá, amelyek támogatják, az az egyik legegyszerűbb módja a fiókjaid védelmének.

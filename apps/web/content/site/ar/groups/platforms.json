@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "المنصات",
+  "menuIntro": "في المتصفح وعلى هاتفك وعلى حاسوبك.",
+  "metaTitle": "المنصات: المتصفح وAndroid وiOS وسطح المكتب | Open Password",
+  "metaDescription": "يعمل Open Password كإضافة لمتصفحات Chrome وEdge وBrave، وتطبيق لنظامي Android وiOS، وتطبيق لسطح المكتب. متاح بـ 52 لغة.",
+  "h1": "معك في كل مكان.",
+  "lead": "إضافة لمتصفحات Chrome وEdge وBrave، وتطبيق لنظامي Android وiOS، وتطبيق لسطح المكتب. بـ 52 لغة.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "إضافة المتصفح",
+      "short": "لمتصفحات Chrome وEdge وBrave.",
+      "metaTitle": "إضافة مدير كلمات المرور لـ Chrome وEdge وBrave | Open Password",
+      "metaDescription": "تعمل إضافة Open Password للمتصفح على Chrome وEdge وBrave. تعبّئ حسابك في صفحات تسجيل الدخول وتقترح كلمات مرور قوية في نماذج التسجيل.",
+      "h1": "في متصفحك، عند كل تسجيل دخول.",
+      "lead": "تعمل إضافة Open Password على Chrome وEdge وBrave.",
+      "sections": [
+        {
+          "h": "في صفحات الدخول والتسجيل",
+          "p": "في صفحات تسجيل الدخول تعبّئ الإضافة حسابك عبر بطاقة صغيرة وتقترح حفظ عمليات الدخول الجديدة. وفي نماذج التسجيل تقترح كلمة مرور قوية."
+        },
+        {
+          "h": "مفاتيح المرور والمصادقة الثنائية",
+          "p": "تنشئ الإضافة مفاتيح المرور وتسجّل بها الدخول. ويمكنها أيضًا إضافة رموز المصادقة الثنائية من رمز QR في الصفحة."
+        },
+        {
+          "h": "أين تبقى خزنتك",
+          "p": "مع الإضافة يمكنك حفظ خزنتك في هذا المتصفح فقط، أو في مستودع خاص، أو على خادم WebDAV الخاص بك."
+        }
+      ],
+      "faq": [
+        [
+          "هل يدعم Firefox؟",
+          "الإضافة متاحة حاليًا لمتصفحات Chrome وEdge وBrave."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "يُفتح ببصمة الإصبع ويرتبط بالتعبئة التلقائية.",
+      "metaTitle": "مدير كلمات المرور لنظام Android | Open Password",
+      "metaDescription": "يُفتح تطبيق Open Password لنظام Android ببصمة الإصبع ويرتبط بالتعبئة التلقائية في هاتفك. مجاني ومفتوح المصدر.",
+      "h1": "بلمسة واحدة على Android.",
+      "lead": "يُفتح تطبيق Android ببصمة الإصبع ويرتبط بالتعبئة التلقائية في هاتفك.",
+      "sections": [
+        {
+          "h": "الفتح ببصمة الإصبع",
+          "p": "تفتح خزنتك ببصمة الإصبع، دون الحاجة إلى كتابة كلمة المرور الرئيسية في كل مرة."
+        },
+        {
+          "h": "التعبئة التلقائية داخل التطبيقات",
+          "p": "يرتبط Open Password بميزة التعبئة التلقائية في هاتفك، فتستخدم الخزنة نفسها في شاشات تسجيل الدخول داخل تطبيقاتك."
+        },
+        {
+          "h": "الخزنة نفسها على كل جهاز",
+          "p": "إذا احتفظت بخزنتك في مستودع أو على خادم WebDAV، يمكنك استخدام الخزنة نفسها على حاسوبك وهاتفك."
+        }
+      ],
+      "faq": [
+        [
+          "هل تطبيق Android مدفوع؟",
+          "لا، هو مجاني ومفتوح المصدر."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "يُفتح بـ Face ID ويرتبط بالتعبئة التلقائية.",
+      "metaTitle": "مدير كلمات المرور لهواتف iPhone | Open Password",
+      "metaDescription": "يُفتح تطبيق Open Password لنظام iOS بـ Face ID ويرتبط بالتعبئة التلقائية في iPhone. مجاني ومفتوح المصدر.",
+      "h1": "الفتح عبر Face ID على iPhone.",
+      "lead": "يُفتح تطبيق iOS بـ Face ID ويرتبط بالتعبئة التلقائية في هاتفك.",
+      "sections": [
+        {
+          "h": "الفتح عبر Face ID",
+          "p": "تفتح خزنتك عبر Face ID، دون الحاجة إلى كتابة كلمة المرور الرئيسية في كل مرة."
+        },
+        {
+          "h": "التعبئة التلقائية داخل التطبيقات",
+          "p": "يرتبط Open Password بميزة التعبئة التلقائية في iPhone، فتستخدم الخزنة نفسها في Safari وداخل التطبيقات."
+        },
+        {
+          "h": "الخزنة نفسها على كل جهاز",
+          "p": "إذا احتفظت بخزنتك في مستودع أو على خادم WebDAV، يمكنك استخدام الخزنة نفسها على حاسوبك وهاتفك."
+        }
+      ],
+      "faq": [
+        [
+          "هل تطبيق iOS مدفوع؟",
+          "لا، هو مجاني ومفتوح المصدر."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "تطبيق سطح المكتب",
+      "short": "احتفظ بخزنتك على حاسوبك.",
+      "metaTitle": "تطبيق مدير كلمات المرور لسطح المكتب | Open Password",
+      "metaDescription": "يحفظ تطبيق Open Password لسطح المكتب خزنتك على حاسوبك. مجاني ومفتوح المصدر وبلا خادم.",
+      "h1": "على حاسوبك، خزنتك الخاصة.",
+      "lead": "يحفظ تطبيق سطح المكتب خزنتك على حاسوبك.",
+      "sections": [
+        {
+          "h": "محفوظة على حاسوبك",
+          "p": "تطبيق سطح المكتب خيار تخزين لخزنتك: تبقى الخزنة على حاسوبك، مشفّرة."
+        },
+        {
+          "h": "جنبًا إلى جنب مع الخزائن الأخرى",
+          "p": "يمكنك استخدام خزنتك على سطح المكتب جنبًا إلى جنب مع الخزائن المحفوظة في مستودع أو على خادم WebDAV."
+        },
+        {
+          "h": "مجاني ومفتوح المصدر",
+          "p": "تطبيق سطح المكتب مرخّص برخصة MIT أيضًا، بلا إعلانات أو متتبعات أو جمع للبيانات."
+        }
+      ],
+      "faq": [
+        [
+          "هل تطبيق سطح المكتب مدفوع؟",
+          "لا، هو مجاني ومفتوح المصدر."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

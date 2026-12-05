@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Tietoturva",
+  "menuIntro": "Pääsalasanasi ei koskaan poistu laitteeltasi.",
+  "metaTitle": "Tietoturva ja salaus | Open Password",
+  "metaDescription": "Open Password salaa holvisi AES-256-GCM:llä ja johtaa avaimen PBKDF2:lla 600 000 kierroksella. Ei palvelinta, ei tiliä. Kukaan muu kuin sinä ei voi avata sitä.",
+  "h1": "Avain on sinulla, holvi pysyy lukittuna.",
+  "lead": "Holvisi salataan laitteellasi pääsalasanastasi johdetulla avaimella. Vasta sen jälkeen se tallennetaan minnekään.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Salaus",
+      "short": "AES-256-GCM ja PBKDF2 600 000 kierroksella.",
+      "metaTitle": "AES-256-GCM-salaus ja PBKDF2 | Open Password",
+      "metaDescription": "Open Password salaa holvisi AES-256-GCM:llä. Avain johdetaan pääsalasanastasi PBKDF2:lla 600 000 kierroksella laitteellasi ennen tallennusta.",
+      "h1": "Salaa ensin, tallenna sitten.",
+      "lead": "Holvisi salataan laitteellasi pääsalasanastasi johdetulla avaimella. Vasta sen jälkeen se tallennetaan minnekään.",
+      "sections": [
+        {
+          "h": "Avain: PBKDF2, 600 000 kierrosta",
+          "p": "Pääsalasanaasi ei käytetä suoraan avaimena. Siitä johdetaan avain PBKDF2:lla 600 000 kierroksella. Nämä kierrokset tekevät jokaisesta arvauksesta hidasta ja kallista jokaiselle, joka yrittää selvittää pääsalasanasi."
+        },
+        {
+          "h": "Holvi: AES-256-GCM",
+          "p": "Holvi salataan tällä avaimella käyttäen AES-256-GCM:ää. GCM-tila tarkistaa myös, onko salattua tietoa muutettu, joten holvin peukalointi huomataan."
+        },
+        {
+          "h": "Salaus tapahtuu laitteellasi",
+          "p": "Kaikki tämä tapahtuu laitteellasi. Tallennuspaikkaan lähtevät vain salatut tiedostot, olipa kyseessä selain tai oma palvelimesi."
+        }
+      ],
+      "faq": [
+        [
+          "Tallennetaanko pääsalasanani jonnekin?",
+          "Ei. Pääsalasanasi ei koskaan poistu laitteeltasi eikä sitä tallenneta minnekään."
+        ],
+        [
+          "Mitä varten 600 000 PBKDF2-kierrosta ovat?",
+          "Ne hidastavat avaimen johtamista tarkoituksella, mikä tekee pääsalasanan löytämisestä yrityksen ja erehdyksen kautta paljon vaikeampaa."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Palvelimeton rakenne",
+      "short": "Ei palvelinta, ei tiliä, kukaan ei voi avata sitä.",
+      "metaTitle": "Palvelimeton salasanojen hallinta | Open Password",
+      "metaDescription": "Open Passwordin taustalla ei ole palvelinta eikä tilijärjestelmää. Pääsalasanasi ei poistu laitteeltasi, eikä kukaan muu kuin sinä voi avata holviasi, ei edes kehittäjä.",
+      "h1": "Ei palvelinta. Ei tiliä. Vain sinä.",
+      "lead": "Open Passwordin taustalla ei ole palvelinta eikä tilijärjestelmää. Siksi kukaan muu kuin sinä ei voi avata holviasi, ei edes kehittäjä.",
+      "sections": [
+        {
+          "h": "Et luo tiliä",
+          "p": "Sinun ei tarvitse rekisteröityä käyttääksesi Open Passwordia. Asetat pääsalasanan, ja holvisi avautuu sillä."
+        },
+        {
+          "h": "Kehittäjäkään ei voi avata sitä",
+          "p": "Pääsalasanasi ei koskaan poistu laitteeltasi eikä sitä tallenneta minnekään, joten holvisi avain on vain sinulla. Kehittäjällä ei ole holvia, jonka hän voisi avata."
+        },
+        {
+          "h": "Tällä on hintansa",
+          "p": "Jos unohdat pääsalasanasi, holviasi ei voi palauttaa millään tavalla. Palautussähköpostia tai tukipuhelinta ei ole, joten suosittelemme kirjoittamaan pääsalasanasi muistiin jonnekin turvalliseen paikkaan."
+        }
+      ],
+      "faq": [
+        [
+          "Mitä tapahtuu, jos unohdan pääsalasanani?",
+          "Holviasi ei voi palauttaa. Pääsalasanaasi ei tallenneta minnekään, joten kukaan ei voi nollata sitä."
+        ],
+        [
+          "Pitääkö minun luoda tili?",
+          "Ei. Taustalla ei ole palvelinta eikä tilijärjestelmää."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Avoin lähdekoodi",
+      "short": "MIT-lisensoitu. Ei mainoksia, seurantaa eikä tietojen keräämistä.",
+      "metaTitle": "Avoimen lähdekoodin salasanojen hallinta (MIT) | Open Password",
+      "metaDescription": "Open Password on MIT-lisensoitu avoimen lähdekoodin salasanojen hallinta. Ei mainoksia, seurantaa eikä tietojen keräämistä. Kuka tahansa voi tarkastaa koodin.",
+      "h1": "Avoin lähdekoodi. Ei mainoksia. Ei seurantaa.",
+      "lead": "Open Password on avointa lähdekoodia MIT-lisenssillä: ei mainoksia, seurantaa eikä tietojen keräämistä.",
+      "sections": [
+        {
+          "h": "Kuka tahansa voi nähdä koodin",
+          "p": "Avoin lähdekoodi tarkoittaa, että kuka tahansa voi tutkia, miten Open Password toimii. Sinä tai joku, johon luotat, voitte tarkistaa, että salaus tekee sen mitä luvataan."
+        },
+        {
+          "h": "MIT-lisenssi",
+          "p": "MIT on yksi sallivimmista avoimen lähdekoodin lisensseistä. Voit käyttää, muokata ja jakaa koodia."
+        },
+        {
+          "h": "Ei mainoksia, seurantaa eikä tietojen keräämistä",
+          "p": "Open Password ei seuraa sinua, ei kerää käyttötietoja eikä näytä mainoksia. Se on ilmainen."
+        }
+      ],
+      "faq": [
+        [
+          "Onko Open Password oikeasti ilmainen?",
+          "Kyllä. Se on MIT-lisensoitu avoimen lähdekoodin projekti, eikä siinä ole mainoksia, seurantaa eikä tietojen keräämistä."
+        ],
+        [
+          "Missä voin nähdä lähdekoodin?",
+          "Lähdekoodi on avoin. Pääset siihen sivustolla olevan GitHub-linkin kautta."
+        ]
+      ]
+    }
+  ]
+}

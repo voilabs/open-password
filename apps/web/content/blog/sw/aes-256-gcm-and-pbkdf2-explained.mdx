@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM na PBKDF2: jinsi usimbaji fiche unaolinda hazina yako unavyofanya kazi"
+description: "Jinsi nenosiri lako kuu linavyokuwa ufunguo, mizunguko 600,000 ni ya nini, na jinsi AES-256-GCM inavyolinda hazina yako, kwa lugha rahisi."
+date: 2026-11-03
+tags: [usimbaji fiche, usalama, kiufundi]
+---
+
+Vidhibiti vya manenosiri mara nyingi hutangazwa kwa kauli kama "usimbaji fiche wa kiwango cha kijeshi", bila maelezo mengi kuhusu maana yake. Hivi ndivyo Open Password inavyolinda hazina yako, kwa hatua mbili: kwanza ufunguo huundwa, kisha hazina husimbwa kwa njia fiche.
+
+## Hatua ya 1: kubadilisha nenosiri kuu kuwa ufunguo (PBKDF2)
+
+Nenosiri lako kuu halitumiki moja kwa moja kama ufunguo wa usimbaji fiche. Kwanza hubadilishwa kuwa ufunguo kwa kutumia algoriti inayoitwa PBKDF2. PBKDF2 hurudia kazi hii kimakusudi **mara nyingi**; katika Open Password idadi hiyo ni **mizunguko 600,000**.
+
+Kwa nini mingi hivyo? Mshambulizi akipata faili ya hazina yako, anachoweza kufanya ni kujaribu kukisia nenosiri lako kuu. Kwa mizunguko 600,000 ya kazi kwa kila jaribio la kukisia, idadi ya makisio anayoweza kufanya kila sekunde hushuka sana. Kwako wewe, ni uchelewesho mdogo mno usioweza kuuhisi unapofungua hazina yako.
+
+<Callout>
+OWASP inapendekeza angalau mizunguko 600,000 kwa PBKDF2-HMAC-SHA256. Mizunguko hupunguza kasi ya shambulio, lakini haiwezi kuokoa nenosiri kuu dhaifu peke yake; nenosiri lako kuu bado linahitaji kuwa refu.
+</Callout>
+
+## Hatua ya 2: kusimba hazina kwa njia fiche (AES-256-GCM)
+
+Kwa ufunguo ulioundwa, hazina husimbwa kwa njia fiche kwa kutumia **AES-256-GCM**:
+
+- **AES** ndiyo kiwango cha usimbaji fiche kinachotumika zaidi ulimwenguni.
+- **256** ni urefu wa ufunguo (biti 256). Kwa tunachojua leo, kuuvunja kwa kujaribu kila uwezekano (brute force) hakuwezekani kivitendo.
+- Hali ya **GCM**, mbali na kusimba data kwa njia fiche, **hukagua pia kama imebadilishwa**. Mtu akichezea hazina iliyosimbwa kwa njia fiche, jambo hilo hugundulika unapofungua hazina.
+
+## Yote hufanyika kwenye kifaa chako
+
+Hatua zote mbili hufanyika kwenye kifaa chako. Ni faili zilizosimbwa kwa njia fiche pekee ndizo zinazoenda kwenye hifadhi, iwe ni kivinjari chako, GitHub au seva yako mwenyewe. Nenosiri lako kuu haliondoki kwenye kifaa chako kamwe na halihifadhiwi popote.
+
+## Muhtasari
+
+PBKDF2 hufanya kukisia nenosiri lako kuu kuwe polepole, na AES-256-GCM hufanya hazina yako isisomeke na ionyeshe wazi ikichezewa. Kwa pamoja zinahakikisha hakuna mtu mwingine isipokuwa wewe anayeweza kuifungua.

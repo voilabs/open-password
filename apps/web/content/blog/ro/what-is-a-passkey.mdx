@@ -1,0 +1,39 @@
+---
+title: "Ce este o cheie de acces (passkey) și cum funcționează? Scurt ghid pentru conectarea fără parolă"
+description: "O cheie de acces îți permite să te conectezi fără să tastezi o parolă și rezistă la phishing. Iată cum funcționează, de ce este mai sigură și unde este stocată."
+date: 2026-11-24
+tags: [chei de acces, securitate, ghid]
+---
+
+Cheile de acces (passkeys) sunt o metodă de conectare creată pentru a înlocui parolele. Se bazează pe standardul WebAuthn, susținut de FIDO Alliance și de marile companii de tehnologie, iar multe site-uri importante le acceptă deja.
+
+## Pe scurt: ce este o cheie de acces?
+
+O cheie de acces este o cheie digitală pe care o folosești pentru un site **în locul unei parole**. Nu o tastezi, nu o memorezi și nu o notezi. Când te conectezi, dispozitivul tău îți cere să confirmi cu amprenta, recunoașterea facială sau blocarea dispozitivului, iar cheia face restul.
+
+## Cum funcționează?
+
+O cheie de acces folosește criptografia cu cheie publică și are două părți:
+
+- **Cheia publică** este oferită site-ului. Chiar dacă ajunge publică, este inutilă de una singură.
+- **Cheia privată** rămâne pe dispozitivul tău sau în managerul tău de parole și nu este trimisă niciodată site-ului.
+
+Când te conectezi, site-ul trimite o „provocare”, dispozitivul tău o semnează cu cheia privată, iar site-ul verifică semnătura cu cheia publică. Deoarece nu există un secret partajat, un atacator care fură baza de date a site-ului tot nu se poate conecta în locul tău.
+
+## De ce este mai sigură decât o parolă?
+
+1. **Rezistentă la phishing:** o cheie de acces funcționează doar pe domeniul pentru care a fost creată. Nu o poți preda unui site fals „din greșeală”.
+2. **Imposibil de ghicit:** nimic din ea nu a fost inventat de o persoană.
+3. **Niciodată refolosită:** se creează o cheie separată pentru fiecare site.
+
+<Callout>
+Cheile de acces sunt mult mai sigure decât parolele, dar nu toate site-urile le acceptă încă. Vom continua să le folosim pe amândouă în paralel o vreme.
+</Callout>
+
+## Unde sunt stocate cheile mele de acces?
+
+Asta depinde de aplicația pe care o folosești. Open Password creează chei de acces, se conectează cu ele și le păstrează lângă parolele tale, în același seif. Seiful este criptat pe dispozitivul tău și stă unde alegi tu: în browserul tău, într-un depozit privat GitHub sau GitLab, pe propriul tău server WebDAV sau în aplicația desktop.
+
+## Rezumat
+
+O cheie de acces este o metodă de conectare fără parolă și rezistentă la phishing. Trecerea la chei de acces pe site-urile care le acceptă este unul dintre cele mai simple moduri de a-ți face conturile mai sigure.

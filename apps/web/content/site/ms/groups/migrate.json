@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Panduan perpindahan",
+  "menuIntro": "Berpindah daripada pengurus kata laluan lama anda dalam beberapa minit.",
+  "metaTitle": "Panduan bertukar pengurus kata laluan | Open Password",
+  "metaDescription": "Bagaimanakah cara bertukar daripada Bitwarden, Proton Pass, Chrome atau Edge ke Open Password? Panduan perpindahan langkah demi langkah.",
+  "h1": "Berpindah daripada pengurus kata laluan lama anda.",
+  "lead": "Open Password mengimport daripada Bitwarden, Proton Pass, Chrome dan Edge. Panduan langkah demi langkah untuk setiap satunya.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Bertukar daripada Bitwarden",
+      "short": "Pindahkan entri Bitwarden anda ke Open Password.",
+      "metaTitle": "Alternatif Bitwarden: bertukar daripada Bitwarden ke Open Password",
+      "metaDescription": "Bagaimanakah cara memindahkan kata laluan Bitwarden anda yang disimpan ke Open Password? Eksport, import dan padamkan fail yang dieksport. Percuma, sumber terbuka dan tanpa pelayan.",
+      "h1": "Bertukar daripada Bitwarden ke Open Password.",
+      "lead": "Open Password boleh mengimport entri Bitwarden anda. Pertukaran ini mengambil tiga langkah.",
+      "sections": [
+        {
+          "h": "1. Eksport daripada Bitwarden",
+          "p": "Gunakan pilihan eksport Bitwarden untuk menyimpan kata laluan anda ke dalam fail. Fail ini biasanya tidak disulitkan, jadi simpannya di tempat yang selamat."
+        },
+        {
+          "h": "2. Import ke dalam Open Password",
+          "p": "Dalam bahagian import Open Password, pilih Bitwarden sebagai sumber dan pilih fail yang anda eksport. Entri anda ditambahkan ke peti besi anda dan disulitkan pada peranti anda."
+        },
+        {
+          "h": "3. Padamkan fail yang dieksport",
+          "p": "Apabila import selesai, ingat untuk memadamkan fail eksport yang tidak disulitkan itu daripada komputer anda."
+        }
+      ],
+      "faq": [
+        [
+          "Adakah semua entri Bitwarden saya akan dipindahkan?",
+          "Open Password menyokong pengimportan daripada Bitwarden. Kami mengesyorkan menyemak beberapa entri selepas import."
+        ],
+        [
+          "Perlukah saya memadamkan aplikasi lama selepas bertukar?",
+          "Setelah anda pasti entri anda telah sampai ke dalam Open Password, anda boleh memadamkan data anda daripada aplikasi lama."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Bertukar daripada Proton Pass",
+      "short": "Pindahkan entri Proton Pass anda ke Open Password.",
+      "metaTitle": "Alternatif Proton Pass: bertukar daripada Proton Pass ke Open Password",
+      "metaDescription": "Bagaimanakah cara memindahkan kata laluan Proton Pass anda yang disimpan ke Open Password? Eksport, import dan padamkan fail yang dieksport. Percuma, sumber terbuka dan tanpa pelayan.",
+      "h1": "Bertukar daripada Proton Pass ke Open Password.",
+      "lead": "Open Password boleh mengimport entri Proton Pass anda. Pertukaran ini mengambil tiga langkah.",
+      "sections": [
+        {
+          "h": "1. Eksport daripada Proton Pass",
+          "p": "Gunakan pilihan eksport Proton Pass untuk menyimpan kata laluan anda ke dalam fail. Fail ini biasanya tidak disulitkan, jadi simpannya di tempat yang selamat."
+        },
+        {
+          "h": "2. Import ke dalam Open Password",
+          "p": "Dalam bahagian import Open Password, pilih Proton Pass sebagai sumber dan pilih fail yang anda eksport. Entri anda ditambahkan ke peti besi anda dan disulitkan pada peranti anda."
+        },
+        {
+          "h": "3. Padamkan fail yang dieksport",
+          "p": "Apabila import selesai, ingat untuk memadamkan fail eksport yang tidak disulitkan itu daripada komputer anda."
+        }
+      ],
+      "faq": [
+        [
+          "Adakah semua entri Proton Pass saya akan dipindahkan?",
+          "Open Password menyokong pengimportan daripada Proton Pass. Kami mengesyorkan menyemak beberapa entri selepas import."
+        ],
+        [
+          "Perlukah saya memadamkan aplikasi lama selepas bertukar?",
+          "Setelah anda pasti entri anda telah sampai ke dalam Open Password, anda boleh memadamkan data anda daripada aplikasi lama."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Bertukar daripada Chrome",
+      "short": "Pindahkan entri Chrome anda ke Open Password.",
+      "metaTitle": "Alternatif Chrome: bertukar daripada Chrome ke Open Password",
+      "metaDescription": "Bagaimanakah cara memindahkan kata laluan Chrome anda yang disimpan ke Open Password? Eksport, import dan padamkan fail yang dieksport. Percuma, sumber terbuka dan tanpa pelayan.",
+      "h1": "Bertukar daripada Chrome ke Open Password.",
+      "lead": "Open Password boleh mengimport entri Chrome anda. Pertukaran ini mengambil tiga langkah.",
+      "sections": [
+        {
+          "h": "1. Eksport daripada Chrome",
+          "p": "Gunakan pilihan eksport Chrome untuk menyimpan kata laluan anda ke dalam fail. Fail ini biasanya tidak disulitkan, jadi simpannya di tempat yang selamat."
+        },
+        {
+          "h": "2. Import ke dalam Open Password",
+          "p": "Dalam bahagian import Open Password, pilih Chrome sebagai sumber dan pilih fail yang anda eksport. Entri anda ditambahkan ke peti besi anda dan disulitkan pada peranti anda."
+        },
+        {
+          "h": "3. Padamkan fail yang dieksport",
+          "p": "Apabila import selesai, ingat untuk memadamkan fail eksport yang tidak disulitkan itu daripada komputer anda."
+        }
+      ],
+      "faq": [
+        [
+          "Adakah semua entri Chrome saya akan dipindahkan?",
+          "Open Password menyokong pengimportan daripada Chrome. Kami mengesyorkan menyemak beberapa entri selepas import."
+        ],
+        [
+          "Perlukah saya memadamkan aplikasi lama selepas bertukar?",
+          "Setelah anda pasti entri anda telah sampai ke dalam Open Password, anda boleh memadamkan data anda daripada aplikasi lama."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Bertukar daripada Edge",
+      "short": "Pindahkan entri Edge anda ke Open Password.",
+      "metaTitle": "Alternatif Edge: bertukar daripada Edge ke Open Password",
+      "metaDescription": "Bagaimanakah cara memindahkan kata laluan Edge anda yang disimpan ke Open Password? Eksport, import dan padamkan fail yang dieksport. Percuma, sumber terbuka dan tanpa pelayan.",
+      "h1": "Bertukar daripada Edge ke Open Password.",
+      "lead": "Open Password boleh mengimport entri Edge anda. Pertukaran ini mengambil tiga langkah.",
+      "sections": [
+        {
+          "h": "1. Eksport daripada Edge",
+          "p": "Gunakan pilihan eksport Edge untuk menyimpan kata laluan anda ke dalam fail. Fail ini biasanya tidak disulitkan, jadi simpannya di tempat yang selamat."
+        },
+        {
+          "h": "2. Import ke dalam Open Password",
+          "p": "Dalam bahagian import Open Password, pilih Edge sebagai sumber dan pilih fail yang anda eksport. Entri anda ditambahkan ke peti besi anda dan disulitkan pada peranti anda."
+        },
+        {
+          "h": "3. Padamkan fail yang dieksport",
+          "p": "Apabila import selesai, ingat untuk memadamkan fail eksport yang tidak disulitkan itu daripada komputer anda."
+        }
+      ],
+      "faq": [
+        [
+          "Adakah semua entri Edge saya akan dipindahkan?",
+          "Open Password menyokong pengimportan daripada Edge. Kami mengesyorkan menyemak beberapa entri selepas import."
+        ],
+        [
+          "Perlukah saya memadamkan aplikasi lama selepas bertukar?",
+          "Setelah anda pasti entri anda telah sampai ke dalam Open Password, anda boleh memadamkan data anda daripada aplikasi lama."
+        ]
+      ]
+    }
+  ]
+}

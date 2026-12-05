@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "Szerkesztés"
+  },
+  "genLength": {
+    "message": "Hossz"
+  },
+  "settingsHeading": {
+    "message": "Beállítások"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Kliensoldali zéró tudású jelszókezelő GitHub-szinkronizálással és TOTP-vel."
+  },
+  "cmdOpenPopup": {
+    "message": "Open Password megnyitása"
+  },
+  "cmdQuickAutofill": {
+    "message": "Automatikus kitöltés az aktív lapon"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Beállítások"
+  },
+  "cancel": {
+    "message": "Mégse"
+  },
+  "ok": {
+    "message": "OK"
+  },
+  "close": {
+    "message": "Bezárás"
+  },
+  "closeWithEsc": {
+    "message": "Bezárás (Esc)"
+  },
+  "show": {
+    "message": "Megjelenítés"
+  },
+  "hide": {
+    "message": "Elrejtés"
+  },
+  "copy": {
+    "message": "Másolás"
+  },
+  "copied": {
+    "message": "Másolva"
+  },
+  "save": {
+    "message": "Mentés"
+  },
+  "update": {
+    "message": "Frissítés"
+  },
+  "edit": {
+    "message": "Szerkesztés"
+  },
+  "delete": {
+    "message": "Törlés"
+  },
+  "reset": {
+    "message": "Visszaállítás"
+  },
+  "unlock": {
+    "message": "Feloldás"
+  },
+  "fill": {
+    "message": "Kitöltés"
+  },
+  "signIn": {
+    "message": "Bejelentkezés"
+  },
+  "useThisPassword": {
+    "message": "Jelszó használata"
+  },
+  "regenerate": {
+    "message": "Újragenerálás"
+  },
+  "excludeAmbiguous": {
+    "message": "Összetéveszthető karakterek nélkül"
+  },
+  "passwordStrengthAria": {
+    "message": "Jelszó erőssége: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Nagyon gyenge"
+  },
+  "strengthWeak": {
+    "message": "Gyenge"
+  },
+  "strengthMedium": {
+    "message": "Közepes"
+  },
+  "strengthStrong": {
+    "message": "Erős"
+  },
+  "strengthVeryStrong": {
+    "message": "Nagyon erős"
+  },
+  "entropyBits": {
+    "message": "~$1 bit"
+  },
+  "inlineNoFields": {
+    "message": "Ezen az oldalon nincs kitölthető mező."
+  },
+  "inlineFilled": {
+    "message": "Kitöltve"
+  },
+  "inlineTotpCopied": {
+    "message": "2FA-kód a vágólapra másolva"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · feloldás"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 fiók"
+  },
+  "inlineNoUsername": {
+    "message": "(nincs felhasználónév)"
+  },
+  "inlineHideForSession": {
+    "message": "Ne mutassa a(z) $1 oldalon ebben a munkamenetben"
+  },
+  "inlineOtherAccounts": {
+    "message": "További fiókok ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Jelszó frissítve"
+  },
+  "inlineSavedToVault": {
+    "message": "Mentve a széfbe"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Frissíti a jelszót?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Menti a jelszót?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Mesterjelszó a mentéshez"
+  },
+  "inlineNeverOnSite": {
+    "message": "Soha ezen az oldalon"
+  },
+  "inlineNotNow": {
+    "message": "Most nem"
+  },
+  "genNoPasswordField": {
+    "message": "A jelszómező nem található."
+  },
+  "genTitle": {
+    "message": "Erős jelszó javaslat"
+  },
+  "genSubCopy": {
+    "message": "Kitölti, a vágólapra másolja és regisztrációkor menti"
+  },
+  "genSubNoCopy": {
+    "message": "Kitölti és regisztrációkor menti"
+  },
+  "genUsePasswordTitle": {
+    "message": "Jelszó használata"
+  },
+  "genFilled": {
+    "message": "Kitöltve"
+  },
+  "genFilledAndCopied": {
+    "message": "Kitöltve és másolva"
+  },
+  "genUse": {
+    "message": "Használat"
+  },
+  "otpClickToFill": {
+    "message": "Kattintson a kitöltéshez"
+  },
+  "otpNoCodeField": {
+    "message": "Az oldalon nem található kódmező."
+  },
+  "otpFilled": {
+    "message": "Kód kitöltve"
+  },
+  "otpTitle": {
+    "message": "Kétlépcsős azonosítási kód"
+  },
+  "otpMasterPwToView": {
+    "message": "Mesterjelszó a kód megtekintéséhez"
+  },
+  "pkSavedToVault": {
+    "message": "Hozzáférési kulcs mentve a széfbe"
+  },
+  "pkSignedIn": {
+    "message": "Bejelentkezve hozzáférési kulccsal"
+  },
+  "pkSavePrompt": {
+    "message": "Menti a hozzáférési kulcsot?"
+  },
+  "pkSignInTitle": {
+    "message": "Bejelentkezés hozzáférési kulccsal"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · széf zárolva"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Mesterjelszó"
+  },
+  "pkSaveDescription": {
+    "message": "A hozzáférési kulcs titkosítva a széfbe kerül, és szinkronizálódik az összes eszközén."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Másik eszköz használata"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "A széfben nincs hozzáférési kulcs ehhez az oldalhoz."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Másik eszköz vagy biztonsági kulcs használata"
+  },
+  "totpSecondsLeft": {
+    "message": "$1 másodperc van hátra"
+  },
+  "totpSecondsShort": {
+    "message": "$1 mp"
+  },
+  "totpCopyCode": {
+    "message": "2FA-kód másolása"
+  },
+  "storageLocalTitle": {
+    "message": "Ez az eszköz"
+  },
+  "storageLocalSub": {
+    "message": "Nincs szinkronizálás"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Privát tároló"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / saját szerver"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Asztali"
+  },
+  "storageDesktopSub": {
+    "message": "Szinkronizálás helyi szerverrel"
+  },
+  "storageLocalNotice": {
+    "message": "A széf csak ebben a böngészőben tárolódik titkosítva. Nem szinkronizálódik más eszközökre; a böngészőadatok törlése a széfet is törli."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Privát tároló"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Részletes token"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: olvasás és írás"
+  },
+  "storageBranchLabel": {
+    "message": "Ág"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "GitLab-cím"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Privát projekt"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Projekt-hozzáférési token"
+  },
+  "storageGitlabTokenHint": {
+    "message": "api hatókör, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "Mappa címe"
+  },
+  "storageUsernameLabel": {
+    "message": "Felhasználónév"
+  },
+  "storagePasswordLabel": {
+    "message": "Jelszó"
+  },
+  "storageWebdavPassHint": {
+    "message": "lehetőleg alkalmazásjelszó"
+  },
+  "storageDesktopNotice": {
+    "message": "Ha az asztali alkalmazás zárva van, a helyi titkosított gyorsítótárral működik tovább; megnyitáskor automatikusan szinkronizál."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "Helyi szerver címe"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Párosítási token"
+  },
+  "storageOptionalHint": {
+    "message": "nem kötelező"
+  },
+  "storageCurrentBadge": {
+    "message": "Jelenlegi"
+  },
+  "storageOriginDenied": {
+    "message": "Hozzáférés megtagadva: $1."
+  },
+  "storageChangeTitle": {
+    "message": "Tárhely módosítása"
+  },
+  "storageCurrentLabel": {
+    "message": "Jelenlegi:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Széf áthelyezése ide: $1?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "A szinkronizálás kikapcsol; a széf csak ezen az eszközön marad. A régi tárhelyen lévő titkosított másolat nem törlődik."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Minden titkosított elem feltöltődik az új tárhelyre. A régi másolat nem törlődik; a többi eszközt az új tárhelyhez kell csatlakoztatni."
+  },
+  "storageMoveAction": {
+    "message": "Áthelyezés"
+  },
+  "storageMasterPwHint": {
+    "message": "megerősítéshez"
+  },
+  "storageMoving": {
+    "message": "Áthelyezés…"
+  },
+  "storageMoveButton": {
+    "message": "Széf áthelyezése"
+  },
+  "resetDeviceTitle": {
+    "message": "Visszaállítja ezt az eszközt?"
+  },
+  "resetDeviceMsg": {
+    "message": "Az eszköz helyi gyorsítótára és beállításai törlődnek. A távoli tárhelyen lévő széfet ez nem érinti; ugyanazokkal a beállításokkal és mesterjelszóval újra csatlakozhat."
+  },
+  "vaultLocked": {
+    "message": "Széf zárolva"
+  },
+  "desktopOnline": {
+    "message": "● Asztali szerver csatlakoztatva"
+  },
+  "desktopOffline": {
+    "message": "○ Asztali offline (helyi gyorsítótár)"
+  },
+  "derivingKey": {
+    "message": "Kulcs előállítása (600 000 PBKDF2-kör)…"
+  },
+  "resetThisDevice": {
+    "message": "Eszköz visszaállítása"
+  },
+  "setupPasswordsMismatch": {
+    "message": "A jelszavak nem egyeznek."
+  },
+  "setupZeroKnowledge": {
+    "message": "Nulla tudású jelszókezelő"
+  },
+  "setupStorageLocation": {
+    "message": "Tárolás helye"
+  },
+  "setupCryptoNote": {
+    "message": "Minden adat az Ön eszközén titkosítva."
+  },
+  "setupTitle": {
+    "message": "$1 beállítása"
+  },
+  "setupNewVault": {
+    "message": "Új széf"
+  },
+  "setupExistingVault": {
+    "message": "Meglévő széf"
+  },
+  "setupMasterPwHint": {
+    "message": "legalább 12 karakter"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Mesterjelszó (ismét)"
+  },
+  "setupMasterPwWarning": {
+    "message": "A mesterjelszót soha nem küldjük el sehová, és nem állítható vissza. Ha elfelejti, nem fér hozzá az adataihoz."
+  },
+  "setupDerivingKey": {
+    "message": "Kulcs előállítása…"
+  },
+  "setupCreateVault": {
+    "message": "Széf létrehozása"
+  },
+  "setupConnectVault": {
+    "message": "Csatlakozás széfhez"
+  },
+  "healthTitle": {
+    "message": "Jelszó-egészség"
+  },
+  "healthAnalyzedCount": {
+    "message": "$1 jelszavas bejegyzés elemezve"
+  },
+  "healthWeakTitle": {
+    "message": "Gyenge jelszavak ($1)"
+  },
+  "healthNoWeak": {
+    "message": "Nem található gyenge jelszó."
+  },
+  "healthReusedTitle": {
+    "message": "Ismételt jelszavak ($1 csoport)"
+  },
+  "healthNoReused": {
+    "message": "Minden jelszó egyedi."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 fiók ugyanazt a jelszót használja"
+  },
+  "healthMissing2faTitle": {
+    "message": "Hiányzó 2FA ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "Minden fióknak van 2FA-ja vagy hozzáférési kulcsa."
+  },
+  "healthEditArrow": {
+    "message": "Szerkesztés →"
+  },
+  "editorNotTotpQr": {
+    "message": "A talált QR-kód nem 2FA-kód (otpauth)."
+  },
+  "editorNoActiveTab": {
+    "message": "Nem található aktív lap."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Cím"
+  },
+  "editorRemoveFavorite": {
+    "message": "Eltávolítás a kedvencek közül"
+  },
+  "editorAddFavorite": {
+    "message": "Hozzáadás a kedvencekhez"
+  },
+  "editorUsernameLabel": {
+    "message": "Felhasználónév"
+  },
+  "editorGeneratePassword": {
+    "message": "Jelszó generálása"
+  },
+  "editorWebsitesLabel": {
+    "message": "Webhelyek"
+  },
+  "editorWebsitesHint": {
+    "message": "soronként egy cím"
+  },
+  "editorTotpLabel": {
+    "message": "Kétlépcsős azonosítás"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// vagy Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "QR beolvasása a képernyőről"
+  },
+  "editorScanQrPage": {
+    "message": "QR-kód beolvasása az oldalon"
+  },
+  "editorPickQrPage": {
+    "message": "vagy jelölje ki a QR-t az oldalon / rajzoljon köré területet"
+  },
+  "editorNotesLabel": {
+    "message": "Jegyzetek"
+  },
+  "editorAddToVault": {
+    "message": "Hozzáadás a széfhez"
+  },
+  "filterAll": {
+    "message": "Összes elem"
+  },
+  "filterFav": {
+    "message": "Kedvencek"
+  },
+  "filterTotp": {
+    "message": "Kétlépcsős azonosítás"
+  },
+  "filterTrash": {
+    "message": "Kuka"
+  },
+  "sortUpdated": {
+    "message": "Utoljára frissítve"
+  },
+  "sortTitle": {
+    "message": "Név szerint"
+  },
+  "sortCreated": {
+    "message": "Létrehozva"
+  },
+  "relJustNow": {
+    "message": "épp most"
+  },
+  "detailRestore": {
+    "message": "Visszaállítás"
+  },
+  "detailPermanentDelete": {
+    "message": "Végleges törlés"
+  },
+  "detailMore": {
+    "message": "Továbbiak"
+  },
+  "detailCopyPassword": {
+    "message": "Jelszó másolása"
+  },
+  "detailUsername": {
+    "message": "Felhasználónév"
+  },
+  "detailPasskey": {
+    "message": "Hozzáférési kulcs"
+  },
+  "detailTotp": {
+    "message": "Egyszeri kód"
+  },
+  "detailPasswordStrength": {
+    "message": "Jelszó erőssége"
+  },
+  "detailWebsite": {
+    "message": "Webhely"
+  },
+  "detailOpenInNewTab": {
+    "message": "Megnyitás új lapon"
+  },
+  "detailPasswordHistory": {
+    "message": "Jelszóelőzmények ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Kattintson a másoláshoz"
+  },
+  "detailLastModified": {
+    "message": "Utoljára módosítva"
+  },
+  "detailCreated": {
+    "message": "Létrehozva"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "\"$1\" végleges törlése?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "\"$1\" áthelyezése a kukába?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "Az elem véglegesen törlődik. Ez nem vonható vissza."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "Az elem a kukába kerül; később visszaállíthatja vagy véglegesen törölheti."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "Áthelyezés a kukába"
+  },
+  "ctxFillPage": {
+    "message": "Kitöltés az oldalon"
+  },
+  "ctxCopyUsername": {
+    "message": "Felhasználónév másolása"
+  },
+  "ctxCopyTotp": {
+    "message": "2FA-kód másolása"
+  },
+  "ctxOpenSite": {
+    "message": "Webhely megnyitása"
+  },
+  "vaultNewEntry": {
+    "message": "Új elem"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Keresés az elemek között"
+  },
+  "vaultMenu": {
+    "message": "Menü"
+  },
+  "vaultDesktopConnected": {
+    "message": "Asztali csatlakoztatva"
+  },
+  "vaultLastSync": {
+    "message": "Utolsó szinkronizálás: $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Még nincs szinkronizálva"
+  },
+  "vaultSyncNow": {
+    "message": "Szinkronizálás most"
+  },
+  "vaultLock": {
+    "message": "Zárolás"
+  },
+  "vaultSettings": {
+    "message": "Beállítások"
+  },
+  "vaultAutoSubmit": {
+    "message": "Kitöltés után automatikus küldés"
+  },
+  "vaultFilterAria": {
+    "message": "Szűrő"
+  },
+  "vaultTagsGroup": {
+    "message": "Címkék"
+  },
+  "vaultSortAria": {
+    "message": "Rendezés"
+  },
+  "vaultSortTitle": {
+    "message": "Rendezés: $1"
+  },
+  "vaultForThisSite": {
+    "message": "Ehhez az oldalhoz"
+  },
+  "vaultResultsCount": {
+    "message": "Találatok · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Nincs egyező elem"
+  },
+  "vaultNoEntries": {
+    "message": "Még nincsenek elemek"
+  },
+  "vaultTabGenerator": {
+    "message": "Jelszó generálása"
+  },
+  "vaultTabSecurity": {
+    "message": "Biztonság"
+  },
+  "vaultGenSubtitle": {
+    "message": "Az eszközén, kriptográfiai véletlenszerűséggel generálva"
+  },
+  "vaultSelectEntry": {
+    "message": "Válasszon egy elemet"
+  },
+  "vaultOrAddNew": {
+    "message": "vagy adjon hozzá újat a + gombbal"
+  },
+  "optionsCloseTab": {
+    "message": "Lap bezárása"
+  },
+  "settingsBackToVault": {
+    "message": "← Vissza a széfhez"
+  },
+  "settingsTabGeneral": {
+    "message": "Általános"
+  },
+  "settingsTabSecurity": {
+    "message": "Biztonság"
+  },
+  "settingsTabImport": {
+    "message": "Importálás"
+  },
+  "settingsTabExport": {
+    "message": "Exportálás"
+  },
+  "settingsTabStorage": {
+    "message": "Tárhely"
+  },
+  "settingsTabDevice": {
+    "message": "Eszköz"
+  },
+  "autoLockNever": {
+    "message": "Zárolásig (ki)"
+  },
+  "autoLock1m": {
+    "message": "1 perc"
+  },
+  "autoLock5m": {
+    "message": "5 perc"
+  },
+  "autoLock15m": {
+    "message": "15 perc"
+  },
+  "autoLock30m": {
+    "message": "30 perc"
+  },
+  "autoLock60m": {
+    "message": "60 perc"
+  },
+  "clipOff": {
+    "message": "Ki"
+  },
+  "clip15s": {
+    "message": "15 másodperc"
+  },
+  "clip30s": {
+    "message": "30 másodperc"
+  },
+  "clip60s": {
+    "message": "60 másodperc"
+  },
+  "settingsImportEmpty": {
+    "message": "A fájlban nincs importálható elem."
+  },
+  "settingsImportSuccess": {
+    "message": "$1 bejegyzés sikeresen importálva."
+  },
+  "settingsNewPwTooShort": {
+    "message": "Az új mesterjelszónak legalább 12 karakteresnek kell lennie."
+  },
+  "settingsNewPwMismatch": {
+    "message": "Az új jelszavak nem egyeznek."
+  },
+  "settingsRekeySuccess": {
+    "message": "A mesterjelszó frissítve, a széf újratitkosítva."
+  },
+  "settingsResetMsg": {
+    "message": "A böngésző titkosított gyorsítótára és munkamenete törlődik. A távoli tárhelyen (GitHub, GitLab, WebDAV vagy Asztali) lévő széf nem törlődik; helyi széf esetén az elemek véglegesen törlődnek."
+  },
+  "settingsResetConfirm": {
+    "message": "Eszköz visszaállítása"
+  },
+  "settingsLocalVault": {
+    "message": "Helyi széf"
+  },
+  "settingsTheme": {
+    "message": "Téma"
+  },
+  "settingsThemeAuto": {
+    "message": "Automatikus"
+  },
+  "settingsThemeDark": {
+    "message": "Sötét"
+  },
+  "settingsThemeLight": {
+    "message": "Világos"
+  },
+  "settingsAutofill": {
+    "message": "Automatikus kitöltés"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Bejelentkezési adatok kitöltése"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "A mentett felhasználónevek és jelszavak gyors kitöltése az oldalon megjelenő kártyával."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "2FA (TOTP) kitöltése"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Egyszeri kódok automatikus javaslata a kétlépcsős azonosítás mezőiben."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "2FA-kód automatikus másolása"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "Bejelentkezés kitöltése után a 2FA-kód a vágólapra kerül, ha van."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "A felhasználónév és jelszó kitöltése után automatikusan a bejelentkezés gombra kattint."
+  },
+  "settingsAutoSave": {
+    "message": "Automatikus mentés"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Mentési és frissítési kérdés megjelenítése"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Új bejelentkezés vagy jelszóváltozás észlelésekor rákérdez a széfbe mentésre."
+  },
+  "settingsAutoSuggest": {
+    "message": "Jelszójavaslatok"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Jelszó javaslata regisztrációs űrlapokon"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Az erős jelszó generátorkártyájának megjelenítése az új jelszó mezőknél."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Generált jelszó másolása"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Az oldalon lévő generátorral kitöltött jelszavak automatikus másolása a vágólapra."
+  },
+  "settingsPasskeys": {
+    "message": "Hozzáférési kulcsok"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Hozzáférési kulcsok mentése"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Felajánlja a széfbe mentést, amikor egy webhely új hozzáférési kulcsot hoz létre."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Bejelentkezés hozzáférési kulccsal"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Egykattintásos hitelesítés felajánlása a mentett hozzáférési kulcsokkal."
+  },
+  "settingsAppearance": {
+    "message": "Megjelenés"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Webhelyikonok (faviconok) megjelenítése"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "A webhelyek ikonjainak megjelenítése a böngésző helyi gyorsítótárából."
+  },
+  "settingsPauseListTitle": {
+    "message": "Szüneteltetési lista"
+  },
+  "settingsPauseListSub": {
+    "message": "Domainek, ahol nem fut automatikus kitöltés, javaslat és mentés"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "Domain hozzáadása"
+  },
+  "settingsRemoveHostAria": {
+    "message": "$1 eltávolítása"
+  },
+  "settingsShortcuts": {
+    "message": "Billentyűparancsok"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Nincs hozzárendelve"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Billentyűparancsok beállítása"
+  },
+  "settingsAutoLock": {
+    "message": "Automatikus zárolás"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "A széf feloldva marad, amíg nem zárolja (a böngésző bezárása után is)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "A széf a beállított tétlenségi idő után automatikusan zárolódik."
+  },
+  "settingsAutoLockAria": {
+    "message": "Idő az automatikus zárolásig"
+  },
+  "settingsClipboardClear": {
+    "message": "Vágólap automatikus törlése"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "A másolt jelszavak és TOTP-kódok az idő lejártával törlődnek a vágólapról."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Idő a vágólap törléséig"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Mesterjelszó módosítása"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Jelenlegi mesterjelszó"
+  },
+  "settingsNewMasterPw": {
+    "message": "Új mesterjelszó"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Új jelszó (ismét)"
+  },
+  "settingsImportTitle": {
+    "message": "Importálás másik jelszókezelőből"
+  },
+  "settingsImportDesc": {
+    "message": "Válassza ki a Proton Pass (CSV vagy titkosítatlan JSON), Bitwarden, Chrome / Edge vagy Open Password exportfájlt. A TOTP-kódok és címkék automatikusan importálódnak."
+  },
+  "settingsChooseFile": {
+    "message": "Fájl kiválasztása (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Széf exportálása ($1 bejegyzés)"
+  },
+  "settingsExportDesc": {
+    "message": "Minden elem titkosítatlan CSV- vagy JSON-fájlként töltődik le. Tárolja biztonságos helyen."
+  },
+  "settingsDownloadCsv": {
+    "message": "Letöltés CSV-ként"
+  },
+  "settingsDownloadJson": {
+    "message": "Letöltés JSON-ként"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Tárhely és szinkronizálás"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "A széfet áthelyezheti GitHubra, GitLabra, WebDAV-ra, Asztalira vagy helyi tárhelyre."
+  },
+  "settingsDangerZone": {
+    "message": "Veszélyzóna"
+  },
+  "settingsResetDesc": {
+    "message": "Törli a böngésző helyi gyorsítótárát és mentett konfigurációját."
+  },
+  "errMasterPwMin": {
+    "message": "A mesterjelszónak legalább 12 karakteresnek kell lennie."
+  },
+  "errLocalOnlyNew": {
+    "message": "Az „Ez az eszköz” lehetőség csak új széf létrehozásakor használható."
+  },
+  "errNoWriteAccess": {
+    "message": "Ennek a fióknak nincs írási jogosultsága a tárhelyhez."
+  },
+  "errNoWriteAccessNew": {
+    "message": "Ennek a fióknak nincs írási jogosultsága az új tárhelyhez."
+  },
+  "errTargetVaultExists": {
+    "message": "A kiválasztott tárhelyen már van széf. Válasszon üres tárolót vagy mappát."
+  },
+  "errEntryNotFound": {
+    "message": "Az elem nem található."
+  },
+  "errTabUrlReadFailed": {
+    "message": "Nem sikerült beolvasni a lap címét. Frissítse az oldalt, és próbálja újra."
+  },
+  "errEntrySiteMismatch": {
+    "message": "Ez az elem nem egyezik a jelenlegi webhely címével."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "Biztonsági okokból az automatikus kitöltés csak HTTPS-oldalakon működik."
+  },
+  "errPasskeyNotFound": {
+    "message": "A hozzáférési kulcs nem található."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "Ez a hozzáférési kulcs nem szerepel a webhely engedélyezett listáján."
+  },
+  "errPageNotAutofillable": {
+    "message": "Ezen az oldalon nem lehet kitölteni."
+  },
+  "errAutoLockRange": {
+    "message": "0 (ki) vagy 1 és 240 perc közötti érték lehet."
+  },
+  "errClipboardRange": {
+    "message": "0 (ki) vagy 10 és 300 másodperc közötti érték lehet."
+  },
+  "errInvalidDomain": {
+    "message": "Adjon meg érvényes domaint (pl. example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "Ennek az elemnek nincs 2FA-ja."
+  },
+  "errQrNotFoundInArea": {
+    "message": "A kijelölt területen nem található QR-kód."
+  },
+  "errQrCaptureFailed": {
+    "message": "Nem sikerült képernyőképet készíteni. Kattintson a bővítmény ikonjára, és próbálja újra."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "Erről az oldalról nem készíthető képernyőkép. (Chrome belső oldalain nem működik.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "Érvénytelen képernyőkép-adatok."
+  },
+  "errBackgroundNoResponse": {
+    "message": "A háttérszolgáltatás nem válaszol."
+  },
+  "qrPickerTip": {
+    "message": "Kattints a QR-kódra vagy jelölj ki egy területet · Esc mégse"
+  },
+  "vaultDefaultName": {
+    "message": "Személyes"
+  },
+  "errVaultDefaultRemove": {
+    "message": "Az első széf csak az eszköz visszaállításával távolítható el."
+  },
+  "vaultsTitle": {
+    "message": "Széfek"
+  },
+  "vaultsAdd": {
+    "message": "Széf hozzáadása"
+  },
+  "vaultsAddHint": {
+    "message": "Csatlakoztasson egy másik széfet, például ugyanazon a tárhelyen megosztott csapatszéfet."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Széf neve, pl. Csapat"
+  },
+  "vaultsRemove": {
+    "message": "Eltávolítás erről az eszközről"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "Eltávolítja a(z) „$NAME$” széfet erről az eszközről? A tárhelyen lévő adatok nem törlődnek.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Átnevezés"
+  },
+  "vaultsNotSetUp": {
+    "message": "Nincs beállítva"
+  },
+  "vaultsCancelAdd": {
+    "message": "Mégse"
+  },
+  "vaultsActive": {
+    "message": "Aktív"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "Keresés minden széfben"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "Széfváltáskor a többi feloldva marad, és a bejelentkezések minden feloldott széfből kitölthetők."
+  },
+  "inlineSaveLogin": {
+    "message": "Bejelentkezés mentése"
+  },
+  "inlineUpdateLogin": {
+    "message": "Bejelentkezés frissítése"
+  },
+  "inlineVault": {
+    "message": "Széf"
+  },
+  "inlinePasswordLabel": {
+    "message": "Jelszó"
+  },
+  "inlineMoreOptions": {
+    "message": "További lehetőségek"
+  },
+  "vaultsAll": {
+    "message": "Összes"
+  },
+  "vaultsOpen": {
+    "message": "Feloldva"
+  },
+  "vaultsLocked": {
+    "message": "Zárolva"
+  },
+  "vaultsCount": {
+    "message": "$1 elem"
+  },
+  "vaultsSwitchTo": {
+    "message": "Váltás"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Az eszközhöz csatlakoztatott széfek. Az új elemek az alapértelmezett széfbe kerülnek, hacsak nem választ másikat. Minden széfnek saját tárhelye és mesterjelszava van; minden más beállítás közös."
+  },
+  "vaultsBehavior": {
+    "message": "Viselkedés"
+  },
+  "vaultsCountDevice": {
+    "message": "$1 széf ezen az eszközön"
+  },
+  "vaultsDefault": {
+    "message": "Alapértelmezett"
+  },
+  "vaultsMakeDefault": {
+    "message": "Legyen alapértelmezett"
+  },
+  "pkSaveTo": {
+    "message": "Hozzáférési kulcs mentése"
+  },
+  "inlineAccount": {
+    "message": "Fiók"
+  },
+  "inlineSite": {
+    "message": "Webhely"
+  },
+  "detailEmail": {
+    "message": "E-mail"
+  },
+  "editorPasskeysLabel": {
+    "message": "Hozzáférési kulcsok"
+  },
+  "editorPasskeysHint": {
+    "message": "Az eltávolítás mentéskor lép életbe. Kulcs hozzáadásához nyissa meg a webhelyet, és hozzon létre hozzáférési kulcsot a fiókbeállításokban; automatikusan ide mentődik."
+  },
+  "editorPasskeysEmpty": {
+    "message": "Ehhez a fiókhoz nincs hozzáférési kulcs"
+  },
+  "editorPasskeyRemove": {
+    "message": "Hozzáférési kulcs eltávolítása"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "Ez a hozzáférési kulcs többé nem fog működni a(z) $1 oldalon az Open Passwordön keresztül. Távolítsa el a webhely fiókbeállításaiban is."
+  },
+  "editorPasskeyAdd": {
+    "message": "Webhely megnyitása hozzáférési kulcs hozzáadásához"
+  },
+  "emptyVaultTitle": {
+    "message": "Széf kiürítése"
+  },
+  "emptyVaultDesc": {
+    "message": "Véglegesen törli a széf összes elemét, a kukát is beleértve. A szinkronizált tárhely is kiürül."
+  },
+  "emptyVaultButton": {
+    "message": "Kiürítés…"
+  },
+  "emptyStepWarn": {
+    "message": "Figyelmeztetés"
+  },
+  "emptyStepName": {
+    "message": "Széf neve"
+  },
+  "emptyStepPassword": {
+    "message": "Mesterjelszó"
+  },
+  "emptyWarn1": {
+    "message": "A széf összes bejelentkezése, jegyzete, 2FA-kódja és hozzáférési kulcsa véglegesen törlődik."
+  },
+  "emptyWarn2": {
+    "message": "A törlés szinkronizálódik a tárhellyel, így a többi eszköz és csapattag is elveszíti ezeket az elemeket."
+  },
+  "emptyWarn3": {
+    "message": "Ez nem vonható vissza. Ha szüksége lehet valamire, előbb exportáljon biztonsági mentést."
+  },
+  "emptyTypeName": {
+    "message": "A folytatáshoz írja be a széf nevét: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "A megerősítéshez adja meg a(z) $1 széf mesterjelszavát."
+  },
+  "emptyNext": {
+    "message": "Tovább"
+  },
+  "emptyConfirm": {
+    "message": "Széf kiürítése"
+  },
+  "emptyNameMismatch": {
+    "message": "A széf neve nem egyezik."
+  },
+  "emptyVaultDone": {
+    "message": "A széf kiürítve."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Faviconok frissítése"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Újratölti a webhelyikonokat. Ezek a Chrome gyorsítótárából származnak; ha egy ikon még mindig hiányzik, látogasson el egyszer a webhelyre."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Faviconok frissítve."
+  },
+  "settingsLanguage": {
+    "message": "Nyelv"
+  },
+  "settingsLanguageDesc": {
+    "message": "A bővítmény felületének nyelve."
+  },
+  "settingsLanguageAuto": {
+    "message": "Automatikus (böngésző nyelve)"
+  }
+}

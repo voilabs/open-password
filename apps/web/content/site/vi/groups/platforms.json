@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "Nền tảng",
+  "menuIntro": "Trong trình duyệt, trên điện thoại, trên máy tính.",
+  "metaTitle": "Nền tảng: trình duyệt, Android, iOS, máy tính | Open Password",
+  "metaDescription": "Open Password chạy dưới dạng tiện ích cho Chrome, Edge và Brave, ứng dụng Android và iOS, cùng ứng dụng máy tính. Hỗ trợ 52 ngôn ngữ.",
+  "h1": "Ở mọi nơi bạn cần.",
+  "lead": "Tiện ích cho Chrome, Edge và Brave, ứng dụng Android và iOS, và ứng dụng máy tính. Hỗ trợ 52 ngôn ngữ.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "Tiện ích trình duyệt",
+      "short": "Dành cho Chrome, Edge và Brave.",
+      "metaTitle": "Tiện ích quản lý mật khẩu cho Chrome, Edge và Brave | Open Password",
+      "metaDescription": "Tiện ích trình duyệt Open Password hoạt động trên Chrome, Edge và Brave. Nó điền tài khoản của bạn trên trang đăng nhập và gợi ý mật khẩu mạnh ở biểu mẫu đăng ký.",
+      "h1": "Trong trình duyệt, ở mọi lần đăng nhập.",
+      "lead": "Tiện ích Open Password hoạt động trên Chrome, Edge và Brave.",
+      "sections": [
+        {
+          "h": "Trên trang đăng nhập và đăng ký",
+          "p": "Trên trang đăng nhập, tiện ích điền tài khoản của bạn bằng một thẻ nhỏ và đề nghị lưu các lần đăng nhập mới. Ở biểu mẫu đăng ký, nó gợi ý một mật khẩu mạnh."
+        },
+        {
+          "h": "Khóa truy cập và 2FA",
+          "p": "Tiện ích tạo khóa truy cập và đăng nhập bằng chúng. Nó thậm chí có thể thêm mã 2FA từ mã QR ngay trên trang."
+        },
+        {
+          "h": "Nơi kho của bạn nằm",
+          "p": "Với tiện ích này, bạn có thể giữ kho chỉ trong trình duyệt này, trong một kho lưu trữ riêng tư hoặc trên máy chủ WebDAV của riêng bạn."
+        }
+      ],
+      "faq": [
+        [
+          "Firefox có được hỗ trợ không?",
+          "Hiện tại tiện ích dành cho Chrome, Edge và Brave."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "Mở khóa bằng vân tay và kết nối với tự động điền.",
+      "metaTitle": "Trình quản lý mật khẩu Android | Open Password",
+      "metaDescription": "Ứng dụng Android của Open Password mở khóa bằng vân tay và kết nối với tính năng tự động điền của điện thoại. Miễn phí và mã nguồn mở.",
+      "h1": "Một chạm trên Android.",
+      "lead": "Ứng dụng Android mở khóa bằng vân tay và kết nối với tính năng tự động điền của điện thoại.",
+      "sections": [
+        {
+          "h": "Mở khóa bằng vân tay",
+          "p": "Bạn mở kho bằng vân tay của mình mà không cần nhập mật khẩu chính mỗi lần."
+        },
+        {
+          "h": "Tự động điền trong ứng dụng",
+          "p": "Open Password kết nối với tính năng tự động điền của điện thoại. Bạn dùng cùng một kho ngay trên màn hình đăng nhập của các ứng dụng."
+        },
+        {
+          "h": "Cùng một kho trên mọi thiết bị",
+          "p": "Nếu bạn giữ kho trong một kho lưu trữ hoặc trên máy chủ WebDAV, bạn có thể dùng cùng một kho trên cả máy tính và điện thoại."
+        }
+      ],
+      "faq": [
+        [
+          "Ứng dụng Android có mất phí không?",
+          "Không, ứng dụng miễn phí và mã nguồn mở."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "Mở khóa bằng Face ID và kết nối với tự động điền.",
+      "metaTitle": "Trình quản lý mật khẩu iPhone | Open Password",
+      "metaDescription": "Ứng dụng iOS của Open Password mở khóa bằng Face ID và kết nối với tính năng tự động điền của iPhone. Miễn phí và mã nguồn mở.",
+      "h1": "Mở khóa bằng Face ID trên iPhone.",
+      "lead": "Ứng dụng iOS mở khóa bằng Face ID và kết nối với tính năng tự động điền của điện thoại.",
+      "sections": [
+        {
+          "h": "Mở khóa bằng Face ID",
+          "p": "Bạn mở kho bằng Face ID mà không cần nhập mật khẩu chính mỗi lần."
+        },
+        {
+          "h": "Tự động điền trong ứng dụng",
+          "p": "Open Password kết nối với tính năng tự động điền của iPhone. Bạn dùng cùng một kho trong Safari và trong các ứng dụng."
+        },
+        {
+          "h": "Cùng một kho trên mọi thiết bị",
+          "p": "Nếu bạn giữ kho trong một kho lưu trữ hoặc trên máy chủ WebDAV, bạn có thể dùng cùng một kho trên cả máy tính và điện thoại."
+        }
+      ],
+      "faq": [
+        [
+          "Ứng dụng iOS có mất phí không?",
+          "Không, ứng dụng miễn phí và mã nguồn mở."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "Ứng dụng máy tính",
+      "short": "Giữ kho của bạn trên máy tính.",
+      "metaTitle": "Ứng dụng quản lý mật khẩu trên máy tính | Open Password",
+      "metaDescription": "Ứng dụng máy tính Open Password giữ kho của bạn trên máy tính. Miễn phí, mã nguồn mở và không cần máy chủ.",
+      "h1": "Trên máy tính của bạn, kho của riêng bạn.",
+      "lead": "Ứng dụng máy tính giữ kho của bạn trên máy tính.",
+      "sections": [
+        {
+          "h": "Lưu trữ trên máy tính của bạn",
+          "p": "Ứng dụng máy tính là một tùy chọn lưu trữ cho kho của bạn: kho ở lại trên máy tính của bạn ở trạng thái được mã hóa."
+        },
+        {
+          "h": "Cùng với các kho khác",
+          "p": "Bạn có thể dùng kho trên máy tính song song với các kho được giữ trong kho lưu trữ hoặc trên máy chủ WebDAV."
+        },
+        {
+          "h": "Miễn phí và mã nguồn mở",
+          "p": "Ứng dụng máy tính cũng theo giấy phép MIT, không quảng cáo, không theo dõi và không thu thập dữ liệu."
+        }
+      ],
+      "faq": [
+        [
+          "Ứng dụng máy tính có mất phí không?",
+          "Không, ứng dụng miễn phí và mã nguồn mở."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

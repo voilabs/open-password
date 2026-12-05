@@ -1,0 +1,39 @@
+---
+title: "O que é uma passkey e como ela funciona? Um guia rápido sobre login sem senha"
+description: "Uma passkey permite entrar sem digitar senha e resiste a phishing. Veja como ela funciona, por que é mais segura e onde fica armazenada."
+date: 2026-11-24
+tags: [passkeys, segurança, guia]
+---
+
+As passkeys (chaves de acesso) são um método de login criado para substituir as senhas. Elas são baseadas no padrão WebAuthn, apoiado pela FIDO Alliance e pelas grandes empresas de tecnologia, e muitos sites importantes já oferecem suporte a elas.
+
+## Em resumo: o que é uma passkey?
+
+Uma passkey é uma chave digital que você usa em um site **no lugar da senha**. Você não precisa digitá-la, lembrá-la nem anotá-la. Ao entrar, o seu dispositivo pede confirmação por impressão digital, reconhecimento facial ou bloqueio do aparelho, e a chave faz o resto.
+
+## Como funciona?
+
+Uma passkey usa criptografia de chave pública e tem duas partes:
+
+- **A chave pública** é entregue ao site. Mesmo que vaze, ela é inútil sozinha.
+- **A chave privada** fica no seu dispositivo ou no seu gerenciador de senhas e nunca é enviada ao site.
+
+Quando você faz login, o site envia um "desafio", o seu dispositivo assina esse desafio com a chave privada e o site confere a assinatura usando a chave pública. Como não há um segredo compartilhado, um invasor que roube o banco de dados do site ainda assim não consegue entrar como você.
+
+## Por que é mais segura do que uma senha?
+
+1. **Resistente a phishing:** uma passkey só funciona no domínio para o qual foi criada. Não dá para entregá-la a um site falso "por engano".
+2. **Impossível de adivinhar:** nada nela foi inventado por uma pessoa.
+3. **Nunca reutilizada:** uma chave separada é criada para cada site.
+
+<Callout>
+Passkeys são muito mais seguras do que senhas, mas nem todo site ainda oferece suporte a elas. Vamos conviver com os dois métodos lado a lado por um bom tempo.
+</Callout>
+
+## Onde minhas passkeys ficam guardadas?
+
+Depende do aplicativo que você usa. O Open Password cria chaves de acesso, faz login com elas e as guarda ao lado das suas senhas no mesmo cofre. O cofre é criptografado no seu dispositivo e fica onde você escolher: no seu navegador, em um repositório privado no GitHub ou GitLab, no seu próprio servidor WebDAV ou no aplicativo para desktop.
+
+## Resumo
+
+Uma passkey é uma forma de login sem senha e resistente a phishing. Mudar para passkeys nos sites que já oferecem suporte é uma das maneiras mais fáceis de deixar suas contas mais seguras.

@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "Open Password on ilmainen ja avoimen lähdekoodin salasanojen hallinta. Se salaa salasanat, pääsyavaimet ja 2FA-koodit laitteellasi, eikä taustalla ole palvelinta tai tilijärjestelmää."
+  },
+  "common": {
+    "download": "Lataa ilmaiseksi",
+    "downloadShort": "Lataa",
+    "howProtected": "Miten suojaus toimii",
+    "readMore": "Lue lisää",
+    "seeAll": "Näytä kaikki",
+    "home": "Etusivu",
+    "faq": "Usein kysyttyä",
+    "faqLines": ["Usein", "kysyttyä."],
+    "faqAbbr": "UKK",
+    "faqLong": "Usein kysytyt kysymykset",
+    "otherTopics": "{group}: muut aiheet",
+    "freeOpen": "Ilmainen ja avoimen lähdekoodin",
+    "ctaLine": "Ilmainen. Avoin lähdekoodi.",
+    "ctaYours": "Sinun.",
+    "sourceCode": "Lähdekoodi",
+    "blog": "Blogi",
+    "language": "Kieli",
+    "languages": "{n} kieltä",
+    "mainMenu": "Päävalikko",
+    "mobileMenu": "Mobiilivalikko",
+    "openMenu": "Avaa valikko",
+    "closeMenu": "Sulje valikko",
+    "breadcrumb": "Sijainti"
+  },
+  "footer": {
+    "tagline": "Ilmainen, avoimen lähdekoodin ja palvelimeton salasanojen hallinta. Salasanasi ovat vain sinun.",
+    "license": "MIT-lisenssi. Ei mainoksia, seurantaa eikä tietojen keräämistä."
+  },
+  "home": {
+    "metaTitle": "Open Password: ilmainen salasanojen hallinta, ei palvelinta",
+    "metaDescription": "Säilytä salasanat, pääsyavaimet ja 2FA-koodit yhdessä holvissa. Holvi salataan laitteellasi AES-256-GCM:llä. Ei palvelinta, tiliä eikä mainoksia.",
+    "heroLines": ["Sinä avaat", "holvisi."],
+    "heroLead": "Salasanat, pääsyavaimet ja 2FA-koodit yhdessä holvissa, salattuina laitteellasi. Ei palvelinta, ei tiliä, ilmainen ja avoimen lähdekoodin.",
+    "facts": ["GCM-salaus", "PBKDF2-kierrosta", "kielellä käytettävissä"],
+    "featuresLines": ["Kaikki", "yhdessä holvissa."],
+    "featuresLead": "Salasanat, pääsyavaimet ja 2FA-koodit. Kaikki samassa paikassa ja saman salauksen takana.",
+    "features": [
+      ["Täyttää itse", "Täyttää tilisi kirjautumissivuilla pienellä kortilla ja ehdottaa uusien kirjautumisten tallentamista."],
+      ["Ehdottaa vahvan salasanan", "Luo rekisteröitymislomakkeisiin arvaamattomia salasanoja."],
+      ["Pääsyavaimet", "Luo pääsyavaimia ja kirjautuu niillä."],
+      ["2FA-koodit", "Tallentaa koodit ja osaa lisätä ne jopa sivulla näkyvästä QR-koodista."],
+      ["Useita holveja", "Henkilökohtainen holvi ja tiimin holvi: kumpikin säilyy omassa tallennuspaikassaan."],
+      ["Salasanatarkastus", "Löytää heikot ja uudelleen käytetyt salasanat sekä tilit, joilla ei ole 2FA:ta."]
+    ],
+    "securityLines": ["Pääsalasanasi", "ei koskaan poistu", "laitteeltasi."],
+    "securityLead": "Siksi kukaan muu kuin sinä ei voi avata holvia, ei edes kehittäjä. Tälle on hintansa: jos unohdat pääsalasanasi, holvia ei voi palauttaa.",
+    "steps": [
+      ["Pääsalasana", "Pysyy laitteellasi, eikä sitä tallenneta minnekään."],
+      ["PBKDF2", "Avain johdetaan 600 000 kierroksella."],
+      ["Avain", "Elää vain tämän istunnon ajan, muistissa."],
+      ["AES-256-GCM", "Holvi salataan tällä avaimella."],
+      ["Salattu tiedosto", "Vasta sen jälkeen se tallennetaan."]
+    ],
+    "storageLines": ["Valitse itse,", "missä holvisi on."],
+    "storage": [
+      ["Tässä selaimessa", "Ei lähde mihinkään, holvi pysyy vain tässä selaimessa."],
+      ["Omassa repossasi", "Yksityisessä GitHub- tai GitLab-repossasi."],
+      ["Omalla palvelimellasi", "WebDAV-palvelimella, kuten Nextcloud tai Synology."],
+      ["Työpöydällä", "Tietokoneesi Open Password -sovelluksessa."]
+    ],
+    "storageNote": "Minkä tahansa valitsetkin, sinne lähtevät vain salatut tiedostot.",
+    "platformsLines": ["Aina", "mukanasi."],
+    "platforms": [
+      ["Selainlaajennus", "Chromelle, Edgelle ja Bravelle."],
+      ["Android ja iOS", "Avautuu Face ID:llä tai sormenjäljellä ja liittyy puhelimen automaattiseen täyttöön."],
+      ["Työpöytäsovellus", "Pidä holvisi tietokoneellasi."]
+    ],
+    "closeLines": ["Ilmainen.", "Avoin lähdekoodi.", "Sinun."],
+    "closeText": "Avoin lähdekoodi MIT-lisenssillä. Ei mainoksia, seurantaa eikä tietojen keräämistä. Tuo tiedot Bitwardenista, Proton Passista, Chromesta ja Edgestä."
+  },
+  "autofill": {
+    "lines": ["Kirjautumissivulla", "aina apuna."],
+    "lead": "Pieni kortti avautuu, valitset tilisi, ja loput hoituu itsestään. Kun kirjaudut uuteen paikkaan, se ehdottaa myös tallennusta.",
+    "replay": "Toista uudelleen",
+    "formTitle": "Kirjaudu sisään GitHubiin",
+    "email": "Sähköposti",
+    "password": "Salasana",
+    "signIn": "Kirjaudu sisään",
+    "signedIn": "Kirjauduttu sisään",
+    "fill": "Täytä",
+    "filled": "Täytetty",
+    "account": "kayttaja@esimerkki.fi"
+  },
+  "import": {
+    "lines": ["Siirto vie", "minuutin."],
+    "lead": "Tuo tiedot Bitwardenista, Proton Passista, Chromesta ja Edgestä; vie ne CSV- tai JSON-muodossa.",
+    "label": "Tuotavissa: {list}"
+  },
+  "homeFaq": [
+    ["Mitä tapahtuu, jos unohdan pääsalasanani?", "Holvia ei voi palauttaa. Pääsalasanaasi ei tallenneta minnekään, joten ei kehittäjä eikä kukaan muu voi nollata sitä."],
+    ["Missä tietoni säilyvät?", "Missä itse haluat: tässä selaimessa, yksityisessä GitHub- tai GitLab-repossasi, omalla WebDAV-palvelimellasi tai työpöytäsovelluksessa. Sinne lähtevät vain salatut tiedostot."],
+    ["Pitääkö minun luoda tili?", "Ei. Taustalla ei ole palvelinta eikä tilijärjestelmää, vaan asetat vain pääsalasanan."],
+    ["Onko se oikeasti ilmainen?", "On. Open Password on MIT-lisensoitu avoimen lähdekoodin projekti, eikä siinä ole mainoksia, seurantaa eikä tietojen keräämistä."],
+    ["Millä laitteilla se toimii?", "Saatavilla on Chrome-, Edge- ja Brave-laajennus, Android- ja iOS-sovellus sekä työpöytäsovellus. Käytettävissä 52 kielellä."]
+  ],
+  "faqPage": {
+    "metaTitle": "Usein kysytyt kysymykset | Open Password",
+    "metaDescription": "Usein kysyttyä Open Passwordista: pääsalasanan unohtaminen, salaus, tallennus, alustat, pääsyavaimet, 2FA ja siirtyminen.",
+    "h1": "Usein kysyttyä.",
+    "lead": "Kaikki, mitä saatat haluta tietää pääsalasanasta, salauksesta, tallennuksesta, alustoista ja siirtymisestä."
+  },
+  "blog": {
+    "title": "Blogi",
+    "metaTitle": "Blogi: salasanojen tietoturvaoppaat | Open Password",
+    "lead": "Selkeitä ja käytännöllisiä kirjoituksia salasanoista, pääsyavaimista, kaksivaiheisesta tunnistautumisesta ja salauksesta.",
+    "latest": "Uusin kirjoitus",
+    "all": "Kaikki kirjoitukset",
+    "read": "Lue",
+    "min": "min lukuaika",
+    "more": "Lisää kirjoituksia",
+    "cta": "Säilytä salasanasi omassa holvissasi.",
+    "note": "Huomio"
+  },
+  "generator": {
+    "title": "Salasanageneraattori",
+    "note": "Salasana luodaan selaimessasi kryptografisilla satunnaisluvuilla, eikä sitä lähetetä minnekään.",
+    "length": "Pituus",
+    "ambiguous": "Jätä pois sekaannuttavat merkit",
+    "copy": "Kopioi",
+    "copied": "Kopioitu",
+    "again": "Luo uusi",
+    "bits": "~$1 bittiä",
+    "strength": ["Erittäin heikko", "Heikko", "Kohtalainen", "Vahva", "Erittäin vahva"],
+    "crack": {
+      "label": "Murtoaika 10 miljardilla yrityksellä sekunnissa",
+      "units": ["sekuntia", "minuuttia", "tuntia", "päivää", "vuotta", "miljoonaa vuotta"],
+      "forever": "pidempään kuin maailmankaikkeuden ikä"
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "Open Password is een gratis, open source wachtwoordbeheerder. Wachtwoorden, passkeys en 2FA-codes worden op je apparaat versleuteld; er is geen server en geen account."
+  },
+  "common": {
+    "download": "Gratis downloaden",
+    "downloadShort": "Downloaden",
+    "howProtected": "Zo wordt je kluis beschermd",
+    "readMore": "Meer lezen",
+    "seeAll": "Alles bekijken",
+    "home": "Home",
+    "faq": "Veelgestelde vragen",
+    "faqLines": ["Veelgestelde", "vragen."],
+    "faqAbbr": "FAQ",
+    "faqLong": "Veelgestelde vragen",
+    "otherTopics": "{group}: andere onderwerpen",
+    "freeOpen": "Gratis en open source",
+    "ctaLine": "Gratis. Open source.",
+    "ctaYours": "Van jou.",
+    "sourceCode": "Broncode",
+    "blog": "Blog",
+    "language": "Taal",
+    "languages": "{n} talen",
+    "mainMenu": "Hoofdmenu",
+    "mobileMenu": "Mobiel menu",
+    "openMenu": "Menu openen",
+    "closeMenu": "Menu sluiten",
+    "breadcrumb": "Kruimelpad"
+  },
+  "footer": {
+    "tagline": "Gratis, open source en serverloze wachtwoordbeheerder. Je wachtwoorden zijn alleen van jou.",
+    "license": "MIT-licentie. Geen advertenties, trackers of gegevensverzameling."
+  },
+  "home": {
+    "metaTitle": "Open Password: gratis, open source wachtwoordbeheerder",
+    "metaDescription": "Bewaar je wachtwoorden, passkeys en 2FA-codes in één kluis. Je kluis wordt op je apparaat versleuteld met AES-256-GCM. Geen server, geen account, geen advertenties.",
+    "heroLines": ["Alleen jij", "opent je kluis."],
+    "heroLead": "Wachtwoorden, passkeys en 2FA-codes in één kluis, versleuteld op je apparaat. Geen server, geen account, gratis en open source.",
+    "facts": ["-versleuteling met GCM", "PBKDF2-ronden", "talen beschikbaar"],
+    "featuresLines": ["Alles in", "één kluis."],
+    "featuresLead": "Wachtwoorden, passkeys en 2FA-codes. Alles op één plek, met dezelfde versleuteling.",
+    "features": [
+      ["Vult zelf in", "Toont op inlogpagina's een kleine kaart om je account in te vullen en stelt voor nieuwe logins op te slaan."],
+      ["Stelt sterke wachtwoorden voor", "Maakt onvoorspelbare wachtwoorden aan in registratieformulieren."],
+      ["Passkeys", "Maakt passkeys aan en laat je ermee inloggen."],
+      ["2FA-codes", "Bewaart je codes en voegt ze zelfs toe vanaf een QR-code op de pagina."],
+      ["Meerdere kluizen", "Een persoonlijke kluis en een teamkluis: elk met een eigen opslag."],
+      ["Wachtwoordcontrole", "Vindt zwakke wachtwoorden, hergebruikte wachtwoorden en accounts zonder 2FA."]
+    ],
+    "securityLines": ["Je hoofdwachtwoord", "verlaat je apparaat", "nooit."],
+    "securityLead": "Daarom kan niemand je kluis openen behalve jij, ook de ontwikkelaar niet. Dat heeft een prijs: als je je hoofdwachtwoord vergeet, is er geen manier om je kluis te herstellen.",
+    "steps": [
+      ["Hoofdwachtwoord", "Blijft op je apparaat en wordt nergens opgeslagen."],
+      ["PBKDF2", "Er wordt een sleutel afgeleid in 600.000 ronden."],
+      ["Sleutel", "Bestaat alleen tijdens deze sessie, in het geheugen."],
+      ["AES-256-GCM", "De kluis wordt met deze sleutel versleuteld."],
+      ["Versleuteld bestand", "Pas daarna wordt het opgeslagen."]
+    ],
+    "storageLines": ["Jij kiest waar", "je kluis staat."],
+    "storage": [
+      ["In deze browser", "Gaat nergens heen: de kluis blijft alleen in deze browser."],
+      ["In je eigen repository", "In je privérepository op GitHub of GitLab."],
+      ["Op je eigen server", "Op je eigen WebDAV-server, zoals Nextcloud of Synology."],
+      ["Op je desktop", "In de Open Password-app op je computer."]
+    ],
+    "storageNote": "Wat je ook kiest, er komen alleen versleutelde bestanden terecht.",
+    "platformsLines": ["Overal", "bij je."],
+    "platforms": [
+      ["Browserextensie", "Voor Chrome, Edge en Brave."],
+      ["Android en iOS", "Ontgrendel met Face ID of je vingerafdruk. Werkt samen met het automatisch invullen van je telefoon."],
+      ["Desktop-app", "Bewaar je kluis op je computer."]
+    ],
+    "closeLines": ["Gratis.", "Open source.", "Van jou."],
+    "closeText": "Open source onder de MIT-licentie. Geen advertenties, trackers of gegevensverzameling. Importeert uit Bitwarden, Proton Pass, Chrome en Edge."
+  },
+  "autofill": {
+    "lines": ["Op elke inlogpagina", "naast je."],
+    "lead": "Er verschijnt een kleine kaart, je kiest je account en de rest gaat vanzelf. Log je ergens nieuw in, dan stelt Open Password voor om de login op te slaan.",
+    "replay": "Opnieuw afspelen",
+    "formTitle": "Inloggen bij github.com",
+    "email": "E-mailadres",
+    "password": "Wachtwoord",
+    "signIn": "Inloggen",
+    "signedIn": "Ingelogd",
+    "fill": "Invullen",
+    "filled": "Ingevuld",
+    "account": "gebruiker@voorbeeld.com"
+  },
+  "import": {
+    "lines": ["Overstappen", "kost een minuut."],
+    "lead": "Importeert uit Bitwarden, Proton Pass, Chrome en Edge en exporteert als CSV of JSON.",
+    "label": "Te importeren uit: {list}"
+  },
+  "homeFaq": [
+    ["Wat gebeurt er als ik mijn hoofdwachtwoord vergeet?", "Er is geen manier om je kluis te herstellen. Je hoofdwachtwoord wordt nergens opgeslagen, dus de ontwikkelaar of iemand anders kan het niet resetten."],
+    ["Waar staan mijn gegevens?", "Waar jij wilt: in deze browser, in je privérepository op GitHub of GitLab, op je eigen WebDAV-server of in de desktop-app. Er komen alleen versleutelde bestanden terecht."],
+    ["Moet ik een account aanmaken?", "Nee. Er is geen server of accountsysteem. Je stelt alleen een hoofdwachtwoord in."],
+    ["Is het echt gratis?", "Ja. Open Password is een open source project met een MIT-licentie, zonder advertenties, trackers of gegevensverzameling."],
+    ["Op welke apparaten werkt het?", "Er is een extensie voor Chrome, Edge en Brave, een app voor Android en iOS en een desktop-app. Beschikbaar in 52 talen."]
+  ],
+  "faqPage": {
+    "metaTitle": "Veelgestelde vragen | Open Password",
+    "metaDescription": "Veelgestelde vragen over Open Password: een vergeten hoofdwachtwoord, versleuteling, opslag, platforms, passkeys, 2FA en overstappen.",
+    "h1": "Veelgestelde vragen.",
+    "lead": "Alles wat je je kunt afvragen over het hoofdwachtwoord, versleuteling, opslag, platforms en overstappen."
+  },
+  "blog": {
+    "title": "Blog",
+    "metaTitle": "Blog: gidsen over wachtwoordbeveiliging | Open Password",
+    "lead": "Heldere, praktische artikelen over wachtwoorden, passkeys, tweestapsverificatie en versleuteling.",
+    "latest": "Nieuwste artikel",
+    "all": "Alle artikelen",
+    "read": "Lezen",
+    "min": "min leestijd",
+    "more": "Meer artikelen",
+    "cta": "Bewaar je wachtwoorden in je eigen kluis.",
+    "note": "Let op"
+  },
+  "generator": {
+    "title": "Wachtwoordgenerator",
+    "note": "Het wachtwoord wordt in je browser gemaakt met cryptografische willekeur en nergens naartoe gestuurd.",
+    "length": "Lengte",
+    "ambiguous": "Geen verwarrende tekens",
+    "copy": "Kopiëren",
+    "copied": "Gekopieerd",
+    "again": "Opnieuw genereren",
+    "bits": "~$1 bits",
+    "strength": ["Zeer zwak", "Zwak", "Gemiddeld", "Sterk", "Zeer sterk"],
+    "crack": {
+      "label": "Kraaktijd bij 10 miljard pogingen per seconde",
+      "units": ["seconden", "minuten", "uur", "dagen", "jaar", "miljoen jaar"],
+      "forever": "langer dan de leeftijd van het heelal"
+    }
+  }
+}

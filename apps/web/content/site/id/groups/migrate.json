@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Panduan migrasi",
+  "menuIntro": "Pindah dari pengelola kata sandi lama Anda dalam hitungan menit.",
+  "metaTitle": "Panduan berpindah pengelola kata sandi | Open Password",
+  "metaDescription": "Bagaimana cara berpindah dari Bitwarden, Proton Pass, Chrome, atau Edge ke Open Password? Panduan migrasi langkah demi langkah.",
+  "h1": "Pindah dari pengelola kata sandi lama Anda.",
+  "lead": "Open Password mengimpor dari Bitwarden, Proton Pass, Chrome, dan Edge. Panduan langkah demi langkah untuk masing-masing.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Pindah dari Bitwarden",
+      "short": "Pindahkan entri Bitwarden Anda ke Open Password.",
+      "metaTitle": "Alternatif Bitwarden: pindah dari Bitwarden ke Open Password",
+      "metaDescription": "Bagaimana cara memindahkan kata sandi tersimpan dari Bitwarden ke Open Password? Ekspor, impor, lalu hapus file ekspor. Gratis, sumber terbuka, dan tanpa server.",
+      "h1": "Pindah dari Bitwarden ke Open Password.",
+      "lead": "Open Password dapat mengimpor entri Bitwarden Anda. Perpindahan hanya butuh tiga langkah.",
+      "sections": [
+        {
+          "h": "1. Ekspor dari Bitwarden",
+          "p": "Gunakan opsi ekspor Bitwarden untuk menyimpan kata sandi Anda ke sebuah file. File ini biasanya tidak terenkripsi, jadi simpanlah di tempat yang aman."
+        },
+        {
+          "h": "2. Impor ke Open Password",
+          "p": "Di bagian impor Open Password, pilih Bitwarden sebagai sumber lalu pilih file yang Anda ekspor. Entri Anda ditambahkan ke brankas dan dienkripsi di perangkat Anda."
+        },
+        {
+          "h": "3. Hapus file yang diekspor",
+          "p": "Setelah impor selesai, ingatlah untuk menghapus file ekspor yang tidak terenkripsi dari komputer Anda."
+        }
+      ],
+      "faq": [
+        [
+          "Apakah semua entri Bitwarden saya akan dipindahkan?",
+          "Open Password mendukung impor dari Bitwarden. Kami menyarankan untuk memeriksa beberapa entri setelah proses impor."
+        ],
+        [
+          "Apakah saya harus menghapus aplikasi lama setelah pindah?",
+          "Setelah Anda yakin entri Anda sudah masuk ke Open Password, Anda dapat menghapus data Anda dari aplikasi lama."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Pindah dari Proton Pass",
+      "short": "Pindahkan entri Proton Pass Anda ke Open Password.",
+      "metaTitle": "Alternatif Proton Pass: pindah dari Proton Pass ke Open Password",
+      "metaDescription": "Bagaimana cara memindahkan kata sandi tersimpan dari Proton Pass ke Open Password? Ekspor, impor, lalu hapus file ekspor. Gratis, sumber terbuka, dan tanpa server.",
+      "h1": "Pindah dari Proton Pass ke Open Password.",
+      "lead": "Open Password dapat mengimpor entri Proton Pass Anda. Perpindahan hanya butuh tiga langkah.",
+      "sections": [
+        {
+          "h": "1. Ekspor dari Proton Pass",
+          "p": "Gunakan opsi ekspor Proton Pass untuk menyimpan kata sandi Anda ke sebuah file. File ini biasanya tidak terenkripsi, jadi simpanlah di tempat yang aman."
+        },
+        {
+          "h": "2. Impor ke Open Password",
+          "p": "Di bagian impor Open Password, pilih Proton Pass sebagai sumber lalu pilih file yang Anda ekspor. Entri Anda ditambahkan ke brankas dan dienkripsi di perangkat Anda."
+        },
+        {
+          "h": "3. Hapus file yang diekspor",
+          "p": "Setelah impor selesai, ingatlah untuk menghapus file ekspor yang tidak terenkripsi dari komputer Anda."
+        }
+      ],
+      "faq": [
+        [
+          "Apakah semua entri Proton Pass saya akan dipindahkan?",
+          "Open Password mendukung impor dari Proton Pass. Kami menyarankan untuk memeriksa beberapa entri setelah proses impor."
+        ],
+        [
+          "Apakah saya harus menghapus aplikasi lama setelah pindah?",
+          "Setelah Anda yakin entri Anda sudah masuk ke Open Password, Anda dapat menghapus data Anda dari aplikasi lama."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Pindah dari Chrome",
+      "short": "Pindahkan entri Chrome Anda ke Open Password.",
+      "metaTitle": "Alternatif Chrome: pindah dari Chrome ke Open Password",
+      "metaDescription": "Bagaimana cara memindahkan kata sandi tersimpan dari Chrome ke Open Password? Ekspor, impor, lalu hapus file ekspor. Gratis, sumber terbuka, dan tanpa server.",
+      "h1": "Pindah dari Chrome ke Open Password.",
+      "lead": "Open Password dapat mengimpor entri Chrome Anda. Perpindahan hanya butuh tiga langkah.",
+      "sections": [
+        {
+          "h": "1. Ekspor dari Chrome",
+          "p": "Gunakan opsi ekspor Chrome untuk menyimpan kata sandi Anda ke sebuah file. File ini biasanya tidak terenkripsi, jadi simpanlah di tempat yang aman."
+        },
+        {
+          "h": "2. Impor ke Open Password",
+          "p": "Di bagian impor Open Password, pilih Chrome sebagai sumber lalu pilih file yang Anda ekspor. Entri Anda ditambahkan ke brankas dan dienkripsi di perangkat Anda."
+        },
+        {
+          "h": "3. Hapus file yang diekspor",
+          "p": "Setelah impor selesai, ingatlah untuk menghapus file ekspor yang tidak terenkripsi dari komputer Anda."
+        }
+      ],
+      "faq": [
+        [
+          "Apakah semua entri Chrome saya akan dipindahkan?",
+          "Open Password mendukung impor dari Chrome. Kami menyarankan untuk memeriksa beberapa entri setelah proses impor."
+        ],
+        [
+          "Apakah saya harus menghapus aplikasi lama setelah pindah?",
+          "Setelah Anda yakin entri Anda sudah masuk ke Open Password, Anda dapat menghapus data Anda dari aplikasi lama."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Pindah dari Edge",
+      "short": "Pindahkan entri Edge Anda ke Open Password.",
+      "metaTitle": "Alternatif Edge: pindah dari Edge ke Open Password",
+      "metaDescription": "Bagaimana cara memindahkan kata sandi tersimpan dari Edge ke Open Password? Ekspor, impor, lalu hapus file ekspor. Gratis, sumber terbuka, dan tanpa server.",
+      "h1": "Pindah dari Edge ke Open Password.",
+      "lead": "Open Password dapat mengimpor entri Edge Anda. Perpindahan hanya butuh tiga langkah.",
+      "sections": [
+        {
+          "h": "1. Ekspor dari Edge",
+          "p": "Gunakan opsi ekspor Edge untuk menyimpan kata sandi Anda ke sebuah file. File ini biasanya tidak terenkripsi, jadi simpanlah di tempat yang aman."
+        },
+        {
+          "h": "2. Impor ke Open Password",
+          "p": "Di bagian impor Open Password, pilih Edge sebagai sumber lalu pilih file yang Anda ekspor. Entri Anda ditambahkan ke brankas dan dienkripsi di perangkat Anda."
+        },
+        {
+          "h": "3. Hapus file yang diekspor",
+          "p": "Setelah impor selesai, ingatlah untuk menghapus file ekspor yang tidak terenkripsi dari komputer Anda."
+        }
+      ],
+      "faq": [
+        [
+          "Apakah semua entri Edge saya akan dipindahkan?",
+          "Open Password mendukung impor dari Edge. Kami menyarankan untuk memeriksa beberapa entri setelah proses impor."
+        ],
+        [
+          "Apakah saya harus menghapus aplikasi lama setelah pindah?",
+          "Setelah Anda yakin entri Anda sudah masuk ke Open Password, Anda dapat menghapus data Anda dari aplikasi lama."
+        ]
+      ]
+    }
+  ]
+}

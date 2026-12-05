@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM i PBKDF2: jak działa szyfrowanie chroniące Twój sejf"
+description: "Jak hasło główne staje się kluczem, po co jest 600 000 rund i jak AES-256-GCM chroni Twój sejf – wyjaśnione prostym językiem."
+date: 2026-11-03
+tags: [szyfrowanie, bezpieczeństwo, techniczne]
+---
+
+Menedżery haseł są często reklamowane hasłami w stylu „szyfrowanie klasy wojskowej”, bez wyjaśnienia, co to właściwie znaczy. Oto jak Open Password chroni Twój sejf w dwóch krokach: najpierw wyprowadzany jest klucz, a potem szyfrowany jest sam sejf.
+
+## Krok 1: zamiana hasła głównego w klucz (PBKDF2)
+
+Twoje hasło główne nie jest używane bezpośrednio jako klucz szyfrujący. Najpierw jest przekształcane w klucz za pomocą algorytmu o nazwie PBKDF2. PBKDF2 celowo powtarza tę operację **wiele razy** — w Open Password jest to **600 000 rund**.
+
+Dlaczego aż tyle? Jeśli atakujący przejmie plik Twojego sejfu, jedyne, co może zrobić, to próbować zgadnąć hasło główne. Przy 600 000 rund pracy na każdą próbę liczba haseł, które może przetestować na sekundę, drastycznie spada. Dla Ciebie przy otwieraniu sejfu jest to opóźnienie praktycznie niezauważalne.
+
+<Callout>
+OWASP zaleca co najmniej 600 000 rund dla PBKDF2-HMAC-SHA256. Liczba rund spowalnia atak, ale sama w sobie nie uratuje słabego hasła głównego — Twoje hasło główne nadal musi być długie.
+</Callout>
+
+## Krok 2: szyfrowanie sejfu (AES-256-GCM)
+
+Za pomocą wyprowadzonego klucza sejf jest szyfrowany algorytmem **AES-256-GCM**:
+
+- **AES** to najpowszechniej stosowany standard szyfrowania na świecie.
+- **256** oznacza długość klucza (256 bitów). Przy obecnej wiedzy złamanie go metodą brute-force jest niewykonalne.
+- Tryb **GCM**, oprócz samego szyfrowania danych, **sprawdza również, czy nie zostały zmienione**. Jeśli ktoś zmanipuluje zaszyfrowany sejf, zostanie to wykryte przy próbie otwarcia.
+
+## Wszystko dzieje się na Twoim urządzeniu
+
+Oba kroki wykonują się na Twoim urządzeniu. Do miejsca przechowywania — czy jest to przeglądarka, GitHub czy Twój własny serwer — trafiają wyłącznie zaszyfrowane pliki. Twoje hasło główne nigdy nie opuszcza urządzenia i nie jest nigdzie zapisywane.
+
+## Podsumowanie
+
+PBKDF2 sprawia, że zgadywanie hasła głównego jest bardzo wolne, a AES-256-GCM czyni sejf nieczytelnym i odpornym na niezauważoną manipulację. Razem gwarantują, że nikt poza Tobą go nie otworzy.

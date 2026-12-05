@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Umzugsanleitungen",
+  "menuIntro": "Umzug aus Ihrem alten Passwort-Manager in wenigen Minuten.",
+  "metaTitle": "Passwort-Manager wechseln: Anleitungen | Open Password",
+  "metaDescription": "So wechseln Sie von Bitwarden, Proton Pass, Chrome und Edge zu Open Password. Schritt-für-Schritt-Anleitungen für den Umzug.",
+  "h1": "Umzug aus Ihrem alten Passwort-Manager.",
+  "lead": "Open Password importiert aus Bitwarden, Proton Pass, Chrome und Edge. Für jede Quelle gibt es eine Schritt-für-Schritt-Anleitung.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Umzug von Bitwarden",
+      "short": "Bitwarden-Einträge nach Open Password übertragen.",
+      "metaTitle": "Bitwarden-Alternative: von Bitwarden zu Open Password",
+      "metaDescription": "So übertragen Sie Ihre in Bitwarden gespeicherten Passwörter nach Open Password: exportieren, importieren, Exportdatei löschen. Kostenlos, quelloffen, ohne Server.",
+      "h1": "Von Bitwarden zu Open Password wechseln.",
+      "lead": "Open Password kann Bitwarden-Einträge importieren. Der Umzug dauert drei Schritte.",
+      "sections": [
+        {
+          "h": "1. Aus Bitwarden exportieren",
+          "p": "Exportieren Sie Ihre gespeicherten Passwörter über die Exportfunktion von Bitwarden in eine Datei. Diese Datei ist in der Regel nicht verschlüsselt, bewahren Sie sie daher an einem sicheren Ort auf."
+        },
+        {
+          "h": "2. In Open Password importieren",
+          "p": "Wählen Sie im Importbereich von Open Password Bitwarden als Quelle und geben Sie die exportierte Datei an. Ihre Einträge werden Ihrem Tresor hinzugefügt und auf Ihrem Gerät verschlüsselt."
+        },
+        {
+          "h": "3. Exportdatei löschen",
+          "p": "Löschen Sie nach dem Import die unverschlüsselte Exportdatei von Ihrem Computer."
+        }
+      ],
+      "faq": [
+        [
+          "Werden meine Bitwarden-Einträge vollständig übertragen?",
+          "Open Password unterstützt den Import aus Bitwarden. Wir empfehlen, nach dem Import einige Einträge zu prüfen."
+        ],
+        [
+          "Sollte ich die alte App nach dem Umzug löschen?",
+          "Sobald Sie sicher sind, dass Ihre Einträge in Open Password angekommen sind, können Sie die Daten in der alten App löschen."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Umzug von Proton Pass",
+      "short": "Proton-Pass-Einträge nach Open Password übertragen.",
+      "metaTitle": "Proton-Pass-Alternative: von Proton Pass zu Open Password",
+      "metaDescription": "So übertragen Sie Ihre in Proton Pass gespeicherten Passwörter nach Open Password: exportieren, importieren, Exportdatei löschen. Kostenlos, quelloffen, ohne Server.",
+      "h1": "Von Proton Pass zu Open Password wechseln.",
+      "lead": "Open Password kann Proton-Pass-Einträge importieren. Der Umzug dauert drei Schritte.",
+      "sections": [
+        {
+          "h": "1. Aus Proton Pass exportieren",
+          "p": "Exportieren Sie Ihre gespeicherten Passwörter über die Exportfunktion von Proton Pass in eine Datei. Diese Datei ist in der Regel nicht verschlüsselt, bewahren Sie sie daher an einem sicheren Ort auf."
+        },
+        {
+          "h": "2. In Open Password importieren",
+          "p": "Wählen Sie im Importbereich von Open Password Proton Pass als Quelle und geben Sie die exportierte Datei an. Ihre Einträge werden Ihrem Tresor hinzugefügt und auf Ihrem Gerät verschlüsselt."
+        },
+        {
+          "h": "3. Exportdatei löschen",
+          "p": "Löschen Sie nach dem Import die unverschlüsselte Exportdatei von Ihrem Computer."
+        }
+      ],
+      "faq": [
+        [
+          "Werden meine Proton-Pass-Einträge vollständig übertragen?",
+          "Open Password unterstützt den Import aus Proton Pass. Wir empfehlen, nach dem Import einige Einträge zu prüfen."
+        ],
+        [
+          "Sollte ich die alte App nach dem Umzug löschen?",
+          "Sobald Sie sicher sind, dass Ihre Einträge in Open Password angekommen sind, können Sie die Daten in der alten App löschen."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Umzug von Chrome",
+      "short": "Chrome-Einträge nach Open Password übertragen.",
+      "metaTitle": "Chrome-Alternative: von Chrome zu Open Password",
+      "metaDescription": "So übertragen Sie Ihre in Chrome gespeicherten Passwörter nach Open Password: exportieren, importieren, Exportdatei löschen. Kostenlos, quelloffen, ohne Server.",
+      "h1": "Von Chrome zu Open Password wechseln.",
+      "lead": "Open Password kann Chrome-Einträge importieren. Der Umzug dauert drei Schritte.",
+      "sections": [
+        {
+          "h": "1. Aus Chrome exportieren",
+          "p": "Exportieren Sie Ihre gespeicherten Passwörter über die Exportfunktion von Chrome in eine Datei. Diese Datei ist in der Regel nicht verschlüsselt, bewahren Sie sie daher an einem sicheren Ort auf."
+        },
+        {
+          "h": "2. In Open Password importieren",
+          "p": "Wählen Sie im Importbereich von Open Password Chrome als Quelle und geben Sie die exportierte Datei an. Ihre Einträge werden Ihrem Tresor hinzugefügt und auf Ihrem Gerät verschlüsselt."
+        },
+        {
+          "h": "3. Exportdatei löschen",
+          "p": "Löschen Sie nach dem Import die unverschlüsselte Exportdatei von Ihrem Computer."
+        }
+      ],
+      "faq": [
+        [
+          "Werden meine Chrome-Einträge vollständig übertragen?",
+          "Open Password unterstützt den Import aus Chrome. Wir empfehlen, nach dem Import einige Einträge zu prüfen."
+        ],
+        [
+          "Sollte ich die alte App nach dem Umzug löschen?",
+          "Sobald Sie sicher sind, dass Ihre Einträge in Open Password angekommen sind, können Sie die Daten in der alten App löschen."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Umzug von Edge",
+      "short": "Edge-Einträge nach Open Password übertragen.",
+      "metaTitle": "Edge-Alternative: von Edge zu Open Password",
+      "metaDescription": "So übertragen Sie Ihre in Edge gespeicherten Passwörter nach Open Password: exportieren, importieren, Exportdatei löschen. Kostenlos, quelloffen, ohne Server.",
+      "h1": "Von Edge zu Open Password wechseln.",
+      "lead": "Open Password kann Edge-Einträge importieren. Der Umzug dauert drei Schritte.",
+      "sections": [
+        {
+          "h": "1. Aus Edge exportieren",
+          "p": "Exportieren Sie Ihre gespeicherten Passwörter über die Exportfunktion von Edge in eine Datei. Diese Datei ist in der Regel nicht verschlüsselt, bewahren Sie sie daher an einem sicheren Ort auf."
+        },
+        {
+          "h": "2. In Open Password importieren",
+          "p": "Wählen Sie im Importbereich von Open Password Edge als Quelle und geben Sie die exportierte Datei an. Ihre Einträge werden Ihrem Tresor hinzugefügt und auf Ihrem Gerät verschlüsselt."
+        },
+        {
+          "h": "3. Exportdatei löschen",
+          "p": "Löschen Sie nach dem Import die unverschlüsselte Exportdatei von Ihrem Computer."
+        }
+      ],
+      "faq": [
+        [
+          "Werden meine Edge-Einträge vollständig übertragen?",
+          "Open Password unterstützt den Import aus Edge. Wir empfehlen, nach dem Import einige Einträge zu prüfen."
+        ],
+        [
+          "Sollte ich die alte App nach dem Umzug löschen?",
+          "Sobald Sie sicher sind, dass Ihre Einträge in Open Password angekommen sind, können Sie die Daten in der alten App löschen."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+---
+title: "Kas yra prieigos raktas ir kaip jis veikia? Trumpas prisijungimo be slaptažodžio gidas"
+description: "Prieigos raktas leidžia prisijungti neįvedant slaptažodžio ir yra atsparus sukčiavimui (phishing). Štai kaip jis veikia, kodėl yra saugesnis ir kur saugomas."
+date: 2026-11-24
+tags: [prieigos raktai, saugumas, gidas]
+---
+
+Prieigos raktai (angl. *passkeys*) – tai prisijungimo būdas, sukurtas pakeisti slaptažodžius. Jie paremti „WebAuthn“ standartu, palaikomu „FIDO Alliance“ ir didžiųjų technologijų bendrovių, ir daugelis populiarių svetainių juos jau palaiko.
+
+## Trumpai: kas yra prieigos raktas?
+
+Prieigos raktas yra skaitmeninis raktas, kurį svetainėje naudojate **vietoj slaptažodžio**. Jums nereikia jo įvesti, įsiminti ar užsirašyti. Prisijungiant įrenginys paprašo patvirtinti tapatybę piršto atspaudu, veido atpažinimu arba įrenginio užraktu, o visą kitą atlieka pats raktas.
+
+## Kaip jis veikia?
+
+Prieigos raktas naudoja viešojo rakto kriptografiją ir susideda iš dviejų dalių:
+
+- **Viešasis raktas** perduodamas svetainei. Net jei jis nutekėtų, vienas pats yra visiškai bevertis.
+- **Privatus raktas** lieka jūsų įrenginyje arba jūsų slaptažodžių tvarkyklėje ir niekada nesiunčiamas svetainei.
+
+Kai prisijungiate, svetainė atsiunčia „iššūkį“ (angl. *challenge*), jūsų įrenginys jį pasirašo privačiu raktu, o svetainė patikrina parašą naudodama viešąjį raktą. Kadangi nėra jokios bendrinamos paslapties, užpuolikas, pavogęs svetainės duomenų bazę, vis tiek negali prisijungti jūsų vardu.
+
+## Kodėl tai saugiau nei slaptažodis?
+
+1. **Atsparumas sukčiavimui (phishing):** prieigos raktas veikia tik tame domene, kuriam buvo sukurtas. Negalite jo „per klaidą“ atiduoti netikrai svetainei.
+2. **Neįmanoma atspėti:** jame nėra nieko, ką būtų sugalvojęs žmogus.
+3. **Niekada nenaudojamas pakartotinai:** kiekvienai svetainei sukuriamas atskiras raktas.
+
+<Callout>
+Prieigos raktai yra daug saugesni nei slaptažodžiai, tačiau dar ne kiekviena svetainė juos palaiko. Kurį laiką abu būdus naudosime lygiagrečiai.
+</Callout>
+
+## Kur saugomi mano prieigos raktai?
+
+Tai priklauso nuo naudojamos programos. „Open Password“ sukuria prieigos raktus, prisijungia su jais ir laiko juos šalia jūsų slaptažodžių toje pačioje saugykloje. Saugykla užšifruojama jūsų įrenginyje ir saugoma ten, kur pasirenkate jūs: naršyklėje, privačioje „GitHub“ ar „GitLab“ repozitorijoje, jūsų WebDAV serveryje arba kompiuterio programoje.
+
+## Santrauka
+
+Prieigos raktas – tai prisijungimo be slaptažodžio būdas, atsparus sukčiavimui. Perėjimas prie prieigos raktų tai palaikančiose svetainėse yra vienas paprasčiausių būdų padaryti savo paskyras saugesnes.

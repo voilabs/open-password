@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM và PBKDF2: cách mã hóa bảo vệ kho của bạn hoạt động"
+description: "Cách mật khẩu chính trở thành khóa mã hóa, vai trò của 600.000 vòng lặp và cách AES-256-GCM bảo vệ kho của bạn, được giải thích dễ hiểu."
+date: 2026-11-03
+tags: [mã hóa, bảo mật, kỹ thuật]
+---
+
+Các trình quản lý mật khẩu thường được quảng cáo bằng những cụm từ như "mã hóa chuẩn quân đội" nhưng ít khi giải thích điều đó thực sự có nghĩa là gì. Dưới đây là cách Open Password bảo vệ kho của bạn qua hai bước: trước tiên tạo khóa, sau đó mã hóa kho.
+
+## Bước 1: biến mật khẩu chính thành khóa (PBKDF2)
+
+Mật khẩu chính của bạn không được dùng trực tiếp làm khóa mã hóa. Trước hết, nó được chuyển đổi thành khóa bằng một thuật toán gọi là PBKDF2. PBKDF2 cố tình lặp lại quá trình này **rất nhiều lần**; trong Open Password, con số này là **600.000 vòng**.
+
+Tại sao lại nhiều như vậy? Nếu kẻ tấn công có được tệp kho của bạn, điều duy nhất chúng có thể làm là thử đoán mật khẩu chính. Với 600.000 vòng tính toán cho mỗi lần đoán, số lần thử mỗi giây của chúng giảm xuống rất mạnh. Còn với bạn, độ trễ đó quá ngắn để nhận ra khi mở kho.
+
+<Callout>
+OWASP khuyến nghị tối thiểu 600.000 vòng cho PBKDF2-HMAC-SHA256. Số vòng lặp giúp làm chậm cuộc tấn công, nhưng bản thân chúng không thể cứu một mật khẩu chính yếu; mật khẩu chính của bạn vẫn cần phải đủ dài.
+</Callout>
+
+## Bước 2: mã hóa kho (AES-256-GCM)
+
+Với khóa vừa tạo, kho được mã hóa bằng **AES-256-GCM**:
+
+- **AES** là chuẩn mã hóa được sử dụng rộng rãi nhất trên thế giới.
+- **256** là độ dài khóa (256 bit). Với những gì chúng ta biết hiện nay, việc phá vỡ khóa này bằng tấn công vét cạn là bất khả thi trong thực tế.
+- Chế độ **GCM**, bên cạnh việc mã hóa dữ liệu, **còn kiểm tra xem dữ liệu có bị thay đổi hay không**. Nếu ai đó can thiệp vào kho đã mã hóa, hệ thống sẽ phát hiện ngay khi bạn mở kho.
+
+## Mọi thứ đều diễn ra trên thiết bị của bạn
+
+Cả hai bước đều diễn ra trên thiết bị của bạn. Chỉ các tệp đã mã hóa mới được gửi tới nơi lưu trữ, dù đó là trình duyệt, GitHub hay máy chủ riêng của bạn. Mật khẩu chính của bạn không bao giờ rời khỏi thiết bị và không được lưu trữ ở bất kỳ đâu.
+
+## Tóm tắt
+
+PBKDF2 làm chậm việc đoán mật khẩu chính, còn AES-256-GCM giúp kho của bạn không thể đọc được và phát hiện mọi chỉnh sửa trái phép. Kết hợp lại, chúng đảm bảo chỉ có bạn mới mở được kho.

@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Siirtymisoppaat",
+  "menuIntro": "Siirry vanhasta salasanojen hallinnasta minuuteissa.",
+  "metaTitle": "Oppaat salasanojen hallinnan vaihtamiseen | Open Password",
+  "metaDescription": "Miten vaihdat Bitwardenista, Proton Passista, Chromesta tai Edgestä Open Passwordiin? Vaiheittaiset siirtymisoppaat.",
+  "h1": "Siirry vanhasta salasanojen hallinnastasi.",
+  "lead": "Open Password tuo tiedot Bitwardenista, Proton Passista, Chromesta ja Edgestä. Vaiheittainen opas jokaiselle.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Siirry Bitwardenista",
+      "short": "Siirrä Bitwarden-merkintäsi Open Passwordiin.",
+      "metaTitle": "Bitwarden-vaihtoehto: siirry Bitwardenista Open Passwordiin",
+      "metaDescription": "Miten siirrät tallennetut Bitwarden-salasanasi Open Passwordiin? Vie, tuo ja poista viety tiedosto. Ilmainen, avoimen lähdekoodin ja palvelimeton.",
+      "h1": "Siirry Bitwardenista Open Passwordiin.",
+      "lead": "Open Password osaa tuoda Bitwarden-merkintäsi. Vaihto vie kolme askelta.",
+      "sections": [
+        {
+          "h": "1. Vie Bitwardenista",
+          "p": "Tallenna salasanasi tiedostoon Bitwardenin vientitoiminnolla. Tämä tiedosto ei yleensä ole salattu, joten säilytä sitä turvallisessa paikassa."
+        },
+        {
+          "h": "2. Tuo Open Passwordiin",
+          "p": "Valitse Open Passwordin tuontiosiossa lähteeksi Bitwarden ja valitse viemäsi tiedosto. Merkintäsi lisätään holviisi ja salataan laitteellasi."
+        },
+        {
+          "h": "3. Poista viety tiedosto",
+          "p": "Kun tuonti on valmis, muista poistaa salaamaton vientitiedosto tietokoneeltasi."
+        }
+      ],
+      "faq": [
+        [
+          "Siirtyvätkö kaikki Bitwarden-merkintäni?",
+          "Open Password tukee tuontia Bitwardenista. Suosittelemme tarkistamaan muutaman merkinnän tuonnin jälkeen."
+        ],
+        [
+          "Pitäisikö vanha sovellus poistaa vaihtamisen jälkeen?",
+          "Kun olet varma, että merkintäsi ovat tulleet perille Open Passwordiin, voit poistaa tietosi vanhasta sovelluksesta."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Siirry Proton Passista",
+      "short": "Siirrä Proton Pass -merkintäsi Open Passwordiin.",
+      "metaTitle": "Proton Pass -vaihtoehto: siirry Proton Passista Open Passwordiin",
+      "metaDescription": "Miten siirrät tallennetut Proton Pass -salasanasi Open Passwordiin? Vie, tuo ja poista viety tiedosto. Ilmainen, avoimen lähdekoodin ja palvelimeton.",
+      "h1": "Siirry Proton Passista Open Passwordiin.",
+      "lead": "Open Password osaa tuoda Proton Pass -merkintäsi. Vaihto vie kolme askelta.",
+      "sections": [
+        {
+          "h": "1. Vie Proton Passista",
+          "p": "Tallenna salasanasi tiedostoon Proton Passin vientitoiminnolla. Tämä tiedosto ei yleensä ole salattu, joten säilytä sitä turvallisessa paikassa."
+        },
+        {
+          "h": "2. Tuo Open Passwordiin",
+          "p": "Valitse Open Passwordin tuontiosiossa lähteeksi Proton Pass ja valitse viemäsi tiedosto. Merkintäsi lisätään holviisi ja salataan laitteellasi."
+        },
+        {
+          "h": "3. Poista viety tiedosto",
+          "p": "Kun tuonti on valmis, muista poistaa salaamaton vientitiedosto tietokoneeltasi."
+        }
+      ],
+      "faq": [
+        [
+          "Siirtyvätkö kaikki Proton Pass -merkintäni?",
+          "Open Password tukee tuontia Proton Passista. Suosittelemme tarkistamaan muutaman merkinnän tuonnin jälkeen."
+        ],
+        [
+          "Pitäisikö vanha sovellus poistaa vaihtamisen jälkeen?",
+          "Kun olet varma, että merkintäsi ovat tulleet perille Open Passwordiin, voit poistaa tietosi vanhasta sovelluksesta."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Siirry Chromesta",
+      "short": "Siirrä Chrome-merkintäsi Open Passwordiin.",
+      "metaTitle": "Chrome-vaihtoehto: siirry Chromesta Open Passwordiin",
+      "metaDescription": "Miten siirrät tallennetut Chrome-salasanasi Open Passwordiin? Vie, tuo ja poista viety tiedosto. Ilmainen, avoimen lähdekoodin ja palvelimeton.",
+      "h1": "Siirry Chromesta Open Passwordiin.",
+      "lead": "Open Password osaa tuoda Chrome-merkintäsi. Vaihto vie kolme askelta.",
+      "sections": [
+        {
+          "h": "1. Vie Chromesta",
+          "p": "Tallenna salasanasi tiedostoon Chromen vientitoiminnolla. Tämä tiedosto ei yleensä ole salattu, joten säilytä sitä turvallisessa paikassa."
+        },
+        {
+          "h": "2. Tuo Open Passwordiin",
+          "p": "Valitse Open Passwordin tuontiosiossa lähteeksi Chrome ja valitse viemäsi tiedosto. Merkintäsi lisätään holviisi ja salataan laitteellasi."
+        },
+        {
+          "h": "3. Poista viety tiedosto",
+          "p": "Kun tuonti on valmis, muista poistaa salaamaton vientitiedosto tietokoneeltasi."
+        }
+      ],
+      "faq": [
+        [
+          "Siirtyvätkö kaikki Chrome-merkintäni?",
+          "Open Password tukee tuontia Chromesta. Suosittelemme tarkistamaan muutaman merkinnän tuonnin jälkeen."
+        ],
+        [
+          "Pitäisikö vanha sovellus poistaa vaihtamisen jälkeen?",
+          "Kun olet varma, että merkintäsi ovat tulleet perille Open Passwordiin, voit poistaa tietosi vanhasta sovelluksesta."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Siirry Edgestä",
+      "short": "Siirrä Edge-merkintäsi Open Passwordiin.",
+      "metaTitle": "Edge-vaihtoehto: siirry Edgestä Open Passwordiin",
+      "metaDescription": "Miten siirrät tallennetut Edge-salasanasi Open Passwordiin? Vie, tuo ja poista viety tiedosto. Ilmainen, avoimen lähdekoodin ja palvelimeton.",
+      "h1": "Siirry Edgestä Open Passwordiin.",
+      "lead": "Open Password osaa tuoda Edge-merkintäsi. Vaihto vie kolme askelta.",
+      "sections": [
+        {
+          "h": "1. Vie Edgestä",
+          "p": "Tallenna salasanasi tiedostoon Edgen vientitoiminnolla. Tämä tiedosto ei yleensä ole salattu, joten säilytä sitä turvallisessa paikassa."
+        },
+        {
+          "h": "2. Tuo Open Passwordiin",
+          "p": "Valitse Open Passwordin tuontiosiossa lähteeksi Edge ja valitse viemäsi tiedosto. Merkintäsi lisätään holviisi ja salataan laitteellasi."
+        },
+        {
+          "h": "3. Poista viety tiedosto",
+          "p": "Kun tuonti on valmis, muista poistaa salaamaton vientitiedosto tietokoneeltasi."
+        }
+      ],
+      "faq": [
+        [
+          "Siirtyvätkö kaikki Edge-merkintäni?",
+          "Open Password tukee tuontia Edgestä. Suosittelemme tarkistamaan muutaman merkinnän tuonnin jälkeen."
+        ],
+        [
+          "Pitäisikö vanha sovellus poistaa vaihtamisen jälkeen?",
+          "Kun olet varma, että merkintäsi ovat tulleet perille Open Passwordiin, voit poistaa tietosi vanhasta sovelluksesta."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Güvenlik",
+  "menuIntro": "Ana parolan cihazından hiç çıkmaz.",
+  "metaTitle": "Güvenlik ve şifreleme | Open Password",
+  "metaDescription": "Open Password kasanı AES-256-GCM ile şifreler, anahtarı PBKDF2 ile 600.000 turda türetir. Sunucu yok, hesap yok; kasanı senden başka kimse açamaz.",
+  "h1": "Anahtar sende, kasa kilitli.",
+  "lead": "Kasan cihazında, ana parolandan türetilen bir anahtarla şifrelenir. Ancak bundan sonra herhangi bir yere kaydedilir.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Şifreleme",
+      "short": "AES-256-GCM ve 600.000 turluk PBKDF2.",
+      "metaTitle": "AES-256-GCM şifreleme ve PBKDF2 | Open Password",
+      "metaDescription": "Open Password kasanı AES-256-GCM ile şifreler; anahtar ana parolandan PBKDF2 ile 600.000 turda türetilir. Şifreleme kaydetmeden önce cihazında yapılır.",
+      "h1": "Önce şifrele, sonra kaydet.",
+      "lead": "Kasan cihazında, ana parolandan türetilen bir anahtarla şifrelenir. Ancak bundan sonra herhangi bir yere kaydedilir.",
+      "sections": [
+        {
+          "h": "Anahtar: PBKDF2, 600.000 tur",
+          "p": "Ana parolan doğrudan anahtar olarak kullanılmaz. PBKDF2 ile 600.000 turda bir anahtar türetilir. Bu turlar, ana parolanı tahmin etmeye çalışan birinin her denemesini pahalı ve yavaş hâle getirir."
+        },
+        {
+          "h": "Kasa: AES-256-GCM",
+          "p": "Kasa bu anahtarla AES-256-GCM ile şifrelenir. GCM kipi şifrelenmiş verinin değiştirilip değiştirilmediğini de denetler, yani kurcalanmış bir kasa fark edilir."
+        },
+        {
+          "h": "Şifreleme cihazında yapılır",
+          "p": "Bütün bu işlem cihazında olur. Depolamaya, ister tarayıcı ister kendi sunucun olsun, yalnızca şifrelenmiş dosyalar gider."
+        }
+      ],
+      "faq": [
+        [
+          "Ana parolam bir yerde saklanıyor mu?",
+          "Hayır. Ana parolan hiçbir zaman cihazından çıkmaz ve hiçbir yerde saklanmaz."
+        ],
+        [
+          "PBKDF2'deki 600.000 tur ne işe yarar?",
+          "Anahtar türetmeyi kasıtlı olarak yavaşlatır; bu da ana parolayı deneme yanılmayla bulmayı çok zorlaştırır."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Sunucusuz mimari",
+      "short": "Sunucu yok, hesap yok, kimse açamaz.",
+      "metaTitle": "Sunucusuz şifre yöneticisi | Open Password",
+      "metaDescription": "Open Password'ün arkasında sunucu ya da hesap sistemi yok. Ana parolan cihazından çıkmaz; kasanı geliştirici dahil senden başka kimse açamaz.",
+      "h1": "Sunucu yok. Hesap yok. Sadece sen.",
+      "lead": "Open Password'ün arkasında bir sunucu ya da hesap sistemi yok. Bu yüzden kasanı senden başka kimse açamaz, geliştirici de dahil.",
+      "sections": [
+        {
+          "h": "Hesap açmazsın",
+          "p": "Open Password'ü kullanmak için kayıt olmazsın. Bir ana parola belirlersin, kasan o parolayla açılır."
+        },
+        {
+          "h": "Geliştirici de açamaz",
+          "p": "Ana parolan cihazından çıkmadığı ve hiçbir yerde saklanmadığı için kasanın anahtarı yalnızca sende vardır. Geliştiricinin elinde açabileceği bir kasa yoktur."
+        },
+        {
+          "h": "Bunun bir bedeli var",
+          "p": "Ana parolanı unutursan kasanı kurtaracak bir yol yok. Sıfırlama e-postası ya da destek hattı yoktur; ana parolanı güvenli bir yerde not etmeni öneririz."
+        }
+      ],
+      "faq": [
+        [
+          "Ana parolamı unutursam ne olur?",
+          "Kasanı kurtaracak bir yol yok. Ana parolan hiçbir yerde saklanmadığı için kimse onu sıfırlayamaz."
+        ],
+        [
+          "Hesap açmam gerekiyor mu?",
+          "Hayır. Arkasında bir sunucu ya da hesap sistemi yok."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Açık kaynak",
+      "short": "MIT lisanslı; reklam, izleyici, veri toplama yok.",
+      "metaTitle": "Açık kaynak şifre yöneticisi (MIT) | Open Password",
+      "metaDescription": "Open Password MIT lisanslı açık kaynak bir şifre yöneticisi. Reklam, izleyici ya da veri toplama yok; kodu herkes inceleyebilir.",
+      "h1": "Açık kaynak. Reklam yok. İzleyici yok.",
+      "lead": "Open Password MIT lisansıyla açık kaynak: reklam, izleyici ya da veri toplama yok.",
+      "sections": [
+        {
+          "h": "Kodu herkes görebilir",
+          "p": "Açık kaynak olması, Open Password'ün nasıl çalıştığını herkesin inceleyebilmesi demek. Şifrelemenin iddia edildiği gibi yapıldığını kendin ya da güvendiğin biri kontrol edebilir."
+        },
+        {
+          "h": "MIT lisansı",
+          "p": "MIT, en serbest açık kaynak lisanslarından biridir. Kodu kullanabilir, değiştirebilir ve dağıtabilirsin."
+        },
+        {
+          "h": "Reklam, izleyici, veri toplama yok",
+          "p": "Open Password seni izlemez, kullanım verisi toplamaz ve reklam göstermez. Ücretsizdir."
+        }
+      ],
+      "faq": [
+        [
+          "Open Password gerçekten ücretsiz mi?",
+          "Evet. MIT lisanslı açık kaynak bir proje; reklam, izleyici ya da veri toplama yok."
+        ],
+        [
+          "Kaynak koduna nereden bakabilirim?",
+          "Kaynak kodu açık; sitedeki GitHub bağlantısından ulaşabilirsin."
+        ]
+      ]
+    }
+  ]
+}

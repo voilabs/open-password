@@ -1,0 +1,279 @@
+{
+  "slug": "tools",
+  "title": "Mga Tool",
+  "menuIntro": "Subukan at i-test ang mga sistema ng authentication sa iyong browser.",
+  "metaTitle": "Mga libreng tool sa pagsubok ng authentication | Open Password",
+  "metaDescription": "WebAuthn passkey tester, TOTP at HOTP code generator, JWT decoder, PKCE generator, pagbuo ng PBKDF2 key, lakas ng password, at mga Basic Auth tool. Lahat ay tumatakbo sa iyong browser, walang ipinapadala.",
+  "h1": "Subukan ang authentication.",
+  "lead": "Mula sa mga passkey hanggang sa TOTP, mula sa JWT hanggang sa PKCE, subukan nang isa-isa ang mga sistema ng authentication. Tumatakbo sa iyong browser ang bawat tool, at walang anumang ipinapadala sa server sa mga ita-type mo.",
+  "items": [
+    {
+      "slug": "webauthn-passkey-tester",
+      "title": "WebAuthn passkey tester",
+      "short": "Gumawa ng passkey, mag-sign in, suriin ang sagot bawat field.",
+      "metaTitle": "WebAuthn passkey test tool: subukan ang pagpaparehistro at pag-sign in | Open Password",
+      "metaDescription": "Gumawa ng passkey gamit ang WebAuthn sa iyong browser at mag-sign in gamit ito. Agad na tingnan ang clientDataJSON, mga flag ng authenticatorData, ang algorithm, at ang counter.",
+      "h1": "Subukan ang iyong passkey.",
+      "lead": "Gumawa ng passkey sa iyong device, pagkatapos ay mag-sign in gamit ito. Ide-decode ng tool ang sagot na ibinalik ng browser at ipapaliwanag ang bawat field.",
+      "sections": [
+        {
+          "h": "Pagpaparehistro: navigator.credentials.create",
+          "p": "Sa pagpaparehistro, gumagawa ang site ng random na challenge, at humihingi ang browser ng bagong pares ng key mula sa authenticator sa iyong device. Nananatili sa device ang private key; ang public key at ang nilagdaang data lang ang napupunta sa site."
+        },
+        {
+          "h": "Pag-sign in: navigator.credentials.get",
+          "p": "Sa pag-sign in, nagpapadala ang site ng bagong challenge at nilalagdaan ito ng authenticator gamit ang private key. Sinusuri ng site ang signature gamit ang public key na natanggap nito sa pagpaparehistro. Walang password na kasangkot sa alinmang hakbang."
+        },
+        {
+          "h": "Ano ang ibig sabihin ng mga flag",
+          "p": "Sa authenticatorData, ang UP ay nangangahulugang naroon ang user, ang UV ay nangangahulugang na-verify ang kanilang pagkakakilanlan (fingerprint, PIN), at ang BE at BS ay nangangahulugang puwedeng i-back up at na-back up na ang passkey, ibig sabihin, naka-sync."
+        }
+      ],
+      "faq": [
+        [
+          "Ipinapadala ba ng tool na ito kahit saan ang passkey ko?",
+          "Hindi. Sa iyong browser lang nangyayari ang pagpaparehistro at pag-sign in, at sa page na ito lang dine-decode ang mga sagot. Walang pag-verify na ginagawa sa server."
+        ],
+        [
+          "Paano ko buburahin ang test passkey na ginawa ko?",
+          "Maaari mo itong burahin kung saan mo ito na-save: sa mga setting ng password ng iyong browser, sa password manager ng iyong telepono, o sa iyong Open Password vault."
+        ],
+        [
+          "Bakit ako nakakakuha ng error?",
+          "Gumagana lang ang WebAuthn sa HTTPS o sa localhost. Kung kinansela mo ang operasyon o walang authenticator ang device mo, makakakita ka ng NotAllowedError."
+        ]
+      ]
+    },
+    {
+      "slug": "totp-generator",
+      "title": "TOTP code generator",
+      "short": "Gumawa at mag-verify ng 6-digit na 2FA code mula sa sikretong key.",
+      "metaTitle": "TOTP code generator at test tool (RFC 6238) | Open Password",
+      "metaDescription": "Gumawa ng TOTP code mula sa Base32 na sikretong key o otpauth:// link. Baguhin ang panahon, mga digit, at algorithm, at i-verify ang isang code. Tumatakbo sa iyong browser.",
+      "h1": "Gumawa ng mga 2FA code.",
+      "lead": "Maglagay ng sikretong key at gagawa ang tool ng TOTP code na nagre-refresh bawat 30 segundo. Mainam para sa pagsubok ng sarili mong 2FA setup.",
+      "sections": [
+        {
+          "h": "Paano gumagana ang TOTP",
+          "p": "Pinagsasama ng TOTP ang sikretong key at ang numero ng kasalukuyang time step gamit ang HMAC at pinapaikli ang resulta sa 6 na digit. Pareho ang alam na key at oras ng iyong telepono at ng server, kaya parehong code ang nakukuha nila."
+        },
+        {
+          "h": "Mga otpauth:// link",
+          "p": "Ang QR code na ini-scan mo kapag nagse-set up ng 2FA ay isa talagang otpauth:// link. Naglalaman ito ng sikretong key, pangalan ng account, bilang ng digit, at panahon. Direktang mababasa ng tool ang link na ito."
+        },
+        {
+          "h": "Protektahan ang iyong sikretong key",
+          "p": "Ang sinumang nakakaalam ng sikretong key ay makakagawa ng iyong mga code. Hindi ipinapadala ng tool na ito ang key kahit saan, ngunit itago lang ang mga key ng totoong account mo sa vault na pinagkakatiwalaan mo."
+        }
+      ],
+      "faq": [
+        [
+          "Bakit hindi tumutugma ang code ko sa nasa telepono ko?",
+          "Kadalasan ay magkaiba ang orasan ng mga device. Tiyakin ding pareho ang algorithm, mga digit, at panahon sa setup."
+        ],
+        [
+          "Aling mga algorithm ang sinusuportahan?",
+          "SHA-1, SHA-256, at SHA-512. Karamihan sa mga site ay gumagamit ng SHA-1, 6 na digit, at 30 segundo."
+        ]
+      ]
+    },
+    {
+      "slug": "hotp-generator",
+      "title": "HOTP code generator",
+      "short": "Gumawa ng mga one-time code na nakabatay sa counter.",
+      "metaTitle": "HOTP code generator (RFC 4226) | Open Password",
+      "metaDescription": "Gumawa ng HOTP code mula sa sikretong key at halaga ng counter, at ilista ang mga susunod na code. Subukan sa iyong browser ang mga one-time password na nakabatay sa counter.",
+      "h1": "Gumawa ng mga code gamit ang counter.",
+      "lead": "Gumagamit ang HOTP ng counter sa halip na oras. Ilagay ang key at ang counter, at ipapakita ng tool ang code para sa counter na iyon at ang mga kasunod nito.",
+      "sections": [
+        {
+          "h": "Ang pagkakaiba ng HOTP at TOTP",
+          "p": "Nagbabago ang TOTP bawat 30 segundo. Nakadepende ang HOTP sa isang counter na tumataas sa bawat paggamit, at nananatiling wasto ang code hanggang sa gamitin mo ito."
+        },
+        {
+          "h": "Ang resync window",
+          "p": "Sa tuwing gagawa ng code ang device ay tumataas ang counter, ngunit kung hindi nagamit ang code, maaaring maiwan ang server. Kaya karaniwang tinatanggap din ng mga server ang mga susunod na counter."
+        },
+        {
+          "h": "Saan ito ginagamit",
+          "p": "Sa ngayon, kadalasang makikita mo ang HOTP sa mga hardware key at ilang enterprise system. Ang algorithm mismo ang siya ring batayan ng TOTP."
+        }
+      ],
+      "faq": [
+        [
+          "Alin ang mas ligtas, HOTP o TOTP?",
+          "Parehong gumagamit ang dalawa ng parehong pundasyon ng HMAC. Mabilis ma-expire ang mga TOTP code, kaya mas maikli ang panahon kung kailan magagamit ang ninakaw na code."
+        ],
+        [
+          "Bakit mahalaga ang counter?",
+          "Ang code ay ginagawa nang buo mula sa key at sa counter. Ang parehong counter ay palaging nagbibigay ng parehong code."
+        ]
+      ]
+    },
+    {
+      "slug": "jwt-decoder",
+      "title": "JWT decoder",
+      "short": "Basahin ang header, payload, at pag-expire ng isang token.",
+      "metaTitle": "JWT decoder at pagsusuri ng HS256 signature | Open Password",
+      "metaDescription": "I-decode ang header at payload ng isang JSON Web Token, gawing nababasang petsa ang exp, iat, at nbf, at i-verify ang HS256 signature gamit ang sikretong key. Hindi ipinapadala kahit saan ang token.",
+      "h1": "Buksan at basahin ang isang JWT.",
+      "lead": "Mag-paste ng JSON Web Token at tingnan nang hiwalay ang header, payload, at signature. Ginagawang nababasang petsa ang mga oras, at maaari mong i-verify ang HS256 signature kung gusto mo.",
+      "sections": [
+        {
+          "h": "Tatlong bahagi, dalawang tuldok",
+          "p": "Ang JWT ay tatlong bahaging Base64URL na pinaghihiwalay ng mga tuldok: hawak ng header ang algorithm, hawak ng payload ang mga claim, at hawak ng huling bahagi ang signature para sa unang dalawa."
+        },
+        {
+          "h": "Hindi naka-encrypt ang payload",
+          "p": "Naka-encode lang ang payload ng JWT, hindi naka-encrypt. Mababasa ito ng sinumang makakakuha ng token, kaya huwag kailanman maglagay ng mga password o sikreto sa loob nito."
+        },
+        {
+          "h": "Mga oras at ang signature",
+          "p": "Ipinapakita ng exp kung kailan mag-e-expire ang token, ng iat kung kailan ito ginawa, at ng nbf kung kailan ito magiging valid. Huwag kailanman magtiwala sa isang token nang hindi vine-verify ang signature nito."
+        }
+      ],
+      "faq": [
+        [
+          "Napupunta ba sa server ang token ko?",
+          "Hindi. Sa iyong browser lang nangyayari ang pag-decode at pag-verify ng signature, gamit ang Web Crypto API."
+        ],
+        [
+          "Aling mga signature ang maaari kong i-verify?",
+          "Vine-verify ng tool na ito ang mga signature na HS256, HS384, at HS512 gamit ang sikretong key. Para sa mga signature na may public key tulad ng RS256, dine-decode lang ang payload."
+        ]
+      ]
+    },
+    {
+      "slug": "pkce-generator",
+      "title": "OAuth PKCE generator",
+      "short": "Gumawa ng code_verifier at isang S256 code_challenge.",
+      "metaTitle": "OAuth 2.0 PKCE code verifier at challenge generator | Open Password",
+      "metaDescription": "Gumawa ng PKCE code_verifier at S256 code_challenge para sa OAuth 2.0 at OpenID Connect. May halimbawang authorization URL, sa iyong browser.",
+      "h1": "Gumawa ng pares ng PKCE.",
+      "lead": "Gawin sa isang click ang pares ng code_verifier at code_challenge na kailangan mo kapag sumusubok ng OAuth flow, at tingnan kung paano ito inilalagay sa authorization request.",
+      "sections": [
+        {
+          "h": "Ano ang nilulutas ng PKCE",
+          "p": "Pinipigilan ng PKCE ang sinumang nakaharang ng authorization code na magamit ito. Unang gumagawa ang app ng sikretong verifier at ang hash lang nito ang inilalagay sa request."
+        },
+        {
+          "h": "Ang S256 transform",
+          "p": "Ang code_challenge ay ang anyong Base64URL ng SHA-256 hash ng code_verifier. Kapag pinapalitan na ang code, ipinapadala ng app ang mismong verifier, at tinitingnan ng server kung tumutugma ang hash."
+        },
+        {
+          "h": "Bagong pares para sa bawat request",
+          "p": "Dapat gawin nang bago at random ang verifier para sa bawat authorization request. Ginagawa ito ng tool na ito gamit ang cryptographic randomness, na may habang 43 hanggang 128 character."
+        }
+      ],
+      "faq": [
+        [
+          "Bakit S256 sa halip na plain method?",
+          "Sa plain method, ang challenge ay ang mismong verifier at makikita habang ipinapadala. Dapat laging mas piliin ang S256 sa lahat ng pagkakataon."
+        ],
+        [
+          "Para sa mga mobile app lang ba ang PKCE?",
+          "Hindi. Ipinapayo ng mga kasalukuyang rekomendasyon sa OAuth ang paggamit ng PKCE sa lahat ng client, kabilang ang mga server-side app na may client secret."
+        ]
+      ]
+    },
+    {
+      "slug": "pbkdf2-key-derivation",
+      "title": "Pagbuo ng PBKDF2 key",
+      "short": "Gumawa ng key mula sa password at sukatin ang epekto ng mga round.",
+      "metaTitle": "Pagbuo ng PBKDF2 key at pagsubok ng bilis | Open Password",
+      "metaDescription": "Gumawa ng PBKDF2-HMAC-SHA256 key mula sa password, salt, at bilang ng round. Sukatin kung gaano katagal ang 600,000 round sa iyong device at tingnan kung gaano nito pinapabagal ang isang attacker.",
+      "h1": "Damhin ang bilang ng round.",
+      "lead": "Maglagay ng password at salt at piliin ang bilang ng round. Gagawin ng tool ang key at susukatin kung gaano ito katagal sa iyong device. Ginagawa ito ng Open Password nang may 600,000 round kapag binubuksan ang iyong vault.",
+      "sections": [
+        {
+          "h": "Bakit maganda ang mabagal",
+          "p": "Sadyang inuulit ng PBKDF2 ang parehong trabaho nang maraming beses. Hindi mo ito mapapansin kapag binubuksan mo ang iyong vault, ngunit para sa isang attacker na sumusubok ng milyun-milyong password ay nagiging magastos ang bawat hula."
+        },
+        {
+          "h": "Ano ang ginagawa ng salt",
+          "p": "Pinapangyari ng salt na makagawa ng ibang key ang parehong password sa bawat vault. Dahil dito, nawawalan ng silbi ang mga naunang kinwentang table."
+        },
+        {
+          "h": "Hindi sapat ang mga round",
+          "p": "Pinapabagal ng mga round ang pag-atake pero hindi nito maililigtas ang mahinang master password. Ang mahaba at hindi mahuhulaang master password pa rin ang unang linya ng depensa."
+        }
+      ],
+      "faq": [
+        [
+          "Ilang round ang dapat kong gamitin?",
+          "Inirerekomenda ng OWASP ang hindi bababa sa 600,000 round para sa PBKDF2-HMAC-SHA256. Ito rin ang bilang na ginagamit ng Open Password."
+        ],
+        [
+          "Dapat ko bang subukan ang totoo kong master password sa tool na ito?",
+          "Hindi na kailangan. Kahit walang ipinapadala ang tool, ugaliing huwag i-type ang mga totoo mong password sa mga tool na pang-test."
+        ]
+      ]
+    },
+    {
+      "slug": "password-strength-checker",
+      "title": "Tagasuri ng lakas ng password",
+      "short": "Sukatin kung gaano katibay ang isang password.",
+      "metaTitle": "Tagasuri ng lakas ng password: gaano kaligtas ang password mo? | Open Password",
+      "metaDescription": "Suriin ang haba ng password, pagkakaiba-iba ng character, mga pag-uulit, at mga kilalang pattern, at tingnan ang tinatayang oras bago mabasag. Hindi kailanman umaalis sa browser mo ang password.",
+      "h1": "Gaano kalakas ang password mo?",
+      "lead": "Mag-type ng password at susuriin ng tool ang haba nito, pagkakaiba-iba ng character, paulit-ulit at magkakasunod na character, at mga kilalang pattern.",
+      "sections": [
+        {
+          "h": "Haba ang nauuna",
+          "p": "Pinaparami ng bawat dagdag na character ang bilang ng mga posibilidad na kailangang subukan. Mas malakas nang malayo ang isang random na 16-character na password kaysa sa isang kumplikadong 8-character lang."
+        },
+        {
+          "h": "Pinapahina ng mga pattern ang lakas",
+          "p": "Ang 123456, qwerty, mga taon, at mga paulit-ulit na letra ang unang sinusubukan ng mga attacker. Nahahanap ng tool ang mga pattern na ito at ibinababa ang marka."
+        },
+        {
+          "h": "Pinakamainam sa lahat: huwag na itong tandaan",
+          "p": "Ang talagang malalakas na password ay random at imposibleng isaulo. Gumagawa at nag-iimbak ang isang password manager ng hiwalay na random na password para sa bawat site."
+        }
+      ],
+      "faq": [
+        [
+          "Ipinapadala ba kahit saan ang ita-type kong password?",
+          "Hindi. Sa page na ito mismo tumatakbo ang lahat ng pagsusuri, sa loob ng iyong browser."
+        ],
+        [
+          "Eksakto ba ang oras bago mabasag?",
+          "Hindi, isa lang itong magaspang na tantiya. Nakadepende ang totoong oras sa hardware ng attacker at kung paano iniimbak ng site ang password."
+        ]
+      ]
+    },
+    {
+      "slug": "basic-auth-generator",
+      "title": "Basic Auth header",
+      "short": "Gumawa ng Authorization header mula sa isang username at password.",
+      "metaTitle": "HTTP Basic Auth header generator at decoder | Open Password",
+      "metaDescription": "Gumawa ng HTTP Basic Authorization header mula sa isang username at password, o i-decode ang isang umiiral na header. May halimbawang curl, sa iyong browser.",
+      "h1": "Bumuo ng Basic Auth header.",
+      "lead": "Maglagay ng username at password at ibibigay sa iyo ng tool ang Authorization header at isang handang curl command. Maaari ka ring mag-paste ng umiiral na header at i-decode ito.",
+      "sections": [
+        {
+          "h": "Simple, pero hindi naka-encrypt",
+          "p": "Pinagsasama ng Basic Auth ang username at password gamit ang tutuldok at ine-encode ang mga ito sa Base64. Hindi encryption ang Base64: kayang baligtarin ito ng sinumang makakita sa header."
+        },
+        {
+          "h": "Sa HTTPS lang",
+          "p": "Kaya dapat lang gamitin ang Basic Auth sa isang HTTPS na koneksyon. Kung hindi, mababasa nang plain text sa network ang password."
+        },
+        {
+          "h": "Kung saan mo ito makikita",
+          "p": "Gumagamit ng Basic Auth ang mga test environment, panloob na tool, ilang API, at mga WebDAV server. Kung maaari, gumamit ng app-specific password o token sa halip na sarili mong password."
+        }
+      ],
+      "faq": [
+        [
+          "Puwede bang maglaman ng tutuldok ang username?",
+          "Hindi. Hinahati ng Basic Auth sa unang tutuldok, kaya hindi puwedeng magkaroon nito ang username. Ang password ay puwede."
+        ],
+        [
+          "Nagdudulot ba ng problema ang mga non-ASCII na character?",
+          "Ine-encode ng tool ang text bilang UTF-8. Nababasa ito nang tama ng karamihan sa mga kasalukuyang server."
+        ]
+      ]
+    }
+  ]
+}

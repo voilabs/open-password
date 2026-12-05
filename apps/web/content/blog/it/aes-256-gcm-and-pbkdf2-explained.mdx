@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM e PBKDF2: come funziona la cifratura che protegge la tua cassaforte"
+description: "Come la tua password principale diventa una chiave, a cosa servono 600.000 iterazioni e come AES-256-GCM protegge la tua cassaforte, spiegato in parole semplici."
+date: 2026-11-03
+tags: [cifratura, sicurezza, tecnica]
+---
+
+I gestori di password vengono spesso pubblicizzati con espressioni come "cifratura di livello militare", senza spiegare molto di ciò che significano. Ecco come Open Password protegge la tua cassaforte, in due passaggi: prima viene derivata una chiave, poi la cassaforte viene cifrata.
+
+## Passaggio 1: trasformare la password principale in una chiave (PBKDF2)
+
+La tua password principale non viene usata direttamente come chiave di cifratura. Prima viene trasformata in una chiave tramite un algoritmo chiamato PBKDF2. PBKDF2 ripete intenzionalmente questa operazione **molte volte**; in Open Password il numero è **600.000 iterazioni**.
+
+Perché così tante? Se un attaccante mette le mani sul file della tua cassaforte, tutto ciò che può fare è provare a indovinare la tua password principale. Con 600.000 iterazioni di calcolo per ogni tentativo, il numero di tentativi che riesce a fare al secondo crolla drasticamente. Per te, invece, è un ritardo troppo breve per essere notato quando apri la cassaforte.
+
+<Callout>
+OWASP consiglia almeno 600.000 iterazioni per PBKDF2-HMAC-SHA256. Le iterazioni rallentano un attacco, ma da sole non possono salvare una password principale debole: la tua password principale deve comunque essere lunga.
+</Callout>
+
+## Passaggio 2: cifrare la cassaforte (AES-256-GCM)
+
+Con la chiave derivata, la cassaforte viene cifrata utilizzando **AES-256-GCM**:
+
+- **AES** è lo standard di cifratura più diffuso al mondo.
+- **256** è la lunghezza della chiave (256 bit). Con le conoscenze attuali, violarla a forza bruta non è praticabile.
+- La modalità **GCM**, oltre a cifrare i dati, **verifica anche se sono stati modificati**. Se qualcuno manomette la cassaforte cifrata, viene rilevato quando la apri.
+
+## Tutto avviene sul tuo dispositivo
+
+Entrambi i passaggi avvengono sul tuo dispositivo. Nell'archiviazione finiscono solo file cifrati, che si tratti del tuo browser, di GitHub o del tuo server. La tua password principale non lascia mai il tuo dispositivo e non viene salvata da nessuna parte.
+
+## In sintesi
+
+PBKDF2 rende lento indovinare la tua password principale, mentre AES-256-GCM rende la tua cassaforte illeggibile e resistente alle manomissioni. Insieme garantiscono che nessun altro oltre a te possa aprirla.

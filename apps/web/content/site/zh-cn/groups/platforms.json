@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "平台",
+  "menuIntro": "浏览器、手机、电脑，都能用。",
+  "metaTitle": "平台：浏览器、Android、iOS、桌面端 | Open Password",
+  "metaDescription": "Open Password 提供 Chrome、Edge 和 Brave 扩展、Android 和 iOS 应用以及桌面应用。支持 52 种语言。",
+  "h1": "无论在哪里，都在你身边。",
+  "lead": "Chrome、Edge 和 Brave 扩展，Android 和 iOS 应用，桌面应用。支持 52 种语言。",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "浏览器扩展",
+      "short": "适用于 Chrome、Edge 和 Brave。",
+      "metaTitle": "Chrome、Edge 和 Brave 密码管理器扩展 | Open Password",
+      "metaDescription": "Open Password 浏览器扩展可在 Chrome、Edge 和 Brave 中使用。在登录页面填好你的账户，在注册表单中建议强密码。",
+      "h1": "在你的浏览器里，每次登录都在。",
+      "lead": "Open Password 扩展可在 Chrome、Edge 和 Brave 中使用。",
+      "sections": [
+        {
+          "h": "在登录和注册页面",
+          "p": "扩展在登录页面用一张小卡片帮你填好账户，建议保存新的登录信息，并在注册表单中建议强密码。"
+        },
+        {
+          "h": "通行密钥和双重验证",
+          "p": "扩展可以创建通行密钥，并用它登录。双重验证码甚至可以直接扫描页面上的二维码添加。"
+        },
+        {
+          "h": "密码库放在哪里",
+          "p": "使用扩展时，你可以把密码库只放在此浏览器中、私有仓库里，或你自己的 WebDAV 服务器上。"
+        }
+      ],
+      "faq": [
+        [
+          "支持 Firefox 吗？",
+          "目前扩展适用于 Chrome、Edge 和 Brave。"
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "用指纹解锁，接入自动填充。",
+      "metaTitle": "Android 密码管理器 | Open Password",
+      "metaDescription": "Open Password 的 Android 应用用指纹解锁，并接入手机的自动填充功能。免费开源。",
+      "h1": "Android 上，轻轻一触。",
+      "lead": "Android 应用用指纹解锁，并接入手机的自动填充功能。",
+      "sections": [
+        {
+          "h": "用指纹解锁",
+          "p": "你可以用指纹打开密码库，不必每次都输入主密码。"
+        },
+        {
+          "h": "在应用中自动填充",
+          "p": "Open Password 接入手机的自动填充功能。在各类应用的登录界面里，你也用同一个密码库。"
+        },
+        {
+          "h": "同一个密码库，所有设备",
+          "p": "如果把密码库放在仓库或 WebDAV 服务器上，你就能在电脑和手机上使用同一个密码库。"
+        }
+      ],
+      "faq": [
+        [
+          "Android 应用收费吗？",
+          "不收费，免费且开源。"
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "用 Face ID 解锁，接入自动填充。",
+      "metaTitle": "iPhone 密码管理器 | Open Password",
+      "metaDescription": "Open Password 的 iOS 应用用 Face ID 解锁，并接入 iPhone 的自动填充功能。免费开源。",
+      "h1": "在 iPhone 上用 Face ID 解锁。",
+      "lead": "iOS 应用用 Face ID 解锁，并接入手机的自动填充功能。",
+      "sections": [
+        {
+          "h": "用 Face ID 解锁",
+          "p": "你可以用 Face ID 打开密码库，不必每次都输入主密码。"
+        },
+        {
+          "h": "在应用中自动填充",
+          "p": "Open Password 接入 iPhone 的自动填充功能；在 Safari 和各类应用里，你都用同一个密码库。"
+        },
+        {
+          "h": "同一个密码库，所有设备",
+          "p": "如果把密码库放在仓库或 WebDAV 服务器上，你就能在电脑和手机上使用同一个密码库。"
+        }
+      ],
+      "faq": [
+        [
+          "iOS 应用收费吗？",
+          "不收费，免费且开源。"
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "桌面应用",
+      "short": "把密码库保存在你的电脑上。",
+      "metaTitle": "桌面端密码管理器应用 | Open Password",
+      "metaDescription": "Open Password 桌面应用把密码库保存在你的电脑上。免费、开源、无服务器。",
+      "h1": "在你的电脑上，你自己的密码库。",
+      "lead": "桌面应用把密码库保存在你的电脑上。",
+      "sections": [
+        {
+          "h": "保存在你的电脑上",
+          "p": "桌面应用是密码库的一种存储选项：密码库加密后保存在你的电脑上。"
+        },
+        {
+          "h": "与其他密码库一起使用",
+          "p": "桌面端的密码库，可以和仓库或 WebDAV 服务器上的密码库并排使用。"
+        },
+        {
+          "h": "免费开源",
+          "p": "桌面应用同样采用 MIT 许可证；没有广告，没有跟踪器，不收集数据。"
+        }
+      ],
+      "faq": [
+        [
+          "桌面应用收费吗？",
+          "不收费，免费且开源。"
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

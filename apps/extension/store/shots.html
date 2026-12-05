@@ -1,0 +1,120 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#101114;--surf:#18191d;--el:#212227;--el2:#2a2b31;--line:rgba(255,255,255,.08);--fg:#e8e9ee;--mut:#8c8f9a;--acc:#7c4dff;--ok:#40c88c}
+html,body{width:1280px;height:800px;overflow:hidden;background:var(--bg);color:var(--fg);font-family:'Segoe UI Variable','Segoe UI',Inter,system-ui,sans-serif}
+.stage{display:grid;grid-template-columns:440px 1fr;height:800px;padding:0 72px;gap:56px;align-items:center}
+.copy .logo{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:500;color:var(--mut);margin-bottom:40px}
+.copy .logo img{width:28px;height:28px}
+h1{font-size:46px;line-height:1.1;font-weight:600;letter-spacing:-.02em}
+.copy p{margin-top:20px;font-size:19px;line-height:1.5;color:var(--mut)}
+.pts{margin-top:28px;display:grid;gap:10px;font-size:16px;color:var(--fg)}
+.pts div{display:flex;gap:10px;align-items:center}
+.pts div:before{content:'';width:6px;height:6px;border-radius:9px;background:var(--acc)}
+.vis{position:relative;height:640px;border-radius:28px;background:var(--surf);border:1px solid var(--line);overflow:hidden}
+/* browser chrome */
+.bar{height:48px;display:flex;align-items:center;gap:8px;padding:0 18px;border-bottom:1px solid var(--line)}
+.dot{width:11px;height:11px;border-radius:9px;background:var(--el2)}
+.url{margin-left:14px;flex:1;height:30px;border-radius:99px;background:var(--el);display:flex;align-items:center;padding:0 14px;font-size:13px;color:var(--mut)}
+.page{position:absolute;inset:48px 0 0 0;background:#f3f4f6;color:#1a1b20}
+.site{width:380px;margin:70px auto 0;background:#fff;border-radius:18px;padding:32px;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.site h3{font-size:22px;font-weight:600;margin-bottom:20px}
+.site label{display:block;font-size:13px;color:#666;margin:12px 0 6px}
+.site .in{height:42px;border:1px solid #d8d9de;border-radius:10px;padding:0 12px;display:flex;align-items:center;font-size:14px}
+.site .in.f{border-color:#7c4dff;box-shadow:0 0 0 3px rgba(124,77,255,.15)}
+.site .btn{margin-top:20px;height:42px;border-radius:10px;background:#1a1b20;color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px}
+/* extension card */
+.card{position:absolute;width:340px;background:var(--surf);color:var(--fg);border-radius:26px;padding:12px;border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.ch{display:flex;align-items:center;gap:8px;padding:4px 6px 10px;font-size:14px;font-weight:500}
+.ch img{width:20px;height:20px}.ch .x{margin-left:auto;color:var(--mut);font-size:18px}
+.grp>*{background:var(--el);border-radius:6px;margin-bottom:2px}
+.grp>*:first-child{border-radius:20px 20px 6px 6px}
+.grp>*:last-child{border-radius:6px 6px 20px 20px;margin-bottom:0}
+.grp>*:only-child{border-radius:20px}
+.row{display:flex;align-items:center;gap:12px;padding:11px 14px;font-size:14px}
+.row .k{font-size:12px;color:var(--mut);width:72px}
+.row small{display:block;font-size:12px;color:var(--mut);margin-top:2px}
+.fav{width:32px;height:32px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:#fff;flex:none}
+.vd{width:8px;height:8px;border-radius:9px;flex:none}
+.tag{margin-left:auto;font-size:12px;color:var(--mut);display:flex;align-items:center;gap:6px}
+.foot{display:flex;gap:8px;margin-top:10px}
+.b{flex:1;height:40px;border-radius:99px;display:flex;align-items:center;justify-content:center;font-size:14px}
+.b.o{border:1px solid var(--line);color:var(--mut)}.b.p{background:var(--acc);color:#fff;font-weight:500}
+/* popup */
+.popup{position:absolute;right:28px;top:62px;width:380px;height:560px;background:var(--bg);border:1px solid var(--line);border-radius:26px;padding:14px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.search{height:40px;border-radius:99px;background:var(--el);display:flex;align-items:center;padding:0 16px;font-size:14px;color:var(--mut);margin:4px 0 10px}
+.chips{display:flex;gap:6px;margin-bottom:12px}
+.chip{height:30px;padding:0 13px;border-radius:99px;background:var(--el);font-size:13px;display:flex;align-items:center;gap:7px;color:var(--mut)}
+.chip.on{background:var(--fg);color:var(--bg)}
+.mono{font-family:Consolas,ui-monospace,monospace;letter-spacing:.06em}
+.ring{width:26px;height:26px;border-radius:99px;border:3px solid var(--el2);border-top-color:var(--acc);margin-left:auto;transform:rotate(40deg)}
+.blur{position:absolute;inset:48px 0 0 0;background:linear-gradient(180deg,#1d1e23,#141518)}
+</style></head><body>
+<div id="root"></div>
+<script>
+const s = +(new URLSearchParams(location.search).get('s')||1);
+const logo = 'icon.png';
+const C = {g:'#24292f',n:'#e50914',f:'#1877f2',a:'#ff9900',s:'#4a154b',l:'#0a66c2',d:'#5865f2',p:'#00457c'};
+const V = ['#7c4dff','#40c88c','#f0a040'];
+const fav = (c,l)=>`<div class="fav" style="background:${c}">${l}</div>`;
+const copy = {
+1:['Every vault in one list','Personal, work and team vaults side by side. Search once, fill from any unlocked vault.',['Multiple vaults with their own storage','Favorites, tags and password health','52 languages']],
+2:['Sign in with one click','A small card appears right where you type. Pick the account and it fills the form.',['Works on HTTPS pages only','Fills only entries that match the site','Filter accounts by vault']],
+3:['Save logins as you go','When you sign in or sign up, Open Password offers to save it, into the vault you choose.',['Separate username and email','Strong password suggestions on sign-up','Update existing entries in place']],
+4:['Passkeys and 2FA codes, built in','Use passkeys from your vault and fill two-factor codes without reaching for your phone.',['WebAuthn passkeys stored encrypted','TOTP codes, even from a QR on the page','Codes copy with one click']],
+5:['Your vault, your storage','Encrypted on your device before it goes anywhere. Keep it in the browser or sync to storage you own.',['AES-GCM, PBKDF2 with 600,000 rounds','No developer server, no tracking','Master password never leaves your device']],
+}[s];
+const chrome = u=>`<div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><div class="url">🔒&nbsp; ${u}</div></div>`;
+const login = (u,user,pw,foc)=>`<div class="page"><div class="site"><h3>${u}</h3><label>Email or username</label><div class="in ${foc?'f':''}">${user}</div><label>Password</label><div class="in">${pw}</div><div class="btn">Sign in</div></div></div>`;
+let vis='';
+if(s===1){
+ const rows=[[C.g,'G','GitHub','deniz@hey.com',0],[C.l,'in','LinkedIn','deniz.kaya',0],[C.a,'a','AWS Console','ops@studio.dev',1],[C.s,'S','Slack','deniz@studio.dev',1],[C.f,'f','Facebook','deniz.kaya',0],[C.d,'D','Discord','denizk',2]];
+ const vn=['Personal','Work','Family'];
+ vis=chrome('github.com')+`<div class="blur"></div><div class="popup">
+ <div class="ch" style="padding-bottom:4px"><img src="${logo}">Open Password<span class="x">⋯</span></div>
+ <div class="search">Search</div>
+ <div class="chips"><span class="chip on">All</span>${vn.map((n,i)=>`<span class="chip"><span class="vd" style="background:${V[i]}"></span>${n}</span>`).join('')}</div>
+ <div class="grp">${rows.map(r=>`<div class="row">${fav(r[0],r[1])}<div>${r[2]}<small>${r[3]}</small></div><span class="tag"><span class="vd" style="background:${V[r[4]]}"></span>${vn[r[4]]}</span></div>`).join('')}</div></div>`;
+}
+if(s===2){
+ vis=chrome('github.com/login')+login('Sign in to GitHub','','',true)+`<div class="card" style="left:50%;margin-left:-170px;top:230px">
+ <div class="ch"><img src="${logo}">Fill login<span class="x">×</span></div>
+ <div class="chips"><span class="chip on">All</span><span class="chip"><span class="vd" style="background:${V[0]}"></span>Personal</span><span class="chip"><span class="vd" style="background:${V[1]}"></span>Work</span></div>
+ <div class="grp">
+ <div class="row">${fav(C.g,'G')}<div>deniz@hey.com<small>GitHub · Personal</small></div></div>
+ <div class="row">${fav(C.g,'G')}<div>deniz-studio<small>GitHub · Work</small></div></div></div></div>`;
+}
+if(s===3){
+ vis=chrome('app.slack.com/signin')+login('Sign in to Slack','deniz@studio.dev','••••••••••••')+`<div class="card" style="right:24px;top:62px">
+ <div class="ch"><img src="${logo}">Save login?<span class="x" style="margin-left:auto">⋮ &nbsp;×</span></div>
+ <div class="grp">
+ <div class="row"><span class="k">Title</span>Slack</div>
+ <div class="row"><span class="k">Username</span>deniz</div>
+ <div class="row"><span class="k">Email</span>deniz@studio.dev</div>
+ <div class="row"><span class="k">Password</span><span class="mono">••••••••••••</span></div>
+ <div class="row"><span class="k">Vault</span><span class="vd" style="background:${V[1]}"></span>Work<span class="tag">⌄</span></div></div>
+ <div class="foot"><span class="b o">Not now</span><span class="b p">Save</span></div></div>`;
+}
+if(s===4){
+ vis=chrome('console.cloudly.io/verify')+`<div class="page"><div class="site" style="margin-left:40px"><h3>Two-step verification</h3><label>Enter the 6-digit code</label><div class="in f mono" style="font-size:18px">482 913</div><div class="btn">Verify</div></div></div>
+ <div class="card" style="right:24px;top:62px">
+ <div class="ch"><img src="${logo}">2FA code<span class="x">×</span></div>
+ <div class="grp"><div class="row">${fav(C.a,'C')}<div>Cloudly Console<small>ops@studio.dev</small></div></div>
+ <div class="row"><span class="mono" style="font-size:24px">482 913</span><div class="ring"></div></div></div>
+ <div class="foot"><span class="b p">Fill code</span></div></div>
+ <div class="card" style="right:24px;bottom:24px;width:300px">
+ <div class="ch"><img src="${logo}">Sign in with a passkey<span class="x">×</span></div>
+ <div class="grp"><div class="row">${fav(C.g,'G')}<div>deniz@hey.com<small>Passkey · Personal</small></div></div></div>
+ <div class="foot"><span class="b p">Use passkey</span></div></div>`;
+}
+if(s===5){
+ const st=[['This browser','Local, encrypted storage',0],['GitHub','Private repository',1],['GitLab','Project or self-hosted',0],['WebDAV','Nextcloud, Synology…',0],['Desktop app','Open Password on this computer',0]];
+ vis=`<div style="padding:56px 64px">
+ <div style="font-size:15px;color:var(--mut);margin-bottom:14px">Storage for “Work”</div>
+ <div class="grp" style="width:100%">${st.map(r=>`<div class="row" style="padding:18px 20px;font-size:16px"><div>${r[0]}<small style="font-size:13px">${r[1]}</small></div>${r[2]?'<span class="tag" style="color:var(--ok)">● Connected</span>':''}</div>`).join('')}</div>
+ <div style="margin-top:28px;padding:18px 20px;border-radius:20px;background:var(--el);font-size:14px;color:var(--mut);line-height:1.6">
+ <span class="mono" style="color:var(--fg)">vault.enc</span> &nbsp;·&nbsp; AES-256-GCM &nbsp;·&nbsp; PBKDF2-SHA256, 600,000 rounds<br>Only this file ever leaves your device.</div></div>`;
+}
+document.getElementById('root').innerHTML=`<div class="stage"><div class="copy"><div class="logo"><img src="${logo}">Open Password</div><h1>${copy[0]}</h1><p>${copy[1]}</p><div class="pts">${copy[2].map(x=>`<div>${x}</div>`).join('')}</div></div><div class="vis">${vis}</div></div>`;
+</script></body></html>

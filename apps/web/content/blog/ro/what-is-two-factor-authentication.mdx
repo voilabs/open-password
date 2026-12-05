@@ -1,0 +1,36 @@
+---
+title: "Ce este autentificarea în doi pași (2FA)? De ce ar trebui să o activezi astăzi"
+description: "2FA îți protejează contul chiar și atunci când parola ta ajunge pe mâini greșite. Cum funcționează codurile de verificare, SMS față de aplicațiile de autentificare și de ce contează codurile de recuperare."
+date: 2026-11-19
+tags: [2fa, securitate, ghid]
+---
+
+Parolele ajung să fie compromise. Baza de date a unui site este furată sau îți tastezi parola pe o pagină falsă. Autentificarea în doi pași (2FA) este a doua încuietoare care intră în acțiune atunci: chiar dacă parola ta a fost aflată, nimeni nu poate intra în contul tău fără al doilea pas.
+
+## Cum funcționează 2FA?
+
+Când te conectezi, ți se cere o a doua dovadă pe lângă parolă. Cea mai comună formă este un **cod de șase cifre** care se schimbă la fiecare 30 de secunde. Aceste coduri provin dintr-un standard numit TOTP: în timpul configurării, o cheie secretă este partajată între site și aplicația ta (de obicei printr-un cod QR). După aceea, ambele părți calculează același cod pornind de la acea cheie și de la ora curentă.
+
+## SMS sau o aplicație de autentificare?
+
+- **Codurile prin SMS** sunt mai bune decât nimic, dar numărul tău de telefon poate fi transferat către altcineva printr-o fraudă de tip SIM-swap.
+- **Aplicațiile de autentificare** (TOTP) generează codurile pe telefonul tău sau în managerul tău de parole; nimic nu circulă prin rețea, așa că sunt mai sigure.
+- **Cheile de acces și cheile de securitate** sunt cele mai rezistente opțiuni împotriva phishingului.
+
+<Callout>
+Oriunde poți, folosește o aplicație de autentificare sau o cheie de acces în locul SMS-ului.
+</Callout>
+
+## Nu uita codurile de recuperare
+
+Când activezi 2FA, site-urile îți oferă de obicei un set de **coduri de recuperare**. Dacă îți pierzi telefonul, acestea te ajută să intri din nou în cont. Păstrează-le într-un loc sigur; notițele securizate din managerul tău de parole sunt un loc bun.
+
+## 2FA cu Open Password
+
+Open Password îți stochează codurile 2FA și le poate adăuga chiar și din codul QR de pe pagină, așa că nu trebuie să scoți telefonul și să îl scanezi cu o aplicație separată. Codurile stau lângă contul căruia îi aparțin, cu aceeași criptare. Verificarea sănătății parolelor găsește și conturile care nu au 2FA activat.
+
+## Rezumat
+
+1. Activează 2FA pentru conturile tale importante (e-mail, bancă, muncă) chiar astăzi.
+2. Preferă o aplicație de autentificare sau o cheie de acces în locul SMS-ului.
+3. Păstrează-ți codurile de recuperare într-un loc sigur.

@@ -1,0 +1,39 @@
+---
+title: "¿Qué es una passkey y cómo funciona? Guía breve sobre el inicio de sesión sin contraseña"
+description: "Una passkey te permite iniciar sesión sin escribir ninguna contraseña y resiste al phishing. Así funciona, por qué es más segura y dónde se almacena."
+date: 2026-11-24
+tags: [passkeys, seguridad, guía]
+---
+
+Las passkeys (llaves de acceso) son un método de inicio de sesión creado para sustituir a las contraseñas. Se basan en el estándar WebAuthn, cuentan con el respaldo de la FIDO Alliance y de las grandes empresas tecnológicas, y muchos sitios importantes ya las admiten.
+
+## En pocas palabras: ¿qué es una passkey?
+
+Una passkey es una clave digital que usas en un sitio **en lugar de una contraseña**. No la escribes, no la recuerdas ni la apuntas. Cuando inicias sesión, tu dispositivo te pide confirmar con tu huella dactilar, reconocimiento facial o el bloqueo del dispositivo, y la clave hace el resto.
+
+## ¿Cómo funciona?
+
+Una passkey utiliza criptografía de clave pública y tiene dos partes:
+
+- **La clave pública** se entrega al sitio. Aunque se filtre, por sí sola no sirve para nada.
+- **La clave privada** permanece en tu dispositivo o en tu gestor de contraseñas y nunca se envía al sitio.
+
+Cuando inicias sesión, el sitio envía un «desafío», tu dispositivo lo firma con la clave privada y el sitio comprueba la firma con la clave pública. Como no hay ningún secreto compartido, un atacante que robe la base de datos del sitio sigue sin poder iniciar sesión como tú.
+
+## ¿Por qué es más segura que una contraseña?
+
+1. **Resistente al phishing:** una passkey solo funciona en el dominio para el que fue creada. No puedes entregársela a un sitio falso «por error».
+2. **Imposible de adivinar:** nada en ella ha sido inventado por una persona.
+3. **Nunca se reutiliza:** se crea una clave distinta para cada sitio.
+
+<Callout>
+Las passkeys son mucho más seguras que las contraseñas, pero todavía no todos los sitios las admiten. Seguiremos usando ambas a la vez durante un tiempo.
+</Callout>
+
+## ¿Dónde se guardan mis passkeys?
+
+Depende de la aplicación que utilices. Open Password crea passkeys, inicia sesión con ellas y las guarda junto a tus contraseñas en la misma bóveda. La bóveda se cifra en tu dispositivo y vive donde tú elijas: en tu navegador, en un repositorio privado de GitHub o GitLab, en tu propio servidor WebDAV o en la aplicación de escritorio.
+
+## Resumen
+
+Una passkey es una forma de iniciar sesión sin contraseña y resistente al phishing. Pasarte a las passkeys en los sitios que las admitan es una de las maneras más sencillas de hacer tus cuentas más seguras.

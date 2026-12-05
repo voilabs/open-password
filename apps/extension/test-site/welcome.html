@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <title>Hoş geldin · OP Test</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" src="common.js"></script>
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1 id="title">Giriş yapıldı</h1>
+    <p class="sub" id="sub"></p>
+    <div class="result" id="detail"></div>
+    <p class="sub mt">Kayıt veya yeni şifreyle giriş yaptıysan eklenti şimdi sağ üstte <b>“Şifre kaydedilsin mi?”</b> diye sormalı.</p>
+    <div class="row"><a href="index.html"><button>Başa dön</button></a></div>
+  </div>
+</main>
+<script type="module">
+  const w = JSON.parse(sessionStorage.getItem('op-test-welcome') || 'null');
+  if (w) {
+    document.getElementById('title').textContent = w.kind === 'signup' ? 'Hesap oluşturuldu 🎉' : 'Giriş başarılı ✅';
+    document.getElementById('sub').textContent = `Yöntem: ${w.kind}`;
+    document.getElementById('detail').textContent = `Kullanıcı: ${w.user || '(boş)'}\n${w.extra}`;
+  } else {
+    document.getElementById('detail').textContent = 'Henüz bir giriş yapılmadı.';
+  }
+</script>
+</body>
+</html>

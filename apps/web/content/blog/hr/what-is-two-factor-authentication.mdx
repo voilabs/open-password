@@ -1,0 +1,36 @@
+---
+title: "Što je dvofaktorska autentifikacija (2FA)? Zašto je trebate uključiti već danas"
+description: "2FA štiti vaš račun čak i kada vam lozinka procuri. Kako rade kontrolni kodovi, SMS u usporedbi s aplikacijama za autentifikaciju i zašto su važni kodovi za oporavak."
+date: 2026-11-19
+tags: [2fa, sigurnost, vodič]
+---
+
+Lozinke cure. Ukrade se baza podataka neke web-stranice ili upišete lozinku na lažnu stranicu. Dvofaktorska autentifikacija (2FA) druga je brava koja tada stupa na snagu: čak i ako je vaša lozinka otkrivena, nitko ne može ući u vaš račun bez drugog koraka.
+
+## Kako radi 2FA?
+
+Prilikom prijave, uz lozinku se traži i druga potvrda. Najčešći oblik je **šesteroznamenkasti kod** koji se mijenja svakih 30 sekundi. Ti kodovi dolaze iz standarda zvanog TOTP: tijekom postavljanja između web-stranice i vaše aplikacije dijeli se tajni ključ (obično putem QR koda). Nakon toga obje strane izračunavaju isti kod na temelju tog ključa i trenutačnog vremena.
+
+## SMS ili aplikacija za autentifikaciju?
+
+- **SMS kodovi** bolji su nego ništa, ali vaš telefonski broj može biti prebačen na drugu osobu putem prijevare zamjene SIM kartice (SIM-swap).
+- **Aplikacije za autentifikaciju** (TOTP) generiraju kodove na vašem telefonu ili u vašem upravitelju lozinki; ništa ne putuje mrežom, pa su sigurnije.
+- **Pristupni ključevi i sigurnosni ključevi** opcije su najotpornije na phishing.
+
+<Callout>
+Gdje god možete, koristite aplikaciju za autentifikaciju ili pristupni ključ umjesto SMS-a.
+</Callout>
+
+## Ne zaboravite kodove za oporavak
+
+Kada uključite 2FA, web-stranice vam obično daju skup **kodova za oporavak**. Ako izgubite telefon, pomoću njih se vraćate u svoj račun. Čuvajte ih na sigurnom mjestu; sigurne bilješke vašeg upravitelja lozinki dobro su mjesto za to.
+
+## 2FA uz Open Password
+
+Open Password pohranjuje vaše 2FA kodove i može ih čak dodati iz QR koda na stranici, pa ne morate vaditi telefon i skenirati ga zasebnom aplikacijom. Kodovi se nalaze uz račun kojem pripadaju, uz isto šifriranje. Provjera zdravlja lozinki također pronalazi račune koji nemaju uključen 2FA.
+
+## Sažetak
+
+1. Uključite 2FA za svoje važne račune (e-pošta, banka, posao) već danas.
+2. Dajte prednost aplikaciji za autentifikaciju ili pristupnom ključu u odnosu na SMS.
+3. Čuvajte svoje kodove za oporavak na sigurnom mjestu.

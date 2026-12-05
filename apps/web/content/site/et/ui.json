@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "Open Password on tasuta ja avatud lähtekoodiga paroolihaldur. See krüpteerib paroolid, pääsuvõtmed ja kaheastmelise autentimise koodid teie seadmes. Taga pole serverit ega kontosüsteemi."
+  },
+  "common": {
+    "download": "Laadi tasuta alla",
+    "downloadShort": "Laadi alla",
+    "howProtected": "Kuidas kaitstakse",
+    "readMore": "Loe edasi",
+    "seeAll": "Vaata kõiki",
+    "home": "Avaleht",
+    "faq": "Korduma kippuvad küsimused",
+    "faqLines": ["Korduma kippuvad", "küsimused."],
+    "faqAbbr": "KKK",
+    "faqLong": "Korduma kippuvad küsimused",
+    "otherTopics": "{group}: muud teemad",
+    "freeOpen": "Tasuta ja avatud lähtekoodiga",
+    "ctaLine": "Tasuta. Avatud lähtekoodiga.",
+    "ctaYours": "Teie oma.",
+    "sourceCode": "Lähtekood",
+    "blog": "Blogi",
+    "language": "Keel",
+    "languages": "{n} keelt",
+    "mainMenu": "Peamenüü",
+    "mobileMenu": "Mobiilimenüü",
+    "openMenu": "Ava menüü",
+    "closeMenu": "Sulge menüü",
+    "breadcrumb": "Asukoht"
+  },
+  "footer": {
+    "tagline": "Tasuta, avatud lähtekoodiga ja serverita paroolihaldur. Teie paroolid kuuluvad ainult teile.",
+    "license": "MIT-litsentsiga. Reklaame, jälgijaid ega andmekogumist pole."
+  },
+  "home": {
+    "metaTitle": "Open Password: tasuta, avatud lähtekoodiga paroolihaldur",
+    "metaDescription": "Hoidke paroolid, pääsuvõtmed ja 2FA koodid ühes hoidlas. Hoidla krüpteeritakse teie seadmes AES-256-GCM-iga. Serverit, kontot ja reklaame pole.",
+    "heroLines": ["Hoidla avate", "ainult teie."],
+    "heroLead": "Paroolid, pääsuvõtmed ja 2FA koodid ühes hoidlas, krüpteeritult teie seadmes. Serverit ega kontot pole, tasuta ja avatud lähtekoodiga.",
+    "facts": ["krüpteerimine GCM-režiimis", "PBKDF2 vooru", "keeles saadaval"],
+    "featuresLines": ["Kõik", "ühes hoidlas."],
+    "featuresLead": "Paroolid, pääsuvõtmed ja 2FA koodid. Kõik ühes kohas, sama krüpteeringuga.",
+    "features": [
+      ["Täidab ise", "Sisselogimislehtedel täidab konto väikese kaardi abil ja pakub uute sisselogimiste salvestamist."],
+      ["Pakub tugevat parooli", "Registreerimisvormidel loob ennustamatuid paroole."],
+      ["Pääsuvõtmed", "Loob pääsuvõtmeid ja logib nendega sisse."],
+      ["2FA koodid", "Salvestab koodid ja oskab need lisada isegi lehel olevast QR-koodist."],
+      ["Mitu hoidlat", "Isiklik hoidla, meeskonnahoidla: kumbki asub oma salvestuskohas."],
+      ["Paroolide kontroll", "Leiab nõrgad, korduvkasutatud või ilma 2FA-ta paroolid."]
+    ],
+    "securityLines": ["Ülemparool", "ei lahku", "teie seadmest."],
+    "securityLead": "Seetõttu ei saa hoidlat avada keegi peale teie, ka arendaja mitte. Sellel on hind: kui unustate ülemparooli, pole seda võimalik taastada.",
+    "steps": [
+      ["Ülemparool", "Jääb teie seadmesse, seda ei salvestata kuhugi."],
+      ["PBKDF2", "Võti luuakse 600 000 voorus."],
+      ["Võti", "Eksisteerib ainult selle seansi ajal, mälus."],
+      ["AES-256-GCM", "Hoidla krüpteeritakse selle võtmega."],
+      ["Krüpteeritud fail", "Alles seejärel see salvestatakse."]
+    ],
+    "storageLines": ["Hoidla asukoha", "valite teie."],
+    "storage": [
+      ["Selles brauseris", "Ei lähe kuhugi, hoidla asub ainult selles brauseris."],
+      ["Teie oma hoidlas", "Teie privaatses GitHubi või GitLabi hoidlas."],
+      ["Teie oma serveris", "WebDAV-serveris, näiteks Nextcloud või Synology."],
+      ["Lauaarvutis", "Arvutis olevas Open Passwordi rakenduses."]
+    ],
+    "storageNote": "Mida iganes valite, sinna jõuavad ainult krüpteeritud failid.",
+    "platformsLines": ["Igal pool", "teiega kaasas."],
+    "platforms": [
+      ["Brauserilaiend", "Chrome'ile, Edge'ile ja Brave'ile."],
+      ["Android ja iOS", "Avaneb Face ID-ga või sõrmejäljega ning ühendub telefoni automaatse täitmisega."],
+      ["Lauaarvuti rakendus", "Hoidke oma hoidlat arvutis."]
+    ],
+    "closeLines": ["Tasuta.", "Avatud lähtekoodiga.", "Teie oma."],
+    "closeText": "Avatud lähtekoodiga MIT-litsentsi all. Reklaame, jälgijaid ega andmekogumist pole. Impordib Bitwardenist, Proton Passist, Chrome'ist ja Edge'ist."
+  },
+  "autofill": {
+    "lines": ["Sisselogimislehel", "alati abiks."],
+    "lead": "Avaneb väike kaart, valite konto ja ülejäänu teeb see ära. Uue sisselogimise korral pakub ka selle salvestamist.",
+    "replay": "Esita uuesti",
+    "formTitle": "Logi sisse saidile github.com",
+    "email": "E-post",
+    "password": "Parool",
+    "signIn": "Logi sisse",
+    "signedIn": "Sisse logitud",
+    "fill": "Täida",
+    "filled": "Täidetud",
+    "account": "kasutaja@naide.ee"
+  },
+  "import": {
+    "lines": ["Üle kolimine", "võtab minuti."],
+    "lead": "Impordib Bitwardenist, Proton Passist, Chrome'ist ja Edge'ist ning ekspordib CSV- või JSON-failina.",
+    "label": "Imporditav: {list}"
+  },
+  "homeFaq": [
+    ["Mis juhtub, kui unustan ülemparooli?", "Hoidlat pole võimalik taastada. Kuna ülemparooli ei salvestata kuhugi, ei saa seda lähtestada ei arendaja ega keegi teine."],
+    ["Kus minu andmed asuvad?", "Seal, kus soovite: selles brauseris, privaatses GitHubi või GitLabi hoidlas, oma WebDAV-serveris või lauaarvuti rakenduses. Sinna jõuavad ainult krüpteeritud failid."],
+    ["Kas pean konto looma?", "Ei. Taga pole serverit ega kontosüsteemi, määrate ainult ülemparooli."],
+    ["Kas see on tõesti tasuta?", "Jah. Open Password on MIT-litsentsiga avatud lähtekoodiga projekt. Reklaame, jälgijaid ega andmekogumist pole."],
+    ["Millistes seadmetes see töötab?", "Olemas on laiend Chrome'ile, Edge'ile ja Brave'ile, Androidi ja iOS-i rakendus ning lauaarvuti rakendus. Saadaval 52 keeles."]
+  ],
+  "faqPage": {
+    "metaTitle": "Korduma kippuvad küsimused | Open Password",
+    "metaDescription": "Korduma kippuvad küsimused Open Passwordi kohta: ülemparooli unustamine, krüpteerimine, salvestuskoht, platvormid, pääsuvõtmed, 2FA ja üleminek.",
+    "h1": "Korduma kippuvad küsimused.",
+    "lead": "Kõik, mis ülemparooli, krüpteerimise, salvestuskoha, platvormide ja ülemineku kohta pähe tulla võib."
+  },
+  "blog": {
+    "title": "Blogi",
+    "metaTitle": "Blogi: paroolide turvalisuse juhendid | Open Password",
+    "lead": "Selged ja rakendatavad artiklid paroolidest, pääsuvõtmetest, kaheastmelisest autentimisest ja krüpteerimisest.",
+    "latest": "Viimane artikkel",
+    "all": "Kõik artiklid",
+    "read": "Loe",
+    "min": "min lugemist",
+    "more": "Veel artikleid",
+    "cta": "Hoidke oma paroole oma hoidlas.",
+    "note": "Märkus"
+  },
+  "generator": {
+    "title": "Paroolide generaator",
+    "note": "Parool luuakse teie brauseris krüptograafiliste juhuarvudega ja seda ei saadeta kuhugi.",
+    "length": "Pikkus",
+    "ambiguous": "Ilma sarnaste märkideta",
+    "copy": "Kopeeri",
+    "copied": "Kopeeritud",
+    "again": "Genereeri uuesti",
+    "bits": "~$1 bitti",
+    "strength": ["Väga nõrk", "Nõrk", "Keskmine", "Tugev", "Väga tugev"],
+    "crack": {
+      "label": "Murdmise aeg 10 miljardi katsega sekundis",
+      "units": ["sekundit", "minutit", "tundi", "päeva", "aastat", "miljonit aastat"],
+      "forever": "kauem kui universumi vanus"
+    }
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Funcționalități",
+  "menuIntro": "Parole, chei de acces și coduri 2FA într-un singur seif.",
+  "metaTitle": "Funcționalități | Manager de parole Open Password",
+  "metaDescription": "Completare automată, chei de acces, coduri 2FA, generator de parole, sănătatea parolelor și mai multe seifuri. Toate funcționalitățile Open Password pe o singură pagină.",
+  "h1": "Totul într-un singur seif.",
+  "lead": "Open Password păstrează parolele, cheile de acces și codurile 2FA într-un singur seif și le completează pentru tine când te autentifici pe site-uri.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Completare automată",
+      "short": "Îți completează contul pe paginile de autentificare cu o singură atingere.",
+      "metaTitle": "Completare automată a parolelor | Open Password",
+      "metaDescription": "Open Password îți completează contul cu un card mic pe paginile de autentificare și îți propune să salvezi autentificările noi. Funcționează pe Chrome, Edge, Brave, Android și iOS.",
+      "h1": "Lasă autentificările să se completeze singure.",
+      "lead": "Când ajungi pe o pagină de autentificare, se deschide un card mic. Îți alegi contul, iar Open Password face restul.",
+      "sections": [
+        {
+          "h": "Un card mic pe paginile de autentificare",
+          "p": "Când vrei să te autentifici pe un site, Open Password îți arată conturile potrivite din seiful tău într-un card mic. Când alegi unul, câmpurile pentru numele de utilizator și parolă sunt completate automat, așa că nu mai trebuie să copiezi și să lipești parola."
+        },
+        {
+          "h": "Propune salvarea autentificărilor noi",
+          "p": "Când te autentifici pe un site care nu este în seiful tău, Open Password îți propune să salvezi autentificarea. Seiful tău se umple treptat, pe măsură ce navighezi."
+        },
+        {
+          "h": "În browser și pe telefon",
+          "p": "Completarea automată funcționează în extensia pentru Chrome, Edge și Brave. Aplicația pentru Android și iOS se leagă de completarea automată a telefonului tău, astfel încât folosești același seif și în aplicații."
+        }
+      ],
+      "faq": [
+        [
+          "În ce browsere funcționează completarea automată?",
+          "Există o extensie de browser pentru Chrome, Edge și Brave."
+        ],
+        [
+          "Completează automat și pe telefon?",
+          "Da. Aplicația pentru Android și iOS se leagă de completarea automată a telefonului tău."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Chei de acces",
+      "short": "Creează chei de acces și te autentifică cu ele.",
+      "metaTitle": "Manager de chei de acces | Open Password",
+      "metaDescription": "Open Password creează chei de acces și te autentifică cu ele. Cheile tale de acces stau în același seif cu parolele, criptate pe dispozitivul tău.",
+      "h1": "Autentificare fără parolă, același seif.",
+      "lead": "Open Password creează chei de acces și te autentifică cu ele. Cheile tale de acces stau lângă parolele tale, cu aceeași criptare.",
+      "sections": [
+        {
+          "h": "Ce este o cheie de acces?",
+          "p": "O cheie de acces este o cheie care îți permite să te autentifici fără să tastezi o parolă. În locul unei parole, îți dovedești identitatea față de site cu o cheie păstrată pe dispozitivul tău, astfel încât nu poate fi ghicită sau refolosită pe alt site."
+        },
+        {
+          "h": "Creează, stochează, autentifică-te",
+          "p": "Pe un site care acceptă chei de acces, Open Password poate crea o cheie de acces nouă și o poate folosi la autentificările viitoare. Cheia de acces este salvată în seiful tău, deci nu este legată de un singur dispozitiv."
+        },
+        {
+          "h": "Aceeași criptare ca pentru restul seifului",
+          "p": "Cheile de acces sunt criptate pe dispozitivul tău, la fel ca parolele. Oriunde îți ții seiful, acolo ajung doar fișiere criptate."
+        }
+      ],
+      "faq": [
+        [
+          "Unde sunt stocate cheile mele de acces?",
+          "În seiful ales de tine, criptate pe dispozitivul tău: în browser, într-un depozit privat, pe propriul server sau în aplicația desktop."
+        ],
+        [
+          "Trebuie să îmi șterg parola ca să folosesc o cheie de acces?",
+          "Nu. Poți păstra atât o parolă, cât și o cheie de acces în același seif."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "Coduri 2FA",
+      "short": "Păstrează codurile în doi pași și le adaugă dintr-un cod QR.",
+      "metaTitle": "Manager de coduri 2FA și autentificator | Open Password",
+      "metaDescription": "Open Password păstrează codurile de autentificare în doi pași (2FA) și le poate adăuga chiar și dintr-un cod QR de pe pagină. Codurile tale stau în același seif cu parolele.",
+      "h1": "Toate codurile tale 2FA într-un singur seif.",
+      "lead": "Open Password păstrează codurile tale de autentificare în doi pași și le poate adăuga chiar și dintr-un cod QR de pe pagină.",
+      "sections": [
+        {
+          "h": "Ce este autentificarea în doi pași?",
+          "p": "Autentificarea în doi pași (2FA) cere o a doua dovadă pe lângă parolă: de obicei un cod din șase cifre care se schimbă la fiecare 30 de secunde. Chiar dacă parola îți este furată, nimeni nu poate intra în contul tău fără acest cod."
+        },
+        {
+          "h": "Adaugă dintr-un cod QR într-un singur pas",
+          "p": "Când un site afișează un cod QR în timpul configurării 2FA, Open Password îl poate citi direct de pe pagină și îl poate adăuga. Nu trebuie să scoți telefonul și să îl scanezi cu o aplicație separată."
+        },
+        {
+          "h": "Lângă parola ta",
+          "p": "Codurile tale 2FA stau lângă contul corespunzător și sunt protejate de aceeași criptare. Sănătatea parolelor găsește și conturile care nu au 2FA."
+        }
+      ],
+      "faq": [
+        [
+          "Este sigur să țin codurile 2FA în același loc cu parolele?",
+          "Seiful este criptat cu AES-256-GCM folosind o cheie derivată din parola ta principală, iar parola principală nu părăsește niciodată dispozitivul tău."
+        ],
+        [
+          "Cum adaug un cod QR?",
+          "În timpul configurării 2FA, Open Password poate citi direct codul QR afișat pe pagină."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Generator de parole",
+      "short": "Propune parole puternice în formularele de înregistrare.",
+      "metaTitle": "Generator de parole puternice | Open Password",
+      "metaDescription": "Open Password propune parole puternice, imposibil de ghicit, în formularele de înregistrare și le salvează în seiful tău. Devii ușor obișnuit să folosești o parolă diferită pentru fiecare site.",
+      "h1": "O parolă nouă pentru fiecare site.",
+      "lead": "În formularele de înregistrare, Open Password îți propune o parolă puternică. Nu trebuie să o ții minte. O ține seiful tău.",
+      "sections": [
+        {
+          "h": "De ce o parolă diferită pentru fiecare site?",
+          "p": "Dacă folosești aceeași parolă pe mai multe site-uri, o scurgere de date pe un site îți expune și celelalte conturi. O parolă aleatorie separată pentru fiecare site rupe acest lanț."
+        },
+        {
+          "h": "O sugestie când te înregistrezi",
+          "p": "Când îți creezi un cont pe un site, Open Password îți propune o parolă puternică în câmpul pentru parolă. Când accepți, aceasta este completată în formular și salvată în seiful tău."
+        },
+        {
+          "h": "Singura parolă pe care trebuie să o ții minte",
+          "p": "Toate acele parole aleatorii rămân în seiful tău. Singurul lucru pe care trebuie să îl păstrezi în minte este parola ta principală."
+        }
+      ],
+      "faq": [
+        [
+          "Pot schimba parola propusă?",
+          "Da. Nu ești obligat să folosești sugestia. Poți salva orice parolă dorești."
+        ],
+        [
+          "Generatorul îmi setează și parola principală?",
+          "Nu. Parola principală o alegi tu însuți și nu este stocată nicăieri."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Sănătatea parolelor",
+      "short": "Găsește parolele slabe, refolosite și fără 2FA.",
+      "metaTitle": "Verificarea securității parolelor | Open Password",
+      "metaDescription": "Open Password găsește parolele slabe și refolosite din seiful tău, precum și conturile fără 2FA. Îți arată ce cont să întărești mai întâi.",
+      "h1": "Găsește verigile slabe.",
+      "lead": "Open Password găsește parolele slabe și refolosite din seiful tău, precum și conturile care nu au 2FA.",
+      "sections": [
+        {
+          "h": "Parole slabe",
+          "p": "Parolele scurte sau ușor de ghicit sunt primele pe care le încearcă atacatorii. Sănătatea parolelor le listează, iar tu le poți înlocui cu parole puternice din generatorul de parole."
+        },
+        {
+          "h": "Parole refolosite",
+          "p": "Folosirea aceleiași parole pe mai multe conturi propagă o singură scurgere de date către multe dintre ele. Sănătatea parolelor îți arată împreună conturile care împart o parolă."
+        },
+        {
+          "h": "Conturi fără 2FA",
+          "p": "Conturile cu autentificarea în doi pași dezactivată sunt expuse odată ce parola este furată. Sănătatea parolelor semnalează și aceste conturi."
+        }
+      ],
+      "faq": [
+        [
+          "Verificarea îmi trimite parolele către un server?",
+          "Nu există niciun server în spatele Open Password. Seiful tău este criptat pe dispozitivul tău."
+        ],
+        [
+          "Ce ar trebui să fac după verificare?",
+          "Cel mai bun început este să schimbi parola pe conturile listate și, acolo unde este posibil, să activezi 2FA."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Mai multe seifuri",
+      "short": "Ține un seif personal și un seif de echipă unul lângă altul.",
+      "metaTitle": "Seifuri personale și de echipă | Open Password",
+      "metaDescription": "Open Password păstrează mai multe seifuri unul lângă altul, cum ar fi un seif personal și un seif de echipă. Fiecare seif trăiește în propria stocare.",
+      "h1": "Un seif personal, un seif de echipă.",
+      "lead": "Ține mai multe seifuri unul lângă altul. Fiecare trăiește în propria stocare, separat de celelalte.",
+      "sections": [
+        {
+          "h": "Ține-le separat, folosește-le împreună",
+          "p": "Creează un seif separat ca să ții conturile de muncă departe de cele personale. Le folosești pe toate din aceeași aplicație, dar nu se amestecă niciodată."
+        },
+        {
+          "h": "Fiecare seif în propria stocare",
+          "p": "Seiful tău personal poate rămâne în acest browser, în timp ce seiful de echipă stă într-un depozit GitHub partajat sau pe un server WebDAV. Tu decizi unde stă fiecare seif."
+        },
+        {
+          "h": "Aceeași criptare",
+          "p": "Indiferent de seif, tot ce este trimis către stocare este criptat mai întâi pe dispozitivul tău."
+        }
+      ],
+      "faq": [
+        [
+          "Câte seifuri pot avea?",
+          "Poți ține mai multe seifuri unul lângă altul, fiecare în propria stocare."
+        ],
+        [
+          "Cum partajez un seif de echipă?",
+          "Ține seiful de echipă într-o stocare la care echipa ta are acces, cum ar fi un depozit privat GitHub sau GitLab."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Import și export",
+      "short": "Mută-te din Bitwarden, Proton Pass, Chrome și Edge.",
+      "metaTitle": "Import și export de parole | Open Password",
+      "metaDescription": "Open Password importă din Bitwarden, Proton Pass, Chrome și Edge și exportă ca CSV sau JSON. Schimbarea managerului de parole durează câteva minute.",
+      "h1": "Mutarea durează un minut.",
+      "lead": "Open Password importă din Bitwarden, Proton Pass, Chrome și Edge și exportă ca CSV sau JSON.",
+      "sections": [
+        {
+          "h": "Surse acceptate",
+          "p": "Poți aduce în Open Password fișierul pe care l-ai exportat din Bitwarden, Proton Pass, Chrome sau Edge. Am scris câte un ghid separat de migrare pentru fiecare sursă."
+        },
+        {
+          "h": "Nu ești blocat într-un singur loc",
+          "p": "Îți poți exporta seiful ca CSV sau JSON în orice moment. Datele tale sunt mereu în mâinile tale."
+        },
+        {
+          "h": "Ai grijă de fișierul exportat",
+          "p": "Fișierele exportate nu sunt, de obicei, criptate. Nu uita să ștergi fișierul după ce importul s-a încheiat."
+        }
+      ],
+      "faq": [
+        [
+          "Din ce aplicații pot importa?",
+          "Bitwarden, Proton Pass, Chrome și Edge."
+        ],
+        [
+          "În ce formate pot exporta?",
+          "CSV sau JSON."
+        ]
+      ]
+    }
+  ]
+}

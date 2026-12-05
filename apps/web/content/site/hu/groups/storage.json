@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Tárhely",
+  "menuIntro": "Ön dönti el, hol legyen a széfje.",
+  "metaTitle": "Válassza ki, hol tárolja a széfjét | Open Password",
+  "metaDescription": "Az Open Password tárolhatja a széfjét ebben a böngészőben, privát GitHub- vagy GitLab-tárolóban, saját WebDAV-szerveren (például Nextcloud vagy Synology), vagy az asztali alkalmazásban.",
+  "h1": "Ön dönti el, hol legyen a széfje.",
+  "lead": "Bármelyiket választja, oda csak titkosított fájlok kerülnek.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "Ebben a böngészőben",
+      "short": "Sehová sem kerül. A széf ebben a böngészőben marad.",
+      "metaTitle": "Széf tárolása a böngészőben | Open Password",
+      "metaDescription": "Az Open Password csak ebben a böngészőben is tárolhatja a széfjét. A széf sehová sem kerül elküldésre, és az eszközén titkosítva marad.",
+      "h1": "A széfje, csak ebben a böngészőben.",
+      "lead": "A legegyszerűbb lehetőség: a széfje sehová sem kerül, és ebben a böngészőben marad, titkosítva.",
+      "sections": [
+        {
+          "h": "Semmit nem kell beállítani",
+          "p": "Nincs szükség külön fiókra, tárolóra vagy szerverre. Amint telepíti a bővítményt és megadja a mesterjelszavát, a széfje létrejön ebben a böngészőben."
+        },
+        {
+          "h": "Kinek ajánlott?",
+          "p": "Ha egyetlen számítógépen, egyetlen böngészőben dolgozik, ez a legegyszerűbb megoldás."
+        },
+        {
+          "h": "Később áthelyezheti",
+          "p": "Ha később más eszközökön is használni szeretné a széfjét, exportálhatja, és válthat másik tárhelyre."
+        }
+      ],
+      "faq": [
+        [
+          "A böngészőben lévő széf szinkronizálódik más eszközökre?",
+          "Ezzel a beállítással a széf csak ebben a böngészőben marad. Több eszközhöz választhat egy tárolót vagy egy WebDAV-szervert."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub vagy GitLab",
+      "short": "Tartsa saját privát tárolójában.",
+      "metaTitle": "Jelszószéf tárolása GitHubon vagy GitLabon | Open Password",
+      "metaDescription": "Az Open Password saját privát GitHub- vagy GitLab-tárolójában is képes tárolni a széfjét. A tárolóba csak titkosított fájlok kerülnek.",
+      "h1": "A széfje, a saját tárolójában.",
+      "lead": "Tartsa a széfjét saját privát GitHub- vagy GitLab-tárolójában. Oda csak titkosított fájlok kerülnek.",
+      "sections": [
+        {
+          "h": "Egy hely, amelyet már használ",
+          "p": "Sok fejlesztő már amúgy is használ GitHubot vagy GitLabet. Ha privát tárolóban tartja a széfjét, egy külön szolgáltatásba vetett bizalom nélkül viheti át eszközei között."
+        },
+        {
+          "h": "Csak titkosított fájlok a tárolóban",
+          "p": "A tárolóba küldött minden adat előbb az Ön eszközén titkosítódik. Még az sem tudja elolvasni a tartalmat, aki hozzáfér a tárolóhoz."
+        },
+        {
+          "h": "Győződjön meg róla, hogy a tároló privát",
+          "p": "Bár a fájlok titkosítva vannak, javasoljuk, hogy a széfjét privát tárolóban tartsa."
+        }
+      ],
+      "faq": [
+        [
+          "Láthatja a jelszavaimat valaki, aki hozzáfér a tárolóhoz?",
+          "Nem. Csak az eszközén AES-256-GCM-mel titkosított fájlok kerülnek a tárolóba."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "Saját WebDAV-szerver",
+      "short": "Saját szerveren, például Nextcloudon vagy Synologyn.",
+      "metaTitle": "Jelszószéf tárolása Nextcloudon vagy Synologyn | Open Password",
+      "metaDescription": "Az Open Password a saját WebDAV-szerverén, például Nextcloudon vagy Synologyn is tárolhatja a széfjét. A szerverre csak titkosított fájlok kerülnek.",
+      "h1": "A széfje, a saját szerverén.",
+      "lead": "Használja saját WebDAV-szerverét, például Nextcloudot vagy Synologyt. A széfje teljes mértékben az Ön felügyelete alatt marad.",
+      "sections": [
+        {
+          "h": "Mi az a WebDAV?",
+          "p": "A WebDAV egy elterjedt szabvány fájlok szerveren történő olvasására és írására. Sok rendszer, köztük a Nextcloud és a Synology is támogatja."
+        },
+        {
+          "h": "Az Ön hardvere, az Ön szabályai",
+          "p": "A széfje a saját szerverén marad, így nem függ egy harmadik cég infrastruktúrájától."
+        },
+        {
+          "h": "Csak titkosított fájlok a szerveren",
+          "p": "Még a saját szerverére is csak olyan adatok kerülnek, amelyeket előbb az Ön eszköze titkosított."
+        }
+      ],
+      "faq": [
+        [
+          "Mely WebDAV-szerverekkel működik?",
+          "A WebDAV-ot támogató szerverekkel, például Nextclouddal és Synologyval."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Asztali alkalmazás",
+      "short": "Tartsa a számítógépén lévő alkalmazásban.",
+      "metaTitle": "Jelszószéf az asztalon | Open Password",
+      "metaDescription": "Az Open Password a számítógépén lévő asztali alkalmazásban is tárolhatja a széfjét. A széf az eszközén titkosítva marad.",
+      "h1": "A széfje, a számítógépén.",
+      "lead": "Tartsa a széfjét a számítógépén lévő Open Password asztali alkalmazásban.",
+      "sections": [
+        {
+          "h": "A számítógépén, titkosítva",
+          "p": "Az asztali alkalmazás a számítógépén tárolja a széfjét. Mint mindig, a széf az Ön eszközén titkosított."
+        },
+        {
+          "h": "Független a böngészőtől",
+          "p": "A széfje nincs egyetlen böngészőhöz kötve. A számítógépén futó alkalmazásban él."
+        },
+        {
+          "h": "A többi széfje mellett",
+          "p": "Asztali széfjét más tárhelyeken tartott széfekkel együtt is használhatja."
+        }
+      ],
+      "faq": [
+        [
+          "Kerül valamibe az asztali alkalmazás?",
+          "Nem. Az Open Password ingyenes és nyílt forráskódú."
+        ]
+      ]
+    }
+  ]
+}

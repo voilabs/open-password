@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "Edit"
+  },
+  "genLength": {
+    "message": "Panjang"
+  },
+  "settingsHeading": {
+    "message": "Setelan"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Pengelola kata sandi zero-knowledge sisi klien dengan sinkronisasi GitHub dan TOTP."
+  },
+  "cmdOpenPopup": {
+    "message": "Buka Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "Isi otomatis di tab aktif"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Pengaturan"
+  },
+  "cancel": {
+    "message": "Batal"
+  },
+  "ok": {
+    "message": "OK"
+  },
+  "close": {
+    "message": "Tutup"
+  },
+  "closeWithEsc": {
+    "message": "Tutup (Esc)"
+  },
+  "show": {
+    "message": "Tampilkan"
+  },
+  "hide": {
+    "message": "Sembunyikan"
+  },
+  "copy": {
+    "message": "Salin"
+  },
+  "copied": {
+    "message": "Disalin"
+  },
+  "save": {
+    "message": "Simpan"
+  },
+  "update": {
+    "message": "Perbarui"
+  },
+  "edit": {
+    "message": "Edit"
+  },
+  "delete": {
+    "message": "Hapus"
+  },
+  "reset": {
+    "message": "Reset"
+  },
+  "unlock": {
+    "message": "Buka kunci"
+  },
+  "fill": {
+    "message": "Isi"
+  },
+  "signIn": {
+    "message": "Masuk"
+  },
+  "useThisPassword": {
+    "message": "Gunakan kata sandi ini"
+  },
+  "regenerate": {
+    "message": "Buat ulang"
+  },
+  "excludeAmbiguous": {
+    "message": "Tanpa karakter yang mirip"
+  },
+  "passwordStrengthAria": {
+    "message": "Kekuatan kata sandi: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Sangat lemah"
+  },
+  "strengthWeak": {
+    "message": "Lemah"
+  },
+  "strengthMedium": {
+    "message": "Sedang"
+  },
+  "strengthStrong": {
+    "message": "Kuat"
+  },
+  "strengthVeryStrong": {
+    "message": "Sangat kuat"
+  },
+  "entropyBits": {
+    "message": "~$1 bit"
+  },
+  "inlineNoFields": {
+    "message": "Tidak ada kolom yang bisa diisi di halaman ini."
+  },
+  "inlineFilled": {
+    "message": "Terisi"
+  },
+  "inlineTotpCopied": {
+    "message": "Kode 2FA disalin ke papan klip"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · buka kunci"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 akun"
+  },
+  "inlineNoUsername": {
+    "message": "(tanpa nama pengguna)"
+  },
+  "inlineHideForSession": {
+    "message": "Jangan tampilkan untuk $1 di sesi ini"
+  },
+  "inlineOtherAccounts": {
+    "message": "Akun lainnya ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Kata sandi diperbarui"
+  },
+  "inlineSavedToVault": {
+    "message": "Disimpan ke brankas"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Perbarui kata sandi?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Simpan kata sandi?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Kata sandi utama untuk menyimpan"
+  },
+  "inlineNeverOnSite": {
+    "message": "Jangan pernah di situs ini"
+  },
+  "inlineNotNow": {
+    "message": "Jangan sekarang"
+  },
+  "genNoPasswordField": {
+    "message": "Kolom kata sandi tidak ditemukan."
+  },
+  "genTitle": {
+    "message": "Saran kata sandi kuat"
+  },
+  "genSubCopy": {
+    "message": "Mengisi, menyalin ke papan klip, dan menyimpan saat mendaftar"
+  },
+  "genSubNoCopy": {
+    "message": "Mengisi dan menyimpan saat mendaftar"
+  },
+  "genUsePasswordTitle": {
+    "message": "Gunakan kata sandi ini"
+  },
+  "genFilled": {
+    "message": "Terisi"
+  },
+  "genFilledAndCopied": {
+    "message": "Terisi dan disalin"
+  },
+  "genUse": {
+    "message": "Gunakan"
+  },
+  "otpClickToFill": {
+    "message": "Klik untuk mengisi"
+  },
+  "otpNoCodeField": {
+    "message": "Kolom kode tidak ditemukan di halaman ini."
+  },
+  "otpFilled": {
+    "message": "Kode terisi"
+  },
+  "otpTitle": {
+    "message": "Kode autentikasi dua faktor"
+  },
+  "otpMasterPwToView": {
+    "message": "Kata sandi utama untuk melihat kode"
+  },
+  "pkSavedToVault": {
+    "message": "Kunci sandi disimpan ke brankas"
+  },
+  "pkSignedIn": {
+    "message": "Masuk dengan kunci sandi"
+  },
+  "pkSavePrompt": {
+    "message": "Simpan kunci sandi?"
+  },
+  "pkSignInTitle": {
+    "message": "Masuk dengan kunci sandi"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · brankas terkunci"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Kata sandi utama"
+  },
+  "pkSaveDescription": {
+    "message": "Kunci sandi dienkripsi, disimpan ke brankas, dan disinkronkan ke semua perangkat Anda."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Gunakan perangkat lain"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "Tidak ada kunci sandi untuk situs ini di brankas."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Gunakan perangkat lain atau kunci keamanan"
+  },
+  "totpSecondsLeft": {
+    "message": "$1 detik tersisa"
+  },
+  "totpSecondsShort": {
+    "message": "$1 dtk"
+  },
+  "totpCopyCode": {
+    "message": "Salin kode 2FA"
+  },
+  "storageLocalTitle": {
+    "message": "Perangkat ini"
+  },
+  "storageLocalSub": {
+    "message": "Tanpa sinkronisasi"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Repo pribadi"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / server sendiri"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Desktop"
+  },
+  "storageDesktopSub": {
+    "message": "Sinkronisasi server lokal"
+  },
+  "storageLocalNotice": {
+    "message": "Brankas hanya disimpan terenkripsi di browser ini. Tidak disinkronkan ke perangkat lain; menghapus data browser akan menghapus brankas."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Repo pribadi"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Token terperinci"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: baca & tulis"
+  },
+  "storageBranchLabel": {
+    "message": "Cabang"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "URL GitLab"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Proyek pribadi"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Token akses proyek"
+  },
+  "storageGitlabTokenHint": {
+    "message": "cakupan api, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "URL folder"
+  },
+  "storageUsernameLabel": {
+    "message": "Nama pengguna"
+  },
+  "storagePasswordLabel": {
+    "message": "Kata sandi"
+  },
+  "storageWebdavPassHint": {
+    "message": "sebaiknya kata sandi aplikasi"
+  },
+  "storageDesktopNotice": {
+    "message": "Tetap berfungsi dengan cache lokal terenkripsi saat aplikasi desktop ditutup; sinkron otomatis saat dibuka."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "URL server lokal"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Token pemasangan"
+  },
+  "storageOptionalHint": {
+    "message": "opsional"
+  },
+  "storageCurrentBadge": {
+    "message": "Saat ini"
+  },
+  "storageOriginDenied": {
+    "message": "Izin akses ditolak untuk $1."
+  },
+  "storageChangeTitle": {
+    "message": "Ganti penyimpanan"
+  },
+  "storageCurrentLabel": {
+    "message": "Saat ini:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Pindahkan brankas ke $1?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "Sinkronisasi akan dimatikan; brankas hanya akan ada di perangkat ini. Salinan terenkripsi di penyimpanan lama tidak dihapus."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Semua entri terenkripsi akan diunggah ke penyimpanan baru. Salinan di penyimpanan lama tidak dihapus; Anda perlu menghubungkan perangkat lain ke penyimpanan baru."
+  },
+  "storageMoveAction": {
+    "message": "Pindahkan"
+  },
+  "storageMasterPwHint": {
+    "message": "untuk konfirmasi"
+  },
+  "storageMoving": {
+    "message": "Memindahkan…"
+  },
+  "storageMoveButton": {
+    "message": "Pindahkan brankas"
+  },
+  "resetDeviceTitle": {
+    "message": "Setel ulang perangkat ini?"
+  },
+  "resetDeviceMsg": {
+    "message": "Cache lokal dan setelan di perangkat ini akan dihapus. Brankas di penyimpanan jarak jauh tidak terpengaruh; Anda dapat terhubung kembali dengan setelan dan kata sandi utama yang sama."
+  },
+  "vaultLocked": {
+    "message": "Brankas terkunci"
+  },
+  "desktopOnline": {
+    "message": "● Server desktop terhubung"
+  },
+  "desktopOffline": {
+    "message": "○ Desktop offline (cache lokal)"
+  },
+  "derivingKey": {
+    "message": "Membuat kunci (600.000 putaran PBKDF2)…"
+  },
+  "resetThisDevice": {
+    "message": "Setel ulang perangkat ini"
+  },
+  "setupPasswordsMismatch": {
+    "message": "Kata sandi tidak cocok."
+  },
+  "setupZeroKnowledge": {
+    "message": "Pengelola kata sandi tanpa pengetahuan"
+  },
+  "setupStorageLocation": {
+    "message": "Lokasi penyimpanan"
+  },
+  "setupCryptoNote": {
+    "message": "Semua data dienkripsi di perangkat Anda."
+  },
+  "setupTitle": {
+    "message": "Pengaturan $1"
+  },
+  "setupNewVault": {
+    "message": "Brankas baru"
+  },
+  "setupExistingVault": {
+    "message": "Brankas yang ada"
+  },
+  "setupMasterPwHint": {
+    "message": "minimal 12 karakter"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Kata sandi utama (ulangi)"
+  },
+  "setupMasterPwWarning": {
+    "message": "Kata sandi utama tidak pernah dikirim ke mana pun dan tidak dapat dipulihkan. Jika lupa, data Anda tidak dapat diakses."
+  },
+  "setupDerivingKey": {
+    "message": "Membuat kunci…"
+  },
+  "setupCreateVault": {
+    "message": "Buat brankas"
+  },
+  "setupConnectVault": {
+    "message": "Hubungkan ke brankas"
+  },
+  "healthTitle": {
+    "message": "Kesehatan kata sandi"
+  },
+  "healthAnalyzedCount": {
+    "message": "$1 entri dianalisis"
+  },
+  "healthWeakTitle": {
+    "message": "Kata sandi lemah ($1)"
+  },
+  "healthNoWeak": {
+    "message": "Tidak ditemukan kata sandi lemah."
+  },
+  "healthReusedTitle": {
+    "message": "Kata sandi digunakan ulang ($1 grup)"
+  },
+  "healthNoReused": {
+    "message": "Semua kata sandi unik."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 akun menggunakan kata sandi yang sama"
+  },
+  "healthMissing2faTitle": {
+    "message": "Tanpa 2FA ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "Semua akun memiliki 2FA atau kunci sandi."
+  },
+  "healthEditArrow": {
+    "message": "Edit →"
+  },
+  "editorNotTotpQr": {
+    "message": "Kode QR yang ditemukan bukan kode 2FA (otpauth)."
+  },
+  "editorNoActiveTab": {
+    "message": "Tab aktif tidak ditemukan."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Judul"
+  },
+  "editorRemoveFavorite": {
+    "message": "Hapus dari favorit"
+  },
+  "editorAddFavorite": {
+    "message": "Tambahkan ke favorit"
+  },
+  "editorUsernameLabel": {
+    "message": "Nama pengguna"
+  },
+  "editorGeneratePassword": {
+    "message": "Buat kata sandi"
+  },
+  "editorWebsitesLabel": {
+    "message": "Situs web"
+  },
+  "editorWebsitesHint": {
+    "message": "satu alamat per baris"
+  },
+  "editorTotpLabel": {
+    "message": "Autentikasi dua faktor"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// atau Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "Pindai QR dari layar"
+  },
+  "editorScanQrPage": {
+    "message": "Pindai kode QR di halaman"
+  },
+  "editorPickQrPage": {
+    "message": "atau pilih QR di halaman / tandai area di sekitarnya"
+  },
+  "editorNotesLabel": {
+    "message": "Catatan"
+  },
+  "editorAddToVault": {
+    "message": "Tambahkan ke brankas"
+  },
+  "filterAll": {
+    "message": "Semua entri"
+  },
+  "filterFav": {
+    "message": "Favorit"
+  },
+  "filterTotp": {
+    "message": "Autentikasi dua faktor"
+  },
+  "filterTrash": {
+    "message": "Sampah"
+  },
+  "sortUpdated": {
+    "message": "Terakhir diperbarui"
+  },
+  "sortTitle": {
+    "message": "Menurut nama"
+  },
+  "sortCreated": {
+    "message": "Dibuat"
+  },
+  "relJustNow": {
+    "message": "baru saja"
+  },
+  "detailRestore": {
+    "message": "Pulihkan"
+  },
+  "detailPermanentDelete": {
+    "message": "Hapus permanen"
+  },
+  "detailMore": {
+    "message": "Lainnya"
+  },
+  "detailCopyPassword": {
+    "message": "Salin kata sandi"
+  },
+  "detailUsername": {
+    "message": "Nama pengguna"
+  },
+  "detailPasskey": {
+    "message": "Kunci sandi"
+  },
+  "detailTotp": {
+    "message": "Kode sekali pakai"
+  },
+  "detailPasswordStrength": {
+    "message": "Kekuatan kata sandi"
+  },
+  "detailWebsite": {
+    "message": "Situs web"
+  },
+  "detailOpenInNewTab": {
+    "message": "Buka di tab baru"
+  },
+  "detailPasswordHistory": {
+    "message": "Riwayat kata sandi ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Klik untuk menyalin"
+  },
+  "detailLastModified": {
+    "message": "Terakhir diubah"
+  },
+  "detailCreated": {
+    "message": "Dibuat"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "Hapus \"$1\" secara permanen?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "Pindahkan \"$1\" ke sampah?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "Entri akan dihapus permanen. Tindakan ini tidak dapat dibatalkan."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "Entri akan dipindahkan ke sampah; Anda dapat memulihkan atau menghapusnya permanen nanti."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "Pindahkan ke sampah"
+  },
+  "ctxFillPage": {
+    "message": "Isi di halaman"
+  },
+  "ctxCopyUsername": {
+    "message": "Salin nama pengguna"
+  },
+  "ctxCopyTotp": {
+    "message": "Salin kode 2FA"
+  },
+  "ctxOpenSite": {
+    "message": "Buka situs"
+  },
+  "vaultNewEntry": {
+    "message": "Entri baru"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Cari entri"
+  },
+  "vaultMenu": {
+    "message": "Menu"
+  },
+  "vaultDesktopConnected": {
+    "message": "Desktop terhubung"
+  },
+  "vaultLastSync": {
+    "message": "Sinkron terakhir $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Belum disinkronkan"
+  },
+  "vaultSyncNow": {
+    "message": "Sinkronkan sekarang"
+  },
+  "vaultLock": {
+    "message": "Kunci"
+  },
+  "vaultSettings": {
+    "message": "Setelan"
+  },
+  "vaultAutoSubmit": {
+    "message": "Kirim otomatis setelah mengisi"
+  },
+  "vaultFilterAria": {
+    "message": "Filter"
+  },
+  "vaultTagsGroup": {
+    "message": "Tag"
+  },
+  "vaultSortAria": {
+    "message": "Urutkan"
+  },
+  "vaultSortTitle": {
+    "message": "Urutkan: $1"
+  },
+  "vaultForThisSite": {
+    "message": "Untuk situs ini"
+  },
+  "vaultResultsCount": {
+    "message": "Hasil · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Tidak ada entri yang cocok"
+  },
+  "vaultNoEntries": {
+    "message": "Belum ada entri"
+  },
+  "vaultTabGenerator": {
+    "message": "Buat kata sandi"
+  },
+  "vaultTabSecurity": {
+    "message": "Keamanan"
+  },
+  "vaultGenSubtitle": {
+    "message": "Dibuat di perangkat Anda dengan keacakan kriptografis"
+  },
+  "vaultSelectEntry": {
+    "message": "Pilih entri"
+  },
+  "vaultOrAddNew": {
+    "message": "atau tambahkan yang baru dengan +"
+  },
+  "optionsCloseTab": {
+    "message": "Tutup tab"
+  },
+  "settingsBackToVault": {
+    "message": "← Kembali ke brankas"
+  },
+  "settingsTabGeneral": {
+    "message": "Umum"
+  },
+  "settingsTabSecurity": {
+    "message": "Keamanan"
+  },
+  "settingsTabImport": {
+    "message": "Impor"
+  },
+  "settingsTabExport": {
+    "message": "Ekspor"
+  },
+  "settingsTabStorage": {
+    "message": "Penyimpanan"
+  },
+  "settingsTabDevice": {
+    "message": "Perangkat"
+  },
+  "autoLockNever": {
+    "message": "Sampai dikunci (nonaktif)"
+  },
+  "autoLock1m": {
+    "message": "1 menit"
+  },
+  "autoLock5m": {
+    "message": "5 menit"
+  },
+  "autoLock15m": {
+    "message": "15 menit"
+  },
+  "autoLock30m": {
+    "message": "30 menit"
+  },
+  "autoLock60m": {
+    "message": "60 menit"
+  },
+  "clipOff": {
+    "message": "Nonaktif"
+  },
+  "clip15s": {
+    "message": "15 detik"
+  },
+  "clip30s": {
+    "message": "30 detik"
+  },
+  "clip60s": {
+    "message": "60 detik"
+  },
+  "settingsImportEmpty": {
+    "message": "Tidak ada entri untuk diimpor dalam file."
+  },
+  "settingsImportSuccess": {
+    "message": "$1 entri berhasil diimpor."
+  },
+  "settingsNewPwTooShort": {
+    "message": "Kata sandi utama baru minimal 12 karakter."
+  },
+  "settingsNewPwMismatch": {
+    "message": "Kata sandi baru tidak cocok."
+  },
+  "settingsRekeySuccess": {
+    "message": "Kata sandi utama diperbarui dan brankas dienkripsi ulang."
+  },
+  "settingsResetMsg": {
+    "message": "Cache terenkripsi dan sesi di browser akan dihapus. Brankas di penyimpanan jarak jauh (GitHub, GitLab, WebDAV, atau Desktop) tidak dihapus; jika memakai brankas lokal, entri akan dihapus permanen."
+  },
+  "settingsResetConfirm": {
+    "message": "Setel ulang perangkat"
+  },
+  "settingsLocalVault": {
+    "message": "Brankas lokal"
+  },
+  "settingsTheme": {
+    "message": "Tema"
+  },
+  "settingsThemeAuto": {
+    "message": "Otomatis"
+  },
+  "settingsThemeDark": {
+    "message": "Gelap"
+  },
+  "settingsThemeLight": {
+    "message": "Terang"
+  },
+  "settingsAutofill": {
+    "message": "Isi otomatis"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Isi data masuk"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Isi cepat nama pengguna dan kata sandi tersimpan dengan kartu di halaman."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "Isi 2FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Sarankan kode sekali pakai secara otomatis di kolom autentikasi dua faktor."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "Salin otomatis kode 2FA"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "Salin kode 2FA ke papan klip setelah mengisi data masuk, jika ada."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Klik tombol masuk secara otomatis setelah nama pengguna dan kata sandi diisi."
+  },
+  "settingsAutoSave": {
+    "message": "Simpan otomatis"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Tampilkan permintaan simpan dan perbarui"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Tanyakan untuk menyimpan ke brankas saat login baru atau perubahan kata sandi terdeteksi."
+  },
+  "settingsAutoSuggest": {
+    "message": "Saran kata sandi"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Sarankan kata sandi di formulir pendaftaran"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Tampilkan kartu pembuat kata sandi kuat di kolom kata sandi baru."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Salin kata sandi yang dibuat"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Salin otomatis ke papan klip kata sandi yang diisi oleh pembuat di halaman."
+  },
+  "settingsPasskeys": {
+    "message": "Kunci sandi"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Simpan kunci sandi"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Tawarkan penyimpanan ke brankas saat situs ingin membuat kunci sandi baru."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Masuk dengan kunci sandi"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Tawarkan autentikasi sekali klik dengan kunci sandi tersimpan."
+  },
+  "settingsAppearance": {
+    "message": "Tampilan"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Tampilkan ikon situs (favicon)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Tampilkan ikon situs dari cache lokal browser."
+  },
+  "settingsPauseListTitle": {
+    "message": "Daftar jeda"
+  },
+  "settingsPauseListSub": {
+    "message": "Domain tempat isi otomatis, saran, dan simpan otomatis tidak berjalan"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "Tambahkan domain"
+  },
+  "settingsRemoveHostAria": {
+    "message": "Hapus $1"
+  },
+  "settingsShortcuts": {
+    "message": "Pintasan keyboard"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Belum ditetapkan"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Atur pintasan"
+  },
+  "settingsAutoLock": {
+    "message": "Kunci otomatis"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "Brankas tetap terbuka sampai Anda menguncinya (meskipun browser ditutup)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "Brankas terkunci otomatis setelah periode tidak aktif yang ditetapkan."
+  },
+  "settingsAutoLockAria": {
+    "message": "Durasi kunci otomatis"
+  },
+  "settingsClipboardClear": {
+    "message": "Hapus papan klip otomatis"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Kata sandi atau kode TOTP yang disalin dihapus dari papan klip setelah batas waktu."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Durasi penghapusan papan klip"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Ubah kata sandi utama"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Kata sandi utama saat ini"
+  },
+  "settingsNewMasterPw": {
+    "message": "Kata sandi utama baru"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Kata sandi baru (ulangi)"
+  },
+  "settingsImportTitle": {
+    "message": "Impor dari pengelola kata sandi lain"
+  },
+  "settingsImportDesc": {
+    "message": "Pilih file ekspor dari Proton Pass (CSV atau JSON tanpa enkripsi), Bitwarden, Chrome / Edge, atau Open Password. Kode TOTP dan tag diimpor otomatis."
+  },
+  "settingsChooseFile": {
+    "message": "Pilih file (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Ekspor brankas ($1 entri)"
+  },
+  "settingsExportDesc": {
+    "message": "Semua entri diunduh sebagai file CSV atau JSON tanpa enkripsi. Simpan file di tempat yang aman."
+  },
+  "settingsDownloadCsv": {
+    "message": "Unduh sebagai CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "Unduh sebagai JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Penyimpanan dan sinkronisasi"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "Anda dapat memindahkan brankas ke GitHub, GitLab, WebDAV, Desktop, atau penyimpanan lokal."
+  },
+  "settingsDangerZone": {
+    "message": "Zona berbahaya"
+  },
+  "settingsResetDesc": {
+    "message": "Menghapus cache lokal dan konfigurasi tersimpan di browser."
+  },
+  "errMasterPwMin": {
+    "message": "Kata sandi utama minimal 12 karakter."
+  },
+  "errLocalOnlyNew": {
+    "message": "Opsi \"Perangkat ini\" hanya dapat dipakai saat membuat brankas baru."
+  },
+  "errNoWriteAccess": {
+    "message": "Akun ini tidak memiliki izin menulis ke penyimpanan."
+  },
+  "errNoWriteAccessNew": {
+    "message": "Akun ini tidak memiliki izin menulis ke penyimpanan baru."
+  },
+  "errTargetVaultExists": {
+    "message": "Sudah ada brankas di penyimpanan yang dipilih. Pilih repo atau folder kosong."
+  },
+  "errEntryNotFound": {
+    "message": "Entri tidak ditemukan."
+  },
+  "errTabUrlReadFailed": {
+    "message": "Tidak dapat membaca URL tab. Muat ulang halaman dan coba lagi."
+  },
+  "errEntrySiteMismatch": {
+    "message": "Entri ini tidak cocok dengan alamat situs saat ini."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "Demi keamanan, isi otomatis hanya berfungsi di halaman HTTPS."
+  },
+  "errPasskeyNotFound": {
+    "message": "Kunci sandi tidak ditemukan."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "Kunci sandi ini tidak ada di daftar yang diizinkan situs."
+  },
+  "errPageNotAutofillable": {
+    "message": "Tidak dapat mengisi di halaman ini."
+  },
+  "errAutoLockRange": {
+    "message": "Harus 0 (nonaktif) atau antara 1 dan 240 menit."
+  },
+  "errClipboardRange": {
+    "message": "Harus 0 (nonaktif) atau antara 10 dan 300 detik."
+  },
+  "errInvalidDomain": {
+    "message": "Masukkan domain yang valid (mis. example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "Entri ini tidak memiliki 2FA."
+  },
+  "errQrNotFoundInArea": {
+    "message": "Tidak ada kode QR di area yang dipilih."
+  },
+  "errQrCaptureFailed": {
+    "message": "Tidak dapat mengambil tangkapan layar. Klik ikon ekstensi dan coba lagi."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "Tidak dapat mengambil tangkapan layar halaman ini. (Tidak berfungsi di halaman internal Chrome.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "Data tangkapan layar tidak valid."
+  },
+  "errBackgroundNoResponse": {
+    "message": "Tidak ada respons dari layanan latar belakang."
+  },
+  "qrPickerTip": {
+    "message": "Klik kode QR atau gambar area · Esc untuk batal"
+  },
+  "vaultDefaultName": {
+    "message": "Pribadi"
+  },
+  "errVaultDefaultRemove": {
+    "message": "Brankas pertama hanya dapat dihapus dengan menyetel ulang perangkat."
+  },
+  "vaultsTitle": {
+    "message": "Brankas"
+  },
+  "vaultsAdd": {
+    "message": "Tambah brankas"
+  },
+  "vaultsAddHint": {
+    "message": "Hubungkan brankas lain, misalnya brankas tim yang dibagikan di penyimpanan yang sama."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Nama brankas, mis. Tim"
+  },
+  "vaultsRemove": {
+    "message": "Hapus dari perangkat ini"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "Hapus “$NAME$” dari perangkat ini? Data di penyimpanannya tidak dihapus.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Ganti nama"
+  },
+  "vaultsNotSetUp": {
+    "message": "Belum disiapkan"
+  },
+  "vaultsCancelAdd": {
+    "message": "Batal"
+  },
+  "vaultsActive": {
+    "message": "Aktif"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "Cari di semua brankas"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "Saat berganti brankas, brankas lain tetap terbuka dan login diisi dari semua brankas yang terbuka."
+  },
+  "inlineSaveLogin": {
+    "message": "Simpan login"
+  },
+  "inlineUpdateLogin": {
+    "message": "Perbarui login"
+  },
+  "inlineVault": {
+    "message": "Brankas"
+  },
+  "inlinePasswordLabel": {
+    "message": "Kata sandi"
+  },
+  "inlineMoreOptions": {
+    "message": "Opsi lainnya"
+  },
+  "vaultsAll": {
+    "message": "Semua"
+  },
+  "vaultsOpen": {
+    "message": "Terbuka"
+  },
+  "vaultsLocked": {
+    "message": "Terkunci"
+  },
+  "vaultsCount": {
+    "message": "$1 item"
+  },
+  "vaultsSwitchTo": {
+    "message": "Beralih"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Brankas yang terhubung ke perangkat ini. Item baru masuk ke brankas default kecuali Anda memilih yang lain. Setiap brankas punya penyimpanan dan kata sandi utama sendiri; setelan lain dipakai bersama."
+  },
+  "vaultsBehavior": {
+    "message": "Perilaku"
+  },
+  "vaultsCountDevice": {
+    "message": "$1 brankas di perangkat ini"
+  },
+  "vaultsDefault": {
+    "message": "Default"
+  },
+  "vaultsMakeDefault": {
+    "message": "Jadikan default"
+  },
+  "pkSaveTo": {
+    "message": "Simpan kunci sandi"
+  },
+  "inlineAccount": {
+    "message": "Akun"
+  },
+  "inlineSite": {
+    "message": "Situs"
+  },
+  "detailEmail": {
+    "message": "Email"
+  },
+  "editorPasskeysLabel": {
+    "message": "Kunci sandi"
+  },
+  "editorPasskeysHint": {
+    "message": "Penghapusan berlaku saat Anda menyimpan. Untuk menambahkan, buka situs dan buat kunci sandi di setelan akun; kunci akan tersimpan di sini secara otomatis."
+  },
+  "editorPasskeysEmpty": {
+    "message": "Tidak ada kunci sandi untuk akun ini"
+  },
+  "editorPasskeyRemove": {
+    "message": "Hapus kunci sandi"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "Kunci sandi ini tidak akan berfungsi lagi untuk $1 dari Open Password. Hapus juga di setelan akun situs."
+  },
+  "editorPasskeyAdd": {
+    "message": "Buka situs untuk menambahkan kunci sandi"
+  },
+  "emptyVaultTitle": {
+    "message": "Kosongkan brankas"
+  },
+  "emptyVaultDesc": {
+    "message": "Menghapus permanen semua item di brankas, termasuk sampah. Penyimpanan yang disinkronkan juga dikosongkan."
+  },
+  "emptyVaultButton": {
+    "message": "Kosongkan…"
+  },
+  "emptyStepWarn": {
+    "message": "Peringatan"
+  },
+  "emptyStepName": {
+    "message": "Nama brankas"
+  },
+  "emptyStepPassword": {
+    "message": "Kata sandi utama"
+  },
+  "emptyWarn1": {
+    "message": "Semua login, catatan, kode 2FA, dan kunci sandi di brankas ini dihapus permanen."
+  },
+  "emptyWarn2": {
+    "message": "Penghapusan disinkronkan ke penyimpanan, jadi perangkat lain dan anggota tim juga kehilangan item ini."
+  },
+  "emptyWarn3": {
+    "message": "Tindakan ini tidak dapat dibatalkan. Ekspor cadangan dulu jika Anda mungkin membutuhkan sesuatu."
+  },
+  "emptyTypeName": {
+    "message": "Untuk melanjutkan, ketik nama brankas: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Masukkan kata sandi utama $1 untuk konfirmasi."
+  },
+  "emptyNext": {
+    "message": "Berikutnya"
+  },
+  "emptyConfirm": {
+    "message": "Kosongkan brankas"
+  },
+  "emptyNameMismatch": {
+    "message": "Nama brankas tidak cocok."
+  },
+  "emptyVaultDone": {
+    "message": "Brankas telah dikosongkan."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Segarkan favicon"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Memuat ulang ikon situs. Ikon berasal dari cache Chrome; kunjungi situs sekali jika ikonnya masih belum muncul."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Favicon disegarkan."
+  },
+  "settingsLanguage": {
+    "message": "Bahasa"
+  },
+  "settingsLanguageDesc": {
+    "message": "Bahasa antarmuka ekstensi."
+  },
+  "settingsLanguageAuto": {
+    "message": "Otomatis (bahasa browser)"
+  }
+}

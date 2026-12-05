@@ -1,0 +1,279 @@
+{
+  "slug": "tools",
+  "title": "Tööriistad",
+  "menuIntro": "Proovige ja testige autentimissüsteeme oma brauseris.",
+  "metaTitle": "Tasuta autentimise testimise tööriistad | Open Password",
+  "metaDescription": "WebAuthn pääsuvõtme tester, TOTP ja HOTP koodigeneraatorid, JWT dekooder, PKCE generaator, PBKDF2 tuletamine, parooli tugevuse ja Basic Auth tööriistad. Kõik töötab teie brauseris, midagi ei saadeta.",
+  "h1": "Testige autentimist.",
+  "lead": "Pääsuvõtmetest TOTP-ni, JWT-st PKCE-ni – proovige autentimissüsteeme ükshaaval. Iga tööriist töötab teie brauseris ja midagi teie sisestatust ei lähe serverisse.",
+  "items": [
+    {
+      "slug": "webauthn-passkey-tester",
+      "title": "WebAuthn pääsuvõtme tester",
+      "short": "Looge pääsuvõti, logige sisse, uurige vastust väljade kaupa.",
+      "metaTitle": "WebAuthn pääsuvõtme testimise tööriist: proovige registreerimist ja sisselogimist | Open Password",
+      "metaDescription": "Looge oma brauseris WebAuthn-iga pääsuvõti ja logige sellega sisse. Vaadake kohe clientDataJSON-i, authenticatorData lippe, algoritmi ja loendurit.",
+      "h1": "Testige oma pääsuvõtit.",
+      "lead": "Looge oma seadmes pääsuvõti ja logige seejärel sellega sisse. Tööriist dekodeerib brauseri tagastatud vastuse ja selgitab igat välja.",
+      "sections": [
+        {
+          "h": "Registreerimine: navigator.credentials.create",
+          "p": "Registreerimisel loob sait juhusliku väljakutse (challenge) ja brauser küsib teie seadme autentikaatorilt uut võtmepaari. Privaatvõti jääb seadmesse; saidile lähevad ainult avalik võti ja allkirjastatud andmed."
+        },
+        {
+          "h": "Sisselogimine: navigator.credentials.get",
+          "p": "Sisselogimisel saadab sait uue väljakutse ja autentikaator allkirjastab selle privaatvõtmega. Sait kontrollib allkirja registreerimisel saadud avaliku võtmega. Üheski sammus ei kasutata parooli."
+        },
+        {
+          "h": "Mida lipud tähendavad",
+          "p": "Andmetes authenticatorData tähendab UP, et kasutaja on kohal, UV, et tema isik on tuvastatud (sõrmejälg, PIN), ning BE ja BS tähendavad, et pääsuvõti on varundatav ja varundatud ehk sünkroonitud."
+        }
+      ],
+      "faq": [
+        [
+          "Kas see tööriist saadab minu pääsuvõtme kuhugi?",
+          "Ei. Registreerimine ja sisselogimine toimuvad täielikult teie brauseris ning vastuseid dekodeeritakse ainult sellel lehel. Serveripoolset kontrolli ei tehta."
+        ],
+        [
+          "Kuidas ma saan loodud testpääsuvõtme kustutada?",
+          "Saate selle kustutada sealt, kuhu selle salvestasite: oma brauseri parooliseadetest, telefoni paroolihaldurist või Open Passwordi hoidlast."
+        ],
+        [
+          "Miks ma saan vea?",
+          "WebAuthn töötab ainult HTTPS-i kaudu või localhostis. Kui katkestate toimingu või teie seadmel pole autentikaatorit, näete viga NotAllowedError."
+        ]
+      ]
+    },
+    {
+      "slug": "totp-generator",
+      "title": "TOTP koodigeneraator",
+      "short": "Looge ja kontrollige salavõtmest 6-kohalist 2FA koodi.",
+      "metaTitle": "TOTP koodigeneraator ja testimise tööriist (RFC 6238) | Open Password",
+      "metaDescription": "Looge Base32 salavõtmest või otpauth:// lingist TOTP-kood. Muutke perioodi, numbrite arvu ja algoritmi ning kontrollige koodi. Töötab teie brauseris.",
+      "h1": "Looge 2FA koode.",
+      "lead": "Sisestage salavõti ja tööriist loob TOTP-koodi, mis uueneb iga 30 sekundi järel. Sobib suurepäraselt teie enda 2FA seadistuse testimiseks.",
+      "sections": [
+        {
+          "h": "Kuidas TOTP töötab",
+          "p": "TOTP ühendab salavõtme ja praeguse ajaakna numbri HMAC-i abil ning lühendab tulemuse 6 numbriks. Teie telefon ja server teavad sama võtit ja sama aega, nii et nad jõuavad sama koodini."
+        },
+        {
+          "h": "otpauth:// lingid",
+          "p": "QR-kood, mida 2FA seadistamisel skannite, on tegelikult otpauth:// link. See sisaldab salavõtit, konto nime, numbrite arvu ja perioodi. Tööriist oskab seda linki otse lugeda."
+        },
+        {
+          "h": "Kaitske oma salavõtit",
+          "p": "Igaüks, kes teab salavõtit, saab teie koode luua. See tööriist ei saada võtit kuhugi, kuid hoidke oma päris kontode võtmeid ainult usaldusväärses hoidlas."
+        }
+      ],
+      "faq": [
+        [
+          "Miks ei ühti minu kood telefonis olevaga?",
+          "Enamasti erinevad seadmete kellad. Kontrollige ka, et algoritm, numbrite arv ja periood oleksid samad mis seadistuses."
+        ],
+        [
+          "Millised algoritmid on toetatud?",
+          "SHA-1, SHA-256 ja SHA-512. Enamik saite kasutab SHA-1, 6 numbrit ja 30 sekundit."
+        ]
+      ]
+    },
+    {
+      "slug": "hotp-generator",
+      "title": "HOTP koodigeneraator",
+      "short": "Looge loenduripõhiseid ühekordseid koode.",
+      "metaTitle": "HOTP koodigeneraator (RFC 4226) | Open Password",
+      "metaDescription": "Looge salavõtmest ja loenduri väärtusest HOTP-kood ning kuvage järgmised koodid. Testige loenduripõhiseid ühekordseid paroole oma brauseris.",
+      "h1": "Looge koode loenduriga.",
+      "lead": "HOTP kasutab aja asemel loendurit. Sisestage võti ja loendur ning tööriist näitab selle loenduri ja järgmiste loendurite koode.",
+      "sections": [
+        {
+          "h": "Erinevus HOTP ja TOTP vahel",
+          "p": "TOTP muutub iga 30 sekundi järel. HOTP sõltub loendurist, mis suureneb iga kasutuskorraga, ja kood jääb kehtima seni, kuni te seda kasutate."
+        },
+        {
+          "h": "Sünkroonimisaken",
+          "p": "Iga kord, kui seade loob koodi, loendur suureneb, kuid kui koodi ei kasutata, võib server maha jääda. Seetõttu aktsepteerivad serverid tavaliselt ka järgmisi loendureid."
+        },
+        {
+          "h": "Kus seda kasutatakse",
+          "p": "Tänapäeval kohtab HOTP-d peamiselt riistvaralistes turvavõtmetes ja mõnedes ettevõttesüsteemides. Algoritm ise on ka TOTP aluseks."
+        }
+      ],
+      "faq": [
+        [
+          "Kas HOTP või TOTP on turvalisem?",
+          "Mõlemad kasutavad sama HMAC-alust. TOTP-koodid aeguvad kiiresti, seega on varastatud kood kasutatav lühemat aega."
+        ],
+        [
+          "Miks loendur loeb?",
+          "Kood tuletatakse täielikult võtmest ja loendurist. Sama loendur annab alati sama koodi."
+        ]
+      ]
+    },
+    {
+      "slug": "jwt-decoder",
+      "title": "JWT dekooder",
+      "short": "Lugege tokeni päist, sisu ja aegumist.",
+      "metaTitle": "JWT dekooder ja HS256 allkirja kontroll | Open Password",
+      "metaDescription": "Dekodeerige JSON Web Tokeni päis ja sisu, teisendage exp, iat ja nbf loetavateks kuupäevadeks ning kontrollige HS256 allkirja salavõtmega. Tokenit ei saadeta kuhugi.",
+      "h1": "Avage ja lugege JWT-d.",
+      "lead": "Kleepige JSON Web Token ning vaadake päist, sisu ja allkirja eraldi. Ajad teisendatakse loetavateks kuupäevadeks ja soovi korral saate kontrollida HS256 allkirja.",
+      "sections": [
+        {
+          "h": "Kolm osa, kaks punkti",
+          "p": "JWT koosneb kolmest punktiga eraldatud Base64URL-osast: päis hoiab algoritmi, sisu hoiab väiteid ja viimane osa hoiab allkirja kahe esimese üle."
+        },
+        {
+          "h": "Sisu ei ole krüpteeritud",
+          "p": "JWT sisu on ainult kodeeritud, mitte krüpteeritud. Igaüks, kes tokeni enda kätte saab, võib seda lugeda, seega ärge pange sinna kunagi paroole ega saladusi."
+        },
+        {
+          "h": "Ajad ja allkiri",
+          "p": "exp näitab, millal token aegub, iat, millal see loodi, ja nbf, millal see kehtima hakkab. Ärge kunagi usaldage tokenit ilma selle allkirja kontrollimata."
+        }
+      ],
+      "faq": [
+        [
+          "Kas minu token läheb serverisse?",
+          "Ei. Dekodeerimine ja allkirja kontroll toimuvad teie brauseris Web Crypto API abil."
+        ],
+        [
+          "Milliseid allkirju saan kontrollida?",
+          "See tööriist kontrollib HS256, HS384 ja HS512 allkirju salavõtmega. Avaliku võtmega allkirjade (nt RS256) puhul sisu ainult dekodeeritakse."
+        ]
+      ]
+    },
+    {
+      "slug": "pkce-generator",
+      "title": "OAuth PKCE generaator",
+      "short": "Looge code_verifier ja S256 code_challenge.",
+      "metaTitle": "OAuth 2.0 PKCE code_verifier ja code_challenge generaator | Open Password",
+      "metaDescription": "Looge OAuth 2.0 ja OpenID Connecti jaoks PKCE code_verifier ja S256 code_challenge. Koos autoriseerimise näidis-URL-iga, teie brauseris.",
+      "h1": "Looge PKCE-paar.",
+      "lead": "Looge ühe klõpsuga OAuth-voo testimisel vajalik code_verifier ja code_challenge paar ning vaadake, kuidas see autoriseerimispäringusse läheb.",
+      "sections": [
+        {
+          "h": "Mida PKCE lahendab",
+          "p": "PKCE takistab autoriseerimiskoodi pealtkuulajal seda kasutamast. Rakendus loob esmalt salajase verifitseerija (code_verifier) ja paneb päringusse ainult selle räsi."
+        },
+        {
+          "h": "S256 teisendus",
+          "p": "code_challenge on code_verifieri SHA-256 räsi Base64URL-kujul. Koodi vahetamisel saadab rakendus verifitseerija enda ning server kontrollib, kas räsi ühtib."
+        },
+        {
+          "h": "Uus paar igale päringule",
+          "p": "Verifitseerija tuleks luua värskelt ja juhuslikult iga autoriseerimispäringu jaoks. See tööriist loob selle krüptograafilise juhuslikkusega, pikkusega 43 kuni 128 märki."
+        }
+      ],
+      "faq": [
+        [
+          "Miks S256 plain-meetodi asemel?",
+          "Plain-meetodi puhul on väljakutseks verifitseerija ise ja seda on edastusel näha. Igal juhul tuleks eelistada S256-t."
+        ],
+        [
+          "Kas PKCE on mõeldud ainult mobiilirakendustele?",
+          "Ei. Praegused OAuthi soovitused soovitavad kasutada PKCE-d kõigi klientidega, sealhulgas serveripoolsete rakendustega, millel on client secret."
+        ]
+      ]
+    },
+    {
+      "slug": "pbkdf2-key-derivation",
+      "title": "PBKDF2 võtme tuletamine",
+      "short": "Tuletage paroolist võti ja mõõtke voorude mõju.",
+      "metaTitle": "PBKDF2 võtme tuletamine ja kiirustest | Open Password",
+      "metaDescription": "Tuletage paroolist, soolast ja voorude arvust PBKDF2-HMAC-SHA256 võti. Mõõtke, kui kaua võtab 600 000 vooru teie seadmes aega ja vaadake, kui palju need ründajat aeglustavad.",
+      "h1": "Tunnetage voorude arvu.",
+      "lead": "Sisestage parool ja sool ning valige voorude arv. Tööriist tuletab võtme ja mõõdab, kui kaua see teie seadmes aega võtab. Open Password teeb seda teie hoidla avamisel 600 000 vooruga.",
+      "sections": [
+        {
+          "h": "Miks aeglane on hea",
+          "p": "PBKDF2 kordab teadlikult sama tööd palju kordi. Te ei pane seda hoidla avamisel tähele, kuid miljoneid paroole prooviva ründaja jaoks muutub iga katse kulukaks."
+        },
+        {
+          "h": "Mida sool teeb",
+          "p": "Sool paneb sama parooli igas hoidlas looma erineva võtme. See muudab eelarvutatud tabelid kasutuks."
+        },
+        {
+          "h": "Voorudest üksi ei piisa",
+          "p": "Voorud aeglustavad rünnakut, kuid ei suuda päästa nõrka ülemparooli. Pikk ja äraarvamatu ülemparool on alati esimene kaitseliin."
+        }
+      ],
+      "faq": [
+        [
+          "Mitu vooru peaksin kasutama?",
+          "OWASP soovitab PBKDF2-HMAC-SHA256 jaoks vähemalt 600 000 vooru. Open Password kasutab samuti seda arvu."
+        ],
+        [
+          "Kas peaksin selle tööriistaga proovima oma päris ülemparooli?",
+          "Pole vaja. Kuigi tööriist ei saada midagi kuhugi, võtke harjumuseks mitte sisestada oma päris paroole testimistööriistadesse."
+        ]
+      ]
+    },
+    {
+      "slug": "password-strength-checker",
+      "title": "Parooli tugevuse kontrollija",
+      "short": "Mõõtke, kui vastupidav parool on.",
+      "metaTitle": "Parooli tugevuse kontrollija: kui turvaline on teie parool? | Open Password",
+      "metaDescription": "Kontrollige parooli pikkust, märkide mitmekesisust, kordusi ja tuntud mustreid ning vaadake hinnangulist murdmise aega. Parool ei lahku kunagi teie brauserist.",
+      "h1": "Kui tugev on teie parool?",
+      "lead": "Sisestage parool ja tööriist kontrollib selle pikkust, märkide mitmekesisust, korduvaid ja järjestikuseid märke ning tuntud mustreid.",
+      "sections": [
+        {
+          "h": "Pikkus on esikohal",
+          "p": "Iga lisamärk korrutab läbiproovitavate võimaluste arvu. Juhuslik 16-märgiline parool on palju tugevam kui keeruline 8-märgiline."
+        },
+        {
+          "h": "Mustrid vähendavad tugevust",
+          "p": "123456, qwerty, aastaarvud ja korduvad tähed on esimesed asjad, mida ründajad proovivad. Tööriist leiab need mustrid ja alandab tulemust."
+        },
+        {
+          "h": "Parim kõigist: ärge jätke seda kunagi meelde",
+          "p": "Tõeliselt tugevad paroolid on juhuslikud ja võimatud meelde jätta. Paroolihaldur loob ja salvestab igale saidile eraldi juhusliku parooli."
+        }
+      ],
+      "faq": [
+        [
+          "Kas sisestatud parool saadetakse kuhugi?",
+          "Ei. Kõik kontrollid töötavad sellel lehel, teie brauseris."
+        ],
+        [
+          "Kas murdmise aeg on täpne?",
+          "Ei, see on umbkaudne hinnang. Tegelik aeg sõltub ründaja riistvarast ja sellest, kuidas sait parooli salvestab."
+        ]
+      ]
+    },
+    {
+      "slug": "basic-auth-generator",
+      "title": "Basic Auth päis",
+      "short": "Looge kasutajanimest ja paroolist Authorization-päis.",
+      "metaTitle": "HTTP Basic Auth päise generaator ja dekooder | Open Password",
+      "metaDescription": "Looge kasutajanimest ja paroolist HTTP Basic Authorization-päis või dekodeerige olemasolev. Koos curli näitega, teie brauseris.",
+      "h1": "Koostage Basic Auth päis.",
+      "lead": "Sisestage kasutajanimi ja parool ning tööriist annab teile Authorization-päise ja valmis curli käsu. Võite ka olemasoleva päise kleepida ja dekodeerida.",
+      "sections": [
+        {
+          "h": "Lihtne, kuid mitte krüpteeritud",
+          "p": "Basic Auth ühendab kasutajanime ja parooli kooloniga ning kodeerib need Base64 kujule. Base64 ei ole krüpteerimine: igaüks, kes päist näeb, saab selle tagasi pöörata."
+        },
+        {
+          "h": "Ainult üle HTTPS-i",
+          "p": "Seetõttu tohib Basic Authi kasutada ainult HTTPS-ühenduse kaudu. Vastasel juhul on parool võrgus lihttekstina loetav."
+        },
+        {
+          "h": "Kus seda kohtab",
+          "p": "Testkeskkonnad, sisemised tööriistad, mõned API-d ja WebDAV-serverid kasutavad Basic Authi. Kui võimalik, kasutage oma parooli asemel rakendusepõhist parooli või tokenit."
+        }
+      ],
+      "faq": [
+        [
+          "Kas kasutajanimi võib sisaldada koolonit?",
+          "Ei. Basic Auth poolitab esimese kooloni kohalt, nii et kasutajanimi ei tohi seda sisaldada. Parool võib."
+        ],
+        [
+          "Kas mitte-ASCII märgid tekitavad probleeme?",
+          "Tööriist kodeerib teksti UTF-8-na. Enamik tänapäevaseid servereid loeb seda õigesti."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "ફેરફાર કરો"
+  },
+  "genLength": {
+    "message": "લંબાઈ"
+  },
+  "settingsHeading": {
+    "message": "સેટિંગ"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "GitHub સિંક અને TOTP સાથે ક્લાયન્ટ-સાઇડ ઝીરો-નોલેજ પાસવર્ડ મેનેજર."
+  },
+  "cmdOpenPopup": {
+    "message": "Open Password ખોલો"
+  },
+  "cmdQuickAutofill": {
+    "message": "સક્રિય ટૅબમાં ઓટોફિલ કરો"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — સેટિંગ્સ"
+  },
+  "cancel": {
+    "message": "રદ કરો"
+  },
+  "ok": {
+    "message": "બરાબર"
+  },
+  "close": {
+    "message": "બંધ કરો"
+  },
+  "closeWithEsc": {
+    "message": "બંધ કરો (Esc)"
+  },
+  "show": {
+    "message": "બતાવો"
+  },
+  "hide": {
+    "message": "છુપાવો"
+  },
+  "copy": {
+    "message": "કૉપિ કરો"
+  },
+  "copied": {
+    "message": "કૉપિ થયું"
+  },
+  "save": {
+    "message": "સાચવો"
+  },
+  "update": {
+    "message": "અપડેટ કરો"
+  },
+  "edit": {
+    "message": "સંપાદિત કરો"
+  },
+  "delete": {
+    "message": "કાઢી નાખો"
+  },
+  "reset": {
+    "message": "રીસેટ કરો"
+  },
+  "unlock": {
+    "message": "અનલૉક કરો"
+  },
+  "fill": {
+    "message": "ભરો"
+  },
+  "signIn": {
+    "message": "સાઇન ઇન કરો"
+  },
+  "useThisPassword": {
+    "message": "આ પાસવર્ડ વાપરો"
+  },
+  "regenerate": {
+    "message": "ફરીથી બનાવો"
+  },
+  "excludeAmbiguous": {
+    "message": "સરખા દેખાતા અક્ષરો નહીં"
+  },
+  "passwordStrengthAria": {
+    "message": "પાસવર્ડની મજબૂતાઈ: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "ખૂબ નબળો"
+  },
+  "strengthWeak": {
+    "message": "નબળો"
+  },
+  "strengthMedium": {
+    "message": "મધ્યમ"
+  },
+  "strengthStrong": {
+    "message": "મજબૂત"
+  },
+  "strengthVeryStrong": {
+    "message": "ખૂબ મજબૂત"
+  },
+  "entropyBits": {
+    "message": "~$1 બિટ"
+  },
+  "inlineNoFields": {
+    "message": "આ પેજ પર ભરી શકાય એવું કોઈ ફીલ્ડ મળ્યું નથી."
+  },
+  "inlineFilled": {
+    "message": "ભરાઈ ગયું"
+  },
+  "inlineTotpCopied": {
+    "message": "2FA કોડ ક્લિપબોર્ડ પર કૉપિ થયો"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · અનલૉક કરો"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 એકાઉન્ટ્સ"
+  },
+  "inlineNoUsername": {
+    "message": "(વપરાશકર્તા નામ નથી)"
+  },
+  "inlineHideForSession": {
+    "message": "આ સત્રમાં $1 માટે બતાવશો નહીં"
+  },
+  "inlineOtherAccounts": {
+    "message": "અન્ય એકાઉન્ટ્સ ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "પાસવર્ડ અપડેટ થયો"
+  },
+  "inlineSavedToVault": {
+    "message": "વૉલ્ટમાં સાચવ્યું"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "પાસવર્ડ અપડેટ કરવો છે?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "પાસવર્ડ સાચવવો છે?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "સાચવવા માટે માસ્ટર પાસવર્ડ"
+  },
+  "inlineNeverOnSite": {
+    "message": "આ સાઇટ પર ક્યારેય નહીં"
+  },
+  "inlineNotNow": {
+    "message": "હમણાં નહીં"
+  },
+  "genNoPasswordField": {
+    "message": "પાસવર્ડ ફીલ્ડ મળ્યું નથી."
+  },
+  "genTitle": {
+    "message": "મજબૂત પાસવર્ડ સૂચન"
+  },
+  "genSubCopy": {
+    "message": "ભરે છે, ક્લિપબોર્ડ પર કૉપિ કરે છે અને સાઇન અપ વખતે સાચવે છે"
+  },
+  "genSubNoCopy": {
+    "message": "ભરે છે અને સાઇન અપ વખતે સાચવે છે"
+  },
+  "genUsePasswordTitle": {
+    "message": "આ પાસવર્ડ વાપરો"
+  },
+  "genFilled": {
+    "message": "ભર્યું"
+  },
+  "genFilledAndCopied": {
+    "message": "ભર્યું અને કૉપિ કર્યું"
+  },
+  "genUse": {
+    "message": "વાપરો"
+  },
+  "otpClickToFill": {
+    "message": "ભરવા માટે ક્લિક કરો"
+  },
+  "otpNoCodeField": {
+    "message": "આ પેજ પર કોડ ફીલ્ડ મળ્યું નથી."
+  },
+  "otpFilled": {
+    "message": "કોડ ભર્યો"
+  },
+  "otpTitle": {
+    "message": "દ્વિ-પરિબળ પ્રમાણીકરણ કોડ"
+  },
+  "otpMasterPwToView": {
+    "message": "કોડ જોવા માટે માસ્ટર પાસવર્ડ"
+  },
+  "pkSavedToVault": {
+    "message": "પાસકી વૉલ્ટમાં સાચવી"
+  },
+  "pkSignedIn": {
+    "message": "પાસકીથી સાઇન ઇન થયું"
+  },
+  "pkSavePrompt": {
+    "message": "પાસકી સાચવવી છે?"
+  },
+  "pkSignInTitle": {
+    "message": "પાસકીથી સાઇન ઇન કરો"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · વૉલ્ટ લૉક છે"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "માસ્ટર પાસવર્ડ"
+  },
+  "pkSaveDescription": {
+    "message": "પાસકી એન્ક્રિપ્ટ કરીને તમારા વૉલ્ટમાં સાચવાય છે અને તમારાં બધાં ઉપકરણો પર સિંક થાય છે."
+  },
+  "pkUseAnotherDevice": {
+    "message": "બીજું ઉપકરણ વાપરો"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "વૉલ્ટમાં આ સાઇટ માટે કોઈ પાસકી નથી."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "બીજું ઉપકરણ અથવા સુરક્ષા કી વાપરો"
+  },
+  "totpSecondsLeft": {
+    "message": "$1 સેકન્ડ બાકી"
+  },
+  "totpSecondsShort": {
+    "message": "$1 સે."
+  },
+  "totpCopyCode": {
+    "message": "2FA કોડ કૉપિ કરો"
+  },
+  "storageLocalTitle": {
+    "message": "આ ઉપકરણ"
+  },
+  "storageLocalSub": {
+    "message": "સિંક નહીં"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "ખાનગી રિપોઝિટરી"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / પોતાનું સર્વર"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "ડેસ્કટૉપ"
+  },
+  "storageDesktopSub": {
+    "message": "સ્થાનિક સર્વર સિંક"
+  },
+  "storageLocalNotice": {
+    "message": "વૉલ્ટ ફક્ત આ બ્રાઉઝરમાં એન્ક્રિપ્ટ કરીને રાખવામાં આવે છે. તે બીજાં ઉપકરણો પર સિંક થતું નથી; બ્રાઉઝર ડેટા સાફ કરવાથી વૉલ્ટ કાઢી નાખવામાં આવશે."
+  },
+  "storageGithubRepoLabel": {
+    "message": "ખાનગી રિપોઝિટરી"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "ફાઇન-ગ્રેઇન્ડ ટોકન"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: વાંચવું અને લખવું"
+  },
+  "storageBranchLabel": {
+    "message": "બ્રાન્ચ"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "GitLab URL"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "ખાનગી પ્રોજેક્ટ"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "પ્રોજેક્ટ ઍક્સેસ ટોકન"
+  },
+  "storageGitlabTokenHint": {
+    "message": "api સ્કોપ, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "ફોલ્ડર URL"
+  },
+  "storageUsernameLabel": {
+    "message": "વપરાશકર્તા નામ"
+  },
+  "storagePasswordLabel": {
+    "message": "પાસવર્ડ"
+  },
+  "storageWebdavPassHint": {
+    "message": "શક્ય હોય તો ઍપ પાસવર્ડ"
+  },
+  "storageDesktopNotice": {
+    "message": "ડેસ્કટૉપ ઍપ બંધ હોય ત્યારે સ્થાનિક એન્ક્રિપ્ટેડ કૅશ સાથે કામ ચાલુ રહે છે; ખોલતાં આપમેળે સિંક થાય છે."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "સ્થાનિક સર્વર URL"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "પેરિંગ ટોકન"
+  },
+  "storageOptionalHint": {
+    "message": "વૈકલ્પિક"
+  },
+  "storageCurrentBadge": {
+    "message": "વર્તમાન"
+  },
+  "storageOriginDenied": {
+    "message": "$1 માટે ઍક્સેસ પરવાનગી નકારી."
+  },
+  "storageChangeTitle": {
+    "message": "સ્ટોરેજ બદલો"
+  },
+  "storageCurrentLabel": {
+    "message": "વર્તમાન:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "વૉલ્ટને $1 પર ખસેડવું?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "સિંક બંધ થશે; વૉલ્ટ ફક્ત આ ઉપકરણ પર રહેશે. જૂના સ્ટોરેજની એન્ક્રિપ્ટેડ નકલ કાઢી નખાશે નહીં."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "બધી એન્ક્રિપ્ટેડ એન્ટ્રી નવા સ્ટોરેજ પર અપલોડ થશે. જૂની નકલ કાઢી નખાશે નહીં; તમારાં બીજાં ઉપકરણો નવા સ્ટોરેજ સાથે જોડવાં પડશે."
+  },
+  "storageMoveAction": {
+    "message": "ખસેડો"
+  },
+  "storageMasterPwHint": {
+    "message": "પુષ્ટિ માટે"
+  },
+  "storageMoving": {
+    "message": "ખસેડી રહ્યાં છીએ…"
+  },
+  "storageMoveButton": {
+    "message": "વૉલ્ટ ખસેડો"
+  },
+  "resetDeviceTitle": {
+    "message": "આ ઉપકરણ રીસેટ કરવું છે?"
+  },
+  "resetDeviceMsg": {
+    "message": "આ ઉપકરણનો સ્થાનિક કૅશ અને સેટિંગ કાઢી નખાશે. રિમોટ સ્ટોરેજના વૉલ્ટને અસર થતી નથી; તમે એ જ સેટિંગ અને માસ્ટર પાસવર્ડથી ફરી જોડાઈ શકો છો."
+  },
+  "vaultLocked": {
+    "message": "વૉલ્ટ લૉક છે"
+  },
+  "desktopOnline": {
+    "message": "● ડેસ્કટૉપ સર્વર જોડાયેલું છે"
+  },
+  "desktopOffline": {
+    "message": "○ ડેસ્કટૉપ ઑફલાઇન (સ્થાનિક કૅશ)"
+  },
+  "derivingKey": {
+    "message": "કી બનાવી રહ્યાં છીએ (600,000 PBKDF2 રાઉન્ડ)…"
+  },
+  "resetThisDevice": {
+    "message": "આ ઉપકરણ રીસેટ કરો"
+  },
+  "setupPasswordsMismatch": {
+    "message": "પાસવર્ડ મેળ ખાતા નથી."
+  },
+  "setupZeroKnowledge": {
+    "message": "ઝીરો-નૉલેજ પાસવર્ડ મેનેજર"
+  },
+  "setupStorageLocation": {
+    "message": "સ્ટોરેજનું સ્થાન"
+  },
+  "setupCryptoNote": {
+    "message": "બધો ડેટા તમારા ઉપકરણ પર એન્ક્રિપ્ટ થાય છે."
+  },
+  "setupTitle": {
+    "message": "$1 સેટઅપ"
+  },
+  "setupNewVault": {
+    "message": "નવું વૉલ્ટ"
+  },
+  "setupExistingVault": {
+    "message": "હાલનું વૉલ્ટ"
+  },
+  "setupMasterPwHint": {
+    "message": "ઓછામાં ઓછા 12 અક્ષર"
+  },
+  "setupMasterPwConfirm": {
+    "message": "માસ્ટર પાસવર્ડ (ફરીથી)"
+  },
+  "setupMasterPwWarning": {
+    "message": "તમારો માસ્ટર પાસવર્ડ ક્યાંય મોકલાતો નથી અને પાછો મેળવી શકાતો નથી. ભૂલી જશો તો તમારા ડેટા સુધી પહોંચી શકશો નહીં."
+  },
+  "setupDerivingKey": {
+    "message": "કી બનાવી રહ્યાં છીએ…"
+  },
+  "setupCreateVault": {
+    "message": "વૉલ્ટ બનાવો"
+  },
+  "setupConnectVault": {
+    "message": "વૉલ્ટ સાથે જોડાઓ"
+  },
+  "healthTitle": {
+    "message": "પાસવર્ડ આરોગ્ય"
+  },
+  "healthAnalyzedCount": {
+    "message": "$1 એન્ટ્રીઓનું વિશ્લેષણ થયું"
+  },
+  "healthWeakTitle": {
+    "message": "નબળા પાસવર્ડ ($1)"
+  },
+  "healthNoWeak": {
+    "message": "કોઈ નબળા પાસવર્ડ મળ્યા નથી."
+  },
+  "healthReusedTitle": {
+    "message": "ફરી વપરાયેલા પાસવર્ડ ($1 જૂથો)"
+  },
+  "healthNoReused": {
+    "message": "બધા પાસવર્ડ અલગ છે."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 એકાઉન્ટ્સ એક જ પાસવર્ડ વાપરે છે"
+  },
+  "healthMissing2faTitle": {
+    "message": "2FA નથી ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "બધાં એકાઉન્ટમાં 2FA અથવા પાસકી છે."
+  },
+  "healthEditArrow": {
+    "message": "ફેરફાર કરો →"
+  },
+  "editorNotTotpQr": {
+    "message": "મળેલો QR કોડ 2FA (otpauth) કોડ નથી."
+  },
+  "editorNoActiveTab": {
+    "message": "સક્રિય ટૅબ મળ્યું નથી."
+  },
+  "editorTitlePlaceholder": {
+    "message": "શીર્ષક"
+  },
+  "editorRemoveFavorite": {
+    "message": "મનપસંદમાંથી દૂર કરો"
+  },
+  "editorAddFavorite": {
+    "message": "મનપસંદમાં ઉમેરો"
+  },
+  "editorUsernameLabel": {
+    "message": "વપરાશકર્તા નામ"
+  },
+  "editorGeneratePassword": {
+    "message": "પાસવર્ડ બનાવો"
+  },
+  "editorWebsitesLabel": {
+    "message": "વેબસાઇટ"
+  },
+  "editorWebsitesHint": {
+    "message": "દરેક લીટીમાં એક સરનામું"
+  },
+  "editorTotpLabel": {
+    "message": "દ્વિ-પરિબળ પ્રમાણીકરણ"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// અથવા Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "સ્ક્રીન પરથી QR સ્કૅન કરો"
+  },
+  "editorScanQrPage": {
+    "message": "પેજ પરનો QR કોડ સ્કૅન કરો"
+  },
+  "editorPickQrPage": {
+    "message": "અથવા પેજ પર QR પસંદ કરો / તેની આસપાસ વિસ્તાર દોરો"
+  },
+  "editorNotesLabel": {
+    "message": "નોંધો"
+  },
+  "editorAddToVault": {
+    "message": "વૉલ્ટમાં ઉમેરો"
+  },
+  "filterAll": {
+    "message": "બધી એન્ટ્રી"
+  },
+  "filterFav": {
+    "message": "મનપસંદ"
+  },
+  "filterTotp": {
+    "message": "દ્વિ-પરિબળ પ્રમાણીકરણ"
+  },
+  "filterTrash": {
+    "message": "કચરાપેટી"
+  },
+  "sortUpdated": {
+    "message": "તાજેતરમાં અપડેટ"
+  },
+  "sortTitle": {
+    "message": "નામ પ્રમાણે"
+  },
+  "sortCreated": {
+    "message": "બનાવ્યાની તારીખ"
+  },
+  "relJustNow": {
+    "message": "હમણાં જ"
+  },
+  "detailRestore": {
+    "message": "પુનઃસ્થાપિત કરો"
+  },
+  "detailPermanentDelete": {
+    "message": "કાયમ માટે કાઢો"
+  },
+  "detailMore": {
+    "message": "વધુ"
+  },
+  "detailCopyPassword": {
+    "message": "પાસવર્ડ કૉપિ કરો"
+  },
+  "detailUsername": {
+    "message": "વપરાશકર્તા નામ"
+  },
+  "detailPasskey": {
+    "message": "પાસકી"
+  },
+  "detailTotp": {
+    "message": "એક-વખતનો કોડ"
+  },
+  "detailPasswordStrength": {
+    "message": "પાસવર્ડની મજબૂતી"
+  },
+  "detailWebsite": {
+    "message": "વેબસાઇટ"
+  },
+  "detailOpenInNewTab": {
+    "message": "નવા ટૅબમાં ખોલો"
+  },
+  "detailPasswordHistory": {
+    "message": "પાસવર્ડ ઇતિહાસ ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "કૉપિ કરવા માટે ક્લિક કરો"
+  },
+  "detailLastModified": {
+    "message": "છેલ્લો ફેરફાર"
+  },
+  "detailCreated": {
+    "message": "બનાવ્યું"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "\"$1\" ને કાયમ માટે કાઢી નાખવું?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "\"$1\" ને ટ્રૅશમાં ખસેડવું?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "એન્ટ્રી કાયમ માટે કાઢી નખાશે. આ ક્રિયા પાછી લઈ શકાતી નથી."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "એન્ટ્રી કચરાપેટીમાં જશે; પછી તમે તેને પુનઃસ્થાપિત કે કાયમ માટે કાઢી શકો છો."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "કચરાપેટીમાં ખસેડો"
+  },
+  "ctxFillPage": {
+    "message": "પેજ પર ભરો"
+  },
+  "ctxCopyUsername": {
+    "message": "વપરાશકર્તા નામ કૉપિ કરો"
+  },
+  "ctxCopyTotp": {
+    "message": "2FA કોડ કૉપિ કરો"
+  },
+  "ctxOpenSite": {
+    "message": "સાઇટ ખોલો"
+  },
+  "vaultNewEntry": {
+    "message": "નવી એન્ટ્રી"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "એન્ટ્રી શોધો"
+  },
+  "vaultMenu": {
+    "message": "મેનૂ"
+  },
+  "vaultDesktopConnected": {
+    "message": "ડેસ્કટૉપ જોડાયેલું છે"
+  },
+  "vaultLastSync": {
+    "message": "છેલ્લું સિંક $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "હજી સિંક થયું નથી"
+  },
+  "vaultSyncNow": {
+    "message": "હમણાં સિંક કરો"
+  },
+  "vaultLock": {
+    "message": "લૉક કરો"
+  },
+  "vaultSettings": {
+    "message": "સેટિંગ"
+  },
+  "vaultAutoSubmit": {
+    "message": "ભર્યા પછી આપમેળે સબમિટ કરો"
+  },
+  "vaultFilterAria": {
+    "message": "ફિલ્ટર"
+  },
+  "vaultTagsGroup": {
+    "message": "ટૅગ"
+  },
+  "vaultSortAria": {
+    "message": "ક્રમ"
+  },
+  "vaultSortTitle": {
+    "message": "સૉર્ટ: $1"
+  },
+  "vaultForThisSite": {
+    "message": "આ સાઇટ માટે"
+  },
+  "vaultResultsCount": {
+    "message": "પરિણામો · $1"
+  },
+  "vaultNoMatches": {
+    "message": "મેળ ખાતી કોઈ એન્ટ્રી નથી"
+  },
+  "vaultNoEntries": {
+    "message": "હજી કોઈ એન્ટ્રી નથી"
+  },
+  "vaultTabGenerator": {
+    "message": "પાસવર્ડ બનાવો"
+  },
+  "vaultTabSecurity": {
+    "message": "સુરક્ષા"
+  },
+  "vaultGenSubtitle": {
+    "message": "તમારા ઉપકરણ પર ક્રિપ્ટોગ્રાફિક રેન્ડમનેસથી બનાવેલ"
+  },
+  "vaultSelectEntry": {
+    "message": "એક એન્ટ્રી પસંદ કરો"
+  },
+  "vaultOrAddNew": {
+    "message": "અથવા + વડે નવી ઉમેરો"
+  },
+  "optionsCloseTab": {
+    "message": "ટૅબ બંધ કરો"
+  },
+  "settingsBackToVault": {
+    "message": "← વૉલ્ટ પર પાછા"
+  },
+  "settingsTabGeneral": {
+    "message": "સામાન્ય"
+  },
+  "settingsTabSecurity": {
+    "message": "સુરક્ષા"
+  },
+  "settingsTabImport": {
+    "message": "આયાત"
+  },
+  "settingsTabExport": {
+    "message": "નિકાસ"
+  },
+  "settingsTabStorage": {
+    "message": "સ્ટોરેજ"
+  },
+  "settingsTabDevice": {
+    "message": "ઉપકરણ"
+  },
+  "autoLockNever": {
+    "message": "લૉક થાય ત્યાં સુધી (બંધ)"
+  },
+  "autoLock1m": {
+    "message": "1 મિનિટ"
+  },
+  "autoLock5m": {
+    "message": "5 મિનિટ"
+  },
+  "autoLock15m": {
+    "message": "15 મિનિટ"
+  },
+  "autoLock30m": {
+    "message": "30 મિનિટ"
+  },
+  "autoLock60m": {
+    "message": "60 મિનિટ"
+  },
+  "clipOff": {
+    "message": "બંધ"
+  },
+  "clip15s": {
+    "message": "15 સેકન્ડ"
+  },
+  "clip30s": {
+    "message": "30 સેકન્ડ"
+  },
+  "clip60s": {
+    "message": "60 સેકન્ડ"
+  },
+  "settingsImportEmpty": {
+    "message": "ફાઇલમાં આયાત કરવા માટે કોઈ એન્ટ્રી મળી નથી."
+  },
+  "settingsImportSuccess": {
+    "message": "$1 એન્ટ્રીઓ સફળતાપૂર્વક આયાત થઈ."
+  },
+  "settingsNewPwTooShort": {
+    "message": "નવો માસ્ટર પાસવર્ડ ઓછામાં ઓછા 12 અક્ષરનો હોવો જોઈએ."
+  },
+  "settingsNewPwMismatch": {
+    "message": "નવા પાસવર્ડ મેળ ખાતા નથી."
+  },
+  "settingsRekeySuccess": {
+    "message": "માસ્ટર પાસવર્ડ અપડેટ થયો અને વૉલ્ટ ફરી એન્ક્રિપ્ટ થયું."
+  },
+  "settingsResetMsg": {
+    "message": "બ્રાઉઝરનો એન્ક્રિપ્ટેડ કૅશ અને સત્ર સાફ થશે. રિમોટ સ્ટોરેજનું (GitHub, GitLab, WebDAV અથવા ડેસ્કટૉપ) વૉલ્ટ કાઢી નખાતું નથી; સ્થાનિક વૉલ્ટ હોય તો એન્ટ્રી કાયમ માટે કાઢી નખાશે."
+  },
+  "settingsResetConfirm": {
+    "message": "ઉપકરણ રીસેટ કરો"
+  },
+  "settingsLocalVault": {
+    "message": "સ્થાનિક વૉલ્ટ"
+  },
+  "settingsTheme": {
+    "message": "થીમ"
+  },
+  "settingsThemeAuto": {
+    "message": "આપમેળે"
+  },
+  "settingsThemeDark": {
+    "message": "ઘેરી"
+  },
+  "settingsThemeLight": {
+    "message": "આછી"
+  },
+  "settingsAutofill": {
+    "message": "ઑટોફિલ"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "લૉગિન માહિતી ભરો"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "પેજ પરના કાર્ડથી સાચવેલાં વપરાશકર્તા નામ અને પાસવર્ડ ઝડપથી ભરો."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "2FA (TOTP) ભરો"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "દ્વિ-પરિબળ પ્રમાણીકરણ ફીલ્ડમાં એક-વખતના કોડ આપમેળે સૂચવો."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "2FA કોડ આપમેળે કૉપિ કરો"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "લૉગિન ભર્યા પછી 2FA કોડ હોય તો ક્લિપબોર્ડ પર કૉપિ કરો."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "વપરાશકર્તા નામ અને પાસવર્ડ ભર્યા પછી સાઇન-ઇન બટન આપમેળે દબાવો."
+  },
+  "settingsAutoSave": {
+    "message": "ઑટોસેવ"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "સાચવવા અને અપડેટનો સંકેત બતાવો"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "નવું લૉગિન અથવા પાસવર્ડ ફેરફાર મળે ત્યારે વૉલ્ટમાં સાચવવા વિશે પૂછો."
+  },
+  "settingsAutoSuggest": {
+    "message": "પાસવર્ડ સૂચનો"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "સાઇન-અપ ફોર્મમાં પાસવર્ડ સૂચવો"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "નવા પાસવર્ડ ફીલ્ડ પર મજબૂત પાસવર્ડ જનરેટર કાર્ડ બતાવો."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "બનાવેલો પાસવર્ડ કૉપિ કરો"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "પેજના જનરેટરે ભરેલા પાસવર્ડ આપમેળે ક્લિપબોર્ડ પર કૉપિ કરો."
+  },
+  "settingsPasskeys": {
+    "message": "પાસકી"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "પાસકી સાચવો"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "વેબસાઇટ નવી પાસકી બનાવવા માગે ત્યારે વૉલ્ટમાં સાચવવાનો વિકલ્પ આપો."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "પાસકીથી સાઇન ઇન"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "સાચવેલી પાસકીથી એક ક્લિકમાં પ્રમાણીકરણનો વિકલ્પ આપો."
+  },
+  "settingsAppearance": {
+    "message": "દેખાવ"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "સાઇટ આઇકન (favicon) બતાવો"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "બ્રાઉઝરના સ્થાનિક કૅશમાંથી સાઇટ આઇકન બતાવો."
+  },
+  "settingsPauseListTitle": {
+    "message": "થોભાવવાની યાદી"
+  },
+  "settingsPauseListSub": {
+    "message": "જે ડોમેન પર ઑટોફિલ, સૂચનો અને ઑટોસેવ નહીં ચાલે"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "ડોમેન ઉમેરો"
+  },
+  "settingsRemoveHostAria": {
+    "message": "$1 દૂર કરો"
+  },
+  "settingsShortcuts": {
+    "message": "કીબોર્ડ શૉર્ટકટ"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "સોંપેલ નથી"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "શૉર્ટકટ ગોઠવો"
+  },
+  "settingsAutoLock": {
+    "message": "ઑટો-લૉક"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "તમે લૉક ન કરો ત્યાં સુધી વૉલ્ટ ખુલ્લું રહે છે (બ્રાઉઝર બંધ થાય તો પણ)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "નિર્ધારિત નિષ્ક્રિય સમય પછી વૉલ્ટ આપમેળે લૉક થાય છે."
+  },
+  "settingsAutoLockAria": {
+    "message": "ઑટો-લૉકનો સમય"
+  },
+  "settingsClipboardClear": {
+    "message": "ક્લિપબોર્ડ આપમેળે સાફ કરો"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "કૉપિ કરેલા પાસવર્ડ કે TOTP કોડ સમય પૂરો થતાં ક્લિપબોર્ડમાંથી દૂર થાય છે."
+  },
+  "settingsClipboardClearAria": {
+    "message": "ક્લિપબોર્ડ સાફ થવાનો સમય"
+  },
+  "settingsChangeMasterPw": {
+    "message": "માસ્ટર પાસવર્ડ બદલો"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "વર્તમાન માસ્ટર પાસવર્ડ"
+  },
+  "settingsNewMasterPw": {
+    "message": "નવો માસ્ટર પાસવર્ડ"
+  },
+  "settingsNewPwRepeat": {
+    "message": "નવો પાસવર્ડ (ફરીથી)"
+  },
+  "settingsImportTitle": {
+    "message": "બીજા પાસવર્ડ મેનેજરમાંથી આયાત કરો"
+  },
+  "settingsImportDesc": {
+    "message": "Proton Pass (CSV અથવા એન્ક્રિપ્ટ ન કરેલી JSON), Bitwarden, Chrome / Edge અથવા Open Password ની નિકાસ ફાઇલ પસંદ કરો. TOTP કોડ અને ટૅગ આપમેળે આયાત થાય છે."
+  },
+  "settingsChooseFile": {
+    "message": "ફાઇલ પસંદ કરો (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "વૉલ્ટ નિકાસ કરો ($1 એન્ટ્રીઓ)"
+  },
+  "settingsExportDesc": {
+    "message": "બધી એન્ટ્રી એન્ક્રિપ્ટ ન કરેલી CSV અથવા JSON ફાઇલ તરીકે ડાઉનલોડ થાય છે. ફાઇલને સુરક્ષિત જગ્યાએ રાખો."
+  },
+  "settingsDownloadCsv": {
+    "message": "CSV તરીકે ડાઉનલોડ કરો"
+  },
+  "settingsDownloadJson": {
+    "message": "JSON તરીકે ડાઉનલોડ કરો"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "સ્ટોરેજ અને સિંક"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "તમે વૉલ્ટને GitHub, GitLab, WebDAV, ડેસ્કટૉપ અથવા સ્થાનિક સ્ટોરેજ પર ખસેડી શકો છો."
+  },
+  "settingsDangerZone": {
+    "message": "જોખમી વિભાગ"
+  },
+  "settingsResetDesc": {
+    "message": "બ્રાઉઝરનો સ્થાનિક કૅશ અને સાચવેલું ગોઠવણી સાફ કરે છે."
+  },
+  "errMasterPwMin": {
+    "message": "માસ્ટર પાસવર્ડ ઓછામાં ઓછા 12 અક્ષરનો હોવો જોઈએ."
+  },
+  "errLocalOnlyNew": {
+    "message": "\"આ ઉપકરણ\" વિકલ્પ ફક્ત નવું વૉલ્ટ બનાવતી વખતે વાપરી શકાય છે."
+  },
+  "errNoWriteAccess": {
+    "message": "આ એકાઉન્ટને સ્ટોરેજમાં લખવાની પરવાનગી નથી."
+  },
+  "errNoWriteAccessNew": {
+    "message": "આ એકાઉન્ટને નવા સ્ટોરેજમાં લખવાની પરવાનગી નથી."
+  },
+  "errTargetVaultExists": {
+    "message": "પસંદ કરેલા સ્ટોરેજમાં પહેલેથી વૉલ્ટ છે. ખાલી રિપોઝિટરી અથવા ફોલ્ડર પસંદ કરો."
+  },
+  "errEntryNotFound": {
+    "message": "એન્ટ્રી મળી નથી."
+  },
+  "errTabUrlReadFailed": {
+    "message": "ટૅબનું URL વાંચી શકાયું નહીં. પેજ રીફ્રેશ કરીને ફરી પ્રયાસ કરો."
+  },
+  "errEntrySiteMismatch": {
+    "message": "આ એન્ટ્રી વર્તમાન સાઇટના સરનામા સાથે મેળ ખાતી નથી."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "સુરક્ષા માટે ઑટોફિલ ફક્ત HTTPS પેજ પર કામ કરે છે."
+  },
+  "errPasskeyNotFound": {
+    "message": "પાસકી મળી નથી."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "આ પાસકી સાઇટની મંજૂર યાદીમાં નથી."
+  },
+  "errPageNotAutofillable": {
+    "message": "આ પેજ પર ભરી શકાતું નથી."
+  },
+  "errAutoLockRange": {
+    "message": "0 (બંધ) અથવા 1 થી 240 મિનિટની વચ્ચે હોવું જોઈએ."
+  },
+  "errClipboardRange": {
+    "message": "0 (બંધ) અથવા 10 થી 300 સેકન્ડની વચ્ચે હોવું જોઈએ."
+  },
+  "errInvalidDomain": {
+    "message": "માન્ય ડોમેન દાખલ કરો (દા.ત. example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "આ એન્ટ્રીમાં 2FA નથી."
+  },
+  "errQrNotFoundInArea": {
+    "message": "પસંદ કરેલા વિસ્તારમાં કોઈ QR કોડ મળ્યો નથી."
+  },
+  "errQrCaptureFailed": {
+    "message": "સ્ક્રીનશૉટ લઈ શકાયો નહીં. એક્સ્ટેન્શન આઇકન પર ક્લિક કરીને ફરી પ્રયાસ કરો."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "આ પેજનો સ્ક્રીનશૉટ લઈ શકાયો નહીં. (Chrome નાં આંતરિક પેજ પર કામ કરતું નથી.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "સ્ક્રીનશૉટ ડેટા અમાન્ય છે."
+  },
+  "errBackgroundNoResponse": {
+    "message": "બૅકગ્રાઉન્ડ સેવાનો કોઈ જવાબ નથી."
+  },
+  "qrPickerTip": {
+    "message": "QR કોડ પર ક્લિક કરો અથવા વિસ્તાર દોરો · રદ કરવા માટે Esc"
+  },
+  "vaultDefaultName": {
+    "message": "વ્યક્તિગત"
+  },
+  "errVaultDefaultRemove": {
+    "message": "પહેલું વૉલ્ટ ફક્ત ઉપકરણ રીસેટ કરીને જ દૂર કરી શકાય છે."
+  },
+  "vaultsTitle": {
+    "message": "વૉલ્ટ"
+  },
+  "vaultsAdd": {
+    "message": "વૉલ્ટ ઉમેરો"
+  },
+  "vaultsAddHint": {
+    "message": "બીજું વૉલ્ટ જોડો, ઉદાહરણ તરીકે એ જ સ્ટોરેજ પર શેર કરેલું ટીમ વૉલ્ટ."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "વૉલ્ટનું નામ, દા.ત. ટીમ"
+  },
+  "vaultsRemove": {
+    "message": "આ ઉપકરણમાંથી દૂર કરો"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "“$NAME$” ને આ ઉપકરણમાંથી દૂર કરવું છે? તેના સ્ટોરેજનો ડેટા કાઢી નખાશે નહીં.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "નામ બદલો"
+  },
+  "vaultsNotSetUp": {
+    "message": "સેટ અપ નથી"
+  },
+  "vaultsCancelAdd": {
+    "message": "રદ કરો"
+  },
+  "vaultsActive": {
+    "message": "સક્રિય"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "બધાં વૉલ્ટમાં શોધો"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "વૉલ્ટ બદલતાં બીજાં વૉલ્ટ ખુલ્લાં રહે છે, અને લૉગિન બધાં ખુલ્લાં વૉલ્ટમાંથી ભરાય છે."
+  },
+  "inlineSaveLogin": {
+    "message": "લૉગિન સાચવો"
+  },
+  "inlineUpdateLogin": {
+    "message": "લૉગિન અપડેટ કરો"
+  },
+  "inlineVault": {
+    "message": "વૉલ્ટ"
+  },
+  "inlinePasswordLabel": {
+    "message": "પાસવર્ડ"
+  },
+  "inlineMoreOptions": {
+    "message": "વધુ વિકલ્પો"
+  },
+  "vaultsAll": {
+    "message": "બધાં"
+  },
+  "vaultsOpen": {
+    "message": "ખુલ્લું"
+  },
+  "vaultsLocked": {
+    "message": "લૉક"
+  },
+  "vaultsCount": {
+    "message": "$1 આઇટમ"
+  },
+  "vaultsSwitchTo": {
+    "message": "બદલો"
+  },
+  "vaultsSettingsDesc": {
+    "message": "આ ઉપકરણ સાથે જોડાયેલાં વૉલ્ટ. તમે બીજું પસંદ ન કરો ત્યાં સુધી નવી આઇટમ ડિફૉલ્ટ વૉલ્ટમાં જાય છે. દરેક વૉલ્ટનું પોતાનું સ્ટોરેજ અને માસ્ટર પાસવર્ડ હોય છે; બાકીની બધી સેટિંગ સહિયારી છે."
+  },
+  "vaultsBehavior": {
+    "message": "વર્તન"
+  },
+  "vaultsCountDevice": {
+    "message": "આ ઉપકરણ પર $1 વૉલ્ટ"
+  },
+  "vaultsDefault": {
+    "message": "ડિફૉલ્ટ"
+  },
+  "vaultsMakeDefault": {
+    "message": "ડિફૉલ્ટ બનાવો"
+  },
+  "pkSaveTo": {
+    "message": "પાસકી સાચવો"
+  },
+  "inlineAccount": {
+    "message": "એકાઉન્ટ"
+  },
+  "inlineSite": {
+    "message": "સાઇટ"
+  },
+  "detailEmail": {
+    "message": "ઇમેઇલ"
+  },
+  "editorPasskeysLabel": {
+    "message": "પાસકી"
+  },
+  "editorPasskeysHint": {
+    "message": "દૂર કરવાનું સાચવતાં લાગુ થાય છે. ઉમેરવા માટે સાઇટ ખોલો અને એકાઉન્ટ સેટિંગમાં પાસકી બનાવો; તે અહીં આપમેળે સચવાશે."
+  },
+  "editorPasskeysEmpty": {
+    "message": "આ એકાઉન્ટમાં કોઈ પાસકી નથી"
+  },
+  "editorPasskeyRemove": {
+    "message": "પાસકી દૂર કરો"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "આ પાસકી હવે Open Password થી $1 માટે કામ નહીં કરે. તેને સાઇટની એકાઉન્ટ સેટિંગમાંથી પણ દૂર કરો."
+  },
+  "editorPasskeyAdd": {
+    "message": "પાસકી ઉમેરવા સાઇટ ખોલો"
+  },
+  "emptyVaultTitle": {
+    "message": "વૉલ્ટ ખાલી કરો"
+  },
+  "emptyVaultDesc": {
+    "message": "કચરાપેટી સહિત વૉલ્ટની બધી આઇટમ કાયમ માટે કાઢે છે. સિંક થયેલું સ્ટોરેજ પણ ખાલી થાય છે."
+  },
+  "emptyVaultButton": {
+    "message": "ખાલી કરો…"
+  },
+  "emptyStepWarn": {
+    "message": "ચેતવણી"
+  },
+  "emptyStepName": {
+    "message": "વૉલ્ટનું નામ"
+  },
+  "emptyStepPassword": {
+    "message": "માસ્ટર પાસવર્ડ"
+  },
+  "emptyWarn1": {
+    "message": "આ વૉલ્ટનાં બધાં લૉગિન, નોંધો, 2FA કોડ અને પાસકી કાયમ માટે કાઢી નખાશે."
+  },
+  "emptyWarn2": {
+    "message": "કાઢવાનું સ્ટોરેજ સાથે સિંક થાય છે, તેથી બીજાં ઉપકરણો અને ટીમના સભ્યો પણ આ આઇટમ ગુમાવશે."
+  },
+  "emptyWarn3": {
+    "message": "આ પાછું લઈ શકાતું નથી. કંઈ જરૂર પડી શકે તો પહેલાં બૅકઅપ નિકાસ કરો."
+  },
+  "emptyTypeName": {
+    "message": "ચાલુ રાખવા માટે વૉલ્ટનું નામ લખો: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "પુષ્ટિ માટે $1 નો માસ્ટર પાસવર્ડ દાખલ કરો."
+  },
+  "emptyNext": {
+    "message": "આગળ"
+  },
+  "emptyConfirm": {
+    "message": "વૉલ્ટ ખાલી કરો"
+  },
+  "emptyNameMismatch": {
+    "message": "વૉલ્ટનું નામ મેળ ખાતું નથી."
+  },
+  "emptyVaultDone": {
+    "message": "વૉલ્ટ ખાલી કર્યું."
+  },
+  "settingsRefreshFavicons": {
+    "message": "ફેવિકૉન રીફ્રેશ કરો"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "સાઇટ આઇકન ફરી લોડ કરે છે. આઇકન Chrome ના કૅશમાંથી આવે છે; આઇકન હજી ન દેખાય તો સાઇટ એક વાર ખોલો."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "ફેવિકૉન રીફ્રેશ થયા."
+  },
+  "settingsLanguage": {
+    "message": "ભાષા"
+  },
+  "settingsLanguageDesc": {
+    "message": "એક્સ્ટેન્શન ઇન્ટરફેસની ભાષા."
+  },
+  "settingsLanguageAuto": {
+    "message": "આપમેળે (બ્રાઉઝરની ભાષા)"
+  }
+}

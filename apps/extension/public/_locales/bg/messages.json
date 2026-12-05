@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "Редактиране"
+  },
+  "genLength": {
+    "message": "Дължина"
+  },
+  "settingsHeading": {
+    "message": "Настройки"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Клиентски мениджър на пароли с нулево знание, GitHub синхронизация и TOTP."
+  },
+  "cmdOpenPopup": {
+    "message": "Отвори Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "Автоматично попълване в активния раздел"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Настройки"
+  },
+  "cancel": {
+    "message": "Отказ"
+  },
+  "ok": {
+    "message": "OK"
+  },
+  "close": {
+    "message": "Затвори"
+  },
+  "closeWithEsc": {
+    "message": "Затвори (Esc)"
+  },
+  "show": {
+    "message": "Покажи"
+  },
+  "hide": {
+    "message": "Скрий"
+  },
+  "copy": {
+    "message": "Копирай"
+  },
+  "copied": {
+    "message": "Копирано"
+  },
+  "save": {
+    "message": "Запази"
+  },
+  "update": {
+    "message": "Обнови"
+  },
+  "edit": {
+    "message": "Редактирай"
+  },
+  "delete": {
+    "message": "Изтрий"
+  },
+  "reset": {
+    "message": "Нулирай"
+  },
+  "unlock": {
+    "message": "Отключи"
+  },
+  "fill": {
+    "message": "Попълни"
+  },
+  "signIn": {
+    "message": "Вход"
+  },
+  "useThisPassword": {
+    "message": "Използвай тази парола"
+  },
+  "regenerate": {
+    "message": "Генерирай отново"
+  },
+  "excludeAmbiguous": {
+    "message": "Без двусмислени знаци"
+  },
+  "passwordStrengthAria": {
+    "message": "Сила на паролата: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Много слаба"
+  },
+  "strengthWeak": {
+    "message": "Слаба"
+  },
+  "strengthMedium": {
+    "message": "Средна"
+  },
+  "strengthStrong": {
+    "message": "Силна"
+  },
+  "strengthVeryStrong": {
+    "message": "Много силна"
+  },
+  "entropyBits": {
+    "message": "~$1 бита"
+  },
+  "inlineNoFields": {
+    "message": "На тази страница няма полета за попълване."
+  },
+  "inlineFilled": {
+    "message": "Попълнено"
+  },
+  "inlineTotpCopied": {
+    "message": "Кодът за 2FA е копиран в клипборда"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · отключване"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 акаунта"
+  },
+  "inlineNoUsername": {
+    "message": "(без потребителско име)"
+  },
+  "inlineHideForSession": {
+    "message": "Не показвай за $1 в тази сесия"
+  },
+  "inlineOtherAccounts": {
+    "message": "Други акаунти ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Паролата е обновена"
+  },
+  "inlineSavedToVault": {
+    "message": "Запазено в трезора"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Обновяване на паролата?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Запазване на паролата?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Главна парола за запазване"
+  },
+  "inlineNeverOnSite": {
+    "message": "Никога за този сайт"
+  },
+  "inlineNotNow": {
+    "message": "Не сега"
+  },
+  "genNoPasswordField": {
+    "message": "Полето за парола не е намерено."
+  },
+  "genTitle": {
+    "message": "Предложение за силна парола"
+  },
+  "genSubCopy": {
+    "message": "Попълва, копира в клипборда и запазва при регистрация"
+  },
+  "genSubNoCopy": {
+    "message": "Попълва и запазва при регистрация"
+  },
+  "genUsePasswordTitle": {
+    "message": "Използване на тази парола"
+  },
+  "genFilled": {
+    "message": "Попълнено"
+  },
+  "genFilledAndCopied": {
+    "message": "Попълнено и копирано"
+  },
+  "genUse": {
+    "message": "Използване"
+  },
+  "otpClickToFill": {
+    "message": "Щракнете за попълване"
+  },
+  "otpNoCodeField": {
+    "message": "На тази страница няма поле за код."
+  },
+  "otpFilled": {
+    "message": "Кодът е попълнен"
+  },
+  "otpTitle": {
+    "message": "Код за двуфакторно удостоверяване"
+  },
+  "otpMasterPwToView": {
+    "message": "Главна парола за преглед на кода"
+  },
+  "pkSavedToVault": {
+    "message": "Ключът за достъп е запазен в трезора"
+  },
+  "pkSignedIn": {
+    "message": "Влязохте с ключ за достъп"
+  },
+  "pkSavePrompt": {
+    "message": "Запазване на ключа за достъп?"
+  },
+  "pkSignInTitle": {
+    "message": "Вход с ключ за достъп"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · трезорът е заключен"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Главна парола"
+  },
+  "pkSaveDescription": {
+    "message": "Ключът за достъп се шифрова, запазва в трезора и синхронизира на всичките ви устройства."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Използване на друго устройство"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "В трезора няма ключ за достъп за този сайт."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Използване на друго устройство или ключ за сигурност"
+  },
+  "totpSecondsLeft": {
+    "message": "Остават $1 секунди"
+  },
+  "totpSecondsShort": {
+    "message": "$1 с"
+  },
+  "totpCopyCode": {
+    "message": "Копиране на кода за 2FA"
+  },
+  "storageLocalTitle": {
+    "message": "Това устройство"
+  },
+  "storageLocalSub": {
+    "message": "Без синхронизиране"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Частно хранилище"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / собствен сървър"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Настолно приложение"
+  },
+  "storageDesktopSub": {
+    "message": "Синхронизиране с локален сървър"
+  },
+  "storageLocalNotice": {
+    "message": "Трезорът се съхранява шифрован само в този браузър. Не се синхронизира с други устройства; изчистването на данните на браузъра ще изтрие трезора."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Частно хранилище"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Детайлен токен"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: четене и запис"
+  },
+  "storageBranchLabel": {
+    "message": "Клон"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "Адрес на GitLab"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Частен проект"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Токен за достъп до проекта"
+  },
+  "storageGitlabTokenHint": {
+    "message": "обхват api, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "Адрес на папката"
+  },
+  "storageUsernameLabel": {
+    "message": "Потребителско име"
+  },
+  "storagePasswordLabel": {
+    "message": "Парола"
+  },
+  "storageWebdavPassHint": {
+    "message": "по възможност парола за приложение"
+  },
+  "storageDesktopNotice": {
+    "message": "Продължава да работи с локалния шифрован кеш, когато настолното приложение е затворено; синхронизира автоматично при отваряне."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "Адрес на локалния сървър"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Токен за сдвояване"
+  },
+  "storageOptionalHint": {
+    "message": "по избор"
+  },
+  "storageCurrentBadge": {
+    "message": "Текущо"
+  },
+  "storageOriginDenied": {
+    "message": "Достъпът до $1 беше отказан."
+  },
+  "storageChangeTitle": {
+    "message": "Смяна на хранилището"
+  },
+  "storageCurrentLabel": {
+    "message": "Текущо:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Преместване на трезора в $1?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "Синхронизирането ще бъде изключено; трезорът ще остане само на това устройство. Шифрованото копие в старото хранилище няма да бъде изтрито."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Всички шифровани записи ще бъдат качени в новото хранилище. Старото копие няма да бъде изтрито; ще трябва да свържете другите си устройства към новото хранилище."
+  },
+  "storageMoveAction": {
+    "message": "Преместване"
+  },
+  "storageMasterPwHint": {
+    "message": "за потвърждение"
+  },
+  "storageMoving": {
+    "message": "Преместване…"
+  },
+  "storageMoveButton": {
+    "message": "Преместване на трезора"
+  },
+  "resetDeviceTitle": {
+    "message": "Нулиране на това устройство?"
+  },
+  "resetDeviceMsg": {
+    "message": "Локалният кеш и настройките на това устройство ще бъдат изтрити. Трезорът в отдалеченото хранилище не се засяга; можете да се свържете отново със същите настройки и главна парола."
+  },
+  "vaultLocked": {
+    "message": "Трезорът е заключен"
+  },
+  "desktopOnline": {
+    "message": "● Сървърът на приложението е свързан"
+  },
+  "desktopOffline": {
+    "message": "○ Приложението е офлайн (локален кеш)"
+  },
+  "derivingKey": {
+    "message": "Генериране на ключ (600 000 кръга PBKDF2)…"
+  },
+  "resetThisDevice": {
+    "message": "Нулиране на това устройство"
+  },
+  "setupPasswordsMismatch": {
+    "message": "Паролите не съвпадат."
+  },
+  "setupZeroKnowledge": {
+    "message": "Мениджър на пароли с нулево знание"
+  },
+  "setupStorageLocation": {
+    "message": "Място на съхранение"
+  },
+  "setupCryptoNote": {
+    "message": "Всички данни се шифроват на вашето устройство."
+  },
+  "setupTitle": {
+    "message": "Настройка на $1"
+  },
+  "setupNewVault": {
+    "message": "Нов трезор"
+  },
+  "setupExistingVault": {
+    "message": "Съществуващ трезор"
+  },
+  "setupMasterPwHint": {
+    "message": "поне 12 знака"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Главна парола (отново)"
+  },
+  "setupMasterPwWarning": {
+    "message": "Главната парола не се изпраща никъде и не може да бъде възстановена. Ако я забравите, няма да имате достъп до данните си."
+  },
+  "setupDerivingKey": {
+    "message": "Генериране на ключ…"
+  },
+  "setupCreateVault": {
+    "message": "Създаване на трезор"
+  },
+  "setupConnectVault": {
+    "message": "Свързване с трезор"
+  },
+  "healthTitle": {
+    "message": "Сигурност на паролите"
+  },
+  "healthAnalyzedCount": {
+    "message": "Анализирани $1 записа"
+  },
+  "healthWeakTitle": {
+    "message": "Слаби пароли ($1)"
+  },
+  "healthNoWeak": {
+    "message": "Не са открити слаби пароли."
+  },
+  "healthReusedTitle": {
+    "message": "Повторени пароли ($1 групи)"
+  },
+  "healthNoReused": {
+    "message": "Всички пароли са уникални."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 акаунта използват еднаква парола"
+  },
+  "healthMissing2faTitle": {
+    "message": "Липсва 2FA ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "Всички профили имат 2FA или ключ за достъп."
+  },
+  "healthEditArrow": {
+    "message": "Редактиране →"
+  },
+  "editorNotTotpQr": {
+    "message": "Намереният QR код не е код за 2FA (otpauth)."
+  },
+  "editorNoActiveTab": {
+    "message": "Не е намерен активен раздел."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Заглавие"
+  },
+  "editorRemoveFavorite": {
+    "message": "Премахване от любими"
+  },
+  "editorAddFavorite": {
+    "message": "Добавяне към любими"
+  },
+  "editorUsernameLabel": {
+    "message": "Потребителско име"
+  },
+  "editorGeneratePassword": {
+    "message": "Генериране на парола"
+  },
+  "editorWebsitesLabel": {
+    "message": "Уебсайтове"
+  },
+  "editorWebsitesHint": {
+    "message": "по един адрес на ред"
+  },
+  "editorTotpLabel": {
+    "message": "Двуфакторно удостоверяване"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// или Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "Сканиране на QR от екрана"
+  },
+  "editorScanQrPage": {
+    "message": "Сканиране на QR код в страницата"
+  },
+  "editorPickQrPage": {
+    "message": "или изберете QR в страницата / очертайте област около него"
+  },
+  "editorNotesLabel": {
+    "message": "Бележки"
+  },
+  "editorAddToVault": {
+    "message": "Добавяне в трезора"
+  },
+  "filterAll": {
+    "message": "Всички записи"
+  },
+  "filterFav": {
+    "message": "Любими"
+  },
+  "filterTotp": {
+    "message": "Двуфакторно удостоверяване"
+  },
+  "filterTrash": {
+    "message": "Кошче"
+  },
+  "sortUpdated": {
+    "message": "Последна промяна"
+  },
+  "sortTitle": {
+    "message": "По име"
+  },
+  "sortCreated": {
+    "message": "Създаване"
+  },
+  "relJustNow": {
+    "message": "току-що"
+  },
+  "detailRestore": {
+    "message": "Възстановяване"
+  },
+  "detailPermanentDelete": {
+    "message": "Окончателно изтриване"
+  },
+  "detailMore": {
+    "message": "Още"
+  },
+  "detailCopyPassword": {
+    "message": "Копиране на паролата"
+  },
+  "detailUsername": {
+    "message": "Потребителско име"
+  },
+  "detailPasskey": {
+    "message": "Ключ за достъп"
+  },
+  "detailTotp": {
+    "message": "Еднократен код"
+  },
+  "detailPasswordStrength": {
+    "message": "Сила на паролата"
+  },
+  "detailWebsite": {
+    "message": "Уебсайт"
+  },
+  "detailOpenInNewTab": {
+    "message": "Отваряне в нов раздел"
+  },
+  "detailPasswordHistory": {
+    "message": "История на паролите ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Щракнете за копиране"
+  },
+  "detailLastModified": {
+    "message": "Последна промяна"
+  },
+  "detailCreated": {
+    "message": "Създадено"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "Окончателно изтриване на \"$1\"?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "Преместване на \"$1\" в кошчето?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "Записът ще бъде изтрит окончателно. Действието не може да бъде отменено."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "Записът ще бъде преместен в кошчето; по-късно можете да го възстановите или изтриете окончателно."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "Преместване в кошчето"
+  },
+  "ctxFillPage": {
+    "message": "Попълване в страницата"
+  },
+  "ctxCopyUsername": {
+    "message": "Копиране на потребителското име"
+  },
+  "ctxCopyTotp": {
+    "message": "Копиране на кода за 2FA"
+  },
+  "ctxOpenSite": {
+    "message": "Отваряне на сайта"
+  },
+  "vaultNewEntry": {
+    "message": "Нов запис"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Търсене в записите"
+  },
+  "vaultMenu": {
+    "message": "Меню"
+  },
+  "vaultDesktopConnected": {
+    "message": "Приложението е свързано"
+  },
+  "vaultLastSync": {
+    "message": "Последно синхронизиране $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Още не е синхронизирано"
+  },
+  "vaultSyncNow": {
+    "message": "Синхронизиране сега"
+  },
+  "vaultLock": {
+    "message": "Заключване"
+  },
+  "vaultSettings": {
+    "message": "Настройки"
+  },
+  "vaultAutoSubmit": {
+    "message": "Автоматично изпращане след попълване"
+  },
+  "vaultFilterAria": {
+    "message": "Филтър"
+  },
+  "vaultTagsGroup": {
+    "message": "Етикети"
+  },
+  "vaultSortAria": {
+    "message": "Сортиране"
+  },
+  "vaultSortTitle": {
+    "message": "Сортиране: $1"
+  },
+  "vaultForThisSite": {
+    "message": "За този сайт"
+  },
+  "vaultResultsCount": {
+    "message": "Резултати · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Няма съвпадащи записи"
+  },
+  "vaultNoEntries": {
+    "message": "Все още няма записи"
+  },
+  "vaultTabGenerator": {
+    "message": "Генериране на парола"
+  },
+  "vaultTabSecurity": {
+    "message": "Сигурност"
+  },
+  "vaultGenSubtitle": {
+    "message": "Генерира се на вашето устройство с криптографска случайност"
+  },
+  "vaultSelectEntry": {
+    "message": "Изберете запис"
+  },
+  "vaultOrAddNew": {
+    "message": "или добавете нов с +"
+  },
+  "optionsCloseTab": {
+    "message": "Затваряне на раздела"
+  },
+  "settingsBackToVault": {
+    "message": "← Обратно към трезора"
+  },
+  "settingsTabGeneral": {
+    "message": "Общи"
+  },
+  "settingsTabSecurity": {
+    "message": "Сигурност"
+  },
+  "settingsTabImport": {
+    "message": "Импортиране"
+  },
+  "settingsTabExport": {
+    "message": "Експортиране"
+  },
+  "settingsTabStorage": {
+    "message": "Хранилище"
+  },
+  "settingsTabDevice": {
+    "message": "Устройство"
+  },
+  "autoLockNever": {
+    "message": "До заключване (изкл.)"
+  },
+  "autoLock1m": {
+    "message": "1 минута"
+  },
+  "autoLock5m": {
+    "message": "5 минути"
+  },
+  "autoLock15m": {
+    "message": "15 минути"
+  },
+  "autoLock30m": {
+    "message": "30 минути"
+  },
+  "autoLock60m": {
+    "message": "60 минути"
+  },
+  "clipOff": {
+    "message": "Изкл."
+  },
+  "clip15s": {
+    "message": "15 секунди"
+  },
+  "clip30s": {
+    "message": "30 секунди"
+  },
+  "clip60s": {
+    "message": "60 секунди"
+  },
+  "settingsImportEmpty": {
+    "message": "Във файла няма записи за импортиране."
+  },
+  "settingsImportSuccess": {
+    "message": "Импортирани $1 записа."
+  },
+  "settingsNewPwTooShort": {
+    "message": "Новата главна парола трябва да е поне 12 знака."
+  },
+  "settingsNewPwMismatch": {
+    "message": "Новите пароли не съвпадат."
+  },
+  "settingsRekeySuccess": {
+    "message": "Главната парола е обновена и трезорът е шифрован отново."
+  },
+  "settingsResetMsg": {
+    "message": "Шифрованият кеш и сесията в браузъра ще бъдат изчистени. Трезорът в отдалеченото хранилище (GitHub, GitLab, WebDAV или Настолно) не се изтрива; при локален трезор записите ще бъдат изтрити окончателно."
+  },
+  "settingsResetConfirm": {
+    "message": "Нулиране на устройството"
+  },
+  "settingsLocalVault": {
+    "message": "Локален трезор"
+  },
+  "settingsTheme": {
+    "message": "Тема"
+  },
+  "settingsThemeAuto": {
+    "message": "Автоматично"
+  },
+  "settingsThemeDark": {
+    "message": "Тъмна"
+  },
+  "settingsThemeLight": {
+    "message": "Светла"
+  },
+  "settingsAutofill": {
+    "message": "Автоматично попълване"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Попълване на данни за вход"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Бързо попълване на запазени потребителски имена и пароли с картата в страницата."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "Попълване на 2FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Автоматично предлагане на еднократни кодове в полетата за двуфакторно удостоверяване."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "Автоматично копиране на кода за 2FA"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "Копиране на кода за 2FA в клипборда след попълване на входа, ако има такъв."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Автоматично натискане на бутона за вход след попълване на име и парола."
+  },
+  "settingsAutoSave": {
+    "message": "Автоматично запазване"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Показване на подкана за запазване и обновяване"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Питане за запазване в трезора при засичане на нов вход или смяна на парола."
+  },
+  "settingsAutoSuggest": {
+    "message": "Предложения за пароли"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Предлагане на пароли във формуляри за регистрация"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Показване на картата на генератора на силни пароли в полетата за нова парола."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Копиране на генерираната парола"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Автоматично копиране в клипборда на паролите, попълнени от генератора в страницата."
+  },
+  "settingsPasskeys": {
+    "message": "Ключове за достъп"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Запазване на ключове за достъп"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Предлагане на запазване в трезора, когато сайт иска да създаде нов ключ за достъп."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Вход с ключ за достъп"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Предлагане на вход с едно щракване със запазени ключове за достъп."
+  },
+  "settingsAppearance": {
+    "message": "Изглед"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Показване на иконите на сайтовете (favicon)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Показване на иконите на сайтовете от локалния кеш на браузъра."
+  },
+  "settingsPauseListTitle": {
+    "message": "Списък за пауза"
+  },
+  "settingsPauseListSub": {
+    "message": "Домейни, където не работят автоматичното попълване, предложенията и автоматичното запазване"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "Добавяне на домейн"
+  },
+  "settingsRemoveHostAria": {
+    "message": "Премахни $1"
+  },
+  "settingsShortcuts": {
+    "message": "Клавишни комбинации"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Не е зададено"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Настройка на комбинациите"
+  },
+  "settingsAutoLock": {
+    "message": "Автоматично заключване"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "Трезорът остава отключен, докато не го заключите (дори ако браузърът се затвори)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "Трезорът се заключва автоматично след зададения период на неактивност."
+  },
+  "settingsAutoLockAria": {
+    "message": "Време до автоматично заключване"
+  },
+  "settingsClipboardClear": {
+    "message": "Автоматично изчистване на клипборда"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Копираните пароли и кодове TOTP се премахват от клипборда след изтичане на времето."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Време до изчистване на клипборда"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Смяна на главната парола"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Текуща главна парола"
+  },
+  "settingsNewMasterPw": {
+    "message": "Нова главна парола"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Нова парола (отново)"
+  },
+  "settingsImportTitle": {
+    "message": "Импортиране от друг мениджър на пароли"
+  },
+  "settingsImportDesc": {
+    "message": "Изберете файл за експорт от Proton Pass (CSV или нешифрован JSON), Bitwarden, Chrome / Edge или Open Password. Кодовете TOTP и етикетите се импортират автоматично."
+  },
+  "settingsChooseFile": {
+    "message": "Избор на файл (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Експортиране ($1 записа)"
+  },
+  "settingsExportDesc": {
+    "message": "Всички записи се изтеглят като нешифрован файл CSV или JSON. Съхранявайте файла на сигурно място."
+  },
+  "settingsDownloadCsv": {
+    "message": "Изтегляне като CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "Изтегляне като JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Хранилище и синхронизиране"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "Можете да преместите трезора в GitHub, GitLab, WebDAV, Настолно или локално хранилище."
+  },
+  "settingsDangerZone": {
+    "message": "Опасна зона"
+  },
+  "settingsResetDesc": {
+    "message": "Изчиства локалния кеш и запазената конфигурация в браузъра."
+  },
+  "errMasterPwMin": {
+    "message": "Главната парола трябва да е поне 12 знака."
+  },
+  "errLocalOnlyNew": {
+    "message": "Опцията „Това устройство“ може да се използва само при създаване на нов трезор."
+  },
+  "errNoWriteAccess": {
+    "message": "Този профил няма право на запис в хранилището."
+  },
+  "errNoWriteAccessNew": {
+    "message": "Този профил няма право на запис в новото хранилище."
+  },
+  "errTargetVaultExists": {
+    "message": "В избраното хранилище вече има трезор. Изберете празно хранилище или папка."
+  },
+  "errEntryNotFound": {
+    "message": "Записът не е намерен."
+  },
+  "errTabUrlReadFailed": {
+    "message": "Адресът на раздела не може да бъде прочетен. Презаредете страницата и опитайте отново."
+  },
+  "errEntrySiteMismatch": {
+    "message": "Този запис не съответства на адреса на текущия сайт."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "От съображения за сигурност автоматичното попълване работи само на HTTPS страници."
+  },
+  "errPasskeyNotFound": {
+    "message": "Ключът за достъп не е намерен."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "Този ключ за достъп не е в списъка с разрешени от сайта."
+  },
+  "errPageNotAutofillable": {
+    "message": "На тази страница не може да се попълва."
+  },
+  "errAutoLockRange": {
+    "message": "Трябва да е 0 (изкл.) или между 1 и 240 минути."
+  },
+  "errClipboardRange": {
+    "message": "Трябва да е 0 (изкл.) или между 10 и 300 секунди."
+  },
+  "errInvalidDomain": {
+    "message": "Въведете валиден домейн (напр. example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "Този запис няма 2FA."
+  },
+  "errQrNotFoundInArea": {
+    "message": "В избраната област не е намерен QR код."
+  },
+  "errQrCaptureFailed": {
+    "message": "Не може да се направи екранна снимка. Щракнете върху иконата на разширението и опитайте отново."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "Не може да се направи снимка на тази страница. (Не работи на вътрешните страници на Chrome.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "Невалидни данни на екранната снимка."
+  },
+  "errBackgroundNoResponse": {
+    "message": "Фоновата услуга не отговаря."
+  },
+  "qrPickerTip": {
+    "message": "Щракнете върху QR кода или очертайте област · Esc за отказ"
+  },
+  "vaultDefaultName": {
+    "message": "Лично"
+  },
+  "errVaultDefaultRemove": {
+    "message": "Първият трезор може да бъде премахнат само с нулиране на устройството."
+  },
+  "vaultsTitle": {
+    "message": "Трезори"
+  },
+  "vaultsAdd": {
+    "message": "Добавяне на трезор"
+  },
+  "vaultsAddHint": {
+    "message": "Свържете още един трезор, например екипен, споделен в същото хранилище."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Име на трезора, напр. Екип"
+  },
+  "vaultsRemove": {
+    "message": "Премахване от това устройство"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "Премахване на „$NAME$“ от това устройство? Данните в хранилището му не се изтриват.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Преименуване"
+  },
+  "vaultsNotSetUp": {
+    "message": "Не е настроен"
+  },
+  "vaultsCancelAdd": {
+    "message": "Отказ"
+  },
+  "vaultsActive": {
+    "message": "Активен"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "Търсене във всички трезори"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "При превключване останалите трезори остават отключени, а данните за вход се попълват от всички отключени трезори."
+  },
+  "inlineSaveLogin": {
+    "message": "Запазване на входа"
+  },
+  "inlineUpdateLogin": {
+    "message": "Обновяване на входа"
+  },
+  "inlineVault": {
+    "message": "Трезор"
+  },
+  "inlinePasswordLabel": {
+    "message": "Парола"
+  },
+  "inlineMoreOptions": {
+    "message": "Още опции"
+  },
+  "vaultsAll": {
+    "message": "Всички"
+  },
+  "vaultsOpen": {
+    "message": "Отключен"
+  },
+  "vaultsLocked": {
+    "message": "Заключен"
+  },
+  "vaultsCount": {
+    "message": "$1 записа"
+  },
+  "vaultsSwitchTo": {
+    "message": "Превключване"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Трезори, свързани с това устройство. Новите записи отиват в трезора по подразбиране, освен ако не изберете друг. Всеки трезор има собствено хранилище и главна парола; всички други настройки са общи."
+  },
+  "vaultsBehavior": {
+    "message": "Поведение"
+  },
+  "vaultsCountDevice": {
+    "message": "$1 трезора на това устройство"
+  },
+  "vaultsDefault": {
+    "message": "По подразбиране"
+  },
+  "vaultsMakeDefault": {
+    "message": "Задаване по подразбиране"
+  },
+  "pkSaveTo": {
+    "message": "Запазване на ключа за достъп"
+  },
+  "inlineAccount": {
+    "message": "Профил"
+  },
+  "inlineSite": {
+    "message": "Сайт"
+  },
+  "detailEmail": {
+    "message": "Имейл"
+  },
+  "editorPasskeysLabel": {
+    "message": "Ключове за достъп"
+  },
+  "editorPasskeysHint": {
+    "message": "Премахването се прилага при запазване. За добавяне отворете сайта и създайте ключ за достъп в настройките на профила; той ще се запази тук автоматично."
+  },
+  "editorPasskeysEmpty": {
+    "message": "Няма ключове за достъп за този профил"
+  },
+  "editorPasskeyRemove": {
+    "message": "Премахване на ключа за достъп"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "Този ключ за достъп повече няма да работи за $1 чрез Open Password. Премахнете го и от настройките на профила в сайта."
+  },
+  "editorPasskeyAdd": {
+    "message": "Отваряне на сайта за добавяне на ключ за достъп"
+  },
+  "emptyVaultTitle": {
+    "message": "Изпразване на трезора"
+  },
+  "emptyVaultDesc": {
+    "message": "Окончателно изтрива всички записи в трезора, включително кошчето. Синхронизираното хранилище също се изпразва."
+  },
+  "emptyVaultButton": {
+    "message": "Изпразване…"
+  },
+  "emptyStepWarn": {
+    "message": "Предупреждение"
+  },
+  "emptyStepName": {
+    "message": "Име на трезора"
+  },
+  "emptyStepPassword": {
+    "message": "Главна парола"
+  },
+  "emptyWarn1": {
+    "message": "Всички данни за вход, бележки, кодове за 2FA и ключове за достъп в този трезор се изтриват окончателно."
+  },
+  "emptyWarn2": {
+    "message": "Изтриването се синхронизира с хранилището, така че другите устройства и членовете на екипа също губят тези записи."
+  },
+  "emptyWarn3": {
+    "message": "Действието не може да бъде отменено. Първо експортирайте резервно копие, ако може да ви потрябва нещо."
+  },
+  "emptyTypeName": {
+    "message": "За да продължите, въведете името на трезора: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Въведете главната парола на $1 за потвърждение."
+  },
+  "emptyNext": {
+    "message": "Напред"
+  },
+  "emptyConfirm": {
+    "message": "Изпразване на трезора"
+  },
+  "emptyNameMismatch": {
+    "message": "Името на трезора не съвпада."
+  },
+  "emptyVaultDone": {
+    "message": "Трезорът е изпразнен."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Опресняване на иконите"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Презарежда иконите на сайтовете. Те идват от кеша на Chrome; ако някоя все още липсва, посетете сайта веднъж."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Иконите са опреснени."
+  },
+  "settingsLanguage": {
+    "message": "Език"
+  },
+  "settingsLanguageDesc": {
+    "message": "Език на интерфейса на разширението."
+  },
+  "settingsLanguageAuto": {
+    "message": "Автоматично (езикът на браузъра)"
+  }
+}

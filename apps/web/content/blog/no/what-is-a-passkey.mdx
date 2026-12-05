@@ -1,0 +1,39 @@
+---
+title: "Hva er en tilgangsnøkkel og hvordan fungerer den? En kort guide til passordfri innlogging"
+description: "En tilgangsnøkkel lar deg logge inn uten å skrive et passord og beskytter mot phishing. Slik fungerer den, derfor er den tryggere, og her lagres den."
+date: 2026-11-24
+tags: [tilgangsnøkler, sikkerhet, guide]
+---
+
+Tilgangsnøkler (passkeys) er en innloggingsmetode som er laget for å erstatte passord. De bygger på WebAuthn-standarden, støttes av FIDO Alliance og de store teknologiselskapene, og mange store nettsteder støtter dem allerede.
+
+## Kort fortalt: hva er en tilgangsnøkkel?
+
+En tilgangsnøkkel er en digital nøkkel du bruker på et nettsted **i stedet for et passord**. Du verken skriver den inn, husker den eller skriver den ned. Når du logger inn, ber enheten din deg om å bekrefte med fingeravtrykk, ansiktsgjenkjenning eller enhetslåsen, og nøkkelen gjør resten.
+
+## Hvordan fungerer det?
+
+En tilgangsnøkkel bruker asymmetrisk kryptografi (offentlig nøkkel) og består av to deler:
+
+- **Den offentlige nøkkelen** gis til nettstedet. Selv om den lekker ut, er den ubrukelig alene.
+- **Den private nøkkelen** blir værende på enheten din eller i passordbehandleren din og sendes aldri til nettstedet.
+
+Når du logger inn, sender nettstedet en «utfordring», enheten din signerer den med den private nøkkelen, og nettstedet kontrollerer signaturen med den offentlige nøkkelen. Fordi det ikke finnes noen delt hemmelighet, kan ikke en angriper som stjeler nettstedets database logge inn som deg.
+
+## Hvorfor er det tryggere enn et passord?
+
+1. **Beskyttet mot phishing:** en tilgangsnøkkel fungerer bare på domenet den ble opprettet for. Du kan ikke gi den fra deg til et falskt nettsted «ved en feil».
+2. **Umulig å gjette:** ingenting i den er funnet på av et menneske.
+3. **Aldri gjenbrukt:** det lages en egen nøkkel for hvert nettsted.
+
+<Callout>
+Tilgangsnøkler er mye tryggere enn passord, men ikke alle nettsteder støtter dem ennå. Vi kommer til å bruke begge deler side om side en stund fremover.
+</Callout>
+
+## Hvor lagres tilgangsnøklene mine?
+
+Det avhenger av appen du bruker. Open Password oppretter tilgangsnøkler, logger inn med dem og lagrer dem sammen med passordene dine i det samme hvelvet. Hvelvet krypteres på enheten din og ligger der du velger: i nettleseren din, i et privat GitHub- eller GitLab-repo, på din egen WebDAV-server eller i skrivebordsappen.
+
+## Oppsummering
+
+En tilgangsnøkkel er en passordfri og phishing-sikker måte å logge inn på. Å bytte til tilgangsnøkler på nettsteder som støtter det, er en av de enkleste måtene å gjøre kontoene dine tryggere på.

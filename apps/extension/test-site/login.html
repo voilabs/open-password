@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <title>Klasik giriş · OP Test</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" src="common.js"></script>
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1>Klasik giriş</h1>
+    <p class="sub">Kullanıcı adı ve şifre aynı formda. Eklenti üstte <b>“Giriş yap”</b> kartını göstermeli; basınca iki alan dolmalı ve “otomatik gönder” açıksa form kendiliğinden gönderilmeli.</p>
+    <form id="f" autocomplete="on">
+      <label for="u">E-posta veya kullanıcı adı</label>
+      <input id="u" name="username" type="text" autocomplete="username" />
+      <label for="p">Şifre</label>
+      <input id="p" name="password" type="password" autocomplete="current-password" />
+      <div class="row mt">
+        <button class="primary" type="submit">Giriş yap</button>
+        <button class="link" type="button">Şifremi unuttum</button>
+      </div>
+    </form>
+    <div class="result hidden" id="r"></div>
+  </div>
+  <div class="card"><h2>Olaylar</h2><div id="log"></div></div>
+</main>
+<script type="module">
+  import { log, signedIn } from './common.js';
+  const u = document.getElementById('u');
+  const p = document.getElementById('p');
+  for (const el of [u, p]) el.addEventListener('input', () => log(`"${el.name}" alanına değer girildi (${el.value.length} karakter)`));
+  document.querySelector('.link').onclick = () => log('“Şifremi unuttum” tıklandı — otomatik gönderme buna BASMAMALI', false);
+  document.getElementById('f').addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (!u.value || !p.value) {
+      log('Gönderildi ama alanlar boş', false);
+      return;
+    }
+    log('Form gönderildi', true);
+    signedIn('klasik giriş', u.value, `Şifre uzunluğu: ${p.value.length}`);
+  });
+</script>
+</body>
+</html>

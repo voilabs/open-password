@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Overstapgidsen",
+  "menuIntro": "Stap in een paar minuten over van je oude wachtwoordbeheerder.",
+  "metaTitle": "Overstappen naar een andere wachtwoordbeheerder | Open Password",
+  "metaDescription": "Hoe stap je over van Bitwarden, Proton Pass, Chrome of Edge naar Open Password? Stapsgewijze overstapgidsen.",
+  "h1": "Stap over van je oude wachtwoordbeheerder.",
+  "lead": "Open Password importeert uit Bitwarden, Proton Pass, Chrome en Edge. Voor elk een gids in stappen.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Overstappen van Bitwarden",
+      "short": "Neem je Bitwarden-gegevens mee naar Open Password.",
+      "metaTitle": "Bitwarden-alternatief: overstappen van Bitwarden naar Open Password",
+      "metaDescription": "Hoe neem je je opgeslagen Bitwarden-wachtwoorden mee naar Open Password? Exporteer, importeer en verwijder het geëxporteerde bestand. Gratis, open source en serverloos.",
+      "h1": "Stap over van Bitwarden naar Open Password.",
+      "lead": "Open Password kan je Bitwarden-gegevens importeren. Overstappen gaat in drie stappen.",
+      "sections": [
+        {
+          "h": "1. Exporteren uit Bitwarden",
+          "p": "Exporteer je opgeslagen wachtwoorden met de exportfunctie van Bitwarden naar een bestand. Dit bestand is meestal niet versleuteld, dus bewaar het op een veilige plek."
+        },
+        {
+          "h": "2. Importeren in Open Password",
+          "p": "Kies in het importgedeelte van Open Password Bitwarden als bron en selecteer het geëxporteerde bestand. Je gegevens worden aan je kluis toegevoegd en op je apparaat versleuteld."
+        },
+        {
+          "h": "3. Het geëxporteerde bestand verwijderen",
+          "p": "Verwijder het niet-versleutelde exportbestand van je computer zodra het importeren klaar is."
+        }
+      ],
+      "faq": [
+        [
+          "Wordt al mijn Bitwarden-data overgezet?",
+          "Open Password ondersteunt importeren uit Bitwarden. We raden aan na het importeren een paar logins te controleren."
+        ],
+        [
+          "Moet ik mijn oude app na het overstappen verwijderen?",
+          "Als je zeker weet dat je gegevens in Open Password staan, kun je je gegevens in de oude app verwijderen."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Overstappen van Proton Pass",
+      "short": "Neem je Proton Pass-gegevens mee naar Open Password.",
+      "metaTitle": "Proton Pass-alternatief: overstappen van Proton Pass naar Open Password",
+      "metaDescription": "Hoe neem je je opgeslagen Proton Pass-wachtwoorden mee naar Open Password? Exporteer, importeer en verwijder het geëxporteerde bestand. Gratis, open source en serverloos.",
+      "h1": "Stap over van Proton Pass naar Open Password.",
+      "lead": "Open Password kan je Proton Pass-gegevens importeren. Overstappen gaat in drie stappen.",
+      "sections": [
+        {
+          "h": "1. Exporteren uit Proton Pass",
+          "p": "Exporteer je opgeslagen wachtwoorden met de exportfunctie van Proton Pass naar een bestand. Dit bestand is meestal niet versleuteld, dus bewaar het op een veilige plek."
+        },
+        {
+          "h": "2. Importeren in Open Password",
+          "p": "Kies in het importgedeelte van Open Password Proton Pass als bron en selecteer het geëxporteerde bestand. Je gegevens worden aan je kluis toegevoegd en op je apparaat versleuteld."
+        },
+        {
+          "h": "3. Het geëxporteerde bestand verwijderen",
+          "p": "Verwijder het niet-versleutelde exportbestand van je computer zodra het importeren klaar is."
+        }
+      ],
+      "faq": [
+        [
+          "Wordt al mijn Proton Pass-data overgezet?",
+          "Open Password ondersteunt importeren uit Proton Pass. We raden aan na het importeren een paar logins te controleren."
+        ],
+        [
+          "Moet ik mijn oude app na het overstappen verwijderen?",
+          "Als je zeker weet dat je gegevens in Open Password staan, kun je je gegevens in de oude app verwijderen."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Overstappen van Chrome",
+      "short": "Neem je Chrome-wachtwoorden mee naar Open Password.",
+      "metaTitle": "Chrome-alternatief: overstappen van Chrome naar Open Password",
+      "metaDescription": "Hoe neem je je in Chrome opgeslagen wachtwoorden mee naar Open Password? Exporteer, importeer en verwijder het geëxporteerde bestand. Gratis, open source en serverloos.",
+      "h1": "Stap over van Chrome naar Open Password.",
+      "lead": "Open Password kan je Chrome-wachtwoorden importeren. Overstappen gaat in drie stappen.",
+      "sections": [
+        {
+          "h": "1. Exporteren uit Chrome",
+          "p": "Exporteer je opgeslagen wachtwoorden met de exportfunctie van Chrome naar een bestand. Dit bestand is meestal niet versleuteld, dus bewaar het op een veilige plek."
+        },
+        {
+          "h": "2. Importeren in Open Password",
+          "p": "Kies in het importgedeelte van Open Password Chrome als bron en selecteer het geëxporteerde bestand. Je gegevens worden aan je kluis toegevoegd en op je apparaat versleuteld."
+        },
+        {
+          "h": "3. Het geëxporteerde bestand verwijderen",
+          "p": "Verwijder het niet-versleutelde exportbestand van je computer zodra het importeren klaar is."
+        }
+      ],
+      "faq": [
+        [
+          "Wordt al mijn Chrome-data overgezet?",
+          "Open Password ondersteunt importeren uit Chrome. We raden aan na het importeren een paar logins te controleren."
+        ],
+        [
+          "Moet ik mijn oude opslag na het overstappen verwijderen?",
+          "Als je zeker weet dat je gegevens in Open Password staan, kun je je gegevens in de oude opslag verwijderen."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Overstappen van Edge",
+      "short": "Neem je Edge-wachtwoorden mee naar Open Password.",
+      "metaTitle": "Edge-alternatief: overstappen van Edge naar Open Password",
+      "metaDescription": "Hoe neem je je in Edge opgeslagen wachtwoorden mee naar Open Password? Exporteer, importeer en verwijder het geëxporteerde bestand. Gratis, open source en serverloos.",
+      "h1": "Stap over van Edge naar Open Password.",
+      "lead": "Open Password kan je Edge-wachtwoorden importeren. Overstappen gaat in drie stappen.",
+      "sections": [
+        {
+          "h": "1. Exporteren uit Edge",
+          "p": "Exporteer je opgeslagen wachtwoorden met de exportfunctie van Edge naar een bestand. Dit bestand is meestal niet versleuteld, dus bewaar het op een veilige plek."
+        },
+        {
+          "h": "2. Importeren in Open Password",
+          "p": "Kies in het importgedeelte van Open Password Edge als bron en selecteer het geëxporteerde bestand. Je gegevens worden aan je kluis toegevoegd en op je apparaat versleuteld."
+        },
+        {
+          "h": "3. Het geëxporteerde bestand verwijderen",
+          "p": "Verwijder het niet-versleutelde exportbestand van je computer zodra het importeren klaar is."
+        }
+      ],
+      "faq": [
+        [
+          "Wordt al mijn Edge-data overgezet?",
+          "Open Password ondersteunt importeren uit Edge. We raden aan na het importeren een paar logins te controleren."
+        ],
+        [
+          "Moet ik mijn oude opslag na het overstappen verwijderen?",
+          "Als je zeker weet dat je gegevens in Open Password staan, kun je je gegevens in de oude opslag verwijderen."
+        ]
+      ]
+    }
+  ]
+}

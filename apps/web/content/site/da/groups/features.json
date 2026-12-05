@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Funktioner",
+  "menuIntro": "Adgangskoder, adgangsnøgler og 2FA-koder i én boks.",
+  "metaTitle": "Funktioner | Open Password adgangskodeadministrator",
+  "metaDescription": "Autoudfyldning, adgangsnøgler, 2FA-koder, adgangskodegenerator, adgangskodesundhed og flere bokse. Alle funktioner i Open Password på én side.",
+  "h1": "Alt samlet i én boks.",
+  "lead": "Open Password opbevarer dine adgangskoder, adgangsnøgler og 2FA-koder i én enkelt boks og udfylder dem for dig, når du logger ind på websteder.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Autoudfyldning",
+      "short": "Udfylder din konto på loginsider med ét tryk.",
+      "metaTitle": "Autoudfyldning af adgangskoder | Open Password",
+      "metaDescription": "Open Password udfylder din konto med et lille kort på loginsider og foreslår at gemme nye logins. Virker på Chrome, Edge, Brave, Android og iOS.",
+      "h1": "Lad logins udfylde sig selv.",
+      "lead": "Når du kommer til en loginside, åbner et lille kort. Du vælger din konto, og Open Password klarer resten.",
+      "sections": [
+        {
+          "h": "Et lille kort på loginsider",
+          "p": "Når du vil logge ind på et websted, viser Open Password de matchende konti fra din boks i et lille kort. Når du vælger en, udfyldes felterne til brugernavn og adgangskode for dig, så du ikke behøver at kopiere og indsætte adgangskoden."
+        },
+        {
+          "h": "Foreslår at gemme nye logins",
+          "p": "Når du logger ind på et websted, der ikke er i din boks, foreslår Open Password at gemme loginnet. Din boks fylder sig selv op, efterhånden som du bruger den."
+        },
+        {
+          "h": "I browseren og på telefonen",
+          "p": "Autoudfyldning virker i udvidelsen til Chrome, Edge og Brave. Appen til Android og iOS kobles til telefonens egen autoudfyldning, så du bruger den samme boks i apps også."
+        }
+      ],
+      "faq": [
+        [
+          "Hvilke browsere virker autoudfyldning i?",
+          "Der findes en browserudvidelse til Chrome, Edge og Brave."
+        ],
+        [
+          "Udfylder den også automatisk på min telefon?",
+          "Ja. Appen til Android og iOS kobles til din telefons autoudfyldning."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Adgangsnøgler",
+      "short": "Opretter adgangsnøgler og logger ind med dem.",
+      "metaTitle": "Adgangsnøgleadministrator | Open Password",
+      "metaDescription": "Open Password opretter adgangsnøgler og logger ind med dem. Dine adgangsnøgler ligger i samme boks som dine adgangskoder, krypteret på din enhed.",
+      "h1": "Login uden adgangskode, i samme boks.",
+      "lead": "Open Password opretter adgangsnøgler og logger ind med dem. Dine adgangsnøgler ligger side om side med dine adgangskoder, med samme kryptering.",
+      "sections": [
+        {
+          "h": "Hvad er en adgangsnøgle?",
+          "p": "En adgangsnøgle er en nøgle, der lader dig logge ind uden at skrive en adgangskode. I stedet for en adgangskode beviser du over for webstedet, hvem du er, med en nøgle på din enhed, så den ikke kan gættes eller genbruges på et andet websted."
+        },
+        {
+          "h": "Opret, gem, log ind",
+          "p": "På et websted, der understøtter adgangsnøgler, kan Open Password oprette en ny adgangsnøgle og bruge den ved senere logins. Adgangsnøglen gemmes i din boks, så den ikke er bundet til én enkelt enhed."
+        },
+        {
+          "h": "Samme kryptering som resten af boksen",
+          "p": "Adgangsnøgler krypteres på din enhed, ligesom adgangskoder. Uanset hvor du opbevarer din boks, sendes der kun krypterede filer dertil."
+        }
+      ],
+      "faq": [
+        [
+          "Hvor opbevares mine adgangsnøgler?",
+          "I den boks du har valgt, krypteret på din enhed: i browseren, i et privat repo, på din egen server eller i skrivebordsappen."
+        ],
+        [
+          "Skal jeg slette min adgangskode for at bruge en adgangsnøgle?",
+          "Nej. Du kan have både en adgangskode og en adgangsnøgle i den samme boks."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "2FA-koder",
+      "short": "Gemmer totrinskoder og tilføjer dem fra en QR-kode.",
+      "metaTitle": "2FA-kodeadministrator og autentifikator | Open Password",
+      "metaDescription": "Open Password gemmer koder til totrinsbekræftelse (2FA) og kan endda tilføje dem fra en QR-kode på siden. Dine koder ligger i samme boks som dine adgangskoder.",
+      "h1": "Alle dine 2FA-koder i én boks.",
+      "lead": "Open Password gemmer dine koder til totrinsbekræftelse og kan endda tilføje dem fra en QR-kode på siden.",
+      "sections": [
+        {
+          "h": "Hvad er totrinsbekræftelse?",
+          "p": "Totrinsbekræftelse (2FA) beder om et ekstra bevis ud over din adgangskode: som regel en sekscifret kode, der skifter hvert 30. sekund. Selv hvis din adgangskode bliver stjålet, kan ingen komme ind på din konto uden denne kode."
+        },
+        {
+          "h": "Tilføj fra en QR-kode i ét trin",
+          "p": "Når et websted viser en QR-kode under opsætning af 2FA, kan Open Password læse den fra siden og tilføje den. Du behøver ikke tage telefonen frem og scanne den med en separat app."
+        },
+        {
+          "h": "Ved siden af din adgangskode",
+          "p": "Dine 2FA-koder ligger ved siden af den tilhørende konto og er beskyttet af den samme kryptering. Adgangskodesundhed finder også konti, der mangler 2FA."
+        }
+      ],
+      "faq": [
+        [
+          "Er det sikkert at opbevare 2FA-koder samme sted som adgangskoder?",
+          "Boksen krypteres med AES-256-GCM ved hjælp af en nøgle, der er udledt af din hovedadgangskode, og din hovedadgangskode forlader aldrig din enhed."
+        ],
+        [
+          "Hvordan tilføjer jeg en QR-kode?",
+          "Under opsætning af 2FA kan Open Password læse den QR-kode, der vises på siden, direkte."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Adgangskodegenerator",
+      "short": "Foreslår stærke adgangskoder i tilmeldingsformularer.",
+      "metaTitle": "Stærk adgangskodegenerator | Open Password",
+      "metaDescription": "Open Password foreslår stærke adgangskoder, der ikke kan gættes, i tilmeldingsformularer og gemmer dem i din boks. Det bliver nemt at bruge en ny adgangskode til hvert websted.",
+      "h1": "En ny adgangskode til hvert websted.",
+      "lead": "I tilmeldingsformularer foreslår Open Password en stærk adgangskode. Du behøver ikke huske den. Det gør din boks.",
+      "sections": [
+        {
+          "h": "Hvorfor en ny adgangskode til hvert websted?",
+          "p": "Hvis du bruger den samme adgangskode på flere websteder, udsætter et læk på ét websted også dine andre konti. En særskilt tilfældig adgangskode til hvert websted bryder den kæde."
+        },
+        {
+          "h": "Et forslag, når du opretter en konto",
+          "p": "Når du opretter en konto på et websted, foreslår Open Password en stærk adgangskode i adgangskodefeltet. Når du accepterer, udfyldes den i formularen og gemmes i din boks."
+        },
+        {
+          "h": "Den eneste adgangskode, du skal huske",
+          "p": "Alle de tilfældige adgangskoder bliver i din boks. Det eneste, du skal have i hovedet, er din hovedadgangskode."
+        }
+      ],
+      "faq": [
+        [
+          "Kan jeg ændre den foreslåede adgangskode?",
+          "Ja. Du behøver ikke bruge forslaget. Du kan gemme enhver adgangskode, du vil."
+        ],
+        [
+          "Vælger generatoren også min hovedadgangskode?",
+          "Nej. Du vælger selv din hovedadgangskode, og den gemmes ingen steder."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Adgangskodesundhed",
+      "short": "Finder svage, genbrugte adgangskoder og konti uden 2FA.",
+      "metaTitle": "Sikkerhedstjek af adgangskoder | Open Password",
+      "metaDescription": "Open Password finder svage og genbrugte adgangskoder i din boks samt konti uden 2FA. Den viser, hvilken konto du bør styrke først.",
+      "h1": "Find de svage led.",
+      "lead": "Open Password finder de svage og genbrugte adgangskoder i din boks og de konti, der ikke har 2FA.",
+      "sections": [
+        {
+          "h": "Svage adgangskoder",
+          "p": "Korte eller letgættelige adgangskoder er de første, angribere prøver. Adgangskodesundhed lister dem op, og du kan erstatte dem med stærke fra adgangskodegeneratoren."
+        },
+        {
+          "h": "Genbrugte adgangskoder",
+          "p": "Bruger du den samme adgangskode på flere konti, spreder ét læk sig til mange af dem. Adgangskodesundhed viser de konti, der deler en adgangskode, samlet."
+        },
+        {
+          "h": "Konti uden 2FA",
+          "p": "Konti med totrinsbekræftelse slået fra er udsatte, så snart adgangskoden er stjålet. Adgangskodesundhed markerer også disse konti."
+        }
+      ],
+      "faq": [
+        [
+          "Sender tjekket mine adgangskoder til en server?",
+          "Der er ingen server bag Open Password. Din boks krypteres på din enhed."
+        ],
+        [
+          "Hvad bør jeg gøre efter tjekket?",
+          "Den bedste start er at ændre adgangskoden på de listede konti og slå 2FA til, hvor det er muligt."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Flere bokse",
+      "short": "Hold en personlig boks og en teamboks side om side.",
+      "metaTitle": "Personlige bokse og teambokse | Open Password",
+      "metaDescription": "Open Password holder flere bokse side om side, såsom en personlig boks og en teamboks. Hver boks ligger på sit eget lager.",
+      "h1": "En personlig boks, en teamboks.",
+      "lead": "Hold flere bokse side om side. Hver enkelt ligger på sit eget lager, adskilt fra de andre.",
+      "sections": [
+        {
+          "h": "Hold dem adskilt, brug dem sammen",
+          "p": "Opret en separat boks for at holde arbejdskonti adskilt fra personlige konti. Du bruger dem alle fra den samme app, men de blandes aldrig."
+        },
+        {
+          "h": "Hver boks på sit eget lager",
+          "p": "Din personlige boks kan blive i denne browser, mens din teamboks ligger i et delt GitHub-repo eller på en WebDAV-server. Du bestemmer, hvor hver boks ligger."
+        },
+        {
+          "h": "Den samme kryptering",
+          "p": "Uanset hvilken boks det er, krypteres alt, der sendes til lageret, først på din enhed."
+        }
+      ],
+      "faq": [
+        [
+          "Hvor mange bokse kan jeg have?",
+          "Du kan holde flere bokse side om side, hver på sit eget lager."
+        ],
+        [
+          "Hvordan deler jeg en teamboks?",
+          "Opbevar teamboksen på et lager, dit team har adgang til, f.eks. et privat GitHub- eller GitLab-repo."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Import og eksport",
+      "short": "Flyt over fra Bitwarden, Proton Pass, Chrome og Edge.",
+      "metaTitle": "Importér og eksportér adgangskoder | Open Password",
+      "metaDescription": "Open Password importerer fra Bitwarden, Proton Pass, Chrome og Edge og eksporterer som CSV eller JSON. Det tager få minutter at skifte adgangskodeadministrator.",
+      "h1": "Flytningen tager et minut.",
+      "lead": "Open Password importerer fra Bitwarden, Proton Pass, Chrome og Edge og eksporterer som CSV eller JSON.",
+      "sections": [
+        {
+          "h": "Understøttede kilder",
+          "p": "Du kan hente den fil, du har eksporteret fra Bitwarden, Proton Pass, Chrome eller Edge, ind i Open Password. Vi har skrevet en særskilt flytningsguide til hver kilde."
+        },
+        {
+          "h": "Du er ikke låst fast",
+          "p": "Du kan til enhver tid eksportere din boks som CSV eller JSON. Dine data er altid i dine hænder."
+        },
+        {
+          "h": "Pas på den eksporterede fil",
+          "p": "Eksporterede filer er som regel ikke krypterede. Husk at slette filen, når importen er færdig."
+        }
+      ],
+      "faq": [
+        [
+          "Hvilke apps kan jeg importere fra?",
+          "Bitwarden, Proton Pass, Chrome og Edge."
+        ],
+        [
+          "Hvilke formater kan jeg eksportere til?",
+          "CSV eller JSON."
+        ]
+      ]
+    }
+  ]
+}

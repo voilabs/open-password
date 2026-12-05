@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM y PBKDF2: cómo funciona el cifrado que protege tu bóveda"
+description: "Cómo tu contraseña maestra se convierte en una clave, para qué sirven las 600.000 rondas y cómo AES-256-GCM protege tu bóveda, explicado en palabras simples."
+date: 2026-11-03
+tags: [cifrado, seguridad, técnico]
+---
+
+Los gestores de contraseñas suelen promocionarse con frases como "cifrado de grado militar", pero poco se explica sobre lo que eso significa. Así es como Open Password protege tu bóveda, en dos pasos: primero se deriva una clave y luego se cifra la bóveda.
+
+## Paso 1: convertir la contraseña maestra en una clave (PBKDF2)
+
+Tu contraseña maestra no se usa directamente como clave de cifrado. Primero se transforma en una clave mediante un algoritmo llamado PBKDF2. PBKDF2 repite deliberadamente este proceso **muchas veces**; en Open Password ese número es de **600.000 rondas**.
+
+¿Por qué tantas? Si un atacante obtiene el archivo de tu bóveda, lo único que puede hacer es intentar adivinar tu contraseña maestra. Con 600.000 rondas de trabajo por cada intento, la cantidad de pruebas que puede hacer por segundo cae drásticamente. Para ti, es una demora imperceptible al abrir tu bóveda.
+
+<Callout>
+OWASP recomienda al menos 600.000 rondas para PBKDF2-HMAC-SHA256. Las rondas frenan un ataque, pero no pueden rescatar por sí solas una contraseña maestra débil; tu contraseña maestra igual debe ser larga.
+</Callout>
+
+## Paso 2: cifrar la bóveda (AES-256-GCM)
+
+Con la clave derivada, la bóveda se cifra usando **AES-256-GCM**:
+
+- **AES** es el estándar de cifrado más utilizado en el mundo.
+- **256** es la longitud de la clave (256 bits). Con lo que sabemos hoy, romperla por fuerza bruta no es viable en la práctica.
+- El modo **GCM**, además de cifrar los datos, **también verifica si fueron modificados**. Si alguien altera la bóveda cifrada, se detecta cuando la abres.
+
+## Todo ocurre en tu dispositivo
+
+Ambos pasos suceden en tu dispositivo. Al almacenamiento solo van archivos cifrados, ya sea tu navegador, GitHub o tu propio servidor. Tu contraseña maestra nunca sale de tu dispositivo y no se guarda en ningún lado.
+
+## Resumen
+
+PBKDF2 hace que adivinar tu contraseña maestra sea lento, y AES-256-GCM hace que tu bóveda sea ilegible y evidencie cualquier alteración. Juntos garantizan que nadie más que tú pueda abrirla.

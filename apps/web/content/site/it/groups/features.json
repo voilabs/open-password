@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Funzionalità",
+  "menuIntro": "Password, passkey e 2FA in una sola cassaforte.",
+  "metaTitle": "Funzionalità | Gestore di password Open Password",
+  "metaDescription": "Compilazione automatica, passkey, codici 2FA, generatore di password, controllo password e più casseforti: tutte le funzioni di Open Password.",
+  "h1": "Tutto in una cassaforte.",
+  "lead": "Open Password conserva password, passkey e codici 2FA in un'unica cassaforte e li compila al posto tuo quando accedi ai siti.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Compilazione automatica",
+      "short": "Compila il tuo account nelle pagine di accesso con un tocco.",
+      "metaTitle": "Compilazione automatica password | Open Password",
+      "metaDescription": "Open Password compila il tuo account nelle pagine di accesso con una piccola scheda e propone di salvare i nuovi accessi. Funziona su Chrome, Edge, Brave, Android e iOS.",
+      "h1": "Gli accessi si compilano da soli.",
+      "lead": "Quando arrivi su una pagina di accesso si apre una piccola scheda: scegli il tuo account e al resto pensa Open Password.",
+      "sections": [
+        {
+          "h": "Una piccola scheda nelle pagine di accesso",
+          "p": "Quando vuoi accedere a un sito, Open Password mostra in una piccola scheda gli account della cassaforte adatti. Scegli l'account e i campi di nome utente e password vengono compilati al posto tuo, senza copiare e incollare la password."
+        },
+        {
+          "h": "Propone di salvare i nuovi accessi",
+          "p": "Quando accedi a un sito che non è nella tua cassaforte, Open Password propone di salvare l'accesso. Così la cassaforte si riempie da sola mentre la usi."
+        },
+        {
+          "h": "Nel browser e sul telefono",
+          "p": "La compilazione automatica funziona con l'estensione per Chrome, Edge e Brave. L'app per Android e iOS si collega alla compilazione automatica del telefono, così usi la stessa cassaforte anche nelle app."
+        }
+      ],
+      "faq": [
+        [
+          "Su quali browser funziona la compilazione automatica?",
+          "C'è un'estensione per Chrome, Edge e Brave."
+        ],
+        [
+          "Compila anche sul telefono?",
+          "Sì. L'app per Android e iOS si collega alla compilazione automatica del telefono."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Passkey",
+      "short": "Crea passkey e le usa per accedere.",
+      "metaTitle": "Gestore di passkey | Open Password",
+      "metaDescription": "Open Password crea passkey e le usa per accedere. Le tue passkey stanno nella stessa cassaforte delle password, cifrate sul tuo dispositivo.",
+      "h1": "Accesso senza password, nella stessa cassaforte.",
+      "lead": "Open Password crea passkey e le usa per accedere. Le tue passkey stanno accanto alle password, con la stessa cifratura.",
+      "sections": [
+        {
+          "h": "Che cos'è una passkey?",
+          "p": "Una passkey è una chiave che ti permette di accedere senza digitare una password. Invece di una password, dimostri chi sei al sito con una chiave conservata sul tuo dispositivo: per questo non si può indovinare né riutilizzare su un altro sito."
+        },
+        {
+          "h": "Crea, conserva, accedi",
+          "p": "Su un sito che supporta le passkey, Open Password può crearne una nuova e usarla per gli accessi successivi. La passkey viene salvata nella tua cassaforte, quindi non resta legata a un solo dispositivo."
+        },
+        {
+          "h": "Stessa cifratura del resto della cassaforte",
+          "p": "Le passkey, come le password, vengono cifrate sul tuo dispositivo. Ovunque tu tenga la cassaforte, lì arrivano solo file cifrati."
+        }
+      ],
+      "faq": [
+        [
+          "Dove sono salvate le mie passkey?",
+          "Nella cassaforte che hai scelto, cifrate sul tuo dispositivo: nel browser, in un repository privato, sul tuo server o nell'app desktop."
+        ],
+        [
+          "Devo eliminare la password per usare una passkey?",
+          "No. Nella stessa cassaforte puoi tenere sia password sia passkey."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "Codici 2FA",
+      "short": "Conserva i codici di verifica in due passaggi e li aggiunge dal QR.",
+      "metaTitle": "Gestore di codici 2FA e autenticatore | Open Password",
+      "metaDescription": "Open Password conserva i codici di verifica in due passaggi (2FA) e puoi aggiungerli anche dal codice QR presente nella pagina. I codici stanno nella stessa cassaforte delle password.",
+      "h1": "Tutti i tuoi codici 2FA in una cassaforte.",
+      "lead": "Open Password conserva i codici di verifica in due passaggi e puoi aggiungerli anche dal codice QR presente nella pagina.",
+      "sections": [
+        {
+          "h": "Che cos'è la verifica in due passaggi?",
+          "p": "La verifica in due passaggi (2FA) chiede una seconda prova oltre alla password: di solito un codice di sei cifre che cambia ogni 30 secondi. Anche se la tua password viene rubata, senza questo codice nessuno può entrare nel tuo account."
+        },
+        {
+          "h": "Aggiungi dal codice QR in un solo passaggio",
+          "p": "Quando un sito mostra un codice QR durante la configurazione della 2FA, Open Password può leggerlo direttamente dalla pagina. Non devi prendere il telefono e scansionarlo con un'altra app."
+        },
+        {
+          "h": "Nello stesso posto della password",
+          "p": "I tuoi codici 2FA stanno accanto all'account a cui appartengono e sono protetti dalla stessa cifratura. Il controllo password trova per te anche gli account senza 2FA."
+        }
+      ],
+      "faq": [
+        [
+          "È sicuro tenere i codici 2FA insieme alle password?",
+          "La cassaforte è cifrata con AES-256-GCM, con una chiave derivata dalla tua password principale, che non lascia mai il tuo dispositivo."
+        ],
+        [
+          "Come aggiungo il codice QR?",
+          "Durante la configurazione della 2FA, Open Password può leggere il codice QR mostrato nella pagina direttamente dalla pagina."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Generatore di password",
+      "short": "Suggerisce password forti nei moduli di registrazione.",
+      "metaTitle": "Generatore di password sicure | Open Password",
+      "metaDescription": "Open Password suggerisce nei moduli di registrazione password forti e impossibili da indovinare e le salva nella tua cassaforte. Una password diversa per ogni sito diventa facile.",
+      "h1": "Una password nuova per ogni sito.",
+      "lead": "Nei moduli di registrazione Open Password suggerisce una password forte. Non devi ricordarla tu: la ricorda la cassaforte.",
+      "sections": [
+        {
+          "h": "Perché una password diversa per ogni sito?",
+          "p": "Se usi la stessa password su più siti, la violazione di uno espone anche gli altri account. Una password casuale e diversa per ogni sito spezza questa catena."
+        },
+        {
+          "h": "Un suggerimento durante la registrazione",
+          "p": "Quando crei un nuovo account su un sito, Open Password suggerisce una password forte nel campo apposito. Se accetti, la password viene scritta nel modulo e salvata nella cassaforte."
+        },
+        {
+          "h": "L'unica password da ricordare",
+          "p": "Tutte quelle password casuali stanno nella cassaforte. L'unica cosa da tenere a mente è la password principale."
+        }
+      ],
+      "faq": [
+        [
+          "Posso cambiare la password suggerita?",
+          "Sì, non sei obbligato a usare il suggerimento: puoi salvare la password che preferisci."
+        ],
+        [
+          "Anche la password principale è generata?",
+          "No. La password principale la scegli tu e non viene salvata da nessuna parte."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Controllo password",
+      "short": "Trova le password deboli, riutilizzate o senza 2FA.",
+      "metaTitle": "Controllo della sicurezza delle password | Open Password",
+      "metaDescription": "Open Password trova nella tua cassaforte le password deboli, riutilizzate o senza 2FA e ti mostra quale account rafforzare per primo.",
+      "h1": "Trova gli anelli deboli.",
+      "lead": "Open Password trova nella tua cassaforte le password deboli, riutilizzate o senza 2FA.",
+      "sections": [
+        {
+          "h": "Password deboli",
+          "p": "Le password corte o facili da indovinare sono le prime che si provano. Il controllo le elenca e puoi sostituirle con una forte usando il generatore di password."
+        },
+        {
+          "h": "Password riutilizzate",
+          "p": "Usare la stessa password su più account diffonde una sola violazione a molti account. Il controllo mostra insieme gli account che condividono la stessa password."
+        },
+        {
+          "h": "Account senza 2FA",
+          "p": "Gli account senza verifica in due passaggi sono indifesi se la password viene rubata. Il controllo segnala anche questi account."
+        }
+      ],
+      "faq": [
+        [
+          "Il controllo invia le mie password a un server?",
+          "Open Password non ha un server: la tua cassaforte è cifrata sul tuo dispositivo."
+        ],
+        [
+          "Cosa devo fare dopo il controllo?",
+          "Il modo migliore per iniziare è cambiare la password degli account elencati e, se possibile, attivare la 2FA."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Più casseforti",
+      "short": "Tieni affiancate la cassaforte personale e quella del team.",
+      "metaTitle": "Cassaforte personale e del team | Open Password",
+      "metaDescription": "Open Password tiene affiancate più casseforti, come quella personale e quella del team. Ogni cassaforte resta nel proprio archivio.",
+      "h1": "Cassaforte personale, cassaforte del team.",
+      "lead": "Tieni affiancate più casseforti. Ognuna resta nel proprio archivio, separata dalle altre.",
+      "sections": [
+        {
+          "h": "Separate ma usate insieme",
+          "p": "Per separare gli account di lavoro da quelli personali, crea una cassaforte a parte. Le usi tutte dalla stessa app, ma non si mescolano."
+        },
+        {
+          "h": "Ogni cassaforte nel proprio archivio",
+          "p": "La tua cassaforte personale può stare in questo browser, mentre quella del team sta in un repository GitHub condiviso o su un server WebDAV. Decidi dove tenere ogni cassaforte, una per una."
+        },
+        {
+          "h": "Stessa cifratura",
+          "p": "Qualunque sia la cassaforte, tutto ciò che va nell'archivio viene prima cifrato sul tuo dispositivo."
+        }
+      ],
+      "faq": [
+        [
+          "Quante casseforti posso creare?",
+          "Puoi tenere affiancate più casseforti, ognuna nel proprio archivio."
+        ],
+        [
+          "Come condivido la cassaforte del team?",
+          "Puoi tenere la cassaforte del team in un archivio a cui accede il team, ad esempio un repository GitHub o GitLab privato."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Importazione ed esportazione",
+      "short": "Passa da Bitwarden, Proton Pass, Chrome ed Edge.",
+      "metaTitle": "Importare ed esportare password | Open Password",
+      "metaDescription": "Open Password importa da Bitwarden, Proton Pass, Chrome ed Edge ed esporta in CSV o JSON. Cambiare gestore di password richiede pochi minuti.",
+      "h1": "Il passaggio dura un minuto.",
+      "lead": "Open Password importa da Bitwarden, Proton Pass, Chrome ed Edge ed esporta in CSV o JSON.",
+      "sections": [
+        {
+          "h": "Fonti supportate",
+          "p": "Puoi importare in Open Password il file esportato da Bitwarden, Proton Pass, Chrome ed Edge. Per ogni fonte abbiamo preparato una guida alla migrazione."
+        },
+        {
+          "h": "Non resti bloccato",
+          "p": "Puoi esportare la cassaforte in CSV o JSON quando vuoi. I tuoi dati restano sempre nelle tue mani."
+        },
+        {
+          "h": "Attenzione al file esportato",
+          "p": "I file esportati di solito non sono cifrati. Non dimenticare di eliminare il file quando l'importazione è finita."
+        }
+      ],
+      "faq": [
+        [
+          "Da quali app posso importare?",
+          "Bitwarden, Proton Pass, Chrome ed Edge."
+        ],
+        [
+          "In quali formati posso esportare?",
+          "CSV o JSON."
+        ]
+      ]
+    }
+  ]
+}

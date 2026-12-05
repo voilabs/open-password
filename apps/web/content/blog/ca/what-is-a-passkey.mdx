@@ -1,0 +1,39 @@
+---
+title: "Què és una clau d'accés i com funciona? Guia breu per iniciar sessió sense contrasenya"
+description: "Una clau d'accés et permet iniciar sessió sense escriure cap contrasenya i resisteix el phishing. Aquí t'expliquem com funciona, per què és més segura i on es desa."
+date: 2026-11-24
+tags: [claus d'accés, seguretat, guia]
+---
+
+Les claus d'accés (passkeys) són un mètode d'inici de sessió creat per substituir les contrasenyes. Es basen en l'estàndard WebAuthn, compten amb el suport de la FIDO Alliance i de les grans empreses tecnològiques, i molts llocs web importants ja les admeten.
+
+## En poques paraules: què és una clau d'accés?
+
+Una clau d'accés és una clau digital que fas servir en un lloc web **en lloc d'una contrasenya**. No l'escrius, no l'has de recordar ni l'anotes enlloc. Quan inicies sessió, el teu dispositiu et demana que ho confirmis amb l'empremta dactilar, el reconeixement facial o el bloqueig del dispositiu, i la clau fa la resta.
+
+## Com funciona?
+
+Una clau d'accés utilitza criptografia de clau pública i té dues parts:
+
+- **La clau pública** s'entrega al lloc web. Encara que es filtri, per si sola no serveix per a res.
+- **La clau privada** es queda al teu dispositiu o al teu gestor de contrasenyes i no s'envia mai al lloc web.
+
+Quan inicies sessió, el lloc web envia un "repte", el teu dispositiu el signa amb la clau privada i el lloc web verifica la signatura amb la clau pública. Com que no hi ha cap secret compartit, un atacant que robi la base de dades del lloc web continuarà sense poder iniciar sessió com a tu.
+
+## Per què és més segura que una contrasenya?
+
+1. **Resistent al phishing:** una clau d'accés només funciona al domini per al qual es va crear. No la pots entregar "per error" a un lloc fals.
+2. **Impossible d'endevinar:** no hi ha res que hagi estat inventat per una persona.
+3. **No es reutilitza mai:** es crea una clau independent per a cada lloc web.
+
+<Callout>
+Les claus d'accés són molt més segures que les contrasenyes, però encara no tots els llocs web les admeten. Durant un temps farem servir totes dues coses alhora.
+</Callout>
+
+## On es desen les meves claus d'accés?
+
+Això depèn de l'aplicació que facis servir. Open Password crea claus d'accés, hi inicia sessió i les desa al costat de les teves contrasenyes dins la mateixa caixa forta. La caixa forta es xifra al teu dispositiu i viu on tu triïs: al teu navegador, en un repositori privat de GitHub o GitLab, al teu propi servidor WebDAV o a l'aplicació d'escriptori.
+
+## Resum
+
+Una clau d'accés és una manera d'iniciar sessió sense contrasenya i resistent al phishing. Passar-se a les claus d'accés als llocs web que les admeten és una de les maneres més fàcils de fer més segurs els teus comptes.

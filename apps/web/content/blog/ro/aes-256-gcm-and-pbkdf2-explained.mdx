@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM și PBKDF2: cum funcționează criptarea care îți protejează seiful"
+description: "Cum devine parola ta principală o cheie, la ce folosesc cele 600.000 de runde și cum îți protejează AES-256-GCM seiful, explicate pe înțelesul tuturor."
+date: 2026-11-03
+tags: [criptare, securitate, tehnic]
+---
+
+Managerele de parole sunt adesea promovate cu expresii precum „criptare de nivel militar”, fără să se explice prea mult ce înseamnă acest lucru. Iată cum îți protejează Open Password seiful, în doi pași: mai întâi este derivată o cheie, apoi seiful este criptat.
+
+## Pasul 1: transformarea parolei principale într-o cheie (PBKDF2)
+
+Parola ta principală nu este folosită direct ca cheie de criptare. Mai întâi este transformată într-o cheie printr-un algoritm numit PBKDF2. PBKDF2 repetă în mod intenționat acest calcul **de foarte multe ori**; în Open Password numărul este de **600.000 de runde**.
+
+De ce atât de multe? Dacă un atacator pune mâna pe fișierul seifului tău, tot ce poate face este să încerce să îți ghicească parola principală. Cu 600.000 de runde de calcul pentru fiecare încercare, numărul de ghiciri pe care le poate face pe secundă scade drastic. Pentru tine, este o întârziere prea scurtă ca să o observi atunci când îți deschizi seiful.
+
+<Callout>
+OWASP recomandă cel puțin 600.000 de runde pentru PBKDF2-HMAC-SHA256. Rundele încetinesc un atac, dar nu pot salva de unele singure o parolă principală slabă; parola ta principală trebuie în continuare să fie lungă.
+</Callout>
+
+## Pasul 2: criptarea seifului (AES-256-GCM)
+
+Cu cheia derivată, seiful este criptat folosind **AES-256-GCM**:
+
+- **AES** este cel mai utilizat standard de criptare din lume.
+- **256** este lungimea cheii (256 de biți). Cu ceea ce știm astăzi, spargerea ei prin forță brută nu este practică.
+- Modul **GCM**, pe lângă criptarea datelor, **verifică și dacă acestea au fost modificate**. Dacă cineva umblă la seiful criptat, acest lucru este detectat atunci când îl deschizi.
+
+## Totul se întâmplă pe dispozitivul tău
+
+Ambii pași au loc pe dispozitivul tău. În stocare ajung doar fișiere criptate, fie că este vorba despre browserul tău, GitHub sau propriul tău server. Parola ta principală nu părăsește niciodată dispozitivul tău și nu este stocată nicăieri.
+
+## Rezumat
+
+PBKDF2 face ghicirea parolei tale principale lentă, iar AES-256-GCM face seiful ilizibil și sensibil la orice modificare neautorizată. Împreună, acestea se asigură că nimeni altcineva în afară de tine nu îl poate deschide.

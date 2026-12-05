@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "Muuda"
+  },
+  "genLength": {
+    "message": "Pikkus"
+  },
+  "settingsHeading": {
+    "message": "Seaded"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Kliendipoolne nullteadmisega paroolihaldur GitHubi sünkroonimise ja TOTP-ga."
+  },
+  "cmdOpenPopup": {
+    "message": "Ava Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "Täida aktiivsel vahekaardil"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Seaded"
+  },
+  "cancel": {
+    "message": "Tühista"
+  },
+  "ok": {
+    "message": "OK"
+  },
+  "close": {
+    "message": "Sulge"
+  },
+  "closeWithEsc": {
+    "message": "Sulge (Esc)"
+  },
+  "show": {
+    "message": "Kuva"
+  },
+  "hide": {
+    "message": "Peida"
+  },
+  "copy": {
+    "message": "Kopeeri"
+  },
+  "copied": {
+    "message": "Kopeeritud"
+  },
+  "save": {
+    "message": "Salvesta"
+  },
+  "update": {
+    "message": "Uuenda"
+  },
+  "edit": {
+    "message": "Muuda"
+  },
+  "delete": {
+    "message": "Kustuta"
+  },
+  "reset": {
+    "message": "Lähtesta"
+  },
+  "unlock": {
+    "message": "Ava lukustus"
+  },
+  "fill": {
+    "message": "Täida"
+  },
+  "signIn": {
+    "message": "Logi sisse"
+  },
+  "useThisPassword": {
+    "message": "Kasuta seda parooli"
+  },
+  "regenerate": {
+    "message": "Genereeri uuesti"
+  },
+  "excludeAmbiguous": {
+    "message": "Ilma sarnaste märkideta"
+  },
+  "passwordStrengthAria": {
+    "message": "Parooli tugevus: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Väga nõrk"
+  },
+  "strengthWeak": {
+    "message": "Nõrk"
+  },
+  "strengthMedium": {
+    "message": "Keskmine"
+  },
+  "strengthStrong": {
+    "message": "Tugev"
+  },
+  "strengthVeryStrong": {
+    "message": "Väga tugev"
+  },
+  "entropyBits": {
+    "message": "~$1 bitti"
+  },
+  "inlineNoFields": {
+    "message": "Sellel lehel pole täidetavaid välju."
+  },
+  "inlineFilled": {
+    "message": "Täidetud"
+  },
+  "inlineTotpCopied": {
+    "message": "2FA-kood kopeeriti lõikelauale"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · ava lukustus"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 kontot"
+  },
+  "inlineNoUsername": {
+    "message": "(kasutajanimeta)"
+  },
+  "inlineHideForSession": {
+    "message": "Ära kuva saidil $1 sel seansil"
+  },
+  "inlineOtherAccounts": {
+    "message": "Teised kontod ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Parool uuendati"
+  },
+  "inlineSavedToVault": {
+    "message": "Salvestati hoidlasse"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Kas uuendada parooli?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Kas salvestada parool?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Ülemparool salvestamiseks"
+  },
+  "inlineNeverOnSite": {
+    "message": "Mitte kunagi sellel saidil"
+  },
+  "inlineNotNow": {
+    "message": "Mitte praegu"
+  },
+  "genNoPasswordField": {
+    "message": "Paroolivälja ei leitud."
+  },
+  "genTitle": {
+    "message": "Tugeva parooli soovitus"
+  },
+  "genSubCopy": {
+    "message": "Täidab, kopeerib lõikelauale ja salvestab registreerumisel"
+  },
+  "genSubNoCopy": {
+    "message": "Täidab ja salvestab registreerumisel"
+  },
+  "genUsePasswordTitle": {
+    "message": "Kasuta seda parooli"
+  },
+  "genFilled": {
+    "message": "Täidetud"
+  },
+  "genFilledAndCopied": {
+    "message": "Täidetud ja kopeeritud"
+  },
+  "genUse": {
+    "message": "Kasuta"
+  },
+  "otpClickToFill": {
+    "message": "Klõpsake täitmiseks"
+  },
+  "otpNoCodeField": {
+    "message": "Sellel lehel koodivälja ei leitud."
+  },
+  "otpFilled": {
+    "message": "Kood täideti"
+  },
+  "otpTitle": {
+    "message": "Kaheastmelise autentimise kood"
+  },
+  "otpMasterPwToView": {
+    "message": "Ülemparool koodi vaatamiseks"
+  },
+  "pkSavedToVault": {
+    "message": "Pääsuvõti salvestati hoidlasse"
+  },
+  "pkSignedIn": {
+    "message": "Logisite sisse pääsuvõtmega"
+  },
+  "pkSavePrompt": {
+    "message": "Kas salvestada pääsuvõti?"
+  },
+  "pkSignInTitle": {
+    "message": "Logi sisse pääsuvõtmega"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · hoidla lukus"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Peaparool"
+  },
+  "pkSaveDescription": {
+    "message": "Pääsuvõti krüpteeritakse, salvestatakse hoidlasse ja sünkroonitakse kõigis teie seadmetes."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Kasuta teist seadet"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "Hoidlas pole selle saidi pääsuvõtit."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Kasuta teist seadet või turvavõtit"
+  },
+  "totpSecondsLeft": {
+    "message": "$1 sekundit jäänud"
+  },
+  "totpSecondsShort": {
+    "message": "$1 s"
+  },
+  "totpCopyCode": {
+    "message": "Kopeeri 2FA-kood"
+  },
+  "storageLocalTitle": {
+    "message": "See seade"
+  },
+  "storageLocalSub": {
+    "message": "Sünkroonimiseta"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Privaatne hoidla"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / oma server"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Lauaarvuti"
+  },
+  "storageDesktopSub": {
+    "message": "Sünkroonimine kohaliku serveriga"
+  },
+  "storageLocalNotice": {
+    "message": "Hoidla salvestatakse krüpteeritult ainult selles brauseris. Seda ei sünkroonita teiste seadmetega; brauseri andmete kustutamine kustutab hoidla."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Privaatne hoidla"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Peeneteraline token"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: lugemine ja kirjutamine"
+  },
+  "storageBranchLabel": {
+    "message": "Haru"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "GitLabi aadress"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Privaatne projekt"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Projekti juurdepääsutoken"
+  },
+  "storageGitlabTokenHint": {
+    "message": "api ulatus, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "Kausta aadress"
+  },
+  "storageUsernameLabel": {
+    "message": "Kasutajanimi"
+  },
+  "storagePasswordLabel": {
+    "message": "Parool"
+  },
+  "storageWebdavPassHint": {
+    "message": "eelistatult rakenduse parool"
+  },
+  "storageDesktopNotice": {
+    "message": "Kui lauaarvuti rakendus on suletud, töötab kohaliku krüpteeritud vahemäluga; avamisel sünkroonib automaatselt."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "Kohaliku serveri aadress"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Sidumistoken"
+  },
+  "storageOptionalHint": {
+    "message": "valikuline"
+  },
+  "storageCurrentBadge": {
+    "message": "Praegune"
+  },
+  "storageOriginDenied": {
+    "message": "Juurdepääsuluba saidile $1 keelati."
+  },
+  "storageChangeTitle": {
+    "message": "Muuda salvestuskohta"
+  },
+  "storageCurrentLabel": {
+    "message": "Praegune:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Teisalda hoidla asukohta $1?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "Sünkroonimine lülitatakse välja; hoidla jääb ainult sellesse seadmesse. Vana salvestuskoha krüpteeritud koopiat ei kustutata."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Kõik krüpteeritud kirjed laaditakse uude salvestuskohta. Vana koopiat ei kustutata; teised seadmed tuleb ühendada uue salvestuskohaga."
+  },
+  "storageMoveAction": {
+    "message": "Teisalda"
+  },
+  "storageMasterPwHint": {
+    "message": "kinnitamiseks"
+  },
+  "storageMoving": {
+    "message": "Teisaldamine…"
+  },
+  "storageMoveButton": {
+    "message": "Teisalda hoidla"
+  },
+  "resetDeviceTitle": {
+    "message": "Kas lähtestada see seade?"
+  },
+  "resetDeviceMsg": {
+    "message": "Selle seadme kohalik vahemälu ja seaded kustutatakse. Kaugsalvestuses olevat hoidlat see ei mõjuta; saate uuesti ühendada samade seadete ja ülemparooliga."
+  },
+  "vaultLocked": {
+    "message": "Hoidla on lukus"
+  },
+  "desktopOnline": {
+    "message": "● Lauaarvuti server on ühendatud"
+  },
+  "desktopOffline": {
+    "message": "○ Lauaarvuti on võrguühenduseta (kohalik vahemälu)"
+  },
+  "derivingKey": {
+    "message": "Võtme loomine (600 000 PBKDF2 vooru)…"
+  },
+  "resetThisDevice": {
+    "message": "Lähtesta see seade"
+  },
+  "setupPasswordsMismatch": {
+    "message": "Paroolid ei ühti."
+  },
+  "setupZeroKnowledge": {
+    "message": "Nullteadmusega paroolihaldur"
+  },
+  "setupStorageLocation": {
+    "message": "Salvestuskoht"
+  },
+  "setupCryptoNote": {
+    "message": "Kõik andmed krüpteeritakse teie seadmes."
+  },
+  "setupTitle": {
+    "message": "$1 seadistus"
+  },
+  "setupNewVault": {
+    "message": "Uus hoidla"
+  },
+  "setupExistingVault": {
+    "message": "Olemasolev hoidla"
+  },
+  "setupMasterPwHint": {
+    "message": "vähemalt 12 märki"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Ülemparool (uuesti)"
+  },
+  "setupMasterPwWarning": {
+    "message": "Ülemparooli ei saadeta kuhugi ja seda ei saa taastada. Kui unustate selle, kaotate juurdepääsu andmetele."
+  },
+  "setupDerivingKey": {
+    "message": "Võtme loomine…"
+  },
+  "setupCreateVault": {
+    "message": "Loo hoidla"
+  },
+  "setupConnectVault": {
+    "message": "Ühenda hoidlaga"
+  },
+  "healthTitle": {
+    "message": "Paroolide tervis"
+  },
+  "healthAnalyzedCount": {
+    "message": "Analüüsitud $1 kirjet"
+  },
+  "healthWeakTitle": {
+    "message": "Nõrgad paroolid ($1)"
+  },
+  "healthNoWeak": {
+    "message": "Nõrku paroole ei leitud."
+  },
+  "healthReusedTitle": {
+    "message": "Korduvad paroolid ($1 rühma)"
+  },
+  "healthNoReused": {
+    "message": "Kõik paroolid on unikaalsed."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 kontot kasutavad sama parooli"
+  },
+  "healthMissing2faTitle": {
+    "message": "Puudub 2FA ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "Kõigil kontodel on 2FA või pääsuvõti."
+  },
+  "healthEditArrow": {
+    "message": "Muuda →"
+  },
+  "editorNotTotpQr": {
+    "message": "Leitud QR-kood pole 2FA (otpauth) kood."
+  },
+  "editorNoActiveTab": {
+    "message": "Aktiivset vahekaarti ei leitud."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Pealkiri"
+  },
+  "editorRemoveFavorite": {
+    "message": "Eemalda lemmikutest"
+  },
+  "editorAddFavorite": {
+    "message": "Lisa lemmikutesse"
+  },
+  "editorUsernameLabel": {
+    "message": "Kasutajanimi"
+  },
+  "editorGeneratePassword": {
+    "message": "Loo parool"
+  },
+  "editorWebsitesLabel": {
+    "message": "Veebisaidid"
+  },
+  "editorWebsitesHint": {
+    "message": "üks aadress rea kohta"
+  },
+  "editorTotpLabel": {
+    "message": "Kaheastmeline autentimine"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// või Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "Skanni QR ekraanilt"
+  },
+  "editorScanQrPage": {
+    "message": "Skanni lehel olev QR-kood"
+  },
+  "editorPickQrPage": {
+    "message": "või valige lehel QR / märkige ala selle ümber"
+  },
+  "editorNotesLabel": {
+    "message": "Märkmed"
+  },
+  "editorAddToVault": {
+    "message": "Lisa hoidlasse"
+  },
+  "filterAll": {
+    "message": "Kõik kirjed"
+  },
+  "filterFav": {
+    "message": "Lemmikud"
+  },
+  "filterTotp": {
+    "message": "Kaheastmeline autentimine"
+  },
+  "filterTrash": {
+    "message": "Prügikast"
+  },
+  "sortUpdated": {
+    "message": "Viimati uuendatud"
+  },
+  "sortTitle": {
+    "message": "Nime järgi"
+  },
+  "sortCreated": {
+    "message": "Loodud"
+  },
+  "relJustNow": {
+    "message": "just praegu"
+  },
+  "detailRestore": {
+    "message": "Taasta"
+  },
+  "detailPermanentDelete": {
+    "message": "Kustuta jäädavalt"
+  },
+  "detailMore": {
+    "message": "Rohkem"
+  },
+  "detailCopyPassword": {
+    "message": "Kopeeri parool"
+  },
+  "detailUsername": {
+    "message": "Kasutajanimi"
+  },
+  "detailPasskey": {
+    "message": "Pääsuvõti"
+  },
+  "detailTotp": {
+    "message": "Ühekordne kood"
+  },
+  "detailPasswordStrength": {
+    "message": "Parooli tugevus"
+  },
+  "detailWebsite": {
+    "message": "Veebisait"
+  },
+  "detailOpenInNewTab": {
+    "message": "Ava uuel vahekaardil"
+  },
+  "detailPasswordHistory": {
+    "message": "Paroolide ajalugu ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Klõpsake kopeerimiseks"
+  },
+  "detailLastModified": {
+    "message": "Viimati muudetud"
+  },
+  "detailCreated": {
+    "message": "Loodud"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "Kustuta \"$1\" jäädavalt?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "Teisalda \"$1\" prügikasti?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "Kirje kustutatakse jäädavalt. Seda toimingut ei saa tagasi võtta."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "Kirje teisaldatakse prügikasti; hiljem saate selle taastada või jäädavalt kustutada."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "Teisalda prügikasti"
+  },
+  "ctxFillPage": {
+    "message": "Täida lehel"
+  },
+  "ctxCopyUsername": {
+    "message": "Kopeeri kasutajanimi"
+  },
+  "ctxCopyTotp": {
+    "message": "Kopeeri 2FA-kood"
+  },
+  "ctxOpenSite": {
+    "message": "Ava sait"
+  },
+  "vaultNewEntry": {
+    "message": "Uus kirje"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Otsi kirjeid"
+  },
+  "vaultMenu": {
+    "message": "Menüü"
+  },
+  "vaultDesktopConnected": {
+    "message": "Lauaarvuti on ühendatud"
+  },
+  "vaultLastSync": {
+    "message": "Viimane sünkroonimine $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Pole veel sünkroonitud"
+  },
+  "vaultSyncNow": {
+    "message": "Sünkrooni kohe"
+  },
+  "vaultLock": {
+    "message": "Lukusta"
+  },
+  "vaultSettings": {
+    "message": "Seaded"
+  },
+  "vaultAutoSubmit": {
+    "message": "Saada pärast täitmist automaatselt"
+  },
+  "vaultFilterAria": {
+    "message": "Filter"
+  },
+  "vaultTagsGroup": {
+    "message": "Sildid"
+  },
+  "vaultSortAria": {
+    "message": "Sordi"
+  },
+  "vaultSortTitle": {
+    "message": "Sortimine: $1"
+  },
+  "vaultForThisSite": {
+    "message": "Selle saidi jaoks"
+  },
+  "vaultResultsCount": {
+    "message": "Tulemused · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Sobivaid kirjeid pole"
+  },
+  "vaultNoEntries": {
+    "message": "Kirjeid veel pole"
+  },
+  "vaultTabGenerator": {
+    "message": "Loo parool"
+  },
+  "vaultTabSecurity": {
+    "message": "Turvalisus"
+  },
+  "vaultGenSubtitle": {
+    "message": "Luuakse teie seadmes krüptograafilise juhuslikkusega"
+  },
+  "vaultSelectEntry": {
+    "message": "Valige kirje"
+  },
+  "vaultOrAddNew": {
+    "message": "või lisage uus nupuga +"
+  },
+  "optionsCloseTab": {
+    "message": "Sulge vahekaart"
+  },
+  "settingsBackToVault": {
+    "message": "← Tagasi hoidlasse"
+  },
+  "settingsTabGeneral": {
+    "message": "Üldine"
+  },
+  "settingsTabSecurity": {
+    "message": "Turvalisus"
+  },
+  "settingsTabImport": {
+    "message": "Import"
+  },
+  "settingsTabExport": {
+    "message": "Eksport"
+  },
+  "settingsTabStorage": {
+    "message": "Salvestus"
+  },
+  "settingsTabDevice": {
+    "message": "Seade"
+  },
+  "autoLockNever": {
+    "message": "Kuni lukustamiseni (väljas)"
+  },
+  "autoLock1m": {
+    "message": "1 minut"
+  },
+  "autoLock5m": {
+    "message": "5 minutit"
+  },
+  "autoLock15m": {
+    "message": "15 minutit"
+  },
+  "autoLock30m": {
+    "message": "30 minutit"
+  },
+  "autoLock60m": {
+    "message": "60 minutit"
+  },
+  "clipOff": {
+    "message": "Väljas"
+  },
+  "clip15s": {
+    "message": "15 sekundit"
+  },
+  "clip30s": {
+    "message": "30 sekundit"
+  },
+  "clip60s": {
+    "message": "60 sekundit"
+  },
+  "settingsImportEmpty": {
+    "message": "Failis pole imporditavaid kirjeid."
+  },
+  "settingsImportSuccess": {
+    "message": "$1 kirjet imporditud."
+  },
+  "settingsNewPwTooShort": {
+    "message": "Uus ülemparool peab olema vähemalt 12 märki."
+  },
+  "settingsNewPwMismatch": {
+    "message": "Uued paroolid ei ühti."
+  },
+  "settingsRekeySuccess": {
+    "message": "Ülemparool uuendati ja hoidla krüpteeriti uuesti."
+  },
+  "settingsResetMsg": {
+    "message": "Brauseri krüpteeritud vahemälu ja seanss kustutatakse. Kaugsalvestuses (GitHub, GitLab, WebDAV või Lauaarvuti) olevat hoidlat ei kustutata; kohaliku hoidla kirjed kustutatakse jäädavalt."
+  },
+  "settingsResetConfirm": {
+    "message": "Lähtesta seade"
+  },
+  "settingsLocalVault": {
+    "message": "Kohalik hoidla"
+  },
+  "settingsTheme": {
+    "message": "Teema"
+  },
+  "settingsThemeAuto": {
+    "message": "Automaatne"
+  },
+  "settingsThemeDark": {
+    "message": "Tume"
+  },
+  "settingsThemeLight": {
+    "message": "Hele"
+  },
+  "settingsAutofill": {
+    "message": "Automaatne täitmine"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Täida sisselogimisandmed"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Täitke salvestatud kasutajanimed ja paroolid kiiresti lehel oleva kaardiga."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "Täida 2FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Soovita ühekordseid koode automaatselt kaheastmelise autentimise väljadel."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "Kopeeri 2FA-kood automaatselt"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "Kopeeri pärast sisselogimise täitmist 2FA-kood lõikelauale, kui see on olemas."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Klõpsa pärast kasutajanime ja parooli täitmist automaatselt sisselogimisnuppu."
+  },
+  "settingsAutoSave": {
+    "message": "Automaatne salvestamine"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Näita salvestamise ja uuendamise küsimust"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Küsi salvestamise kohta, kui tuvastatakse uus sisselogimine või parooli muutmine."
+  },
+  "settingsAutoSuggest": {
+    "message": "Paroolisoovitused"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Soovita paroole registreerimisvormides"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Näita uue parooli väljadel tugeva parooli generaatori kaarti."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Kopeeri loodud parool"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Kopeeri lehel oleva generaatori täidetud paroolid automaatselt lõikelauale."
+  },
+  "settingsPasskeys": {
+    "message": "Pääsuvõtmed"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Salvesta pääsuvõtmed"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Paku hoidlasse salvestamist, kui sait soovib luua uue pääsuvõtme."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Logi sisse pääsuvõtmega"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Paku salvestatud pääsuvõtmetega ühe klõpsuga autentimist."
+  },
+  "settingsAppearance": {
+    "message": "Välimus"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Näita saitide ikoone (favicon)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Näita saitide ikoone brauseri kohalikust vahemälust."
+  },
+  "settingsPauseListTitle": {
+    "message": "Pausiloend"
+  },
+  "settingsPauseListSub": {
+    "message": "Domeenid, kus automaatne täitmine, soovitused ja salvestamine ei tööta"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "Lisa domeen"
+  },
+  "settingsRemoveHostAria": {
+    "message": "Eemalda $1"
+  },
+  "settingsShortcuts": {
+    "message": "Kiirklahvid"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Määramata"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Seadista kiirklahvid"
+  },
+  "settingsAutoLock": {
+    "message": "Automaatne lukustus"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "Hoidla jääb lukust lahti, kuni selle lukustate (ka pärast brauseri sulgemist)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "Hoidla lukustub automaatselt pärast määratud tegevusetuse aega."
+  },
+  "settingsAutoLockAria": {
+    "message": "Aeg automaatse lukustuseni"
+  },
+  "settingsClipboardClear": {
+    "message": "Tühjenda lõikelaud automaatselt"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Kopeeritud paroolid ja TOTP-koodid eemaldatakse lõikelaualt aja möödudes."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Aeg lõikelaua tühjendamiseni"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Muuda ülemparooli"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Praegune ülemparool"
+  },
+  "settingsNewMasterPw": {
+    "message": "Uus ülemparool"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Uus parool (uuesti)"
+  },
+  "settingsImportTitle": {
+    "message": "Impordi teisest paroolihaldurist"
+  },
+  "settingsImportDesc": {
+    "message": "Valige eksportfail Proton Passist (CSV või krüpteerimata JSON), Bitwardenist, Chrome'ist / Edge'ist või Open Passwordist. TOTP-koodid ja sildid imporditakse automaatselt."
+  },
+  "settingsChooseFile": {
+    "message": "Vali fail (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Ekspordi hoidla ($1 kirjet)"
+  },
+  "settingsExportDesc": {
+    "message": "Kõik kirjed laaditakse alla krüpteerimata CSV- või JSON-failina. Hoidke faili turvalises kohas."
+  },
+  "settingsDownloadCsv": {
+    "message": "Laadi alla CSV-na"
+  },
+  "settingsDownloadJson": {
+    "message": "Laadi alla JSON-ina"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Salvestus ja sünkroonimine"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "Hoidla saab teisaldada GitHubi, GitLabi, WebDAVi, Lauaarvutisse või kohalikku salvestusse."
+  },
+  "settingsDangerZone": {
+    "message": "Ohutsoon"
+  },
+  "settingsResetDesc": {
+    "message": "Tühjendab brauseri kohaliku vahemälu ja salvestatud seadistuse."
+  },
+  "errMasterPwMin": {
+    "message": "Ülemparool peab olema vähemalt 12 märki."
+  },
+  "errLocalOnlyNew": {
+    "message": "Valikut „See seade” saab kasutada ainult uue hoidla loomisel."
+  },
+  "errNoWriteAccess": {
+    "message": "Sellel kontol pole salvestuskohta kirjutamise õigust."
+  },
+  "errNoWriteAccessNew": {
+    "message": "Sellel kontol pole uude salvestuskohta kirjutamise õigust."
+  },
+  "errTargetVaultExists": {
+    "message": "Valitud salvestuskohas on juba hoidla. Valige tühi hoidla või kaust."
+  },
+  "errEntryNotFound": {
+    "message": "Kirjet ei leitud."
+  },
+  "errTabUrlReadFailed": {
+    "message": "Vahekaardi aadressi ei õnnestunud lugeda. Värskendage lehte ja proovige uuesti."
+  },
+  "errEntrySiteMismatch": {
+    "message": "See kirje ei vasta praeguse saidi aadressile."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "Turvalisuse huvides töötab automaatne täitmine ainult HTTPS-lehtedel."
+  },
+  "errPasskeyNotFound": {
+    "message": "Pääsuvõtit ei leitud."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "See pääsuvõti pole saidi lubatud loendis."
+  },
+  "errPageNotAutofillable": {
+    "message": "Sellel lehel ei saa täita."
+  },
+  "errAutoLockRange": {
+    "message": "Peab olema 0 (väljas) või 1 kuni 240 minutit."
+  },
+  "errClipboardRange": {
+    "message": "Peab olema 0 (väljas) või 10 kuni 300 sekundit."
+  },
+  "errInvalidDomain": {
+    "message": "Sisestage kehtiv domeen (nt example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "Sellel kirjel pole 2FA-d."
+  },
+  "errQrNotFoundInArea": {
+    "message": "Valitud alalt QR-koodi ei leitud."
+  },
+  "errQrCaptureFailed": {
+    "message": "Ekraanipilti ei õnnestunud teha. Klõpsake laienduse ikooni ja proovige uuesti."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "Sellest lehest ei õnnestunud ekraanipilti teha. (Ei tööta Chrome'i sisemistel lehtedel.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "Vigased ekraanipildi andmed."
+  },
+  "errBackgroundNoResponse": {
+    "message": "Taustateenus ei vasta."
+  },
+  "qrPickerTip": {
+    "message": "Klõpsa QR-koodil või joonista ala · Esc tühistamiseks"
+  },
+  "vaultDefaultName": {
+    "message": "Isiklik"
+  },
+  "errVaultDefaultRemove": {
+    "message": "Esimese hoidla saab eemaldada ainult seadme lähtestamisega."
+  },
+  "vaultsTitle": {
+    "message": "Hoidlad"
+  },
+  "vaultsAdd": {
+    "message": "Lisa hoidla"
+  },
+  "vaultsAddHint": {
+    "message": "Ühendage veel üks hoidla, näiteks samas salvestuskohas jagatud meeskonnahoidla."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Hoidla nimi, nt Meeskond"
+  },
+  "vaultsRemove": {
+    "message": "Eemalda sellest seadmest"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "Kas eemaldada „$NAME$” sellest seadmest? Salvestuskohas olevaid andmeid ei kustutata.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Nimeta ümber"
+  },
+  "vaultsNotSetUp": {
+    "message": "Seadistamata"
+  },
+  "vaultsCancelAdd": {
+    "message": "Tühista"
+  },
+  "vaultsActive": {
+    "message": "Aktiivne"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "Otsi kõigist hoidlatest"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "Hoidla vahetamisel jäävad teised lukust lahti ja sisselogimisandmed täidetakse kõigist avatud hoidlatest."
+  },
+  "inlineSaveLogin": {
+    "message": "Salvesta sisselogimine"
+  },
+  "inlineUpdateLogin": {
+    "message": "Uuenda sisselogimist"
+  },
+  "inlineVault": {
+    "message": "Hoidla"
+  },
+  "inlinePasswordLabel": {
+    "message": "Parool"
+  },
+  "inlineMoreOptions": {
+    "message": "Rohkem valikuid"
+  },
+  "vaultsAll": {
+    "message": "Kõik"
+  },
+  "vaultsOpen": {
+    "message": "Lukust lahti"
+  },
+  "vaultsLocked": {
+    "message": "Lukus"
+  },
+  "vaultsCount": {
+    "message": "$1 kirjet"
+  },
+  "vaultsSwitchTo": {
+    "message": "Vaheta"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Selle seadmega ühendatud hoidlad. Uued kirjed lähevad vaikehoidlasse, kui te ei vali teist. Igal hoidlal on oma salvestuskoht ja ülemparool; kõik muud seaded on ühised."
+  },
+  "vaultsBehavior": {
+    "message": "Käitumine"
+  },
+  "vaultsCountDevice": {
+    "message": "Selles seadmes on $1 hoidlat"
+  },
+  "vaultsDefault": {
+    "message": "Vaikimisi"
+  },
+  "vaultsMakeDefault": {
+    "message": "Määra vaikimisi"
+  },
+  "pkSaveTo": {
+    "message": "Salvesta pääsuvõti"
+  },
+  "inlineAccount": {
+    "message": "Konto"
+  },
+  "inlineSite": {
+    "message": "Sait"
+  },
+  "detailEmail": {
+    "message": "E-post"
+  },
+  "editorPasskeysLabel": {
+    "message": "Pääsuvõtmed"
+  },
+  "editorPasskeysHint": {
+    "message": "Eemaldamine jõustub salvestamisel. Lisamiseks avage sait ja looge konto seadetes pääsuvõti; see salvestatakse siia automaatselt."
+  },
+  "editorPasskeysEmpty": {
+    "message": "Sellel kontol pole pääsuvõtmeid"
+  },
+  "editorPasskeyRemove": {
+    "message": "Eemalda pääsuvõti"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "See pääsuvõti ei tööta enam saidil $1 Open Passwordi kaudu. Eemaldage see ka saidi konto seadetest."
+  },
+  "editorPasskeyAdd": {
+    "message": "Ava sait pääsuvõtme lisamiseks"
+  },
+  "emptyVaultTitle": {
+    "message": "Tühjenda hoidla"
+  },
+  "emptyVaultDesc": {
+    "message": "Kustutab jäädavalt kõik hoidla kirjed, ka prügikasti. Ka sünkroonitud salvestuskoht tühjendatakse."
+  },
+  "emptyVaultButton": {
+    "message": "Tühjenda…"
+  },
+  "emptyStepWarn": {
+    "message": "Hoiatus"
+  },
+  "emptyStepName": {
+    "message": "Hoidla nimi"
+  },
+  "emptyStepPassword": {
+    "message": "Ülemparool"
+  },
+  "emptyWarn1": {
+    "message": "Kõik selle hoidla sisselogimised, märkmed, 2FA-koodid ja pääsuvõtmed kustutatakse jäädavalt."
+  },
+  "emptyWarn2": {
+    "message": "Kustutamine sünkroonitakse salvestuskohaga, nii et need kirjed kaotavad ka teised seadmed ja meeskonnaliikmed."
+  },
+  "emptyWarn3": {
+    "message": "Seda ei saa tagasi võtta. Kui võite midagi vajada, eksportige esmalt varukoopia."
+  },
+  "emptyTypeName": {
+    "message": "Jätkamiseks sisestage hoidla nimi: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Kinnitamiseks sisestage hoidla $1 ülemparool."
+  },
+  "emptyNext": {
+    "message": "Edasi"
+  },
+  "emptyConfirm": {
+    "message": "Tühjenda hoidla"
+  },
+  "emptyNameMismatch": {
+    "message": "Hoidla nimi ei ühti."
+  },
+  "emptyVaultDone": {
+    "message": "Hoidla tühjendati."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Värskenda ikoone"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Laadib saitide ikoonid uuesti. Need tulevad Chrome'i vahemälust; kui ikoon ikka puudub, külastage saiti üks kord."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Ikoonid värskendati."
+  },
+  "settingsLanguage": {
+    "message": "Keel"
+  },
+  "settingsLanguageDesc": {
+    "message": "Laienduse liidese keel."
+  },
+  "settingsLanguageAuto": {
+    "message": "Automaatne (brauseri keel)"
+  }
+}

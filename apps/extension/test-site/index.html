@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <title>OP Test Sitesi</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" src="common.js"></script>
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1>Open Password test sitesi</h1>
+    <p class="sub">Eklentinin tüm özelliklerini tek yerden denemek için sahte giriş, kayıt, 2FA ve passkey sayfaları. Hiçbir veri bir sunucuya gitmez; her şey bu tarayıcıda kalır.</p>
+    <div class="grid">
+      <a class="tile" href="signup.html"><b>1 · Kayıt ol</b><span>Form gönderince “Şifre kaydedilsin mi?” kartı</span></a>
+      <a class="tile" href="login.html"><b>2 · Klasik giriş</b><span>Üstte “Giriş yap” kartı, doldurma + otomatik gönderme</span></a>
+      <a class="tile" href="multistep.html"><b>3 · Çok adımlı giriş</b><span>Google gibi: e-posta → İleri → şifre (gizli tuzak alanlı)</span></a>
+      <a class="tile" href="totp.html"><b>4 · 2FA (TOTP)</b><span>QR ile kurulum, ekrandan QR okuma, kod doğrulama</span></a>
+      <a class="tile" href="otp.html"><b>4b · 2FA giriş adımı</b><span>Sağ üstte “123 456” kod kartı, tıklayınca dolar (tek kutu / 6 kutu)</span></a>
+      <a class="tile" href="passkey.html"><b>5 · Passkey</b><span>Kayıt + giriş, imza bu sayfada gerçekten doğrulanır</span></a>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Önerilen sıra</h2>
+    <ol class="steps">
+      <li><b>Kayıt ol</b> sayfasında bir hesap oluştur → kartta <b>Kaydet</b>.</li>
+      <li><b>Klasik giriş</b> ve <b>Çok adımlı giriş</b> sayfalarını aç → üstte çıkan kartta <b>Giriş yap</b>.</li>
+      <li><b>2FA</b> sayfasında eklentide kaydı düzenle → <b>Sayfadaki QR kodu tara</b> → sayfadaki kutuya eklentideki kodu yaz.</li>
+      <li><b>Passkey</b> sayfasında <b>Passkey oluştur</b> → kartta <b>Kaydet</b>; sonra <b>Passkey ile giriş</b>.</li>
+    </ol>
+    <p class="sub" style="margin:0">Not: Eklentinin içerik betikleri yalnızca <code>https://</code> ve <code>http://localhost</code> sayfalarında çalışır, bu yüzden site <code>npm run test-site</code> ile açılır.</p>
+  </div>
+</main>
+</body>
+</html>

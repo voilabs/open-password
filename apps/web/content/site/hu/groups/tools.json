@@ -1,0 +1,279 @@
+{
+  "slug": "tools",
+  "title": "Eszközök",
+  "menuIntro": "Próbáljon ki és teszteljen hitelesítési rendszereket a böngészőjében.",
+  "metaTitle": "Ingyenes hitelesítéstesztelő eszközök | Open Password",
+  "metaDescription": "WebAuthn hozzáférésikulcs-tesztelő, TOTP- és HOTP-kódgenerátor, JWT-dekódoló, PKCE-generátor, PBKDF2-kulcselőállítás, jelszóerősség-ellenőrző és Basic Auth eszközök. Mind a böngészőjében fut, semmi nem kerül elküldésre.",
+  "h1": "Tesztelje a hitelesítést.",
+  "lead": "A hozzáférési kulcsoktól a TOTP-ig, a JWT-től a PKCE-ig próbálja ki egyenként a hitelesítési rendszereket. Minden eszköz a böngészőjében fut, és semmi, amit beír, nem kerül szerverre.",
+  "items": [
+    {
+      "slug": "webauthn-passkey-tester",
+      "title": "WebAuthn hozzáférésikulcs-tesztelő",
+      "short": "Hozzon létre hozzáférési kulcsot, jelentkezzen be, és vizsgálja meg a választ mezőről mezőre.",
+      "metaTitle": "WebAuthn hozzáférésikulcs-tesztelő: regisztráció és bejelentkezés kipróbálása | Open Password",
+      "metaDescription": "Hozzon létre hozzáférési kulcsot WebAuthn segítségével a böngészőjében, és jelentkezzen be vele. Tekintse meg azonnal a clientDataJSON-t, az authenticatorData jelzőket, az algoritmust és a számlálót.",
+      "h1": "Tesztelje a hozzáférési kulcsát.",
+      "lead": "Hozzon létre egy hozzáférési kulcsot az eszközén, majd jelentkezzen be vele. Az eszköz dekódolja a böngésző által visszaadott választ, és minden mezőt elmagyaráz.",
+      "sections": [
+        {
+          "h": "Regisztráció: navigator.credentials.create",
+          "p": "Regisztrációkor a webhely véletlen kihívást (challenge) generál, a böngésző pedig új kulcspárt kér az eszközén lévő hitelesítőtől. A privát kulcs az eszközön marad; csak a nyilvános kulcs és az aláírt adatok kerülnek a webhelyhez."
+        },
+        {
+          "h": "Bejelentkezés: navigator.credentials.get",
+          "p": "Bejelentkezéskor a webhely egy új kihívást küld, és a hitelesítő aláírja azt a privát kulccsal. A webhely a regisztrációkor kapott nyilvános kulccsal ellenőrzi az aláírást. Egyetlen lépésben sem szerepel jelszó."
+        },
+        {
+          "h": "Mit jelentenek a jelzők",
+          "p": "Az authenticatorData mezőben az UP azt jelenti, hogy a felhasználó jelen van, az UV azt, hogy a személyazonosságát ellenőrizték (ujjlenyomat, PIN-kód), a BE és a BS pedig azt, hogy a hozzáférési kulcs biztonsági mentésre alkalmas, illetve biztonsági mentés készült róla, vagyis szinkronizálva van."
+        }
+      ],
+      "faq": [
+        [
+          "Elküldi ez az eszköz bárhová a hozzáférési kulcsomat?",
+          "Nem. A regisztráció és a bejelentkezés teljes egészében a böngészőjében történik, és a válaszok dekódolása csak ezen az oldalon zajlik. Nem történik szerveroldali ellenőrzés."
+        ],
+        [
+          "Hogyan törölhetem a létrehozott teszt hozzáférési kulcsot?",
+          "Ott törölheti, ahol elmentette: a böngészője jelszóbeállításaiban, a telefonja jelszókezelőjében vagy az Open Password széfjében."
+        ],
+        [
+          "Miért kapok hibát?",
+          "A WebAuthn csak HTTPS-en vagy localhoston működik. Ha megszakítja a műveletet, vagy az eszközén nincs hitelesítő, NotAllowedError hibát fog látni."
+        ]
+      ]
+    },
+    {
+      "slug": "totp-generator",
+      "title": "TOTP-kódgenerátor",
+      "short": "Állítson elő és ellenőrizzen 6 jegyű 2FA-kódot egy titkos kulcsból.",
+      "metaTitle": "TOTP-kódgenerátor és teszteszköz (RFC 6238) | Open Password",
+      "metaDescription": "Állítson elő TOTP-kódot Base32 titkos kulcsból vagy otpauth:// hivatkozásból. Módosítsa az időtartamot, a számjegyek számát és az algoritmust, és ellenőrizzen egy kódot. A böngészőjében fut.",
+      "h1": "Állítson elő 2FA-kódokat.",
+      "lead": "Adjon meg egy titkos kulcsot, és az eszköz 30 másodpercenként frissülő TOTP-kódot állít elő. Ideális a saját 2FA-beállítása teszteléséhez.",
+      "sections": [
+        {
+          "h": "Hogyan működik a TOTP",
+          "p": "A TOTP a titkos kulcsot HMAC segítségével kombinálja az aktuális időszelet sorszámával, majd az eredményt 6 számjegyre vágja le. A telefonja és a szerver ugyanazt a kulcsot és ugyanazt az időt ismeri, ezért jutnak ugyanarra a kódra."
+        },
+        {
+          "h": "otpauth:// hivatkozások",
+          "p": "A 2FA beállításakor beolvasott QR-kód valójában egy otpauth:// hivatkozás. Ez tartalmazza a titkos kulcsot, a fióknevet, a számjegyek számát és az időtartamot. Az eszköz közvetlenül be tudja olvasni ezt a hivatkozást."
+        },
+        {
+          "h": "Védje a titkos kulcsát",
+          "p": "Bárki, aki ismeri a titkos kulcsot, elő tudja állítani a kódjait. Ez az eszköz sehová sem küldi el a kulcsot, de a valódi fiókjai kulcsait csak olyan széfben tartsa, amelyben megbízik."
+        }
+      ],
+      "faq": [
+        [
+          "Miért nem egyezik a kódom a telefonomon lévővel?",
+          "Leggyakrabban az eszközök órái térnek el egymástól. Ellenőrizze azt is, hogy az algoritmus, a számjegyek száma és az időtartam megegyezik-e a beállításban szereplőkkel."
+        ],
+        [
+          "Mely algoritmusok támogatottak?",
+          "SHA-1, SHA-256 és SHA-512. A legtöbb webhely SHA-1-et, 6 számjegyet és 30 másodpercet használ."
+        ]
+      ]
+    },
+    {
+      "slug": "hotp-generator",
+      "title": "HOTP-kódgenerátor",
+      "short": "Állítson elő számlálóalapú egyszeri kódokat.",
+      "metaTitle": "HOTP-kódgenerátor (RFC 4226) | Open Password",
+      "metaDescription": "Állítson elő HOTP-kódot titkos kulcsból és számlálóértékből, és listázza a következő kódokat. Teszteljen számlálóalapú egyszeri jelszavakat a böngészőjében.",
+      "h1": "Állítson elő kódokat számlálóval.",
+      "lead": "A HOTP idő helyett számlálót használ. Adja meg a kulcsot és a számlálót, és az eszköz megmutatja az adott számlálóhoz tartozó kódot és a következő néhányat.",
+      "sections": [
+        {
+          "h": "A különbség a HOTP és a TOTP között",
+          "p": "A TOTP 30 másodpercenként változik. A HOTP egy számlálótól függ, amely minden használattal nő, és egy kód mindaddig érvényes marad, amíg fel nem használja."
+        },
+        {
+          "h": "A szinkronizációs ablak",
+          "p": "Valahányszor az eszköz kódot állít elő, a számláló nő, de ha a kódot nem használják fel, a szerver lemaradhat. Ezért a szerverek általában a következő néhány számlálóértéket is elfogadják."
+        },
+        {
+          "h": "Hol használják",
+          "p": "Manapság a HOTP-vel főként hardverkulcsokban és egyes vállalati rendszerekben találkozhat. Maga az algoritmus a TOTP alapja is."
+        }
+      ],
+      "faq": [
+        [
+          "A HOTP vagy a TOTP biztonságosabb?",
+          "Mindkettő ugyanazt a HMAC-alapot használja. A TOTP-kódok gyorsan lejárnak, így egy ellopott kód rövidebb ideig használható fel."
+        ],
+        [
+          "Miért számít a számláló?",
+          "A kód kizárólag a kulcsból és a számlálóból származik. Ugyanaz a számláló mindig ugyanazt a kódot adja."
+        ]
+      ]
+    },
+    {
+      "slug": "jwt-decoder",
+      "title": "JWT-dekódoló",
+      "short": "Olvassa le egy token fejlécét, tartalmát és lejáratát.",
+      "metaTitle": "JWT-dekódoló és HS256-aláírásellenőrző | Open Password",
+      "metaDescription": "Dekódolja egy JSON Web Token fejlécét és tartalmát, alakítsa át az exp, iat és nbf mezőket olvasható dátummá, és ellenőrizzen HS256-aláírást titkos kulccsal. A token sehová sem kerül elküldésre.",
+      "h1": "Nyisson meg és olvasson el egy JWT-t.",
+      "lead": "Illesszen be egy JSON Web Tokent, és tekintse meg külön a fejlécet, a tartalmat és az aláírást. Az időpontok olvasható dátumokká alakulnak, és ha szeretné, ellenőrizheti a HS256-aláírást is.",
+      "sections": [
+        {
+          "h": "Három rész, két pont",
+          "p": "A JWT három, ponttal elválasztott Base64URL részből áll: a fejléc tartalmazza az algoritmust, a tartalom az állításokat (claims), az utolsó rész pedig az első kettőre vonatkozó aláírást."
+        },
+        {
+          "h": "A tartalom nincs titkosítva",
+          "p": "A JWT tartalma csak kódolva van, nem titkosítva. Bárki, aki megszerzi a tokent, el tudja olvasni, ezért soha ne tegyen bele jelszavakat vagy titkokat."
+        },
+        {
+          "h": "Időpontok és az aláírás",
+          "p": "Az exp azt mutatja, mikor jár le a token, az iat azt, mikor állították ki, az nbf pedig azt, mikortól érvényes. Soha ne bízzon meg egy tokenben az aláírás ellenőrzése nélkül."
+        }
+      ],
+      "faq": [
+        [
+          "Elküldi a tokenemet egy szerverre?",
+          "Nem. A dekódolás és az aláírás ellenőrzése a böngészőjében történik, a Web Crypto API segítségével."
+        ],
+        [
+          "Mely aláírásokat tudom ellenőrizni?",
+          "Ez az eszköz HS256, HS384 és HS512 aláírásokat ellenőriz titkos kulccsal. A nyilvános kulcsú aláírásoknál, például az RS256-nál a tartalom csak dekódolásra kerül."
+        ]
+      ]
+    },
+    {
+      "slug": "pkce-generator",
+      "title": "OAuth PKCE-generátor",
+      "short": "Állítson elő egy code_verifier és egy S256 code_challenge párt.",
+      "metaTitle": "OAuth 2.0 PKCE code_verifier és code_challenge generátor | Open Password",
+      "metaDescription": "Állítson elő PKCE code_verifier és S256 code_challenge párt OAuth 2.0-hoz és OpenID Connecthez. Minta hitelesítési URL-lel, a böngészőjében.",
+      "h1": "Állítson elő PKCE-párt.",
+      "lead": "Állítsa elő egyetlen kattintással az OAuth-folyamat teszteléséhez szükséges code_verifier és code_challenge párt, és nézze meg, hogyan kerül be a hitelesítési kérésbe.",
+      "sections": [
+        {
+          "h": "Mit old meg a PKCE",
+          "p": "A PKCE megakadályozza, hogy aki elfogja a hitelesítési kódot, fel tudja használni azt. Az alkalmazás először létrehoz egy titkos verifier értéket, és csak annak hashét teszi bele a kérésbe."
+        },
+        {
+          "h": "Az S256-átalakítás",
+          "p": "A code_challenge a code_verifier SHA-256 hashének Base64URL formája. A kód beváltásakor az alkalmazás elküldi magát a verifiert, a szerver pedig ellenőrzi, hogy a hash megegyezik-e."
+        },
+        {
+          "h": "Új pár minden kéréshez",
+          "p": "A verifiert minden hitelesítési kéréshez újonnan és véletlenszerűen kell előállítani. Ez az eszköz kriptográfiai véletlenszerűséggel generálja, 43 és 128 karakter közötti hosszúságban."
+        }
+      ],
+      "faq": [
+        [
+          "Miért az S256 a plain módszer helyett?",
+          "A plain módszernél a challenge maga a verifier, így átvitel közben látható. Minden esetben az S256-ot érdemes előnyben részesíteni."
+        ],
+        [
+          "A PKCE csak mobilalkalmazásokhoz való?",
+          "Nem. A jelenlegi OAuth-ajánlások minden kliensnél javasolják a PKCE használatát, beleértve a client secrettel rendelkező szerveroldali alkalmazásokat is."
+        ]
+      ]
+    },
+    {
+      "slug": "pbkdf2-key-derivation",
+      "title": "PBKDF2-kulcselőállítás",
+      "short": "Állítson elő kulcsot egy jelszóból, és mérje le a körök hatását.",
+      "metaTitle": "PBKDF2-kulcselőállítás és sebességteszt | Open Password",
+      "metaDescription": "Állítson elő PBKDF2-HMAC-SHA256 kulcsot jelszóból, sóból és körszámból. Mérje le, mennyi ideig tart 600 000 kör az eszközén, és nézze meg, mennyire lassít le egy támadót.",
+      "h1": "Érezze a körök számát.",
+      "lead": "Adjon meg egy jelszót és egy sót, majd válassza ki a körök számát. Az eszköz előállítja a kulcsot, és megméri, mennyi ideig tart az eszközén. Az Open Password ugyanezt teszi 600 000 körrel, amikor megnyitja a széfjét.",
+      "sections": [
+        {
+          "h": "Miért jó, ha lassú",
+          "p": "A PBKDF2 szándékosan ismétli meg sokszor ugyanazt a munkát. Ön észre sem veszi, amikor megnyitja a széfjét, de egy több millió jelszóval próbálkozó támadó számára minden egyes próbálkozás költségessé válik."
+        },
+        {
+          "h": "Mit csinál a só",
+          "p": "A só gondoskodik arról, hogy ugyanaz a jelszó minden széfben más kulcsot eredményezzen. Ez használhatatlanná teszi az előre kiszámított táblázatokat."
+        },
+        {
+          "h": "A körök önmagukban nem elegendőek",
+          "p": "A körök lelassítják a támadást, de nem tudnak megmenteni egy gyenge mesterjelszót. Egy hosszú, kitalálhatatlan mesterjelszó mindig az első védelmi vonal."
+        }
+      ],
+      "faq": [
+        [
+          "Hány kört használjak?",
+          "Az OWASP legalább 600 000 kört javasol a PBKDF2-HMAC-SHA256 esetében. Az Open Password is ezt a számot használja."
+        ],
+        [
+          "Próbáljam ki a valódi mesterjelszavamat ezzel az eszközzel?",
+          "Nincs rá szükség. Bár az eszköz semmit nem küld el, tegye szokásává, hogy nem gépel be valódi jelszavakat teszteszközökbe."
+        ]
+      ]
+    },
+    {
+      "slug": "password-strength-checker",
+      "title": "Jelszóerősség-ellenőrző",
+      "short": "Mérje fel, mennyire ellenálló egy jelszó.",
+      "metaTitle": "Jelszóerősség-ellenőrző: mennyire biztonságos a jelszava? | Open Password",
+      "metaDescription": "Ellenőrizze egy jelszó hosszát, a karakterek változatosságát, az ismétlődéseket és az ismert mintákat, és nézze meg a becsült feltörési időt. A jelszó soha nem hagyja el a böngészőjét.",
+      "h1": "Mennyire erős a jelszava?",
+      "lead": "Gépeljen be egy jelszót, és az eszköz megvizsgálja a hosszát, a karakterek változatosságát, az ismétlődő és egymást követő karaktereket, valamint az ismert mintákat.",
+      "sections": [
+        {
+          "h": "A hossz az első",
+          "p": "Minden egyes további karakter megtöbbszörözi a kipróbálandó lehetőségek számát. Egy 16 karakteres véletlen jelszó sokkal erősebb, mint egy bonyolult 8 karakteres."
+        },
+        {
+          "h": "A minták csökkentik az erősséget",
+          "p": "A 123456, a qwerty, az évszámok és az ismétlődő betűk azok, amikkel a támadók először próbálkoznak. Az eszköz felismeri ezeket a mintákat, és csökkenti a pontszámot."
+        },
+        {
+          "h": "A legjobb: sose kelljen megjegyezni",
+          "p": "Az igazán erős jelszavak véletlenszerűek és megjegyezhetetlenek. A jelszókezelő minden webhelyhez külön véletlenszerű jelszót generál és tárol."
+        }
+      ],
+      "faq": [
+        [
+          "Elküldik bárhová a begépelt jelszót?",
+          "Nem. Minden ellenőrzés ezen az oldalon, az Ön böngészőjében fut."
+        ],
+        [
+          "Pontos a feltörési idő?",
+          "Nem, ez egy durva becslés. A valós idő a támadó hardverétől és attól függ, hogyan tárolja a webhely a jelszót."
+        ]
+      ]
+    },
+    {
+      "slug": "basic-auth-generator",
+      "title": "Basic Auth fejléc",
+      "short": "Állítson elő Authorization fejlécet felhasználónévből és jelszóból.",
+      "metaTitle": "HTTP Basic Auth fejléc-generátor és -dekódoló | Open Password",
+      "metaDescription": "Állítson elő HTTP Basic Authorization fejlécet felhasználónévből és jelszóból, vagy dekódoljon egy meglévőt. curl-példával, a böngészőjében.",
+      "h1": "Készítsen Basic Auth fejlécet.",
+      "lead": "Adjon meg egy felhasználónevet és egy jelszót, és az eszköz megadja az Authorization fejlécet, valamint egy kész curl-parancsot. Meglévő fejlécet is beilleszthet és dekódolhat.",
+      "sections": [
+        {
+          "h": "Egyszerű, de nem titkosított",
+          "p": "A Basic Auth kettősponttal összefűzi a felhasználónevet és a jelszót, majd Base64-gyel kódolja őket. A Base64 nem titkosítás: bárki, aki látja a fejlécet, visszafejtheti."
+        },
+        {
+          "h": "Csak HTTPS felett",
+          "p": "Ezért a Basic Auth-ot csak HTTPS-kapcsolaton keresztül szabad használni. Ellenkező esetben a jelszó egyszerű szövegként olvasható a hálózaton."
+        },
+        {
+          "h": "Hol találkozhat vele",
+          "p": "Tesztkörnyezetek, belső eszközök, egyes API-k és WebDAV-szerverek használnak Basic Auth-ot. Ha teheti, saját jelszava helyett használjon alkalmazásspecifikus jelszót vagy tokent."
+        }
+      ],
+      "faq": [
+        [
+          "Tartalmazhat a felhasználónév kettőspontot?",
+          "Nem. A Basic Auth az első kettőspontnál választja szét az adatokat, így a felhasználónév nem tartalmazhat kettőspontot. A jelszó igen."
+        ],
+        [
+          "Okoznak problémát a nem ASCII karakterek?",
+          "Az eszköz UTF-8 formátumban kódolja a szöveget. A legtöbb modern szerver ezt helyesen olvassa."
+        ]
+      ]
+    }
+  ]
+}

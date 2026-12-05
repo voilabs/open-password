@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "সম্পাদনা"
+  },
+  "genLength": {
+    "message": "দৈর্ঘ্য"
+  },
+  "settingsHeading": {
+    "message": "সেটিংস"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "GitHub সিঙ্ক এবং TOTP সহ ক্লায়েন্ট-সাইড জিরো-নলেজ পাসওয়ার্ড ম্যানেজার।"
+  },
+  "cmdOpenPopup": {
+    "message": "Open Password খুলুন"
+  },
+  "cmdQuickAutofill": {
+    "message": "সক্রিয় ট্যাবে অটোফিল করুন"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — সেটিংস"
+  },
+  "cancel": {
+    "message": "বাতিল"
+  },
+  "ok": {
+    "message": "ঠিক আছে"
+  },
+  "close": {
+    "message": "বন্ধ করুন"
+  },
+  "closeWithEsc": {
+    "message": "বন্ধ করুন (Esc)"
+  },
+  "show": {
+    "message": "দেখান"
+  },
+  "hide": {
+    "message": "লুকান"
+  },
+  "copy": {
+    "message": "কপি করুন"
+  },
+  "copied": {
+    "message": "কপি হয়েছে"
+  },
+  "save": {
+    "message": "সংরক্ষণ করুন"
+  },
+  "update": {
+    "message": "আপডেট করুন"
+  },
+  "edit": {
+    "message": "সম্পাদনা"
+  },
+  "delete": {
+    "message": "মুছুন"
+  },
+  "reset": {
+    "message": "রিসেট"
+  },
+  "unlock": {
+    "message": "আনলক করুন"
+  },
+  "fill": {
+    "message": "পূরণ করুন"
+  },
+  "signIn": {
+    "message": "সাইন ইন"
+  },
+  "useThisPassword": {
+    "message": "এই পাসওয়ার্ড ব্যবহার করুন"
+  },
+  "regenerate": {
+    "message": "পুনরায় তৈরি করুন"
+  },
+  "excludeAmbiguous": {
+    "message": "একই রকম দেখতে অক্ষর বাদ"
+  },
+  "passwordStrengthAria": {
+    "message": "পাসওয়ার্ডের শক্তি: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "খুব দুর্বল"
+  },
+  "strengthWeak": {
+    "message": "দুর্বল"
+  },
+  "strengthMedium": {
+    "message": "মাঝারি"
+  },
+  "strengthStrong": {
+    "message": "শক্তিশালী"
+  },
+  "strengthVeryStrong": {
+    "message": "খুব শক্তিশালী"
+  },
+  "entropyBits": {
+    "message": "~$1 বিট"
+  },
+  "inlineNoFields": {
+    "message": "এই পৃষ্ঠায় পূরণ করার মতো কোনো ফিল্ড পাওয়া যায়নি।"
+  },
+  "inlineFilled": {
+    "message": "পূরণ হয়েছে"
+  },
+  "inlineTotpCopied": {
+    "message": "2FA কোড ক্লিপবোর্ডে কপি হয়েছে"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · আনলক করুন"
+  },
+  "inlineAccountsCount": {
+    "message": "$1টি অ্যাকাউন্ট"
+  },
+  "inlineNoUsername": {
+    "message": "(কোনো ব্যবহারকারীর নাম নেই)"
+  },
+  "inlineHideForSession": {
+    "message": "এই সেশনে $1-এর জন্য দেখাবেন না"
+  },
+  "inlineOtherAccounts": {
+    "message": "অন্যান্য অ্যাকাউন্ট ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "পাসওয়ার্ড আপডেট হয়েছে"
+  },
+  "inlineSavedToVault": {
+    "message": "ভল্টে সংরক্ষিত"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "পাসওয়ার্ড আপডেট করবেন?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "পাসওয়ার্ড সংরক্ষণ করবেন?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "সংরক্ষণের জন্য মাস্টার পাসওয়ার্ড"
+  },
+  "inlineNeverOnSite": {
+    "message": "এই সাইটে কখনো না"
+  },
+  "inlineNotNow": {
+    "message": "এখন না"
+  },
+  "genNoPasswordField": {
+    "message": "পাসওয়ার্ড ফিল্ড পাওয়া যায়নি।"
+  },
+  "genTitle": {
+    "message": "শক্তিশালী পাসওয়ার্ডের পরামর্শ"
+  },
+  "genSubCopy": {
+    "message": "পূরণ করে, ক্লিপবোর্ডে কপি করে এবং সাইন আপের সময় সংরক্ষণ করে"
+  },
+  "genSubNoCopy": {
+    "message": "পূরণ করে এবং সাইন আপের সময় সংরক্ষণ করে"
+  },
+  "genUsePasswordTitle": {
+    "message": "এই পাসওয়ার্ড ব্যবহার করুন"
+  },
+  "genFilled": {
+    "message": "পূরণ হয়েছে"
+  },
+  "genFilledAndCopied": {
+    "message": "পূরণ ও কপি হয়েছে"
+  },
+  "genUse": {
+    "message": "ব্যবহার করুন"
+  },
+  "otpClickToFill": {
+    "message": "পূরণ করতে ক্লিক করুন"
+  },
+  "otpNoCodeField": {
+    "message": "এই পৃষ্ঠায় কোড ফিল্ড পাওয়া যায়নি।"
+  },
+  "otpFilled": {
+    "message": "কোড পূরণ হয়েছে"
+  },
+  "otpTitle": {
+    "message": "টু-ফ্যাক্টর প্রমাণীকরণ কোড"
+  },
+  "otpMasterPwToView": {
+    "message": "কোড দেখতে মাস্টার পাসওয়ার্ড"
+  },
+  "pkSavedToVault": {
+    "message": "পাসকি ভল্টে সংরক্ষিত হয়েছে"
+  },
+  "pkSignedIn": {
+    "message": "পাসকি দিয়ে সাইন ইন হয়েছে"
+  },
+  "pkSavePrompt": {
+    "message": "পাসকি সংরক্ষণ করবেন?"
+  },
+  "pkSignInTitle": {
+    "message": "পাসকি দিয়ে সাইন ইন"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · ভল্ট লক করা আছে"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "মাস্টার পাসওয়ার্ড"
+  },
+  "pkSaveDescription": {
+    "message": "পাসকি এনক্রিপ্ট করে আপনার ভল্টে সংরক্ষণ করা হয় এবং আপনার সব ডিভাইসে সিঙ্ক হয়।"
+  },
+  "pkUseAnotherDevice": {
+    "message": "অন্য ডিভাইস ব্যবহার করুন"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "ভল্টে এই সাইটের কোনো পাসকি নেই।"
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "অন্য ডিভাইস বা নিরাপত্তা কী ব্যবহার করুন"
+  },
+  "totpSecondsLeft": {
+    "message": "$1 সেকেন্ড বাকি"
+  },
+  "totpSecondsShort": {
+    "message": "$1 সে."
+  },
+  "totpCopyCode": {
+    "message": "2FA কোড কপি করুন"
+  },
+  "storageLocalTitle": {
+    "message": "এই ডিভাইস"
+  },
+  "storageLocalSub": {
+    "message": "সিঙ্ক নেই"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "ব্যক্তিগত রিপোজিটরি"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / নিজস্ব সার্ভার"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "ডেস্কটপ"
+  },
+  "storageDesktopSub": {
+    "message": "লোকাল সার্ভার সিঙ্ক"
+  },
+  "storageLocalNotice": {
+    "message": "ভল্ট শুধু এই ব্রাউজারে এনক্রিপ্ট করে রাখা হয়। এটি অন্য ডিভাইসে সিঙ্ক হয় না; ব্রাউজার ডেটা মুছলে ভল্টও মুছে যাবে।"
+  },
+  "storageGithubRepoLabel": {
+    "message": "ব্যক্তিগত রিপোজিটরি"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "ফাইন-গ্রেইনড টোকেন"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: পড়া ও লেখা"
+  },
+  "storageBranchLabel": {
+    "message": "ব্রাঞ্চ"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "GitLab URL"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "ব্যক্তিগত প্রকল্প"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "প্রকল্প অ্যাক্সেস টোকেন"
+  },
+  "storageGitlabTokenHint": {
+    "message": "api স্কোপ, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "ফোল্ডার URL"
+  },
+  "storageUsernameLabel": {
+    "message": "ব্যবহারকারীর নাম"
+  },
+  "storagePasswordLabel": {
+    "message": "পাসওয়ার্ড"
+  },
+  "storageWebdavPassHint": {
+    "message": "সম্ভব হলে অ্যাপ পাসওয়ার্ড"
+  },
+  "storageDesktopNotice": {
+    "message": "ডেস্কটপ অ্যাপ বন্ধ থাকলে লোকাল এনক্রিপ্টেড ক্যাশ দিয়ে কাজ চলে; খুললে স্বয়ংক্রিয়ভাবে সিঙ্ক হয়।"
+  },
+  "storageDesktopUrlLabel": {
+    "message": "লোকাল সার্ভার URL"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "পেয়ারিং টোকেন"
+  },
+  "storageOptionalHint": {
+    "message": "ঐচ্ছিক"
+  },
+  "storageCurrentBadge": {
+    "message": "বর্তমান"
+  },
+  "storageOriginDenied": {
+    "message": "$1-এর জন্য অ্যাক্সেসের অনুমতি দেওয়া হয়নি।"
+  },
+  "storageChangeTitle": {
+    "message": "স্টোরেজ পরিবর্তন"
+  },
+  "storageCurrentLabel": {
+    "message": "বর্তমান:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "ভল্টটি $1-এ সরাবেন?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "সিঙ্ক বন্ধ হবে; ভল্ট শুধু এই ডিভাইসে থাকবে। পুরোনো স্টোরেজের এনক্রিপ্টেড কপি মোছা হবে না।"
+  },
+  "storageMoveRemoteMsg": {
+    "message": "সব এনক্রিপ্টেড এন্ট্রি নতুন স্টোরেজে আপলোড হবে। পুরোনো কপি মোছা হবে না; অন্য ডিভাইসগুলো নতুন স্টোরেজে যুক্ত করতে হবে।"
+  },
+  "storageMoveAction": {
+    "message": "সরান"
+  },
+  "storageMasterPwHint": {
+    "message": "নিশ্চিত করতে"
+  },
+  "storageMoving": {
+    "message": "সরানো হচ্ছে…"
+  },
+  "storageMoveButton": {
+    "message": "ভল্ট সরান"
+  },
+  "resetDeviceTitle": {
+    "message": "এই ডিভাইস রিসেট করবেন?"
+  },
+  "resetDeviceMsg": {
+    "message": "এই ডিভাইসের লোকাল ক্যাশ ও সেটিংস মুছে যাবে। রিমোট স্টোরেজের ভল্টে প্রভাব পড়বে না; একই সেটিংস ও মাস্টার পাসওয়ার্ড দিয়ে আবার যুক্ত হতে পারবেন।"
+  },
+  "vaultLocked": {
+    "message": "ভল্ট লক করা আছে"
+  },
+  "desktopOnline": {
+    "message": "● ডেস্কটপ সার্ভার যুক্ত"
+  },
+  "desktopOffline": {
+    "message": "○ ডেস্কটপ অফলাইন (লোকাল ক্যাশ)"
+  },
+  "derivingKey": {
+    "message": "কী তৈরি হচ্ছে (600,000 PBKDF2 রাউন্ড)…"
+  },
+  "resetThisDevice": {
+    "message": "এই ডিভাইস রিসেট করুন"
+  },
+  "setupPasswordsMismatch": {
+    "message": "পাসওয়ার্ড মিলছে না।"
+  },
+  "setupZeroKnowledge": {
+    "message": "জিরো-নলেজ পাসওয়ার্ড ম্যানেজার"
+  },
+  "setupStorageLocation": {
+    "message": "স্টোরেজের অবস্থান"
+  },
+  "setupCryptoNote": {
+    "message": "সব ডেটা আপনার ডিভাইসে এনক্রিপ্ট হয়।"
+  },
+  "setupTitle": {
+    "message": "$1 সেটআপ"
+  },
+  "setupNewVault": {
+    "message": "নতুন ভল্ট"
+  },
+  "setupExistingVault": {
+    "message": "বিদ্যমান ভল্ট"
+  },
+  "setupMasterPwHint": {
+    "message": "কমপক্ষে 12টি অক্ষর"
+  },
+  "setupMasterPwConfirm": {
+    "message": "মাস্টার পাসওয়ার্ড (আবার)"
+  },
+  "setupMasterPwWarning": {
+    "message": "আপনার মাস্টার পাসওয়ার্ড কোথাও পাঠানো হয় না এবং পুনরুদ্ধার করা যায় না। ভুলে গেলে আপনার ডেটায় প্রবেশ করতে পারবেন না।"
+  },
+  "setupDerivingKey": {
+    "message": "কী তৈরি হচ্ছে…"
+  },
+  "setupCreateVault": {
+    "message": "ভল্ট তৈরি করুন"
+  },
+  "setupConnectVault": {
+    "message": "ভল্টে যুক্ত হন"
+  },
+  "healthTitle": {
+    "message": "পাসওয়ার্ডের স্বাস্থ্য"
+  },
+  "healthAnalyzedCount": {
+    "message": "$1টি এন্ট্রি বিশ্লেষণ করা হয়েছে"
+  },
+  "healthWeakTitle": {
+    "message": "দুর্বল পাসওয়ার্ড ($1)"
+  },
+  "healthNoWeak": {
+    "message": "কোনো দুর্বল পাসওয়ার্ড পাওয়া যায়নি।"
+  },
+  "healthReusedTitle": {
+    "message": "পুনরায় ব্যবহৃত পাসওয়ার্ড ($1টি গ্রুপ)"
+  },
+  "healthNoReused": {
+    "message": "সব পাসওয়ার্ড আলাদা।"
+  },
+  "healthReusedGroupCount": {
+    "message": "$1টি অ্যাকাউন্ট একই পাসওয়ার্ড ব্যবহার করে"
+  },
+  "healthMissing2faTitle": {
+    "message": "2FA অনুপস্থিত ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "সব অ্যাকাউন্টে 2FA বা পাসকি আছে।"
+  },
+  "healthEditArrow": {
+    "message": "সম্পাদনা →"
+  },
+  "editorNotTotpQr": {
+    "message": "পাওয়া QR কোডটি 2FA (otpauth) কোড নয়।"
+  },
+  "editorNoActiveTab": {
+    "message": "সক্রিয় ট্যাব পাওয়া যায়নি।"
+  },
+  "editorTitlePlaceholder": {
+    "message": "শিরোনাম"
+  },
+  "editorRemoveFavorite": {
+    "message": "পছন্দ থেকে সরান"
+  },
+  "editorAddFavorite": {
+    "message": "পছন্দে যোগ করুন"
+  },
+  "editorUsernameLabel": {
+    "message": "ব্যবহারকারীর নাম"
+  },
+  "editorGeneratePassword": {
+    "message": "পাসওয়ার্ড তৈরি করুন"
+  },
+  "editorWebsitesLabel": {
+    "message": "ওয়েবসাইট"
+  },
+  "editorWebsitesHint": {
+    "message": "প্রতি লাইনে একটি ঠিকানা"
+  },
+  "editorTotpLabel": {
+    "message": "টু-ফ্যাক্টর প্রমাণীকরণ"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// বা Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "স্ক্রিন থেকে QR স্ক্যান করুন"
+  },
+  "editorScanQrPage": {
+    "message": "পৃষ্ঠার QR কোড স্ক্যান করুন"
+  },
+  "editorPickQrPage": {
+    "message": "অথবা পৃষ্ঠায় QR বেছে নিন / চারপাশে এলাকা আঁকুন"
+  },
+  "editorNotesLabel": {
+    "message": "নোট"
+  },
+  "editorAddToVault": {
+    "message": "ভল্টে যোগ করুন"
+  },
+  "filterAll": {
+    "message": "সব এন্ট্রি"
+  },
+  "filterFav": {
+    "message": "পছন্দের"
+  },
+  "filterTotp": {
+    "message": "টু-ফ্যাক্টর প্রমাণীকরণ"
+  },
+  "filterTrash": {
+    "message": "ট্র্যাশ"
+  },
+  "sortUpdated": {
+    "message": "সর্বশেষ আপডেট"
+  },
+  "sortTitle": {
+    "message": "নাম অনুযায়ী"
+  },
+  "sortCreated": {
+    "message": "তৈরির তারিখ"
+  },
+  "relJustNow": {
+    "message": "এইমাত্র"
+  },
+  "detailRestore": {
+    "message": "পুনরুদ্ধার"
+  },
+  "detailPermanentDelete": {
+    "message": "স্থায়ীভাবে মুছুন"
+  },
+  "detailMore": {
+    "message": "আরও"
+  },
+  "detailCopyPassword": {
+    "message": "পাসওয়ার্ড কপি করুন"
+  },
+  "detailUsername": {
+    "message": "ব্যবহারকারীর নাম"
+  },
+  "detailPasskey": {
+    "message": "পাসকি"
+  },
+  "detailTotp": {
+    "message": "এককালীন কোড"
+  },
+  "detailPasswordStrength": {
+    "message": "পাসওয়ার্ডের শক্তি"
+  },
+  "detailWebsite": {
+    "message": "ওয়েবসাইট"
+  },
+  "detailOpenInNewTab": {
+    "message": "নতুন ট্যাবে খুলুন"
+  },
+  "detailPasswordHistory": {
+    "message": "পাসওয়ার্ডের ইতিহাস ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "কপি করতে ক্লিক করুন"
+  },
+  "detailLastModified": {
+    "message": "শেষ পরিবর্তন"
+  },
+  "detailCreated": {
+    "message": "তৈরি হয়েছে"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "\"$1\" স্থায়ীভাবে মুছবেন?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "\"$1\" ট্র্যাশে সরাবেন?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "এন্ট্রিটি স্থায়ীভাবে মুছে যাবে। এটি আর ফেরানো যাবে না।"
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "এন্ট্রিটি ট্র্যাশে যাবে; পরে পুনরুদ্ধার বা স্থায়ীভাবে মুছতে পারবেন।"
+  },
+  "vaultMoveToTrashAction": {
+    "message": "ট্র্যাশে সরান"
+  },
+  "ctxFillPage": {
+    "message": "পৃষ্ঠায় পূরণ করুন"
+  },
+  "ctxCopyUsername": {
+    "message": "ব্যবহারকারীর নাম কপি করুন"
+  },
+  "ctxCopyTotp": {
+    "message": "2FA কোড কপি করুন"
+  },
+  "ctxOpenSite": {
+    "message": "সাইট খুলুন"
+  },
+  "vaultNewEntry": {
+    "message": "নতুন এন্ট্রি"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "এন্ট্রি খুঁজুন"
+  },
+  "vaultMenu": {
+    "message": "মেনু"
+  },
+  "vaultDesktopConnected": {
+    "message": "ডেস্কটপ যুক্ত"
+  },
+  "vaultLastSync": {
+    "message": "সর্বশেষ সিঙ্ক $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "এখনো সিঙ্ক হয়নি"
+  },
+  "vaultSyncNow": {
+    "message": "এখনই সিঙ্ক করুন"
+  },
+  "vaultLock": {
+    "message": "লক করুন"
+  },
+  "vaultSettings": {
+    "message": "সেটিংস"
+  },
+  "vaultAutoSubmit": {
+    "message": "পূরণের পর স্বয়ংক্রিয়ভাবে জমা দিন"
+  },
+  "vaultFilterAria": {
+    "message": "ফিল্টার"
+  },
+  "vaultTagsGroup": {
+    "message": "ট্যাগ"
+  },
+  "vaultSortAria": {
+    "message": "সাজান"
+  },
+  "vaultSortTitle": {
+    "message": "সাজান: $1"
+  },
+  "vaultForThisSite": {
+    "message": "এই সাইটের জন্য"
+  },
+  "vaultResultsCount": {
+    "message": "ফলাফল · $1"
+  },
+  "vaultNoMatches": {
+    "message": "মিলে যাওয়া কোনো এন্ট্রি নেই"
+  },
+  "vaultNoEntries": {
+    "message": "এখনো কোনো এন্ট্রি নেই"
+  },
+  "vaultTabGenerator": {
+    "message": "পাসওয়ার্ড তৈরি করুন"
+  },
+  "vaultTabSecurity": {
+    "message": "নিরাপত্তা"
+  },
+  "vaultGenSubtitle": {
+    "message": "আপনার ডিভাইসে ক্রিপ্টোগ্রাফিক র‍্যান্ডমনেস দিয়ে তৈরি"
+  },
+  "vaultSelectEntry": {
+    "message": "একটি এন্ট্রি বেছে নিন"
+  },
+  "vaultOrAddNew": {
+    "message": "অথবা + দিয়ে নতুন যোগ করুন"
+  },
+  "optionsCloseTab": {
+    "message": "ট্যাব বন্ধ করুন"
+  },
+  "settingsBackToVault": {
+    "message": "← ভল্টে ফিরুন"
+  },
+  "settingsTabGeneral": {
+    "message": "সাধারণ"
+  },
+  "settingsTabSecurity": {
+    "message": "নিরাপত্তা"
+  },
+  "settingsTabImport": {
+    "message": "ইমপোর্ট"
+  },
+  "settingsTabExport": {
+    "message": "এক্সপোর্ট"
+  },
+  "settingsTabStorage": {
+    "message": "স্টোরেজ"
+  },
+  "settingsTabDevice": {
+    "message": "ডিভাইস"
+  },
+  "autoLockNever": {
+    "message": "লক না করা পর্যন্ত (বন্ধ)"
+  },
+  "autoLock1m": {
+    "message": "1 মিনিট"
+  },
+  "autoLock5m": {
+    "message": "5 মিনিট"
+  },
+  "autoLock15m": {
+    "message": "15 মিনিট"
+  },
+  "autoLock30m": {
+    "message": "30 মিনিট"
+  },
+  "autoLock60m": {
+    "message": "60 মিনিট"
+  },
+  "clipOff": {
+    "message": "বন্ধ"
+  },
+  "clip15s": {
+    "message": "15 সেকেন্ড"
+  },
+  "clip30s": {
+    "message": "30 সেকেন্ড"
+  },
+  "clip60s": {
+    "message": "60 সেকেন্ড"
+  },
+  "settingsImportEmpty": {
+    "message": "ফাইলে ইমপোর্ট করার মতো কোনো এন্ট্রি নেই।"
+  },
+  "settingsImportSuccess": {
+    "message": "$1টি এন্ট্রি সফলভাবে ইমপোর্ট হয়েছে।"
+  },
+  "settingsNewPwTooShort": {
+    "message": "নতুন মাস্টার পাসওয়ার্ড কমপক্ষে 12 অক্ষরের হতে হবে।"
+  },
+  "settingsNewPwMismatch": {
+    "message": "নতুন পাসওয়ার্ড মিলছে না।"
+  },
+  "settingsRekeySuccess": {
+    "message": "মাস্টার পাসওয়ার্ড আপডেট হয়েছে এবং ভল্ট আবার এনক্রিপ্ট হয়েছে।"
+  },
+  "settingsResetMsg": {
+    "message": "ব্রাউজারের এনক্রিপ্টেড ক্যাশ ও সেশন মুছে যাবে। রিমোট স্টোরেজের (GitHub, GitLab, WebDAV বা ডেস্কটপ) ভল্ট মোছা হবে না; লোকাল ভল্ট হলে এন্ট্রিগুলো স্থায়ীভাবে মুছে যাবে।"
+  },
+  "settingsResetConfirm": {
+    "message": "ডিভাইস রিসেট করুন"
+  },
+  "settingsLocalVault": {
+    "message": "লোকাল ভল্ট"
+  },
+  "settingsTheme": {
+    "message": "থিম"
+  },
+  "settingsThemeAuto": {
+    "message": "স্বয়ংক্রিয়"
+  },
+  "settingsThemeDark": {
+    "message": "গাঢ়"
+  },
+  "settingsThemeLight": {
+    "message": "হালকা"
+  },
+  "settingsAutofill": {
+    "message": "অটোফিল"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "লগইন তথ্য পূরণ করুন"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "পৃষ্ঠার কার্ড দিয়ে সংরক্ষিত ব্যবহারকারীর নাম ও পাসওয়ার্ড দ্রুত পূরণ করুন।"
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "2FA (TOTP) পূরণ করুন"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "টু-ফ্যাক্টর প্রমাণীকরণ ফিল্ডে এককালীন কোড স্বয়ংক্রিয়ভাবে প্রস্তাব করুন।"
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "2FA কোড স্বয়ংক্রিয়ভাবে কপি করুন"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "লগইন পূরণের পর 2FA কোড থাকলে ক্লিপবোর্ডে কপি করুন।"
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "ব্যবহারকারীর নাম ও পাসওয়ার্ড পূরণের পর সাইন-ইন বোতাম স্বয়ংক্রিয়ভাবে চাপুন।"
+  },
+  "settingsAutoSave": {
+    "message": "অটোসেভ"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "সংরক্ষণ ও আপডেটের প্রম্পট দেখান"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "নতুন লগইন বা পাসওয়ার্ড পরিবর্তন শনাক্ত হলে ভল্টে সংরক্ষণের জন্য জিজ্ঞেস করুন।"
+  },
+  "settingsAutoSuggest": {
+    "message": "পাসওয়ার্ড পরামর্শ"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "সাইন-আপ ফর্মে পাসওয়ার্ড প্রস্তাব করুন"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "নতুন পাসওয়ার্ড ফিল্ডে শক্তিশালী পাসওয়ার্ড জেনারেটর কার্ড দেখান।"
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "তৈরি পাসওয়ার্ড কপি করুন"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "পৃষ্ঠার জেনারেটর যে পাসওয়ার্ড পূরণ করে তা স্বয়ংক্রিয়ভাবে ক্লিপবোর্ডে কপি করুন।"
+  },
+  "settingsPasskeys": {
+    "message": "পাসকি"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "পাসকি সংরক্ষণ করুন"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "ওয়েবসাইট নতুন পাসকি তৈরি করতে চাইলে ভল্টে সংরক্ষণের প্রস্তাব দিন।"
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "পাসকি দিয়ে সাইন ইন"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "সংরক্ষিত পাসকি দিয়ে এক ক্লিকে প্রমাণীকরণের প্রস্তাব দিন।"
+  },
+  "settingsAppearance": {
+    "message": "চেহারা"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "সাইট আইকন (favicon) দেখান"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "ব্রাউজারের লোকাল ক্যাশ থেকে সাইট আইকন দেখান।"
+  },
+  "settingsPauseListTitle": {
+    "message": "বিরতি তালিকা"
+  },
+  "settingsPauseListSub": {
+    "message": "যেসব ডোমেনে অটোফিল, পরামর্শ ও অটোসেভ চলবে না"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "ডোমেন যোগ করুন"
+  },
+  "settingsRemoveHostAria": {
+    "message": "$1 সরান"
+  },
+  "settingsShortcuts": {
+    "message": "কিবোর্ড শর্টকাট"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "নির্ধারিত নয়"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "শর্টকাট সেট করুন"
+  },
+  "settingsAutoLock": {
+    "message": "অটো-লক"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "আপনি লক না করা পর্যন্ত ভল্ট খোলা থাকে (ব্রাউজার বন্ধ হলেও)।"
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "নির্ধারিত সময় নিষ্ক্রিয় থাকলে ভল্ট স্বয়ংক্রিয়ভাবে লক হয়।"
+  },
+  "settingsAutoLockAria": {
+    "message": "অটো-লকের সময়"
+  },
+  "settingsClipboardClear": {
+    "message": "ক্লিপবোর্ড স্বয়ংক্রিয়ভাবে মুছুন"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "কপি করা পাসওয়ার্ড বা TOTP কোড সময় শেষ হলে ক্লিপবোর্ড থেকে সরানো হয়।"
+  },
+  "settingsClipboardClearAria": {
+    "message": "ক্লিপবোর্ড মোছার সময়"
+  },
+  "settingsChangeMasterPw": {
+    "message": "মাস্টার পাসওয়ার্ড পরিবর্তন"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "বর্তমান মাস্টার পাসওয়ার্ড"
+  },
+  "settingsNewMasterPw": {
+    "message": "নতুন মাস্টার পাসওয়ার্ড"
+  },
+  "settingsNewPwRepeat": {
+    "message": "নতুন পাসওয়ার্ড (আবার)"
+  },
+  "settingsImportTitle": {
+    "message": "অন্য পাসওয়ার্ড ম্যানেজার থেকে ইমপোর্ট"
+  },
+  "settingsImportDesc": {
+    "message": "Proton Pass (CSV বা এনক্রিপ্ট না করা JSON), Bitwarden, Chrome / Edge বা Open Password-এর এক্সপোর্ট ফাইল বেছে নিন। TOTP কোড ও ট্যাগ স্বয়ংক্রিয়ভাবে ইমপোর্ট হয়।"
+  },
+  "settingsChooseFile": {
+    "message": "ফাইল বেছে নিন (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "ভল্ট এক্সপোর্ট করুন ($1টি এন্ট্রি)"
+  },
+  "settingsExportDesc": {
+    "message": "সব এন্ট্রি এনক্রিপ্ট না করা CSV বা JSON ফাইল হিসেবে ডাউনলোড হয়। ফাইলটি নিরাপদ জায়গায় রাখুন।"
+  },
+  "settingsDownloadCsv": {
+    "message": "CSV হিসেবে ডাউনলোড"
+  },
+  "settingsDownloadJson": {
+    "message": "JSON হিসেবে ডাউনলোড"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "স্টোরেজ ও সিঙ্ক"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "আপনি ভল্টটি GitHub, GitLab, WebDAV, ডেস্কটপ বা লোকাল স্টোরেজে সরাতে পারেন।"
+  },
+  "settingsDangerZone": {
+    "message": "বিপজ্জনক অংশ"
+  },
+  "settingsResetDesc": {
+    "message": "ব্রাউজারের লোকাল ক্যাশ ও সংরক্ষিত কনফিগারেশন মুছে দেয়।"
+  },
+  "errMasterPwMin": {
+    "message": "মাস্টার পাসওয়ার্ড কমপক্ষে 12 অক্ষরের হতে হবে।"
+  },
+  "errLocalOnlyNew": {
+    "message": "\"এই ডিভাইস\" বিকল্পটি শুধু নতুন ভল্ট তৈরির সময় ব্যবহার করা যায়।"
+  },
+  "errNoWriteAccess": {
+    "message": "এই অ্যাকাউন্টের স্টোরেজে লেখার অনুমতি নেই।"
+  },
+  "errNoWriteAccessNew": {
+    "message": "এই অ্যাকাউন্টের নতুন স্টোরেজে লেখার অনুমতি নেই।"
+  },
+  "errTargetVaultExists": {
+    "message": "নির্বাচিত স্টোরেজে আগে থেকেই একটি ভল্ট আছে। একটি খালি রিপোজিটরি বা ফোল্ডার বেছে নিন।"
+  },
+  "errEntryNotFound": {
+    "message": "এন্ট্রি পাওয়া যায়নি।"
+  },
+  "errTabUrlReadFailed": {
+    "message": "ট্যাবের URL পড়া যায়নি। পৃষ্ঠা রিফ্রেশ করে আবার চেষ্টা করুন।"
+  },
+  "errEntrySiteMismatch": {
+    "message": "এই এন্ট্রিটি বর্তমান সাইটের ঠিকানার সাথে মেলে না।"
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "নিরাপত্তার জন্য অটোফিল শুধু HTTPS পৃষ্ঠায় কাজ করে।"
+  },
+  "errPasskeyNotFound": {
+    "message": "পাসকি পাওয়া যায়নি।"
+  },
+  "errPasskeyNotAllowed": {
+    "message": "এই পাসকি সাইটের অনুমোদিত তালিকায় নেই।"
+  },
+  "errPageNotAutofillable": {
+    "message": "এই পৃষ্ঠায় পূরণ করা যায় না।"
+  },
+  "errAutoLockRange": {
+    "message": "0 (বন্ধ) অথবা 1 থেকে 240 মিনিটের মধ্যে হতে হবে।"
+  },
+  "errClipboardRange": {
+    "message": "0 (বন্ধ) অথবা 10 থেকে 300 সেকেন্ডের মধ্যে হতে হবে।"
+  },
+  "errInvalidDomain": {
+    "message": "একটি বৈধ ডোমেন লিখুন (যেমন example.com)।"
+  },
+  "errEntryNoTotp": {
+    "message": "এই এন্ট্রিতে 2FA নেই।"
+  },
+  "errQrNotFoundInArea": {
+    "message": "নির্বাচিত এলাকায় কোনো QR কোড পাওয়া যায়নি।"
+  },
+  "errQrCaptureFailed": {
+    "message": "স্ক্রিনশট নেওয়া যায়নি। এক্সটেনশন আইকনে ক্লিক করে আবার চেষ্টা করুন।"
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "এই পৃষ্ঠার স্ক্রিনশট নেওয়া যায়নি। (Chrome-এর অভ্যন্তরীণ পৃষ্ঠায় কাজ করে না।)"
+  },
+  "errQrInvalidImageData": {
+    "message": "স্ক্রিনশটের ডেটা অবৈধ।"
+  },
+  "errBackgroundNoResponse": {
+    "message": "ব্যাকগ্রাউন্ড সেবা থেকে কোনো সাড়া পাওয়া যায়নি।"
+  },
+  "qrPickerTip": {
+    "message": "QR কোডে ক্লিক করুন বা একটি এলাকা আঁকুন · বাতিল করতে Esc"
+  },
+  "vaultDefaultName": {
+    "message": "ব্যক্তিগত"
+  },
+  "errVaultDefaultRemove": {
+    "message": "প্রথম ভল্টটি শুধু ডিভাইস রিসেট করে সরানো যায়।"
+  },
+  "vaultsTitle": {
+    "message": "ভল্ট"
+  },
+  "vaultsAdd": {
+    "message": "ভল্ট যোগ করুন"
+  },
+  "vaultsAddHint": {
+    "message": "আরেকটি ভল্ট যুক্ত করুন, যেমন একই স্টোরেজে শেয়ার করা টিম ভল্ট।"
+  },
+  "vaultsNamePlaceholder": {
+    "message": "ভল্টের নাম, যেমন টিম"
+  },
+  "vaultsRemove": {
+    "message": "এই ডিভাইস থেকে সরান"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "“$NAME$” এই ডিভাইস থেকে সরাবেন? এর স্টোরেজের ডেটা মোছা হবে না।",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "নাম বদলান"
+  },
+  "vaultsNotSetUp": {
+    "message": "সেট আপ হয়নি"
+  },
+  "vaultsCancelAdd": {
+    "message": "বাতিল"
+  },
+  "vaultsActive": {
+    "message": "সক্রিয়"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "সব ভল্টে খুঁজুন"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "ভল্ট বদলালে অন্যগুলো খোলা থাকে, এবং লগইন সব খোলা ভল্ট থেকে পূরণ হয়।"
+  },
+  "inlineSaveLogin": {
+    "message": "লগইন সংরক্ষণ"
+  },
+  "inlineUpdateLogin": {
+    "message": "লগইন আপডেট"
+  },
+  "inlineVault": {
+    "message": "ভল্ট"
+  },
+  "inlinePasswordLabel": {
+    "message": "পাসওয়ার্ড"
+  },
+  "inlineMoreOptions": {
+    "message": "আরও বিকল্প"
+  },
+  "vaultsAll": {
+    "message": "সব"
+  },
+  "vaultsOpen": {
+    "message": "খোলা"
+  },
+  "vaultsLocked": {
+    "message": "লক করা"
+  },
+  "vaultsCount": {
+    "message": "$1টি আইটেম"
+  },
+  "vaultsSwitchTo": {
+    "message": "বদলান"
+  },
+  "vaultsSettingsDesc": {
+    "message": "এই ডিভাইসে যুক্ত ভল্ট। আপনি অন্যটি না বাছলে নতুন আইটেম ডিফল্ট ভল্টে যায়। প্রতিটি ভল্টের নিজস্ব স্টোরেজ ও মাস্টার পাসওয়ার্ড আছে; বাকি সব সেটিংস সবার জন্য এক।"
+  },
+  "vaultsBehavior": {
+    "message": "আচরণ"
+  },
+  "vaultsCountDevice": {
+    "message": "এই ডিভাইসে $1টি ভল্ট"
+  },
+  "vaultsDefault": {
+    "message": "ডিফল্ট"
+  },
+  "vaultsMakeDefault": {
+    "message": "ডিফল্ট করুন"
+  },
+  "pkSaveTo": {
+    "message": "পাসকি সংরক্ষণ"
+  },
+  "inlineAccount": {
+    "message": "অ্যাকাউন্ট"
+  },
+  "inlineSite": {
+    "message": "সাইট"
+  },
+  "detailEmail": {
+    "message": "ইমেল"
+  },
+  "editorPasskeysLabel": {
+    "message": "পাসকি"
+  },
+  "editorPasskeysHint": {
+    "message": "সংরক্ষণ করলে সরানো কার্যকর হয়। যোগ করতে সাইট খুলে অ্যাকাউন্ট সেটিংসে পাসকি তৈরি করুন; এটি এখানে স্বয়ংক্রিয়ভাবে সংরক্ষিত হবে।"
+  },
+  "editorPasskeysEmpty": {
+    "message": "এই অ্যাকাউন্টে কোনো পাসকি নেই"
+  },
+  "editorPasskeyRemove": {
+    "message": "পাসকি সরান"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "এই পাসকি আর Open Password থেকে $1-এর জন্য কাজ করবে না। সাইটের অ্যাকাউন্ট সেটিংস থেকেও এটি সরান।"
+  },
+  "editorPasskeyAdd": {
+    "message": "পাসকি যোগ করতে সাইট খুলুন"
+  },
+  "emptyVaultTitle": {
+    "message": "ভল্ট খালি করুন"
+  },
+  "emptyVaultDesc": {
+    "message": "ট্র্যাশসহ ভল্টের সব আইটেম স্থায়ীভাবে মুছে দেয়। সিঙ্ক করা স্টোরেজও খালি হয়।"
+  },
+  "emptyVaultButton": {
+    "message": "খালি করুন…"
+  },
+  "emptyStepWarn": {
+    "message": "সতর্কতা"
+  },
+  "emptyStepName": {
+    "message": "ভল্টের নাম"
+  },
+  "emptyStepPassword": {
+    "message": "মাস্টার পাসওয়ার্ড"
+  },
+  "emptyWarn1": {
+    "message": "এই ভল্টের সব লগইন, নোট, 2FA কোড ও পাসকি স্থায়ীভাবে মুছে যাবে।"
+  },
+  "emptyWarn2": {
+    "message": "মোছা স্টোরেজে সিঙ্ক হয়, তাই অন্য ডিভাইস ও টিম সদস্যরাও এই আইটেমগুলো হারাবেন।"
+  },
+  "emptyWarn3": {
+    "message": "এটি আর ফেরানো যাবে না। কিছু দরকার হতে পারলে আগে ব্যাকআপ এক্সপোর্ট করুন।"
+  },
+  "emptyTypeName": {
+    "message": "চালিয়ে যেতে ভল্টের নাম লিখুন: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "নিশ্চিত করতে $1-এর মাস্টার পাসওয়ার্ড লিখুন।"
+  },
+  "emptyNext": {
+    "message": "পরবর্তী"
+  },
+  "emptyConfirm": {
+    "message": "ভল্ট খালি করুন"
+  },
+  "emptyNameMismatch": {
+    "message": "ভল্টের নাম মিলছে না।"
+  },
+  "emptyVaultDone": {
+    "message": "ভল্ট খালি করা হয়েছে।"
+  },
+  "settingsRefreshFavicons": {
+    "message": "ফেভিকন রিফ্রেশ করুন"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "সাইট আইকন আবার লোড করে। আইকন Chrome-এর ক্যাশ থেকে আসে; আইকন এখনো না দেখালে সাইটটি একবার খুলুন।"
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "ফেভিকন রিফ্রেশ হয়েছে।"
+  },
+  "settingsLanguage": {
+    "message": "ভাষা"
+  },
+  "settingsLanguageDesc": {
+    "message": "এক্সটেনশন ইন্টারফেসের ভাষা।"
+  },
+  "settingsLanguageAuto": {
+    "message": "স্বয়ংক্রিয় (ব্রাউজারের ভাষা)"
+  }
+}

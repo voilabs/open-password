@@ -1,0 +1,39 @@
+---
+title: "Wat is een passkey en hoe werkt het? Een korte gids voor inloggen zonder wachtwoord"
+description: "Met een passkey log je in zonder een wachtwoord te typen en ben je beschermd tegen phishing. Zo werkt het, waarom het veiliger is en waar het wordt opgeslagen."
+date: 2026-11-24
+tags: [passkeys, beveiliging, gids]
+---
+
+Passkeys zijn een inlogmethode die is ontwikkeld om wachtwoorden te vervangen. Ze zijn gebaseerd op de WebAuthn-standaard, worden ondersteund door de FIDO Alliance en de grote technologiebedrijven, en veel bekende websites bieden ze al aan.
+
+## In het kort: wat is een passkey?
+
+Een passkey is een digitale sleutel die je voor een site gebruikt **in plaats van een wachtwoord**. Je typt hem niet, onthoudt hem niet en schrijft hem niet op. Wanneer je inlogt, vraagt je apparaat je om te bevestigen met je vingerafdruk, gezichtsherkenning of schermvergrendeling, en de sleutel doet de rest.
+
+## Hoe werkt het?
+
+Een passkey maakt gebruik van asymmetrische cryptografie en bestaat uit twee delen:
+
+- **De publieke sleutel** wordt aan de website gegeven. Zelfs als die uitlekt, is hij op zichzelf waardeloos.
+- **De privésleutel** blijft op je apparaat of in je wachtwoordbeheerder en wordt nooit naar de site verstuurd.
+
+Wanneer je inlogt, stuurt de website een "challenge", je apparaat ondertekent die met de privésleutel en de website controleert de handtekening met de publieke sleutel. Omdat er geen gedeeld geheim is, kan een aanvaller die de database van de site steelt nog steeds niet als jou inloggen.
+
+## Waarom is het veiliger dan een wachtwoord?
+
+1. **Bestand tegen phishing:** een passkey werkt alleen op het domein waarvoor hij is aangemaakt. Je kunt er niet "per ongeluk" een afgeven aan een nepsite.
+2. **Onmogelijk te raden:** er zit niets in dat door een mens is bedacht.
+3. **Nooit hergebruikt:** voor elke site wordt een aparte sleutel aangemaakt.
+
+<Callout>
+Passkeys zijn veel veiliger dan wachtwoorden, maar nog niet elke website ondersteunt ze. We zullen beide dus nog een tijd naast elkaar gebruiken.
+</Callout>
+
+## Waar worden mijn passkeys opgeslagen?
+
+Dat hangt af van de app die je gebruikt. Open Password maakt passkeys aan, logt ermee in en bewaart ze naast je wachtwoorden in dezelfde kluis. De kluis wordt op je apparaat versleuteld en bewaard waar jij kiest: in je browser, in een privérepository op GitHub of GitLab, op je eigen WebDAV-server of in de desktopapp.
+
+## Samenvatting
+
+Een passkey is een wachtwoordloze, phishingbestendige manier om in te loggen. Overstappen op passkeys op sites die dat ondersteunen is een van de eenvoudigste manieren om je accounts veiliger te maken.

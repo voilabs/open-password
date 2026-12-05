@@ -1,0 +1,279 @@
+{
+  "slug": "tools",
+  "title": "Ferramentas",
+  "menuIntro": "Experimente e teste sistemas de autenticação no seu navegador.",
+  "metaTitle": "Ferramentas gratuitas para testar autenticação | Open Password",
+  "metaDescription": "Testador de chaves de acesso WebAuthn, geradores de códigos TOTP e HOTP, decodificador de JWT, gerador PKCE, derivação PBKDF2, força de senha e Basic Auth. Tudo roda no navegador, nada é enviado.",
+  "h1": "Teste a autenticação.",
+  "lead": "Das chaves de acesso ao TOTP, do JWT ao PKCE, experimente sistemas de autenticação um a um. Cada ferramenta roda no seu navegador, e nada do que você digita vai para um servidor.",
+  "items": [
+    {
+      "slug": "webauthn-passkey-tester",
+      "title": "Testador de chaves de acesso WebAuthn",
+      "short": "Crie uma chave de acesso, faça login e examine a resposta campo a campo.",
+      "metaTitle": "Ferramenta de teste WebAuthn: experimente cadastro e login com chave de acesso | Open Password",
+      "metaDescription": "Crie uma chave de acesso com WebAuthn no seu navegador e entre com ela. Veja clientDataJSON, as flags de authenticatorData, o algoritmo e o contador na hora.",
+      "h1": "Teste sua chave de acesso.",
+      "lead": "Crie uma chave de acesso no seu dispositivo e depois entre com ela. A ferramenta decodifica a resposta retornada pelo navegador e explica cada campo.",
+      "sections": [
+        {
+          "h": "Cadastro: navigator.credentials.create",
+          "p": "No cadastro, o site gera um desafio aleatório, e o navegador pede ao autenticador do seu dispositivo um novo par de chaves. A chave privada fica no dispositivo; apenas a chave pública e os dados assinados vão para o site."
+        },
+        {
+          "h": "Login: navigator.credentials.get",
+          "p": "No login, o site envia um novo desafio e o autenticador o assina com a chave privada. O site verifica a assinatura com a chave pública que recebeu no cadastro. Nenhuma senha entra em nenhuma etapa."
+        },
+        {
+          "h": "O que significam as flags",
+          "p": "Em authenticatorData, UP indica que o usuário está presente, UV indica que sua identidade foi verificada (impressão digital, PIN) e BE e BS indicam que a chave de acesso pode ser salva em backup e está sincronizada."
+        }
+      ],
+      "faq": [
+        [
+          "Esta ferramenta envia minha chave de acesso para algum lugar?",
+          "Não. O cadastro e o login acontecem inteiramente no seu navegador, e as respostas são decodificadas apenas nesta página. Nenhuma verificação é feita em servidor."
+        ],
+        [
+          "Como apago a chave de acesso de teste que criei?",
+          "Você pode apagá-la no lugar onde ela foi salva: nas configurações de senhas do navegador, no gerenciador de senhas do celular ou no seu cofre do Open Password."
+        ],
+        [
+          "Por que recebo um erro?",
+          "O WebAuthn só funciona em HTTPS ou em localhost. Se você cancelar a operação ou seu dispositivo não tiver um autenticador, aparecerá um NotAllowedError."
+        ]
+      ]
+    },
+    {
+      "slug": "totp-generator",
+      "title": "Gerador de códigos TOTP",
+      "short": "Gere e verifique um código 2FA de 6 dígitos a partir de uma chave secreta.",
+      "metaTitle": "Gerador e ferramenta de teste de código TOTP (RFC 6238) | Open Password",
+      "metaDescription": "Gere um código TOTP a partir de uma chave secreta Base32 ou de um link otpauth://. Altere o período, os dígitos e o algoritmo e verifique um código. Roda no seu navegador.",
+      "h1": "Gere códigos 2FA.",
+      "lead": "Digite uma chave secreta e a ferramenta gera um código TOTP que se renova a cada 30 segundos. Ideal para testar sua própria configuração de 2FA.",
+      "sections": [
+        {
+          "h": "Como o TOTP funciona",
+          "p": "O TOTP combina a chave secreta com o número da janela de tempo atual usando HMAC e reduz o resultado para 6 dígitos. Seu celular e o servidor conhecem a mesma chave e a mesma hora, por isso chegam ao mesmo código."
+        },
+        {
+          "h": "Links otpauth://",
+          "p": "O QR code que você escaneia ao configurar o 2FA é, na verdade, um link otpauth://. Ele contém a chave secreta, o nome da conta, o número de dígitos e o período. A ferramenta consegue ler esse link diretamente."
+        },
+        {
+          "h": "Proteja sua chave secreta",
+          "p": "Qualquer pessoa que conheça a chave secreta pode gerar seus códigos. Esta ferramenta não envia a chave para lugar nenhum, mas mantenha as chaves das suas contas reais apenas em um cofre em que você confia."
+        }
+      ],
+      "faq": [
+        [
+          "Por que meu código não bate com o do celular?",
+          "Na maioria das vezes os relógios dos dispositivos estão diferentes. Confira também se o algoritmo, os dígitos e o período são os mesmos da configuração."
+        ],
+        [
+          "Quais algoritmos são suportados?",
+          "SHA-1, SHA-256 e SHA-512. A maioria dos sites usa SHA-1, 6 dígitos e 30 segundos."
+        ]
+      ]
+    },
+    {
+      "slug": "hotp-generator",
+      "title": "Gerador de códigos HOTP",
+      "short": "Gere códigos descartáveis baseados em contador.",
+      "metaTitle": "Gerador de códigos HOTP (RFC 4226) | Open Password",
+      "metaDescription": "Gere um código HOTP a partir de uma chave secreta e de um valor de contador e liste os próximos códigos. Teste senhas descartáveis baseadas em contador no navegador.",
+      "h1": "Gere códigos com contador.",
+      "lead": "O HOTP usa um contador em vez de tempo. Digite a chave e o contador, e a ferramenta mostra o código desse contador e dos próximos.",
+      "sections": [
+        {
+          "h": "A diferença entre HOTP e TOTP",
+          "p": "O TOTP muda a cada 30 segundos. O HOTP depende de um contador que aumenta a cada uso, e um código continua válido até você usá-lo."
+        },
+        {
+          "h": "A janela de sincronização",
+          "p": "Cada vez que o dispositivo gera um código o contador avança, mas se o código não for usado, o servidor pode ficar para trás. Por isso os servidores costumam aceitar também os próximos contadores."
+        },
+        {
+          "h": "Onde é usado",
+          "p": "Hoje você encontra o HOTP principalmente em chaves de hardware e em alguns sistemas corporativos. O próprio algoritmo também é a base do TOTP."
+        }
+      ],
+      "faq": [
+        [
+          "HOTP ou TOTP é mais seguro?",
+          "Ambos usam a mesma base HMAC. Os códigos TOTP expiram rápido, então um código roubado serve por menos tempo."
+        ],
+        [
+          "Por que o contador importa?",
+          "O código é derivado inteiramente da chave e do contador. O mesmo contador sempre gera o mesmo código."
+        ]
+      ]
+    },
+    {
+      "slug": "jwt-decoder",
+      "title": "Decodificador de JWT",
+      "short": "Leia o cabeçalho, o conteúdo e a validade de um token.",
+      "metaTitle": "Decodificador de JWT e verificação de assinatura HS256 | Open Password",
+      "metaDescription": "Decodifique o cabeçalho e o conteúdo de um JSON Web Token, transforme exp, iat e nbf em datas legíveis e verifique uma assinatura HS256 com uma chave secreta. O token não é enviado a lugar nenhum.",
+      "h1": "Abra e leia um JWT.",
+      "lead": "Cole um JSON Web Token e veja o cabeçalho, o conteúdo e a assinatura separados. Os horários viram datas legíveis e, se quiser, você pode verificar a assinatura HS256.",
+      "sections": [
+        {
+          "h": "Três partes, dois pontos",
+          "p": "Um JWT tem três partes em Base64URL separadas por pontos: o cabeçalho guarda o algoritmo, o conteúdo guarda as declarações e a última parte guarda a assinatura sobre as duas primeiras."
+        },
+        {
+          "h": "O conteúdo não é criptografado",
+          "p": "O conteúdo de um JWT é apenas codificado, não criptografado. Qualquer pessoa que obtiver o token consegue lê-lo, então nunca coloque senhas nem segredos lá dentro."
+        },
+        {
+          "h": "Horários e assinatura",
+          "p": "exp mostra quando o token expira, iat quando foi emitido e nbf a partir de quando passa a valer. Nunca confie em um token sem verificar sua assinatura."
+        }
+      ],
+      "faq": [
+        [
+          "Meu token vai para algum servidor?",
+          "Não. A decodificação e a verificação da assinatura acontecem no seu navegador, com a Web Crypto API."
+        ],
+        [
+          "Quais assinaturas posso verificar?",
+          "Esta ferramenta verifica assinaturas HS256, HS384 e HS512 com uma chave secreta. Para assinaturas de chave pública, como RS256, o conteúdo é apenas decodificado."
+        ]
+      ]
+    },
+    {
+      "slug": "pkce-generator",
+      "title": "Gerador PKCE para OAuth",
+      "short": "Gere um code_verifier e um code_challenge S256.",
+      "metaTitle": "Gerador de code verifier e challenge PKCE para OAuth 2.0 | Open Password",
+      "metaDescription": "Gere um code_verifier e um code_challenge S256 para OAuth 2.0 e OpenID Connect. Com exemplo de endereço de autorização, no seu navegador.",
+      "h1": "Gere um par PKCE.",
+      "lead": "Gere o par code_verifier e code_challenge de que você precisa ao testar um fluxo OAuth com um clique e veja como ele entra na requisição de autorização.",
+      "sections": [
+        {
+          "h": "O que o PKCE resolve",
+          "p": "O PKCE impede que alguém que intercepte o código de autorização consiga usá-lo. O aplicativo primeiro gera um verificador secreto e coloca apenas o hash dele na requisição."
+        },
+        {
+          "h": "A transformação S256",
+          "p": "O code_challenge é a forma em Base64URL do hash SHA-256 do code_verifier. Ao trocar o código pelo token, o aplicativo envia o próprio verificador, e o servidor confere se o hash bate."
+        },
+        {
+          "h": "Um novo par para cada requisição",
+          "p": "O verificador deve ser gerado do zero e de forma aleatória para cada requisição de autorização. Esta ferramenta o gera com aleatoriedade criptográfica, entre 43 e 128 caracteres."
+        }
+      ],
+      "faq": [
+        [
+          "Por que S256 em vez do método plain?",
+          "No método plain, o challenge é o próprio verificador e pode ser visto no caminho. O S256 deve ser preferido em todos os casos."
+        ],
+        [
+          "O PKCE serve apenas para aplicativos móveis?",
+          "Não. As recomendações atuais de OAuth orientam usar PKCE em todos os clientes, inclusive em aplicativos no servidor que possuem client secret."
+        ]
+      ]
+    },
+    {
+      "slug": "pbkdf2-key-derivation",
+      "title": "Derivação de chave PBKDF2",
+      "short": "Derive uma chave a partir de uma senha e meça o efeito das rodadas.",
+      "metaTitle": "Derivação de chave PBKDF2 e teste de velocidade | Open Password",
+      "metaDescription": "Derive uma chave PBKDF2-HMAC-SHA256 a partir de uma senha, um sal e um número de rodadas. Meça quanto tempo 600.000 rodadas levam no seu dispositivo e veja o quanto atrasam um atacante.",
+      "h1": "Sinta o peso das rodadas.",
+      "lead": "Digite uma senha e um sal e escolha o número de rodadas. A ferramenta deriva a chave e mede quanto tempo leva no seu dispositivo. O Open Password faz isso com 600.000 rodadas ao abrir o seu cofre.",
+      "sections": [
+        {
+          "h": "Por que ser lento é bom",
+          "p": "O PBKDF2 repete o mesmo trabalho muitas vezes de propósito. Você mal percebe quando abre o cofre, mas para um atacante tentando milhões de senhas cada tentativa fica cara."
+        },
+        {
+          "h": "O que o sal faz",
+          "p": "O sal faz a mesma senha gerar uma chave diferente em cada cofre. Isso torna tabelas pré-calculadas inúteis."
+        },
+        {
+          "h": "Rodadas não bastam",
+          "p": "As rodadas atrasam o ataque, mas não salvam uma senha mestra fraca. Uma senha mestra longa e impossível de adivinhar é sempre a primeira linha de defesa."
+        }
+      ],
+      "faq": [
+        [
+          "Quantas rodadas devo usar?",
+          "A OWASP recomenda pelo menos 600.000 rodadas para PBKDF2-HMAC-SHA256. O Open Password também usa esse número."
+        ],
+        [
+          "Devo testar minha senha mestra real nesta ferramenta?",
+          "Não precisa. Mesmo que a ferramenta não envie nada, crie o hábito de não digitar suas senhas reais em ferramentas de teste."
+        ]
+      ]
+    },
+    {
+      "slug": "password-strength-checker",
+      "title": "Verificador de força de senha",
+      "short": "Meça o quanto uma senha é resistente.",
+      "metaTitle": "Verificador de força de senha: quão segura é sua senha? | Open Password",
+      "metaDescription": "Verifique o tamanho da senha, a variedade de caracteres, repetições e padrões conhecidos, e veja o tempo estimado para quebrar. A senha nunca sai do seu navegador.",
+      "h1": "Quão forte é sua senha?",
+      "lead": "Digite uma senha e a ferramenta verifica o tamanho, a variedade de caracteres, repetições e sequências de caracteres e padrões conhecidos.",
+      "sections": [
+        {
+          "h": "O tamanho vem primeiro",
+          "p": "Cada caractere a mais multiplica o número de possibilidades a testar. Uma senha aleatória de 16 caracteres é muito mais forte do que uma senha complicada de 8."
+        },
+        {
+          "h": "Padrões reduzem a força",
+          "p": "123456, qwerty, anos e letras repetidas são as primeiras coisas que os atacantes testam. A ferramenta encontra esses padrões e reduz a pontuação."
+        },
+        {
+          "h": "O melhor de tudo: nunca decorar",
+          "p": "Senhas realmente fortes são aleatórias e impossíveis de memorizar. Um gerenciador de senhas cria e guarda uma senha aleatória diferente para cada site."
+        }
+      ],
+      "faq": [
+        [
+          "A senha que eu digito é enviada para algum lugar?",
+          "Não. Todas as verificações rodam nesta página, no seu navegador."
+        ],
+        [
+          "O tempo para quebrar é exato?",
+          "Não, é uma estimativa aproximada. O tempo real depende do hardware do atacante e de como o site armazena a senha."
+        ]
+      ]
+    },
+    {
+      "slug": "basic-auth-generator",
+      "title": "Cabeçalho Basic Auth",
+      "short": "Gere um cabeçalho Authorization a partir de usuário e senha.",
+      "metaTitle": "Gerador e decodificador de cabeçalho HTTP Basic Auth | Open Password",
+      "metaDescription": "Gere um cabeçalho HTTP Basic Authorization a partir de um nome de usuário e senha, ou decodifique um existente. Com exemplo em curl, no seu navegador.",
+      "h1": "Monte um cabeçalho Basic Auth.",
+      "lead": "Digite um nome de usuário e uma senha e a ferramenta entrega o cabeçalho Authorization e um comando curl pronto. Você também pode colar um cabeçalho existente e decodificá-lo.",
+      "sections": [
+        {
+          "h": "Simples, mas sem criptografia",
+          "p": "O Basic Auth junta o nome de usuário e a senha com dois-pontos e os codifica em Base64. Base64 não é criptografia: qualquer pessoa que veja o cabeçalho consegue revertê-lo."
+        },
+        {
+          "h": "Somente sobre HTTPS",
+          "p": "Por isso o Basic Auth só deve ser usado em uma conexão HTTPS. Caso contrário, a senha pode ser lida em texto puro na rede."
+        },
+        {
+          "h": "Onde você encontra",
+          "p": "Ambientes de teste, ferramentas internas, algumas APIs e servidores WebDAV usam Basic Auth. Quando puder, use uma senha específica de aplicativo ou um token em vez da sua própria senha."
+        }
+      ],
+      "faq": [
+        [
+          "O nome de usuário pode conter dois-pontos?",
+          "Não. O Basic Auth separa no primeiro dois-pontos, então o nome de usuário não pode ter um. A senha pode."
+        ],
+        [
+          "Caracteres fora do ASCII causam problemas?",
+          "A ferramenta codifica o texto em UTF-8. A maioria dos servidores atuais lê isso corretamente."
+        ]
+      ]
+    }
+  ]
+}

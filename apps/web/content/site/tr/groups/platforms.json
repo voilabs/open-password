@@ -1,0 +1,164 @@
+{
+  "slug": "platforms",
+  "title": "Platformlar",
+  "menuIntro": "Tarayıcıda, telefonda, bilgisayarda.",
+  "metaTitle": "Platformlar: tarayıcı, Android, iOS, masaüstü | Open Password",
+  "metaDescription": "Open Password Chrome, Edge ve Brave eklentisi, Android ve iOS uygulaması, masaüstü uygulaması ve komut satırı aracı olarak çalışır. 52 dilde kullanılabilir.",
+  "h1": "Her yerde yanında.",
+  "lead": "Chrome, Edge ve Brave eklentisi, Android ve iOS uygulaması, Windows, macOS ve Linux için masaüstü uygulaması ve komut satırı. 52 dilde.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "Tarayıcı eklentisi",
+      "short": "Chrome, Edge ve Brave için.",
+      "metaTitle": "Chrome, Edge ve Brave şifre yöneticisi eklentisi | Open Password",
+      "metaDescription": "Open Password tarayıcı eklentisi Chrome, Edge ve Brave'de çalışır. Giriş sayfalarında hesabını doldurur, kayıt formlarında güçlü şifre önerir.",
+      "h1": "Tarayıcında, her girişte.",
+      "lead": "Open Password eklentisi Chrome, Edge ve Brave'de çalışır.",
+      "sections": [
+        {
+          "h": "Giriş ve kayıt sayfalarında",
+          "p": "Eklenti giriş sayfalarında küçük bir kartla hesabını doldurur, yeni girişleri kaydetmeyi önerir ve kayıt formlarında güçlü şifre önerir."
+        },
+        {
+          "h": "Passkey ve 2FA",
+          "p": "Eklenti passkey oluşturur ve onlarla giriş yapar. 2FA kodlarını sayfadaki QR koddan bile ekleyebilir."
+        },
+        {
+          "h": "Kasan nerede dursun",
+          "p": "Eklentiyle kasanı sadece bu tarayıcıda, özel bir depoda ya da kendi WebDAV sunucunda tutabilirsin."
+        }
+      ],
+      "faq": [
+        [
+          "Firefox desteği var mı?",
+          "Şu an eklenti Chrome, Edge ve Brave için."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "Parmak iziyle açılır, otomatik doldurmaya bağlanır.",
+      "metaTitle": "Android şifre yöneticisi | Open Password",
+      "metaDescription": "Open Password Android uygulaması parmak iziyle açılır ve telefonun otomatik doldurma özelliğine bağlanır. Ücretsiz ve açık kaynak.",
+      "h1": "Android'de tek dokunuş.",
+      "lead": "Android uygulaması parmak iziyle açılır ve telefonun otomatik doldurma özelliğine bağlanır.",
+      "sections": [
+        {
+          "h": "Parmak iziyle aç",
+          "p": "Kasanı her seferinde ana parolanı yazmadan, parmak izinle açarsın."
+        },
+        {
+          "h": "Uygulamalarda otomatik doldurma",
+          "p": "Open Password telefonun otomatik doldurma özelliğine bağlanır. Uygulamalardaki giriş ekranlarında da aynı kasayı kullanırsın."
+        },
+        {
+          "h": "Aynı kasa, her cihaz",
+          "p": "Kasanı bir depoda ya da WebDAV sunucusunda tutarsan aynı kasayı bilgisayarında ve telefonunda kullanabilirsin."
+        }
+      ],
+      "faq": [
+        [
+          "Android uygulaması ücretli mi?",
+          "Hayır, ücretsiz ve açık kaynak."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "Face ID ile açılır, otomatik doldurmaya bağlanır.",
+      "metaTitle": "iPhone şifre yöneticisi | Open Password",
+      "metaDescription": "Open Password iOS uygulaması Face ID ile açılır ve iPhone'un otomatik doldurma özelliğine bağlanır. Ücretsiz ve açık kaynak.",
+      "h1": "iPhone'da Face ID ile aç.",
+      "lead": "iOS uygulaması Face ID ile açılır ve telefonun otomatik doldurma özelliğine bağlanır.",
+      "sections": [
+        {
+          "h": "Face ID ile aç",
+          "p": "Kasanı her seferinde ana parolanı yazmadan, Face ID ile açarsın."
+        },
+        {
+          "h": "Uygulamalarda otomatik doldurma",
+          "p": "Open Password iPhone'un otomatik doldurma özelliğine bağlanır; Safari'de ve uygulamalarda aynı kasayı kullanırsın."
+        },
+        {
+          "h": "Aynı kasa, her cihaz",
+          "p": "Kasanı bir depoda ya da WebDAV sunucusunda tutarsan aynı kasayı bilgisayarında ve telefonunda kullanabilirsin."
+        }
+      ],
+      "faq": [
+        [
+          "iOS uygulaması ücretli mi?",
+          "Hayır, ücretsiz ve açık kaynak."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "Masaüstü uygulaması",
+      "short": "Windows, macOS ve Linux. Tepside hazır bekler.",
+      "metaTitle": "Masaüstü şifre yöneticisi: Windows, macOS, Linux | Open Password",
+      "metaDescription": "Open Password masaüstü uygulaması Windows, macOS ve Linux'ta çalışır. Kasanı seçtiğin klasörde, USB bellekte bile tutar; tepside bekler, eklentiye yerel sunucu olur.",
+      "h1": "Bilgisayarında, kendi kasan.",
+      "lead": "Windows, macOS ve Linux için hafif bir uygulama. Kasanı seçtiğin klasörde tutar, tepside bekler, tarayıcı eklentine yerel sunucu olur.",
+      "sections": [
+        {
+          "h": "İstediğin klasörde",
+          "p": "Kasa bilgisayarında, seçtiğin bir klasörde şifreli durur. Bir USB belleği seçersen kasan cebinde gezer."
+        },
+        {
+          "h": "Tepside, bir tık uzakta",
+          "p": "Pencereyi kapatınca tepsiye çekilir. Simgeye tıklayınca telefondaki uygulamanın aynısı küçük bir panel açılır; Windows ile birlikte başlatabilirsin."
+        },
+        {
+          "h": "Eklentiye yerel sunucu",
+          "p": "Uygulama bilgisayarında küçük bir sunucu açar. Tarayıcı eklentisi kasayı oradan okur; istersen bir eşleştirme anahtarıyla kilitlersin."
+        }
+      ],
+      "faq": [
+        [
+          "Masaüstü uygulaması ücretli mi?",
+          "Hayır, ücretsiz ve açık kaynak."
+        ],
+        [
+          "Hangi işletim sistemlerinde çalışır?",
+          "Windows, macOS ve Linux'ta çalışır."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Komut satırı (CLI)",
+      "short": "Terminalde, sunucuda, betiklerde. opw komutu.",
+      "metaTitle": "Komut satırı şifre yöneticisi (CLI) | Open Password",
+      "metaDescription": "Open Password CLI ile kasanı terminalden aç: şifre kopyala, 2FA kodu al, içe ve dışa aktar, sunucuda yerel kasa sunucusu çalıştır. Linux, macOS ve Windows.",
+      "h1": "Terminalde de aynı kasa.",
+      "lead": "opw komutu kasanı terminalden açar. Klavyeyle gezilen bir ekranı, betiklere uygun komutları ve sunucuda çalışan bir kasa sunucusu var.",
+      "sections": [
+        {
+          "h": "Klavyeyle gez",
+          "p": "opw yazınca tam ekran bir arayüz açılır: ara, aç, kopyala. Fare gerekmez, ekran titremez."
+        },
+        {
+          "h": "Betiklere uygun",
+          "p": "opw copy, opw totp, opw export gibi tek satırlık komutlar betiklerde ve sunucularda da çalışır. Birden çok kasa ve uzak depolama destekler."
+        },
+        {
+          "h": "Sunucuda kasa sunucusu",
+          "p": "opw serve, masaüstü uygulamasının sunucusunun aynısını ekransız bir makinede çalıştırır. Eklentin oradan okur."
+        }
+      ],
+      "faq": [
+        [
+          "CLI'ı çalıştırmak için ne gerekir?",
+          "Node.js 22 ya da daha yenisi. Linux, macOS ve Windows'ta çalışır."
+        ],
+        [
+          "CLI ücretli mi?",
+          "Hayır, ücretsiz ve açık kaynak."
+        ]
+      ]
+    }
+  ]
+}

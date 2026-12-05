@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Archiviazione",
+  "menuIntro": "Dove tenere la cassaforte lo scegli tu.",
+  "metaTitle": "Scegli dove tenere la tua cassaforte | Open Password",
+  "metaDescription": "Open Password conserva la cassaforte in questo browser, in un repository GitHub o GitLab privato, sul tuo server WebDAV come Nextcloud o Synology, o nell'app desktop.",
+  "h1": "Dove tenere la cassaforte lo scegli tu.",
+  "lead": "Qualunque cosa scegli, lì arrivano solo file cifrati.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "In questo browser",
+      "short": "Non va da nessuna parte: la cassaforte resta in questo browser.",
+      "metaTitle": "Tenere la cassaforte nel browser | Open Password",
+      "metaDescription": "Open Password può conservare la cassaforte solo in questo browser. La cassaforte non viene inviata da nessuna parte e resta cifrata sul tuo dispositivo.",
+      "h1": "La cassaforte resta solo in questo browser.",
+      "lead": "L'opzione più semplice: la cassaforte non va da nessuna parte e resta cifrata in questo browser.",
+      "sections": [
+        {
+          "h": "Nessuna configurazione",
+          "p": "Non servono account, repository o server. Quando installi l'estensione e imposti la password principale, la cassaforte viene creata in questo browser."
+        },
+        {
+          "h": "A chi è adatta?",
+          "p": "Se lavori su un solo computer e con un solo browser, è l'opzione più semplice."
+        },
+        {
+          "h": "Puoi spostarla più avanti",
+          "p": "Se in futuro vorrai usare la cassaforte anche su altri dispositivi, potrai esportarla e passare a un altro archivio."
+        }
+      ],
+      "faq": [
+        [
+          "La cassaforte nel browser si sincronizza con altri dispositivi?",
+          "Con questa opzione la cassaforte resta solo in questo browser. Per più dispositivi puoi scegliere un repository o un server WebDAV."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub o GitLab",
+      "short": "Nel tuo repository privato.",
+      "metaTitle": "Tenere la cassaforte su GitHub o GitLab | Open Password",
+      "metaDescription": "Open Password può conservare la cassaforte nel tuo repository GitHub o GitLab privato. Nel repository vengono inviati solo file cifrati.",
+      "h1": "La cassaforte, nel tuo repository.",
+      "lead": "Tieni la cassaforte nel tuo repository GitHub o GitLab privato. Lì arrivano solo file cifrati.",
+      "sections": [
+        {
+          "h": "Un posto che usi già",
+          "p": "Molti sviluppatori usano già GitHub o GitLab. Tenere la cassaforte in un repository privato ti permette di spostarla tra i dispositivi senza affidarti a un altro servizio."
+        },
+        {
+          "h": "Nel repository solo file cifrati",
+          "p": "Tutto ciò che va nel repository viene prima cifrato sul tuo dispositivo. Nemmeno chi accede al repository può leggerne il contenuto."
+        },
+        {
+          "h": "Controlla che il repository sia privato",
+          "p": "Anche se i file sono cifrati, ti consigliamo di tenere la cassaforte in un repository privato (private)."
+        }
+      ],
+      "faq": [
+        [
+          "Chi accede al repository può vedere le mie password?",
+          "No. Nel repository vengono inviati solo file cifrati con AES-256-GCM sul tuo dispositivo."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "Il tuo server WebDAV",
+      "short": "Sul tuo server, come Nextcloud o Synology.",
+      "metaTitle": "Tenere la cassaforte su Nextcloud o Synology | Open Password",
+      "metaDescription": "Open Password può conservare la cassaforte sul tuo server WebDAV, come Nextcloud o Synology. Sul server vengono inviati solo file cifrati.",
+      "h1": "La cassaforte, sul tuo server.",
+      "lead": "Usa il tuo server WebDAV, come Nextcloud o Synology. La cassaforte resta interamente sotto il tuo controllo.",
+      "sections": [
+        {
+          "h": "Che cos'è WebDAV?",
+          "p": "WebDAV è uno standard diffuso per leggere e scrivere file su un server. Molti sistemi lo supportano, tra cui Nextcloud e Synology."
+        },
+        {
+          "h": "Il tuo hardware, le tue regole",
+          "p": "La cassaforte sta sul tuo server e non dipendi dall'infrastruttura di una terza azienda."
+        },
+        {
+          "h": "Sul server solo file cifrati",
+          "p": "Anche se il server è tuo, tutto ciò che ci arriva viene prima cifrato sul tuo dispositivo."
+        }
+      ],
+      "faq": [
+        [
+          "Con quali server WebDAV funziona?",
+          "Con i server che supportano WebDAV, come Nextcloud e Synology."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "App desktop",
+      "short": "Nell'app sul tuo computer.",
+      "metaTitle": "Cassaforte di password sul desktop | Open Password",
+      "metaDescription": "Open Password può conservare la cassaforte nell'app desktop sul tuo computer. La cassaforte resta cifrata sul tuo dispositivo.",
+      "h1": "La cassaforte, sul tuo computer.",
+      "lead": "Tieni la cassaforte nell'app desktop di Open Password sul tuo computer.",
+      "sections": [
+        {
+          "h": "Sul tuo computer, cifrata",
+          "p": "L'app desktop conserva la cassaforte sul tuo computer. La cassaforte, come sempre, viene cifrata sul tuo dispositivo."
+        },
+        {
+          "h": "Indipendente dal browser",
+          "p": "La cassaforte non è legata a un solo browser: sta nell'app sul tuo computer."
+        },
+        {
+          "h": "Affiancata alle altre casseforti",
+          "p": "Puoi usare la cassaforte sul desktop insieme alle casseforti che si trovano in altri archivi."
+        }
+      ],
+      "faq": [
+        [
+          "L'app desktop è a pagamento?",
+          "No. Open Password è gratuito e open source."
+        ]
+      ]
+    }
+  ]
+}

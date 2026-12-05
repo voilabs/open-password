@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "Bearbeiten"
+  },
+  "genLength": {
+    "message": "Länge"
+  },
+  "settingsHeading": {
+    "message": "Einstellungen"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Clientseitiger Zero-Knowledge-Passwortmanager mit GitHub-Synchronisierung und TOTP."
+  },
+  "cmdOpenPopup": {
+    "message": "Open Password öffnen"
+  },
+  "cmdQuickAutofill": {
+    "message": "Im aktiven Tab automatisch ausfüllen"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Einstellungen"
+  },
+  "cancel": {
+    "message": "Abbrechen"
+  },
+  "ok": {
+    "message": "OK"
+  },
+  "close": {
+    "message": "Schließen"
+  },
+  "closeWithEsc": {
+    "message": "Schließen (Esc)"
+  },
+  "show": {
+    "message": "Anzeigen"
+  },
+  "hide": {
+    "message": "Ausblenden"
+  },
+  "copy": {
+    "message": "Kopieren"
+  },
+  "copied": {
+    "message": "Kopiert"
+  },
+  "save": {
+    "message": "Speichern"
+  },
+  "update": {
+    "message": "Aktualisieren"
+  },
+  "edit": {
+    "message": "Bearbeiten"
+  },
+  "delete": {
+    "message": "Löschen"
+  },
+  "reset": {
+    "message": "Zurücksetzen"
+  },
+  "unlock": {
+    "message": "Entsperren"
+  },
+  "fill": {
+    "message": "Ausfüllen"
+  },
+  "signIn": {
+    "message": "Anmelden"
+  },
+  "useThisPassword": {
+    "message": "Dieses Passwort verwenden"
+  },
+  "regenerate": {
+    "message": "Neu generieren"
+  },
+  "excludeAmbiguous": {
+    "message": "Keine mehrdeutigen"
+  },
+  "passwordStrengthAria": {
+    "message": "Passwortstärke: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Sehr schwach"
+  },
+  "strengthWeak": {
+    "message": "Schwach"
+  },
+  "strengthMedium": {
+    "message": "Mittel"
+  },
+  "strengthStrong": {
+    "message": "Stark"
+  },
+  "strengthVeryStrong": {
+    "message": "Sehr stark"
+  },
+  "entropyBits": {
+    "message": "~$1 Bit"
+  },
+  "inlineNoFields": {
+    "message": "Keine ausfüllbaren Felder auf dieser Seite gefunden."
+  },
+  "inlineFilled": {
+    "message": "Ausgefüllt"
+  },
+  "inlineTotpCopied": {
+    "message": "2FA-Code in die Zwischenablage kopiert"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · entsperren"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 Konten"
+  },
+  "inlineNoUsername": {
+    "message": "(kein Benutzername)"
+  },
+  "inlineHideForSession": {
+    "message": "In dieser Sitzung nicht für $1 anzeigen"
+  },
+  "inlineOtherAccounts": {
+    "message": "Weitere Konten ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Passwort aktualisiert"
+  },
+  "inlineSavedToVault": {
+    "message": "Im Tresor gespeichert"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Passwort aktualisieren?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Passwort speichern?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Master-Passwort zum Speichern"
+  },
+  "inlineNeverOnSite": {
+    "message": "Nie auf dieser Website"
+  },
+  "inlineNotNow": {
+    "message": "Nicht jetzt"
+  },
+  "genNoPasswordField": {
+    "message": "Passwortfeld nicht gefunden."
+  },
+  "genTitle": {
+    "message": "Vorschlag für starkes Passwort"
+  },
+  "genSubCopy": {
+    "message": "Wird ausgefüllt, kopiert und bei Registrierung gespeichert"
+  },
+  "genSubNoCopy": {
+    "message": "Wird ausgefüllt und bei Registrierung gespeichert"
+  },
+  "genUsePasswordTitle": {
+    "message": "Dieses Passwort verwenden"
+  },
+  "genFilled": {
+    "message": "Ausgefüllt"
+  },
+  "genFilledAndCopied": {
+    "message": "Ausgefüllt und kopiert"
+  },
+  "genUse": {
+    "message": "Verwenden"
+  },
+  "otpClickToFill": {
+    "message": "Zum Ausfüllen klicken"
+  },
+  "otpNoCodeField": {
+    "message": "Kein Codefeld auf dieser Seite gefunden."
+  },
+  "otpFilled": {
+    "message": "Code ausgefüllt"
+  },
+  "otpTitle": {
+    "message": "Zwei-Faktor-Authentifizierungscode"
+  },
+  "otpMasterPwToView": {
+    "message": "Master-Passwort zum Anzeigen"
+  },
+  "pkSavedToVault": {
+    "message": "Passkey im Tresor gespeichert"
+  },
+  "pkSignedIn": {
+    "message": "Mit Passkey angemeldet"
+  },
+  "pkSavePrompt": {
+    "message": "Passkey speichern?"
+  },
+  "pkSignInTitle": {
+    "message": "Mit Passkey anmelden"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · Tresor gesperrt"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Master-Passwort"
+  },
+  "pkSaveDescription": {
+    "message": "Der Passkey wird verschlüsselt im Tresor gespeichert und geräteübergreifend synchronisiert."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Anderes Gerät verwenden"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "Kein Passkey für diese Website im Tresor."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Anderes Gerät oder Sicherheitsschlüssel verwenden"
+  },
+  "totpSecondsLeft": {
+    "message": "Noch $1 Sekunden"
+  },
+  "totpSecondsShort": {
+    "message": "$1 s"
+  },
+  "totpCopyCode": {
+    "message": "2FA-Code kopieren"
+  },
+  "storageLocalTitle": {
+    "message": "Dieses Gerät"
+  },
+  "storageLocalSub": {
+    "message": "Keine Synchronisierung"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Privates Repo"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / selbst gehostet"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Desktop"
+  },
+  "storageDesktopSub": {
+    "message": "Lokaler Server-Sync"
+  },
+  "storageLocalNotice": {
+    "message": "Der Tresor wird verschlüsselt nur in diesem Browser gespeichert. Beim Löschen der Browserdaten geht er verloren."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Privates Repo"
+  },
+  "storageRepoPlaceholder": {
+    "message": "benutzer/tresor"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Fine-grained Token"
+  },
+  "storageGithubTokenHint": {
+    "message": "Inhalte: Lesen & Schreiben"
+  },
+  "storageBranchLabel": {
+    "message": "Branch"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "GitLab-URL"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Privates Projekt"
+  },
+  "storageGitlabProjectHint": {
+    "message": "gruppe/projekt"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Projekt-Zugriffstoken"
+  },
+  "storageGitlabTokenHint": {
+    "message": "api-Umfang, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "Ordner-URL"
+  },
+  "storageUsernameLabel": {
+    "message": "Benutzername"
+  },
+  "storagePasswordLabel": {
+    "message": "Passwort"
+  },
+  "storageWebdavPassHint": {
+    "message": "falls möglich App-Passwort"
+  },
+  "storageDesktopNotice": {
+    "message": "Arbeitet mit dem lokalen verschlüsselten Cache weiter, wenn die Desktop-App geschlossen ist."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "Lokale Server-URL"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Kopplungs-Token"
+  },
+  "storageOptionalHint": {
+    "message": "optional"
+  },
+  "storageCurrentBadge": {
+    "message": "Aktuell"
+  },
+  "storageOriginDenied": {
+    "message": "Zugriffsberechtigung für $1 wurde nicht erteilt."
+  },
+  "storageChangeTitle": {
+    "message": "Speicher ändern"
+  },
+  "storageCurrentLabel": {
+    "message": "Aktuell:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Tresor zu $1-Speicher verschieben?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "Synchronisierung wird deaktiviert; der Tresor bleibt nur auf diesem Gerät."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Alle verschlüsselten Einträge werden hochgeladen. Die alte Kopie bleibt erhalten."
+  },
+  "storageMoveAction": {
+    "message": "Verschieben"
+  },
+  "storageMasterPwHint": {
+    "message": "zur Bestätigung"
+  },
+  "storageMoving": {
+    "message": "Wird verschoben…"
+  },
+  "storageMoveButton": {
+    "message": "Tresor verschieben"
+  },
+  "resetDeviceTitle": {
+    "message": "Dieses Gerät zurücksetzen?"
+  },
+  "resetDeviceMsg": {
+    "message": "Lokaler Cache und Einstellungen auf diesem Gerät werden gelöscht. Der entfernte Tresor bleibt unberührt."
+  },
+  "vaultLocked": {
+    "message": "Tresor gesperrt"
+  },
+  "desktopOnline": {
+    "message": "● Desktop-Server verbunden"
+  },
+  "desktopOffline": {
+    "message": "○ Desktop offline (lokaler Cache)"
+  },
+  "derivingKey": {
+    "message": "Schlüssel wird abgeleitet (600.000 PBKDF2-Runden)…"
+  },
+  "resetThisDevice": {
+    "message": "Dieses Gerät zurücksetzen"
+  },
+  "setupPasswordsMismatch": {
+    "message": "Passwörter stimmen nicht überein."
+  },
+  "setupZeroKnowledge": {
+    "message": "Zero-Knowledge-Passwortmanager"
+  },
+  "setupStorageLocation": {
+    "message": "Speicherort"
+  },
+  "setupCryptoNote": {
+    "message": "Alle Daten werden auf Ihrem Gerät verschlüsselt."
+  },
+  "setupTitle": {
+    "message": "$1-Einrichtung"
+  },
+  "setupNewVault": {
+    "message": "Neuer Tresor"
+  },
+  "setupExistingVault": {
+    "message": "Vorhandener Tresor"
+  },
+  "setupMasterPwHint": {
+    "message": "mindestens 12 Zeichen"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Master-Passwort (wiederholen)"
+  },
+  "setupMasterPwWarning": {
+    "message": "Ihr Master-Passwort wird niemals übertragen und kann nicht wiederhergestellt werden."
+  },
+  "setupDerivingKey": {
+    "message": "Schlüssel wird abgeleitet…"
+  },
+  "setupCreateVault": {
+    "message": "Tresor erstellen"
+  },
+  "setupConnectVault": {
+    "message": "Mit Tresor verbinden"
+  },
+  "healthTitle": {
+    "message": "Passwort-Sicherheit"
+  },
+  "healthAnalyzedCount": {
+    "message": "$1 Einträge mit Passwort analysiert"
+  },
+  "healthWeakTitle": {
+    "message": "Schwache Passwörter ($1)"
+  },
+  "healthNoWeak": {
+    "message": "Keine schwachen Passwörter gefunden."
+  },
+  "healthReusedTitle": {
+    "message": "Wiederverwendete Passwörter ($1 Gruppen)"
+  },
+  "healthNoReused": {
+    "message": "Alle Passwörter sind einzigartig."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 Konten verwenden dasselbe Passwort"
+  },
+  "healthMissing2faTitle": {
+    "message": "Fehlende 2FA (TOTP / Passkey) ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "Alle Konten haben 2FA oder einen Passkey."
+  },
+  "healthEditArrow": {
+    "message": "Bearbeiten →"
+  },
+  "editorNotTotpQr": {
+    "message": "Der gefundene QR-Code ist kein 2FA-Code (otpauth)."
+  },
+  "editorNoActiveTab": {
+    "message": "Aktiver Tab nicht gefunden."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Titel"
+  },
+  "editorRemoveFavorite": {
+    "message": "Aus Favoriten entfernen"
+  },
+  "editorAddFavorite": {
+    "message": "Zu Favoriten hinzufügen"
+  },
+  "editorUsernameLabel": {
+    "message": "Benutzername / E-Mail"
+  },
+  "editorGeneratePassword": {
+    "message": "Passwort generieren"
+  },
+  "editorWebsitesLabel": {
+    "message": "Websites"
+  },
+  "editorWebsitesHint": {
+    "message": "eine Adresse pro Zeile"
+  },
+  "editorTotpLabel": {
+    "message": "Zwei-Faktor-Authentifizierung"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// oder Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "QR vom Bildschirm scannen"
+  },
+  "editorScanQrPage": {
+    "message": "QR-Code auf Seite scannen"
+  },
+  "editorPickQrPage": {
+    "message": "oder QR auf der Seite auswählen / Bereich markieren"
+  },
+  "editorNotesLabel": {
+    "message": "Notizen"
+  },
+  "editorAddToVault": {
+    "message": "Zum Tresor hinzufügen"
+  },
+  "filterAll": {
+    "message": "Alle Einträge"
+  },
+  "filterFav": {
+    "message": "Favoriten"
+  },
+  "filterTotp": {
+    "message": "Zwei-Faktor-Auth"
+  },
+  "filterTrash": {
+    "message": "Papierkorb"
+  },
+  "sortUpdated": {
+    "message": "Zuletzt geändert"
+  },
+  "sortTitle": {
+    "message": "Nach Name"
+  },
+  "sortCreated": {
+    "message": "Erstellt"
+  },
+  "relJustNow": {
+    "message": "gerade eben"
+  },
+  "detailRestore": {
+    "message": "Wiederherstellen"
+  },
+  "detailPermanentDelete": {
+    "message": "Endgültig löschen"
+  },
+  "detailMore": {
+    "message": "Mehr"
+  },
+  "detailCopyPassword": {
+    "message": "Passwort kopieren"
+  },
+  "detailUsername": {
+    "message": "Benutzername"
+  },
+  "detailPasskey": {
+    "message": "Passkey"
+  },
+  "detailTotp": {
+    "message": "Einmalcode"
+  },
+  "detailPasswordStrength": {
+    "message": "Passwortstärke"
+  },
+  "detailWebsite": {
+    "message": "Website"
+  },
+  "detailOpenInNewTab": {
+    "message": "In neuem Tab öffnen"
+  },
+  "detailPasswordHistory": {
+    "message": "Passwortverlauf ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Zum Kopieren klicken"
+  },
+  "detailLastModified": {
+    "message": "Zuletzt geändert"
+  },
+  "detailCreated": {
+    "message": "Erstellt"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "\"$1\" endgültig löschen?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "\"$1\" in den Papierkorb verschieben?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "Der Eintrag wird endgültig gelöscht. Dies kann nicht rückgängig gemacht werden."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "Der Eintrag wird in den Papierkorb verschoben und kann später wiederhergestellt werden."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "In den Papierkorb"
+  },
+  "ctxFillPage": {
+    "message": "Auf Seite ausfüllen"
+  },
+  "ctxCopyUsername": {
+    "message": "Benutzername kopieren"
+  },
+  "ctxCopyTotp": {
+    "message": "2FA-Code kopieren"
+  },
+  "ctxOpenSite": {
+    "message": "Website öffnen"
+  },
+  "vaultNewEntry": {
+    "message": "Neuer Eintrag"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Einträge durchsuchen"
+  },
+  "vaultMenu": {
+    "message": "Menü"
+  },
+  "vaultDesktopConnected": {
+    "message": "Desktop verbunden"
+  },
+  "vaultLastSync": {
+    "message": "Letzte Sync $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Noch nicht synchronisiert"
+  },
+  "vaultSyncNow": {
+    "message": "Jetzt synchronisieren"
+  },
+  "vaultLock": {
+    "message": "Sperren"
+  },
+  "vaultSettings": {
+    "message": "Einstellungen"
+  },
+  "vaultAutoSubmit": {
+    "message": "Nach Ausfüllen automatisch absenden"
+  },
+  "vaultFilterAria": {
+    "message": "Filter"
+  },
+  "vaultTagsGroup": {
+    "message": "Tags"
+  },
+  "vaultSortAria": {
+    "message": "Sortieren"
+  },
+  "vaultSortTitle": {
+    "message": "Sortierung: $1"
+  },
+  "vaultForThisSite": {
+    "message": "Für diese Website"
+  },
+  "vaultResultsCount": {
+    "message": "Ergebnisse · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Keine passenden Einträge"
+  },
+  "vaultNoEntries": {
+    "message": "Noch keine Einträge"
+  },
+  "vaultTabGenerator": {
+    "message": "Passwort generieren"
+  },
+  "vaultTabSecurity": {
+    "message": "Sicherheit"
+  },
+  "vaultGenSubtitle": {
+    "message": "Kryptografisch zufällig auf Ihrem Gerät generiert"
+  },
+  "vaultSelectEntry": {
+    "message": "Eintrag auswählen"
+  },
+  "vaultOrAddNew": {
+    "message": "oder mit + neu hinzufügen"
+  },
+  "optionsCloseTab": {
+    "message": "Tab schließen"
+  },
+  "settingsBackToVault": {
+    "message": "← Zurück zum Tresor"
+  },
+  "settingsTabGeneral": {
+    "message": "Allgemein"
+  },
+  "settingsTabSecurity": {
+    "message": "Sicherheit"
+  },
+  "settingsTabImport": {
+    "message": "Importieren"
+  },
+  "settingsTabExport": {
+    "message": "Exportieren"
+  },
+  "settingsTabStorage": {
+    "message": "Speicher"
+  },
+  "settingsTabDevice": {
+    "message": "Gerät"
+  },
+  "autoLockNever": {
+    "message": "Bis zum Sperren (aus)"
+  },
+  "autoLock1m": {
+    "message": "1 Minute"
+  },
+  "autoLock5m": {
+    "message": "5 Minuten"
+  },
+  "autoLock15m": {
+    "message": "15 Minuten"
+  },
+  "autoLock30m": {
+    "message": "30 Minuten"
+  },
+  "autoLock60m": {
+    "message": "60 Minuten"
+  },
+  "clipOff": {
+    "message": "Aus"
+  },
+  "clip15s": {
+    "message": "15 Sekunden"
+  },
+  "clip30s": {
+    "message": "30 Sekunden"
+  },
+  "clip60s": {
+    "message": "60 Sekunden"
+  },
+  "settingsImportEmpty": {
+    "message": "Keine Einträge zum Importieren gefunden."
+  },
+  "settingsImportSuccess": {
+    "message": "$1 Einträge erfolgreich importiert."
+  },
+  "settingsNewPwTooShort": {
+    "message": "Neues Master-Passwort muss mindestens 12 Zeichen lang sein."
+  },
+  "settingsNewPwMismatch": {
+    "message": "Neue Passwörter stimmen nicht überein."
+  },
+  "settingsRekeySuccess": {
+    "message": "Master-Passwort aktualisiert und Tresor neu verschlüsselt."
+  },
+  "settingsResetMsg": {
+    "message": "Lokaler Cache und Sitzung werden gelöscht. Entfernter Speicher bleibt erhalten."
+  },
+  "settingsResetConfirm": {
+    "message": "Gerät zurücksetzen"
+  },
+  "settingsLocalVault": {
+    "message": "Lokaler Tresor"
+  },
+  "settingsTheme": {
+    "message": "Design"
+  },
+  "settingsThemeAuto": {
+    "message": "Automatisch"
+  },
+  "settingsThemeDark": {
+    "message": "Dunkel"
+  },
+  "settingsThemeLight": {
+    "message": "Hell"
+  },
+  "settingsAutofill": {
+    "message": "AutoFill"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Anmeldedaten ausfüllen"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Benutzernamen und Passwörter schnell über die Inline-Karte ausfüllen."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "2FA (TOTP) ausfüllen"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Einmalcodes in 2FA-Feldern automatisch vorschlagen."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "2FA-Code automatisch kopieren"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "2FA-Code nach dem Ausfüllen in die Zwischenablage kopieren."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Anmelde-Button nach dem Ausfüllen automatisch klicken."
+  },
+  "settingsAutoSave": {
+    "message": "Automatisches Speichern"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Speicher- und Aktualisierungshinweis anzeigen"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Bei neuen Logins oder Passwortänderungen zum Speichern fragen."
+  },
+  "settingsAutoSuggest": {
+    "message": "Passwortvorschläge"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Passwörter bei Registrierung vorschlagen"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Passwort-Generator-Karte bei neuen Passwortfeldern anzeigen."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Generiertes Passwort kopieren"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Ausgefüllte generierte Passwörter automatisch kopieren."
+  },
+  "settingsPasskeys": {
+    "message": "Passkeys"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Passkeys speichern"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Beim Erstellen neuer Passkeys das Speichern im Tresor anbieten."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Mit Passkey anmelden"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Ein-Klick-Anmeldung mit gespeicherten Passkeys anbieten."
+  },
+  "settingsAppearance": {
+    "message": "Erscheinungsbild"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Website-Symbole (Favicons) anzeigen"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Symbole aus dem lokalen Browser-Cache anzeigen."
+  },
+  "settingsPauseListTitle": {
+    "message": "Pausenliste"
+  },
+  "settingsPauseListSub": {
+    "message": "Domains ohne AutoFill, Vorschläge und automatisches Speichern"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://beispiel.de"
+  },
+  "settingsAddDomain": {
+    "message": "Domain hinzufügen"
+  },
+  "settingsRemoveHostAria": {
+    "message": "$1 entfernen"
+  },
+  "settingsShortcuts": {
+    "message": "Tastenkürzel"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Nicht zugewiesen"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Tastenkürzel konfigurieren"
+  },
+  "settingsAutoLock": {
+    "message": "Automatische Sperre"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "Der Tresor bleibt entsperrt, bis Sie ihn sperren."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "Der Tresor wird nach Inaktivität automatisch gesperrt."
+  },
+  "settingsAutoLockAria": {
+    "message": "Dauer bis zur automatischen Sperre"
+  },
+  "settingsClipboardClear": {
+    "message": "Zwischenablage automatisch leeren"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Kopierte Passwörter oder TOTP-Codes werden nach Ablauf gelöscht."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Löschzeit der Zwischenablage"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Master-Passwort ändern"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Aktuelles Master-Passwort"
+  },
+  "settingsNewMasterPw": {
+    "message": "Neues Master-Passwort"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Neues Passwort (wiederholen)"
+  },
+  "settingsImportTitle": {
+    "message": "Aus anderem Passwortmanager importieren"
+  },
+  "settingsImportDesc": {
+    "message": "Wählen Sie Ihre Exportdatei von Proton Pass, Bitwarden, Chrome / Edge oder Open Password."
+  },
+  "settingsChooseFile": {
+    "message": "Datei wählen (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Tresor exportieren ($1 Einträge)"
+  },
+  "settingsExportDesc": {
+    "message": "Alle Einträge werden unverschlüsselt als CSV oder JSON heruntergeladen."
+  },
+  "settingsDownloadCsv": {
+    "message": "Als CSV herunterladen"
+  },
+  "settingsDownloadJson": {
+    "message": "Als JSON herunterladen"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Speicher und Synchronisierung"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "Sie können den Tresor zu GitHub, GitLab, WebDAV, Desktop oder lokal verschieben."
+  },
+  "settingsDangerZone": {
+    "message": "Gefahrenbereich"
+  },
+  "settingsResetDesc": {
+    "message": "Löscht lokalen Cache und gespeicherte Konfiguration im Browser."
+  },
+  "errMasterPwMin": {
+    "message": "Master-Passwort muss mindestens 12 Zeichen lang sein."
+  },
+  "errLocalOnlyNew": {
+    "message": "\"Dieses Gerät\" kann nur beim Erstellen eines neuen Tresors verwendet werden."
+  },
+  "errNoWriteAccess": {
+    "message": "Dieses Konto hat keine Schreibberechtigung für den Speicher."
+  },
+  "errNoWriteAccessNew": {
+    "message": "Dieses Konto hat keine Schreibberechtigung für den neuen Speicher."
+  },
+  "errTargetVaultExists": {
+    "message": "Im ausgewählten Speicher existiert bereits ein Tresor."
+  },
+  "errEntryNotFound": {
+    "message": "Eintrag nicht gefunden."
+  },
+  "errTabUrlReadFailed": {
+    "message": "Tab-URL konnte nicht gelesen werden. Seite neu laden und erneut versuchen."
+  },
+  "errEntrySiteMismatch": {
+    "message": "Dieser Eintrag stimmt nicht mit der aktuellen Website überein."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "Aus Sicherheitsgründen funktioniert AutoFill nur auf HTTPS-Seiten."
+  },
+  "errPasskeyNotFound": {
+    "message": "Passkey nicht gefunden."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "Dieser Passkey ist auf dieser Website nicht zulässig."
+  },
+  "errPageNotAutofillable": {
+    "message": "Auf dieser Seite kann nicht ausgefüllt werden."
+  },
+  "errAutoLockRange": {
+    "message": "Muss 0 (aus) oder zwischen 1 und 240 Minuten liegen."
+  },
+  "errClipboardRange": {
+    "message": "Muss 0 (aus) oder zwischen 10 und 300 Sekunden liegen."
+  },
+  "errInvalidDomain": {
+    "message": "Gültige Domain eingeben (z. B. beispiel.de)."
+  },
+  "errEntryNoTotp": {
+    "message": "Dieser Eintrag hat keine 2FA."
+  },
+  "errQrNotFoundInArea": {
+    "message": "Kein QR-Code im ausgewählten Bereich gefunden."
+  },
+  "errQrCaptureFailed": {
+    "message": "Screenshot fehlgeschlagen. Auf Erweiterungssymbol klicken und erneut versuchen."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "Screenshot dieser Seite nicht möglich."
+  },
+  "errQrInvalidImageData": {
+    "message": "Ungültige Screenshot-Daten."
+  },
+  "errBackgroundNoResponse": {
+    "message": "Keine Antwort vom Hintergrunddienst erhalten."
+  },
+  "qrPickerTip": {
+    "message": "QR-Code anklicken oder Bereich aufziehen · Esc zum Abbrechen"
+  },
+  "vaultDefaultName": {
+    "message": "Persönlich"
+  },
+  "errVaultDefaultRemove": {
+    "message": "Der erste Tresor kann nur durch Zurücksetzen des Geräts entfernt werden."
+  },
+  "vaultsTitle": {
+    "message": "Tresore"
+  },
+  "vaultsAdd": {
+    "message": "Tresor hinzufügen"
+  },
+  "vaultsAddHint": {
+    "message": "Verbinde einen weiteren Tresor, zum Beispiel einen Team-Tresor im selben Speicher."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Tresorname, z. B. Team"
+  },
+  "vaultsRemove": {
+    "message": "Von diesem Gerät entfernen"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "„$NAME$“ von diesem Gerät entfernen? Die Daten im Speicher werden nicht gelöscht.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Umbenennen"
+  },
+  "vaultsNotSetUp": {
+    "message": "Nicht eingerichtet"
+  },
+  "vaultsCancelAdd": {
+    "message": "Abbrechen"
+  },
+  "vaultsActive": {
+    "message": "Aktiv"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "In allen Tresoren suchen"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "Beim Wechseln bleiben die anderen Tresore entsperrt, und Anmeldungen werden aus allen entsperrten Tresoren ausgefüllt."
+  },
+  "inlineSaveLogin": {
+    "message": "Anmeldung speichern"
+  },
+  "inlineUpdateLogin": {
+    "message": "Anmeldung aktualisieren"
+  },
+  "inlineVault": {
+    "message": "Tresor"
+  },
+  "inlinePasswordLabel": {
+    "message": "Passwort"
+  },
+  "inlineMoreOptions": {
+    "message": "Weitere Optionen"
+  },
+  "vaultsAll": {
+    "message": "Alle"
+  },
+  "vaultsOpen": {
+    "message": "Entsperrt"
+  },
+  "vaultsLocked": {
+    "message": "Gesperrt"
+  },
+  "vaultsCount": {
+    "message": "$1 Einträge"
+  },
+  "vaultsSwitchTo": {
+    "message": "Wechseln"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Mit diesem Gerät verbundene Tresore. Neue Einträge landen im Standardtresor, sofern du keinen anderen wählst. Jeder Tresor hat eigenen Speicher und ein eigenes Master-Passwort; alle anderen Einstellungen sind gemeinsam."
+  },
+  "vaultsBehavior": {
+    "message": "Verhalten"
+  },
+  "vaultsCountDevice": {
+    "message": "$1 Tresore auf diesem Gerät"
+  },
+  "vaultsDefault": {
+    "message": "Standard"
+  },
+  "vaultsMakeDefault": {
+    "message": "Als Standard festlegen"
+  },
+  "pkSaveTo": {
+    "message": "Passkey speichern"
+  },
+  "inlineAccount": {
+    "message": "Konto"
+  },
+  "inlineSite": {
+    "message": "Website"
+  },
+  "detailEmail": {
+    "message": "E-Mail"
+  },
+  "editorPasskeysLabel": {
+    "message": "Passkeys"
+  },
+  "editorPasskeysHint": {
+    "message": "Das Entfernen wird beim Speichern wirksam. Zum Hinzufügen öffne die Website und erstelle in den Kontoeinstellungen einen Passkey; er wird automatisch hier gespeichert."
+  },
+  "editorPasskeysEmpty": {
+    "message": "Keine Passkeys für dieses Konto"
+  },
+  "editorPasskeyRemove": {
+    "message": "Passkey entfernen"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "Dieser Passkey funktioniert für $1 nicht mehr über Open Password. Entferne ihn auch in den Kontoeinstellungen der Website."
+  },
+  "editorPasskeyAdd": {
+    "message": "Website öffnen, um einen Passkey hinzuzufügen"
+  },
+  "emptyVaultTitle": {
+    "message": "Tresor leeren"
+  },
+  "emptyVaultDesc": {
+    "message": "Löscht alle Einträge eines Tresors dauerhaft, einschließlich Papierkorb. Auch der synchronisierte Speicher wird geleert."
+  },
+  "emptyVaultButton": {
+    "message": "Leeren…"
+  },
+  "emptyStepWarn": {
+    "message": "Warnung"
+  },
+  "emptyStepName": {
+    "message": "Tresorname"
+  },
+  "emptyStepPassword": {
+    "message": "Master-Passwort"
+  },
+  "emptyWarn1": {
+    "message": "Alle Anmeldungen, Notizen, 2FA-Codes und Passkeys in diesem Tresor werden dauerhaft gelöscht."
+  },
+  "emptyWarn2": {
+    "message": "Das Löschen wird mit dem Speicher synchronisiert, sodass auch andere Geräte und Teammitglieder diese Einträge verlieren."
+  },
+  "emptyWarn3": {
+    "message": "Dies kann nicht rückgängig gemacht werden. Exportiere vorher eine Sicherung, falls du etwas brauchen könntest."
+  },
+  "emptyTypeName": {
+    "message": "Gib zum Fortfahren den Tresornamen ein: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Gib zur Bestätigung das Master-Passwort von $1 ein."
+  },
+  "emptyNext": {
+    "message": "Weiter"
+  },
+  "emptyConfirm": {
+    "message": "Tresor leeren"
+  },
+  "emptyNameMismatch": {
+    "message": "Der Tresorname stimmt nicht überein."
+  },
+  "emptyVaultDone": {
+    "message": "Der Tresor wurde geleert."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Favicons aktualisieren"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Lädt Website-Symbole neu. Symbole stammen aus dem Chrome-Cache; besuche eine Website einmal, falls ihr Symbol noch fehlt."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Favicons aktualisiert."
+  },
+  "settingsLanguage": {
+    "message": "Sprache"
+  },
+  "settingsLanguageDesc": {
+    "message": "Sprache der Erweiterungsoberfläche."
+  },
+  "settingsLanguageAuto": {
+    "message": "Automatisch (Browsersprache)"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "ప్లాట్‌ఫామ్‌లు",
+  "menuIntro": "బ్రౌజర్‌లో, మీ ఫోన్‌లో, మీ కంప్యూటర్‌లో.",
+  "metaTitle": "ప్లాట్‌ఫామ్‌లు: బ్రౌజర్, Android, iOS, డెస్క్‌టాప్ | Open Password",
+  "metaDescription": "Open Password Chrome, Edge మరియు Brave ఎక్స్‌టెన్షన్‌గా, Android మరియు iOS యాప్‌గా, మరియు డెస్క్‌టాప్ యాప్‌గా నడుస్తుంది. 52 భాషల్లో అందుబాటులో ఉంది.",
+  "h1": "మీరు ఎక్కడ ఉన్నా అక్కడ.",
+  "lead": "Chrome, Edge మరియు Brave ఎక్స్‌టెన్షన్, Android మరియు iOS యాప్, మరియు డెస్క్‌టాప్ యాప్. 52 భాషల్లో.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "బ్రౌజర్ ఎక్స్‌టెన్షన్",
+      "short": "Chrome, Edge మరియు Brave కోసం.",
+      "metaTitle": "Chrome, Edge మరియు Brave పాస్‌వర్డ్ మేనేజర్ ఎక్స్‌టెన్షన్ | Open Password",
+      "metaDescription": "Open Password బ్రౌజర్ ఎక్స్‌టెన్షన్ Chrome, Edge మరియు Braveలో పని చేస్తుంది. ఇది లాగిన్ పేజీలలో మీ ఖాతాను నింపుతుంది మరియు సైన్-అప్ ఫారమ్‌లలో బలమైన పాస్‌వర్డ్‌లను సూచిస్తుంది.",
+      "h1": "మీ బ్రౌజర్‌లో, ప్రతి లాగిన్‌పై.",
+      "lead": "Open Password ఎక్స్‌టెన్షన్ Chrome, Edge మరియు Braveలో పని చేస్తుంది.",
+      "sections": [
+        {
+          "h": "లాగిన్ మరియు సైన్-అప్ పేజీలలో",
+          "p": "లాగిన్ పేజీలలో ఎక్స్‌టెన్షన్ చిన్న కార్డ్‌తో మీ ఖాతాను నింపుతుంది మరియు కొత్త లాగిన్‌లను సేవ్ చేయమని సూచిస్తుంది. సైన్-అప్ ఫారమ్‌లలో బలమైన పాస్‌వర్డ్‌ను సూచిస్తుంది."
+        },
+        {
+          "h": "పాస్‌కీలు మరియు 2FA",
+          "p": "ఎక్స్‌టెన్షన్ పాస్‌కీలను సృష్టిస్తుంది మరియు వాటితో లాగిన్ చేస్తుంది. పేజీలోని QR కోడ్ నుండి 2FA కోడ్‌లను కూడా జోడించగలదు."
+        },
+        {
+          "h": "మీ వాల్ట్ ఎక్కడ ఉంటుంది",
+          "p": "ఎక్స్‌టెన్షన్‌తో మీరు మీ వాల్ట్‌ను ఈ బ్రౌజర్‌లో మాత్రమే, ప్రైవేట్ రిపోజిటరీలో లేదా మీ సొంత WebDAV సర్వర్‌లో ఉంచుకోవచ్చు."
+        }
+      ],
+      "faq": [
+        [
+          "Firefoxకు మద్దతు ఉందా?",
+          "ప్రస్తుతానికి ఎక్స్‌టెన్షన్ Chrome, Edge మరియు Brave కోసం ఉంది."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "వేలిముద్రతో అన్‌లాక్ అవుతుంది మరియు ఆటోఫిల్‌తో కలుస్తుంది.",
+      "metaTitle": "Android పాస్‌వర్డ్ మేనేజర్ | Open Password",
+      "metaDescription": "Open Password Android యాప్ వేలిముద్రతో అన్‌లాక్ అవుతుంది మరియు మీ ఫోన్ ఆటోఫిల్‌తో కలుస్తుంది. ఉచితం మరియు ఓపెన్ సోర్స్.",
+      "h1": "Androidలో ఒక్క టచ్.",
+      "lead": "Android యాప్ వేలిముద్రతో అన్‌లాక్ అవుతుంది మరియు మీ ఫోన్ ఆటోఫిల్‌తో కలుస్తుంది.",
+      "sections": [
+        {
+          "h": "వేలిముద్రతో అన్‌లాక్ చేయండి",
+          "p": "ప్రతిసారీ మీ మాస్టర్ పాస్‌వర్డ్ టైప్ చేయకుండానే, మీ వేలిముద్రతో వాల్ట్‌ను తెరుస్తారు."
+        },
+        {
+          "h": "యాప్‌లలో ఆటోఫిల్",
+          "p": "Open Password మీ ఫోన్ ఆటోఫిల్‌తో కలుస్తుంది. మీరు మీ యాప్‌ల లాగిన్ స్క్రీన్‌లపై కూడా అదే వాల్ట్‌ను ఉపయోగిస్తారు."
+        },
+        {
+          "h": "ప్రతి పరికరంలో అదే వాల్ట్",
+          "p": "మీరు మీ వాల్ట్‌ను రిపోజిటరీలో లేదా WebDAV సర్వర్‌లో ఉంచితే, మీ కంప్యూటర్ మరియు ఫోన్‌లో అదే వాల్ట్‌ను ఉపయోగించవచ్చు."
+        }
+      ],
+      "faq": [
+        [
+          "Android యాప్‌కు ఏదైనా ఖర్చు అవుతుందా?",
+          "లేదు, ఇది ఉచితం మరియు ఓపెన్ సోర్స్."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "Face IDతో అన్‌లాక్ అవుతుంది మరియు ఆటోఫిల్‌తో కలుస్తుంది.",
+      "metaTitle": "iPhone పాస్‌వర్డ్ మేనేజర్ | Open Password",
+      "metaDescription": "Open Password iOS యాప్ Face IDతో అన్‌లాక్ అవుతుంది మరియు iPhone ఆటోఫిల్‌తో కలుస్తుంది. ఉచితం మరియు ఓపెన్ సోర్స్.",
+      "h1": "iPhoneలో Face IDతో అన్‌లాక్ చేయండి.",
+      "lead": "iOS యాప్ Face IDతో అన్‌లాక్ అవుతుంది మరియు మీ ఫోన్ ఆటోఫిల్‌తో కలుస్తుంది.",
+      "sections": [
+        {
+          "h": "Face IDతో అన్‌లాక్ చేయండి",
+          "p": "ప్రతిసారీ మీ మాస్టర్ పాస్‌వర్డ్ టైప్ చేయకుండానే, Face IDతో మీ వాల్ట్‌ను తెరుస్తారు."
+        },
+        {
+          "h": "యాప్‌లలో ఆటోఫిల్",
+          "p": "Open Password iPhone ఆటోఫిల్‌తో కలుస్తుంది. మీరు Safariలో మరియు యాప్‌లలో అదే వాల్ట్‌ను ఉపయోగిస్తారు."
+        },
+        {
+          "h": "ప్రతి పరికరంలో అదే వాల్ట్",
+          "p": "మీరు మీ వాల్ట్‌ను రిపోజిటరీలో లేదా WebDAV సర్వర్‌లో ఉంచితే, మీ కంప్యూటర్ మరియు ఫోన్‌లో అదే వాల్ట్‌ను ఉపయోగించవచ్చు."
+        }
+      ],
+      "faq": [
+        [
+          "iOS యాప్‌కు ఏదైనా ఖర్చు అవుతుందా?",
+          "లేదు, ఇది ఉచితం మరియు ఓపెన్ సోర్స్."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "డెస్క్‌టాప్ యాప్",
+      "short": "మీ వాల్ట్‌ను మీ కంప్యూటర్‌లో ఉంచండి.",
+      "metaTitle": "డెస్క్‌టాప్ పాస్‌వర్డ్ మేనేజర్ యాప్ | Open Password",
+      "metaDescription": "Open Password డెస్క్‌టాప్ యాప్ మీ వాల్ట్‌ను మీ కంప్యూటర్‌లో ఉంచుతుంది. ఉచితం, ఓపెన్ సోర్స్ మరియు సర్వర్ లేనిది.",
+      "h1": "మీ కంప్యూటర్‌లో, మీ సొంత వాల్ట్.",
+      "lead": "డెస్క్‌టాప్ యాప్ మీ వాల్ట్‌ను మీ కంప్యూటర్‌లో ఉంచుతుంది.",
+      "sections": [
+        {
+          "h": "మీ కంప్యూటర్‌లో నిల్వ చేయబడుతుంది",
+          "p": "డెస్క్‌టాప్ యాప్ మీ వాల్ట్‌కు ఒక స్టోరేజ్ ఎంపిక: వాల్ట్ మీ కంప్యూటర్‌లో ఎన్‌క్రిప్ట్ చేయబడి ఉంటుంది."
+        },
+        {
+          "h": "ఇతర వాల్ట్‌లతో పాటుగా",
+          "p": "రిపోజిటరీలో లేదా WebDAV సర్వర్‌లో ఉంచిన వాల్ట్‌లతో పాటు మీ డెస్క్‌టాప్ వాల్ట్‌ను పక్కపక్కనే ఉపయోగించవచ్చు."
+        },
+        {
+          "h": "ఉచితం మరియు ఓపెన్ సోర్స్",
+          "p": "డెస్క్‌టాప్ యాప్ కూడా MIT లైసెన్స్ కలిగి ఉంది; ప్రకటనలు, ట్రాకర్లు మరియు డేటా సేకరణ లేవు."
+        }
+      ],
+      "faq": [
+        [
+          "డెస్క్‌టాప్ యాప్‌కు ఏదైనా ఖర్చు అవుతుందా?",
+          "లేదు, ఇది ఉచితం మరియు ఓపెన్ సోర్స్."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

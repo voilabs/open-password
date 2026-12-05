@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "Editează"
+  },
+  "genLength": {
+    "message": "Lungime"
+  },
+  "settingsHeading": {
+    "message": "Setări"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Manager de parole zero-knowledge pe partea clientului, cu sincronizare GitHub și TOTP."
+  },
+  "cmdOpenPopup": {
+    "message": "Deschide Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "Completare automată în fila activă"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Setări"
+  },
+  "cancel": {
+    "message": "Anulare"
+  },
+  "ok": {
+    "message": "OK"
+  },
+  "close": {
+    "message": "Închide"
+  },
+  "closeWithEsc": {
+    "message": "Închide (Esc)"
+  },
+  "show": {
+    "message": "Afișare"
+  },
+  "hide": {
+    "message": "Ascundere"
+  },
+  "copy": {
+    "message": "Copiere"
+  },
+  "copied": {
+    "message": "Copiat"
+  },
+  "save": {
+    "message": "Salvare"
+  },
+  "update": {
+    "message": "Actualizare"
+  },
+  "edit": {
+    "message": "Editare"
+  },
+  "delete": {
+    "message": "Ștergere"
+  },
+  "reset": {
+    "message": "Resetare"
+  },
+  "unlock": {
+    "message": "Deblocare"
+  },
+  "fill": {
+    "message": "Completează"
+  },
+  "signIn": {
+    "message": "Conectare"
+  },
+  "useThisPassword": {
+    "message": "Folosește această parolă"
+  },
+  "regenerate": {
+    "message": "Regenerează"
+  },
+  "excludeAmbiguous": {
+    "message": "Fără caractere ambigue"
+  },
+  "passwordStrengthAria": {
+    "message": "Puterea parolei: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Foarte slabă"
+  },
+  "strengthWeak": {
+    "message": "Slabă"
+  },
+  "strengthMedium": {
+    "message": "Medie"
+  },
+  "strengthStrong": {
+    "message": "Puternică"
+  },
+  "strengthVeryStrong": {
+    "message": "Foarte puternică"
+  },
+  "entropyBits": {
+    "message": "~$1 biți"
+  },
+  "inlineNoFields": {
+    "message": "Nu s-au găsit câmpuri de completat pe această pagină."
+  },
+  "inlineFilled": {
+    "message": "Completat"
+  },
+  "inlineTotpCopied": {
+    "message": "Codul 2FA a fost copiat în clipboard"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · deblocare"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 conturi"
+  },
+  "inlineNoUsername": {
+    "message": "(fără nume de utilizator)"
+  },
+  "inlineHideForSession": {
+    "message": "Nu afișa pentru $1 în această sesiune"
+  },
+  "inlineOtherAccounts": {
+    "message": "Alte conturi ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Parola a fost actualizată"
+  },
+  "inlineSavedToVault": {
+    "message": "Salvat în seif"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Actualizezi parola?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Salvezi parola?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Parola principală pentru salvare"
+  },
+  "inlineNeverOnSite": {
+    "message": "Niciodată pe acest site"
+  },
+  "inlineNotNow": {
+    "message": "Nu acum"
+  },
+  "genNoPasswordField": {
+    "message": "Câmpul pentru parolă nu a fost găsit."
+  },
+  "genTitle": {
+    "message": "Sugestie de parolă puternică"
+  },
+  "genSubCopy": {
+    "message": "Completează, copiază în clipboard și salvează la înregistrare"
+  },
+  "genSubNoCopy": {
+    "message": "Completează și salvează la înregistrare"
+  },
+  "genUsePasswordTitle": {
+    "message": "Folosește această parolă"
+  },
+  "genFilled": {
+    "message": "Completat"
+  },
+  "genFilledAndCopied": {
+    "message": "Completat și copiat"
+  },
+  "genUse": {
+    "message": "Folosește"
+  },
+  "otpClickToFill": {
+    "message": "Clic pentru completare"
+  },
+  "otpNoCodeField": {
+    "message": "Câmpul pentru cod nu a fost găsit pe pagină."
+  },
+  "otpFilled": {
+    "message": "Cod completat"
+  },
+  "otpTitle": {
+    "message": "Cod de autentificare în doi pași"
+  },
+  "otpMasterPwToView": {
+    "message": "Parola principală pentru a vedea codul"
+  },
+  "pkSavedToVault": {
+    "message": "Cheia de acces a fost salvată în seif"
+  },
+  "pkSignedIn": {
+    "message": "Conectat cu cheie de acces"
+  },
+  "pkSavePrompt": {
+    "message": "Salvezi cheia de acces?"
+  },
+  "pkSignInTitle": {
+    "message": "Conectează-te cu cheie de acces"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · seif blocat"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Parola principală"
+  },
+  "pkSaveDescription": {
+    "message": "Cheia de acces este criptată, salvată în seif și sincronizată pe toate dispozitivele tale."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Folosește alt dispozitiv"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "În seif nu există o cheie de acces pentru acest site."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Folosește alt dispozitiv sau o cheie de securitate"
+  },
+  "totpSecondsLeft": {
+    "message": "$1 secunde rămase"
+  },
+  "totpSecondsShort": {
+    "message": "$1 s"
+  },
+  "totpCopyCode": {
+    "message": "Copiază codul 2FA"
+  },
+  "storageLocalTitle": {
+    "message": "Acest dispozitiv"
+  },
+  "storageLocalSub": {
+    "message": "Fără sincronizare"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Depozit privat"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / server propriu"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Desktop"
+  },
+  "storageDesktopSub": {
+    "message": "Sincronizare cu server local"
+  },
+  "storageLocalNotice": {
+    "message": "Seiful este stocat criptat doar în acest browser. Nu se sincronizează cu alte dispozitive; ștergerea datelor browserului va șterge seiful."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Depozit privat"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Token cu permisiuni detaliate"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: citire și scriere"
+  },
+  "storageBranchLabel": {
+    "message": "Ramură"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "Adresa GitLab"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Proiect privat"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Token de acces la proiect"
+  },
+  "storageGitlabTokenHint": {
+    "message": "domeniu api, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "Adresa dosarului"
+  },
+  "storageUsernameLabel": {
+    "message": "Nume de utilizator"
+  },
+  "storagePasswordLabel": {
+    "message": "Parolă"
+  },
+  "storageWebdavPassHint": {
+    "message": "de preferat o parolă de aplicație"
+  },
+  "storageDesktopNotice": {
+    "message": "Continuă să funcționeze cu memoria cache locală criptată când aplicația desktop e închisă; se sincronizează automat la deschidere."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "Adresa serverului local"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Token de asociere"
+  },
+  "storageOptionalHint": {
+    "message": "opțional"
+  },
+  "storageCurrentBadge": {
+    "message": "Curent"
+  },
+  "storageOriginDenied": {
+    "message": "Permisiunea de acces pentru $1 a fost refuzată."
+  },
+  "storageChangeTitle": {
+    "message": "Schimbă stocarea"
+  },
+  "storageCurrentLabel": {
+    "message": "Curent:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Muți seiful în $1?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "Sincronizarea va fi oprită; seiful va rămâne doar pe acest dispozitiv. Copia criptată din vechea stocare nu va fi ștearsă."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Toate intrările criptate vor fi încărcate în noua stocare. Copia din vechea stocare nu va fi ștearsă; va trebui să conectezi celelalte dispozitive la noua stocare."
+  },
+  "storageMoveAction": {
+    "message": "Mută"
+  },
+  "storageMasterPwHint": {
+    "message": "pentru confirmare"
+  },
+  "storageMoving": {
+    "message": "Se mută…"
+  },
+  "storageMoveButton": {
+    "message": "Mută seiful"
+  },
+  "resetDeviceTitle": {
+    "message": "Resetezi acest dispozitiv?"
+  },
+  "resetDeviceMsg": {
+    "message": "Memoria cache locală și setările de pe acest dispozitiv vor fi șterse. Seiful din stocarea la distanță nu este afectat; te poți reconecta cu aceleași setări și parolă principală."
+  },
+  "vaultLocked": {
+    "message": "Seif blocat"
+  },
+  "desktopOnline": {
+    "message": "● Server desktop conectat"
+  },
+  "desktopOffline": {
+    "message": "○ Desktop offline (cache local)"
+  },
+  "derivingKey": {
+    "message": "Se generează cheia (600.000 runde PBKDF2)…"
+  },
+  "resetThisDevice": {
+    "message": "Resetează acest dispozitiv"
+  },
+  "setupPasswordsMismatch": {
+    "message": "Parolele nu se potrivesc."
+  },
+  "setupZeroKnowledge": {
+    "message": "Manager de parole cu cunoaștere zero"
+  },
+  "setupStorageLocation": {
+    "message": "Locul de stocare"
+  },
+  "setupCryptoNote": {
+    "message": "Toate datele sunt criptate pe dispozitivul tău."
+  },
+  "setupTitle": {
+    "message": "Configurare $1"
+  },
+  "setupNewVault": {
+    "message": "Seif nou"
+  },
+  "setupExistingVault": {
+    "message": "Seif existent"
+  },
+  "setupMasterPwHint": {
+    "message": "cel puțin 12 caractere"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Parola principală (din nou)"
+  },
+  "setupMasterPwWarning": {
+    "message": "Parola principală nu este trimisă nicăieri și nu poate fi recuperată. Dacă o uiți, nu vei mai avea acces la date."
+  },
+  "setupDerivingKey": {
+    "message": "Se generează cheia…"
+  },
+  "setupCreateVault": {
+    "message": "Creează seif"
+  },
+  "setupConnectVault": {
+    "message": "Conectează-te la seif"
+  },
+  "healthTitle": {
+    "message": "Sănătatea parolelor"
+  },
+  "healthAnalyzedCount": {
+    "message": "$1 intrări analizate"
+  },
+  "healthWeakTitle": {
+    "message": "Parole slabe ($1)"
+  },
+  "healthNoWeak": {
+    "message": "Nu s-au găsit parole slabe."
+  },
+  "healthReusedTitle": {
+    "message": "Parole reutilizate ($1 grupuri)"
+  },
+  "healthNoReused": {
+    "message": "Toate parolele sunt unice."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 conturi folosesc aceeași parolă"
+  },
+  "healthMissing2faTitle": {
+    "message": "Lipsește 2FA ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "Toate conturile au 2FA sau o cheie de acces."
+  },
+  "healthEditArrow": {
+    "message": "Editează →"
+  },
+  "editorNotTotpQr": {
+    "message": "Codul QR găsit nu este un cod 2FA (otpauth)."
+  },
+  "editorNoActiveTab": {
+    "message": "Fila activă nu a fost găsită."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Titlu"
+  },
+  "editorRemoveFavorite": {
+    "message": "Elimină din favorite"
+  },
+  "editorAddFavorite": {
+    "message": "Adaugă la favorite"
+  },
+  "editorUsernameLabel": {
+    "message": "Nume de utilizator"
+  },
+  "editorGeneratePassword": {
+    "message": "Generează parolă"
+  },
+  "editorWebsitesLabel": {
+    "message": "Site-uri"
+  },
+  "editorWebsitesHint": {
+    "message": "o adresă pe rând"
+  },
+  "editorTotpLabel": {
+    "message": "Autentificare în doi pași"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// sau Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "Scanează QR de pe ecran"
+  },
+  "editorScanQrPage": {
+    "message": "Scanează codul QR de pe pagină"
+  },
+  "editorPickQrPage": {
+    "message": "sau alege QR-ul de pe pagină / încadrează zona din jur"
+  },
+  "editorNotesLabel": {
+    "message": "Note"
+  },
+  "editorAddToVault": {
+    "message": "Adaugă în seif"
+  },
+  "filterAll": {
+    "message": "Toate intrările"
+  },
+  "filterFav": {
+    "message": "Favorite"
+  },
+  "filterTotp": {
+    "message": "Autentificare în doi pași"
+  },
+  "filterTrash": {
+    "message": "Coș"
+  },
+  "sortUpdated": {
+    "message": "Ultima actualizare"
+  },
+  "sortTitle": {
+    "message": "După nume"
+  },
+  "sortCreated": {
+    "message": "Data creării"
+  },
+  "relJustNow": {
+    "message": "chiar acum"
+  },
+  "detailRestore": {
+    "message": "Restaurează"
+  },
+  "detailPermanentDelete": {
+    "message": "Șterge definitiv"
+  },
+  "detailMore": {
+    "message": "Mai mult"
+  },
+  "detailCopyPassword": {
+    "message": "Copiază parola"
+  },
+  "detailUsername": {
+    "message": "Nume de utilizator"
+  },
+  "detailPasskey": {
+    "message": "Cheie de acces"
+  },
+  "detailTotp": {
+    "message": "Cod unic"
+  },
+  "detailPasswordStrength": {
+    "message": "Puterea parolei"
+  },
+  "detailWebsite": {
+    "message": "Site"
+  },
+  "detailOpenInNewTab": {
+    "message": "Deschide într-o filă nouă"
+  },
+  "detailPasswordHistory": {
+    "message": "Istoric parole ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Clic pentru copiere"
+  },
+  "detailLastModified": {
+    "message": "Ultima modificare"
+  },
+  "detailCreated": {
+    "message": "Creat"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "Ștergi definitiv \"$1\"?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "Muți \"$1\" la coș?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "Intrarea va fi ștearsă definitiv. Acțiunea nu poate fi anulată."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "Intrarea va fi mutată în coș; o poți restaura sau șterge definitiv mai târziu."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "Mută în coș"
+  },
+  "ctxFillPage": {
+    "message": "Completează pe pagină"
+  },
+  "ctxCopyUsername": {
+    "message": "Copiază numele de utilizator"
+  },
+  "ctxCopyTotp": {
+    "message": "Copiază codul 2FA"
+  },
+  "ctxOpenSite": {
+    "message": "Deschide site-ul"
+  },
+  "vaultNewEntry": {
+    "message": "Intrare nouă"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Caută intrări"
+  },
+  "vaultMenu": {
+    "message": "Meniu"
+  },
+  "vaultDesktopConnected": {
+    "message": "Desktop conectat"
+  },
+  "vaultLastSync": {
+    "message": "Ultima sincronizare $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Încă nesincronizat"
+  },
+  "vaultSyncNow": {
+    "message": "Sincronizează acum"
+  },
+  "vaultLock": {
+    "message": "Blochează"
+  },
+  "vaultSettings": {
+    "message": "Setări"
+  },
+  "vaultAutoSubmit": {
+    "message": "Trimite automat după completare"
+  },
+  "vaultFilterAria": {
+    "message": "Filtru"
+  },
+  "vaultTagsGroup": {
+    "message": "Etichete"
+  },
+  "vaultSortAria": {
+    "message": "Sortare"
+  },
+  "vaultSortTitle": {
+    "message": "Sortare: $1"
+  },
+  "vaultForThisSite": {
+    "message": "Pentru acest site"
+  },
+  "vaultResultsCount": {
+    "message": "Rezultate · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Nicio intrare potrivită"
+  },
+  "vaultNoEntries": {
+    "message": "Încă nu există intrări"
+  },
+  "vaultTabGenerator": {
+    "message": "Generează parolă"
+  },
+  "vaultTabSecurity": {
+    "message": "Securitate"
+  },
+  "vaultGenSubtitle": {
+    "message": "Generată pe dispozitivul tău cu aleatoriu criptografic"
+  },
+  "vaultSelectEntry": {
+    "message": "Selectează o intrare"
+  },
+  "vaultOrAddNew": {
+    "message": "sau adaugă una nouă cu +"
+  },
+  "optionsCloseTab": {
+    "message": "Închide fila"
+  },
+  "settingsBackToVault": {
+    "message": "← Înapoi la seif"
+  },
+  "settingsTabGeneral": {
+    "message": "General"
+  },
+  "settingsTabSecurity": {
+    "message": "Securitate"
+  },
+  "settingsTabImport": {
+    "message": "Import"
+  },
+  "settingsTabExport": {
+    "message": "Export"
+  },
+  "settingsTabStorage": {
+    "message": "Stocare"
+  },
+  "settingsTabDevice": {
+    "message": "Dispozitiv"
+  },
+  "autoLockNever": {
+    "message": "Până la blocare (dezactivat)"
+  },
+  "autoLock1m": {
+    "message": "1 minut"
+  },
+  "autoLock5m": {
+    "message": "5 minute"
+  },
+  "autoLock15m": {
+    "message": "15 minute"
+  },
+  "autoLock30m": {
+    "message": "30 de minute"
+  },
+  "autoLock60m": {
+    "message": "60 de minute"
+  },
+  "clipOff": {
+    "message": "Dezactivat"
+  },
+  "clip15s": {
+    "message": "15 secunde"
+  },
+  "clip30s": {
+    "message": "30 de secunde"
+  },
+  "clip60s": {
+    "message": "60 de secunde"
+  },
+  "settingsImportEmpty": {
+    "message": "Nu s-au găsit intrări de importat în fișier."
+  },
+  "settingsImportSuccess": {
+    "message": "$1 intrări importate cu succes."
+  },
+  "settingsNewPwTooShort": {
+    "message": "Noua parolă principală trebuie să aibă cel puțin 12 caractere."
+  },
+  "settingsNewPwMismatch": {
+    "message": "Parolele noi nu se potrivesc."
+  },
+  "settingsRekeySuccess": {
+    "message": "Parola principală a fost actualizată și seiful a fost recriptat."
+  },
+  "settingsResetMsg": {
+    "message": "Memoria cache criptată și sesiunea din browser vor fi șterse. Seiful din stocarea la distanță (GitHub, GitLab, WebDAV sau Desktop) nu este șters; dacă folosești un seif local, intrările vor fi șterse definitiv."
+  },
+  "settingsResetConfirm": {
+    "message": "Resetează dispozitivul"
+  },
+  "settingsLocalVault": {
+    "message": "Seif local"
+  },
+  "settingsTheme": {
+    "message": "Temă"
+  },
+  "settingsThemeAuto": {
+    "message": "Automat"
+  },
+  "settingsThemeDark": {
+    "message": "Întunecată"
+  },
+  "settingsThemeLight": {
+    "message": "Luminoasă"
+  },
+  "settingsAutofill": {
+    "message": "Completare automată"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Completează datele de conectare"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Completează rapid numele și parolele salvate cu cardul de pe pagină."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "Completează 2FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Sugerează automat coduri unice în câmpurile de autentificare în doi pași."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "Copiază automat codul 2FA"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "După completarea conectării, copiază codul 2FA în clipboard, dacă există."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Apasă automat butonul de conectare după completarea numelui și a parolei."
+  },
+  "settingsAutoSave": {
+    "message": "Salvare automată"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Afișează solicitarea de salvare și actualizare"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Întreabă dacă salvezi în seif când se detectează o conectare nouă sau o parolă schimbată."
+  },
+  "settingsAutoSuggest": {
+    "message": "Sugestii de parole"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Sugerează parole la înregistrare"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Afișează cardul generatorului de parole puternice în câmpurile pentru parolă nouă."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Copiază parola generată"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Copiază automat în clipboard parolele completate de generatorul de pe pagină."
+  },
+  "settingsPasskeys": {
+    "message": "Chei de acces"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Salvează cheile de acces"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Oferă salvarea în seif când un site vrea să creeze o cheie de acces nouă."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Conectare cu cheie de acces"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Oferă autentificare dintr-un clic cu cheile de acces salvate."
+  },
+  "settingsAppearance": {
+    "message": "Aspect"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Afișează pictogramele site-urilor (favicon)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Afișează pictogramele site-urilor din memoria cache locală a browserului."
+  },
+  "settingsPauseListTitle": {
+    "message": "Listă de pauză"
+  },
+  "settingsPauseListSub": {
+    "message": "Domenii unde completarea automată, sugestiile și salvarea automată nu rulează"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "Adaugă domeniu"
+  },
+  "settingsRemoveHostAria": {
+    "message": "Elimină $1"
+  },
+  "settingsShortcuts": {
+    "message": "Comenzi rapide"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Neatribuit"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Configurează comenzile rapide"
+  },
+  "settingsAutoLock": {
+    "message": "Blocare automată"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "Seiful rămâne deblocat până îl blochezi (chiar dacă browserul se închide)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "Seiful se blochează automat după perioada de inactivitate setată."
+  },
+  "settingsAutoLockAria": {
+    "message": "Timp până la blocarea automată"
+  },
+  "settingsClipboardClear": {
+    "message": "Golire automată a clipboardului"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Parolele și codurile TOTP copiate sunt eliminate din clipboard după expirarea timpului."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Timp până la golirea clipboardului"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Schimbă parola principală"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Parola principală actuală"
+  },
+  "settingsNewMasterPw": {
+    "message": "Parola principală nouă"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Parola nouă (din nou)"
+  },
+  "settingsImportTitle": {
+    "message": "Importă din alt manager de parole"
+  },
+  "settingsImportDesc": {
+    "message": "Selectează fișierul exportat din Proton Pass (CSV sau JSON necriptat), Bitwarden, Chrome / Edge sau Open Password. Codurile TOTP și etichetele sunt importate automat."
+  },
+  "settingsChooseFile": {
+    "message": "Alege fișierul (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Exportă seiful ($1 intrări)"
+  },
+  "settingsExportDesc": {
+    "message": "Toate intrările sunt descărcate ca fișier CSV sau JSON necriptat. Păstrează fișierul într-un loc sigur."
+  },
+  "settingsDownloadCsv": {
+    "message": "Descarcă ca CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "Descarcă ca JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Stocare și sincronizare"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "Poți muta seiful pe GitHub, GitLab, WebDAV, Desktop sau stocare locală."
+  },
+  "settingsDangerZone": {
+    "message": "Zonă periculoasă"
+  },
+  "settingsResetDesc": {
+    "message": "Șterge memoria cache locală și configurația salvată din browser."
+  },
+  "errMasterPwMin": {
+    "message": "Parola principală trebuie să aibă cel puțin 12 caractere."
+  },
+  "errLocalOnlyNew": {
+    "message": "Opțiunea „Acest dispozitiv” poate fi folosită doar la crearea unui seif nou."
+  },
+  "errNoWriteAccess": {
+    "message": "Acest cont nu are permisiune de scriere în stocare."
+  },
+  "errNoWriteAccessNew": {
+    "message": "Acest cont nu are permisiune de scriere în noua stocare."
+  },
+  "errTargetVaultExists": {
+    "message": "În stocarea selectată există deja un seif. Alege un depozit sau un dosar gol."
+  },
+  "errEntryNotFound": {
+    "message": "Intrarea nu a fost găsită."
+  },
+  "errTabUrlReadFailed": {
+    "message": "Adresa filei nu a putut fi citită. Reîmprospătează pagina și încearcă din nou."
+  },
+  "errEntrySiteMismatch": {
+    "message": "Această intrare nu corespunde adresei site-ului curent."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "Din motive de securitate, completarea automată funcționează doar pe pagini HTTPS."
+  },
+  "errPasskeyNotFound": {
+    "message": "Cheia de acces nu a fost găsită."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "Această cheie de acces nu se află în lista permisă de site."
+  },
+  "errPageNotAutofillable": {
+    "message": "Nu se poate completa pe această pagină."
+  },
+  "errAutoLockRange": {
+    "message": "Trebuie să fie 0 (dezactivat) sau între 1 și 240 de minute."
+  },
+  "errClipboardRange": {
+    "message": "Trebuie să fie 0 (dezactivat) sau între 10 și 300 de secunde."
+  },
+  "errInvalidDomain": {
+    "message": "Introdu un domeniu valid (de ex. example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "Această intrare nu are 2FA."
+  },
+  "errQrNotFoundInArea": {
+    "message": "Nu s-a găsit niciun cod QR în zona selectată."
+  },
+  "errQrCaptureFailed": {
+    "message": "Nu s-a putut face captura de ecran. Dă clic pe pictograma extensiei și încearcă din nou."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "Nu s-a putut face captura acestei pagini. (Nu funcționează pe paginile interne Chrome.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "Date de captură de ecran nevalide."
+  },
+  "errBackgroundNoResponse": {
+    "message": "Serviciul de fundal nu răspunde."
+  },
+  "qrPickerTip": {
+    "message": "Fă clic pe codul QR sau desenează o zonă · Esc pentru anulare"
+  },
+  "vaultDefaultName": {
+    "message": "Personal"
+  },
+  "errVaultDefaultRemove": {
+    "message": "Primul seif poate fi eliminat doar prin resetarea dispozitivului."
+  },
+  "vaultsTitle": {
+    "message": "Seifuri"
+  },
+  "vaultsAdd": {
+    "message": "Adaugă seif"
+  },
+  "vaultsAddHint": {
+    "message": "Conectează un alt seif, de exemplu unul de echipă partajat în aceeași stocare."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Numele seifului, de ex. Echipă"
+  },
+  "vaultsRemove": {
+    "message": "Elimină de pe acest dispozitiv"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "Elimini „$NAME$” de pe acest dispozitiv? Datele din stocare nu sunt șterse.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Redenumește"
+  },
+  "vaultsNotSetUp": {
+    "message": "Neconfigurat"
+  },
+  "vaultsCancelAdd": {
+    "message": "Anulează"
+  },
+  "vaultsActive": {
+    "message": "Activ"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "Caută în toate seifurile"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "La schimbarea seifului, celelalte rămân deblocate, iar datele de conectare se completează din toate seifurile deblocate."
+  },
+  "inlineSaveLogin": {
+    "message": "Salvează conectarea"
+  },
+  "inlineUpdateLogin": {
+    "message": "Actualizează conectarea"
+  },
+  "inlineVault": {
+    "message": "Seif"
+  },
+  "inlinePasswordLabel": {
+    "message": "Parolă"
+  },
+  "inlineMoreOptions": {
+    "message": "Mai multe opțiuni"
+  },
+  "vaultsAll": {
+    "message": "Toate"
+  },
+  "vaultsOpen": {
+    "message": "Deblocat"
+  },
+  "vaultsLocked": {
+    "message": "Blocat"
+  },
+  "vaultsCount": {
+    "message": "$1 intrări"
+  },
+  "vaultsSwitchTo": {
+    "message": "Comută"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Seifuri conectate la acest dispozitiv. Intrările noi ajung în seiful implicit, dacă nu alegi altul. Fiecare seif are propria stocare și parolă principală; toate celelalte setări sunt comune."
+  },
+  "vaultsBehavior": {
+    "message": "Comportament"
+  },
+  "vaultsCountDevice": {
+    "message": "$1 seifuri pe acest dispozitiv"
+  },
+  "vaultsDefault": {
+    "message": "Implicit"
+  },
+  "vaultsMakeDefault": {
+    "message": "Setează ca implicit"
+  },
+  "pkSaveTo": {
+    "message": "Salvează cheia de acces"
+  },
+  "inlineAccount": {
+    "message": "Cont"
+  },
+  "inlineSite": {
+    "message": "Site"
+  },
+  "detailEmail": {
+    "message": "E-mail"
+  },
+  "editorPasskeysLabel": {
+    "message": "Chei de acces"
+  },
+  "editorPasskeysHint": {
+    "message": "Eliminarea se aplică la salvare. Pentru a adăuga una, deschide site-ul și creează o cheie de acces în setările contului; va fi salvată aici automat."
+  },
+  "editorPasskeysEmpty": {
+    "message": "Acest cont nu are chei de acces"
+  },
+  "editorPasskeyRemove": {
+    "message": "Elimină cheia de acces"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "Această cheie de acces nu va mai funcționa pentru $1 prin Open Password. Elimin-o și din setările contului de pe site."
+  },
+  "editorPasskeyAdd": {
+    "message": "Deschide site-ul pentru a adăuga o cheie de acces"
+  },
+  "emptyVaultTitle": {
+    "message": "Golește seiful"
+  },
+  "emptyVaultDesc": {
+    "message": "Șterge definitiv toate intrările dintr-un seif, inclusiv coșul. Stocarea sincronizată este și ea golită."
+  },
+  "emptyVaultButton": {
+    "message": "Golește…"
+  },
+  "emptyStepWarn": {
+    "message": "Avertisment"
+  },
+  "emptyStepName": {
+    "message": "Numele seifului"
+  },
+  "emptyStepPassword": {
+    "message": "Parola principală"
+  },
+  "emptyWarn1": {
+    "message": "Toate conectările, notele, codurile 2FA și cheile de acces din acest seif sunt șterse definitiv."
+  },
+  "emptyWarn2": {
+    "message": "Ștergerea se sincronizează cu stocarea, așa că și alte dispozitive și membri ai echipei pierd aceste intrări."
+  },
+  "emptyWarn3": {
+    "message": "Acțiunea nu poate fi anulată. Exportă mai întâi o copie de rezervă dacă ai putea avea nevoie de ceva."
+  },
+  "emptyTypeName": {
+    "message": "Pentru a continua, scrie numele seifului: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Introdu parola principală a seifului $1 pentru confirmare."
+  },
+  "emptyNext": {
+    "message": "Înainte"
+  },
+  "emptyConfirm": {
+    "message": "Golește seiful"
+  },
+  "emptyNameMismatch": {
+    "message": "Numele seifului nu se potrivește."
+  },
+  "emptyVaultDone": {
+    "message": "Seiful a fost golit."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Reîmprospătează pictogramele"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Reîncarcă pictogramele site-urilor. Ele provin din memoria cache a Chrome; vizitează site-ul o dată dacă pictograma încă lipsește."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Pictogramele au fost reîmprospătate."
+  },
+  "settingsLanguage": {
+    "message": "Limbă"
+  },
+  "settingsLanguageDesc": {
+    "message": "Limba interfeței extensiei."
+  },
+  "settingsLanguageAuto": {
+    "message": "Automat (limba browserului)"
+  }
+}

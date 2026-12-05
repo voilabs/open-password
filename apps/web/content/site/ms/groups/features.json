@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Ciri",
+  "menuIntro": "Kata laluan, kunci laluan dan kod 2FA dalam satu peti besi.",
+  "metaTitle": "Ciri | Pengurus kata laluan Open Password",
+  "metaDescription": "Isi automatik, kunci laluan, kod 2FA, penjana kata laluan, kesihatan kata laluan dan beberapa peti besi. Semua ciri Open Password di satu halaman.",
+  "h1": "Semuanya dalam satu peti besi.",
+  "lead": "Open Password menyimpan kata laluan, kunci laluan dan kod 2FA anda dalam satu peti besi dan mengisinya untuk anda apabila anda log masuk ke laman web.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Isi automatik",
+      "short": "Mengisi akaun anda pada halaman log masuk dengan satu ketikan.",
+      "metaTitle": "Isi automatik kata laluan | Open Password",
+      "metaDescription": "Open Password mengisi akaun anda dengan kad kecil pada halaman log masuk dan mencadangkan penyimpanan log masuk baharu. Berfungsi pada Chrome, Edge, Brave, Android dan iOS.",
+      "h1": "Biarkan log masuk terisi sendiri.",
+      "lead": "Apabila anda tiba di halaman log masuk, kad kecil akan terbuka. Anda pilih akaun anda dan Open Password menguruskan selebihnya.",
+      "sections": [
+        {
+          "h": "Kad kecil pada halaman log masuk",
+          "p": "Apabila anda mahu log masuk ke sesuatu laman web, Open Password memaparkan akaun yang sepadan daripada peti besi anda dalam kad kecil. Apabila anda memilih satu, medan nama pengguna dan kata laluan diisi untuk anda, jadi tidak perlu menyalin dan menampal kata laluan."
+        },
+        {
+          "h": "Mencadangkan penyimpanan log masuk baharu",
+          "p": "Apabila anda log masuk ke laman web yang tiada dalam peti besi anda, Open Password mencadangkan untuk menyimpan log masuk tersebut. Peti besi anda terisi dengan sendirinya sepanjang anda menggunakannya."
+        },
+        {
+          "h": "Dalam pelayar dan pada telefon anda",
+          "p": "Isi automatik berfungsi dalam sambungan Chrome, Edge dan Brave. Aplikasi Android dan iOS bersambung ke isi automatik telefon anda sendiri, jadi anda menggunakan peti besi yang sama dalam aplikasi juga."
+        }
+      ],
+      "faq": [
+        [
+          "Pelayar manakah yang disokong oleh isi automatik?",
+          "Terdapat sambungan pelayar untuk Chrome, Edge dan Brave."
+        ],
+        [
+          "Adakah ia mengisi automatik pada telefon saya juga?",
+          "Ya. Aplikasi Android dan iOS bersambung ke isi automatik telefon anda."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Kunci laluan",
+      "short": "Mencipta kunci laluan dan log masuk dengannya.",
+      "metaTitle": "Pengurus kunci laluan | Open Password",
+      "metaDescription": "Open Password mencipta kunci laluan dan log masuk dengannya. Kunci laluan anda berada dalam peti besi yang sama dengan kata laluan anda, disulitkan pada peranti anda.",
+      "h1": "Log masuk tanpa kata laluan, peti besi yang sama.",
+      "lead": "Open Password mencipta kunci laluan dan log masuk dengannya. Kunci laluan anda berada di sebelah kata laluan anda, dengan penyulitan yang sama.",
+      "sections": [
+        {
+          "h": "Apakah itu kunci laluan?",
+          "p": "Kunci laluan ialah kunci yang membolehkan anda log masuk tanpa menaip kata laluan. Sebaliknya, anda membuktikan identiti anda kepada laman web menggunakan kunci yang disimpan pada peranti anda, supaya ia tidak boleh diteka atau digunakan semula di laman lain."
+        },
+        {
+          "h": "Cipta, simpan, log masuk",
+          "p": "Di laman web yang menyokong kunci laluan, Open Password boleh mencipta kunci laluan baharu dan menggunakannya untuk log masuk seterusnya. Kunci laluan disimpan dalam peti besi anda, jadi ia tidak terikat kepada satu peranti sahaja."
+        },
+        {
+          "h": "Penyulitan yang sama seperti bahagian peti besi yang lain",
+          "p": "Kunci laluan disulitkan pada peranti anda, sama seperti kata laluan. Di mana sahaja anda menyimpan peti besi anda, hanya fail tersulit yang dihantar ke sana."
+        }
+      ],
+      "faq": [
+        [
+          "Di manakah kunci laluan saya disimpan?",
+          "Dalam peti besi yang anda pilih, disulitkan pada peranti anda: dalam pelayar, repositori peribadi, pelayan anda sendiri atau aplikasi desktop."
+        ],
+        [
+          "Perlukah saya memadamkan kata laluan untuk menggunakan kunci laluan?",
+          "Tidak. Anda boleh menyimpan kedua-dua kata laluan dan kunci laluan dalam peti besi yang sama."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "Kod 2FA",
+      "short": "Menyimpan kod dua faktor dan menambahnya daripada kod QR.",
+      "metaTitle": "Pengurus kod 2FA dan pengesah | Open Password",
+      "metaDescription": "Open Password menyimpan kod pengesahan dua faktor (2FA) dan boleh menambahnya daripada kod QR pada halaman. Kod anda berada dalam peti besi yang sama dengan kata laluan anda.",
+      "h1": "Semua kod 2FA anda dalam satu peti besi.",
+      "lead": "Open Password menyimpan kod pengesahan dua faktor anda dan boleh menambahnya terus daripada kod QR pada halaman.",
+      "sections": [
+        {
+          "h": "Apakah itu pengesahan dua faktor?",
+          "p": "Pengesahan dua faktor (2FA) meminta bukti kedua selain kata laluan anda: biasanya kod enam digit yang bertukar setiap 30 saat. Walaupun kata laluan anda dicuri, tiada sesiapa boleh masuk ke akaun anda tanpa kod ini."
+        },
+        {
+          "h": "Tambah daripada kod QR dalam satu langkah",
+          "p": "Apabila laman web memaparkan kod QR semasa persediaan 2FA, Open Password boleh membacanya terus daripada halaman dan menambahnya. Anda tidak perlu mengeluarkan telefon dan mengimbasnya dengan aplikasi berasingan."
+        },
+        {
+          "h": "Di sebelah kata laluan anda",
+          "p": "Kod 2FA anda berada di sebelah akaun yang sepadan dan dilindungi oleh penyulitan yang sama. Kesihatan kata laluan juga mengesan akaun yang tiada 2FA."
+        }
+      ],
+      "faq": [
+        [
+          "Adakah selamat menyimpan kod 2FA di tempat yang sama dengan kata laluan?",
+          "Peti besi disulitkan dengan AES-256-GCM menggunakan kunci yang dijana daripada kata laluan induk anda, dan kata laluan induk anda tidak pernah meninggalkan peranti anda."
+        ],
+        [
+          "Bagaimanakah cara menambah kod QR?",
+          "Semasa persediaan 2FA, Open Password boleh membaca kod QR yang dipaparkan pada halaman secara langsung."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Penjana kata laluan",
+      "short": "Mencadangkan kata laluan kuat pada borang pendaftaran.",
+      "metaTitle": "Penjana kata laluan kuat | Open Password",
+      "metaDescription": "Open Password mencadangkan kata laluan yang kuat dan sukar diteka pada borang pendaftaran serta menyimpannya ke peti besi anda. Menggunakan kata laluan berbeza untuk setiap laman web menjadi mudah.",
+      "h1": "Kata laluan baharu untuk setiap laman web.",
+      "lead": "Pada borang pendaftaran, Open Password mencadangkan kata laluan yang kuat. Anda tidak perlu mengingatinya. Peti besi anda yang mengingatinya.",
+      "sections": [
+        {
+          "h": "Mengapa kata laluan berbeza untuk setiap laman web?",
+          "p": "Jika anda menggunakan kata laluan yang sama di beberapa laman web, kebocoran di satu laman akan mendedahkan akaun anda yang lain juga. Kata laluan rawak yang berasingan untuk setiap laman memutuskan rantaian tersebut."
+        },
+        {
+          "h": "Cadangan semasa anda mendaftar",
+          "p": "Apabila anda mencipta akaun di sesuatu laman web, Open Password mencadangkan kata laluan kuat dalam medan kata laluan. Apabila anda menerimanya, ia diisi ke dalam borang dan disimpan ke peti besi anda."
+        },
+        {
+          "h": "Satu-satunya kata laluan yang perlu anda ingat",
+          "p": "Semua kata laluan rawak itu kekal di dalam peti besi anda. Satu-satunya perkara yang perlu anda ingat ialah kata laluan induk anda."
+        }
+      ],
+      "faq": [
+        [
+          "Bolehkah saya menukar kata laluan yang dicadangkan?",
+          "Ya. Anda tidak perlu menggunakan cadangan tersebut. Anda boleh menyimpan mana-mana kata laluan yang anda suka."
+        ],
+        [
+          "Adakah penjana ini turut menetapkan kata laluan induk saya?",
+          "Tidak. Anda memilih kata laluan induk anda sendiri, dan ia tidak disimpan di mana-mana."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Kesihatan kata laluan",
+      "short": "Mengesan kata laluan lemah, digunakan semula dan tanpa 2FA.",
+      "metaTitle": "Semakan keselamatan kata laluan | Open Password",
+      "metaDescription": "Open Password mengesan kata laluan lemah dan digunakan semula dalam peti besi anda, serta akaun tanpa 2FA. Ia menunjukkan akaun mana yang perlu diperkukuhkan dahulu.",
+      "h1": "Cari pautan yang lemah.",
+      "lead": "Open Password mengesan kata laluan lemah dan digunakan semula dalam peti besi anda, serta akaun yang tidak mempunyai 2FA.",
+      "sections": [
+        {
+          "h": "Kata laluan lemah",
+          "p": "Kata laluan yang pendek atau mudah diteka ialah yang pertama dicuba oleh penyerang. Kesihatan kata laluan menyenaraikannya, dan anda boleh menggantikannya dengan yang kuat daripada penjana kata laluan."
+        },
+        {
+          "h": "Kata laluan digunakan semula",
+          "p": "Menggunakan kata laluan yang sama pada beberapa akaun menyebarkan satu kebocoran kepada banyak akaun lain. Kesihatan kata laluan memaparkan akaun yang berkongsi kata laluan yang sama bersama-sama."
+        },
+        {
+          "h": "Akaun tanpa 2FA",
+          "p": "Akaun dengan pengesahan dua faktor dimatikan akan terdedah sebaik sahaja kata laluan dicuri. Kesihatan kata laluan turut menandakan akaun ini."
+        }
+      ],
+      "faq": [
+        [
+          "Adakah semakan ini menghantar kata laluan saya ke pelayan?",
+          "Tiada pelayan di belakang Open Password. Peti besi anda disulitkan pada peranti anda."
+        ],
+        [
+          "Apakah yang perlu saya lakukan selepas semakan?",
+          "Permulaan terbaik ialah menukar kata laluan pada akaun yang disenaraikan dan, jika boleh, hidupkan 2FA."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Beberapa peti besi",
+      "short": "Simpan peti besi peribadi dan peti besi pasukan bersebelahan.",
+      "metaTitle": "Peti besi peribadi dan pasukan | Open Password",
+      "metaDescription": "Open Password menyimpan beberapa peti besi secara bersebelahan, seperti peti besi peribadi dan peti besi pasukan. Setiap peti besi berada dalam storannya sendiri.",
+      "h1": "Satu peti besi peribadi, satu peti besi pasukan.",
+      "lead": "Simpan beberapa peti besi secara bersebelahan. Setiap satu berada dalam storannya sendiri, berasingan daripada yang lain.",
+      "sections": [
+        {
+          "h": "Asingkan, gunakan bersama",
+          "p": "Cipta peti besi berasingan untuk mengasingkan akaun kerja daripada akaun peribadi. Anda menggunakan kesemuanya daripada aplikasi yang sama, tetapi ia tidak pernah bercampur."
+        },
+        {
+          "h": "Setiap peti besi dalam storannya sendiri",
+          "p": "Peti besi peribadi anda boleh kekal dalam pelayar ini manakala peti besi pasukan anda berada dalam repositori GitHub kongsi atau pada pelayan WebDAV. Anda menentukan di mana setiap peti besi disimpan."
+        },
+        {
+          "h": "Penyulitan yang sama",
+          "p": "Walau peti besi mana sekalipun, semua yang dihantar ke storan disulitkan pada peranti anda terlebih dahulu."
+        }
+      ],
+      "faq": [
+        [
+          "Berapa banyak peti besi yang boleh saya miliki?",
+          "Anda boleh menyimpan beberapa peti besi secara bersebelahan, setiap satu dalam storannya sendiri."
+        ],
+        [
+          "Bagaimanakah cara berkongsi peti besi pasukan?",
+          "Simpan peti besi pasukan dalam storan yang boleh dicapai oleh pasukan anda, seperti repositori GitHub atau GitLab peribadi."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Import dan eksport",
+      "short": "Berpindah daripada Bitwarden, Proton Pass, Chrome dan Edge.",
+      "metaTitle": "Import dan eksport kata laluan | Open Password",
+      "metaDescription": "Open Password mengimport daripada Bitwarden, Proton Pass, Chrome dan Edge, serta mengeksport sebagai CSV atau JSON. Menukar pengurus kata laluan hanya mengambil masa beberapa minit.",
+      "h1": "Berpindah hanya mengambil masa seminit.",
+      "lead": "Open Password mengimport daripada Bitwarden, Proton Pass, Chrome dan Edge, serta mengeksport sebagai CSV atau JSON.",
+      "sections": [
+        {
+          "h": "Sumber yang disokong",
+          "p": "Anda boleh membawa fail yang dieksport daripada Bitwarden, Proton Pass, Chrome atau Edge ke dalam Open Password. Kami telah menyediakan panduan perpindahan berasingan untuk setiap sumber."
+        },
+        {
+          "h": "Anda tidak terkunci",
+          "p": "Anda boleh mengeksport peti besi anda sebagai CSV atau JSON pada bila-bila masa. Data anda sentiasa berada di tangan anda."
+        },
+        {
+          "h": "Jaga fail yang dieksport",
+          "p": "Fail yang dieksport biasanya tidak disulitkan. Ingat untuk memadamkan fail tersebut setelah import selesai."
+        }
+      ],
+      "faq": [
+        [
+          "Dari aplikasi manakah saya boleh mengimport?",
+          "Bitwarden, Proton Pass, Chrome dan Edge."
+        ],
+        [
+          "Ke format manakah saya boleh mengeksport?",
+          "CSV atau JSON."
+        ]
+      ]
+    }
+  ]
+}

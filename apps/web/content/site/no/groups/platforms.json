@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "Plattformer",
+  "menuIntro": "I nettleseren, på telefonen din, på datamaskinen din.",
+  "metaTitle": "Plattformer: nettleser, Android, iOS, skrivebord | Open Password",
+  "metaDescription": "Open Password kjører som en utvidelse for Chrome, Edge og Brave, en app for Android og iOS, og en skrivebordsapp. Tilgjengelig på 52 språk.",
+  "h1": "Overalt der du er.",
+  "lead": "En utvidelse for Chrome, Edge og Brave, en app for Android og iOS, og en skrivebordsapp. På 52 språk.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "Nettleserutvidelse",
+      "short": "For Chrome, Edge og Brave.",
+      "metaTitle": "Passordbehandler-utvidelse for Chrome, Edge og Brave | Open Password",
+      "metaDescription": "Open Password-nettleserutvidelsen fungerer i Chrome, Edge og Brave. Den fyller ut kontoen din på innloggingssider og foreslår sterke passord i registreringsskjemaer.",
+      "h1": "I nettleseren din, på hver innlogging.",
+      "lead": "Open Password-utvidelsen fungerer i Chrome, Edge og Brave.",
+      "sections": [
+        {
+          "h": "På innloggings- og registreringssider",
+          "p": "På innloggingssider fyller utvidelsen ut kontoen din med et lite kort og tilbyr å lagre nye innlogginger. I registreringsskjemaer foreslår den et sterkt passord."
+        },
+        {
+          "h": "Tilgangsnøkler og 2FA",
+          "p": "Utvidelsen oppretter tilgangsnøkler og logger inn med dem. Den kan til og med legge til 2FA-koder fra en QR-kode på siden."
+        },
+        {
+          "h": "Hvor hvelvet ditt ligger",
+          "p": "Med utvidelsen kan du oppbevare hvelvet ditt kun i denne nettleseren, i et privat repository eller på din egen WebDAV-server."
+        }
+      ],
+      "faq": [
+        [
+          "Støttes Firefox?",
+          "For øyeblikket er utvidelsen for Chrome, Edge og Brave."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "Låses opp med fingeravtrykk og kobles til autoutfylling.",
+      "metaTitle": "Passordbehandler for Android | Open Password",
+      "metaDescription": "Open Password Android-appen låses opp med fingeravtrykk og kobles til telefonens autoutfylling. Gratis og åpen kildekode.",
+      "h1": "Ett trykk på Android.",
+      "lead": "Android-appen låses opp med fingeravtrykk og kobles til telefonens autoutfylling.",
+      "sections": [
+        {
+          "h": "Lås opp med fingeravtrykk",
+          "p": "Du åpner hvelvet ditt med fingeravtrykket ditt, uten å skrive hovedpassordet hver gang."
+        },
+        {
+          "h": "Autoutfylling i apper",
+          "p": "Open Password kobles til telefonens autoutfylling. Du bruker det samme hvelvet på innloggingsskjermene i appene dine."
+        },
+        {
+          "h": "Det samme hvelvet på alle enheter",
+          "p": "Hvis du oppbevarer hvelvet i et repository eller på en WebDAV-server, kan du bruke det samme hvelvet på datamaskinen og telefonen din."
+        }
+      ],
+      "faq": [
+        [
+          "Koster Android-appen noe?",
+          "Nei, den er gratis og åpen kildekode."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "Låses opp med Face ID og kobles til autoutfylling.",
+      "metaTitle": "Passordbehandler for iPhone | Open Password",
+      "metaDescription": "Open Password iOS-appen låses opp med Face ID og kobles til iPhones autoutfylling. Gratis og åpen kildekode.",
+      "h1": "Lås opp med Face ID på iPhone.",
+      "lead": "iOS-appen låses opp med Face ID og kobles til telefonens autoutfylling.",
+      "sections": [
+        {
+          "h": "Lås opp med Face ID",
+          "p": "Du åpner hvelvet ditt med Face ID, uten å skrive hovedpassordet hver gang."
+        },
+        {
+          "h": "Autoutfylling i apper",
+          "p": "Open Password kobles til iPhones autoutfylling. Du bruker det samme hvelvet i Safari og i apper."
+        },
+        {
+          "h": "Det samme hvelvet på alle enheter",
+          "p": "Hvis du oppbevarer hvelvet i et repository eller på en WebDAV-server, kan du bruke det samme hvelvet på datamaskinen og telefonen din."
+        }
+      ],
+      "faq": [
+        [
+          "Koster iOS-appen noe?",
+          "Nei, den er gratis og åpen kildekode."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "Skrivebordsapp",
+      "short": "Ha hvelvet på datamaskinen din.",
+      "metaTitle": "Skrivebordsapp for passordbehandling | Open Password",
+      "metaDescription": "Open Password skrivebordsappen oppbevarer hvelvet ditt på datamaskinen din. Gratis, åpen kildekode og serverløs.",
+      "h1": "På datamaskinen din, ditt eget hvelv.",
+      "lead": "Skrivebordsappen oppbevarer hvelvet ditt på datamaskinen din.",
+      "sections": [
+        {
+          "h": "Lagret på datamaskinen din",
+          "p": "Skrivebordsappen er et lagringsalternativ for hvelvet ditt: hvelvet blir på datamaskinen din, kryptert."
+        },
+        {
+          "h": "Sammen med andre hvelv",
+          "p": "Du kan bruke skrivebordshvelvet ditt side om side med hvelv som oppbevares i et repository eller på en WebDAV-server."
+        },
+        {
+          "h": "Gratis og åpen kildekode",
+          "p": "Skrivebordsappen er også MIT-lisensiert, uten annonser, uten sporing og uten datainnsamling."
+        }
+      ],
+      "faq": [
+        [
+          "Koster skrivebordsappen noe?",
+          "Nei, den er gratis og åpen kildekode."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

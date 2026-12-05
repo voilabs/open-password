@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "પ્લૅટફૉર્મ",
+  "menuIntro": "બ્રાઉઝરમાં, તમારા ફોન પર, તમારા કમ્પ્યુટર પર.",
+  "metaTitle": "પ્લૅટફૉર્મ: બ્રાઉઝર, Android, iOS, ડેસ્કટૉપ | Open Password",
+  "metaDescription": "Open Password Chrome, Edge અને Brave એક્સટેન્શન, Android અને iOS ઍપ તથા ડેસ્કટૉપ ઍપ તરીકે ચાલે છે. 52 ભાષાઓમાં ઉપલબ્ધ છે.",
+  "h1": "તમે જ્યાં હોવ ત્યાં બધે.",
+  "lead": "Chrome, Edge અને Brave એક્સટેન્શન, Android અને iOS ઍપ તથા ડેસ્કટૉપ ઍપ. 52 ભાષાઓમાં.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "બ્રાઉઝર એક્સટેન્શન",
+      "short": "Chrome, Edge અને Brave માટે.",
+      "metaTitle": "Chrome, Edge અને Brave પાસવર્ડ મેનેજર એક્સટેન્શન | Open Password",
+      "metaDescription": "Open Password બ્રાઉઝર એક્સટેન્શન Chrome, Edge અને Brave માં ચાલે છે. તે લૉગિન પેજ પર તમારું એકાઉન્ટ ભરે છે અને સાઇન-અપ ફોર્મ પર મજબૂત પાસવર્ડ સૂચવે છે.",
+      "h1": "તમારા બ્રાઉઝરમાં, દરેક લૉગિન પર.",
+      "lead": "Open Password એક્સટેન્શન Chrome, Edge અને Brave માં ચાલે છે.",
+      "sections": [
+        {
+          "h": "લૉગિન અને સાઇન-અપ પેજ પર",
+          "p": "લૉગિન પેજ પર એક્સટેન્શન નાના કાર્ડથી તમારું એકાઉન્ટ ભરે છે અને નવા લૉગિન સાચવવાનું સૂચવે છે. સાઇન-અપ ફોર્મ પર તે મજબૂત પાસવર્ડ સૂચવે છે."
+        },
+        {
+          "h": "પાસકી અને 2FA",
+          "p": "એક્સટેન્શન પાસકી બનાવે છે અને તેનાથી સાઇન ઇન કરે છે. તે પેજ પરના QR કોડમાંથી 2FA કોડ પણ ઉમેરી શકે છે."
+        },
+        {
+          "h": "તમારું વૉલ્ટ ક્યાં રહે છે",
+          "p": "એક્સટેન્શન વડે તમે તમારું વૉલ્ટ ફક્ત આ બ્રાઉઝરમાં, ખાનગી રિપોઝિટરીમાં અથવા તમારા પોતાના WebDAV સર્વર પર રાખી શકો છો."
+        }
+      ],
+      "faq": [
+        [
+          "શું Firefox સપોર્ટેડ છે?",
+          "હાલમાં એક્સટેન્શન Chrome, Edge અને Brave માટે છે."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "ફિંગરપ્રિન્ટથી ખુલે છે અને ઑટોફિલ સાથે જોડાય છે.",
+      "metaTitle": "Android પાસવર્ડ મેનેજર | Open Password",
+      "metaDescription": "Open Password Android ઍપ ફિંગરપ્રિન્ટથી ખુલે છે અને તમારા ફોનના ઑટોફિલ સાથે જોડાય છે. મફત અને ઓપન-સોર્સ.",
+      "h1": "Android પર એક ટચ.",
+      "lead": "Android ઍપ ફિંગરપ્રિન્ટથી ખુલે છે અને તમારા ફોનના ઑટોફિલ સાથે જોડાય છે.",
+      "sections": [
+        {
+          "h": "ફિંગરપ્રિન્ટથી ખોલો",
+          "p": "તમે દર વખતે તમારો મુખ્ય પાસવર્ડ લખ્યા વગર, તમારી ફિંગરપ્રિન્ટથી વૉલ્ટ ખોલો છો."
+        },
+        {
+          "h": "ઍપ્સમાં ઑટોફિલ",
+          "p": "Open Password તમારા ફોનના ઑટોફિલ સાથે જોડાય છે. તમે તમારી ઍપ્સની લૉગિન સ્ક્રીન પર એ જ વૉલ્ટ વાપરો છો."
+        },
+        {
+          "h": "દરેક ઉપકરણ પર એ જ વૉલ્ટ",
+          "p": "જો તમે તમારું વૉલ્ટ રિપોઝિટરીમાં અથવા WebDAV સર્વર પર રાખો છો, તો તમે તમારા કમ્પ્યુટર અને ફોન પર એ જ વૉલ્ટ વાપરી શકો છો."
+        }
+      ],
+      "faq": [
+        [
+          "શું Android ઍપ માટે કોઈ કિંમત છે?",
+          "ના, તે મફત અને ઓપન-સોર્સ છે."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "Face ID થી ખુલે છે અને ઑટોફિલ સાથે જોડાય છે.",
+      "metaTitle": "iPhone પાસવર્ડ મેનેજર | Open Password",
+      "metaDescription": "Open Password iOS ઍપ Face ID થી ખુલે છે અને iPhone ના ઑટોફિલ સાથે જોડાય છે. મફત અને ઓપન-સોર્સ.",
+      "h1": "iPhone પર Face ID થી ખોલો.",
+      "lead": "iOS ઍપ Face ID થી ખુલે છે અને તમારા ફોનના ઑટોફિલ સાથે જોડાય છે.",
+      "sections": [
+        {
+          "h": "Face ID થી ખોલો",
+          "p": "તમે દર વખતે તમારો મુખ્ય પાસવર્ડ લખ્યા વગર, Face ID થી વૉલ્ટ ખોલો છો."
+        },
+        {
+          "h": "ઍપ્સમાં ઑટોફિલ",
+          "p": "Open Password iPhone ના ઑટોફિલ સાથે જોડાય છે. તમે Safari અને ઍપ્સમાં એ જ વૉલ્ટ વાપરો છો."
+        },
+        {
+          "h": "દરેક ઉપકરણ પર એ જ વૉલ્ટ",
+          "p": "જો તમે તમારું વૉલ્ટ રિપોઝિટરીમાં અથવા WebDAV સર્વર પર રાખો છો, તો તમે તમારા કમ્પ્યુટર અને ફોન પર એ જ વૉલ્ટ વાપરી શકો છો."
+        }
+      ],
+      "faq": [
+        [
+          "શું iOS ઍપ માટે કોઈ કિંમત છે?",
+          "ના, તે મફત અને ઓપન-સોર્સ છે."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "ડેસ્કટૉપ ઍપ",
+      "short": "તમારું વૉલ્ટ તમારા કમ્પ્યુટર પર રાખો.",
+      "metaTitle": "ડેસ્કટૉપ પાસવર્ડ મેનેજર ઍપ | Open Password",
+      "metaDescription": "Open Password ડેસ્કટૉપ ઍપ તમારું વૉલ્ટ તમારા કમ્પ્યુટર પર રાખે છે. મફત, ઓપન-સોર્સ અને સર્વર વગરની.",
+      "h1": "તમારા કમ્પ્યુટર પર, તમારું પોતાનું વૉલ્ટ.",
+      "lead": "ડેસ્કટૉપ ઍપ તમારું વૉલ્ટ તમારા કમ્પ્યુટર પર રાખે છે.",
+      "sections": [
+        {
+          "h": "તમારા કમ્પ્યુટર પર સંગ્રહિત",
+          "p": "ડેસ્કટૉપ ઍપ તમારા વૉલ્ટ માટેનો સ્ટોરેજ વિકલ્પ છે: વૉલ્ટ તમારા કમ્પ્યુટર પર જ એન્ક્રિપ્ટ થયેલું રહે છે."
+        },
+        {
+          "h": "બીજા વૉલ્ટ્સની સાથે",
+          "p": "તમે તમારા ડેસ્કટૉપ વૉલ્ટને રિપોઝિટરીમાં અથવા WebDAV સર્વર પર રાખેલા વૉલ્ટ્સની સાથે સાથે વાપરી શકો છો."
+        },
+        {
+          "h": "મફત અને ઓપન-સોર્સ",
+          "p": "ડેસ્કટૉપ ઍપ પણ MIT લાઇસન્સ હેઠળ છે, જેમાં કોઈ જાહેરાત, ટ્રૅકર કે ડેટા સંગ્રહ નથી."
+        }
+      ],
+      "faq": [
+        [
+          "શું ડેસ્કટૉપ ઍપ માટે કોઈ કિંમત છે?",
+          "ના, તે મફત અને ઓપન-સોર્સ છે."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

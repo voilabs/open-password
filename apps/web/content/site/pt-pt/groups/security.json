@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Segurança",
+  "menuIntro": "A palavra-passe mestra nunca sai do seu dispositivo.",
+  "metaTitle": "Segurança e cifragem | Open Password",
+  "metaDescription": "O Open Password cifra o cofre com AES-256-GCM e deriva a chave com PBKDF2 em 600.000 iterações. Sem servidor nem conta: só você abre o cofre.",
+  "h1": "A chave é sua, o cofre está trancado.",
+  "lead": "O cofre é cifrado no seu dispositivo, com uma chave derivada da palavra-passe mestra. Só depois disso é guardado seja onde for.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Cifragem",
+      "short": "AES-256-GCM e PBKDF2 com 600.000 iterações.",
+      "metaTitle": "Cifragem AES-256-GCM e PBKDF2 | Open Password",
+      "metaDescription": "O Open Password cifra o cofre com AES-256-GCM; a chave é derivada da palavra-passe mestra com PBKDF2 em 600.000 iterações. A cifragem ocorre no seu dispositivo.",
+      "h1": "Primeiro cifrar, depois guardar.",
+      "lead": "O cofre é cifrado no seu dispositivo, com uma chave derivada da palavra-passe mestra. Só depois disso é guardado seja onde for.",
+      "sections": [
+        {
+          "h": "A chave: PBKDF2, 600.000 iterações",
+          "p": "A palavra-passe mestra não é usada diretamente como chave. É derivada uma chave com PBKDF2, em 600.000 iterações. Estas iterações tornam cada tentativa de adivinhar a palavra-passe mestra cara e lenta."
+        },
+        {
+          "h": "O cofre: AES-256-GCM",
+          "p": "O cofre é cifrado com esta chave, em AES-256-GCM. O modo GCM também verifica se os dados cifrados foram alterados, por isso um cofre adulterado é detetado."
+        },
+        {
+          "h": "A cifragem acontece no dispositivo",
+          "p": "Todo este processo decorre no seu dispositivo. Para o armazenamento, seja o navegador ou o seu próprio servidor, só vão ficheiros cifrados."
+        }
+      ],
+      "faq": [
+        [
+          "A minha palavra-passe mestra fica guardada em algum lado?",
+          "Não. A palavra-passe mestra nunca sai do seu dispositivo e não é guardada em lado nenhum."
+        ],
+        [
+          "Para que servem as 600.000 iterações do PBKDF2?",
+          "Tornam a derivação da chave deliberadamente lenta, o que dificulta muito descobrir a palavra-passe mestra por tentativa e erro."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Arquitetura sem servidor",
+      "short": "Sem servidor, sem conta, ninguém consegue abrir.",
+      "metaTitle": "Gestor de palavras-passe sem servidor | Open Password",
+      "metaDescription": "O Open Password não tem servidor nem sistema de contas por trás. A palavra-passe mestra não sai do dispositivo; só você abre o cofre, nem o programador consegue.",
+      "h1": "Sem servidor. Sem conta. Só você.",
+      "lead": "O Open Password não tem servidor nem sistema de contas por trás. Por isso, ninguém além de si consegue abrir o cofre, nem sequer o programador.",
+      "sections": [
+        {
+          "h": "Não cria conta",
+          "p": "Para usar o Open Password não se regista. Define uma palavra-passe mestra e o cofre abre com essa palavra-passe."
+        },
+        {
+          "h": "Nem o programador consegue abrir",
+          "p": "Como a palavra-passe mestra não sai do dispositivo nem é guardada em lado nenhum, a chave do cofre existe apenas consigo. O programador não tem nenhum cofre que possa abrir."
+        },
+        {
+          "h": "Isto tem um preço",
+          "p": "Se se esquecer da palavra-passe mestra, não há forma de recuperar o cofre. Não existe e-mail de reposição nem linha de apoio; recomendamos que a anote num local seguro."
+        }
+      ],
+      "faq": [
+        [
+          "O que acontece se me esquecer da palavra-passe mestra?",
+          "Não há forma de recuperar o cofre. Como a palavra-passe mestra não é guardada em lado nenhum, ninguém a pode repor."
+        ],
+        [
+          "Preciso de criar uma conta?",
+          "Não. Não existe servidor nem sistema de contas por trás."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Código aberto",
+      "short": "Licença MIT; sem publicidade, rastreadores nem recolha de dados.",
+      "metaTitle": "Gestor de palavras-passe de código aberto (MIT) | Open Password",
+      "metaDescription": "O Open Password é um gestor de palavras-passe de código aberto com licença MIT. Sem publicidade, rastreadores nem recolha de dados; qualquer pessoa pode ver o código.",
+      "h1": "Código aberto. Sem anúncios. Sem rastreadores.",
+      "lead": "O Open Password é de código aberto, com licença MIT: sem publicidade, rastreadores nem recolha de dados.",
+      "sections": [
+        {
+          "h": "Qualquer pessoa pode ver o código",
+          "p": "Ser de código aberto significa que qualquer pessoa pode examinar o funcionamento do Open Password. Pode verificar por si, ou por alguém da sua confiança, que a cifragem é feita como se afirma."
+        },
+        {
+          "h": "Licença MIT",
+          "p": "A MIT é uma das licenças de código aberto mais permissivas. Pode usar, alterar e distribuir o código."
+        },
+        {
+          "h": "Sem publicidade, rastreadores nem recolha de dados",
+          "p": "O Open Password não o rastreia, não recolhe dados de utilização e não mostra anúncios. É gratuito."
+        }
+      ],
+      "faq": [
+        [
+          "O Open Password é mesmo gratuito?",
+          "Sim. É um projeto de código aberto com licença MIT, sem publicidade, rastreadores nem recolha de dados."
+        ],
+        [
+          "Onde posso ver o código-fonte?",
+          "O código-fonte é aberto; pode chegar a ele pela ligação do GitHub no sítio."
+        ]
+      ]
+    }
+  ]
+}

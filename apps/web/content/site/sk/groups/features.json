@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Funkcie",
+  "menuIntro": "Heslá, prístupové kľúče a kódy 2FA v jednom trezore.",
+  "metaTitle": "Funkcie | Správca hesiel Open Password",
+  "metaDescription": "Automatické vypĺňanie, prístupové kľúče, kódy 2FA, generátor hesiel, zdravie hesiel a viac trezorov. Všetky funkcie Open Password na jednej stránke.",
+  "h1": "Všetko v jednom trezore.",
+  "lead": "Open Password uchováva vaše heslá, prístupové kľúče a kódy 2FA v jednom trezore a vypĺňa ich za vás pri prihlasovaní na stránky.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Automatické vypĺňanie",
+      "short": "Jedným klepnutím vyplní váš účet na prihlasovacích stránkach.",
+      "metaTitle": "Automatické vypĺňanie hesiel | Open Password",
+      "metaDescription": "Open Password vyplní váš účet pomocou malej karty na prihlasovacích stránkach a ponúkne uloženie nových prihlásení. Funguje v Chrome, Edge, Brave, na Androide a iOS.",
+      "h1": "Nech sa prihlásenia vypĺňajú samy.",
+      "lead": "Keď prídete na prihlasovaciu stránku, otvorí sa malá karta. Vyberiete svoj účet a o zvyšok sa postará Open Password.",
+      "sections": [
+        {
+          "h": "Malá karta na prihlasovacích stránkach",
+          "p": "Keď sa chcete prihlásiť na stránku, Open Password zobrazí zodpovedajúce účty z vášho trezoru v malej karte. Keď si jeden vyberiete, polia pre používateľské meno a heslo sa vyplnia za vás, takže heslo nemusíte kopírovať a vkladať."
+        },
+        {
+          "h": "Ponúkne uloženie nových prihlásení",
+          "p": "Keď sa prihlásite na stránku, ktorú ešte nemáte v trezore, Open Password vám ponúkne prihlásenie uložiť. Váš trezor sa tak postupne plní sám."
+        },
+        {
+          "h": "V prehliadači aj v telefóne",
+          "p": "Automatické vypĺňanie funguje v rozšírení pre Chrome, Edge a Brave. Aplikácia pre Android a iOS sa prepája s vlastným automatickým vypĺňaním vášho telefónu, takže rovnaký trezor používate aj v aplikáciách."
+        }
+      ],
+      "faq": [
+        [
+          "V ktorých prehliadačoch funguje automatické vypĺňanie?",
+          "K dispozícii je rozšírenie prehliadača pre Chrome, Edge a Brave."
+        ],
+        [
+          "Funguje automatické vypĺňanie aj v mojom telefóne?",
+          "Áno. Aplikácia pre Android a iOS sa prepája s automatickým vypĺňaním vášho telefónu."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Prístupové kľúče",
+      "short": "Vytvára prístupové kľúče a prihlasuje sa nimi.",
+      "metaTitle": "Správca prístupových kľúčov | Open Password",
+      "metaDescription": "Open Password vytvára prístupové kľúče a prihlasuje sa nimi. Vaše prístupové kľúče sú v rovnakom trezore ako heslá, zašifrované na vašom zariadení.",
+      "h1": "Prihlasovanie bez hesla, rovnaký trezor.",
+      "lead": "Open Password vytvára prístupové kľúče a prihlasuje sa nimi. Vaše prístupové kľúče sú hneď vedľa vašich hesiel s rovnakým šifrovaním.",
+      "sections": [
+        {
+          "h": "Čo je prístupový kľúč?",
+          "p": "Prístupový kľúč je kľúč, ktorý vám umožňuje prihlásiť sa bez zadávania hesla. Namiesto hesla preukážete stránke svoju totožnosť kľúčom uloženým na vašom zariadení, takže sa nedá uhádnuť ani zneužiť na inej stránke."
+        },
+        {
+          "h": "Vytvoriť, uložiť, prihlásiť sa",
+          "p": "Na stránke, ktorá podporuje prístupové kľúče, dokáže Open Password vytvoriť nový prístupový kľúč a použiť ho pri ďalších prihláseniach. Prístupový kľúč sa uloží do vášho trezoru, takže nie je viazaný na jediné zariadenie."
+        },
+        {
+          "h": "Rovnaké šifrovanie ako zvyšok trezoru",
+          "p": "Prístupové kľúče sa šifrujú na vašom zariadení rovnako ako heslá. Nech svoj trezor uchovávate kdekoľvek, odosielajú sa tam iba šifrované súbory."
+        }
+      ],
+      "faq": [
+        [
+          "Kde sú uložené moje prístupové kľúče?",
+          "V trezore, ktorý ste si vybrali, zašifrované na vašom zariadení: v prehliadači, v súkromnom repozitári, na vlastnom serveri alebo v desktopovej aplikácii."
+        ],
+        [
+          "Musím odstrániť svoje heslo, aby som mohol používať prístupový kľúč?",
+          "Nie. V tom istom trezore môžete mať uložené heslo aj prístupový kľúč."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "Kódy 2FA",
+      "short": "Ukladá dvojfaktorové kódy a pridáva ich z QR kódu.",
+      "metaTitle": "Správca kódov 2FA a autentifikátor | Open Password",
+      "metaDescription": "Open Password ukladá kódy dvojfaktorového overenia (2FA) a dokáže ich pridať aj z QR kódu na stránke. Vaše kódy sú v rovnakom trezore ako heslá.",
+      "h1": "Všetky vaše kódy 2FA v jednom trezore.",
+      "lead": "Open Password ukladá vaše kódy dvojfaktorového overenia a dokáže ich pridať aj priamo z QR kódu na stránke.",
+      "sections": [
+        {
+          "h": "Čo je dvojfaktorové overenie?",
+          "p": "Dvojfaktorové overenie (2FA) vyžaduje okrem hesla aj druhý dôkaz: zvyčajne šesťmiestny kód, ktorý sa mení každých 30 sekúnd. Aj keď vám niekto heslo ukradne, bez tohto kódu sa do účtu nedostane."
+        },
+        {
+          "h": "Pridanie z QR kódu v jednom kroku",
+          "p": "Keď stránka pri nastavovaní 2FA zobrazí QR kód, Open Password ho dokáže prečítať priamo zo stránky a pridať. Nemusíte vyberať telefón a skenovať ho samostatnou aplikáciou."
+        },
+        {
+          "h": "Hneď vedľa vášho hesla",
+          "p": "Vaše kódy 2FA sú uložené pri príslušnom účte a chránené rovnakým šifrovaním. Zdravie hesiel navyše nájde účty, ktoré 2FA nemajú."
+        }
+      ],
+      "faq": [
+        [
+          "Je bezpečné uchovávať kódy 2FA na rovnakom mieste ako heslá?",
+          "Trezor je zašifrovaný pomocou AES-256-GCM kľúčom odvodeným z vášho hlavného hesla a hlavné heslo nikdy neopustí vaše zariadenie."
+        ],
+        [
+          "Ako pridám QR kód?",
+          "Počas nastavovania 2FA dokáže Open Password prečítať QR kód zobrazený na stránke priamo."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Generátor hesiel",
+      "short": "V registračných formulároch navrhuje silné heslá.",
+      "metaTitle": "Generátor silných hesiel | Open Password",
+      "metaDescription": "Open Password navrhuje v registračných formulároch silné, neuhádnuteľné heslá a ukladá ich do trezoru. Používať iné heslo pre každú stránku je jednoduché.",
+      "h1": "Nové heslo pre každú stránku.",
+      "lead": "V registračných formulároch vám Open Password navrhne silné heslo. Nemusíte si ho pamätať. Zapamätá si ho váš trezor.",
+      "sections": [
+        {
+          "h": "Prečo mať pre každú stránku iné heslo?",
+          "p": "Ak používate rovnaké heslo na viacerých stránkach, únik z jednej stránky ohrozí aj vaše ostatné účty. Samostatné náhodné heslo pre každú stránku túto reťaz preruší."
+        },
+        {
+          "h": "Návrh pri registrácii",
+          "p": "Keď si na stránke vytvárate účet, Open Password v poli pre heslo navrhne silné heslo. Keď ho prijmete, vyplní sa do formulára a uloží do trezoru."
+        },
+        {
+          "h": "Jediné heslo, ktoré si musíte pamätať",
+          "p": "Všetky tieto náhodné heslá zostávajú vo vašom trezore. Jediná vec, ktorú si musíte držať v hlave, je vaše hlavné heslo."
+        }
+      ],
+      "faq": [
+        [
+          "Môžem navrhnuté heslo zmeniť?",
+          "Áno. Návrh nemusíte použiť. Môžete si uložiť akékoľvek heslo chcete."
+        ],
+        [
+          "Nastavuje generátor aj moje hlavné heslo?",
+          "Nie. Hlavné heslo si volíte sami a nikde sa neukladá."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Zdravie hesiel",
+      "short": "Nájde slabé, opakovane použité heslá a účty bez 2FA.",
+      "metaTitle": "Kontrola bezpečnosti hesiel | Open Password",
+      "metaDescription": "Open Password nájde slabé a opakovane použité heslá vo vašom trezore aj účty bez 2FA. Ukáže, ktorý účet treba posilniť ako prvý.",
+      "h1": "Nájdite slabé miesta.",
+      "lead": "Open Password nájde slabé a opakovane použité heslá vo vašom trezore aj účty, ktoré nemajú 2FA.",
+      "sections": [
+        {
+          "h": "Slabé heslá",
+          "p": "Krátke alebo ľahko uhádnuteľné heslá sú prvé, ktoré útočníci skúšajú. Zdravie hesiel ich vypíše a vy ich môžete nahradiť silnými heslami z generátora hesiel."
+        },
+        {
+          "h": "Opakovane použité heslá",
+          "p": "Používanie rovnakého hesla na viacerých účtoch rozšíri jeden únik na mnoho z nich. Zdravie hesiel zobrazí účty, ktoré zdieľajú rovnaké heslo, spolu."
+        },
+        {
+          "h": "Účty bez 2FA",
+          "p": "Účty s vypnutým dvojfaktorovým overením sú po ukradnutí hesla nechránené. Zdravie hesiel označí aj tieto účty."
+        }
+      ],
+      "faq": [
+        [
+          "Odosiela kontrola moje heslá na server?",
+          "Za Open Password nestojí žiadny server. Váš trezor sa šifruje na vašom zariadení."
+        ],
+        [
+          "Čo mám urobiť po kontrole?",
+          "Najlepšie je začať zmenou hesla na uvedených účtoch a tam, kde je to možné, zapnúť 2FA."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Viac trezorov",
+      "short": "Majte osobný trezor a tímový trezor vedľa seba.",
+      "metaTitle": "Osobné a tímové trezory | Open Password",
+      "metaDescription": "Open Password dokáže spravovať viac trezorov vedľa seba, napríklad osobný trezor a tímový trezor. Každý trezor je vo vlastnom úložisku.",
+      "h1": "Osobný trezor, tímový trezor.",
+      "lead": "Majte niekoľko trezorov vedľa seba. Každý z nich je vo vlastnom úložisku, oddelený od ostatných.",
+      "sections": [
+        {
+          "h": "Oddelené, ale používané spolu",
+          "p": "Vytvorte si samostatný trezor, aby ste oddelili pracovné účty od osobných. Všetky ich používate z rovnakej aplikácie, ale nikdy sa nepomiešajú."
+        },
+        {
+          "h": "Každý trezor vo vlastnom úložisku",
+          "p": "Váš osobný trezor môže zostať v tomto prehliadači, zatiaľ čo váš tímový trezor je v zdieľanom repozitári na GitHub alebo na serveri WebDAV. Vy rozhodujete, kde každý trezor je."
+        },
+        {
+          "h": "Rovnaké šifrovanie",
+          "p": "Nech ide o ktorýkoľvek trezor, všetko odoslané do úložiska sa najprv zašifruje na vašom zariadení."
+        }
+      ],
+      "faq": [
+        [
+          "Koľko trezorov môžem mať?",
+          "Vedľa seba môžete mať niekoľko trezorov, každý vo vlastnom úložisku."
+        ],
+        [
+          "Ako zdieľam tímový trezor?",
+          "Uchovávajte tímový trezor v úložisku, ku ktorému má prístup váš tím, napríklad v súkromnom repozitári na GitHub alebo GitLab."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Import a export",
+      "short": "Prejdite z Bitwarden, Proton Pass, Chrome a Edge.",
+      "metaTitle": "Import a export hesiel | Open Password",
+      "metaDescription": "Open Password importuje z Bitwarden, Proton Pass, Chrome a Edge a exportuje do CSV alebo JSON. Zmena správcu hesiel trvá len pár minút.",
+      "h1": "Presun trvá minútu.",
+      "lead": "Open Password importuje z Bitwarden, Proton Pass, Chrome a Edge a exportuje do CSV alebo JSON.",
+      "sections": [
+        {
+          "h": "Podporované zdroje",
+          "p": "Do Open Password môžete preniesť súbor exportovaný z Bitwarden, Proton Pass, Chrome alebo Edge. Pre každý zdroj sme napísali samostatný návod na prechod."
+        },
+        {
+          "h": "Nie ste uzamknutí v jednom systéme",
+          "p": "Svoj trezor môžete kedykoľvek exportovať do CSV alebo JSON. Vaše údaje sú vždy vo vašich rukách."
+        },
+        {
+          "h": "Postarajte sa o exportovaný súbor",
+          "p": "Exportované súbory zvyčajne nie sú zašifrované. Po dokončení importu nezabudnite súbor odstrániť."
+        }
+      ],
+      "faq": [
+        [
+          "Z ktorých aplikácií môžem importovať?",
+          "Bitwarden, Proton Pass, Chrome a Edge."
+        ],
+        [
+          "Do ktorých formátov môžem exportovať?",
+          "CSV alebo JSON."
+        ]
+      ]
+    }
+  ]
+}

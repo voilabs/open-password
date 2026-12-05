@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "Platvormid",
+  "menuIntro": "Brauseris, telefonis, arvutis.",
+  "metaTitle": "Platvormid: brauser, Android, iOS, lauaarvuti | Open Password",
+  "metaDescription": "Open Password töötab Chrome'i, Edge'i ja Brave'i laiendina, Androidi ja iOS-i rakendusena ning lauaarvuti rakendusena. Saadaval 52 keeles.",
+  "h1": "Igal pool, kus te olete.",
+  "lead": "Chrome'i, Edge'i ja Brave'i laiend, Androidi ja iOS-i rakendus ning lauaarvuti rakendus. 52 keeles.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "Brauserilaiend",
+      "short": "Chrome'ile, Edge'ile ja Brave'ile.",
+      "metaTitle": "Chrome'i, Edge'i ja Brave'i paroolihalduri laiend | Open Password",
+      "metaDescription": "Open Passwordi brauserilaiend töötab Chrome'is, Edge'is ja Brave'is. See täidab teie konto sisselogimislehtedel ja pakub registreerimisvormidel tugevaid paroole.",
+      "h1": "Teie brauseris, igal sisselogimisel.",
+      "lead": "Open Passwordi laiend töötab Chrome'is, Edge'is ja Brave'is.",
+      "sections": [
+        {
+          "h": "Sisselogimis- ja registreerimislehtedel",
+          "p": "Sisselogimislehtedel täidab laiend teie konto väikese kaardi abil ja pakub uute sisselogimiste salvestamist. Registreerimisvormidel pakub see tugevat parooli."
+        },
+        {
+          "h": "Pääsuvõtmed ja 2FA",
+          "p": "Laiend loob pääsuvõtmeid ja logib nendega sisse. See oskab lisada isegi 2FA koodid lehel olevast QR-koodist."
+        },
+        {
+          "h": "Kus teie hoidla asub",
+          "p": "Laiendiga saate hoida oma hoidlat ainult selles brauseris, privaatses repositooriumis või oma WebDAV-serveris."
+        }
+      ],
+      "faq": [
+        [
+          "Kas Firefox on toetatud?",
+          "Praegu on laiend mõeldud Chrome'ile, Edge'ile ja Brave'ile."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "Avaneb sõrmejäljega ja ühendub automaatse täitmisega.",
+      "metaTitle": "Androidi paroolihaldur | Open Password",
+      "metaDescription": "Open Passwordi Androidi rakendus avaneb sõrmejäljega ja ühendub teie telefoni automaatse täitmisega. Tasuta ja avatud lähtekoodiga.",
+      "h1": "Üks puudutus Androidis.",
+      "lead": "Androidi rakendus avaneb sõrmejäljega ja ühendub teie telefoni automaatse täitmisega.",
+      "sections": [
+        {
+          "h": "Avage sõrmejäljega",
+          "p": "Avate oma hoidla sõrmejäljega, ilma et peaksite iga kord ülemparooli sisestama."
+        },
+        {
+          "h": "Automaatne täitmine rakendustes",
+          "p": "Open Password ühendub teie telefoni automaatse täitmisega. Kasutate sama hoidlat oma rakenduste sisselogimisekraanidel."
+        },
+        {
+          "h": "Sama hoidla igas seadmes",
+          "p": "Kui hoiate oma hoidlat repositooriumis või WebDAV-serveris, saate sama hoidlat kasutada nii arvutis kui ka telefonis."
+        }
+      ],
+      "faq": [
+        [
+          "Kas Androidi rakendus maksab midagi?",
+          "Ei, see on tasuta ja avatud lähtekoodiga."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "Avaneb Face ID-ga ja ühendub automaatse täitmisega.",
+      "metaTitle": "iPhone'i paroolihaldur | Open Password",
+      "metaDescription": "Open Passwordi iOS-i rakendus avaneb Face ID-ga ja ühendub iPhone'i automaatse täitmisega. Tasuta ja avatud lähtekoodiga.",
+      "h1": "Avage iPhone'is Face ID-ga.",
+      "lead": "iOS-i rakendus avaneb Face ID-ga ja ühendub teie telefoni automaatse täitmisega.",
+      "sections": [
+        {
+          "h": "Avage Face ID-ga",
+          "p": "Avate oma hoidla Face ID-ga, ilma et peaksite iga kord ülemparooli sisestama."
+        },
+        {
+          "h": "Automaatne täitmine rakendustes",
+          "p": "Open Password ühendub iPhone'i automaatse täitmisega. Kasutate sama hoidlat Safaris ja rakendustes."
+        },
+        {
+          "h": "Sama hoidla igas seadmes",
+          "p": "Kui hoiate oma hoidlat repositooriumis või WebDAV-serveris, saate sama hoidlat kasutada nii arvutis kui ka telefonis."
+        }
+      ],
+      "faq": [
+        [
+          "Kas iOS-i rakendus maksab midagi?",
+          "Ei, see on tasuta ja avatud lähtekoodiga."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "Lauaarvuti rakendus",
+      "short": "Hoidke oma hoidlat arvutis.",
+      "metaTitle": "Lauaarvuti paroolihalduri rakendus | Open Password",
+      "metaDescription": "Open Passwordi lauaarvuti rakendus hoiab teie hoidlat teie arvutis. Tasuta, avatud lähtekoodiga ja serverita.",
+      "h1": "Teie arvutis, teie enda hoidla.",
+      "lead": "Lauaarvuti rakendus hoiab teie hoidlat teie arvutis.",
+      "sections": [
+        {
+          "h": "Salvestatud teie arvutisse",
+          "p": "Lauaarvuti rakendus on teie hoidla salvestusvõimalus: hoidla jääb teie arvutisse, krüpteeritult."
+        },
+        {
+          "h": "Koos teiste hoidlatega",
+          "p": "Saate oma lauaarvuti hoidlat kasutada kõrvuti hoidlatega, mida hoitakse repositooriumis või WebDAV-serveris."
+        },
+        {
+          "h": "Tasuta ja avatud lähtekoodiga",
+          "p": "Ka lauaarvuti rakendus on MIT-litsentsiga, ilma reklaamide, jälgijate ja andmekogumiseta."
+        }
+      ],
+      "faq": [
+        [
+          "Kas lauaarvuti rakendus maksab midagi?",
+          "Ei, see on tasuta ja avatud lähtekoodiga."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

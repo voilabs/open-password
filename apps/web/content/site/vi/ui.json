@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "Open Password là trình quản lý mật khẩu miễn phí, mã nguồn mở. Mật khẩu, khóa truy cập và mã 2FA được mã hóa ngay trên thiết bị của bạn; phía sau không có máy chủ hay hệ thống tài khoản."
+  },
+  "common": {
+    "download": "Tải miễn phí",
+    "downloadShort": "Tải về",
+    "howProtected": "Bảo vệ như thế nào",
+    "readMore": "Đọc tiếp",
+    "seeAll": "Xem tất cả",
+    "home": "Trang chủ",
+    "faq": "Câu hỏi thường gặp",
+    "faqLines": ["Câu hỏi", "thường gặp."],
+    "faqAbbr": "FAQ",
+    "faqLong": "Câu hỏi thường gặp",
+    "otherTopics": "{group}: các chủ đề khác",
+    "freeOpen": "Miễn phí và mã nguồn mở",
+    "ctaLine": "Miễn phí. Mã nguồn mở.",
+    "ctaYours": "Của bạn.",
+    "sourceCode": "Mã nguồn",
+    "blog": "Blog",
+    "language": "Ngôn ngữ",
+    "languages": "{n} ngôn ngữ",
+    "mainMenu": "Menu chính",
+    "mobileMenu": "Menu di động",
+    "openMenu": "Mở menu",
+    "closeMenu": "Đóng menu",
+    "breadcrumb": "Vị trí"
+  },
+  "footer": {
+    "tagline": "Trình quản lý mật khẩu miễn phí, mã nguồn mở, không cần máy chủ. Mật khẩu chỉ thuộc về bạn.",
+    "license": "Giấy phép MIT. Không quảng cáo, không theo dõi, không thu thập dữ liệu."
+  },
+  "home": {
+    "metaTitle": "Open Password: trình quản lý mật khẩu miễn phí, mã nguồn mở",
+    "metaDescription": "Lưu mật khẩu, khóa truy cập và mã 2FA trong một kho. Kho được mã hóa AES-256-GCM trên thiết bị của bạn; không máy chủ, không tài khoản, không quảng cáo.",
+    "heroLines": ["Kho của bạn,", "bạn mở khóa."],
+    "heroLead": "Mật khẩu, khóa truy cập và mã 2FA nằm trong một kho, được mã hóa trên thiết bị của bạn. Không máy chủ, không tài khoản, miễn phí và mã nguồn mở.",
+    "facts": ["mã hóa chế độ GCM", "vòng PBKDF2", "ngôn ngữ được hỗ trợ"],
+    "featuresLines": ["Tất cả trong", "một kho."],
+    "featuresLead": "Mật khẩu, khóa truy cập và mã 2FA. Cùng một nơi, cùng một lớp mã hóa.",
+    "features": [
+      ["Tự động điền", "Hiện một thẻ nhỏ trên trang đăng nhập để điền tài khoản của bạn, và đề nghị lưu các lần đăng nhập mới."],
+      ["Gợi ý mật khẩu mạnh", "Tạo mật khẩu không thể đoán trước ngay trong các biểu mẫu đăng ký."],
+      ["Khóa truy cập", "Tạo khóa truy cập và dùng chúng để đăng nhập."],
+      ["Mã 2FA", "Lưu các mã, thậm chí thêm trực tiếp từ mã QR trên trang."],
+      ["Nhiều kho", "Kho cá nhân, kho nhóm: mỗi kho nằm ở nơi lưu trữ riêng."],
+      ["Kiểm tra mật khẩu", "Tìm mật khẩu yếu, bị dùng lại hoặc chưa bật 2FA."]
+    ],
+    "securityLines": ["Mật khẩu chính", "không bao giờ", "rời thiết bị."],
+    "securityLead": "Vì vậy ngoài bạn ra, không ai mở được kho, kể cả nhà phát triển. Cái giá phải trả: nếu bạn quên mật khẩu chính thì không có cách nào lấy lại.",
+    "steps": [
+      ["Mật khẩu chính", "Ở lại trên thiết bị của bạn, không được lưu ở đâu cả."],
+      ["PBKDF2", "Khóa được tạo ra qua 600.000 vòng."],
+      ["Khóa", "Chỉ tồn tại trong bộ nhớ, trong phiên làm việc này."],
+      ["AES-256-GCM", "Kho được mã hóa bằng khóa này."],
+      ["Tệp đã mã hóa", "Chỉ sau bước này, dữ liệu mới được lưu."]
+    ],
+    "storageLines": ["Kho đặt ở đâu", "do bạn chọn."],
+    "storage": [
+      ["Trong trình duyệt này", "Không đi đâu cả, kho chỉ nằm trong trình duyệt này."],
+      ["Kho lưu trữ của bạn", "Kho GitHub hoặc GitLab riêng tư của bạn."],
+      ["Máy chủ của bạn", "Máy chủ WebDAV như Nextcloud hoặc Synology."],
+      ["Trên máy tính", "Trong ứng dụng Open Password trên máy tính của bạn."]
+    ],
+    "storageNote": "Dù bạn chọn nơi nào, chỉ có các tệp đã mã hóa được gửi đến đó.",
+    "platformsLines": ["Ở mọi nơi,", "bên bạn."],
+    "platforms": [
+      ["Tiện ích trình duyệt", "Dành cho Chrome, Edge và Brave."],
+      ["Android và iOS", "Mở khóa bằng Face ID hoặc vân tay, kết nối với tính năng tự động điền của điện thoại."],
+      ["Ứng dụng máy tính", "Giữ kho của bạn trên máy tính."]
+    ],
+    "closeLines": ["Miễn phí.", "Mã nguồn mở.", "Của bạn."],
+    "closeText": "Mã nguồn mở theo giấy phép MIT. Không quảng cáo, không theo dõi, không thu thập dữ liệu. Nhập được từ Bitwarden, Proton Pass, Chrome và Edge."
+  },
+  "autofill": {
+    "lines": ["Ở trang đăng nhập,", "luôn bên bạn."],
+    "lead": "Một thẻ nhỏ hiện ra, bạn chọn tài khoản, phần còn lại để nó lo. Khi bạn đăng nhập mới, nó cũng đề nghị lưu lại.",
+    "replay": "Xem lại",
+    "formTitle": "Đăng nhập vào github.com",
+    "email": "Email",
+    "password": "Mật khẩu",
+    "signIn": "Đăng nhập",
+    "signedIn": "Đã đăng nhập",
+    "fill": "Điền",
+    "filled": "Đã điền",
+    "account": "nguoidung@vidu.com"
+  },
+  "import": {
+    "lines": ["Chuyển sang", "chỉ một phút."],
+    "lead": "Nhập từ Bitwarden, Proton Pass, Chrome và Edge; xuất ra CSV hoặc JSON.",
+    "label": "Có thể nhập từ: {list}"
+  },
+  "homeFaq": [
+    ["Nếu quên mật khẩu chính thì sao?", "Không có cách nào lấy lại kho của bạn. Vì mật khẩu chính không được lưu ở đâu cả, nhà phát triển hay bất kỳ ai khác cũng không thể đặt lại nó."],
+    ["Dữ liệu của tôi nằm ở đâu?", "Ở nơi bạn muốn: trong trình duyệt này, kho GitHub hoặc GitLab riêng tư, máy chủ WebDAV của bạn hoặc ứng dụng máy tính. Chỉ các tệp đã mã hóa được gửi đến đó."],
+    ["Tôi có cần tạo tài khoản không?", "Không. Phía sau không có máy chủ hay hệ thống tài khoản; bạn chỉ cần đặt một mật khẩu chính."],
+    ["Có thật sự miễn phí không?", "Có. Open Password là dự án mã nguồn mở theo giấy phép MIT; không quảng cáo, không theo dõi, không thu thập dữ liệu."],
+    ["Dùng được trên những thiết bị nào?", "Có tiện ích cho Chrome, Edge và Brave, ứng dụng Android và iOS, và ứng dụng máy tính. Hỗ trợ 52 ngôn ngữ."]
+  ],
+  "faqPage": {
+    "metaTitle": "Câu hỏi thường gặp | Open Password",
+    "metaDescription": "Câu hỏi thường gặp về Open Password: quên mật khẩu chính, mã hóa, nơi lưu trữ, nền tảng, khóa truy cập, 2FA và chuyển từ trình quản lý khác.",
+    "h1": "Câu hỏi thường gặp.",
+    "lead": "Mọi điều bạn có thể thắc mắc về mật khẩu chính, mã hóa, nơi lưu trữ, nền tảng và việc chuyển sang."
+  },
+  "blog": {
+    "title": "Blog",
+    "metaTitle": "Blog: hướng dẫn bảo mật mật khẩu | Open Password",
+    "lead": "Các bài viết ngắn gọn, dễ áp dụng về mật khẩu, khóa truy cập, xác thực hai yếu tố và mã hóa.",
+    "latest": "Bài mới nhất",
+    "all": "Tất cả bài viết",
+    "read": "Đọc",
+    "min": "phút đọc",
+    "more": "Bài viết khác",
+    "cta": "Giữ mật khẩu trong kho của chính bạn.",
+    "note": "Lưu ý"
+  },
+  "generator": {
+    "title": "Tạo mật khẩu",
+    "note": "Mật khẩu được tạo trong trình duyệt của bạn bằng số ngẫu nhiên mật mã và không được gửi đi đâu cả.",
+    "length": "Độ dài",
+    "ambiguous": "Bỏ ký tự dễ nhầm",
+    "copy": "Sao chép",
+    "copied": "Đã sao chép",
+    "again": "Tạo lại",
+    "bits": "~$1 bit",
+    "strength": ["Rất yếu", "Yếu", "Trung bình", "Mạnh", "Rất mạnh"],
+    "crack": {
+      "label": "Thời gian bẻ khóa với 10 tỷ lần thử mỗi giây",
+      "units": ["giây", "phút", "giờ", "ngày", "năm", "triệu năm"],
+      "forever": "lâu hơn tuổi của vũ trụ"
+    }
+  }
+}

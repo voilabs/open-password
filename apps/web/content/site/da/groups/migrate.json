@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Flytningsguides",
+  "menuIntro": "Flyt over fra din gamle adgangskodeadministrator på få minutter.",
+  "metaTitle": "Guides til at skifte adgangskodeadministrator | Open Password",
+  "metaDescription": "Hvordan skifter du fra Bitwarden, Proton Pass, Chrome eller Edge til Open Password? Trin-for-trin-guides til flytning.",
+  "h1": "Flyt over fra din gamle adgangskodeadministrator.",
+  "lead": "Open Password importerer fra Bitwarden, Proton Pass, Chrome og Edge. En trin-for-trin-guide til hver enkelt.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Skift fra Bitwarden",
+      "short": "Flyt dine Bitwarden-poster til Open Password.",
+      "metaTitle": "Bitwarden-alternativ: skift fra Bitwarden til Open Password",
+      "metaDescription": "Hvordan flytter du dine gemte Bitwarden-adgangskoder til Open Password? Eksportér, importér og slet den eksporterede fil. Gratis, åben kildekode og uden server.",
+      "h1": "Skift fra Bitwarden til Open Password.",
+      "lead": "Open Password kan importere dine Bitwarden-poster. Skiftet tager tre trin.",
+      "sections": [
+        {
+          "h": "1. Eksportér fra Bitwarden",
+          "p": "Brug Bitwardens eksportfunktion til at gemme dine adgangskoder i en fil. Denne fil er som regel ikke krypteret, så opbevar den et sikkert sted."
+        },
+        {
+          "h": "2. Importér i Open Password",
+          "p": "I importafsnittet i Open Password vælger du Bitwarden som kilde og vælger den fil, du har eksporteret. Dine poster tilføjes din boks og krypteres på din enhed."
+        },
+        {
+          "h": "3. Slet den eksporterede fil",
+          "p": "Når importen er færdig, skal du huske at slette den ukrypterede eksportfil fra din computer."
+        }
+      ],
+      "faq": [
+        [
+          "Bliver alle mine Bitwarden-poster flyttet?",
+          "Open Password understøtter import fra Bitwarden. Vi anbefaler at tjekke et par poster efter importen."
+        ],
+        [
+          "Skal jeg slette den gamle app efter skiftet?",
+          "Når du er sikker på, at dine poster er kommet ind i Open Password, kan du slette dine data fra den gamle app."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Skift fra Proton Pass",
+      "short": "Flyt dine Proton Pass-poster til Open Password.",
+      "metaTitle": "Proton Pass-alternativ: skift fra Proton Pass til Open Password",
+      "metaDescription": "Hvordan flytter du dine gemte Proton Pass-adgangskoder til Open Password? Eksportér, importér og slet den eksporterede fil. Gratis, åben kildekode og uden server.",
+      "h1": "Skift fra Proton Pass til Open Password.",
+      "lead": "Open Password kan importere dine Proton Pass-poster. Skiftet tager tre trin.",
+      "sections": [
+        {
+          "h": "1. Eksportér fra Proton Pass",
+          "p": "Brug Proton Pass' eksportfunktion til at gemme dine adgangskoder i en fil. Denne fil er som regel ikke krypteret, så opbevar den et sikkert sted."
+        },
+        {
+          "h": "2. Importér i Open Password",
+          "p": "I importafsnittet i Open Password vælger du Proton Pass som kilde og vælger den fil, du har eksporteret. Dine poster tilføjes din boks og krypteres på din enhed."
+        },
+        {
+          "h": "3. Slet den eksporterede fil",
+          "p": "Når importen er færdig, skal du huske at slette den ukrypterede eksportfil fra din computer."
+        }
+      ],
+      "faq": [
+        [
+          "Bliver alle mine Proton Pass-poster flyttet?",
+          "Open Password understøtter import fra Proton Pass. Vi anbefaler at tjekke et par poster efter importen."
+        ],
+        [
+          "Skal jeg slette den gamle app efter skiftet?",
+          "Når du er sikker på, at dine poster er kommet ind i Open Password, kan du slette dine data fra den gamle app."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Skift fra Chrome",
+      "short": "Flyt dine Chrome-poster til Open Password.",
+      "metaTitle": "Chrome-alternativ: skift fra Chrome til Open Password",
+      "metaDescription": "Hvordan flytter du dine gemte Chrome-adgangskoder til Open Password? Eksportér, importér og slet den eksporterede fil. Gratis, åben kildekode og uden server.",
+      "h1": "Skift fra Chrome til Open Password.",
+      "lead": "Open Password kan importere dine Chrome-poster. Skiftet tager tre trin.",
+      "sections": [
+        {
+          "h": "1. Eksportér fra Chrome",
+          "p": "Brug Chromes eksportfunktion til at gemme dine adgangskoder i en fil. Denne fil er som regel ikke krypteret, så opbevar den et sikkert sted."
+        },
+        {
+          "h": "2. Importér i Open Password",
+          "p": "I importafsnittet i Open Password vælger du Chrome som kilde og vælger den fil, du har eksporteret. Dine poster tilføjes din boks og krypteres på din enhed."
+        },
+        {
+          "h": "3. Slet den eksporterede fil",
+          "p": "Når importen er færdig, skal du huske at slette den ukrypterede eksportfil fra din computer."
+        }
+      ],
+      "faq": [
+        [
+          "Bliver alle mine Chrome-poster flyttet?",
+          "Open Password understøtter import fra Chrome. Vi anbefaler at tjekke et par poster efter importen."
+        ],
+        [
+          "Skal jeg slette den gamle app efter skiftet?",
+          "Når du er sikker på, at dine poster er kommet ind i Open Password, kan du slette dine data fra den gamle app."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Skift fra Edge",
+      "short": "Flyt dine Edge-poster til Open Password.",
+      "metaTitle": "Edge-alternativ: skift fra Edge til Open Password",
+      "metaDescription": "Hvordan flytter du dine gemte Edge-adgangskoder til Open Password? Eksportér, importér og slet den eksporterede fil. Gratis, åben kildekode og uden server.",
+      "h1": "Skift fra Edge til Open Password.",
+      "lead": "Open Password kan importere dine Edge-poster. Skiftet tager tre trin.",
+      "sections": [
+        {
+          "h": "1. Eksportér fra Edge",
+          "p": "Brug Edges eksportfunktion til at gemme dine adgangskoder i en fil. Denne fil er som regel ikke krypteret, så opbevar den et sikkert sted."
+        },
+        {
+          "h": "2. Importér i Open Password",
+          "p": "I importafsnittet i Open Password vælger du Edge som kilde og vælger den fil, du har eksporteret. Dine poster tilføjes din boks og krypteres på din enhed."
+        },
+        {
+          "h": "3. Slet den eksporterede fil",
+          "p": "Når importen er færdig, skal du huske at slette den ukrypterede eksportfil fra din computer."
+        }
+      ],
+      "faq": [
+        [
+          "Bliver alle mine Edge-poster flyttet?",
+          "Open Password understøtter import fra Edge. Vi anbefaler at tjekke et par poster efter importen."
+        ],
+        [
+          "Skal jeg slette den gamle app efter skiftet?",
+          "Når du er sikker på, at dine poster er kommet ind i Open Password, kan du slette dine data fra den gamle app."
+        ]
+      ]
+    }
+  ]
+}

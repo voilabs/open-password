@@ -1,0 +1,36 @@
+---
+title: "Was ist Zwei-Faktor-Authentifizierung (2FA)? Warum Sie sie heute aktivieren sollten"
+description: "2FA schützt Ihr Konto selbst dann, wenn Ihr Passwort geleakt wird. Wie Bestätigungscodes funktionieren, SMS im Vergleich zu Authenticator-Apps und warum Wiederherstellungscodes wichtig sind."
+date: 2026-11-19
+tags: [2FA, Sicherheit, Leitfaden]
+---
+
+Passwörter geraten in falsche Hände. Die Datenbank einer Website wird gestohlen, oder man gibt sein Passwort auf einer gefälschten Seite ein. Die Zwei-Faktor-Authentifizierung (2FA) ist dann das zweite Schloss: Selbst wenn Ihr Passwort bekannt ist, kommt ohne den zweiten Schritt niemand in Ihr Konto.
+
+## Wie funktioniert 2FA?
+
+Bei der Anmeldung wird neben dem Passwort ein zweiter Nachweis verlangt. Die häufigste Form ist ein **sechsstelliger Code**, der alle 30 Sekunden wechselt. Diese Codes basieren auf einem Standard namens TOTP: Bei der Einrichtung wird ein geheimer Schlüssel zwischen der Website und Ihrer App ausgetauscht (meist über einen QR-Code). Danach berechnen beide Seiten aus diesem Schlüssel und der aktuellen Uhrzeit denselben Code.
+
+## SMS oder Authenticator-App?
+
+- **SMS-Codes** sind besser als gar kein Schutz, aber Ihre Telefonnummer kann durch SIM-Swapping-Betrug auf jemand anderen übertragen werden.
+- **Authenticator-Apps** (TOTP) erzeugen Codes lokal auf Ihrem Smartphone oder in Ihrem Passwortmanager; nichts läuft über das Mobilfunknetz, weshalb sie sicherer sind.
+- **Passkeys und Sicherheitsschlüssel** bieten den besten Schutz gegen Phishing.
+
+<Callout>
+Wenn möglich, verwenden Sie eine Authenticator-App oder einen Passkey statt SMS.
+</Callout>
+
+## Wiederherstellungscodes nicht vergessen
+
+Wenn Sie 2FA aktivieren, erhalten Sie von den Websites meist eine Liste mit **Wiederherstellungscodes**. Falls Sie Ihr Smartphone verlieren, kommen Sie damit wieder in Ihr Konto. Bewahren Sie diese Codes an einem sicheren Ort auf – die sicheren Notizen in Ihrem Passwortmanager eignen sich dafür gut.
+
+## 2FA mit Open Password
+
+Open Password speichert Ihre 2FA-Codes und kann sie sogar direkt aus dem QR-Code auf der Webseite hinzufügen, sodass Sie nicht erst zum Smartphone greifen müssen, um ihn mit einer separaten App zu scannen. Die Codes liegen direkt beim zugehörigen Konto – mit derselben Verschlüsselung. Die Passwort-Sicherheit-Prüfung findet außerdem Konten, bei denen noch keine 2FA aktiviert ist.
+
+## Zusammenfassung
+
+1. Aktivieren Sie 2FA noch heute für Ihre wichtigsten Konten (E-Mail, Bank, Arbeit).
+2. Bevorzugen Sie eine Authenticator-App oder einen Passkey gegenüber SMS.
+3. Bewahren Sie Ihre Wiederherstellungscodes an einem sicheren Ort auf.

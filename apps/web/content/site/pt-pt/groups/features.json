@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Funcionalidades",
+  "menuIntro": "Palavras-passe, chaves de acesso e códigos 2FA num só cofre.",
+  "metaTitle": "Funcionalidades | Gestor de palavras-passe Open Password",
+  "metaDescription": "Preenchimento automático, chaves de acesso, códigos 2FA, gerador e verificação de palavras-passe e vários cofres. Todas as funcionalidades do Open Password.",
+  "h1": "Tudo num só cofre.",
+  "lead": "O Open Password guarda as suas palavras-passe, chaves de acesso e códigos 2FA num único cofre e preenche-os por si quando inicia sessão nos sítios.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Preenchimento automático",
+      "short": "Preenche a conta nas páginas de início de sessão com um só toque.",
+      "metaTitle": "Preenchimento automático de palavras-passe | Open Password",
+      "metaDescription": "O Open Password preenche a conta nas páginas de início de sessão com um pequeno cartão e sugere guardar novos acessos. Funciona em Chrome, Edge, Brave, Android e iOS.",
+      "h1": "Que os inícios de sessão se preencham sozinhos.",
+      "lead": "Ao chegar à página de início de sessão, abre-se um pequeno cartão: escolha a conta e o Open Password trata do resto.",
+      "sections": [
+        {
+          "h": "Um pequeno cartão nas páginas de início de sessão",
+          "p": "Quando quer entrar num sítio, o Open Password mostra num pequeno cartão as contas adequadas do seu cofre. Ao escolher uma conta, o nome de utilizador e a palavra-passe são preenchidos por si, sem copiar e colar."
+        },
+        {
+          "h": "Sugere guardar os novos inícios de sessão",
+          "p": "Quando inicia sessão num sítio que não está no cofre, o Open Password sugere guardar esse acesso. Assim, o cofre vai-se enchendo à medida que o usa."
+        },
+        {
+          "h": "No navegador e no telemóvel",
+          "p": "O preenchimento automático funciona na extensão para Chrome, Edge e Brave. A aplicação para Android e iOS liga-se ao preenchimento automático do próprio telemóvel, por isso usa o mesmo cofre também nas aplicações."
+        }
+      ],
+      "faq": [
+        [
+          "Em que navegadores funciona o preenchimento automático?",
+          "Existe extensão para Chrome, Edge e Brave."
+        ],
+        [
+          "Também preenche no telemóvel?",
+          "Sim. A aplicação para Android e iOS liga-se ao preenchimento automático do telemóvel."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Chaves de acesso",
+      "short": "Cria chaves de acesso e inicia sessão com elas.",
+      "metaTitle": "Gestor de chaves de acesso (passkeys) | Open Password",
+      "metaDescription": "O Open Password cria chaves de acesso (passkeys) e inicia sessão com elas. As chaves ficam no mesmo cofre das palavras-passe, cifradas no seu dispositivo.",
+      "h1": "Início de sessão sem palavra-passe, no mesmo cofre.",
+      "lead": "O Open Password cria chaves de acesso e inicia sessão com elas. Ficam ao lado das suas palavras-passe, com a mesma cifragem.",
+      "sections": [
+        {
+          "h": "O que é uma chave de acesso?",
+          "p": "Uma chave de acesso (passkey) permite iniciar sessão sem escrever uma palavra-passe. Em vez de uma palavra-passe, prova quem é ao sítio com uma chave guardada no dispositivo, por isso não pode ser adivinhada nem reutilizada noutro sítio."
+        },
+        {
+          "h": "Criar, guardar, iniciar sessão",
+          "p": "Num sítio que suporte chaves de acesso, o Open Password pode criar uma nova e usá-la nos inícios de sessão seguintes. A chave de acesso é guardada no cofre, por isso não fica presa a um único dispositivo."
+        },
+        {
+          "h": "A mesma cifragem do resto do cofre",
+          "p": "As chaves de acesso são cifradas no dispositivo, tal como as palavras-passe. Onde quer que guarde o cofre, só ficheiros cifrados lá chegam."
+        }
+      ],
+      "faq": [
+        [
+          "Onde ficam guardadas as minhas chaves de acesso?",
+          "No cofre que escolher, cifradas no seu dispositivo: no navegador, num repositório privado, no seu servidor ou na aplicação para computador."
+        ],
+        [
+          "Tenho de apagar a palavra-passe para usar uma chave de acesso?",
+          "Não. Pode guardar palavras-passe e chaves de acesso no mesmo cofre."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "Códigos 2FA",
+      "short": "Guarda códigos de dois fatores e adiciona-os a partir do QR.",
+      "metaTitle": "Gestor de códigos 2FA e autenticador | Open Password",
+      "metaDescription": "O Open Password guarda códigos de autenticação de dois fatores (2FA) e até os adiciona a partir do código QR da página. Ficam no mesmo cofre das palavras-passe.",
+      "h1": "Todos os códigos 2FA num só cofre.",
+      "lead": "O Open Password guarda códigos de autenticação de dois fatores e consegue até adicioná-los a partir do código QR da página.",
+      "sections": [
+        {
+          "h": "O que é a autenticação de dois fatores?",
+          "p": "A autenticação de dois fatores (2FA) pede uma segunda prova além da palavra-passe: normalmente um código de seis dígitos que muda a cada 30 segundos. Mesmo que a palavra-passe seja roubada, não é possível entrar na conta sem este código."
+        },
+        {
+          "h": "Adicionar a partir do código QR num só passo",
+          "p": "Quando um sítio mostra um código QR ao configurar o 2FA, o Open Password pode lê-lo diretamente da página e adicioná-lo. Não precisa de pegar no telemóvel nem de usar outra aplicação para o digitalizar."
+        },
+        {
+          "h": "No mesmo sítio da palavra-passe",
+          "p": "Os códigos 2FA ficam junto da respetiva conta e são protegidos pela mesma cifragem. A verificação de palavras-passe também encontra por si as contas sem 2FA."
+        }
+      ],
+      "faq": [
+        [
+          "É seguro guardar os códigos 2FA no mesmo sítio das palavras-passe?",
+          "O cofre é cifrado com AES-256-GCM, com uma chave derivada da palavra-passe mestra, e a palavra-passe mestra nunca sai do seu dispositivo."
+        ],
+        [
+          "Como adiciono um código QR?",
+          "Ao configurar o 2FA, o Open Password pode ler diretamente da página o código QR que aparece."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Gerador de palavras-passe",
+      "short": "Sugere palavras-passe fortes nos formulários de registo.",
+      "metaTitle": "Gerador de palavras-passe fortes | Open Password",
+      "metaDescription": "O Open Password sugere palavras-passe fortes e imprevisíveis nos formulários de registo e guarda-as no cofre. Usar uma palavra-passe diferente em cada sítio fica fácil.",
+      "h1": "Uma palavra-passe nova para cada sítio.",
+      "lead": "Nos formulários de registo, o Open Password sugere uma palavra-passe forte. Não tem de se lembrar dela: o cofre lembra-se.",
+      "sections": [
+        {
+          "h": "Porquê uma palavra-passe diferente em cada sítio?",
+          "p": "Se usar a mesma palavra-passe em vários sítios, uma fuga de dados num deles expõe também as outras contas. Uma palavra-passe diferente e aleatória para cada sítio quebra essa cadeia."
+        },
+        {
+          "h": "Sugestão no momento do registo",
+          "p": "Ao criar uma conta nova num sítio, o Open Password sugere uma palavra-passe forte no campo respetivo. Quando a aceita, é escrita no formulário e guardada no cofre."
+        },
+        {
+          "h": "A única palavra-passe que tem de recordar",
+          "p": "Todas essas palavras-passe aleatórias ficam no cofre. A única que tem de guardar de cabeça é a palavra-passe mestra."
+        }
+      ],
+      "faq": [
+        [
+          "Posso alterar a palavra-passe sugerida?",
+          "Sim, não é obrigado a usar a sugestão; pode guardar a palavra-passe que quiser."
+        ],
+        [
+          "O gerador também define a minha palavra-passe mestra?",
+          "Não. A palavra-passe mestra é definida por si e não é guardada em lado nenhum."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Verificação de palavras-passe",
+      "short": "Encontra palavras-passe fracas, repetidas ou sem 2FA.",
+      "metaTitle": "Verificação de segurança das palavras-passe | Open Password",
+      "metaDescription": "O Open Password encontra no cofre palavras-passe fracas, repetidas ou sem 2FA e mostra que conta deve reforçar primeiro.",
+      "h1": "Encontre os elos fracos.",
+      "lead": "O Open Password encontra no cofre as palavras-passe fracas, repetidas ou sem 2FA.",
+      "sections": [
+        {
+          "h": "Palavras-passe fracas",
+          "p": "As palavras-passe curtas ou fáceis de adivinhar são as primeiras a ser testadas. A verificação lista-as e pode substituí-las por uma forte com o gerador de palavras-passe."
+        },
+        {
+          "h": "Palavras-passe repetidas",
+          "p": "Usar a mesma palavra-passe em várias contas faz com que uma única fuga de dados chegue a muitas delas. A verificação mostra juntas as contas que partilham a mesma palavra-passe."
+        },
+        {
+          "h": "Contas sem 2FA",
+          "p": "As contas com a autenticação de dois fatores desativada ficam vulneráveis se a palavra-passe for roubada. A verificação assinala também estas contas."
+        }
+      ],
+      "faq": [
+        [
+          "A verificação envia as minhas palavras-passe para um servidor?",
+          "O Open Password não tem servidor por trás; o cofre é cifrado no seu dispositivo."
+        ],
+        [
+          "O que devo fazer depois da verificação?",
+          "O melhor começo é alterar a palavra-passe das contas listadas e, se possível, ativar o 2FA."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Vários cofres",
+      "short": "Mantenha lado a lado o cofre pessoal e o da equipa.",
+      "metaTitle": "Cofre pessoal e cofre de equipa | Open Password",
+      "metaDescription": "O Open Password mantém vários cofres lado a lado, como um cofre pessoal e um cofre de equipa. Cada cofre fica no seu próprio armazenamento.",
+      "h1": "Cofre pessoal, cofre de equipa.",
+      "lead": "Mantenha vários cofres lado a lado. Cada um fica no seu próprio armazenamento, separado dos outros.",
+      "sections": [
+        {
+          "h": "Separados, mas usados em conjunto",
+          "p": "Para separar as contas de trabalho das pessoais, crie um cofre à parte. Usa todos na mesma aplicação, mas não se misturam."
+        },
+        {
+          "h": "Cada cofre no seu armazenamento",
+          "p": "O cofre pessoal pode ficar neste navegador, enquanto o da equipa fica num repositório GitHub partilhado ou num servidor WebDAV. Decide onde fica cada cofre, caso a caso."
+        },
+        {
+          "h": "A mesma cifragem",
+          "p": "Seja qual for o cofre, tudo o que vai para o armazenamento é primeiro cifrado no seu dispositivo."
+        }
+      ],
+      "faq": [
+        [
+          "Quantos cofres posso criar?",
+          "Pode manter vários cofres lado a lado; cada um fica no seu próprio armazenamento."
+        ],
+        [
+          "Como partilho o cofre da equipa?",
+          "Pode guardar o cofre da equipa num armazenamento a que a equipa tenha acesso, por exemplo um repositório privado do GitHub ou do GitLab."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Importar e exportar",
+      "short": "Mude do Bitwarden, Proton Pass, Chrome e Edge.",
+      "metaTitle": "Importar e exportar palavras-passe | Open Password",
+      "metaDescription": "O Open Password importa do Bitwarden, Proton Pass, Chrome e Edge e exporta em CSV ou JSON. Mudar de gestor de palavras-passe demora minutos.",
+      "h1": "Mudar leva um minuto.",
+      "lead": "O Open Password importa do Bitwarden, Proton Pass, Chrome e Edge e exporta em CSV ou JSON.",
+      "sections": [
+        {
+          "h": "Origens suportadas",
+          "p": "Pode trazer para o Open Password o ficheiro exportado do Bitwarden, Proton Pass, Chrome e Edge. Preparámos um guia de migração para cada origem."
+        },
+        {
+          "h": "Não fica preso",
+          "p": "Pode exportar o cofre em CSV ou JSON quando quiser. Os seus dados estão sempre consigo."
+        },
+        {
+          "h": "Cuidado com o ficheiro exportado",
+          "p": "Os ficheiros exportados costumam não estar cifrados. Não se esqueça de os eliminar depois de concluir a importação."
+        }
+      ],
+      "faq": [
+        [
+          "De que aplicações posso importar?",
+          "Bitwarden, Proton Pass, Chrome e Edge."
+        ],
+        [
+          "Em que formatos posso exportar?",
+          "CSV ou JSON."
+        ]
+      ]
+    }
+  ]
+}

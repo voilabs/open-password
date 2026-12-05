@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "Open Password ir bezmaksas atvērtā koda paroļu pārvaldnieks. Tas šifrē paroles, piekļuves atslēgas un 2FA kodus jūsu ierīcē; aiz tā nav ne servera, ne kontu sistēmas."
+  },
+  "common": {
+    "download": "Lejupielādēt bez maksas",
+    "downloadShort": "Lejupielādēt",
+    "howProtected": "Kā tas tiek aizsargāts",
+    "readMore": "Lasīt tālāk",
+    "seeAll": "Skatīt visu",
+    "home": "Sākums",
+    "faq": "Biežāk uzdotie jautājumi",
+    "faqLines": ["Biežāk uzdotie", "jautājumi."],
+    "faqAbbr": "BUJ",
+    "faqLong": "Biežāk uzdotie jautājumi",
+    "otherTopics": "{group}: citas tēmas",
+    "freeOpen": "Bezmaksas un atvērtā koda",
+    "ctaLine": "Bezmaksas. Atvērtais kods.",
+    "ctaYours": "Jūsu.",
+    "sourceCode": "Pirmkods",
+    "blog": "Blogs",
+    "language": "Valoda",
+    "languages": "{n} valodas",
+    "mainMenu": "Galvenā izvēlne",
+    "mobileMenu": "Mobilā izvēlne",
+    "openMenu": "Atvērt izvēlni",
+    "closeMenu": "Aizvērt izvēlni",
+    "breadcrumb": "Atrašanās vieta"
+  },
+  "footer": {
+    "tagline": "Bezmaksas, atvērtā koda paroļu pārvaldnieks bez servera. Jūsu paroles pieder tikai jums.",
+    "license": "MIT licence. Bez reklāmām, izsekotājiem un datu vākšanas."
+  },
+  "home": {
+    "metaTitle": "Open Password: bezmaksas paroļu pārvaldnieks bez servera",
+    "metaDescription": "Glabājiet paroles, piekļuves atslēgas un 2FA kodus vienā glabātavā. Tā tiek šifrēta ierīcē ar AES-256-GCM; bez servera, konta un reklāmām.",
+    "heroLines": ["Glabātavu", "atverat jūs."],
+    "heroLead": "Paroles, piekļuves atslēgas un 2FA kodi vienā glabātavā, šifrēti jūsu ierīcē. Bez servera, bez konta, bezmaksas un ar atvērtu kodu.",
+    "facts": ["GCM šifrēšana", "PBKDF2 kārtas", "valodās pieejams"],
+    "featuresLines": ["Viss vienā", "glabātavā."],
+    "featuresLead": "Paroles, piekļuves atslēgas un 2FA kodi. Viss vienuviet, ar vienu un to pašu šifrēšanu.",
+    "features": [
+      ["Aizpilda pats", "Pieteikšanās lapās ar nelielu kartīti aizpilda jūsu kontu un piedāvā saglabāt jaunus pieteikšanās datus."],
+      ["Iesaka stipru paroli", "Reģistrācijas formās izveido neparedzamas paroles."],
+      ["Piekļuves atslēgas", "Izveido piekļuves atslēgas un ļauj ar tām pieteikties."],
+      ["2FA kodi", "Glabā kodus un var tos pievienot pat no lapā redzamā QR koda."],
+      ["Vairākas glabātavas", "Personīgā glabātava, komandas glabātava: katra atrodas savā krātuvē."],
+      ["Paroļu pārbaude", "Atrod vājas, atkārtoti izmantotas paroles un kontus bez 2FA."]
+    ],
+    "securityLines": ["Jūsu galvenā parole", "nekad neatstāj", "ierīci."],
+    "securityLead": "Tāpēc glabātavu nevar atvērt neviens cits, arī izstrādātājs ne. Tam ir sava cena: ja aizmirsīsiet galveno paroli, to atgūt nevarēs.",
+    "steps": [
+      ["Galvenā parole", "Paliek jūsu ierīcē un netiek nekur glabāta."],
+      ["PBKDF2", "Atslēgu atvasina 600 000 kārtās."],
+      ["Atslēga", "Dzīvo tikai šajā sesijā, atmiņā."],
+      ["AES-256-GCM", "Glabātava tiek šifrēta ar šo atslēgu."],
+      ["Šifrēts fails", "Tikai pēc tam tas tiek saglabāts."]
+    ],
+    "storageLines": ["Kur glabāt", "glabātavu, izvēlaties jūs."],
+    "storage": [
+      ["Šajā pārlūkā", "Nekur neaiziet, glabātava atrodas tikai šajā pārlūkā."],
+      ["Jūsu krātuvē", "Jūsu privātajā GitHub vai GitLab krātuvē."],
+      ["Jūsu serverī", "WebDAV serverī, piemēram, Nextcloud vai Synology."],
+      ["Datorā", "Open Password lietotnē jūsu datorā."]
+    ],
+    "storageNote": "Neatkarīgi no izvēles, turp nonāk tikai šifrēti faili.",
+    "platformsLines": ["Visur", "līdzās."],
+    "platforms": [
+      ["Pārlūka paplašinājums", "Chrome, Edge un Brave pārlūkiem."],
+      ["Android un iOS", "Atverams ar Face ID vai pirkstu nospiedumu, savienojas ar tālruņa automātisko aizpildi."],
+      ["Darbvirsmas lietotne", "Glabājiet glabātavu savā datorā."]
+    ],
+    "closeLines": ["Bezmaksas.", "Atvērtais kods.", "Jūsu."],
+    "closeText": "Atvērtais kods ar MIT licenci. Bez reklāmām, izsekotājiem un datu vākšanas. Importē no Bitwarden, Proton Pass, Chrome un Edge."
+  },
+  "autofill": {
+    "lines": ["Pieteikšanās lapā", "vienmēr līdzās."],
+    "lead": "Atveras neliela kartīte, jūs izvēlaties kontu, pārējo paveic tā. Kad piesakāties kaut kur pirmo reizi, tā piedāvā to saglabāt.",
+    "replay": "Atskaņot vēlreiz",
+    "formTitle": "Pieteikties ar github.com",
+    "email": "E-pasts",
+    "password": "Parole",
+    "signIn": "Pieteikties",
+    "signedIn": "Pieteikšanās veikta",
+    "fill": "Aizpildīt",
+    "filled": "Aizpildīts",
+    "account": "lietotajs@piemers.lv"
+  },
+  "import": {
+    "lines": ["Pāriešana", "aizņem minūti."],
+    "lead": "Importē no Bitwarden, Proton Pass, Chrome un Edge; eksportē kā CSV vai JSON.",
+    "label": "Importēt var no: {list}"
+  },
+  "homeFaq": [
+    ["Kas notiks, ja aizmirsīšu galveno paroli?", "Glabātavu atgūt nevar. Galvenā parole netiek nekur glabāta, tāpēc ne izstrādātājs, ne kāds cits to nevar atiestatīt."],
+    ["Kur tiek glabāti mani dati?", "Kur vien vēlaties: šajā pārlūkā, jūsu privātajā GitHub vai GitLab krātuvē, jūsu WebDAV serverī vai darbvirsmas lietotnē. Turp nonāk tikai šifrēti faili."],
+    ["Vai man jāveido konts?", "Nē. Aiz tā nav ne servera, ne kontu sistēmas; jūs tikai iestatāt galveno paroli."],
+    ["Vai tas tiešām ir bezmaksas?", "Jā. Open Password ir atvērtā koda projekts ar MIT licenci; bez reklāmām, izsekotājiem un datu vākšanas."],
+    ["Kurās ierīcēs tas darbojas?", "Ir paplašinājums Chrome, Edge un Brave pārlūkiem, Android un iOS lietotne un darbvirsmas lietotne. Pieejams 52 valodās."]
+  ],
+  "faqPage": {
+    "metaTitle": "Biežāk uzdotie jautājumi | Open Password",
+    "metaDescription": "Biežāk uzdotie jautājumi par Open Password: aizmirsta galvenā parole, šifrēšana, krātuve, platformas, piekļuves atslēgas, 2FA un pāriešana.",
+    "h1": "Biežāk uzdotie jautājumi.",
+    "lead": "Viss, kas jums var rasties par galveno paroli, šifrēšanu, krātuvi, platformām un pāriešanu."
+  },
+  "blog": {
+    "title": "Blogs",
+    "metaTitle": "Blogs: rokasgrāmatas paroļu drošībai | Open Password",
+    "lead": "Skaidri, pielietojami raksti par parolēm, piekļuves atslēgām, divpakāpju autentifikāciju un šifrēšanu.",
+    "latest": "Jaunākais raksts",
+    "all": "Visi raksti",
+    "read": "Lasīt",
+    "min": "min lasīšanas",
+    "more": "Citi raksti",
+    "cta": "Glabājiet savas paroles savā glabātavā.",
+    "note": "Piezīme"
+  },
+  "generator": {
+    "title": "Paroļu ģenerators",
+    "note": "Parole tiek izveidota jūsu pārlūkā ar kriptogrāfiski drošiem nejaušiem skaitļiem un netiek nekur sūtīta.",
+    "length": "Garums",
+    "ambiguous": "Bez līdzīgām rakstzīmēm",
+    "copy": "Kopēt",
+    "copied": "Nokopēts",
+    "again": "Ģenerēt vēlreiz",
+    "bits": "~$1 biti",
+    "strength": ["Ļoti vāja", "Vāja", "Vidēja", "Stipra", "Ļoti stipra"],
+    "crack": {
+      "label": "Uzlaušanas laiks ar 10 miljardiem mēģinājumu sekundē",
+      "units": ["sekundes", "minūtes", "stundas", "dienas", "gadi", "miljoni gadu"],
+      "forever": "ilgāk nekā Visuma vecums"
+    }
+  }
+}

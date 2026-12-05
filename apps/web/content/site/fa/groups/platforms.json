@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "پلتفرم‌ها",
+  "menuIntro": "در مرورگر، در گوشی، روی رایانه.",
+  "metaTitle": "پلتفرم‌ها: مرورگر، Android، iOS، دسکتاپ | Open Password",
+  "metaDescription": "Open Password به صورت افزونهٔ Chrome، Edge و Brave، برنامهٔ Android و iOS و برنامهٔ دسکتاپ اجرا می‌شود. به ۵۲ زبان در دسترس است.",
+  "h1": "همه‌جا همراه شما.",
+  "lead": "افزونهٔ Chrome، Edge و Brave، برنامهٔ Android و iOS و برنامهٔ دسکتاپ. به ۵۲ زبان.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "افزونهٔ مرورگر",
+      "short": "برای Chrome، Edge و Brave.",
+      "metaTitle": "افزونهٔ مدیر گذرواژه برای Chrome، Edge و Brave | Open Password",
+      "metaDescription": "افزونهٔ مرورگر Open Password در Chrome، Edge و Brave کار می‌کند. حساب شما را در صفحه‌های ورود پر می‌کند و در فرم‌های ثبت‌نام گذرواژهٔ قوی پیشنهاد می‌دهد.",
+      "h1": "در مرورگر شما، در هر ورود.",
+      "lead": "افزونهٔ Open Password در Chrome، Edge و Brave کار می‌کند.",
+      "sections": [
+        {
+          "h": "در صفحه‌های ورود و ثبت‌نام",
+          "p": "در صفحه‌های ورود افزونه حساب شما را با یک کارت کوچک پر می‌کند و ذخیرهٔ ورودهای جدید را پیشنهاد می‌دهد. در فرم‌های ثبت‌نام هم گذرواژهٔ قوی پیشنهاد می‌کند."
+        },
+        {
+          "h": "کلیدهای عبور و ۲FA",
+          "p": "افزونه کلید عبور می‌سازد و با آن وارد می‌شود. حتی می‌تواند کدهای ۲FA را از یک QR کد روی صفحه اضافه کند."
+        },
+        {
+          "h": "جایی که گاوصندوق شما می‌ماند",
+          "p": "با این افزونه می‌توانید گاوصندوق خود را فقط در همین مرورگر، در یک مخزن خصوصی یا روی سرور WebDAV خودتان نگه دارید."
+        }
+      ],
+      "faq": [
+        [
+          "آیا Firefox پشتیبانی می‌شود؟",
+          "در حال حاضر این افزونه برای Chrome، Edge و Brave است."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "با اثر انگشت باز می‌شود و به پر کردن خودکار وصل می‌شود.",
+      "metaTitle": "مدیر گذرواژهٔ Android | Open Password",
+      "metaDescription": "برنامهٔ Android در Open Password با اثر انگشت باز می‌شود و به قابلیت پر کردن خودکار گوشی شما وصل می‌شود. رایگان و متن‌باز.",
+      "h1": "یک لمس در Android.",
+      "lead": "برنامهٔ Android با اثر انگشت باز می‌شود و به قابلیت پر کردن خودکار گوشی شما وصل می‌شود.",
+      "sections": [
+        {
+          "h": "باز کردن با اثر انگشت",
+          "p": "گاوصندوق خود را با اثر انگشت باز می‌کنید، بدون اینکه هر بار گذرواژهٔ اصلی را تایپ کنید."
+        },
+        {
+          "h": "پر کردن خودکار در برنامه‌ها",
+          "p": "Open Password به قابلیت پر کردن خودکار گوشی شما وصل می‌شود. در صفحه‌های ورود برنامه‌هایتان از همان گاوصندوق استفاده می‌کنید."
+        },
+        {
+          "h": "همان گاوصندوق روی هر دستگاه",
+          "p": "اگر گاوصندوق خود را در یک مخزن یا روی سرور WebDAV نگه دارید، می‌توانید از همان گاوصندوق روی رایانه و گوشی خود استفاده کنید."
+        }
+      ],
+      "faq": [
+        [
+          "آیا برنامهٔ Android پولی است؟",
+          "نه، رایگان و متن‌باز است."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "با Face ID باز می‌شود و به پر کردن خودکار وصل می‌شود.",
+      "metaTitle": "مدیر گذرواژهٔ iPhone | Open Password",
+      "metaDescription": "برنامهٔ iOS در Open Password با Face ID باز می‌شود و به قابلیت پر کردن خودکار iPhone وصل می‌شود. رایگان و متن‌باز.",
+      "h1": "باز کردن با Face ID در iPhone.",
+      "lead": "برنامهٔ iOS با Face ID باز می‌شود و به قابلیت پر کردن خودکار گوشی شما وصل می‌شود.",
+      "sections": [
+        {
+          "h": "باز کردن با Face ID",
+          "p": "گاوصندوق خود را با Face ID باز می‌کنید، بدون اینکه هر بار گذرواژهٔ اصلی را تایپ کنید."
+        },
+        {
+          "h": "پر کردن خودکار در برنامه‌ها",
+          "p": "Open Password به قابلیت پر کردن خودکار iPhone وصل می‌شود. در Safari و در برنامه‌ها از همان گاوصندوق استفاده می‌کنید."
+        },
+        {
+          "h": "همان گاوصندوق روی هر دستگاه",
+          "p": "اگر گاوصندوق خود را در یک مخزن یا روی سرور WebDAV نگه دارید، می‌توانید از همان گاوصندوق روی رایانه و گوشی خود استفاده کنید."
+        }
+      ],
+      "faq": [
+        [
+          "آیا برنامهٔ iOS پولی است؟",
+          "نه، رایگان و متن‌باز است."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "برنامهٔ دسکتاپ",
+      "short": "گاوصندوق را روی رایانهٔ خود نگه دارید.",
+      "metaTitle": "برنامهٔ دسکتاپ مدیر گذرواژه | Open Password",
+      "metaDescription": "برنامهٔ دسکتاپ Open Password گاوصندوق را روی رایانهٔ شما نگه می‌دارد. رایگان، متن‌باز و بدون سرور.",
+      "h1": "روی رایانهٔ شما، گاوصندوق خودتان.",
+      "lead": "برنامهٔ دسکتاپ گاوصندوق شما را روی رایانه‌تان نگه می‌دارد.",
+      "sections": [
+        {
+          "h": "ذخیره روی رایانهٔ شما",
+          "p": "برنامهٔ دسکتاپ یک گزینهٔ ذخیره‌سازی برای گاوصندوق شماست: گاوصندوق به صورت رمزگذاری‌شده روی رایانهٔ شما می‌ماند."
+        },
+        {
+          "h": "در کنار گاوصندوق‌های دیگر",
+          "p": "می‌توانید از گاوصندوق دسکتاپ در کنار گاوصندوق‌هایی که در یک مخزن یا روی سرور WebDAV نگهداری می‌شوند استفاده کنید."
+        },
+        {
+          "h": "رایگان و متن‌باز",
+          "p": "برنامهٔ دسکتاپ هم با مجوز MIT منتشر شده است؛ بدون تبلیغ، بدون ردیاب و بدون جمع‌آوری داده."
+        }
+      ],
+      "faq": [
+        [
+          "آیا برنامهٔ دسکتاپ پولی است؟",
+          "نه، رایگان و متن‌باز است."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

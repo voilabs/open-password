@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "Plattformen",
+  "menuIntro": "Im Browser, auf dem Telefon, am Computer.",
+  "metaTitle": "Plattformen: Browser, Android, iOS, Desktop | Open Password",
+  "metaDescription": "Open Password gibt es als Erweiterung für Chrome, Edge und Brave, als App für Android und iOS und als Desktop-App. Verfügbar in 52 Sprachen.",
+  "h1": "Überall dabei.",
+  "lead": "Erweiterung für Chrome, Edge und Brave, App für Android und iOS, Desktop-App. In 52 Sprachen.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "Browser-Erweiterung",
+      "short": "Für Chrome, Edge und Brave.",
+      "metaTitle": "Passwort-Manager-Erweiterung für Chrome, Edge, Brave | Open Password",
+      "metaDescription": "Die Open-Password-Erweiterung läuft in Chrome, Edge und Brave. Sie füllt Ihr Konto auf Anmeldeseiten aus und schlägt in Registrierungsformularen starke Passwörter vor.",
+      "h1": "In Ihrem Browser, bei jeder Anmeldung.",
+      "lead": "Die Open-Password-Erweiterung läuft in Chrome, Edge und Brave.",
+      "sections": [
+        {
+          "h": "Auf Anmelde- und Registrierungsseiten",
+          "p": "Die Erweiterung füllt Ihr Konto auf Anmeldeseiten über eine kleine Karte aus, schlägt vor, neue Zugangsdaten zu speichern, und schlägt in Registrierungsformularen starke Passwörter vor."
+        },
+        {
+          "h": "Passkeys und 2FA",
+          "p": "Die Erweiterung erstellt Passkeys und meldet Sie damit an. 2FA-Codes kann sie sogar direkt aus dem QR-Code auf der Seite hinzufügen."
+        },
+        {
+          "h": "Wo Ihr Tresor liegt",
+          "p": "Mit der Erweiterung können Sie Ihren Tresor nur in diesem Browser, in einem privaten Repository oder auf Ihrem eigenen WebDAV-Server ablegen."
+        }
+      ],
+      "faq": [
+        [
+          "Gibt es Firefox-Unterstützung?",
+          "Derzeit gibt es die Erweiterung für Chrome, Edge und Brave."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "Per Fingerabdruck entsperrt, mit Autofill verbunden.",
+      "metaTitle": "Passwort-Manager für Android | Open Password",
+      "metaDescription": "Die Open-Password-App für Android wird per Fingerabdruck entsperrt und ist mit der Autofill-Funktion des Telefons verbunden. Kostenlos und quelloffen.",
+      "h1": "Android: ein Fingertipp.",
+      "lead": "Die Android-App wird per Fingerabdruck entsperrt und ist mit der Autofill-Funktion des Telefons verbunden.",
+      "sections": [
+        {
+          "h": "Mit Fingerabdruck entsperren",
+          "p": "Sie öffnen Ihren Tresor per Fingerabdruck, ohne jedes Mal das Master-Passwort einzutippen."
+        },
+        {
+          "h": "Autofill in Apps",
+          "p": "Open Password ist mit der Autofill-Funktion des Telefons verbunden. Auch auf Anmeldebildschirmen in Apps nutzen Sie denselben Tresor."
+        },
+        {
+          "h": "Derselbe Tresor auf jedem Gerät",
+          "p": "Wenn Sie Ihren Tresor in einem Repository oder auf einem WebDAV-Server ablegen, nutzen Sie denselben Tresor auf Ihrem Computer und Ihrem Telefon."
+        }
+      ],
+      "faq": [
+        [
+          "Ist die Android-App kostenpflichtig?",
+          "Nein, sie ist kostenlos und quelloffen."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "Per Face ID entsperrt, mit Autofill verbunden.",
+      "metaTitle": "Passwort-Manager für das iPhone | Open Password",
+      "metaDescription": "Die Open-Password-App für iOS wird per Face ID entsperrt und ist mit der Autofill-Funktion des iPhones verbunden. Kostenlos und quelloffen.",
+      "h1": "Auf dem iPhone mit Face ID öffnen.",
+      "lead": "Die iOS-App wird per Face ID entsperrt und ist mit der Autofill-Funktion des Telefons verbunden.",
+      "sections": [
+        {
+          "h": "Mit Face ID entsperren",
+          "p": "Sie öffnen Ihren Tresor per Face ID, ohne jedes Mal das Master-Passwort einzutippen."
+        },
+        {
+          "h": "Autofill in Apps",
+          "p": "Open Password ist mit der Autofill-Funktion des iPhones verbunden. In Safari und in Apps nutzen Sie denselben Tresor."
+        },
+        {
+          "h": "Derselbe Tresor auf jedem Gerät",
+          "p": "Wenn Sie Ihren Tresor in einem Repository oder auf einem WebDAV-Server ablegen, nutzen Sie denselben Tresor auf Ihrem Computer und Ihrem Telefon."
+        }
+      ],
+      "faq": [
+        [
+          "Ist die iOS-App kostenpflichtig?",
+          "Nein, sie ist kostenlos und quelloffen."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "Desktop-App",
+      "short": "Halten Sie Ihren Tresor auf Ihrem Computer.",
+      "metaTitle": "Passwort-Manager als Desktop-App | Open Password",
+      "metaDescription": "Die Open-Password-Desktop-App hält Ihren Tresor auf Ihrem Computer. Kostenlos, quelloffen und ohne Server.",
+      "h1": "Auf Ihrem Computer, Ihr eigener Tresor.",
+      "lead": "Die Desktop-App hält Ihren Tresor auf Ihrem Computer.",
+      "sections": [
+        {
+          "h": "Liegt auf Ihrem Computer",
+          "p": "Die Desktop-App ist eine Speicheroption für Ihren Tresor: Der Tresor liegt verschlüsselt auf Ihrem Computer."
+        },
+        {
+          "h": "Zusammen mit anderen Tresoren",
+          "p": "Den Tresor auf dem Desktop können Sie neben Tresoren nutzen, die in einem Repository oder auf einem WebDAV-Server liegen."
+        },
+        {
+          "h": "Kostenlos und quelloffen",
+          "p": "Auch die Desktop-App steht unter der MIT-Lizenz. Es gibt keine Werbung, keine Tracker und keine Datensammlung."
+        }
+      ],
+      "faq": [
+        [
+          "Ist die Desktop-App kostenpflichtig?",
+          "Nein, sie ist kostenlos und quelloffen."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

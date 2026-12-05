@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "Open Password yra nemokama atvirojo kodo slaptažodžių tvarkyklė. Slaptažodžius, prieigos raktus ir 2FA kodus ji užšifruoja jūsų įrenginyje. Už jos nėra nei serverio, nei paskyrų sistemos."
+  },
+  "common": {
+    "download": "Atsisiųsti nemokamai",
+    "downloadShort": "Atsisiųsti",
+    "howProtected": "Kaip tai apsaugota",
+    "readMore": "Skaityti daugiau",
+    "seeAll": "Rodyti viską",
+    "home": "Pradžia",
+    "faq": "Dažni klausimai",
+    "faqLines": ["Dažniausiai", "užduodami klausimai."],
+    "faqAbbr": "DUK",
+    "faqLong": "Dažniausiai užduodami klausimai",
+    "otherTopics": "{group}: kitos temos",
+    "freeOpen": "Nemokama ir atviro kodo",
+    "ctaLine": "Nemokama. Atviro kodo.",
+    "ctaYours": "Jūsų.",
+    "sourceCode": "Šaltinio kodas",
+    "blog": "Tinklaraštis",
+    "language": "Kalba",
+    "languages": "{n} kalbos",
+    "mainMenu": "Pagrindinis meniu",
+    "mobileMenu": "Mobilusis meniu",
+    "openMenu": "Atidaryti meniu",
+    "closeMenu": "Uždaryti meniu",
+    "breadcrumb": "Kelias"
+  },
+  "footer": {
+    "tagline": "Nemokama, atviro kodo slaptažodžių tvarkyklė be serverio. Jūsų slaptažodžiai priklauso tik jums.",
+    "license": "MIT licencija. Be reklamos, sekimo priemonių ir duomenų rinkimo."
+  },
+  "home": {
+    "metaTitle": "Open Password: nemokama atviro kodo slaptažodžių tvarkyklė",
+    "metaDescription": "Slaptažodžiai, prieigos raktai ir 2FA kodai vienoje saugykloje. Ji užšifruojama įrenginyje AES-256-GCM. Be serverio, be paskyros, be reklamos.",
+    "heroLines": ["Saugyklą", "atrakinate jūs."],
+    "heroLead": "Slaptažodžiai, prieigos raktai ir 2FA kodai vienoje saugykloje, užšifruoti jūsų įrenginyje. Be serverio, be paskyros, nemokama ir atviro kodo.",
+    "facts": ["GCM šifravimas", "PBKDF2 ciklų", "kalbos"],
+    "featuresLines": ["Viskas", "vienoje saugykloje."],
+    "featuresLead": "Slaptažodžiai, prieigos raktai ir 2FA kodai. Viskas vienoje vietoje, su tuo pačiu šifravimu.",
+    "features": [
+      ["Užpildo pati", "Prisijungimo puslapiuose nedidelė kortelė užpildo jūsų paskyrą ir pasiūlo išsaugoti naujus prisijungimus."],
+      ["Siūlo stiprų slaptažodį", "Registracijos formose sugeneruoja neatspėjamus slaptažodžius."],
+      ["Prieigos raktai", "Sukuria prieigos raktus ir leidžia jais prisijungti."],
+      ["2FA kodai", "Saugo kodus, o juos galima pridėti net iš puslapyje rodomo QR kodo."],
+      ["Kelios saugyklos", "Asmeninė saugykla, komandos saugykla: kiekviena laikoma savo saugojimo vietoje."],
+      ["Slaptažodžių patikra", "Suranda silpnus, pakartotinai naudojamus slaptažodžius ir paskyras be 2FA."]
+    ],
+    "securityLines": ["Pagrindinis slaptažodis", "niekada nepalieka", "jūsų įrenginio."],
+    "securityLead": "Todėl saugyklos negali atrakinti niekas, išskyrus jus, įskaitant kūrėją. Yra ir kaina: jei pamiršite pagrindinį slaptažodį, atkurti nieko nebus galima.",
+    "steps": [
+      ["Pagrindinis slaptažodis", "Lieka jūsų įrenginyje ir niekur nesaugomas."],
+      ["PBKDF2", "Raktas išvedamas per 600 000 ciklų."],
+      ["Raktas", "Gyvuoja tik šioje sesijoje, atmintyje."],
+      ["AES-256-GCM", "Saugykla šifruojama šiuo raktu."],
+      ["Užšifruotas failas", "Tik po to jis išsaugomas."]
+    ],
+    "storageLines": ["Kur laikyti saugyklą,", "pasirenkate jūs."],
+    "storage": [
+      ["Šioje naršyklėje", "Niekur neišsiunčiama, saugykla lieka tik šioje naršyklėje."],
+      ["Jūsų saugykloje", "Privačioje GitHub arba GitLab saugykloje."],
+      ["Jūsų serveryje", "WebDAV serveryje, pavyzdžiui, Nextcloud ar Synology."],
+      ["Kompiuteryje", "Jūsų kompiuterio Open Password programoje."]
+    ],
+    "storageNote": "Kad ir ką pasirinktumėte, ten siunčiami tik užšifruoti failai.",
+    "platformsLines": ["Visur", "su jumis."],
+    "platforms": [
+      ["Naršyklės plėtinys", "Skirtas Chrome, Edge ir Brave."],
+      ["Android ir iOS", "Atrakinama Face ID arba piršto atspaudu, susijungia su telefono automatiniu pildymu."],
+      ["Kompiuterio programa", "Laikykite saugyklą savo kompiuteryje."]
+    ],
+    "closeLines": ["Nemokama.", "Atviro kodo.", "Jūsų."],
+    "closeText": "Atviro kodo, MIT licencija. Be reklamos, sekimo priemonių ir duomenų rinkimo. Importuoja iš Bitwarden, Proton Pass, Chrome ir Edge."
+  },
+  "autofill": {
+    "lines": ["Prisijungimo puslapyje", "visada šalia."],
+    "lead": "Atsidaro nedidelė kortelė, pasirenkate paskyrą, o likusį darbą atlieka ji. Prisijungus naujoje svetainėje, ji pasiūlo prisijungimą išsaugoti.",
+    "replay": "Rodyti dar kartą",
+    "formTitle": "Prisijunkite prie github.com",
+    "email": "El. paštas",
+    "password": "Slaptažodis",
+    "signIn": "Prisijungti",
+    "signedIn": "Prisijungta",
+    "fill": "Užpildyti",
+    "filled": "Užpildyta",
+    "account": "naudotojas@pavyzdys.lt"
+  },
+  "import": {
+    "lines": ["Perkelti", "užtrunka minutę."],
+    "lead": "Importuoja iš Bitwarden, Proton Pass, Chrome ir Edge; eksportuoja kaip CSV arba JSON.",
+    "label": "Galima importuoti: {list}"
+  },
+  "homeFaq": [
+    ["Kas bus, jei pamiršiu pagrindinį slaptažodį?", "Saugyklos atkurti neįmanoma. Pagrindinis slaptažodis niekur nesaugomas, todėl jo negali atstatyti nei kūrėjas, nei kas nors kitas."],
+    ["Kur laikomi mano duomenys?", "Kur norite: šioje naršyklėje, privačioje GitHub arba GitLab saugykloje, savo WebDAV serveryje ar kompiuterio programoje. Ten siunčiami tik užšifruoti failai."],
+    ["Ar reikia susikurti paskyrą?", "Ne. Už programos nėra nei serverio, nei paskyrų sistemos. Tereikia nustatyti pagrindinį slaptažodį."],
+    ["Ar tikrai nemokama?", "Taip. Open Password yra atviro kodo projektas su MIT licencija. Be reklamos, sekimo priemonių ir duomenų rinkimo."],
+    ["Kuriuose įrenginiuose veikia?", "Yra Chrome, Edge ir Brave plėtinys, Android ir iOS programa bei kompiuterio programa. Galima naudoti 52 kalbomis."]
+  ],
+  "faqPage": {
+    "metaTitle": "Dažniausiai užduodami klausimai | Open Password",
+    "metaDescription": "Dažni klausimai apie Open Password: pamirštas pagrindinis slaptažodis, šifravimas, saugojimas, platformos, prieigos raktai, 2FA ir perkėlimas.",
+    "h1": "Dažniausiai užduodami klausimai.",
+    "lead": "Viskas, ką galite norėti sužinoti apie pagrindinį slaptažodį, šifravimą, saugojimą, platformas ir perkėlimą."
+  },
+  "blog": {
+    "title": "Tinklaraštis",
+    "metaTitle": "Tinklaraštis: slaptažodžių saugos gidai | Open Password",
+    "lead": "Aiškūs, pritaikomi straipsniai apie slaptažodžius, prieigos raktus, dviejų veiksnių autentifikavimą ir šifravimą.",
+    "latest": "Naujausias straipsnis",
+    "all": "Visi straipsniai",
+    "read": "Skaityti",
+    "min": "min. skaitymo",
+    "more": "Kiti straipsniai",
+    "cta": "Laikykite slaptažodžius savo saugykloje.",
+    "note": "Pastaba"
+  },
+  "generator": {
+    "title": "Slaptažodžių generatorius",
+    "note": "Slaptažodis sugeneruojamas jūsų naršyklėje naudojant kriptografinius atsitiktinius skaičius ir niekur nesiunčiamas.",
+    "length": "Ilgis",
+    "ambiguous": "Be panašių simbolių",
+    "copy": "Kopijuoti",
+    "copied": "Nukopijuota",
+    "again": "Generuoti iš naujo",
+    "bits": "~$1 bitų",
+    "strength": ["Labai silpnas", "Silpnas", "Vidutinis", "Stiprus", "Labai stiprus"],
+    "crack": {
+      "label": "Nulaužimo laikas, bandant 10 milijardų kartų per sekundę",
+      "units": ["sek.", "min.", "val.", "d.", "m.", "mln. metų"],
+      "forever": "ilgiau nei visatos amžius"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM et PBKDF2 : comment fonctionne le chiffrement qui protège votre coffre"
+description: "Comment votre mot de passe principal devient une clé, à quoi servent les 600 000 tours et comment AES-256-GCM protège votre coffre, expliqués simplement."
+date: 2026-11-03
+tags: [chiffrement, sécurité, technique]
+---
+
+Les gestionnaires de mots de passe sont souvent vendus avec des formules comme « chiffrement de niveau militaire », sans jamais expliquer ce que cela signifie concrètement. Voici comment Open Password protège votre coffre, en deux étapes : d'abord une clé est dérivée, ensuite le coffre est chiffré.
+
+## Étape 1 : transformer le mot de passe principal en clé (PBKDF2)
+
+Votre mot de passe principal n'est pas utilisé directement comme clé de chiffrement. Il est d'abord transformé en clé à l'aide d'un algorithme appelé PBKDF2. PBKDF2 répète volontairement cette opération **de nombreuses fois** ; dans Open Password, ce nombre est de **600 000 tours**.
+
+Pourquoi autant ? Si un attaquant met la main sur votre fichier de coffre, tout ce qu'il peut faire est d'essayer de deviner votre mot de passe principal. Avec 600 000 tours de calcul par tentative, le nombre d'essais qu'il peut effectuer chaque seconde chute brutalement. Pour vous, à l'ouverture de votre coffre, ce délai est à peine perceptible.
+
+<Callout>
+L'OWASP recommande au moins 600 000 tours pour PBKDF2-HMAC-SHA256. Ce nombre de tours ralentit une attaque, mais il ne peut pas sauver à lui seul un mot de passe principal faible ; celui-ci doit toujours être long.
+</Callout>
+
+## Étape 2 : chiffrer le coffre (AES-256-GCM)
+
+Avec la clé dérivée, le coffre est chiffré à l'aide d'**AES-256-GCM** :
+
+- **AES** est la norme de chiffrement la plus utilisée au monde.
+- **256** désigne la longueur de la clé (256 bits). Avec nos connaissances actuelles, la casser par force brute est impraticable.
+- Le mode **GCM**, en plus de chiffrer les données, **vérifie également si elles ont été modifiées**. Si quelqu'un altère le coffre chiffré, cela est détecté dès que vous l'ouvrez.
+
+## Tout se passe sur votre appareil
+
+Les deux étapes s'exécutent sur votre appareil. Seuls des fichiers chiffrés sont envoyés vers le stockage, qu'il s'agisse de votre navigateur, de GitHub ou de votre propre serveur. Votre mot de passe principal ne quitte jamais votre appareil et n'est stocké nulle part.
+
+## En résumé
+
+PBKDF2 rend la recherche de votre mot de passe principal lente, et AES-256-GCM rend votre coffre illisible et inviolable sans détection. Ensemble, ils garantissent que personne d'autre que vous ne puisse l'ouvrir.

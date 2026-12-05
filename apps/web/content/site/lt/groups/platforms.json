@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "Platformos",
+  "menuIntro": "Naršyklėje, telefone, kompiuteryje.",
+  "metaTitle": "Platformos: naršyklė, Android, iOS, kompiuteris | Open Password",
+  "metaDescription": "Open Password veikia kaip Chrome, Edge ir Brave plėtinys, Android ir iOS programėlė bei kompiuterio programa. Galima naudoti 52 kalbomis.",
+  "h1": "Visur, kur esate jūs.",
+  "lead": "Chrome, Edge ir Brave plėtinys, Android ir iOS programėlė bei kompiuterio programa. 52 kalbomis.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "Naršyklės plėtinys",
+      "short": "Skirtas Chrome, Edge ir Brave.",
+      "metaTitle": "Chrome, Edge ir Brave slaptažodžių tvarkyklės plėtinys | Open Password",
+      "metaDescription": "Open Password naršyklės plėtinys veikia Chrome, Edge ir Brave. Jis užpildo jūsų paskyrą prisijungimo puslapiuose ir siūlo stiprius slaptažodžius registracijos formose.",
+      "h1": "Jūsų naršyklėje, kiekviename prisijungime.",
+      "lead": "Open Password plėtinys veikia Chrome, Edge ir Brave naršyklėse.",
+      "sections": [
+        {
+          "h": "Prisijungimo ir registracijos puslapiuose",
+          "p": "Prisijungimo puslapiuose plėtinys užpildo jūsų paskyrą nedidele kortele ir pasiūlo išsaugoti naujus prisijungimus. Registracijos formose jis pasiūlo stiprų slaptažodį."
+        },
+        {
+          "h": "Prieigos raktai ir 2FA",
+          "p": "Plėtinys sukuria prieigos raktus ir leidžia jais prisijungti. Jis netgi gali pridėti 2FA kodus iš puslapyje esančio QR kodo."
+        },
+        {
+          "h": "Kur laikoma jūsų saugykla",
+          "p": "Su plėtiniu savo saugyklą galite laikyti tik šioje naršyklėje, privačioje repozitorijoje arba savo WebDAV serveryje."
+        }
+      ],
+      "faq": [
+        [
+          "Ar palaikoma Firefox?",
+          "Šiuo metu plėtinys yra skirtas Chrome, Edge ir Brave."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "Atrakinama piršto atspaudu ir susijungia su automatiniu pildymu.",
+      "metaTitle": "Android slaptažodžių tvarkyklė | Open Password",
+      "metaDescription": "Open Password Android programėlė atrakinama piršto atspaudu ir susijungia su telefono automatiniu pildymu. Nemokama ir atvirojo kodo.",
+      "h1": "Vienas prisilietimas Android įrenginyje.",
+      "lead": "Android programėlė atrakinama piršto atspaudu ir susijungia su telefono automatiniu pildymu.",
+      "sections": [
+        {
+          "h": "Atrakinimas piršto atspaudu",
+          "p": "Savo saugyklą atidarote piršto atspaudu, neįvesdami pagrindinio slaptažodžio kiekvieną kartą."
+        },
+        {
+          "h": "Automatinis pildymas programėlėse",
+          "p": "Open Password susijungia su telefono automatiniu pildymu. Tą pačią saugyklą naudojate programėlių prisijungimo ekranuose."
+        },
+        {
+          "h": "Ta pati saugykla kiekviename įrenginyje",
+          "p": "Jei laikote saugyklą repozitorijoje arba WebDAV serveryje, tą pačią saugyklą galite naudoti kompiuteryje ir telefone."
+        }
+      ],
+      "faq": [
+        [
+          "Ar Android programėlė ką nors kainuoja?",
+          "Ne, ji yra nemokama ir atvirojo kodo."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "Atrakinama Face ID ir susijungia su automatiniu pildymu.",
+      "metaTitle": "iPhone slaptažodžių tvarkyklė | Open Password",
+      "metaDescription": "Open Password iOS programėlė atrakinama Face ID ir susijungia su iPhone automatiniu pildymu. Nemokama ir atvirojo kodo.",
+      "h1": "Atrakinimas su Face ID iPhone telefone.",
+      "lead": "iOS programėlė atrakinama Face ID ir susijungia su telefono automatiniu pildymu.",
+      "sections": [
+        {
+          "h": "Atrakinimas su Face ID",
+          "p": "Savo saugyklą atidarote su Face ID, neįvesdami pagrindinio slaptažodžio kiekvieną kartą."
+        },
+        {
+          "h": "Automatinis pildymas programėlėse",
+          "p": "Open Password susijungia su iPhone automatiniu pildymu. Tą pačią saugyklą naudojate Safari naršyklėje ir programėlėse."
+        },
+        {
+          "h": "Ta pati saugykla kiekviename įrenginyje",
+          "p": "Jei laikote saugyklą repozitorijoje arba WebDAV serveryje, tą pačią saugyklą galite naudoti kompiuteryje ir telefone."
+        }
+      ],
+      "faq": [
+        [
+          "Ar iOS programėlė ką nors kainuoja?",
+          "Ne, ji yra nemokama ir atvirojo kodo."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "Kompiuterio programa",
+      "short": "Laikykite savo saugyklą kompiuteryje.",
+      "metaTitle": "Kompiuterio slaptažodžių tvarkyklės programa | Open Password",
+      "metaDescription": "Open Password kompiuterio programa laiko jūsų saugyklą jūsų kompiuteryje. Nemokama, atvirojo kodo ir be serverio.",
+      "h1": "Jūsų kompiuteryje – jūsų pačių saugykla.",
+      "lead": "Kompiuterio programa saugo jūsų saugyklą jūsų kompiuteryje.",
+      "sections": [
+        {
+          "h": "Saugoma jūsų kompiuteryje",
+          "p": "Kompiuterio programa yra jūsų saugyklos saugojimo būdas: saugykla lieka jūsų kompiuteryje, užšifruota."
+        },
+        {
+          "h": "Kartu su kitomis saugyklomis",
+          "p": "Kompiuterio saugyklą galite naudoti šalia saugyklų, laikomų repozitorijoje arba WebDAV serveryje."
+        },
+        {
+          "h": "Nemokama ir atvirojo kodo",
+          "p": "Kompiuterio programa taip pat yra su MIT licencija – be reklamos, sekimo priemonių ir duomenų rinkimo."
+        }
+      ],
+      "faq": [
+        [
+          "Ar kompiuterio programa ką nors kainuoja?",
+          "Ne, ji yra nemokama ir atvirojo kodo."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

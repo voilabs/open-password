@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM og PBKDF2: sådan virker krypteringen, der beskytter din boks"
+description: "Hvordan din hovedadgangskode bliver til en nøgle, hvad 600.000 runder gør godt for, og hvordan AES-256-GCM beskytter din boks – forklaret i almindeligt sprog."
+date: 2026-11-03
+tags: [kryptering, sikkerhed, teknisk]
+---
+
+Adgangskodeadministratorer sælges ofte med udtryk som "kryptering på militærniveau", uden at der siges ret meget om, hvad det egentlig betyder. Sådan beskytter Open Password din boks i to trin: først dannes en nøgle, derefter krypteres boksen.
+
+## Trin 1: sådan bliver hovedadgangskoden til en nøgle (PBKDF2)
+
+Din hovedadgangskode bruges ikke direkte som krypteringsnøgle. Den bliver først omdannet til en nøgle med en algoritme kaldet PBKDF2. PBKDF2 gentager bevidst dette arbejde **mange gange**; i Open Password er antallet **600.000 runder**.
+
+Hvorfor så mange? Hvis en angriber får fat i din boksfil, er det eneste, vedkommende kan gøre, at forsøge at gætte din hovedadgangskode. Med 600.000 runder arbejde pr. gæt falder antallet af gæt i sekundet markant. For dig er forsinkelsen for kort til, at du bemærker den, når du åbner din boks.
+
+<Callout>
+OWASP anbefaler mindst 600.000 runder til PBKDF2-HMAC-SHA256. Runder gør et angreb langsomt, men de kan ikke redde en svag hovedadgangskode alene; din hovedadgangskode skal stadig være lang.
+</Callout>
+
+## Trin 2: kryptering af boksen (AES-256-GCM)
+
+Med den dannede nøgle krypteres boksen ved hjælp af **AES-256-GCM**:
+
+- **AES** er den mest udbredte krypteringsstandard i verden.
+- **256** er nøglelængden (256 bit). Med den viden, vi har i dag, er det i praksis umuligt at bryde den med brute force.
+- **GCM**-tilstanden gør andet end blot at kryptere dataene: den **kontrollerer også, om de er blevet ændret**. Hvis nogen piller ved den krypterede boks, opdages det, når du åbner den.
+
+## Det hele sker på din enhed
+
+Begge trin sker på din enhed. Kun krypterede filer sendes til lageret, uanset om det er din browser, GitHub eller din egen server. Din hovedadgangskode forlader aldrig din enhed og gemmes ikke noget sted.
+
+## Opsummering
+
+PBKDF2 gør det langsomt at gætte din hovedadgangskode, og AES-256-GCM gør din boks ulæselig og sikrer, at manipulation opdages. Sammen sørger de for, at ingen andre end dig kan åbne den.

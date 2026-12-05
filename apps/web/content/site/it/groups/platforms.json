@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "Piattaforme",
+  "menuIntro": "Nel browser, sul telefono, sul computer.",
+  "metaTitle": "Piattaforme: browser, Android, iOS, desktop | Open Password",
+  "metaDescription": "Open Password funziona come estensione per Chrome, Edge e Brave, come app per Android e iOS e come app desktop. Disponibile in 52 lingue.",
+  "h1": "Ovunque con te.",
+  "lead": "Estensione per Chrome, Edge e Brave, app per Android e iOS, app desktop. In 52 lingue.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "Estensione per browser",
+      "short": "Per Chrome, Edge e Brave.",
+      "metaTitle": "Estensione gestore di password per Chrome, Edge e Brave | Open Password",
+      "metaDescription": "L'estensione di Open Password funziona su Chrome, Edge e Brave. Compila il tuo account nelle pagine di accesso e suggerisce password forti nei moduli di registrazione.",
+      "h1": "Nel tuo browser, a ogni accesso.",
+      "lead": "L'estensione di Open Password funziona su Chrome, Edge e Brave.",
+      "sections": [
+        {
+          "h": "Nelle pagine di accesso e registrazione",
+          "p": "Nelle pagine di accesso l'estensione compila il tuo account con una piccola scheda e propone di salvare i nuovi accessi; nei moduli di registrazione suggerisce una password forte."
+        },
+        {
+          "h": "Passkey e 2FA",
+          "p": "L'estensione crea passkey e le usa per accedere. Può aggiungere i codici 2FA anche dal codice QR presente nella pagina."
+        },
+        {
+          "h": "Dove tenere la cassaforte",
+          "p": "Con l'estensione puoi tenere la cassaforte solo in questo browser, in un repository privato o sul tuo server WebDAV."
+        }
+      ],
+      "faq": [
+        [
+          "C'è il supporto per Firefox?",
+          "Per ora l'estensione è disponibile per Chrome, Edge e Brave."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "Si apre con l'impronta digitale e si collega alla compilazione automatica.",
+      "metaTitle": "Gestore di password per Android | Open Password",
+      "metaDescription": "L'app Open Password per Android si apre con l'impronta digitale e si collega alla compilazione automatica del telefono. Gratuita e open source.",
+      "h1": "Un tocco su Android.",
+      "lead": "L'app per Android si apre con l'impronta digitale e si collega alla compilazione automatica del telefono.",
+      "sections": [
+        {
+          "h": "Apri con l'impronta digitale",
+          "p": "Apri la cassaforte con l'impronta digitale, senza digitare ogni volta la password principale."
+        },
+        {
+          "h": "Compilazione automatica nelle app",
+          "p": "Open Password si collega alla compilazione automatica del telefono. Usi la stessa cassaforte anche nelle schermate di accesso delle app."
+        },
+        {
+          "h": "Stessa cassaforte, ogni dispositivo",
+          "p": "Se tieni la cassaforte in un repository o su un server WebDAV, puoi usare la stessa cassaforte sul computer e sul telefono."
+        }
+      ],
+      "faq": [
+        [
+          "L'app per Android è a pagamento?",
+          "No, è gratuita e open source."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "Si apre con Face ID e si collega alla compilazione automatica.",
+      "metaTitle": "Gestore di password per iPhone | Open Password",
+      "metaDescription": "L'app Open Password per iOS si apre con Face ID e si collega alla compilazione automatica dell'iPhone. Gratuita e open source.",
+      "h1": "Su iPhone, apri con Face ID.",
+      "lead": "L'app per iOS si apre con Face ID e si collega alla compilazione automatica del telefono.",
+      "sections": [
+        {
+          "h": "Apri con Face ID",
+          "p": "Apri la cassaforte con Face ID, senza digitare ogni volta la password principale."
+        },
+        {
+          "h": "Compilazione automatica nelle app",
+          "p": "Open Password si collega alla compilazione automatica dell'iPhone; usi la stessa cassaforte in Safari e nelle app."
+        },
+        {
+          "h": "Stessa cassaforte, ogni dispositivo",
+          "p": "Se tieni la cassaforte in un repository o su un server WebDAV, puoi usare la stessa cassaforte sul computer e sul telefono."
+        }
+      ],
+      "faq": [
+        [
+          "L'app per iOS è a pagamento?",
+          "No, è gratuita e open source."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "App desktop",
+      "short": "Tieni la cassaforte sul tuo computer.",
+      "metaTitle": "App desktop gestore di password | Open Password",
+      "metaDescription": "L'app desktop di Open Password tiene la cassaforte sul tuo computer. Gratuita, open source e senza server.",
+      "h1": "Sul tuo computer, la tua cassaforte.",
+      "lead": "L'app desktop tiene la cassaforte sul tuo computer.",
+      "sections": [
+        {
+          "h": "Conservata sul tuo computer",
+          "p": "L'app desktop è un'opzione di archiviazione per la cassaforte: la cassaforte resta sul tuo computer, cifrata."
+        },
+        {
+          "h": "Insieme alle altre casseforti",
+          "p": "Puoi usare la cassaforte sul desktop accanto a quelle in un repository o su un server WebDAV."
+        },
+        {
+          "h": "Gratuita e open source",
+          "p": "Anche l'app desktop ha licenza MIT: nessuna pubblicità, nessun tracker, nessuna raccolta di dati."
+        }
+      ],
+      "faq": [
+        [
+          "L'app desktop è a pagamento?",
+          "No, è gratuita e open source."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

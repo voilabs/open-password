@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Bảo mật",
+  "menuIntro": "Mật khẩu chính của bạn không bao giờ rời khỏi thiết bị.",
+  "metaTitle": "Bảo mật và mã hóa | Open Password",
+  "metaDescription": "Open Password mã hóa kho của bạn bằng AES-256-GCM và tạo khóa bằng PBKDF2 qua 600.000 vòng. Không máy chủ, không tài khoản. Ngoài bạn ra không ai mở được.",
+  "h1": "Bạn giữ chìa khóa, kho luôn được khóa.",
+  "lead": "Kho của bạn được mã hóa trên thiết bị bằng khóa tạo ra từ mật khẩu chính. Chỉ sau đó dữ liệu mới được lưu ở bất kỳ đâu.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Mã hóa",
+      "short": "AES-256-GCM và PBKDF2 với 600.000 vòng.",
+      "metaTitle": "Mã hóa AES-256-GCM và PBKDF2 | Open Password",
+      "metaDescription": "Open Password mã hóa kho của bạn bằng AES-256-GCM. Khóa được tạo từ mật khẩu chính bằng PBKDF2 qua 600.000 vòng ngay trên thiết bị trước khi lưu.",
+      "h1": "Mã hóa trước, lưu sau.",
+      "lead": "Kho của bạn được mã hóa trên thiết bị bằng khóa tạo ra từ mật khẩu chính. Chỉ sau đó dữ liệu mới được lưu ở bất kỳ đâu.",
+      "sections": [
+        {
+          "h": "Khóa: PBKDF2, 600.000 vòng",
+          "p": "Mật khẩu chính của bạn không được dùng trực tiếp làm khóa. Một khóa được tạo ra từ đó bằng PBKDF2 qua 600.000 vòng. Số vòng này khiến mỗi lần đoán thử trở nên chậm chạp và tốn kém đối với bất kỳ ai cố tìm ra mật khẩu chính của bạn."
+        },
+        {
+          "h": "Kho: AES-256-GCM",
+          "p": "Kho được mã hóa bằng khóa này theo thuật toán AES-256-GCM. Chế độ GCM còn kiểm tra xem dữ liệu đã mã hóa có bị thay đổi hay không, nên kho bị can thiệp sẽ bị phát hiện."
+        },
+        {
+          "h": "Việc mã hóa diễn ra trên thiết bị của bạn",
+          "p": "Tất cả những bước này đều diễn ra trên thiết bị của bạn. Chỉ các tệp đã mã hóa mới đi tới nơi lưu trữ, dù đó là trình duyệt hay máy chủ của riêng bạn."
+        }
+      ],
+      "faq": [
+        [
+          "Mật khẩu chính của tôi có được lưu ở đâu không?",
+          "Không. Mật khẩu chính không bao giờ rời khỏi thiết bị của bạn và không được lưu ở bất cứ đâu."
+        ],
+        [
+          "600.000 vòng PBKDF2 dùng để làm gì?",
+          "Chúng chủ đích làm chậm quá trình tạo khóa, khiến việc tìm mật khẩu chính bằng cách thử và sai trở nên khó khăn hơn nhiều."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Thiết kế không máy chủ",
+      "short": "Không máy chủ, không tài khoản, không ai mở được.",
+      "metaTitle": "Trình quản lý mật khẩu không máy chủ | Open Password",
+      "metaDescription": "Phía sau Open Password không có máy chủ hay hệ thống tài khoản. Mật khẩu chính không rời khỏi thiết bị của bạn và ngoài bạn ra không ai mở được kho, kể cả nhà phát triển.",
+      "h1": "Không máy chủ. Không tài khoản. Chỉ có bạn.",
+      "lead": "Phía sau Open Password không có máy chủ hay hệ thống tài khoản. Đó là lý do ngoài bạn ra không ai có thể mở kho của bạn, kể cả nhà phát triển.",
+      "sections": [
+        {
+          "h": "Bạn không cần tạo tài khoản",
+          "p": "Bạn không cần đăng ký để sử dụng Open Password. Bạn đặt một mật khẩu chính, và kho của bạn mở bằng mật khẩu đó."
+        },
+        {
+          "h": "Nhà phát triển cũng không thể mở",
+          "p": "Mật khẩu chính không bao giờ rời khỏi thiết bị của bạn và không được lưu ở đâu cả, nên chìa khóa mở kho chỉ tồn tại ở phía bạn. Nhà phát triển không có kho nào để có thể mở."
+        },
+        {
+          "h": "Có một cái giá phải trả",
+          "p": "Nếu bạn quên mật khẩu chính, không có cách nào khôi phục lại kho của bạn. Không có email đặt lại mật khẩu và không có tổng đài hỗ trợ, vì vậy chúng tôi khuyên bạn nên ghi lại mật khẩu chính ở một nơi an toàn."
+        }
+      ],
+      "faq": [
+        [
+          "Điều gì xảy ra nếu tôi quên mật khẩu chính?",
+          "Không có cách nào khôi phục lại kho của bạn. Mật khẩu chính không được lưu ở đâu cả, nên không ai có thể đặt lại nó."
+        ],
+        [
+          "Tôi có cần tạo tài khoản không?",
+          "Không. Phía sau không có máy chủ hay hệ thống tài khoản nào cả."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Mã nguồn mở",
+      "short": "Giấy phép MIT. Không quảng cáo, không theo dõi, không thu thập dữ liệu.",
+      "metaTitle": "Trình quản lý mật khẩu mã nguồn mở (MIT) | Open Password",
+      "metaDescription": "Open Password là trình quản lý mật khẩu mã nguồn mở theo giấy phép MIT. Không quảng cáo, không theo dõi, không thu thập dữ liệu. Ai cũng có thể kiểm tra mã nguồn.",
+      "h1": "Mã nguồn mở. Không quảng cáo. Không theo dõi.",
+      "lead": "Open Password là mã nguồn mở theo giấy phép MIT: không quảng cáo, không theo dõi, không thu thập dữ liệu.",
+      "sections": [
+        {
+          "h": "Ai cũng có thể xem mã nguồn",
+          "p": "Mã nguồn mở nghĩa là bất kỳ ai cũng có thể kiểm tra cách Open Password hoạt động. Bạn, hoặc một người bạn tin tưởng, có thể tự kiểm chứng rằng cơ chế mã hóa đúng như những gì đã công bố."
+        },
+        {
+          "h": "Giấy phép MIT",
+          "p": "MIT là một trong những giấy phép mã nguồn mở cởi mở nhất. Bạn có thể sử dụng, chỉnh sửa và phân phối mã nguồn."
+        },
+        {
+          "h": "Không quảng cáo, không theo dõi, không thu thập dữ liệu",
+          "p": "Open Password không theo dõi bạn, không thu thập dữ liệu sử dụng và không hiển thị quảng cáo. Nó hoàn toàn miễn phí."
+        }
+      ],
+      "faq": [
+        [
+          "Open Password có thật sự miễn phí không?",
+          "Có. Đây là dự án mã nguồn mở theo giấy phép MIT, không quảng cáo, không theo dõi và không thu thập dữ liệu."
+        ],
+        [
+          "Tôi có thể xem mã nguồn ở đâu?",
+          "Mã nguồn được công khai. Bạn có thể truy cập qua liên kết GitHub trên trang web."
+        ]
+      ]
+    }
+  ]
+}

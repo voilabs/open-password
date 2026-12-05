@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Sigurnost",
+  "menuIntro": "Vaša glavna lozinka nikad ne napušta vaš uređaj.",
+  "metaTitle": "Sigurnost i šifriranje | Open Password",
+  "metaDescription": "Open Password šifrira vaš trezor s AES-256-GCM, a ključ izvodi pomoću PBKDF2 u 600.000 krugova. Bez poslužitelja, bez računa. Nitko osim vas ne može ga otvoriti.",
+  "h1": "Vi držite ključ, trezor ostaje zaključan.",
+  "lead": "Vaš se trezor šifrira na vašem uređaju ključem izvedenim iz vaše glavne lozinke. Tek se nakon toga sprema bilo gdje.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Šifriranje",
+      "short": "AES-256-GCM i PBKDF2 sa 600.000 krugova.",
+      "metaTitle": "AES-256-GCM šifriranje i PBKDF2 | Open Password",
+      "metaDescription": "Open Password šifrira vaš trezor algoritmom AES-256-GCM. Ključ se izvodi iz vaše glavne lozinke pomoću PBKDF2 u 600.000 krugova, na vašem uređaju prije spremanja.",
+      "h1": "Najprije šifrirajte, zatim spremite.",
+      "lead": "Vaš se trezor šifrira na vašem uređaju ključem izvedenim iz vaše glavne lozinke. Tek se nakon toga sprema bilo gdje.",
+      "sections": [
+        {
+          "h": "Ključ: PBKDF2, 600.000 krugova",
+          "p": "Vaša se glavna lozinka ne koristi izravno kao ključ. Ključ se iz nje izvodi pomoću PBKDF2 u 600.000 krugova. Ti krugovi čine svako pogađanje sporim i skupim za svakoga tko pokušava otkriti vašu glavnu lozinku."
+        },
+        {
+          "h": "Trezor: AES-256-GCM",
+          "p": "Trezor se tim ključem šifrira pomoću AES-256-GCM. Način rada GCM također provjerava jesu li šifrirani podaci mijenjani, pa se neovlaštena izmjena trezora odmah uočava."
+        },
+        {
+          "h": "Šifriranje se odvija na vašem uređaju",
+          "p": "Sve se to događa na vašem uređaju. U pohranu idu samo šifrirane datoteke, bilo da je to preglednik ili vaš vlastiti poslužitelj."
+        }
+      ],
+      "faq": [
+        [
+          "Sprema li se moja glavna lozinka negdje?",
+          "Ne. Vaša glavna lozinka nikad ne napušta vaš uređaj i ne sprema se nigdje."
+        ],
+        [
+          "Čemu služi 600.000 krugova PBKDF2?",
+          "Namjerno usporavaju izvođenje ključa, što znatno otežava pronalaženje glavne lozinke metodom pokušaja i pogrešaka."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Dizajn bez poslužitelja",
+      "short": "Bez poslužitelja, bez računa, nitko ga ne može otvoriti.",
+      "metaTitle": "Upravitelj lozinki bez poslužitelja | Open Password",
+      "metaDescription": "Iza Open Passworda nema poslužitelja ni sustava računa. Vaša glavna lozinka ne napušta vaš uređaj i nitko osim vas ne može otvoriti vaš trezor, uključujući razvojnog programera.",
+      "h1": "Bez poslužitelja. Bez računa. Samo vi.",
+      "lead": "Iza Open Passworda nema poslužitelja ni sustava računa. Zato vaš trezor ne može otvoriti nitko osim vas, uključujući razvojnog programera.",
+      "sections": [
+        {
+          "h": "Ne stvarate korisnički račun",
+          "p": "Ne registrirate se za korištenje Open Passworda. Postavite glavnu lozinku i vaš se trezor otvara njome."
+        },
+        {
+          "h": "Ni razvojni programer ga ne može otvoriti",
+          "p": "Vaša glavna lozinka nikad ne napušta vaš uređaj i ne sprema se nigdje, pa ključ vašeg trezora postoji samo kod vas. Razvojni programer nema trezor koji bi mogao otvoriti."
+        },
+        {
+          "h": "To ima svoju cijenu",
+          "p": "Ako zaboravite glavnu lozinku, nema načina da vratite svoj trezor. Nema e-pošte za poništavanje ni linije podrške, pa preporučujemo da glavnu lozinku zapišete na sigurno mjesto."
+        }
+      ],
+      "faq": [
+        [
+          "Što se događa ako zaboravim glavnu lozinku?",
+          "Nema načina da se trezor vrati. Vaša glavna lozinka ne sprema se nigdje, pa je nitko ne može poništiti."
+        ],
+        [
+          "Trebam li izraditi korisnički račun?",
+          "Ne. Iza aplikacije nema poslužitelja ni sustava računa."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Otvoreni kod",
+      "short": "MIT licenca. Bez reklama, alata za praćenje i prikupljanja podataka.",
+      "metaTitle": "Upravitelj lozinki otvorenog koda (MIT) | Open Password",
+      "metaDescription": "Open Password je upravitelj lozinki otvorenog koda pod MIT licencom. Bez reklama, alata za praćenje i prikupljanja podataka. Svatko može pregledati kod.",
+      "h1": "Otvoreni kod. Bez reklama. Bez alata za praćenje.",
+      "lead": "Open Password je otvorenog koda pod MIT licencom: bez reklama, alata za praćenje i prikupljanja podataka.",
+      "sections": [
+        {
+          "h": "Svatko može vidjeti kod",
+          "p": "Biti otvorenog koda znači da svatko može pregledati kako Open Password radi. Vi, ili netko kome vjerujete, možete provjeriti radi li šifriranje ono što se tvrdi."
+        },
+        {
+          "h": "MIT licenca",
+          "p": "MIT je jedna od najdopustivijih licenci otvorenog koda. Kod možete koristiti, mijenjati i distribuirati."
+        },
+        {
+          "h": "Bez reklama, alata za praćenje i prikupljanja podataka",
+          "p": "Open Password vas ne prati, ne prikuplja podatke o korištenju i ne prikazuje reklame. Besplatan je."
+        }
+      ],
+      "faq": [
+        [
+          "Je li Open Password stvarno besplatan?",
+          "Da. To je projekt otvorenog koda pod MIT licencom, bez reklama, alata za praćenje i prikupljanja podataka."
+        ],
+        [
+          "Gdje mogu vidjeti izvorni kod?",
+          "Izvorni je kod otvoren. Možete mu pristupiti putem poveznice na GitHub na stranici."
+        ]
+      ]
+    }
+  ]
+}

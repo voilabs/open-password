@@ -1,0 +1,209 @@
+{
+  "slug": "tools",
+  "title": "Tools",
+  "menuIntro": "Generate passwords, check for breaches, create 2FA codes or encrypted notes. Everything runs only in your browser.",
+  "metaTitle": "Free security and password tools | Open Password",
+  "metaDescription": "Passphrase generator, breached password checker, password strength checker, 2FA code and QR generator, AES-256-GCM text encryptor, and username generator. All in your browser.",
+  "h1": "Security tools that run in your browser.",
+  "lead": "No servers, no logs, no data sent. Practical tools for your everyday password and account security.",
+  "items": [
+    {
+      "slug": "passphrase-generator",
+      "title": "Passphrase generator",
+      "short": "Generate memorable, word-based strong master passwords.",
+      "metaTitle": "Passphrase (word-based password) generator | Open Password",
+      "metaDescription": "Generate multi-word, memorable, and hard-to-crack master passwords with cryptographic randomness. Includes entropy and crack-time estimates.",
+      "h1": "Passphrase generator.",
+      "lead": "Generate master passwords made of randomly chosen words that are easy to type yet impossible to guess.",
+      "sections": [
+        {
+          "h": "Why words instead of random letters?",
+          "p": "You need to remember a single master password. A passphrase of 6 random words is both much easier to remember and mathematically higher in entropy than a complex 12-character password."
+        },
+        {
+          "h": "Cryptographic random selection",
+          "p": "Each word is chosen with equal probability using your browser's crypto.getRandomValues generator. Unlike human-made sentences, there is no semantic link between the words."
+        },
+        {
+          "h": "Where should you use your master password?",
+          "p": "You can use the passphrase method especially for your password manager's master password, disk encryption (FileVault, BitLocker), or your primary email account."
+        }
+      ],
+      "faq": [
+        [
+          "How many words make a passphrase secure?",
+          "For everyday accounts, 4–5 words are sufficient; for critical vaults such as a password manager master password, at least 5–6 words are recommended."
+        ],
+        [
+          "Are Turkish or English words better?",
+          "Both can be secure; what matters is that the words are chosen completely at random from a sufficiently large list."
+        ]
+      ]
+    },
+    {
+      "slug": "breached-password-checker",
+      "title": "Breached password checker",
+      "short": "Check whether your password has appeared in data breaches without sending it.",
+      "metaTitle": "Breached password checker (k-Anonymity) | Open Password",
+      "metaDescription": "Check whether your password appears in known data breaches while protecting your privacy using the Have I Been Pwned k-Anonymity protocol.",
+      "h1": "Breached password checker.",
+      "lead": "Query data breaches using only a 5-character hash prefix, without ever sending your password to any server.",
+      "sections": [
+        {
+          "h": "How does k-Anonymity work?",
+          "p": "Your browser computes the SHA-1 hash of your password and sends only the first 5 characters to the server. The server returns all breached hashes starting with those 5 characters; the match check happens entirely on your device."
+        },
+        {
+          "h": "What should you do if it appears in a breach?",
+          "p": "Immediately change your password to a unique, strong password on every site where you used the same password. Attackers automatically test leaked passwords on other sites."
+        },
+        {
+          "h": "Does not appearing in a breach mean it is safe?",
+          "p": "No. A short or predictable password can still be easily cracked with brute-force attacks even if it has not yet appeared in breach lists."
+        }
+      ],
+      "faq": [
+        [
+          "Is it safe to type my real password here?",
+          "Yes; under the k-Anonymity protocol, your password itself or its full hash never leaves your device. Still, rotating a password after checking it is always good practice."
+        ],
+        [
+          "Where does the data come from?",
+          "Queries are made through the anonymous range endpoint of the Have I Been Pwned Pwned Passwords API."
+        ]
+      ]
+    },
+    {
+      "slug": "password-strength-checker",
+      "title": "Password strength checker",
+      "short": "See your password's entropy, weak patterns, and time to crack.",
+      "metaTitle": "Password strength and crack time analyzer | Open Password",
+      "metaDescription": "Measure how strong a password is in your browser based on length, character variety, and known patterns.",
+      "h1": "Password strength checker.",
+      "lead": "Test on your device how resilient a password is and which patterns weaken it.",
+      "sections": [
+        {
+          "h": "Why does length matter most?",
+          "p": "Each new character added to a password multiplies the number of possible combinations. A plain 16-character password is many times stronger than a very complex 8-character password."
+        },
+        {
+          "h": "How do known patterns weaken a password?",
+          "p": "Keyboard sequences (qwerty), repeated letters, years, and common words are tried first in password-cracking dictionaries."
+        },
+        {
+          "h": "A different password for every site",
+          "p": "If you use a very strong password on multiple sites, a data breach at one site puts all your other accounts at risk too."
+        }
+      ],
+      "faq": [
+        [
+          "What is the ideal password length?",
+          "At least 16 characters is recommended for most accounts. When you use a password manager, you don't need to memorize long passwords."
+        ],
+        [
+          "Is the password I type saved?",
+          "No. All calculations happen in your browser's memory and disappear when the page closes."
+        ]
+      ]
+    },
+    {
+      "slug": "totp-authenticator",
+      "title": "2FA (TOTP) code and QR generator",
+      "short": "Generate live 2FA codes and QR codes from a secret key or otpauth:// link.",
+      "metaTitle": "2FA (TOTP) code and QR code generator | Open Password",
+      "metaDescription": "Generate live 6-digit 2FA verification codes and a scannable QR code in your browser from a Base32 secret key or otpauth:// URI.",
+      "h1": "2FA (TOTP) code and QR generator.",
+      "lead": "Compute two-factor authentication codes in real time, verify codes, and create a QR code you can scan with your phone.",
+      "sections": [
+        {
+          "h": "How does TOTP work?",
+          "p": "Time-based one-time password (TOTP) combines a shared secret key with the current Unix time using an HMAC algorithm to produce a new 6-digit code every 30 seconds."
+        },
+        {
+          "h": "QR code and otpauth:// link",
+          "p": "When you enter your secret key, the tool automatically generates a standard otpauth:// link and a scannable QR code so you can easily transfer it to a backup device."
+        },
+        {
+          "h": "How it differs from Open Password",
+          "p": "This tool is for one-off testing and verification. For everyday use, you can store your 2FA codes right inside your Open Password vault alongside your passwords."
+        }
+      ],
+      "faq": [
+        [
+          "Why don't my codes match the server's code?",
+          "TOTP codes depend on your device's system clock. If your computer's clock is off by more than a few seconds, the codes may not match."
+        ],
+        [
+          "Is my secret key sent to a server?",
+          "No. Both the HMAC calculation and the QR code rendering happen entirely in your browser using the Web Crypto API."
+        ]
+      ]
+    },
+    {
+      "slug": "aes-encryptor",
+      "title": "AES-256-GCM encrypted note",
+      "short": "Encrypt a sensitive text or password in your browser and share it safely.",
+      "metaTitle": "AES-256-GCM browser text encryption | Open Password",
+      "metaDescription": "Encrypt any text, recovery code, or password in your browser with PBKDF2 and AES-256-GCM and share it so only those who know the passphrase can open it.",
+      "h1": "AES-256-GCM encrypted note.",
+      "lead": "Encrypt a password or secret note in your browser instead of sending it as plain text over email or chat.",
+      "sections": [
+        {
+          "h": "The same encryption standard as Open Password",
+          "p": "The passphrase you enter is derived into a 256-bit key with PBKDF2-SHA256 over 600,000 rounds, and your text is encrypted using AES-256-GCM with a random salt."
+        },
+        {
+          "h": "Safe sharing workflow",
+          "p": "You can send the encrypted output (OP1:…) over a messaging app and share the passphrase by phone or through a different channel."
+        },
+        {
+          "h": "Unique salt and IV for every encryption",
+          "p": "Even if you encrypt the same text twice with the same passphrase, a random salt and IV are generated each time, so the output is completely different."
+        }
+      ],
+      "faq": [
+        [
+          "Can someone else decrypt the encrypted text?",
+          "No one who does not know the shared passphrase can decrypt the text, even if they have the output."
+        ],
+        [
+          "Does this tool store text on a server?",
+          "No. All data produced by encryption is contained directly inside the OP1: text; there is no server."
+        ]
+      ]
+    },
+    {
+      "slug": "username-generator",
+      "title": "Username and alias generator",
+      "short": "Generate a unique username and +alias email for every site.",
+      "metaTitle": "Username and email alias generator | Open Password",
+      "metaDescription": "Generate random usernames and per-service +alias email addresses to isolate your accounts from one another.",
+      "h1": "Username and alias generator.",
+      "lead": "Using the same username everywhere links your accounts together. Generate a unique identity for every service.",
+      "sections": [
+        {
+          "h": "Why a different username on every site?",
+          "p": "Using the same username across multiple platforms makes it easy to correlate your profiles across different sites and opens the door to phishing attacks."
+        },
+        {
+          "h": "The +alias email trick",
+          "p": "Addresses formatted like name+service@domain.com land in your main inbox on most email providers (Gmail, Outlook, Proton, iCloud). If spam arrives at that address, you immediately see who leaked your data."
+        },
+        {
+          "h": "Use it with a password manager",
+          "p": "Save the unique username you generated along with your password in your Open Password vault so you never have to memorize any of them."
+        }
+      ],
+      "faq": [
+        [
+          "Does +aliasing work on every email provider?",
+          "Nearly all modern providers, including Gmail, Outlook, Proton Mail, Fastmail, and iCloud, support + tagging."
+        ],
+        [
+          "Some sites don't accept the + sign—what should I do?",
+          "For those sites, you can use the random or two-word username generator on the first tab of this tool."
+        ]
+      ]
+    }
+  ]
+}

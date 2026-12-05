@@ -1,0 +1,279 @@
+{
+  "slug": "tools",
+  "title": "Orodja",
+  "menuIntro": "Preizkusite sisteme preverjanja pristnosti v svojem brskalniku.",
+  "metaTitle": "Brezplačna orodja za preizkušanje preverjanja pristnosti | Open Password",
+  "metaDescription": "Preizkuševalnik ključev za dostop WebAuthn, generatorja kod TOTP in HOTP, dekodirnik JWT, generator PKCE, izpeljava PBKDF2, moč gesla in orodja Basic Auth. Vsa tečejo v vašem brskalniku, nič se ne pošilja.",
+  "h1": "Preizkusite preverjanje pristnosti.",
+  "lead": "Od ključev za dostop do TOTP, od JWT do PKCE, preizkusite sisteme preverjanja pristnosti enega za drugim. Vsako orodje teče v vašem brskalniku in nič, kar vnesete, ne gre na strežnik.",
+  "items": [
+    {
+      "slug": "webauthn-passkey-tester",
+      "title": "Preizkuševalnik ključev za dostop WebAuthn",
+      "short": "Ustvarite ključ za dostop, prijavite se in preglejte odgovor polje za poljem.",
+      "metaTitle": "Orodje za preizkus ključa za dostop WebAuthn: preizkusite registracijo in prijavo | Open Password",
+      "metaDescription": "Ustvarite ključ za dostop z WebAuthn v svojem brskalniku in se prijavite z njim. Takoj si oglejte clientDataJSON, zastavice authenticatorData, algoritem in števec.",
+      "h1": "Preizkusite svoj ključ za dostop.",
+      "lead": "Ustvarite ključ za dostop v svoji napravi, nato pa se prijavite z njim. Orodje dekodira odgovor, ki ga vrne brskalnik, in razloži vsako polje.",
+      "sections": [
+        {
+          "h": "Registracija: navigator.credentials.create",
+          "p": "Ob registraciji spletno mesto ustvari naključni izziv, brskalnik pa od avtentifikatorja v vaši napravi zahteva nov par ključev. Zasebni ključ ostane v napravi; na spletno mesto gredo le javni ključ in podpisani podatki."
+        },
+        {
+          "h": "Prijava: navigator.credentials.get",
+          "p": "Ob prijavi spletno mesto pošlje svež izziv, avtentifikator pa ga podpiše z zasebnim ključem. Spletno mesto preveri podpis z javnim ključem, prejetim ob registraciji. V nobenem koraku ni vključeno geslo."
+        },
+        {
+          "h": "Kaj pomenijo zastavice",
+          "p": "V authenticatorData UP pomeni, da je uporabnik prisoten, UV pomeni, da je bila njegova identiteta preverjena (prstni odtis, PIN), BE in BS pa pomenita, da je ključ za dostop primeren za varnostno kopijo in varnostno kopiran, torej sinhroniziran."
+        }
+      ],
+      "faq": [
+        [
+          "Ali to orodje pošlje moj ključ za dostop kamorkoli?",
+          "Ne. Registracija in prijava potekata v celoti v vašem brskalniku, odgovori pa se dekodirajo samo na tej strani. Strežniško preverjanje se ne izvaja."
+        ],
+        [
+          "Kako izbrišem testni ključ za dostop, ki sem ga ustvaril?",
+          "Izbrišete ga lahko tam, kjer ste ga shranili: v nastavitvah gesel brskalnika, v upravitelju gesel v telefonu ali v svojem trezorju Open Password."
+        ],
+        [
+          "Zakaj dobim napako?",
+          "WebAuthn deluje samo prek HTTPS ali na localhost. Če prekličete dejanje ali vaša naprava nima avtentifikatorja, boste videli napako NotAllowedError."
+        ]
+      ]
+    },
+    {
+      "slug": "totp-generator",
+      "title": "Generator kod TOTP",
+      "short": "Ustvarite in preverite 6-mestno kodo 2FA iz skrivnega ključa.",
+      "metaTitle": "Generator kod TOTP in orodje za preizkus (RFC 6238) | Open Password",
+      "metaDescription": "Ustvarite kodo TOTP iz skrivnega ključa Base32 ali povezave otpauth://. Spremenite obdobje, števke in algoritem ter preverite kodo. Deluje v vašem brskalniku.",
+      "h1": "Ustvarite kode 2FA.",
+      "lead": "Vnesite skrivni ključ in orodje ustvari kodo TOTP, ki se osveži vsakih 30 sekund. Idealno za preizkušanje lastne nastavitve 2FA.",
+      "sections": [
+        {
+          "h": "Kako deluje TOTP",
+          "p": "TOTP združi skrivni ključ s številko trenutnega časovnega koraka z uporabo HMAC in rezultat skrajša na 6 števk. Vaš telefon in strežnik poznata isti ključ in isti čas, zato prideta do iste kode."
+        },
+        {
+          "h": "Povezave otpauth://",
+          "p": "Koda QR, ki jo skenirate ob nastavitvi 2FA, je v resnici povezava otpauth://. Vsebuje skrivni ključ, ime računa, število števk in obdobje. Orodje lahko to povezavo prebere neposredno."
+        },
+        {
+          "h": "Zaščitite svoj skrivni ključ",
+          "p": "Vsak, ki pozna skrivni ključ, lahko ustvari vaše kode. To orodje ključa ne pošilja nikamor, ključe svojih pravih računov pa hranite le v trezorju, ki mu zaupate."
+        }
+      ],
+      "faq": [
+        [
+          "Zakaj se moja koda ne ujema s tisto na telefonu?",
+          "Najpogosteje se uri v napravah razlikujeta. Preverite tudi, ali so algoritem, števke in obdobje enaki kot pri nastavitvi."
+        ],
+        [
+          "Kateri algoritmi so podprti?",
+          "SHA-1, SHA-256 in SHA-512. Večina spletnih mest uporablja SHA-1, 6 števk in 30 sekund."
+        ]
+      ]
+    },
+    {
+      "slug": "hotp-generator",
+      "title": "Generator kod HOTP",
+      "short": "Ustvarite enkratne kode na podlagi števca.",
+      "metaTitle": "Generator kod HOTP (RFC 4226) | Open Password",
+      "metaDescription": "Ustvarite kodo HOTP iz skrivnega ključa in vrednosti števca ter izpišite naslednje kode. Preizkusite enkratna gesla na podlagi števca v svojem brskalniku.",
+      "h1": "Ustvarite kode s števcem.",
+      "lead": "HOTP namesto časa uporablja števec. Vnesite ključ in števec, orodje pa prikaže kodo za ta števec in nekaj naslednjih.",
+      "sections": [
+        {
+          "h": "Razlika med HOTP in TOTP",
+          "p": "TOTP se zamenja vsakih 30 sekund. HOTP je odvisen od števca, ki se ob vsaki uporabi poveča, koda pa ostane veljavna, dokler je ne uporabite."
+        },
+        {
+          "h": "Okno za ponovno sinhronizacijo",
+          "p": "Vsakič, ko naprava ustvari kodo, se števec poveča, če pa kode ne uporabite, lahko strežnik zaostane. Zato strežniki običajno sprejmejo tudi nekaj naslednjih števcev."
+        },
+        {
+          "h": "Kje se uporablja",
+          "p": "Danes HOTP večinoma srečate pri strojnih ključih in nekaterih poslovnih sistemih. Sam algoritem je tudi osnova za TOTP."
+        }
+      ],
+      "faq": [
+        [
+          "Ali je varnejši HOTP ali TOTP?",
+          "Oba uporabljata isto osnovo HMAC. Kode TOTP hitro potečejo, zato je ukradena koda uporabna krajši čas."
+        ],
+        [
+          "Zakaj je števec pomemben?",
+          "Koda je v celoti izpeljana iz ključa in števca. Isti števec vedno da isto kodo."
+        ]
+      ]
+    },
+    {
+      "slug": "jwt-decoder",
+      "title": "Dekodirnik JWT",
+      "short": "Preberite glavo, vsebino in potek žetona.",
+      "metaTitle": "Dekodirnik JWT in preverjanje podpisa HS256 | Open Password",
+      "metaDescription": "Dekodirajte glavo in vsebino žetona JSON Web Token, pretvorite exp, iat in nbf v berljive datume ter preverite podpis HS256 s skrivnim ključem. Žeton se ne pošilja nikamor.",
+      "h1": "Odprite in preberite JWT.",
+      "lead": "Prilepite žeton JSON Web Token in si ločeno oglejte glavo, vsebino in podpis. Časi so pretvorjeni v berljive datume, po želji pa lahko preverite tudi podpis HS256.",
+      "sections": [
+        {
+          "h": "Trije deli, dve piki",
+          "p": "JWT predstavljajo trije deli Base64URL, ločeni s pikami: glava hrani algoritem, vsebina hrani trditve, zadnji del pa podpis nad prvima dvema."
+        },
+        {
+          "h": "Vsebina ni šifrirana",
+          "p": "Vsebina žetona JWT je samo kodirana, ne šifrirana. Kdorkoli pride do žetona, jo lahko prebere, zato vanj nikoli ne vstavljajte gesel ali skrivnosti."
+        },
+        {
+          "h": "Časi in podpis",
+          "p": "exp prikazuje, kdaj žeton poteče, iat kdaj je bil izdan, nbf pa kdaj postane veljaven. Nikoli ne zaupajte žetonu brez preverjanja njegovega podpisa."
+        }
+      ],
+      "faq": [
+        [
+          "Ali gre moj žeton na strežnik?",
+          "Ne. Dekodiranje in preverjanje podpisa potekata v vašem brskalniku z Web Crypto API."
+        ],
+        [
+          "Katere podpise lahko preverim?",
+          "To orodje preverja podpise HS256, HS384 in HS512 s skrivnim ključem. Pri podpisih z javnim ključem, kot je RS256, se vsebina samo dekodira."
+        ]
+      ]
+    },
+    {
+      "slug": "pkce-generator",
+      "title": "Generator OAuth PKCE",
+      "short": "Ustvarite code_verifier in code_challenge S256.",
+      "metaTitle": "Generator preverjevalnika in izziva OAuth 2.0 PKCE | Open Password",
+      "metaDescription": "Ustvarite code_verifier in code_challenge S256 za PKCE pri OAuth 2.0 in OpenID Connect. Z vzorčnim URL-jem za avtorizacijo, v vašem brskalniku.",
+      "h1": "Ustvarite par PKCE.",
+      "lead": "Z enim klikom ustvarite par code_verifier in code_challenge, ki ga potrebujete pri preizkušanju toka OAuth, in poglejte, kako gre v zahtevo za avtorizacijo.",
+      "sections": [
+        {
+          "h": "Kaj rešuje PKCE",
+          "p": "PKCE prepreči, da bi nekdo, ki prestreže avtorizacijsko kodo, to kodo uporabil. Aplikacija najprej ustvari skrivni preverjevalnik in v zahtevo vstavi le njegovo zgoščeno vrednost."
+        },
+        {
+          "h": "Pretvorba S256",
+          "p": "code_challenge je oblika Base64URL zgoščene vrednosti SHA-256 od code_verifier. Ob zamenjavi kode aplikacija pošlje sam preverjevalnik, strežnik pa preveri, ali se zgoščeni vrednosti ujemata."
+        },
+        {
+          "h": "Nov par za vsako zahtevo",
+          "p": "Preverjevalnik mora biti za vsako zahtevo za avtorizacijo ustvarjen na novo in naključno. To orodje ga ustvari s kriptografsko naključnostjo, dolgega med 43 in 128 znaki."
+        }
+      ],
+      "faq": [
+        [
+          "Zakaj S256 namesto metode plain?",
+          "Pri metodi plain je izziv sam preverjevalnik in ga je mogoče videti med prenosom. S256 naj ima prednost v vsakem primeru."
+        ],
+        [
+          "Ali je PKCE samo za mobilne aplikacije?",
+          "Ne. Sodobna priporočila OAuth svetujejo uporabo PKCE pri vseh odjemalcih, vključno s strežniškimi aplikacijami, ki imajo skrivnost odjemalca."
+        ]
+      ]
+    },
+    {
+      "slug": "pbkdf2-key-derivation",
+      "title": "Izpeljava ključa PBKDF2",
+      "short": "Izpeljite ključ iz gesla in izmerite vpliv števila krogov.",
+      "metaTitle": "Izpeljava ključa PBKDF2 in preizkus hitrosti | Open Password",
+      "metaDescription": "Izpeljite ključ PBKDF2-HMAC-SHA256 iz gesla, soli in števila krogov. Izmerite, koliko časa traja 600.000 krogov v vaši napravi, in poglejte, kako močno upočasnijo napadalca.",
+      "h1": "Občutite število krogov.",
+      "lead": "Vnesite geslo in sol ter izberite število krogov. Orodje izpelje ključ in izmeri, koliko časa to traja v vaši napravi. Open Password to naredi s 600.000 krogi, ko odpre vaš trezor.",
+      "sections": [
+        {
+          "h": "Zakaj je počasnost dobra",
+          "p": "PBKDF2 namenoma ponovi isto delo zelo velikokrat. Ko odpirate svoj trezor, tega skoraj ne opazite, za napadalca, ki poskuša milijone gesel, pa vsak poskus postane drag."
+        },
+        {
+          "h": "Kaj naredi sol",
+          "p": "Sol poskrbi, da isto geslo v vsakem trezorju ustvari drugačen ključ. Zaradi tega so vnaprej izračunane tabele neuporabne."
+        },
+        {
+          "h": "Krogi niso dovolj",
+          "p": "Krogi upočasnijo napad, vendar ne morejo rešiti šibkega glavnega gesla. Dolgo glavno geslo, ki ga ni mogoče uganiti, je vedno prva obrambna črta."
+        }
+      ],
+      "faq": [
+        [
+          "Koliko krogov naj uporabim?",
+          "OWASP priporoča najmanj 600.000 krogov za PBKDF2-HMAC-SHA256. To število uporablja tudi Open Password."
+        ],
+        [
+          "Ali naj s tem orodjem preizkusim svoje pravo glavno geslo?",
+          "Ni potrebe. Čeprav orodje ne pošilja ničesar, si ustvarite navado, da v testna orodja ne vpisujete svojih pravih gesel."
+        ]
+      ]
+    },
+    {
+      "slug": "password-strength-checker",
+      "title": "Preverjanje moči gesla",
+      "short": "Izmerite, kako odporno je geslo.",
+      "metaTitle": "Preverjanje moči gesla: kako varno je vaše geslo? | Open Password",
+      "metaDescription": "Preverite dolžino gesla, raznolikost znakov, ponavljanja in znane vzorce ter si oglejte ocenjeni čas za vdor. Geslo nikoli ne zapusti vašega brskalnika.",
+      "h1": "Kako močno je vaše geslo?",
+      "lead": "Vtipkajte geslo in orodje preveri njegovo dolžino, raznolikost znakov, ponavljajoče se ter zaporedne znake in znane vzorce.",
+      "sections": [
+        {
+          "h": "Dolžina je na prvem mestu",
+          "p": "Vsak dodaten znak pomnoži število možnosti, ki jih je treba preizkusiti. Naključno geslo s 16 znaki je veliko močnejše od zapletenega z 8 znaki."
+        },
+        {
+          "h": "Vzorci znižujejo moč",
+          "p": "123456, qwerty, letnice in ponavljajoče se črke so prve stvari, ki jih napadalci preizkusijo. Orodje poišče te vzorce in zniža oceno."
+        },
+        {
+          "h": "Najbolje je, da si ga nikoli ne zapomnite",
+          "p": "Resnično močna gesla so naključna in si jih ni mogoče zapomniti. Upravitelj gesel ustvari in shrani ločeno naključno geslo za vsako spletno mesto."
+        }
+      ],
+      "faq": [
+        [
+          "Ali se geslo, ki ga vtipkam, pošlje kamorkoli?",
+          "Ne. Vsi pregledi potekajo na tej strani, v vašem brskalniku."
+        ],
+        [
+          "Ali je čas za vdor natančen?",
+          "Ne, gre za grobo oceno. Dejanski čas je odvisen od strojne opreme napadalca in od tega, kako spletno mesto shranjuje geslo."
+        ]
+      ]
+    },
+    {
+      "slug": "basic-auth-generator",
+      "title": "Glava Basic Auth",
+      "short": "Ustvarite glavo Authorization iz uporabniškega imena in gesla.",
+      "metaTitle": "Generator in dekodirnik glave HTTP Basic Auth | Open Password",
+      "metaDescription": "Ustvarite glavo HTTP Basic Authorization iz uporabniškega imena in gesla ali dekodirajte obstoječo. S primerom curl, v vašem brskalniku.",
+      "h1": "Sestavite glavo Basic Auth.",
+      "lead": "Vnesite uporabniško ime in geslo, orodje pa vam poda glavo Authorization in pripravljen ukaz curl. Lahko tudi prilepite obstoječo glavo in jo dekodirate.",
+      "sections": [
+        {
+          "h": "Preprosto, a ne šifrirano",
+          "p": "Basic Auth združi uporabniško ime in geslo z dvopičjem ter ju kodira v Base64. Base64 ni šifriranje: vsak, ki vidi glavo, jo lahko obrne."
+        },
+        {
+          "h": "Samo prek HTTPS",
+          "p": "Zato je treba Basic Auth uporabljati samo prek povezave HTTPS. Sicer je geslo v omrežju mogoče prebrati v golem besedilu."
+        },
+        {
+          "h": "Kje ga srečate",
+          "p": "Testna okolja, interna orodja, nekateri API-ji in strežniki WebDAV uporabljajo Basic Auth. Kadar lahko, namesto svojega gesla uporabite geslo za aplikacijo ali žeton."
+        }
+      ],
+      "faq": [
+        [
+          "Ali lahko uporabniško ime vsebuje dvopičje?",
+          "Ne. Basic Auth razdeli pri prvem dvopičju, zato ga uporabniško ime ne sme vsebovati. Geslo ga lahko."
+        ],
+        [
+          "Ali znaki zunaj ASCII povzročajo težave?",
+          "Orodje kodira besedilo kot UTF-8. Večina sodobnih strežnikov to prebere pravilno."
+        ]
+      ]
+    }
+  ]
+}

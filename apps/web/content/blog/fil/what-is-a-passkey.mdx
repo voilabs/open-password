@@ -1,0 +1,39 @@
+---
+title: "Ano ang passkey at paano ito gumagana? Isang maikling gabay sa pag-sign in nang walang password"
+description: "Hinahayaan ka ng passkey na mag-sign in nang hindi nagta-type ng password at lumalaban ito sa phishing. Narito kung paano ito gumagana, bakit ito mas ligtas, at kung saan ito nakatago."
+date: 2026-11-24
+tags: [mga passkey, seguridad, gabay]
+---
+
+Ang mga passkey ay isang paraan ng pag-sign in na ginawa para palitan ang mga password. Nakabatay ang mga ito sa pamantayang WebAuthn, sinusuportahan ng FIDO Alliance at ng malalaking kumpanya ng teknolohiya, at maraming pangunahing site na ang sumusuporta sa mga ito.
+
+## Sa madaling salita: ano ang passkey?
+
+Ang passkey ay isang digital na susi na ginagamit mo para sa isang site **sa halip na password**. Hindi mo ito tina-type, kinakabisado, o isinusulat. Kapag nag-sign in ka, hihilingin sa iyo ng device mo na kumpirmahin sa pamamagitan ng fingerprint, pagkilala sa mukha, o lock ng device mo, at ang susi na ang bahala sa iba.
+
+## Paano ito gumagana?
+
+Gumagamit ang passkey ng public-key cryptography at mayroon itong dalawang bahagi:
+
+- **Ang public key** ay ibinibigay sa site. Kahit na mag-leak ito, wala itong silbi nang mag-isa.
+- **Ang private key** ay nananatili sa iyong device o sa iyong password manager at hindi kailanman ipinapadala sa site.
+
+Kapag nag-sign in ka, nagpapadala ang site ng isang "challenge", pipirmahan ito ng iyong device gamit ang private key, at susuriin ng site ang pirma gamit ang public key. Dahil walang pinaghahatiang sikreto, hindi pa rin makapag-sign in bilang ikaw ang isang attacker na nagnakaw sa database ng site.
+
+## Bakit ito mas ligtas kaysa sa password?
+
+1. **Lumalaban sa phishing:** gumagana lang ang passkey sa domain kung saan ito ginawa. Hindi mo ito maibibigay sa pekeng site "nang hindi sinasadya".
+2. **Imposibleng hulaan:** walang bahagi nito ang inimbento ng tao.
+3. **Hindi kailanman ginagamit nang paulit-ulit:** isang hiwalay na key ang ginagawa para sa bawat site.
+
+<Callout>
+Mas ligtas nang malayo ang mga passkey kaysa sa mga password, ngunit hindi pa lahat ng site ay sumusuporta sa mga ito. Magkasabay muna nating gagamitin ang dalawa sa ngayon.
+</Callout>
+
+## Saan nakatago ang aking mga passkey?
+
+Nakadepende iyon sa app na ginagamit mo. Gumagawa ang Open Password ng mga passkey, nag-sign in gamit ang mga ito, at itinatago ang mga ito katabi ng iyong mga password sa parehong vault. Ine-encrypt ang vault sa iyong device at nakatago kung saan mo pipiliin: sa iyong browser, sa isang pribadong GitHub o GitLab repository, sa sarili mong WebDAV server, o sa desktop app.
+
+## Buod
+
+Ang passkey ay isang walang-password at lumalaban sa phishing na paraan ng pag-sign in. Ang paglipat sa mga passkey sa mga site na sumusuporta sa mga ito ay isa sa pinakamadaling paraan para gawing mas ligtas ang iyong mga account.

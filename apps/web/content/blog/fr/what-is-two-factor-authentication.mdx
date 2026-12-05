@@ -1,0 +1,36 @@
+---
+title: "Qu'est-ce que l'authentification à deux facteurs (2FA) ? Pourquoi l'activer dès aujourd'hui"
+description: "La 2FA protège votre compte même lorsque votre mot de passe fuite. Comment fonctionnent les codes de vérification, SMS contre applications d'authentification, et pourquoi les codes de récupération comptent."
+date: 2026-11-19
+tags: [2fa, sécurité, guide]
+---
+
+Les mots de passe finissent par fuiter. La base de données d'un site est volée, ou vous saisissez votre mot de passe sur une fausse page. L'authentification à deux facteurs (2FA) est le second verrou qui intervient alors : même si votre mot de passe est connu, personne n'entre dans votre compte sans la deuxième étape.
+
+## Comment fonctionne la 2FA ?
+
+Lorsque vous vous connectez, une seconde preuve vous est demandée en plus de votre mot de passe. La forme la plus courante est un **code à six chiffres** qui change toutes les 30 secondes. Ces codes proviennent d'une norme appelée TOTP : lors de la configuration, une clé secrète est partagée entre le site et votre application (généralement via un QR code). Ensuite, les deux côtés calculent le même code à partir de cette clé et de l'heure actuelle.
+
+## SMS ou application d'authentification ?
+
+- **Les codes par SMS** valent mieux que rien, mais votre numéro de téléphone peut être détourné vers quelqu'un d'autre par fraude au SIM-swap.
+- **Les applications d'authentification** (TOTP) génèrent les codes sur votre téléphone ou dans votre gestionnaire de mots de passe ; rien ne transite par le réseau, elles sont donc plus sûres.
+- **Les passkeys et clés de sécurité** restent les options les plus résistantes au phishing.
+
+<Callout>
+Dès que possible, utilisez une application d'authentification ou une passkey plutôt que les SMS.
+</Callout>
+
+## N'oubliez pas les codes de récupération
+
+Lorsque vous activez la 2FA, les sites vous donnent généralement une série de **codes de récupération**. Si vous perdez votre téléphone, ils vous permettent de retrouver l'accès à votre compte. Conservez-les en lieu sûr ; les notes sécurisées de votre gestionnaire de mots de passe sont un bon endroit.
+
+## La 2FA avec Open Password
+
+Open Password stocke vos codes 2FA et peut même les ajouter directement depuis le QR code affiché sur la page, vous évitant ainsi de sortir votre téléphone pour le scanner avec une autre application. Les codes sont conservés à côté du compte auquel ils appartiennent, avec le même chiffrement. La vérification de santé des mots de passe repère également les comptes sur lesquels la 2FA n'est pas activée.
+
+## En résumé
+
+1. Activez dès aujourd'hui la 2FA sur vos comptes importants (e-mail, banque, travail).
+2. Préférez une application d'authentification ou une passkey aux SMS.
+3. Conservez vos codes de récupération en lieu sûr.

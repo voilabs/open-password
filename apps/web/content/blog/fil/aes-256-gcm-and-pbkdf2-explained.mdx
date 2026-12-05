@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM at PBKDF2: paano gumagana ang encryption na nagpoprotekta sa iyong vault"
+description: "Paano nagiging key ang iyong master password, para saan ang 600,000 round, at paano pinoprotektahan ng AES-256-GCM ang iyong vault, ipinaliwanag sa simpleng salita."
+date: 2026-11-03
+tags: [encryption, seguridad, teknikal]
+---
+
+Madalas ibinibenta ang mga password manager gamit ang mga pariralang tulad ng "military-grade encryption", ngunit kaunti lang ang sinasabi tungkol sa kung ano ang ibig sabihin nito. Narito kung paano pinoprotektahan ng Open Password ang iyong vault, sa dalawang hakbang: una, gumagawa ng key, pagkatapos ay ine-encrypt ang vault.
+
+## Hakbang 1: paggawa ng key mula sa master password (PBKDF2)
+
+Hindi direktang ginagamit bilang encryption key ang iyong master password. Ginagawa muna itong key gamit ang algorithm na tinatawag na PBKDF2. Sinasadya ng PBKDF2 na ulitin ang prosesong ito nang **maraming beses**; sa Open Password, ang bilang ay **600,000 round**.
+
+Bakit napakarami? Kung makuha ng isang attacker ang file ng iyong vault, ang tanging magagawa niya ay subukang hulaan ang iyong master password. Sa 600,000 round na trabaho sa bawat hula, bumabagsak nang husto ang dami ng hulang magagawa niya bawat segundo. Para sa iyo, napakaikling pagkaantala lang ito na hindi mo halos mapapansin kapag binubuksan mo ang iyong vault.
+
+<Callout>
+Inirerekomenda ng OWASP ang hindi bababa sa 600,000 round para sa PBKDF2-HMAC-SHA256. Pinapabagal ng mga round ang pag-atake, ngunit hindi nito kayang iligtas nang mag-isa ang isang mahinang master password; kailangan pa ring maging mahaba ng iyong master password.
+</Callout>
+
+## Hakbang 2: pag-encrypt sa vault (AES-256-GCM)
+
+Gamit ang nagawang key, ine-encrypt ang vault gamit ang **AES-256-GCM**:
+
+- Ang **AES** ang pinakamalawak na ginagamit na pamantayan sa encryption sa buong mundo.
+- Ang **256** ang haba ng key (256 bit). Sa kung ano ang alam natin sa ngayon, hindi praktikal na basagin ito sa pamamagitan ng brute force.
+- Ang **GCM** mode, bukod sa pag-encrypt ng data, **ay sumusuri rin kung binago ba ito**. Kung may magtangkang galawin ang naka-encrypt na vault, mapapansin ito kapag binuksan mo.
+
+## Nangyayari ang lahat sa iyong device
+
+Parehong nangyayari ang dalawang hakbang sa iyong device. Tanging mga naka-encrypt na file lang ang pumupunta sa storage, maging iyon ay sa iyong browser, GitHub, o sarili mong server. Hindi kailanman umaalis ang iyong master password sa iyong device at hindi ito itinatago kahit saan.
+
+## Buod
+
+Pinapabagal ng PBKDF2 ang paghula sa iyong master password, at ginagawa namang hindi mabasa at halata kung ginalaw ng AES-256-GCM ang iyong vault. Magkasama nilang tinitiyak na walang ibang makapagbubukas nito kundi ikaw lamang.

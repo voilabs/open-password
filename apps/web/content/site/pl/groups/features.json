@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Funkcje",
+  "menuIntro": "Hasła, klucze dostępu i kody 2FA w jednym sejfie.",
+  "metaTitle": "Funkcje | Menedżer haseł Open Password",
+  "metaDescription": "Autouzupełnianie, klucze dostępu, kody 2FA, generator haseł, audyt haseł i wiele sejfów. Wszystkie funkcje Open Password na jednej stronie.",
+  "h1": "Wszystko w jednym sejfie.",
+  "lead": "Open Password przechowuje Twoje hasła, klucze dostępu i kody 2FA w jednym sejfie, a podczas logowania wypełnia je za Ciebie.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Autouzupełnianie",
+      "short": "Na stronach logowania wypełnia konto jednym dotknięciem.",
+      "metaTitle": "Automatyczne wypełnianie haseł | Open Password",
+      "metaDescription": "Open Password wypełnia konto małą kartą na stronach logowania i proponuje zapis nowych danych. Działa w Chrome, Edge, Brave, Androidzie i iOS.",
+      "h1": "Niech logowanie wypełnia się samo.",
+      "lead": "Gdy wchodzisz na stronę logowania, otwiera się mała karta. Wybierasz konto, a resztą zajmuje się Open Password.",
+      "sections": [
+        {
+          "h": "Mała karta na stronach logowania",
+          "p": "Gdy chcesz się zalogować, Open Password pokazuje pasujące konta z Twojego sejfu na małej karcie. Po wybraniu konta pola nazwy użytkownika i hasła są wypełniane za Ciebie, więc nie musisz kopiować i wklejać hasła."
+        },
+        {
+          "h": "Proponuje zapis nowych danych logowania",
+          "p": "Gdy logujesz się na stronie, której nie ma w sejfie, Open Password proponuje zapisanie tych danych. Dzięki temu sejf zapełnia się sam, w miarę jak z niego korzystasz."
+        },
+        {
+          "h": "W przeglądarce i w telefonie",
+          "p": "Autouzupełnianie działa w rozszerzeniu do Chrome, Edge i Brave. Aplikacja na Androida i iOS łączy się z własnym autouzupełnianiem telefonu, więc w aplikacjach korzystasz z tego samego sejfu."
+        }
+      ],
+      "faq": [
+        [
+          "W jakich przeglądarkach działa autouzupełnianie?",
+          "Jest rozszerzenie do Chrome, Edge i Brave."
+        ],
+        [
+          "Czy wypełnia też w telefonie?",
+          "Tak. Aplikacja na Androida i iOS łączy się z autouzupełnianiem telefonu."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Klucze dostępu",
+      "short": "Tworzy klucze dostępu i loguje się nimi.",
+      "metaTitle": "Menedżer kluczy dostępu | Open Password",
+      "metaDescription": "Open Password tworzy klucze dostępu i loguje się nimi. Twoje klucze leżą w tym samym sejfie co hasła, zaszyfrowane na Twoim urządzeniu.",
+      "h1": "Logowanie bez hasła, w tym samym sejfie.",
+      "lead": "Open Password tworzy klucze dostępu i loguje się nimi. Twoje klucze leżą obok haseł, z tym samym szyfrowaniem.",
+      "sections": [
+        {
+          "h": "Czym jest klucz dostępu?",
+          "p": "Klucz dostępu pozwala zalogować się bez wpisywania hasła. Zamiast hasła potwierdzasz tożsamość kluczem przechowywanym na urządzeniu, więc nie da się go odgadnąć ani użyć ponownie na innej stronie."
+        },
+        {
+          "h": "Utwórz, zapisz, zaloguj się",
+          "p": "Na stronie obsługującej klucze dostępu Open Password może utworzyć nowy klucz i używać go przy kolejnych logowaniach. Klucz zapisuje się w sejfie, więc nie jest przywiązany do jednego urządzenia."
+        },
+        {
+          "h": "To samo szyfrowanie co reszta sejfu",
+          "p": "Klucze dostępu, tak jak hasła, są szyfrowane na Twoim urządzeniu. Niezależnie od tego, gdzie trzymasz sejf, trafiają tam wyłącznie zaszyfrowane pliki."
+        }
+      ],
+      "faq": [
+        [
+          "Gdzie są przechowywane moje klucze dostępu?",
+          "W wybranym przez Ciebie sejfie, zaszyfrowane na urządzeniu: w przeglądarce, w prywatnym repozytorium, na własnym serwerze lub w aplikacji desktopowej."
+        ],
+        [
+          "Czy muszę usuwać hasło, żeby używać klucza dostępu?",
+          "Nie. W tym samym sejfie możesz trzymać zarówno hasła, jak i klucze dostępu."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "Kody 2FA",
+      "short": "Przechowuje kody weryfikacji dwuetapowej, dodaje je z QR.",
+      "metaTitle": "Menedżer kodów 2FA i uwierzytelniacz | Open Password",
+      "metaDescription": "Open Password przechowuje kody weryfikacji dwuetapowej (2FA) i dodaje je nawet z kodu QR na stronie. Kody leżą w tym samym sejfie co hasła.",
+      "h1": "Wszystkie kody 2FA w jednym sejfie.",
+      "lead": "Open Password przechowuje kody weryfikacji dwuetapowej i potrafi dodać je nawet z kodu QR widocznego na stronie.",
+      "sections": [
+        {
+          "h": "Czym jest weryfikacja dwuetapowa?",
+          "p": "Weryfikacja dwuetapowa (2FA) wymaga obok hasła drugiego dowodu: zwykle sześciocyfrowego kodu, który zmienia się co 30 sekund. Nawet jeśli ktoś przejmie Twoje hasło, bez tego kodu nie wejdzie na konto."
+        },
+        {
+          "h": "Dodaj z kodu QR jednym krokiem",
+          "p": "Gdy strona pokazuje kod QR podczas konfiguracji 2FA, Open Password może go odczytać wprost ze strony. Nie musisz wyjmować telefonu i skanować go osobną aplikacją."
+        },
+        {
+          "h": "W tym samym miejscu co hasło",
+          "p": "Kody 2FA leżą obok odpowiedniego konta i są chronione tym samym szyfrowaniem. Audyt haseł znajdzie też za Ciebie konta bez 2FA."
+        }
+      ],
+      "faq": [
+        [
+          "Czy trzymanie kodów 2FA razem z hasłami jest bezpieczne?",
+          "Sejf jest szyfrowany AES-256-GCM kluczem wyprowadzonym z hasła głównego, a hasło główne nigdy nie opuszcza Twojego urządzenia."
+        ],
+        [
+          "Jak dodać kod QR?",
+          "Podczas konfiguracji 2FA Open Password może odczytać kod QR widoczny na stronie bezpośrednio z niej."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Generator haseł",
+      "short": "Proponuje silne hasła w formularzach rejestracji.",
+      "metaTitle": "Generator silnych haseł | Open Password",
+      "metaDescription": "Open Password proponuje silne, nie do odgadnięcia hasła w formularzach rejestracji i zapisuje je w sejfie. Osobne hasło do każdej strony to nie problem.",
+      "h1": "Nowe hasło do każdej strony.",
+      "lead": "W formularzach rejestracji Open Password proponuje silne hasło. Nie musisz go pamiętać, bo pamięta je sejf.",
+      "sections": [
+        {
+          "h": "Dlaczego osobne hasło do każdej strony?",
+          "p": "Jeśli używasz tego samego hasła na wielu stronach, wyciek z jednej odsłania też pozostałe konta. Osobne, losowe hasło do każdej strony przerywa ten łańcuch."
+        },
+        {
+          "h": "Propozycja przy rejestracji",
+          "p": "Gdy zakładasz konto na stronie, Open Password proponuje silne hasło w polu hasła. Po zaakceptowaniu hasło trafia do formularza i jednocześnie do sejfu."
+        },
+        {
+          "h": "Jedyne hasło, które musisz pamiętać",
+          "p": "Wszystkie te losowe hasła leżą w sejfie. W głowie musisz mieć tylko hasło główne."
+        }
+      ],
+      "faq": [
+        [
+          "Czy mogę zmienić zaproponowane hasło?",
+          "Tak, nie musisz korzystać z propozycji. Możesz zapisać dowolne hasło."
+        ],
+        [
+          "Czy generator ustawia też moje hasło główne?",
+          "Nie. Hasło główne ustawiasz sam i nie jest nigdzie przechowywane."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Audyt haseł",
+      "short": "Znajduje hasła słabe, powtarzane lub bez 2FA.",
+      "metaTitle": "Audyt bezpieczeństwa haseł | Open Password",
+      "metaDescription": "Open Password znajduje w sejfie hasła słabe, powtarzane i konta bez 2FA. Pokazuje, które konta wzmocnić w pierwszej kolejności.",
+      "h1": "Znajdź słabe ogniwa.",
+      "lead": "Open Password znajduje w Twoim sejfie hasła słabe, powtarzane i konta bez 2FA.",
+      "sections": [
+        {
+          "h": "Słabe hasła",
+          "p": "Krótkie lub łatwe do odgadnięcia hasła są sprawdzane jako pierwsze. Audyt je wypisuje, a generator haseł pomoże zastąpić je silnymi."
+        },
+        {
+          "h": "Powtarzane hasła",
+          "p": "Używanie tego samego hasła na wielu kontach rozprzestrzenia jeden wyciek na wiele z nich. Audyt pokazuje razem konta, które mają to samo hasło."
+        },
+        {
+          "h": "Konta bez 2FA",
+          "p": "Konta bez weryfikacji dwuetapowej są bezbronne, gdy ktoś przejmie hasło. Audyt oznacza również takie konta."
+        }
+      ],
+      "faq": [
+        [
+          "Czy audyt wysyła moje hasła na jakiś serwer?",
+          "Za Open Password nie stoi żaden serwer. Sejf jest szyfrowany na Twoim urządzeniu."
+        ],
+        [
+          "Co zrobić po audycie?",
+          "Najlepiej zacząć od zmiany hasła na wypisanych kontach i, jeśli to możliwe, włączenia 2FA."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Wiele sejfów",
+      "short": "Trzymaj sejf osobisty i zespołowy obok siebie.",
+      "metaTitle": "Sejf osobisty i zespołowy | Open Password",
+      "metaDescription": "Open Password trzyma obok siebie wiele sejfów, na przykład osobisty i zespołowy. Każdy sejf leży w swoim miejscu przechowywania.",
+      "h1": "Sejf osobisty, sejf zespołowy.",
+      "lead": "Trzymaj wiele sejfów obok siebie. Każdy leży w swoim miejscu przechowywania, oddzielnie od pozostałych.",
+      "sections": [
+        {
+          "h": "Osobno, ale razem w użyciu",
+          "p": "Załóż osobny sejf, by oddzielić konta służbowe od prywatnych. Korzystasz ze wszystkich w jednej aplikacji, a mimo to się nie mieszają."
+        },
+        {
+          "h": "Każdy sejf w swoim miejscu",
+          "p": "Sejf osobisty może leżeć w tej przeglądarce, a zespołowy we wspólnym repozytorium GitHub lub na serwerze WebDAV. O miejscu decydujesz osobno dla każdego sejfu."
+        },
+        {
+          "h": "To samo szyfrowanie",
+          "p": "Bez względu na sejf wszystko, co trafia do miejsca przechowywania, jest najpierw szyfrowane na Twoim urządzeniu."
+        }
+      ],
+      "faq": [
+        [
+          "Ile sejfów mogę założyć?",
+          "Możesz trzymać obok siebie wiele sejfów, a każdy leży w swoim miejscu przechowywania."
+        ],
+        [
+          "Jak udostępnić sejf zespołowy?",
+          "Sejf zespołowy możesz trzymać w miejscu, do którego zespół ma dostęp, na przykład w prywatnym repozytorium GitHub lub GitLab."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Import i eksport",
+      "short": "Przenieś dane z Bitwarden, Proton Pass, Chrome i Edge.",
+      "metaTitle": "Import i eksport haseł | Open Password",
+      "metaDescription": "Open Password importuje z Bitwarden, Proton Pass, Chrome i Edge, a eksportuje jako CSV lub JSON. Zmiana menedżera haseł zajmuje kilka minut.",
+      "h1": "Przeprowadzka zajmie minutę.",
+      "lead": "Open Password importuje z Bitwarden, Proton Pass, Chrome i Edge, a eksportuje jako CSV lub JSON.",
+      "sections": [
+        {
+          "h": "Obsługiwane źródła",
+          "p": "Plik wyeksportowany z Bitwarden, Proton Pass, Chrome lub Edge możesz wczytać do Open Password. Do każdego źródła przygotowaliśmy osobny poradnik przenoszenia."
+        },
+        {
+          "h": "Nie jesteś uwięziony",
+          "p": "Sejf możesz w każdej chwili wyeksportować jako CSV lub JSON. Twoje dane zawsze pozostają w Twoich rękach."
+        },
+        {
+          "h": "Uważaj na wyeksportowany plik",
+          "p": "Wyeksportowane pliki zwykle nie są zaszyfrowane. Po zakończeniu importu nie zapomnij usunąć takiego pliku."
+        }
+      ],
+      "faq": [
+        [
+          "Z jakich aplikacji mogę importować?",
+          "Z Bitwarden, Proton Pass, Chrome i Edge."
+        ],
+        [
+          "W jakich formatach mogę eksportować?",
+          "CSV lub JSON."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <title>2FA giriş adımı · OP Test</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" src="common.js"></script>
+  <style>
+    .boxes { display: flex; gap: 8px; }
+    .boxes input { width: 46px; height: 54px; text-align: center; font-size: 22px; padding: 0; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1>2FA giriş adımı</h1>
+    <p class="sub">Girişten sonraki “doğrulama kodunu girin” ekranı. Eklenti sağ üstte kodu <b>123 456</b> şeklinde göstermeli; üstüne basınca alana dolmalı.
+      Önce <a href="totp.html">2FA (TOTP)</a> sayfasındaki QR'ı eklentiye kaydet — kod o anahtarla doğrulanır. Eklentideki kaydın web sitesi <code>http://localhost:8787</code> olmalı.</p>
+    <div class="row" style="margin-bottom:8px">
+      <button id="modeSingle" class="primary">Tek kutu</button>
+      <button id="modeBoxes">6 ayrı kutu</button>
+    </div>
+
+    <form id="single">
+      <label for="code">Doğrulama kodu</label>
+      <input id="code" name="otp" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" style="max-width:220px;font-size:20px;letter-spacing:.2em" />
+      <div class="row mt"><button class="primary" type="submit">Doğrula</button></div>
+    </form>
+
+    <form id="boxes" class="hidden">
+      <label>Doğrulama kodu</label>
+      <div class="boxes">
+        <input type="text" inputmode="numeric" maxlength="1" /><input type="text" inputmode="numeric" maxlength="1" /><input type="text" inputmode="numeric" maxlength="1" />
+        <input type="text" inputmode="numeric" maxlength="1" /><input type="text" inputmode="numeric" maxlength="1" /><input type="text" inputmode="numeric" maxlength="1" />
+      </div>
+      <div class="row mt"><button class="primary" type="submit">Doğrula</button></div>
+    </form>
+
+    <div class="result" id="r">Henüz doğrulama yok.</div>
+  </div>
+  <div class="card">
+    <h2>Bu 2FA değil (kart ÇIKMAMALI)</h2>
+    <label>Kupon kodu</label>
+    <input name="coupon_code" maxlength="8" placeholder="Kupon kodu" style="max-width:220px" />
+  </div>
+  <div class="card"><h2>Olaylar</h2><div id="log"></div></div>
+</main>
+<script type="module">
+  import { log } from './common.js';
+  const $ = (id) => document.getElementById(id);
+  const ALPH = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ234567';
+  const unbase32 = (s) => {
+    let bits = 0, val = 0; const out = [];
+    for (const c of s) { val = (val << 5) | ALPH.indexOf(c); bits += 5; if (bits >= 8) { out.push((val >>> (bits - 8)) & 255); bits -= 8; } }
+    return new Uint8Array(out);
+  };
+  async function totp(secret, t) {
+    const counter = Math.floor(t / 30000);
+    const msg = new Uint8Array(8);
+    new DataView(msg.buffer).setUint32(4, counter);
+    const key = await crypto.subtle.importKey('raw', unbase32(secret), { name: 'HMAC', hash: 'SHA-1' }, false, ['sign']);
+    const h = new Uint8Array(await crypto.subtle.sign('HMAC', key, msg));
+    const o = h[19] & 15;
+    return String((((h[o] & 127) << 24) | (h[o + 1] << 16) | (h[o + 2] << 8) | h[o + 3]) % 1e6).padStart(6, '0');
+  }
+  async function verify(code) {
+    const secret = localStorage.getItem('op-test-totp');
+    if (!secret) return log('Önce 2FA (TOTP) sayfasını açıp bir anahtar oluştur', false);
+    const now = Date.now();
+    const ok = (await Promise.all([-1, 0, 1].map((w) => totp(secret, now + w * 30000)))).includes(code);
+    $('r').innerHTML = ok ? '<span class="badge ok">Kod doğru — giriş tamam ✓</span>' : `<span class="badge bad">Kod yanlış (${code || 'boş'})</span>`;
+    log(ok ? `2FA doğrulandı: ${code}` : `Yanlış 2FA kodu: ${code}`, ok);
+  }
+  $('single').addEventListener('submit', (e) => { e.preventDefault(); verify($('code').value.trim()); });
+  $('boxes').addEventListener('submit', (e) => { e.preventDefault(); verify([...$('boxes').querySelectorAll('input')].map((i) => i.value).join('')); });
+  // Ayrı kutularda yazınca sonrakine geç (gerçek sitelerdeki gibi)
+  const boxes = [...$('boxes').querySelectorAll('input')];
+  boxes.forEach((b, i) => b.addEventListener('input', () => b.value && boxes[i + 1]?.focus()));
+  $('modeSingle').onclick = () => { $('single').classList.remove('hidden'); $('boxes').classList.add('hidden'); $('modeSingle').classList.add('primary'); $('modeBoxes').classList.remove('primary'); };
+  $('modeBoxes').onclick = () => { $('boxes').classList.remove('hidden'); $('single').classList.add('hidden'); $('modeBoxes').classList.add('primary'); $('modeSingle').classList.remove('primary'); };
+  $('code').addEventListener('input', () => log(`Kod alanına yazıldı: ${$('code').value}`));
+</script>
+</body>
+</html>

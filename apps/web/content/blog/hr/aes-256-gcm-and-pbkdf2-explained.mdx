@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM i PBKDF2: kako radi šifriranje koje štiti vaš trezor"
+description: "Kako vaša glavna lozinka postaje ključ, čemu služi 600.000 krugova i kako AES-256-GCM štiti vaš trezor, objašnjeno jednostavnim jezikom."
+date: 2026-11-03
+tags: [šifriranje, sigurnost, tehničko]
+---
+
+Upravitelji lozinki često se oglašavaju izrazima poput „šifriranja vojne razine“, bez mnogo objašnjenja što to zapravo znači. Evo kako Open Password štiti vaš trezor u dva koraka: prvo se stvara ključ, a zatim se šifrira trezor.
+
+## Korak 1: pretvaranje glavne lozinke u ključ (PBKDF2)
+
+Vaša glavna lozinka ne koristi se izravno kao ključ za šifriranje. Prvo se pretvara u ključ pomoću algoritma koji se zove PBKDF2. PBKDF2 namjerno ponavlja taj postupak **mnogo puta**; u Open Passwordu taj je broj **600.000 krugova**.
+
+Zašto toliko mnogo? Ako napadač dođe do datoteke vašeg trezora, sve što može učiniti jest pokušavati pogoditi vašu glavnu lozinku. Uz 600.000 krugova izračuna za svaki pokušaj, broj pogađanja u sekundi naglo pada. Za vas je to kašnjenje toliko kratko da ga nećete ni primijetiti kada otvarate svoj trezor.
+
+<Callout>
+OWASP preporučuje najmanje 600.000 krugova za PBKDF2-HMAC-SHA256. Krugovi usporavaju napad, ali sami po sebi ne mogu spasiti slabu glavnu lozinku; vaša glavna lozinka i dalje mora biti dugačka.
+</Callout>
+
+## Korak 2: šifriranje trezora (AES-256-GCM)
+
+Dobivenim ključem trezor se šifrira pomoću algoritma **AES-256-GCM**:
+
+- **AES** je najrašireniji standard šifriranja na svijetu.
+- **256** označava duljinu ključa (256 bitova). Prema današnjim spoznajama, probijanje grubom silom nije praktički izvedivo.
+- Način rada **GCM**, osim što šifrira podatke, **ujedno provjerava jesu li mijenjani**. Ako netko neovlašteno izmijeni šifrirani trezor, to će biti uočeno čim ga pokušate otvoriti.
+
+## Sve se odvija na vašem uređaju
+
+Oba koraka odvijaju se na vašem uređaju. U pohranu odlaze isključivo šifrirane datoteke, bilo da je riječ o vašem pregledniku, GitHubu ili vašem vlastitom poslužitelju. Vaša glavna lozinka nikada ne napušta vaš uređaj i nigdje se ne pohranjuje.
+
+## Sažetak
+
+PBKDF2 usporava pogađanje vaše glavne lozinke, a AES-256-GCM čini vaš trezor nečitljivim i otpornim na neprimjetne izmjene. Zajedno osiguravaju da ga nitko osim vas ne može otvoriti.

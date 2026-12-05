@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Hifadhi",
+  "menuIntro": "Unachagua mahali hazina yako inapokaa.",
+  "metaTitle": "Chagua mahali hazina yako inapohifadhiwa | Open Password",
+  "metaDescription": "Open Password inaweza kuweka hazina yako katika kivinjari hiki, katika hazina yako ya msimbo ya faragha ya GitHub au GitLab, kwenye seva yako mwenyewe ya WebDAV kama vile Nextcloud au Synology, au katika programu ya kompyuta.",
+  "h1": "Unachagua mahali hazina yako inapokaa.",
+  "lead": "Chochote utakachochagua, faili zilizosimbwa kwa njia fiche pekee ndizo huenda huko.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "Katika kivinjari hiki",
+      "short": "Haiendi popote. Hazina hukaa katika kivinjari hiki.",
+      "metaTitle": "Hifadhi hazina yako katika kivinjari | Open Password",
+      "metaDescription": "Open Password inaweza kuweka hazina yako katika kivinjari hiki pekee. Hazina haitumwi popote na hubaki imesimbwa kwa njia fiche kwenye kifaa chako.",
+      "h1": "Hazina yako, katika kivinjari hiki pekee.",
+      "lead": "Chaguo rahisi zaidi: hazina yako haiendi popote na hukaa katika kivinjari hiki, ikiwa imesimbwa kwa njia fiche.",
+      "sections": [
+        {
+          "h": "Hakuna cha kusanidi",
+          "p": "Huhitaji akaunti tofauti, hazina ya msimbo wala seva. Mara tu unaposakinisha kiendelezi na kuweka nenosiri lako kuu, hazina yako huundwa katika kivinjari hiki."
+        },
+        {
+          "h": "Ni kwa ajili ya nani?",
+          "p": "Ikiwa unafanya kazi kwenye kompyuta moja katika kivinjari kimoja, hili ndilo chaguo rahisi zaidi."
+        },
+        {
+          "h": "Unaweza kuhama baadaye",
+          "p": "Ukitaka kutumia hazina yako kwenye vifaa vingine baadaye, unaweza kuihamisha na kubadilisha kwenda hifadhi nyingine."
+        }
+      ],
+      "faq": [
+        [
+          "Je, hazina iliyo kwenye kivinjari husawazishwa na vifaa vingine?",
+          "Kwa chaguo hili hazina hukaa katika kivinjari hiki pekee. Kwa vifaa vingi, unaweza kuchagua hazina ya msimbo au seva ya WebDAV."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub au GitLab",
+      "short": "Iweke katika hazina yako mwenyewe ya msimbo ya faragha.",
+      "metaTitle": "Hifadhi hazina yako ya nenosiri kwenye GitHub au GitLab | Open Password",
+      "metaDescription": "Open Password inaweza kuweka hazina yako katika hazina yako mwenyewe ya msimbo ya faragha ya GitHub au GitLab. Faili zilizosimbwa kwa njia fiche pekee ndizo hutumwa kwenye hazina hiyo.",
+      "h1": "Hazina yako, katika hazina yako ya msimbo.",
+      "lead": "Weka hazina yako katika hazina yako mwenyewe ya msimbo ya faragha ya GitHub au GitLab. Faili zilizosimbwa kwa njia fiche pekee ndizo huenda huko.",
+      "sections": [
+        {
+          "h": "Mahali ambapo tayari unapatumia",
+          "p": "Wasanidi wengi tayari wanatumia GitHub au GitLab. Kuweka hazina yako katika hazina ya msimbo ya faragha kunakuruhusu kuihamisha kati ya vifaa bila kutegemea huduma nyingine."
+        },
+        {
+          "h": "Faili zilizosimbwa kwa njia fiche pekee katika hazina ya msimbo",
+          "p": "Kila kitu kinachotumwa kwenye hazina ya msimbo husimbwa kwa njia fiche kwenye kifaa chako kwanza. Hata mtu aliye na ufikiaji wa hazina hiyo hawezi kusoma maudhui."
+        },
+        {
+          "h": "Hakikisha hazina ya msimbo ni ya faragha",
+          "p": "Ingawa faili zimesimbwa kwa njia fiche, tunapendekeza kuweka hazina yako katika hazina ya msimbo ya faragha."
+        }
+      ],
+      "faq": [
+        [
+          "Je, mtu aliye na ufikiaji wa hazina ya msimbo anaweza kuona manenosiri yangu?",
+          "Hapana. Faili zilizosimbwa kwa AES-256-GCM kwenye kifaa chako pekee ndizo hutumwa kwenye hazina ya msimbo."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "Seva yako mwenyewe ya WebDAV",
+      "short": "Kwenye seva yako mwenyewe, kama vile Nextcloud au Synology.",
+      "metaTitle": "Hifadhi hazina yako ya nenosiri kwenye Nextcloud au Synology | Open Password",
+      "metaDescription": "Open Password inaweza kuweka hazina yako kwenye seva yako mwenyewe ya WebDAV, kama vile Nextcloud au Synology. Faili zilizosimbwa kwa njia fiche pekee ndizo hutumwa kwenye seva.",
+      "h1": "Hazina yako, kwenye seva yako mwenyewe.",
+      "lead": "Tumia seva yako mwenyewe ya WebDAV, kama vile Nextcloud au Synology. Hazina yako hubaki chini ya udhibiti wako kabisa.",
+      "sections": [
+        {
+          "h": "WebDAV ni nini?",
+          "p": "WebDAV ni kiwango cha kawaida cha kusoma na kuandika faili kwenye seva. Mifumo mingi, ikiwemo Nextcloud na Synology, inakiunga mkono."
+        },
+        {
+          "h": "Maunzi yako, sheria zako",
+          "p": "Hazina yako hukaa kwenye seva yako mwenyewe, hivyo hutegemei miundombinu ya kampuni ya tatu."
+        },
+        {
+          "h": "Faili zilizosimbwa kwa njia fiche pekee kwenye seva",
+          "p": "Hata kwenye seva yako mwenyewe, kila kitu kinachotumwa huko husimbwa kwa njia fiche kwenye kifaa chako kwanza."
+        }
+      ],
+      "faq": [
+        [
+          "Inafanya kazi na seva zipi za WebDAV?",
+          "Seva zinazotumia WebDAV, kama vile Nextcloud na Synology."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Programu ya kompyuta",
+      "short": "Iweke katika programu iliyo kwenye kompyuta yako.",
+      "metaTitle": "Hazina ya nenosiri kwenye kompyuta | Open Password",
+      "metaDescription": "Open Password inaweza kuweka hazina yako katika programu ya kompyuta iliyo kwenye kompyuta yako. Hazina hubaki imesimbwa kwa njia fiche kwenye kifaa chako.",
+      "h1": "Hazina yako, kwenye kompyuta yako.",
+      "lead": "Weka hazina yako katika programu ya kompyuta ya Open Password kwenye kompyuta yako.",
+      "sections": [
+        {
+          "h": "Kwenye kompyuta yako, ikiwa imesimbwa kwa njia fiche",
+          "p": "Programu ya kompyuta huhifadhi hazina yako kwenye kompyuta yako. Kama kawaida, hazina husimbwa kwa njia fiche kwenye kifaa chako."
+        },
+        {
+          "h": "Huru kutoka kwa kivinjari",
+          "p": "Hazina yako haijafungwa kwenye kivinjari kimoja. Hukaa katika programu iliyo kwenye kompyuta yako."
+        },
+        {
+          "h": "Pamoja na hazina zako nyingine",
+          "p": "Unaweza kutumia hazina yako ya kompyuta pamoja na hazina zilizowekwa katika hifadhi nyingine."
+        }
+      ],
+      "faq": [
+        [
+          "Je, programu ya kompyuta inagharimu chochote?",
+          "Hapana. Open Password ni bure na chanzo huria."
+        ]
+      ]
+    }
+  ]
+}

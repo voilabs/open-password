@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "Rediģēt"
+  },
+  "genLength": {
+    "message": "Garums"
+  },
+  "settingsHeading": {
+    "message": "Iestatījumi"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Klienta puses nulles zināšanu paroļu pārvaldnieks ar GitHub sinhronizāciju un TOTP."
+  },
+  "cmdOpenPopup": {
+    "message": "Atvērt Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "Automātiski aizpildīt aktīvajā cilnē"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Iestatījumi"
+  },
+  "cancel": {
+    "message": "Atcelt"
+  },
+  "ok": {
+    "message": "Labi"
+  },
+  "close": {
+    "message": "Aizvērt"
+  },
+  "closeWithEsc": {
+    "message": "Aizvērt (Esc)"
+  },
+  "show": {
+    "message": "Rādīt"
+  },
+  "hide": {
+    "message": "Slēpt"
+  },
+  "copy": {
+    "message": "Kopēt"
+  },
+  "copied": {
+    "message": "Nokopēts"
+  },
+  "save": {
+    "message": "Saglabāt"
+  },
+  "update": {
+    "message": "Atjaunināt"
+  },
+  "edit": {
+    "message": "Rediģēt"
+  },
+  "delete": {
+    "message": "Dzēst"
+  },
+  "reset": {
+    "message": "Atiestatīt"
+  },
+  "unlock": {
+    "message": "Atbloķēt"
+  },
+  "fill": {
+    "message": "Aizpildīt"
+  },
+  "signIn": {
+    "message": "Pieteikties"
+  },
+  "useThisPassword": {
+    "message": "Izmantot šo paroli"
+  },
+  "regenerate": {
+    "message": "Ģenerēt vēlreiz"
+  },
+  "excludeAmbiguous": {
+    "message": "Bez līdzīgām rakstzīmēm"
+  },
+  "passwordStrengthAria": {
+    "message": "Paroles stiprums: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Ļoti vāja"
+  },
+  "strengthWeak": {
+    "message": "Vāja"
+  },
+  "strengthMedium": {
+    "message": "Vidēja"
+  },
+  "strengthStrong": {
+    "message": "Stipra"
+  },
+  "strengthVeryStrong": {
+    "message": "Ļoti stipra"
+  },
+  "entropyBits": {
+    "message": "~$1 biti"
+  },
+  "inlineNoFields": {
+    "message": "Šajā lapā nav aizpildāmu lauku."
+  },
+  "inlineFilled": {
+    "message": "Aizpildīts"
+  },
+  "inlineTotpCopied": {
+    "message": "2FA kods nokopēts starpliktuvē"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · atbloķēt"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 konti"
+  },
+  "inlineNoUsername": {
+    "message": "(bez lietotājvārda)"
+  },
+  "inlineHideForSession": {
+    "message": "Nerādīt vietnei $1 šajā sesijā"
+  },
+  "inlineOtherAccounts": {
+    "message": "Citi konti ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Parole atjaunināta"
+  },
+  "inlineSavedToVault": {
+    "message": "Saglabāts glabātavā"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Atjaunināt paroli?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Saglabāt paroli?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Galvenā parole saglabāšanai"
+  },
+  "inlineNeverOnSite": {
+    "message": "Nekad šajā vietnē"
+  },
+  "inlineNotNow": {
+    "message": "Ne tagad"
+  },
+  "genNoPasswordField": {
+    "message": "Paroles lauks nav atrasts."
+  },
+  "genTitle": {
+    "message": "Spēcīgas paroles ieteikums"
+  },
+  "genSubCopy": {
+    "message": "Aizpilda, nokopē starpliktuvē un saglabā reģistrējoties"
+  },
+  "genSubNoCopy": {
+    "message": "Aizpilda un saglabā reģistrējoties"
+  },
+  "genUsePasswordTitle": {
+    "message": "Izmantot šo paroli"
+  },
+  "genFilled": {
+    "message": "Aizpildīts"
+  },
+  "genFilledAndCopied": {
+    "message": "Aizpildīts un nokopēts"
+  },
+  "genUse": {
+    "message": "Izmantot"
+  },
+  "otpClickToFill": {
+    "message": "Noklikšķiniet, lai aizpildītu"
+  },
+  "otpNoCodeField": {
+    "message": "Šajā lapā koda lauks nav atrasts."
+  },
+  "otpFilled": {
+    "message": "Kods aizpildīts"
+  },
+  "otpTitle": {
+    "message": "Divpakāpju autentifikācijas kods"
+  },
+  "otpMasterPwToView": {
+    "message": "Galvenā parole koda skatīšanai"
+  },
+  "pkSavedToVault": {
+    "message": "Piekļuves atslēga saglabāta glabātavā"
+  },
+  "pkSignedIn": {
+    "message": "Pierakstījāties ar piekļuves atslēgu"
+  },
+  "pkSavePrompt": {
+    "message": "Saglabāt piekļuves atslēgu?"
+  },
+  "pkSignInTitle": {
+    "message": "Pierakstīties ar piekļuves atslēgu"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · glabātuve bloķēta"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Galvenā parole"
+  },
+  "pkSaveDescription": {
+    "message": "Piekļuves atslēga tiek šifrēta, saglabāta glabātavā un sinhronizēta visās jūsu ierīcēs."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Izmantot citu ierīci"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "Glabātavā nav šīs vietnes piekļuves atslēgas."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Izmantot citu ierīci vai drošības atslēgu"
+  },
+  "totpSecondsLeft": {
+    "message": "Atlikušas $1 s"
+  },
+  "totpSecondsShort": {
+    "message": "$1 s"
+  },
+  "totpCopyCode": {
+    "message": "Kopēt 2FA kodu"
+  },
+  "storageLocalTitle": {
+    "message": "Šī ierīce"
+  },
+  "storageLocalSub": {
+    "message": "Bez sinhronizācijas"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Privāta krātuve"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / savs serveris"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Dators"
+  },
+  "storageDesktopSub": {
+    "message": "Sinhronizācija ar lokālo serveri"
+  },
+  "storageLocalNotice": {
+    "message": "Glabātava tiek šifrēti glabāta tikai šajā pārlūkā. Tā netiek sinhronizēta ar citām ierīcēm; pārlūka datu dzēšana izdzēsīs glabātavu."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Privāta krātuve"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Detalizēts marķieris"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: lasīšana un rakstīšana"
+  },
+  "storageBranchLabel": {
+    "message": "Zars"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "GitLab adrese"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Privāts projekts"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Projekta piekļuves marķieris"
+  },
+  "storageGitlabTokenHint": {
+    "message": "api tvērums, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "Mapes adrese"
+  },
+  "storageUsernameLabel": {
+    "message": "Lietotājvārds"
+  },
+  "storagePasswordLabel": {
+    "message": "Parole"
+  },
+  "storageWebdavPassHint": {
+    "message": "vēlams lietotnes parole"
+  },
+  "storageDesktopNotice": {
+    "message": "Kad datora lietotne ir aizvērta, darbojas ar lokālo šifrēto kešatmiņu; atverot sinhronizē automātiski."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "Lokālā servera adrese"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Savienošanas marķieris"
+  },
+  "storageOptionalHint": {
+    "message": "neobligāti"
+  },
+  "storageCurrentBadge": {
+    "message": "Pašreizējā"
+  },
+  "storageOriginDenied": {
+    "message": "Piekļuves atļauja vietnei $1 tika atteikta."
+  },
+  "storageChangeTitle": {
+    "message": "Mainīt krātuvi"
+  },
+  "storageCurrentLabel": {
+    "message": "Pašreizējā:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Pārvietot glabātuvi uz $1?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "Sinhronizācija tiks izslēgta; glabātava paliks tikai šajā ierīcē. Šifrētā kopija vecajā krātuvē netiks dzēsta."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Visi šifrētie ieraksti tiks augšupielādēti jaunajā krātuvē. Vecā kopija netiks dzēsta; citas ierīces būs jāpievieno jaunajai krātuvei."
+  },
+  "storageMoveAction": {
+    "message": "Pārvietot"
+  },
+  "storageMasterPwHint": {
+    "message": "apstiprināšanai"
+  },
+  "storageMoving": {
+    "message": "Pārvieto…"
+  },
+  "storageMoveButton": {
+    "message": "Pārvietot glabātavu"
+  },
+  "resetDeviceTitle": {
+    "message": "Atiestatīt šo ierīci?"
+  },
+  "resetDeviceMsg": {
+    "message": "Šīs ierīces lokālā kešatmiņa un iestatījumi tiks dzēsti. Glabātava attālajā krātuvē netiek ietekmēta; varat atkal pievienoties ar tiem pašiem iestatījumiem un galveno paroli."
+  },
+  "vaultLocked": {
+    "message": "Glabātuve bloķēta"
+  },
+  "desktopOnline": {
+    "message": "● Datora serveris pievienots"
+  },
+  "desktopOffline": {
+    "message": "○ Dators bezsaistē (lokālā kešatmiņa)"
+  },
+  "derivingKey": {
+    "message": "Tiek veidota atslēga (600 000 PBKDF2 kārtas)…"
+  },
+  "resetThisDevice": {
+    "message": "Atiestatīt šo ierīci"
+  },
+  "setupPasswordsMismatch": {
+    "message": "Paroles nesakrīt."
+  },
+  "setupZeroKnowledge": {
+    "message": "Nulles zināšanu paroļu pārvaldnieks"
+  },
+  "setupStorageLocation": {
+    "message": "Glabāšanas vieta"
+  },
+  "setupCryptoNote": {
+    "message": "Visi dati tiek šifrēti jūsu ierīcē."
+  },
+  "setupTitle": {
+    "message": "$1 iestatīšana"
+  },
+  "setupNewVault": {
+    "message": "Jauna glabātava"
+  },
+  "setupExistingVault": {
+    "message": "Esoša glabātava"
+  },
+  "setupMasterPwHint": {
+    "message": "vismaz 12 rakstzīmes"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Galvenā parole (atkārtoti)"
+  },
+  "setupMasterPwWarning": {
+    "message": "Galvenā parole nekur netiek sūtīta un to nevar atjaunot. Ja to aizmirsīsiet, piekļuve datiem tiks zaudēta."
+  },
+  "setupDerivingKey": {
+    "message": "Tiek veidota atslēga…"
+  },
+  "setupCreateVault": {
+    "message": "Izveidot glabātavu"
+  },
+  "setupConnectVault": {
+    "message": "Pievienoties glabātavai"
+  },
+  "healthTitle": {
+    "message": "Paroļu drošība"
+  },
+  "healthAnalyzedCount": {
+    "message": "Analizēti $1 ieraksti"
+  },
+  "healthWeakTitle": {
+    "message": "Vājas paroles ($1)"
+  },
+  "healthNoWeak": {
+    "message": "Vājas paroles nav atrastas."
+  },
+  "healthReusedTitle": {
+    "message": "Atkārtotas paroles ($1 grupas)"
+  },
+  "healthNoReused": {
+    "message": "Visas paroles ir unikālas."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 konti izmanto vienu paroli"
+  },
+  "healthMissing2faTitle": {
+    "message": "Trūkst 2FA ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "Visiem kontiem ir 2FA vai piekļuves atslēga."
+  },
+  "healthEditArrow": {
+    "message": "Rediģēt →"
+  },
+  "editorNotTotpQr": {
+    "message": "Atrastais QR kods nav 2FA (otpauth) kods."
+  },
+  "editorNoActiveTab": {
+    "message": "Aktīvā cilne nav atrasta."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Nosaukums"
+  },
+  "editorRemoveFavorite": {
+    "message": "Noņemt no izlases"
+  },
+  "editorAddFavorite": {
+    "message": "Pievienot izlasei"
+  },
+  "editorUsernameLabel": {
+    "message": "Lietotājvārds"
+  },
+  "editorGeneratePassword": {
+    "message": "Ģenerēt paroli"
+  },
+  "editorWebsitesLabel": {
+    "message": "Vietnes"
+  },
+  "editorWebsitesHint": {
+    "message": "viena adrese katrā rindā"
+  },
+  "editorTotpLabel": {
+    "message": "Divpakāpju autentifikācija"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// vai Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "Skenēt QR no ekrāna"
+  },
+  "editorScanQrPage": {
+    "message": "Skenēt QR kodu lapā"
+  },
+  "editorPickQrPage": {
+    "message": "vai izvēlieties QR lapā / iezīmējiet apgabalu ap to"
+  },
+  "editorNotesLabel": {
+    "message": "Piezīmes"
+  },
+  "editorAddToVault": {
+    "message": "Pievienot glabātavai"
+  },
+  "filterAll": {
+    "message": "Visi ieraksti"
+  },
+  "filterFav": {
+    "message": "Izlase"
+  },
+  "filterTotp": {
+    "message": "Divpakāpju autentifikācija"
+  },
+  "filterTrash": {
+    "message": "Miskaste"
+  },
+  "sortUpdated": {
+    "message": "Pēdējās izmaiņas"
+  },
+  "sortTitle": {
+    "message": "Pēc nosaukuma"
+  },
+  "sortCreated": {
+    "message": "Izveidots"
+  },
+  "relJustNow": {
+    "message": "tikko"
+  },
+  "detailRestore": {
+    "message": "Atjaunot"
+  },
+  "detailPermanentDelete": {
+    "message": "Dzēst neatgriezeniski"
+  },
+  "detailMore": {
+    "message": "Vairāk"
+  },
+  "detailCopyPassword": {
+    "message": "Kopēt paroli"
+  },
+  "detailUsername": {
+    "message": "Lietotājvārds"
+  },
+  "detailPasskey": {
+    "message": "Piekļuves atslēga"
+  },
+  "detailTotp": {
+    "message": "Vienreizējs kods"
+  },
+  "detailPasswordStrength": {
+    "message": "Paroles stiprums"
+  },
+  "detailWebsite": {
+    "message": "Vietne"
+  },
+  "detailOpenInNewTab": {
+    "message": "Atvērt jaunā cilnē"
+  },
+  "detailPasswordHistory": {
+    "message": "Paroļu vēsture ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Noklikšķiniet, lai kopētu"
+  },
+  "detailLastModified": {
+    "message": "Pēdējās izmaiņas"
+  },
+  "detailCreated": {
+    "message": "Izveidots"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "Neatgriezeniski dzēst \"$1\"?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "Pārvietot \"$1\" uz miskasti?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "Ieraksts tiks dzēsts neatgriezeniski. Šo darbību nevar atsaukt."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "Ieraksts tiks pārvietots uz miskasti; vēlāk to varēsiet atjaunot vai dzēst neatgriezeniski."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "Pārvietot uz miskasti"
+  },
+  "ctxFillPage": {
+    "message": "Aizpildīt lapā"
+  },
+  "ctxCopyUsername": {
+    "message": "Kopēt lietotājvārdu"
+  },
+  "ctxCopyTotp": {
+    "message": "Kopēt 2FA kodu"
+  },
+  "ctxOpenSite": {
+    "message": "Atvērt vietni"
+  },
+  "vaultNewEntry": {
+    "message": "Jauns ieraksts"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Meklēt ierakstus"
+  },
+  "vaultMenu": {
+    "message": "Izvēlne"
+  },
+  "vaultDesktopConnected": {
+    "message": "Dators pievienots"
+  },
+  "vaultLastSync": {
+    "message": "Pēdējā sinhronizācija $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Vēl nav sinhronizēts"
+  },
+  "vaultSyncNow": {
+    "message": "Sinhronizēt tagad"
+  },
+  "vaultLock": {
+    "message": "Bloķēt"
+  },
+  "vaultSettings": {
+    "message": "Iestatījumi"
+  },
+  "vaultAutoSubmit": {
+    "message": "Automātiski iesniegt pēc aizpildīšanas"
+  },
+  "vaultFilterAria": {
+    "message": "Filtrs"
+  },
+  "vaultTagsGroup": {
+    "message": "Birkas"
+  },
+  "vaultSortAria": {
+    "message": "Kārtot"
+  },
+  "vaultSortTitle": {
+    "message": "Kārtošana: $1"
+  },
+  "vaultForThisSite": {
+    "message": "Šai vietnei"
+  },
+  "vaultResultsCount": {
+    "message": "Rezultāti · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Nav atbilstošu ierakstu"
+  },
+  "vaultNoEntries": {
+    "message": "Ierakstu vēl nav"
+  },
+  "vaultTabGenerator": {
+    "message": "Ģenerēt paroli"
+  },
+  "vaultTabSecurity": {
+    "message": "Drošība"
+  },
+  "vaultGenSubtitle": {
+    "message": "Ģenerē jūsu ierīcē ar kriptogrāfisku nejaušību"
+  },
+  "vaultSelectEntry": {
+    "message": "Izvēlieties ierakstu"
+  },
+  "vaultOrAddNew": {
+    "message": "vai pievienojiet jaunu ar +"
+  },
+  "optionsCloseTab": {
+    "message": "Aizvērt cilni"
+  },
+  "settingsBackToVault": {
+    "message": "← Atpakaļ uz glabātavu"
+  },
+  "settingsTabGeneral": {
+    "message": "Vispārīgi"
+  },
+  "settingsTabSecurity": {
+    "message": "Drošība"
+  },
+  "settingsTabImport": {
+    "message": "Imports"
+  },
+  "settingsTabExport": {
+    "message": "Eksports"
+  },
+  "settingsTabStorage": {
+    "message": "Krātuve"
+  },
+  "settingsTabDevice": {
+    "message": "Ierīce"
+  },
+  "autoLockNever": {
+    "message": "Līdz bloķēšanai (izslēgts)"
+  },
+  "autoLock1m": {
+    "message": "1 minūte"
+  },
+  "autoLock5m": {
+    "message": "5 minūtes"
+  },
+  "autoLock15m": {
+    "message": "15 minūtes"
+  },
+  "autoLock30m": {
+    "message": "30 minūtes"
+  },
+  "autoLock60m": {
+    "message": "60 minūtes"
+  },
+  "clipOff": {
+    "message": "Izslēgts"
+  },
+  "clip15s": {
+    "message": "15 sekundes"
+  },
+  "clip30s": {
+    "message": "30 sekundes"
+  },
+  "clip60s": {
+    "message": "60 sekundes"
+  },
+  "settingsImportEmpty": {
+    "message": "Failā nav importējamu ierakstu."
+  },
+  "settingsImportSuccess": {
+    "message": "Veiksmīgi importēti $1 ieraksti."
+  },
+  "settingsNewPwTooShort": {
+    "message": "Jaunajai galvenajai parolei jābūt vismaz 12 rakstzīmēm."
+  },
+  "settingsNewPwMismatch": {
+    "message": "Jaunās paroles nesakrīt."
+  },
+  "settingsRekeySuccess": {
+    "message": "Galvenā parole atjaunināta, glabātava šifrēta no jauna."
+  },
+  "settingsResetMsg": {
+    "message": "Pārlūka šifrētā kešatmiņa un sesija tiks notīrītas. Glabātava attālajā krātuvē (GitHub, GitLab, WebDAV vai Dators) netiks dzēsta; lokālās glabātavas ieraksti tiks dzēsti neatgriezeniski."
+  },
+  "settingsResetConfirm": {
+    "message": "Atiestatīt ierīci"
+  },
+  "settingsLocalVault": {
+    "message": "Lokālā glabātava"
+  },
+  "settingsTheme": {
+    "message": "Motīvs"
+  },
+  "settingsThemeAuto": {
+    "message": "Automātiski"
+  },
+  "settingsThemeDark": {
+    "message": "Tumšs"
+  },
+  "settingsThemeLight": {
+    "message": "Gaišs"
+  },
+  "settingsAutofill": {
+    "message": "Automātiskā aizpilde"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Aizpildīt pieteikšanās datus"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Ātri aizpildiet saglabātos lietotājvārdus un paroles ar kartīti lapā."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "Aizpildīt 2FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Automātiski ieteikt vienreizējus kodus divpakāpju autentifikācijas laukos."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "Automātiski kopēt 2FA kodu"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "Pēc pieteikšanās aizpildes nokopēt 2FA kodu starpliktuvē, ja tāds ir."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Pēc lietotājvārda un paroles aizpildes automātiski noklikšķināt pieteikšanās pogu."
+  },
+  "settingsAutoSave": {
+    "message": "Automātiska saglabāšana"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Rādīt saglabāšanas un atjaunināšanas uzvedni"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Jautāt par saglabāšanu, kad konstatēta jauna pieteikšanās vai paroles maiņa."
+  },
+  "settingsAutoSuggest": {
+    "message": "Paroļu ieteikumi"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Ieteikt paroles reģistrācijas formās"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Rādīt spēcīgu paroļu ģeneratora kartīti jaunas paroles laukos."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Kopēt ģenerēto paroli"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Automātiski kopēt starpliktuvē paroles, ko aizpilda lapas ģenerators."
+  },
+  "settingsPasskeys": {
+    "message": "Piekļuves atslēgas"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Saglabāt piekļuves atslēgas"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Piedāvāt saglabāt glabātavā, kad vietne vēlas izveidot jaunu piekļuves atslēgu."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Pierakstīšanās ar piekļuves atslēgu"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Piedāvāt pierakstīšanos ar vienu klikšķi, izmantojot saglabātās piekļuves atslēgas."
+  },
+  "settingsAppearance": {
+    "message": "Izskats"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Rādīt vietņu ikonas (favicon)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Rādīt vietņu ikonas no pārlūka lokālās kešatmiņas."
+  },
+  "settingsPauseListTitle": {
+    "message": "Pauzes saraksts"
+  },
+  "settingsPauseListSub": {
+    "message": "Domēni, kuros nedarbojas automātiskā aizpilde, ieteikumi un saglabāšana"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "Pievienot domēnu"
+  },
+  "settingsRemoveHostAria": {
+    "message": "Noņemt $1"
+  },
+  "settingsShortcuts": {
+    "message": "Īsinājumtaustiņi"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Nav piešķirts"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Konfigurēt īsinājumtaustiņus"
+  },
+  "settingsAutoLock": {
+    "message": "Automātiska bloķēšana"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "Glabātava paliek atbloķēta, līdz to bloķējat (arī pēc pārlūka aizvēršanas)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "Glabātava automātiski bloķējas pēc iestatītā neaktivitātes laika."
+  },
+  "settingsAutoLockAria": {
+    "message": "Laiks līdz automātiskai bloķēšanai"
+  },
+  "settingsClipboardClear": {
+    "message": "Automātiski notīrīt starpliktuvi"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Nokopētās paroles un TOTP kodi pēc laika beigām tiek noņemti no starpliktuves."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Laiks līdz starpliktuves notīrīšanai"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Mainīt galveno paroli"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Pašreizējā galvenā parole"
+  },
+  "settingsNewMasterPw": {
+    "message": "Jaunā galvenā parole"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Jaunā parole (atkārtoti)"
+  },
+  "settingsImportTitle": {
+    "message": "Importēt no cita paroļu pārvaldnieka"
+  },
+  "settingsImportDesc": {
+    "message": "Izvēlieties eksporta failu no Proton Pass (CSV vai nešifrēts JSON), Bitwarden, Chrome / Edge vai Open Password. TOTP kodi un birkas tiek importēti automātiski."
+  },
+  "settingsChooseFile": {
+    "message": "Izvēlēties failu (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Eksportēt glabātuvi ($1 ieraksti)"
+  },
+  "settingsExportDesc": {
+    "message": "Visi ieraksti tiek lejupielādēti kā nešifrēts CSV vai JSON fails. Glabājiet to drošā vietā."
+  },
+  "settingsDownloadCsv": {
+    "message": "Lejupielādēt kā CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "Lejupielādēt kā JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Krātuve un sinhronizācija"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "Glabātavu var pārvietot uz GitHub, GitLab, WebDAV, Datoru vai lokālu krātuvi."
+  },
+  "settingsDangerZone": {
+    "message": "Bīstamā zona"
+  },
+  "settingsResetDesc": {
+    "message": "Notīra lokālo kešatmiņu un saglabāto konfigurāciju pārlūkā."
+  },
+  "errMasterPwMin": {
+    "message": "Galvenajai parolei jābūt vismaz 12 rakstzīmēm."
+  },
+  "errLocalOnlyNew": {
+    "message": "Opciju “Šī ierīce” var izmantot tikai, veidojot jaunu glabātavu."
+  },
+  "errNoWriteAccess": {
+    "message": "Šim kontam nav rakstīšanas atļaujas krātuvē."
+  },
+  "errNoWriteAccessNew": {
+    "message": "Šim kontam nav rakstīšanas atļaujas jaunajā krātuvē."
+  },
+  "errTargetVaultExists": {
+    "message": "Izvēlētajā krātuvē jau ir glabātava. Izvēlieties tukšu repozitoriju vai mapi."
+  },
+  "errEntryNotFound": {
+    "message": "Ieraksts nav atrasts."
+  },
+  "errTabUrlReadFailed": {
+    "message": "Neizdevās nolasīt cilnes adresi. Atsvaidziniet lapu un mēģiniet vēlreiz."
+  },
+  "errEntrySiteMismatch": {
+    "message": "Šis ieraksts neatbilst pašreizējās vietnes adresei."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "Drošības nolūkos automātiskā aizpilde darbojas tikai HTTPS lapās."
+  },
+  "errPasskeyNotFound": {
+    "message": "Piekļuves atslēga nav atrasta."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "Šī piekļuves atslēga nav vietnes atļautajā sarakstā."
+  },
+  "errPageNotAutofillable": {
+    "message": "Šajā lapā nevar aizpildīt."
+  },
+  "errAutoLockRange": {
+    "message": "Jābūt 0 (izslēgts) vai no 1 līdz 240 minūtēm."
+  },
+  "errClipboardRange": {
+    "message": "Jābūt 0 (izslēgts) vai no 10 līdz 300 sekundēm."
+  },
+  "errInvalidDomain": {
+    "message": "Ievadiet derīgu domēnu (piem., example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "Šim ierakstam nav 2FA."
+  },
+  "errQrNotFoundInArea": {
+    "message": "Izvēlētajā apgabalā QR kods nav atrasts."
+  },
+  "errQrCaptureFailed": {
+    "message": "Neizdevās uzņemt ekrānuzņēmumu. Noklikšķiniet uz paplašinājuma ikonas un mēģiniet vēlreiz."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "Neizdevās uzņemt šīs lapas ekrānuzņēmumu. (Nedarbojas Chrome iekšējās lapās.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "Nederīgi ekrānuzņēmuma dati."
+  },
+  "errBackgroundNoResponse": {
+    "message": "Fona pakalpojums neatbild."
+  },
+  "qrPickerTip": {
+    "message": "Noklikšķiniet uz QR koda vai iezīmējiet apgabalu · Esc atcelt"
+  },
+  "vaultDefaultName": {
+    "message": "Personīgā"
+  },
+  "errVaultDefaultRemove": {
+    "message": "Pirmo glabātavu var noņemt tikai, atiestatot ierīci."
+  },
+  "vaultsTitle": {
+    "message": "Glabātavas"
+  },
+  "vaultsAdd": {
+    "message": "Pievienot glabātavu"
+  },
+  "vaultsAddHint": {
+    "message": "Pievienojiet vēl vienu glabātavu, piemēram, komandas glabātavu tajā pašā krātuvē."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Glabātavas nosaukums, piem., Komanda"
+  },
+  "vaultsRemove": {
+    "message": "Noņemt no šīs ierīces"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "Noņemt “$NAME$” no šīs ierīces? Dati krātuvē netiks dzēsti.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Pārdēvēt"
+  },
+  "vaultsNotSetUp": {
+    "message": "Nav iestatīta"
+  },
+  "vaultsCancelAdd": {
+    "message": "Atcelt"
+  },
+  "vaultsActive": {
+    "message": "Aktīvā"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "Meklēt visās glabātavās"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "Pārslēdzoties citas glabātavas paliek atbloķētas, un pieteikšanās dati tiek aizpildīti no visām atbloķētajām glabātavām."
+  },
+  "inlineSaveLogin": {
+    "message": "Saglabāt pieteikšanos"
+  },
+  "inlineUpdateLogin": {
+    "message": "Atjaunināt pieteikšanos"
+  },
+  "inlineVault": {
+    "message": "Glabātava"
+  },
+  "inlinePasswordLabel": {
+    "message": "Parole"
+  },
+  "inlineMoreOptions": {
+    "message": "Vairāk opciju"
+  },
+  "vaultsAll": {
+    "message": "Visas"
+  },
+  "vaultsOpen": {
+    "message": "Atbloķēta"
+  },
+  "vaultsLocked": {
+    "message": "Bloķēta"
+  },
+  "vaultsCount": {
+    "message": "Ieraksti: $1"
+  },
+  "vaultsSwitchTo": {
+    "message": "Pārslēgt"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Šai ierīcei pievienotās glabātavas. Jauni ieraksti nonāk noklusējuma glabātavā, ja vien neizvēlaties citu. Katrai glabātavai ir sava krātuve un galvenā parole; visi pārējie iestatījumi ir kopīgi."
+  },
+  "vaultsBehavior": {
+    "message": "Darbība"
+  },
+  "vaultsCountDevice": {
+    "message": "Glabātavas šajā ierīcē: $1"
+  },
+  "vaultsDefault": {
+    "message": "Noklusējuma"
+  },
+  "vaultsMakeDefault": {
+    "message": "Iestatīt kā noklusējuma"
+  },
+  "pkSaveTo": {
+    "message": "Saglabāt piekļuves atslēgu"
+  },
+  "inlineAccount": {
+    "message": "Konts"
+  },
+  "inlineSite": {
+    "message": "Vietne"
+  },
+  "detailEmail": {
+    "message": "E-pasts"
+  },
+  "editorPasskeysLabel": {
+    "message": "Piekļuves atslēgas"
+  },
+  "editorPasskeysHint": {
+    "message": "Noņemšana stājas spēkā, saglabājot. Lai pievienotu, atveriet vietni un konta iestatījumos izveidojiet piekļuves atslēgu; tā šeit tiks saglabāta automātiski."
+  },
+  "editorPasskeysEmpty": {
+    "message": "Šim kontam nav piekļuves atslēgu"
+  },
+  "editorPasskeyRemove": {
+    "message": "Noņemt piekļuves atslēgu"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "Šī piekļuves atslēga vairs nedarbosies $1, izmantojot Open Password. Noņemiet to arī vietnes konta iestatījumos."
+  },
+  "editorPasskeyAdd": {
+    "message": "Atvērt vietni, lai pievienotu piekļuves atslēgu"
+  },
+  "emptyVaultTitle": {
+    "message": "Iztukšot glabātavu"
+  },
+  "emptyVaultDesc": {
+    "message": "Neatgriezeniski dzēš visus glabātavas ierakstus, ieskaitot miskasti. Arī sinhronizētā krātuve tiek iztukšota."
+  },
+  "emptyVaultButton": {
+    "message": "Iztukšot…"
+  },
+  "emptyStepWarn": {
+    "message": "Brīdinājums"
+  },
+  "emptyStepName": {
+    "message": "Glabātavas nosaukums"
+  },
+  "emptyStepPassword": {
+    "message": "Galvenā parole"
+  },
+  "emptyWarn1": {
+    "message": "Visi šīs glabātavas pieteikšanās dati, piezīmes, 2FA kodi un piekļuves atslēgas tiks dzēsti neatgriezeniski."
+  },
+  "emptyWarn2": {
+    "message": "Dzēšana tiek sinhronizēta ar krātuvi, tāpēc šos ierakstus zaudēs arī citas ierīces un komandas biedri."
+  },
+  "emptyWarn3": {
+    "message": "To nevar atsaukt. Ja kaut kas varētu noderēt, vispirms eksportējiet rezerves kopiju."
+  },
+  "emptyTypeName": {
+    "message": "Lai turpinātu, ierakstiet glabātavas nosaukumu: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Apstiprināšanai ievadiet glabātavas $1 galveno paroli."
+  },
+  "emptyNext": {
+    "message": "Tālāk"
+  },
+  "emptyConfirm": {
+    "message": "Iztukšot glabātavu"
+  },
+  "emptyNameMismatch": {
+    "message": "Glabātavas nosaukums nesakrīt."
+  },
+  "emptyVaultDone": {
+    "message": "Glabātava iztukšota."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Atsvaidzināt ikonas"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "No jauna ielādē vietņu ikonas. Tās nāk no Chrome kešatmiņas; ja ikonas joprojām nav, vienreiz apmeklējiet vietni."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Ikonas atsvaidzinātas."
+  },
+  "settingsLanguage": {
+    "message": "Valoda"
+  },
+  "settingsLanguageDesc": {
+    "message": "Paplašinājuma saskarnes valoda."
+  },
+  "settingsLanguageAuto": {
+    "message": "Automātiski (pārlūka valoda)"
+  }
+}

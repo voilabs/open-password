@@ -1,0 +1,39 @@
+---
+title: "Was ist ein Passkey und wie funktioniert er? Kurzanleitung für die Anmeldung ohne Passwort"
+description: "Mit einem Passkey melden Sie sich an, ohne ein Passwort einzutippen – und sind vor Phishing geschützt. So funktioniert es, darum ist es sicherer und hier werden Passkeys gespeichert."
+date: 2026-11-24
+tags: [Passkeys, Sicherheit, Leitfaden]
+---
+
+Passkeys sind eine Anmeldemethode, die Passwörter ablösen soll. Sie basieren auf dem WebAuthn-Standard, werden von der FIDO Alliance und den großen Technologieunternehmen unterstützt und funktionieren bereits auf vielen bekannten Websites.
+
+## Kurz gesagt: Was ist ein Passkey?
+
+Ein Passkey ist ein digitaler Schlüssel, den Sie auf einer Website **anstelle eines Passworts** verwenden. Sie müssen ihn weder eintippen noch sich merken oder aufschreiben. Bei der Anmeldung bittet Ihr Gerät Sie lediglich um eine Bestätigung per Fingerabdruck, Gesichtserkennung oder Gerätesperre – den Rest übernimmt der Schlüssel.
+
+## Wie funktioniert das?
+
+Ein Passkey nutzt asymmetrische Kryptografie und besteht aus zwei Teilen:
+
+- **Der öffentliche Schlüssel** wird bei der Website hinterlegt. Selbst wenn er gestohlen wird, ist er für sich allein wertlos.
+- **Der private Schlüssel** bleibt auf Ihrem Gerät oder in Ihrem Passwortmanager und wird niemals an die Website gesendet.
+
+Wenn Sie sich anmelden, sendet die Website eine Anfrage („Challenge“), Ihr Gerät signiert sie mit dem privaten Schlüssel, und die Website prüft die Signatur mithilfe des öffentlichen Schlüssels. Da es kein gemeinsames Geheimnis gibt, kann ein Angreifer selbst dann nicht in Ihr Konto eindringen, wenn er die Datenbank der Website stiehlt.
+
+## Warum ist ein Passkey sicherer als ein Passwort?
+
+1. **Phishing-resistent:** Ein Passkey funktioniert nur für genau die Domain, für die er erstellt wurde. Sie können ihn nicht „aus Versehen“ auf einer gefälschten Website eingeben.
+2. **Nicht zu erraten:** Nichts daran wurde von einem Menschen ausgedacht.
+3. **Keine Wiederverwendung:** Für jede Website wird ein eigener Schlüssel erstellt.
+
+<Callout>
+Passkeys sind deutlich sicherer als Passwörter, aber noch unterstützt sie nicht jede Website. Eine Zeit lang werden wir beide Verfahren parallel nutzen.
+</Callout>
+
+## Wo werden meine Passkeys gespeichert?
+
+Das hängt von der verwendeten App ab. Open Password erstellt Passkeys, meldet Sie damit an und bewahrt sie direkt neben Ihren Passwörtern im selben Tresor auf. Der Tresor wird auf Ihrem Gerät verschlüsselt und liegt dort, wo Sie es festlegen: in Ihrem Browser, in einem privaten GitHub- oder GitLab-Repository, auf Ihrem eigenen WebDAV-Server oder in der Desktop-App.
+
+## Zusammenfassung
+
+Ein Passkey ist eine passwortlose, phishing-resistente Art der Anmeldung. Auf Websites, die Passkeys unterstützen, umzusteigen, gehört zu den einfachsten Maßnahmen für mehr Kontosicherheit.

@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "Open Password to darmowy menedżer haseł o otwartym kodzie źródłowym. Szyfruje hasła, klucze dostępu i kody 2FA na Twoim urządzeniu. Nie ma za nim serwera ani systemu kont."
+  },
+  "common": {
+    "download": "Pobierz za darmo",
+    "downloadShort": "Pobierz",
+    "howProtected": "Jak to jest chronione",
+    "readMore": "Czytaj dalej",
+    "seeAll": "Zobacz wszystko",
+    "home": "Strona główna",
+    "faq": "Częste pytania",
+    "faqLines": ["Częste", "pytania."],
+    "faqAbbr": "FAQ",
+    "faqLong": "Najczęściej zadawane pytania",
+    "otherTopics": "{group}: inne tematy",
+    "freeOpen": "Darmowy i open source",
+    "ctaLine": "Darmowy. Open source.",
+    "ctaYours": "Twój.",
+    "sourceCode": "Kod źródłowy",
+    "blog": "Blog",
+    "language": "Język",
+    "languages": "Języki: {n}",
+    "mainMenu": "Menu główne",
+    "mobileMenu": "Menu mobilne",
+    "openMenu": "Otwórz menu",
+    "closeMenu": "Zamknij menu",
+    "breadcrumb": "Ścieżka"
+  },
+  "footer": {
+    "tagline": "Darmowy menedżer haseł o otwartym kodzie, bez serwera. Twoje hasła należą tylko do Ciebie.",
+    "license": "Licencja MIT. Bez reklam, śledzenia i zbierania danych."
+  },
+  "home": {
+    "metaTitle": "Open Password: darmowy menedżer haseł bez serwera",
+    "metaDescription": "Trzymaj hasła, klucze dostępu i kody 2FA w jednym sejfie. Sejf jest szyfrowany na Twoim urządzeniu AES-256-GCM. Bez serwera, konta i reklam.",
+    "heroLines": ["Sejf otwierasz", "tylko Ty."],
+    "heroLead": "Hasła, klucze dostępu i kody 2FA w jednym sejfie, zaszyfrowane na Twoim urządzeniu. Bez serwera i konta, darmowy i open source.",
+    "facts": ["w trybie GCM", "rund PBKDF2", "języki do wyboru"],
+    "featuresLines": ["Wszystko", "w jednym sejfie."],
+    "featuresLead": "Hasła, klucze dostępu i kody 2FA. Wszystko w jednym miejscu, z tym samym szyfrowaniem.",
+    "features": [
+      ["Wypełnia samo", "Na stronach logowania małą kartą wypełnia Twoje konto i proponuje zapis nowych danych logowania."],
+      ["Proponuje silne hasło", "W formularzach rejestracji generuje hasła nie do odgadnięcia."],
+      ["Klucze dostępu", "Tworzy klucze dostępu i loguje się nimi."],
+      ["Kody 2FA", "Przechowuje kody, a dodać je można nawet ze zdjęcia kodu QR na stronie."],
+      ["Wiele sejfów", "Sejf osobisty, sejf zespołowy: każdy leży w swoim miejscu przechowywania."],
+      ["Audyt haseł", "Znajduje hasła słabe, powtarzane lub bez włączonego 2FA."]
+    ],
+    "securityLines": ["Twoje hasło główne", "nigdy nie opuszcza", "urządzenia."],
+    "securityLead": "Dlatego nikt poza Tobą nie otworzy sejfu, łącznie z twórcą. Ma to swoją cenę: jeśli zapomnisz hasła głównego, nie ma sposobu, by je odzyskać.",
+    "steps": [
+      ["Hasło główne", "Zostaje na Twoim urządzeniu i nigdzie nie jest zapisywane."],
+      ["PBKDF2", "Klucz jest wyprowadzany w 600 000 rund."],
+      ["Klucz", "Żyje tylko w tej sesji, w pamięci."],
+      ["AES-256-GCM", "Sejf jest szyfrowany tym kluczem."],
+      ["Zaszyfrowany plik", "Dopiero wtedy jest zapisywany."]
+    ],
+    "storageLines": ["Gdzie ma leżeć", "sejf, wybierasz Ty."],
+    "storage": [
+      ["W tej przeglądarce", "Nigdzie nie wychodzi, sejf zostaje tylko w tej przeglądarce."],
+      ["We własnym repozytorium", "W Twoim prywatnym repozytorium GitHub lub GitLab."],
+      ["Na własnym serwerze", "Na serwerze WebDAV, takim jak Nextcloud czy Synology."],
+      ["Na komputerze", "W aplikacji Open Password na Twoim komputerze."]
+    ],
+    "storageNote": "Niezależnie od wyboru, trafiają tam wyłącznie zaszyfrowane pliki.",
+    "platformsLines": ["Wszędzie", "przy Tobie."],
+    "platforms": [
+      ["Rozszerzenie przeglądarki", "Dla Chrome, Edge i Brave."],
+      ["Android i iOS", "Odblokowujesz go Face ID lub odciskiem palca, a działa z autouzupełnianiem w telefonie."],
+      ["Aplikacja desktopowa", "Trzymaj sejf na swoim komputerze."]
+    ],
+    "closeLines": ["Darmowy.", "Open source.", "Twój."],
+    "closeText": "Open source na licencji MIT. Bez reklam, śledzenia i zbierania danych. Importuje z Bitwarden, Proton Pass, Chrome i Edge."
+  },
+  "autofill": {
+    "lines": ["Na stronie logowania", "zawsze obok."],
+    "lead": "Otwiera się mała karta, wybierasz konto, a resztą zajmuje się ona. Gdy zalogujesz się gdzieś po raz pierwszy, zaproponuje też zapis danych.",
+    "replay": "Odtwórz ponownie",
+    "formTitle": "Zaloguj się przez github.com",
+    "email": "E-mail",
+    "password": "Hasło",
+    "signIn": "Zaloguj się",
+    "signedIn": "Zalogowano",
+    "fill": "Wypełnij",
+    "filled": "Wypełniono",
+    "account": "uzytkownik@przyklad.pl"
+  },
+  "import": {
+    "lines": ["Przeprowadzka", "zajmie minutę."],
+    "lead": "Importuje z Bitwarden, Proton Pass, Chrome i Edge, a eksportuje jako CSV lub JSON.",
+    "label": "Można zaimportować: {list}"
+  },
+  "homeFaq": [
+    ["Co się stanie, jeśli zapomnę hasła głównego?", "Nie ma sposobu, by odzyskać sejf. Hasło główne nie jest nigdzie przechowywane, więc nie zresetuje go ani twórca, ani nikt inny."],
+    ["Gdzie są moje dane?", "Gdzie chcesz: w tej przeglądarce, w prywatnym repozytorium GitHub lub GitLab, na własnym serwerze WebDAV albo w aplikacji desktopowej. Trafiają tam tylko zaszyfrowane pliki."],
+    ["Czy muszę zakładać konto?", "Nie. Za aplikacją nie stoi serwer ani system kont. Ustawiasz tylko hasło główne."],
+    ["Czy naprawdę jest darmowy?", "Tak. Open Password to projekt open source na licencji MIT. Bez reklam, śledzenia i zbierania danych."],
+    ["Na jakich urządzeniach działa?", "Jest rozszerzenie do Chrome, Edge i Brave, aplikacja na Androida i iOS oraz aplikacja desktopowa. Dostępny jest w 52 językach."]
+  ],
+  "faqPage": {
+    "metaTitle": "Częste pytania | Open Password",
+    "metaDescription": "Najczęstsze pytania o Open Password: zapomniane hasło główne, szyfrowanie, przechowywanie, platformy, klucze dostępu, 2FA i przenoszenie haseł.",
+    "h1": "Częste pytania.",
+    "lead": "Wszystko, co może przyjść Ci do głowy o haśle głównym, szyfrowaniu, przechowywaniu, platformach i przenoszeniu danych."
+  },
+  "blog": {
+    "title": "Blog",
+    "metaTitle": "Blog: poradniki o bezpieczeństwie haseł | Open Password",
+    "lead": "Proste, praktyczne teksty o hasłach, kluczach dostępu, weryfikacji dwuetapowej i szyfrowaniu.",
+    "latest": "Najnowszy wpis",
+    "all": "Wszystkie wpisy",
+    "read": "Czytaj",
+    "min": "min czytania",
+    "more": "Inne wpisy",
+    "cta": "Trzymaj swoje hasła we własnym sejfie.",
+    "note": "Uwaga"
+  },
+  "generator": {
+    "title": "Generator haseł",
+    "note": "Hasło jest generowane w Twojej przeglądarce kryptograficznie losowymi liczbami i nigdzie nie jest wysyłane.",
+    "length": "Długość",
+    "ambiguous": "Pomiń mylące znaki",
+    "copy": "Kopiuj",
+    "copied": "Skopiowano",
+    "again": "Wygeneruj ponownie",
+    "bits": "~$1 bitów",
+    "strength": ["Bardzo słabe", "Słabe", "Średnie", "Silne", "Bardzo silne"],
+    "crack": {
+      "label": "Czas złamania przy 10 miliardach prób na sekundę",
+      "units": ["s", "min", "godz.", "dni", "lat", "mln lat"],
+      "forever": "dłużej niż wiek wszechświata"
+    }
+  }
+}

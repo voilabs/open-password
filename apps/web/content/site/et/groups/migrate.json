@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Üleminekujuhendid",
+  "menuIntro": "Kolige oma vanast paroolihaldurist üle minutitega.",
+  "metaTitle": "Paroolihalduri vahetamise juhendid | Open Password",
+  "metaDescription": "Kuidas vahetada Bitwarden, Proton Pass, Chrome või Edge Open Passwordi vastu? Samm-sammulised üleminekujuhendid.",
+  "h1": "Kolige oma vanast paroolihaldurist üle.",
+  "lead": "Open Password impordib Bitwardenist, Proton Passist, Chrome'ist ja Edge'ist. Samm-sammuline juhend igaühe jaoks.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Üleminek Bitwardenist",
+      "short": "Viige oma Bitwardeni kirjed Open Passwordi üle.",
+      "metaTitle": "Bitwardeni alternatiiv: minge Bitwardenist üle Open Passwordile",
+      "metaDescription": "Kuidas viia oma salvestatud Bitwardeni paroolid Open Passwordi? Eksportige, importige ja kustutage eksporditud fail. Tasuta, avatud lähtekoodiga ja serverita.",
+      "h1": "Minge Bitwardenist üle Open Passwordile.",
+      "lead": "Open Password oskab teie Bitwardeni kirjed importida. Üleminek koosneb kolmest sammust.",
+      "sections": [
+        {
+          "h": "1. Eksportige Bitwardenist",
+          "p": "Kasutage Bitwardeni ekspordivalikut, et salvestada oma paroolid faili. See fail pole tavaliselt krüpteeritud, seega hoidke seda turvalises kohas."
+        },
+        {
+          "h": "2. Importige Open Passwordi",
+          "p": "Valige Open Passwordi impordijaotises allikaks Bitwarden ja valige eksporditud fail. Teie kirjed lisatakse hoidlasse ja krüpteeritakse teie seadmes."
+        },
+        {
+          "h": "3. Kustutage eksporditud fail",
+          "p": "Kui importimine on lõppenud, ärge unustage krüpteerimata ekspordifaili oma arvutist kustutada."
+        }
+      ],
+      "faq": [
+        [
+          "Kas kõik minu Bitwardeni kirjed tuuakse üle?",
+          "Open Password toetab importimist Bitwardenist. Soovitame pärast importi mõned kirjed üle kontrollida."
+        ],
+        [
+          "Kas peaksin vana rakenduse pärast üleminekut kustutama?",
+          "Kui olete kindel, et teie kirjed on Open Passwordi jõudnud, saate oma andmed vanast rakendusest kustutada."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Üleminek Proton Passist",
+      "short": "Viige oma Proton Passi kirjed Open Passwordi üle.",
+      "metaTitle": "Proton Passi alternatiiv: minge Proton Passist üle Open Passwordile",
+      "metaDescription": "Kuidas viia oma salvestatud Proton Passi paroolid Open Passwordi? Eksportige, importige ja kustutage eksporditud fail. Tasuta, avatud lähtekoodiga ja serverita.",
+      "h1": "Minge Proton Passist üle Open Passwordile.",
+      "lead": "Open Password oskab teie Proton Passi kirjed importida. Üleminek koosneb kolmest sammust.",
+      "sections": [
+        {
+          "h": "1. Eksportige Proton Passist",
+          "p": "Kasutage Proton Passi ekspordivalikut, et salvestada oma paroolid faili. See fail pole tavaliselt krüpteeritud, seega hoidke seda turvalises kohas."
+        },
+        {
+          "h": "2. Importige Open Passwordi",
+          "p": "Valige Open Passwordi impordijaotises allikaks Proton Pass ja valige eksporditud fail. Teie kirjed lisatakse hoidlasse ja krüpteeritakse teie seadmes."
+        },
+        {
+          "h": "3. Kustutage eksporditud fail",
+          "p": "Kui importimine on lõppenud, ärge unustage krüpteerimata ekspordifaili oma arvutist kustutada."
+        }
+      ],
+      "faq": [
+        [
+          "Kas kõik minu Proton Passi kirjed tuuakse üle?",
+          "Open Password toetab importimist Proton Passist. Soovitame pärast importi mõned kirjed üle kontrollida."
+        ],
+        [
+          "Kas peaksin vana rakenduse pärast üleminekut kustutama?",
+          "Kui olete kindel, et teie kirjed on Open Passwordi jõudnud, saate oma andmed vanast rakendusest kustutada."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Üleminek Chrome'ist",
+      "short": "Viige oma Chrome'i kirjed Open Passwordi üle.",
+      "metaTitle": "Chrome'i alternatiiv: minge Chrome'ist üle Open Passwordile",
+      "metaDescription": "Kuidas viia oma salvestatud Chrome'i paroolid Open Passwordi? Eksportige, importige ja kustutage eksporditud fail. Tasuta, avatud lähtekoodiga ja serverita.",
+      "h1": "Minge Chrome'ist üle Open Passwordile.",
+      "lead": "Open Password oskab teie Chrome'i kirjed importida. Üleminek koosneb kolmest sammust.",
+      "sections": [
+        {
+          "h": "1. Eksportige Chrome'ist",
+          "p": "Kasutage Chrome'i ekspordivalikut, et salvestada oma paroolid faili. See fail pole tavaliselt krüpteeritud, seega hoidke seda turvalises kohas."
+        },
+        {
+          "h": "2. Importige Open Passwordi",
+          "p": "Valige Open Passwordi impordijaotises allikaks Chrome ja valige eksporditud fail. Teie kirjed lisatakse hoidlasse ja krüpteeritakse teie seadmes."
+        },
+        {
+          "h": "3. Kustutage eksporditud fail",
+          "p": "Kui importimine on lõppenud, ärge unustage krüpteerimata ekspordifaili oma arvutist kustutada."
+        }
+      ],
+      "faq": [
+        [
+          "Kas kõik minu Chrome'i kirjed tuuakse üle?",
+          "Open Password toetab importimist Chrome'ist. Soovitame pärast importi mõned kirjed üle kontrollida."
+        ],
+        [
+          "Kas peaksin vana rakenduse pärast üleminekut kustutama?",
+          "Kui olete kindel, et teie kirjed on Open Passwordi jõudnud, saate oma andmed vanast rakendusest kustutada."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Üleminek Edge'ist",
+      "short": "Viige oma Edge'i kirjed Open Passwordi üle.",
+      "metaTitle": "Edge'i alternatiiv: minge Edge'ist üle Open Passwordile",
+      "metaDescription": "Kuidas viia oma salvestatud Edge'i paroolid Open Passwordi? Eksportige, importige ja kustutage eksporditud fail. Tasuta, avatud lähtekoodiga ja serverita.",
+      "h1": "Minge Edge'ist üle Open Passwordile.",
+      "lead": "Open Password oskab teie Edge'i kirjed importida. Üleminek koosneb kolmest sammust.",
+      "sections": [
+        {
+          "h": "1. Eksportige Edge'ist",
+          "p": "Kasutage Edge'i ekspordivalikut, et salvestada oma paroolid faili. See fail pole tavaliselt krüpteeritud, seega hoidke seda turvalises kohas."
+        },
+        {
+          "h": "2. Importige Open Passwordi",
+          "p": "Valige Open Passwordi impordijaotises allikaks Edge ja valige eksporditud fail. Teie kirjed lisatakse hoidlasse ja krüpteeritakse teie seadmes."
+        },
+        {
+          "h": "3. Kustutage eksporditud fail",
+          "p": "Kui importimine on lõppenud, ärge unustage krüpteerimata ekspordifaili oma arvutist kustutada."
+        }
+      ],
+      "faq": [
+        [
+          "Kas kõik minu Edge'i kirjed tuuakse üle?",
+          "Open Password toetab importimist Edge'ist. Soovitame pärast importi mõned kirjed üle kontrollida."
+        ],
+        [
+          "Kas peaksin vana rakenduse pärast üleminekut kustutama?",
+          "Kui olete kindel, et teie kirjed on Open Passwordi jõudnud, saate oma andmed vanast rakendusest kustutada."
+        ]
+      ]
+    }
+  ]
+}

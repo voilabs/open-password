@@ -1,0 +1,36 @@
+---
+title: "Kaj je dvofaktorsko preverjanje (2FA)? Zakaj bi ga morali vklopiti že danes"
+description: "2FA varuje vaš račun tudi takrat, ko vaše geslo uide. Kako delujejo potrditvene kode, SMS v primerjavi z aplikacijami za preverjanje in zakaj so obnovitvene kode pomembne."
+date: 2026-11-19
+tags: [2fa, varnost, vodnik]
+---
+
+Gesla uhajajo. Zbirka podatkov spletnega mesta je ukradena ali pa geslo vpišete na lažno stran. Dvofaktorsko preverjanje (2FA) je druga ključavnica, ki nastopi takrat: tudi če je vaše geslo zunaj, nihče ne pride v vaš račun brez drugega koraka.
+
+## Kako deluje 2FA?
+
+Ko se prijavite, se poleg gesla zahteva še drugi dokaz. Najpogostejša oblika je **šestmestna koda**, ki se spremeni vsakih 30 sekund. Te kode izhajajo iz standarda, imenovanega TOTP: med nastavitvijo si spletno mesto in vaša aplikacija izmenjata skrivni ključ (običajno prek kode QR). Nato obe strani izračunata isto kodo iz tega ključa in trenutnega časa.
+
+## SMS ali aplikacija za preverjanje?
+
+- **Kode SMS** so boljše kot nič, vendar se vaša telefonska številka lahko prenese na nekoga drugega s prevaro zamenjave kartice SIM.
+- **Aplikacije za preverjanje** (TOTP) ustvarjajo kode v vašem telefonu ali v vašem upravitelju gesel; nič ne potuje po omrežju, zato so varnejše.
+- **Ključi za dostop in varnostni ključi** so možnosti, ki so najbolj odporne proti lažnemu predstavljanju.
+
+<Callout>
+Kjer je mogoče, namesto SMS-a uporabite aplikacijo za preverjanje ali ključ za dostop.
+</Callout>
+
+## Ne pozabite na obnovitvene kode
+
+Ko vklopite 2FA, vam spletna mesta običajno dodelijo nabor **obnovitvenih kod**. Če izgubite telefon, vam te kode omogočijo vrnitev v račun. Hranite jih na varnem mestu; varni zapiski v vašem upravitelju gesel so dobro mesto.
+
+## 2FA z Open Password
+
+Open Password shranjuje vaše kode 2FA in jih lahko celo doda neposredno iz kode QR na strani, zato vam ni treba vzeti telefona in je skenirati z ločeno aplikacijo. Kode so shranjene ob računu, ki mu pripadajo, z enakim šifriranjem. Preverjanje zdravja gesel prav tako poišče račune, ki nimajo vklopljenega 2FA.
+
+## Povzetek
+
+1. Že danes vklopite 2FA za svoje pomembne račune (e-pošta, banka, služba).
+2. Prednost pred SMS-om dajte aplikaciji za preverjanje ali ključu za dostop.
+3. Obnovitvene kode hranite na varnem mestu.

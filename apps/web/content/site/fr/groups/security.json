@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Sécurité",
+  "menuIntro": "Votre mot de passe principal ne quitte jamais votre appareil.",
+  "metaTitle": "Sécurité et chiffrement | Open Password",
+  "metaDescription": "Open Password chiffre votre coffre en AES-256-GCM et dérive la clé avec PBKDF2 en 600 000 tours. Sans serveur ni compte : personne d'autre que vous ne l'ouvre.",
+  "h1": "La clé chez vous, le coffre verrouillé.",
+  "lead": "Votre coffre est chiffré sur votre appareil avec une clé dérivée de votre mot de passe principal. Il n'est enregistré nulle part avant cela.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Chiffrement",
+      "short": "AES-256-GCM et PBKDF2 en 600 000 tours.",
+      "metaTitle": "Chiffrement AES-256-GCM et PBKDF2 | Open Password",
+      "metaDescription": "Open Password chiffre votre coffre en AES-256-GCM ; la clé est dérivée de votre mot de passe principal par PBKDF2 en 600 000 tours, sur votre appareil.",
+      "h1": "Chiffrer d'abord, enregistrer ensuite.",
+      "lead": "Votre coffre est chiffré sur votre appareil avec une clé dérivée de votre mot de passe principal. Il n'est enregistré nulle part avant cela.",
+      "sections": [
+        {
+          "h": "La clé : PBKDF2, 600 000 tours",
+          "p": "Votre mot de passe principal n'est pas utilisé directement comme clé. Une clé en est dérivée avec PBKDF2 en 600 000 tours. Ces tours rendent chaque essai coûteux et lent pour quiconque tenterait de deviner votre mot de passe principal."
+        },
+        {
+          "h": "Le coffre : AES-256-GCM",
+          "p": "Le coffre est chiffré avec cette clé en AES-256-GCM. Le mode GCM vérifie aussi que les données chiffrées n'ont pas été modifiées : un coffre altéré est donc détecté."
+        },
+        {
+          "h": "Le chiffrement se fait sur votre appareil",
+          "p": "Tout ce travail se passe sur votre appareil. Que le stockage soit un navigateur ou votre propre serveur, seuls des fichiers chiffrés y sont envoyés."
+        }
+      ],
+      "faq": [
+        [
+          "Mon mot de passe principal est-il stocké quelque part ?",
+          "Non. Votre mot de passe principal ne quitte jamais votre appareil et n'est stocké nulle part."
+        ],
+        [
+          "À quoi servent les 600 000 tours de PBKDF2 ?",
+          "Ils ralentissent volontairement la dérivation de la clé, ce qui rend très difficile de retrouver le mot de passe principal par essais successifs."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Architecture sans serveur",
+      "short": "Pas de serveur, pas de compte, personne ne peut l'ouvrir.",
+      "metaTitle": "Gestionnaire de mots de passe sans serveur | Open Password",
+      "metaDescription": "Open Password n'a ni serveur ni système de comptes. Votre mot de passe principal ne quitte pas l'appareil ; personne d'autre que vous, développeur compris, ne peut ouvrir votre coffre.",
+      "h1": "Pas de serveur. Pas de compte. Juste vous.",
+      "lead": "Open Password n'a ni serveur ni système de comptes. C'est pourquoi personne d'autre que vous ne peut ouvrir votre coffre, pas même le développeur.",
+      "sections": [
+        {
+          "h": "Vous ne créez pas de compte",
+          "p": "Pour utiliser Open Password, vous ne vous inscrivez pas. Vous définissez un mot de passe principal, et votre coffre s'ouvre avec lui."
+        },
+        {
+          "h": "Le développeur ne peut pas l'ouvrir non plus",
+          "p": "Votre mot de passe principal ne quitte pas votre appareil et n'est stocké nulle part : la clé du coffre n'existe que chez vous. Le développeur n'a aucun coffre qu'il pourrait ouvrir."
+        },
+        {
+          "h": "Cela a un prix",
+          "p": "Si vous oubliez votre mot de passe principal, rien ne permet de récupérer le coffre. Il n'y a ni e-mail de réinitialisation ni service d'assistance : nous vous conseillons de noter votre mot de passe principal en lieu sûr."
+        }
+      ],
+      "faq": [
+        [
+          "Que se passe-t-il si j'oublie mon mot de passe principal ?",
+          "Rien ne permet de récupérer le coffre. Comme votre mot de passe principal n'est stocké nulle part, personne ne peut le réinitialiser."
+        ],
+        [
+          "Dois-je créer un compte ?",
+          "Non. Il n'y a ni serveur ni système de comptes."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Open source",
+      "short": "Licence MIT ; pas de publicité, de traceurs ni de collecte de données.",
+      "metaTitle": "Gestionnaire de mots de passe open source (MIT) | Open Password",
+      "metaDescription": "Open Password est un gestionnaire de mots de passe open source sous licence MIT. Pas de publicité, de traceurs ni de collecte de données ; le code est ouvert à tous.",
+      "h1": "Open source. Sans pub. Sans traceurs.",
+      "lead": "Open Password est open source sous licence MIT : pas de publicité, de traceurs ni de collecte de données.",
+      "sections": [
+        {
+          "h": "Tout le monde peut voir le code",
+          "p": "Être open source, c'est permettre à chacun d'examiner le fonctionnement d'Open Password. Vous pouvez vérifier vous-même, ou faire vérifier par une personne de confiance, que le chiffrement fait bien ce qu'il annonce."
+        },
+        {
+          "h": "La licence MIT",
+          "p": "La licence MIT est l'une des licences open source les plus permissives. Vous pouvez utiliser, modifier et distribuer le code."
+        },
+        {
+          "h": "Pas de publicité, de traceurs ni de collecte de données",
+          "p": "Open Password ne vous suit pas, ne collecte aucune donnée d'usage et n'affiche aucune publicité. Il est gratuit."
+        }
+      ],
+      "faq": [
+        [
+          "Open Password est-il vraiment gratuit ?",
+          "Oui. C'est un projet open source sous licence MIT, sans publicité, sans traceurs et sans collecte de données."
+        ],
+        [
+          "Où trouver le code source ?",
+          "Le code source est ouvert ; vous y accédez par le lien GitHub du site."
+        ]
+      ]
+    }
+  ]
+}

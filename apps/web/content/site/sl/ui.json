@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "Open Password je brezplačen, odprtokodni upravitelj gesel. Vaša gesla, ključe za dostop in kode 2FA šifrira v vaši napravi, brez strežnika ali sistema računov v ozadju."
+  },
+  "common": {
+    "download": "Prenesite brezplačno",
+    "downloadShort": "Prenesi",
+    "howProtected": "Kako je zaščiteno",
+    "readMore": "Preberi več",
+    "seeAll": "Prikaži vse",
+    "home": "Domov",
+    "faq": "Pogosta vprašanja",
+    "faqLines": ["Pogosto", "zastavljena vprašanja."],
+    "faqAbbr": "FAQ",
+    "faqLong": "Pogosto zastavljena vprašanja",
+    "otherTopics": "{group}: več tem",
+    "freeOpen": "Brezplačno in odprtokodno",
+    "ctaLine": "Brezplačno. Odprtokodno.",
+    "ctaYours": "Vaše.",
+    "sourceCode": "Izvorna koda",
+    "blog": "Blog",
+    "language": "Jezik",
+    "languages": "{n} jezikov",
+    "mainMenu": "Glavni meni",
+    "mobileMenu": "Mobilni meni",
+    "openMenu": "Odpri meni",
+    "closeMenu": "Zapri meni",
+    "breadcrumb": "Navigacijska pot"
+  },
+  "footer": {
+    "tagline": "Brezplačen, odprtokodni upravitelj gesel brez strežnika. Vaša gesla so samo vaša.",
+    "license": "Licenca MIT. Brez oglasov, brez sledilcev, brez zbiranja podatkov."
+  },
+  "home": {
+    "metaTitle": "Open Password: brezplačen, odprtokodni upravitelj gesel brez strežnika",
+    "metaDescription": "Hranite gesla, ključe za dostop in kode 2FA v enem trezorju. Šifriran je v vaši napravi z AES-256-GCM. Brez strežnika, brez računa, brez oglasov.",
+    "heroLines": ["Ključ držite", "vi."],
+    "heroLead": "Gesla, ključi za dostop in kode 2FA v enem trezorju, šifrirani v vaši napravi. Brez strežnika, brez računa, brezplačno in odprtokodno.",
+    "facts": ["šifriranje GCM", "krogov PBKDF2", "jezikov na voljo"],
+    "featuresLines": ["Vse v", "enem trezorju."],
+    "featuresLead": "Gesla, ključi za dostop in kode 2FA. Vse na enem mestu, z enakim šifriranjem.",
+    "features": [
+      ["Izpolni namesto vas", "Majhna kartica na prijavnih straneh izpolni vaš račun in ponudi shranjevanje novih prijav."],
+      ["Predlaga močna gesla", "V obrazcih za registracijo ustvari gesla, ki jih ni mogoče uganiti."],
+      ["Ključi za dostop", "Ustvarja ključe za dostop in se z njimi prijavlja."],
+      ["Kode 2FA", "Hrani vaše kode in jih lahko doda celo iz kode QR na strani."],
+      ["Več trezorjev", "Osebni trezor, ekipni trezor: vsak živi v svoji shrambi."],
+      ["Zdravje gesel", "Poišče šibka in ponovno uporabljena gesla ter račune brez 2FA."]
+    ],
+    "securityLines": ["Vaše glavno", "geslo nikoli ne", "zapusti vaše naprave."],
+    "securityLead": "Zato trezorja razen vas ne more odpreti nihče, vključno z razvijalcem. To ima tudi svojo ceno: če pozabite glavno geslo, ga ni mogoče obnoviti.",
+    "steps": [
+      ["Glavno geslo", "Ostane v vaši napravi in ni shranjeno nikjer."],
+      ["PBKDF2", "Ključ se izpelje v 600.000 krogih."],
+      ["Ključ", "Živi v pomnilniku, samo za to sejo."],
+      ["AES-256-GCM", "Trezor je šifriran s tem ključem."],
+      ["Šifrirana datoteka", "Šele nato se shrani."]
+    ],
+    "storageLines": ["Vi izberete,", "kje živi."],
+    "storage": [
+      ["V tem brskalniku", "Ne gre nikamor. Trezor ostane samo v tem brskalniku."],
+      ["V lastnem repozitoriju", "Zasebni repozitorij GitHub ali GitLab."],
+      ["Na lastnem strežniku", "Strežnik WebDAV, kot sta Nextcloud ali Synology."],
+      ["Na namizju", "V aplikaciji Open Password v vašem računalniku."]
+    ],
+    "storageNote": "Ne glede na to, kaj izberete, tja potujejo le šifrirane datoteke.",
+    "platformsLines": ["Povsod,", "kjer ste vi."],
+    "platforms": [
+      ["Razširitev za brskalnik", "Za Chrome, Edge in Brave."],
+      ["Android in iOS", "Odklene se s Face ID ali prstnim odtisom in se poveže s samodejnim izpolnjevanjem telefona."],
+      ["Namizna aplikacija", "Hranite svoj trezor v računalniku."]
+    ],
+    "closeLines": ["Brezplačno.", "Odprtokodno.", "Vaše."],
+    "closeText": "Odprtokodno pod licenco MIT. Brez oglasov, brez sledilcev, brez zbiranja podatkov. Uvaža iz Bitwardna, Proton Passa, Chroma in Edga."
+  },
+  "autofill": {
+    "lines": ["Na vsaki prijavni strani,", "takoj pri roki."],
+    "lead": "Odpre se majhna kartica, izberete svoj račun, ostalo pa opravi sama. Ko se prijavite kam na novo, ponudi shranjevanje prijave.",
+    "replay": "Ponovi",
+    "formTitle": "Prijava v github.com",
+    "email": "E-pošta",
+    "password": "Geslo",
+    "signIn": "Prijava",
+    "signedIn": "Prijavljeni",
+    "fill": "Izpolni",
+    "filled": "Izpolnjeno",
+    "account": "uporabnik@primer.com"
+  },
+  "import": {
+    "lines": ["Selitev traja", "le minuto."],
+    "lead": "Uvaža iz Bitwardna, Proton Passa, Chroma in Edga ter izvaža kot CSV ali JSON.",
+    "label": "Uvozite lahko iz: {list}"
+  },
+  "homeFaq": [
+    ["Kaj se zgodi, če pozabim glavno geslo?", "Trezorja ni mogoče obnoviti. Ker vaše glavno geslo ni shranjeno nikjer, ga ne more ponastaviti niti razvijalec niti kdorkoli drug."],
+    ["Kje so shranjeni moji podatki?", "Kjerkoli želite: v tem brskalniku, v vašem zasebnem repozitoriju GitHub ali GitLab, na vašem strežniku WebDAV ali v namizni aplikaciji. Tja gredo le šifrirane datoteke."],
+    ["Ali moram ustvariti račun?", "Ne. V ozadju ni strežnika ali sistema računov. Nastavite le glavno geslo."],
+    ["Ali je res brezplačno?", "Da. Open Password je odprtokodni projekt pod licenco MIT, brez oglasov, sledilcev in zbiranja podatkov."],
+    ["V katerih napravah deluje?", "Na voljo so razširitev za Chrome, Edge in Brave, aplikacija za Android in iOS ter namizna aplikacija. Podpira 52 jezikov."]
+  ],
+  "faqPage": {
+    "metaTitle": "Pogosta vprašanja | Open Password",
+    "metaDescription": "Pogosta vprašanja o Open Password: pozabljeno glavno geslo, šifriranje, shranjevanje, platforme, ključi za dostop, 2FA in prehod.",
+    "h1": "Pogosto zastavljena vprašanja.",
+    "lead": "Vse, kar vas morda zanima o glavnem geslu, šifriranju, shranjevanju, platformah in prehodu."
+  },
+  "blog": {
+    "title": "Blog",
+    "metaTitle": "Blog: vodniki za varnost gesel | Open Password",
+    "lead": "Jasni, praktični zapisi o geslih, ključih za dostop, dvofaktorskem preverjanju in šifriranju.",
+    "latest": "Zadnja objava",
+    "all": "Vse objave",
+    "read": "Preberi",
+    "min": "min branja",
+    "more": "Več objav",
+    "cta": "Hranite svoja gesla v lastnem trezorju.",
+    "note": "Opomba"
+  },
+  "generator": {
+    "title": "Generator gesel",
+    "note": "Geslo je ustvarjeno v vašem brskalniku s kriptografsko naključnimi števili in se ne pošilja nikamor.",
+    "length": "Dolžina",
+    "ambiguous": "Brez podobnih znakov",
+    "copy": "Kopiraj",
+    "copied": "Kopirano",
+    "again": "Znova ustvari",
+    "bits": "~$1 bitov",
+    "strength": ["Zelo šibko", "Šibko", "Srednje", "Močno", "Zelo močno"],
+    "crack": {
+      "label": "Čas za vdor pri 10 milijardah poskusov na sekundo",
+      "units": ["sekund", "minut", "ur", "dni", "let", "milijonov let"],
+      "forever": "dlje od starosti vesolja"
+    }
+  }
+}

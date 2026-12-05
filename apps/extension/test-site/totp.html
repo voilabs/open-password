@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <title>2FA (TOTP) · OP Test</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" src="common.js"></script>
+  <script src="/vendor/qrcode.js"></script>
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1>İki adımlı doğrulama (TOTP)</h1>
+    <p class="sub">Gerçek bir 2FA kurulum sayfası gibi: QR'ı eklentiyle tara, sonra eklentideki 6 haneli kodu aşağıya yaz. Kod bu sayfada RFC 6238'e göre doğrulanır.</p>
+    <div class="row" style="align-items:flex-start;gap:24px">
+      <canvas id="qr" width="200" height="200"></canvas>
+      <div style="flex:1;min-width:240px">
+        <label>Hesap adı (QR'a yazılır)</label>
+        <input id="account" type="text" value="test@optest.local" />
+        <label>QR okunamazsa bu anahtarı elle gir</label>
+        <code id="secret"></code>
+        <label>otpauth URI</label>
+        <code id="uri" class="mono"></code>
+        <div class="row mt">
+          <button id="regen">Yeni anahtar üret</button>
+          <button id="small">QR'ı küçült</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Kodu doğrula</h2>
+    <div class="row">
+      <input id="code" type="text" inputmode="numeric" maxlength="6" placeholder="123456" style="max-width:180px;font-size:20px;letter-spacing:.2em" />
+      <button class="primary" id="verify">Doğrula</button>
+      <span id="vres"></span>
+    </div>
+    <p class="sub mt" style="margin-bottom:0">
+      <button class="link" id="peek">Beklenen kodu göster (karşılaştırma için)</button>
+      <span id="expected" class="mono hidden"></span>
+    </p>
+  </div>
+  <div class="card"><h2>Olaylar</h2><div id="log"></div></div>
+</main>
+<script type="module">
+  import { log } from './common.js';
+  const $ = (id) => document.getElementById(id);
+  const ALPH = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ234567';
+
+  function base32(bytes) {
+    let bits = 0, val = 0, out = '';
+    for (const b of bytes) {
+      val = (val << 8) | b; bits += 8;
+      while (bits >= 5) { out += ALPH[(val >>> (bits - 5)) & 31]; bits -= 5; }
+    }
+    if (bits > 0) out += ALPH[(val << (5 - bits)) & 31];
+    return out;
+  }
+  function unbase32(s) {
+    let bits = 0, val = 0; const out = [];
+    for (const c of s.replace(/=+$/, '')) {
+      val = (val << 5) | ALPH.indexOf(c); bits += 5;
+      if (bits >= 8) { out.push((val >>> (bits - 8)) & 255); bits -= 8; }
+    }
+    return new Uint8Array(out);
+  }
+  async function totp(secret, t = Date.now(), step = 30) {
+    const counter = Math.floor(t / 1000 / step);
+    const msg = new Uint8Array(8);
+    new DataView(msg.buffer).setUint32(4, counter);
+    new DataView(msg.buffer).setUint32(0, Math.floor(counter / 2 ** 32));
+    const key = await crypto.subtle.importKey('raw', unbase32(secret), { name: 'HMAC', hash: 'SHA-1' }, false, ['sign']);
+    const h = new Uint8Array(await crypto.subtle.sign('HMAC', key, msg));
+    const o = h[19] & 15;
+    const n = ((h[o] & 127) << 24) | (h[o + 1] << 16) | (h[o + 2] << 8) | h[o + 3];
+    return String(n % 1e6).padStart(6, '0');
+  }
+
+  let secret = localStorage.getItem('op-test-totp') || '';
+  let size = 200;
+
+  function render() {
+    const issuer = 'OP Test';
+    const label = encodeURIComponent(`${issuer}:${$('account').value}`);
+    const uri = `otpauth://totp/${label}?secret=${secret}&issuer=${encodeURIComponent(issuer)}&algorithm=SHA1&digits=6&period=30`;
+    $('secret').textContent = secret.replace(/(.{4})/g, '$1 ').trim();
+    $('uri').textContent = uri;
+    window.QRCode.toCanvas($('qr'), uri, { width: size, margin: 2 }, (e) => e && log(`QR çizilemedi: ${e}`, false));
+  }
+  function regen() {
+    secret = base32(crypto.getRandomValues(new Uint8Array(20)));
+    localStorage.setItem('op-test-totp', secret);
+    log('Yeni 2FA anahtarı üretildi — eklentideki eski kod artık çalışmaz');
+    render();
+  }
+  if (!secret) regen(); else render();
+
+  $('account').addEventListener('input', render);
+  $('regen').onclick = regen;
+  $('small').onclick = () => {
+    size = size === 200 ? 90 : 200;
+    $('small').textContent = size === 200 ? "QR'ı küçült" : "QR'ı büyüt";
+    log(size === 200 ? 'QR büyütüldü' : 'QR küçültüldü (90px) — otomatik tarama zorlaşır, “QR seç” modunu dene');
+    render();
+  };
+  $('verify').onclick = async () => {
+    const c = $('code').value.replace(/\s/g, '');
+    const now = Date.now();
+    const ok = (await Promise.all([-1, 0, 1].map((w) => totp(secret, now + w * 30000)))).includes(c);
+    $('vres').innerHTML = ok ? '<span class="badge ok">Kod doğru ✓</span>' : '<span class="badge bad">Kod yanlış</span>';
+    log(ok ? `Kod doğrulandı: ${c}` : `Yanlış kod: ${c}`, ok);
+  };
+  $('code').addEventListener('keydown', (e) => e.key === 'Enter' && $('verify').click());
+  $('peek').onclick = () => $('expected').classList.toggle('hidden');
+  setInterval(async () => {
+    const left = 30 - (Math.floor(Date.now() / 1000) % 30);
+    $('expected').textContent = `${await totp(secret)} · ${left} sn`;
+  }, 500);
+</script>
+</body>
+</html>

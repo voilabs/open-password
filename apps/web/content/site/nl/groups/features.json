@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Functies",
+  "menuIntro": "Wachtwoorden, passkeys en 2FA-codes in één kluis.",
+  "metaTitle": "Functies | Open Password wachtwoordbeheerder",
+  "metaDescription": "Automatisch invullen, passkeys, 2FA-codes, wachtwoordgenerator, wachtwoordcontrole en meerdere kluizen. Alle functies van Open Password op één pagina.",
+  "h1": "Alles in één kluis.",
+  "lead": "Open Password bewaart je wachtwoorden, passkeys en 2FA-codes in één kluis en vult ze voor je in wanneer je op websites inlogt.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Automatisch invullen",
+      "short": "Vult je account op inlogpagina's met één tik in.",
+      "metaTitle": "Wachtwoorden automatisch invullen | Open Password",
+      "metaDescription": "Open Password vult je account op inlogpagina's in met een kleine kaart en stelt voor nieuwe logins op te slaan. Werkt in Chrome, Edge, Brave, Android en iOS.",
+      "h1": "Laat logins zichzelf invullen.",
+      "lead": "Zodra je een inlogpagina opent, verschijnt er een kleine kaart. Jij kiest je account, Open Password doet de rest.",
+      "sections": [
+        {
+          "h": "Een kleine kaart op inlogpagina's",
+          "p": "Wil je op een site inloggen, dan toont Open Password de passende accounts uit je kluis op een kleine kaart. Kies je een account, dan worden de velden voor gebruikersnaam en wachtwoord voor je ingevuld. Je hoeft het wachtwoord niet te kopiëren en te plakken."
+        },
+        {
+          "h": "Stelt voor nieuwe logins op te slaan",
+          "p": "Log je in op een site die nog niet in je kluis staat, dan stelt Open Password voor die login op te slaan. Zo vult je kluis zich vanzelf terwijl je hem gebruikt."
+        },
+        {
+          "h": "In de browser en op je telefoon",
+          "p": "Automatisch invullen werkt in de extensie voor Chrome, Edge en Brave. De app voor Android en iOS koppelt aan de eigen invulfunctie van je telefoon, zodat je ook in apps dezelfde kluis gebruikt."
+        }
+      ],
+      "faq": [
+        [
+          "In welke browsers werkt automatisch invullen?",
+          "Er is een browserextensie voor Chrome, Edge en Brave."
+        ],
+        [
+          "Vult het ook in op mijn telefoon?",
+          "Ja. De app voor Android en iOS koppelt aan de invulfunctie van je telefoon."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Passkeys",
+      "short": "Maakt passkeys aan en laat je ermee inloggen.",
+      "metaTitle": "Passkeybeheerder | Open Password",
+      "metaDescription": "Open Password maakt passkeys aan en laat je ermee inloggen. Je passkeys staan in dezelfde kluis als je wachtwoorden, versleuteld op je apparaat.",
+      "h1": "Inloggen zonder wachtwoord, in dezelfde kluis.",
+      "lead": "Open Password maakt passkeys aan en laat je ermee inloggen. Je passkeys staan naast je wachtwoorden, met dezelfde versleuteling.",
+      "sections": [
+        {
+          "h": "Wat is een passkey?",
+          "p": "Een passkey is een sleutel waarmee je inlogt zonder een wachtwoord te typen. In plaats van een wachtwoord bewijs je wie je bent met een sleutel op je apparaat. Daardoor is hij niet te raden en kun je hem niet op een andere site hergebruiken."
+        },
+        {
+          "h": "Aanmaken, opslaan, inloggen",
+          "p": "Op een site die passkeys ondersteunt, kan Open Password een nieuwe passkey aanmaken en die bij volgende logins gebruiken. Je passkey wordt in je kluis opgeslagen en is dus niet aan één apparaat gebonden."
+        },
+        {
+          "h": "Dezelfde versleuteling als de rest van je kluis",
+          "p": "Passkeys worden, net als wachtwoorden, op je apparaat versleuteld. Waar je kluis ook staat, er komen alleen versleutelde bestanden terecht."
+        }
+      ],
+      "faq": [
+        [
+          "Waar worden mijn passkeys opgeslagen?",
+          "In de kluis die jij kiest, versleuteld op je apparaat: in de browser, in een privérepository, op je eigen server of in de desktop-app."
+        ],
+        [
+          "Moet ik mijn wachtwoord verwijderen om een passkey te gebruiken?",
+          "Nee. In dezelfde kluis kun je zowel wachtwoorden als passkeys bewaren."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "2FA-codes",
+      "short": "Bewaart tweestapsverificatiecodes en voegt ze toe via QR.",
+      "metaTitle": "2FA-codebeheer en authenticator | Open Password",
+      "metaDescription": "Open Password bewaart je codes voor tweestapsverificatie (2FA) en voegt ze zelfs toe vanaf een QR-code op de pagina. Je codes staan in dezelfde kluis als je wachtwoorden.",
+      "h1": "Al je 2FA-codes in één kluis.",
+      "lead": "Open Password bewaart je codes voor tweestapsverificatie en voegt ze zelfs toe vanaf een QR-code op de pagina.",
+      "sections": [
+        {
+          "h": "Wat is tweestapsverificatie?",
+          "p": "Tweestapsverificatie (2FA) vraagt naast je wachtwoord om een tweede bewijs: meestal een code van zes cijfers die elke 30 seconden verandert. Ook als je wachtwoord in verkeerde handen valt, komt niemand zonder die code in je account."
+        },
+        {
+          "h": "Met één stap toevoegen via QR-code",
+          "p": "Toont een site bij het instellen van 2FA een QR-code, dan kan Open Password die rechtstreeks van de pagina lezen en toevoegen. Je hoeft je telefoon er niet bij te pakken en niet met een aparte app te scannen."
+        },
+        {
+          "h": "Op dezelfde plek als je wachtwoord",
+          "p": "Je 2FA-codes staan bij het bijbehorende account en zijn met dezelfde versleuteling beschermd. De wachtwoordcontrole vindt ook accounts zonder 2FA voor je."
+        }
+      ],
+      "faq": [
+        [
+          "Is het veilig om 2FA-codes op dezelfde plek als wachtwoorden te bewaren?",
+          "De kluis wordt met AES-256-GCM versleuteld met een sleutel die uit je hoofdwachtwoord wordt afgeleid. Je hoofdwachtwoord verlaat je apparaat nooit."
+        ],
+        [
+          "Hoe voeg ik een QR-code toe?",
+          "Bij het instellen van 2FA kan Open Password de QR-code die op de pagina staat rechtstreeks van de pagina lezen."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Wachtwoordgenerator",
+      "short": "Stelt sterke wachtwoorden voor in registratieformulieren.",
+      "metaTitle": "Sterke wachtwoordgenerator | Open Password",
+      "metaDescription": "Open Password stelt in registratieformulieren sterke, onvoorspelbare wachtwoorden voor en slaat ze op in je kluis. Zo gebruik je makkelijk overal een ander wachtwoord.",
+      "h1": "Een nieuw wachtwoord voor elke site.",
+      "lead": "In registratieformulieren stelt Open Password een sterk wachtwoord voor. Jij hoeft het niet te onthouden, je kluis doet dat.",
+      "sections": [
+        {
+          "h": "Waarom voor elke site een ander wachtwoord?",
+          "p": "Gebruik je hetzelfde wachtwoord op meerdere sites, dan stelt een datalek bij één site ook je andere accounts bloot. Een los, willekeurig wachtwoord per site doorbreekt die keten."
+        },
+        {
+          "h": "Een voorstel tijdens het registreren",
+          "p": "Maak je op een site een nieuw account aan, dan stelt Open Password een sterk wachtwoord voor in het wachtwoordveld. Neem je het over, dan wordt het in het formulier ingevuld en in je kluis opgeslagen."
+        },
+        {
+          "h": "Het enige wachtwoord dat je hoeft te onthouden",
+          "p": "Al die willekeurige wachtwoorden staan in je kluis. Het enige dat je zelf moet onthouden, is je hoofdwachtwoord."
+        }
+      ],
+      "faq": [
+        [
+          "Kan ik het voorgestelde wachtwoord aanpassen?",
+          "Ja, je hoeft het voorstel niet te gebruiken. Je kunt elk wachtwoord opslaan dat je wilt."
+        ],
+        [
+          "Maakt de generator ook mijn hoofdwachtwoord?",
+          "Nee. Je hoofdwachtwoord bepaal je zelf en het wordt nergens opgeslagen."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Wachtwoordcontrole",
+      "short": "Vindt zwakke, hergebruikte wachtwoorden en accounts zonder 2FA.",
+      "metaTitle": "Wachtwoordcontrole voor je beveiliging | Open Password",
+      "metaDescription": "Open Password vindt zwakke wachtwoorden, hergebruikte wachtwoorden en accounts zonder 2FA in je kluis. Zo zie je welk account je als eerste moet versterken.",
+      "h1": "Vind de zwakke schakels.",
+      "lead": "Open Password vindt zwakke wachtwoorden, hergebruikte wachtwoorden en accounts zonder 2FA in je kluis.",
+      "sections": [
+        {
+          "h": "Zwakke wachtwoorden",
+          "p": "Korte of makkelijk te raden wachtwoorden worden als eerste geprobeerd. De controle zet ze op een rij en met de wachtwoordgenerator vervang je ze door een sterk wachtwoord."
+        },
+        {
+          "h": "Hergebruikte wachtwoorden",
+          "p": "Gebruik je hetzelfde wachtwoord voor meerdere accounts, dan raakt één lek meteen veel accounts. De controle toont accounts met hetzelfde wachtwoord bij elkaar."
+        },
+        {
+          "h": "Accounts zonder 2FA",
+          "p": "Accounts zonder tweestapsverificatie staan open als iemand je wachtwoord in handen krijgt. De controle markeert ook die accounts."
+        }
+      ],
+      "faq": [
+        [
+          "Stuurt de controle mijn wachtwoorden naar een server?",
+          "Achter Open Password zit geen server. Je kluis wordt op je apparaat versleuteld."
+        ],
+        [
+          "Wat doe ik na de controle?",
+          "Je kunt het best beginnen met het wijzigen van de wachtwoorden van de gemelde accounts en, waar mogelijk, 2FA in te schakelen."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Meerdere kluizen",
+      "short": "Houd een persoonlijke kluis en een teamkluis naast elkaar.",
+      "metaTitle": "Persoonlijke kluis en teamkluis | Open Password",
+      "metaDescription": "Open Password houdt meerdere kluizen naast elkaar, zoals een persoonlijke kluis en een teamkluis. Elke kluis staat in zijn eigen opslag.",
+      "h1": "Een persoonlijke kluis en een teamkluis.",
+      "lead": "Gebruik meerdere kluizen naast elkaar. Elke kluis heeft een eigen opslag en staat los van de andere.",
+      "sections": [
+        {
+          "h": "Gescheiden houden, samen gebruiken",
+          "p": "Wil je werkaccounts gescheiden houden van persoonlijke accounts, maak dan een aparte kluis aan. Je gebruikt ze allemaal vanuit dezelfde app, maar ze lopen niet door elkaar."
+        },
+        {
+          "h": "Elke kluis in zijn eigen opslag",
+          "p": "Je persoonlijke kluis kan in deze browser staan, terwijl je teamkluis in een gedeelde GitHub-repository of op een WebDAV-server staat. Voor elke kluis beslis je apart waar hij staat."
+        },
+        {
+          "h": "Dezelfde versleuteling",
+          "p": "Welke kluis het ook is, alles wat naar de opslag gaat, wordt eerst op je apparaat versleuteld."
+        }
+      ],
+      "faq": [
+        [
+          "Hoeveel kluizen kan ik aanmaken?",
+          "Je kunt meerdere kluizen naast elkaar gebruiken. Elke kluis staat in zijn eigen opslag."
+        ],
+        [
+          "Hoe deel ik een teamkluis?",
+          "Je kunt de teamkluis bewaren in een opslag waar het team bij kan, bijvoorbeeld een privérepository op GitHub of GitLab."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Importeren en exporteren",
+      "short": "Stap over van Bitwarden, Proton Pass, Chrome en Edge.",
+      "metaTitle": "Wachtwoorden importeren en exporteren | Open Password",
+      "metaDescription": "Open Password importeert uit Bitwarden, Proton Pass, Chrome en Edge en exporteert als CSV of JSON. Overstappen naar een andere wachtwoordbeheerder duurt minuten.",
+      "h1": "Overstappen kost een minuut.",
+      "lead": "Open Password importeert uit Bitwarden, Proton Pass, Chrome en Edge en exporteert als CSV of JSON.",
+      "sections": [
+        {
+          "h": "Ondersteunde bronnen",
+          "p": "Het bestand dat je uit Bitwarden, Proton Pass, Chrome of Edge exporteert, kun je in Open Password importeren. Voor elke bron hebben we een eigen overstapgids."
+        },
+        {
+          "h": "Je zit nergens aan vast",
+          "p": "Je kunt je kluis op elk moment als CSV of JSON exporteren. Je gegevens blijven altijd van jou."
+        },
+        {
+          "h": "Let op het geëxporteerde bestand",
+          "p": "Geëxporteerde bestanden zijn meestal niet versleuteld. Verwijder het bestand zodra het importeren klaar is."
+        }
+      ],
+      "faq": [
+        [
+          "Uit welke apps kan ik importeren?",
+          "Bitwarden, Proton Pass, Chrome en Edge."
+        ],
+        [
+          "In welke indelingen kan ik exporteren?",
+          "CSV of JSON."
+        ]
+      ]
+    }
+  ]
+}

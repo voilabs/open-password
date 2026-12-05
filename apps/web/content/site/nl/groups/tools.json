@@ -1,0 +1,279 @@
+{
+  "slug": "tools",
+  "title": "Tools",
+  "menuIntro": "Probeer en test authenticatiesystemen in je browser.",
+  "metaTitle": "Gratis tools voor het testen van authenticatie | Open Password",
+  "metaDescription": "WebAuthn passkey-tester, TOTP- en HOTP-codegenerators, JWT-decoder, PKCE-generator, PBKDF2-sleutelafleiding, wachtwoordsterkte en Basic Auth-tools. Alles werkt in je browser, er wordt niets verstuurd.",
+  "h1": "Test authenticatie.",
+  "lead": "Van passkeys tot TOTP, van JWT tot PKCE: probeer authenticatiesystemen een voor een. Elke tool werkt in je browser en niets wat je invoert gaat naar een server.",
+  "items": [
+    {
+      "slug": "webauthn-passkey-tester",
+      "title": "WebAuthn passkey-tester",
+      "short": "Maak een passkey aan, log in en bekijk het antwoord veld voor veld.",
+      "metaTitle": "WebAuthn passkey-testtool: probeer registratie en inloggen | Open Password",
+      "metaDescription": "Maak een passkey aan met WebAuthn in je browser en log ermee in. Bekijk direct clientDataJSON, authenticatorData-vlaggen, het algoritme en de teller.",
+      "h1": "Test je passkey.",
+      "lead": "Maak een passkey aan op je apparaat en log er daarna mee in. De tool decodeert het antwoord van je browser en legt elk veld uit.",
+      "sections": [
+        {
+          "h": "Registratie: navigator.credentials.create",
+          "p": "Bij registratie genereert de site een willekeurige challenge en vraagt de browser de authenticator op je apparaat om een nieuw sleutelpaar. De privésleutel blijft op het apparaat; alleen de publieke sleutel en ondertekende gegevens gaan naar de site."
+        },
+        {
+          "h": "Inloggen: navigator.credentials.get",
+          "p": "Bij het inloggen stuurt de site een nieuwe challenge en ondertekent de authenticator die met de privésleutel. De site controleert de handtekening met de publieke sleutel die bij de registratie is ontvangen. Er komt in geen enkele stap een wachtwoord aan te pas."
+        },
+        {
+          "h": "Wat de vlaggen betekenen",
+          "p": "In authenticatorData betekent UP dat de gebruiker aanwezig is, UV dat de identiteit is geverifieerd (vingerafdruk, pincode) en BE en BS dat de passkey kan worden geback-upt en is geback-upt, dus gesynchroniseerd."
+        }
+      ],
+      "faq": [
+        [
+          "Stuurt deze tool mijn passkey ergens naartoe?",
+          "Nee. Registratie en inloggen vinden volledig plaats in je browser, en de antwoorden worden alleen op deze pagina gedecodeerd. Er vindt geen verificatie aan de serverkant plaats."
+        ],
+        [
+          "Hoe verwijder ik de test-passkey die ik heb aangemaakt?",
+          "Je kunt hem verwijderen op de plek waar je hem hebt opgeslagen: in de wachtwoordinstellingen van je browser, de wachtwoordbeheerder van je telefoon of je Open Password-kluis."
+        ],
+        [
+          "Waarom krijg ik een foutmelding?",
+          "WebAuthn werkt alleen via HTTPS of op localhost. Als je de handeling annuleert of je apparaat geen authenticator heeft, zie je een NotAllowedError."
+        ]
+      ]
+    },
+    {
+      "slug": "totp-generator",
+      "title": "TOTP-codegenerator",
+      "short": "Genereer en controleer een 6-cijferige 2FA-code op basis van een geheime sleutel.",
+      "metaTitle": "TOTP-codegenerator en testtool (RFC 6238) | Open Password",
+      "metaDescription": "Genereer een TOTP-code uit een Base32-geheime sleutel of een otpauth://-link. Pas de periode, het aantal cijfers en het algoritme aan en controleer een code. Werkt in je browser.",
+      "h1": "Genereer 2FA-codes.",
+      "lead": "Voer een geheime sleutel in en de tool genereert een TOTP-code die elke 30 seconden vernieuwt. Ideaal om je eigen 2FA-instelling te testen.",
+      "sections": [
+        {
+          "h": "Hoe TOTP werkt",
+          "p": "TOTP combineert de geheime sleutel met het nummer van het huidige tijdvenster via HMAC en kort het resultaat in tot 6 cijfers. Je telefoon en de server kennen dezelfde sleutel en dezelfde tijd, dus komen ze op dezelfde code uit."
+        },
+        {
+          "h": "otpauth://-links",
+          "p": "De QR-code die je scant bij het instellen van 2FA is eigenlijk een otpauth://-link. Die bevat de geheime sleutel, de accountnaam, het aantal cijfers en de periode. De tool kan deze link rechtstreeks lezen."
+        },
+        {
+          "h": "Bescherm je geheime sleutel",
+          "p": "Iedereen die de geheime sleutel kent, kan jouw codes genereren. Deze tool stuurt de sleutel nergens naartoe, maar bewaar de sleutels van je echte accounts alleen in een kluis die je vertrouwt."
+        }
+      ],
+      "faq": [
+        [
+          "Waarom komt mijn code niet overeen met die op mijn telefoon?",
+          "Meestal lopen de klokken op de apparaten niet gelijk. Controleer ook of het algoritme, het aantal cijfers en de periode overeenkomen met de instelling."
+        ],
+        [
+          "Welke algoritmen worden ondersteund?",
+          "SHA-1, SHA-256 en SHA-512. De meeste sites gebruiken SHA-1, 6 cijfers en 30 seconden."
+        ]
+      ]
+    },
+    {
+      "slug": "hotp-generator",
+      "title": "HOTP-codegenerator",
+      "short": "Genereer op tellers gebaseerde eenmalige codes.",
+      "metaTitle": "HOTP-codegenerator (RFC 4226) | Open Password",
+      "metaDescription": "Genereer een HOTP-code uit een geheime sleutel en een tellerwaarde, en bekijk de volgende codes. Test op tellers gebaseerde eenmalige wachtwoorden in je browser.",
+      "h1": "Genereer codes met een teller.",
+      "lead": "HOTP gebruikt een teller in plaats van tijd. Voer de sleutel en de teller in, en de tool toont de code voor die teller en de volgende paar codes.",
+      "sections": [
+        {
+          "h": "Het verschil tussen HOTP en TOTP",
+          "p": "TOTP verandert elke 30 seconden. HOTP is afhankelijk van een teller die bij elk gebruik oploopt, en een code blijft geldig totdat je hem gebruikt."
+        },
+        {
+          "h": "Het synchronisatievenster",
+          "p": "Elke keer dat het apparaat een code genereert, loopt de teller op, maar als de code niet wordt gebruikt, kan de server achterlopen. Daarom accepteren servers meestal ook de volgende paar tellers."
+        },
+        {
+          "h": "Waar het wordt gebruikt",
+          "p": "Tegenwoordig kom je HOTP vooral tegen bij hardwaresleutels en sommige bedrijfssystemen. Het algoritme zelf vormt ook de basis van TOTP."
+        }
+      ],
+      "faq": [
+        [
+          "Is HOTP of TOTP veiliger?",
+          "Beide gebruiken dezelfde HMAC-basis. TOTP-codes verlopen snel, waardoor een gestolen code maar korter bruikbaar is."
+        ],
+        [
+          "Waarom doet de teller ertoe?",
+          "De code wordt volledig afgeleid uit de sleutel en de teller. Dezelfde teller geeft altijd dezelfde code."
+        ]
+      ]
+    },
+    {
+      "slug": "jwt-decoder",
+      "title": "JWT-decoder",
+      "short": "Lees de header, payload en vervaldatum van een token.",
+      "metaTitle": "JWT-decoder en HS256-handtekeningcontrole | Open Password",
+      "metaDescription": "Decodeer de header en payload van een JSON Web Token, zet exp, iat en nbf om in leesbare datums en verifieer een HS256-handtekening met een geheime sleutel. Het token wordt nergens naartoe gestuurd.",
+      "h1": "Open en lees een JWT.",
+      "lead": "Plak een JSON Web Token en bekijk de header, payload en handtekening afzonderlijk. Tijdstempels worden omgezet in leesbare datums en je kunt desgewenst de HS256-handtekening verifiëren.",
+      "sections": [
+        {
+          "h": "Drie delen, twee punten",
+          "p": "Een JWT bestaat uit drie Base64URL-delen, gescheiden door punten: de header bevat het algoritme, de payload bevat de claims en het laatste deel bevat de handtekening over de eerste twee."
+        },
+        {
+          "h": "De payload is niet versleuteld",
+          "p": "De payload van een JWT is alleen gecodeerd, niet versleuteld. Iedereen die het token in handen krijgt, kan het lezen, dus zet er nooit wachtwoorden of geheimen in."
+        },
+        {
+          "h": "Tijden en de handtekening",
+          "p": "exp geeft aan wanneer het token verloopt, iat wanneer het is uitgegeven en nbf vanaf wanneer het geldig is. Vertrouw nooit een token zonder de handtekening te verifiëren."
+        }
+      ],
+      "faq": [
+        [
+          "Gaat mijn token naar een server?",
+          "Nee. Decoderen en handtekeningverificatie gebeuren in je browser, met de Web Crypto API."
+        ],
+        [
+          "Welke handtekeningen kan ik verifiëren?",
+          "Deze tool verifieert HS256-, HS384- en HS512-handtekeningen met een geheime sleutel. Voor handtekeningen met een publieke sleutel, zoals RS256, wordt de payload alleen gedecodeerd."
+        ]
+      ]
+    },
+    {
+      "slug": "pkce-generator",
+      "title": "OAuth PKCE-generator",
+      "short": "Genereer een code_verifier en een S256 code_challenge.",
+      "metaTitle": "OAuth 2.0 PKCE code verifier- en challenge-generator | Open Password",
+      "metaDescription": "Genereer een PKCE code_verifier en S256 code_challenge voor OAuth 2.0 en OpenID Connect. Met een voorbeeld-autorisatie-URL, in je browser.",
+      "h1": "Genereer een PKCE-paar.",
+      "lead": "Genereer met één klik het code_verifier- en code_challenge-paar dat je nodig hebt bij het testen van een OAuth-flow, en zie hoe het in het autorisatieverzoek wordt opgenomen.",
+      "sections": [
+        {
+          "h": "Wat PKCE oplost",
+          "p": "PKCE voorkomt dat iemand die de autorisatiecode onderschept deze kan gebruiken. De app genereert eerst een geheime verifier en zet alleen de hash ervan in het verzoek."
+        },
+        {
+          "h": "De S256-transformatie",
+          "p": "De code_challenge is de Base64URL-vorm van de SHA-256-hash van de code_verifier. Bij het inwisselen van de code stuurt de app de verifier zelf mee, en de server controleert of de hash overeenkomt."
+        },
+        {
+          "h": "Voor elk verzoek een nieuw paar",
+          "p": "De verifier moet voor elk autorisatieverzoek opnieuw en willekeurig worden gegenereerd. Deze tool genereert hem met cryptografische willekeur, tussen 43 en 128 tekens lang."
+        }
+      ],
+      "faq": [
+        [
+          "Waarom S256 in plaats van de plain-methode?",
+          "Bij de plain-methode is de challenge de verifier zelf en onderweg zichtbaar. S256 moet in elk geval de voorkeur krijgen."
+        ],
+        [
+          "Is PKCE alleen voor mobiele apps?",
+          "Nee. Huidige OAuth-aanbevelingen adviseren PKCE voor alle clients, inclusief server-side apps die een client secret hebben."
+        ]
+      ]
+    },
+    {
+      "slug": "pbkdf2-key-derivation",
+      "title": "PBKDF2-sleutelafleiding",
+      "short": "Leid een sleutel af uit een wachtwoord en meet het effect van ronden.",
+      "metaTitle": "PBKDF2-sleutelafleiding en snelheidstest | Open Password",
+      "metaDescription": "Leid een PBKDF2-HMAC-SHA256-sleutel af uit een wachtwoord, salt en aantal ronden. Meet hoe lang 600.000 ronden duren op je apparaat en zie hoeveel dit een aanvaller vertraagt.",
+      "h1": "Voel het aantal ronden.",
+      "lead": "Voer een wachtwoord en een salt in en kies het aantal ronden. De tool leidt de sleutel af en meet hoe lang dat op je apparaat duurt. Open Password doet dit met 600.000 ronden wanneer het je kluis opent.",
+      "sections": [
+        {
+          "h": "Waarom traag goed is",
+          "p": "PBKDF2 herhaalt bewust hetzelfde werk heel vaak. Jij merkt er weinig van wanneer je je kluis opent, maar voor een aanvaller die miljoenen wachtwoorden probeert wordt elke gok kostbaar."
+        },
+        {
+          "h": "Wat de salt doet",
+          "p": "Een salt zorgt ervoor dat hetzelfde wachtwoord in elke kluis een andere sleutel oplevert. Daardoor zijn vooraf berekende tabellen nutteloos."
+        },
+        {
+          "h": "Ronden alleen zijn niet genoeg",
+          "p": "Ronden vertragen een aanval, maar kunnen een zwak hoofdwachtwoord niet redden. Een lang, niet te raden hoofdwachtwoord is altijd de eerste verdedigingslinie."
+        }
+      ],
+      "faq": [
+        [
+          "Hoeveel ronden moet ik gebruiken?",
+          "OWASP raadt minimaal 600.000 ronden aan voor PBKDF2-HMAC-SHA256. Open Password gebruikt dit aantal ook."
+        ],
+        [
+          "Moet ik mijn echte hoofdwachtwoord testen met deze tool?",
+          "Dat is niet nodig. Hoewel de tool niets verstuurt, is het een goede gewoonte om nooit je echte wachtwoorden in testtools in te voeren."
+        ]
+      ]
+    },
+    {
+      "slug": "password-strength-checker",
+      "title": "Wachtwoordsterktechecker",
+      "short": "Meet hoe sterk en bestand tegen aanvallen een wachtwoord is.",
+      "metaTitle": "Wachtwoordsterktechecker: hoe veilig is je wachtwoord? | Open Password",
+      "metaDescription": "Controleer de lengte, tekenvariatie, herhalingen en bekende patronen van een wachtwoord en bekijk de geschatte kraaktijd. Het wachtwoord verlaat je browser nooit.",
+      "h1": "Hoe sterk is je wachtwoord?",
+      "lead": "Typ een wachtwoord in en de tool controleert de lengte, variatie in tekens, herhaalde en opeenvolgende tekens en bekende patronen.",
+      "sections": [
+        {
+          "h": "Lengte komt op de eerste plaats",
+          "p": "Elk extra teken vermenigvuldigt het aantal mogelijkheden dat geprobeerd moet worden. Een willekeurig wachtwoord van 16 tekens is veel sterker dan een ingewikkeld wachtwoord van 8 tekens."
+        },
+        {
+          "h": "Patronen verlagen de sterkte",
+          "p": "123456, qwerty, jaartallen en herhaalde letters zijn de eerste dingen die aanvallers proberen. De tool spoort deze patronen op en verlaagt de score."
+        },
+        {
+          "h": "Het beste: onthoud het niet",
+          "p": "Echt sterke wachtwoorden zijn willekeurig en niet te onthouden. Een wachtwoordbeheerder genereert en bewaart voor elke site een apart willekeurig wachtwoord."
+        }
+      ],
+      "faq": [
+        [
+          "Wordt het wachtwoord dat ik typ ergens naartoe gestuurd?",
+          "Nee. Alle controles worden uitgevoerd op deze pagina, in je browser."
+        ],
+        [
+          "Is de kraaktijd exact?",
+          "Nee, het is een grove schatting. De werkelijke tijd hangt af van de hardware van de aanvaller en van hoe de site het wachtwoord opslaat."
+        ]
+      ]
+    },
+    {
+      "slug": "basic-auth-generator",
+      "title": "Basic Auth-header",
+      "short": "Genereer een Authorization-header uit een gebruikersnaam en wachtwoord.",
+      "metaTitle": "HTTP Basic Auth-headergenerator en -decoder | Open Password",
+      "metaDescription": "Genereer een HTTP Basic Authorization-header uit een gebruikersnaam en wachtwoord, of decodeer een bestaande header. Met een curl-voorbeeld, in je browser.",
+      "h1": "Stel een Basic Auth-header samen.",
+      "lead": "Voer een gebruikersnaam en wachtwoord in en de tool geeft je de Authorization-header en een kant-en-klaar curl-commando. Je kunt ook een bestaande header plakken en decoderen.",
+      "sections": [
+        {
+          "h": "Eenvoudig, maar niet versleuteld",
+          "p": "Basic Auth voegt de gebruikersnaam en het wachtwoord samen met een dubbele punt en codeert ze in Base64. Base64 is geen versleuteling: iedereen die de header ziet kan dit terugdraaien."
+        },
+        {
+          "h": "Alleen via HTTPS",
+          "p": "Daarom mag Basic Auth alleen via een HTTPS-verbinding worden gebruikt. Anders kan het wachtwoord als platte tekst op het netwerk worden gelezen."
+        },
+        {
+          "h": "Waar je het tegenkomt",
+          "p": "Testomgevingen, interne tools, sommige API's en WebDAV-servers gebruiken Basic Auth. Gebruik waar mogelijk een app-specifiek wachtwoord of een token in plaats van je eigen wachtwoord."
+        }
+      ],
+      "faq": [
+        [
+          "Mag een gebruikersnaam een dubbele punt bevatten?",
+          "Nee. Basic Auth splitst op de eerste dubbele punt, dus een gebruikersnaam mag er geen bevatten. Een wachtwoord wel."
+        ],
+        [
+          "Geven niet-ASCII-tekens problemen?",
+          "De tool codeert de tekst als UTF-8. De meeste moderne servers lezen dit correct."
+        ]
+      ]
+    }
+  ]
+}

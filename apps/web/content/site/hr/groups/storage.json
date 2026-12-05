@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Pohrana",
+  "menuIntro": "Vi birate gdje vaš trezor živi.",
+  "metaTitle": "Odaberite gdje se čuva vaš trezor | Open Password",
+  "metaDescription": "Open Password može čuvati vaš trezor u ovom pregledniku, u vašem privatnom GitHub ili GitLab repozitoriju, na vlastitom WebDAV poslužitelju kao što su Nextcloud ili Synology, ili u desktop aplikaciji.",
+  "h1": "Vi birate gdje vaš trezor živi.",
+  "lead": "Što god odabrali, tamo idu samo šifrirane datoteke.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "U ovom pregledniku",
+      "short": "Ne ide nigdje. Trezor ostaje u ovom pregledniku.",
+      "metaTitle": "Pohranite svoj trezor u pregledniku | Open Password",
+      "metaDescription": "Open Password može čuvati vaš trezor samo u ovom pregledniku. Trezor se ne šalje nigdje i ostaje šifriran na vašem uređaju.",
+      "h1": "Vaš trezor, samo u ovom pregledniku.",
+      "lead": "Najjednostavnija opcija: vaš trezor ne ide nigdje i ostaje u ovom pregledniku, šifriran.",
+      "sections": [
+        {
+          "h": "Ništa za postavljanje",
+          "p": "Ne trebate zaseban račun, repozitorij ni poslužitelj. Čim instalirate proširenje i postavite glavnu lozinku, vaš se trezor stvara u ovom pregledniku."
+        },
+        {
+          "h": "Za koga je ovo?",
+          "p": "Ako radite na jednom računalu u jednom pregledniku, ovo je najjednostavnija opcija."
+        },
+        {
+          "h": "Možete se premjestiti kasnije",
+          "p": "Ako kasnije poželite koristiti svoj trezor na drugim uređajima, možete ga izvesti i prebaciti se na drugu pohranu."
+        }
+      ],
+      "faq": [
+        [
+          "Sinkronizira li se trezor u pregledniku s drugim uređajima?",
+          "Uz ovu opciju trezor ostaje samo u ovom pregledniku. Za više uređaja možete odabrati repozitorij ili WebDAV poslužitelj."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub ili GitLab",
+      "short": "Čuvajte ga u vlastitom privatnom repozitoriju.",
+      "metaTitle": "Pohranite svoj trezor lozinki na GitHub ili GitLab | Open Password",
+      "metaDescription": "Open Password može čuvati vaš trezor u vašem privatnom GitHub ili GitLab repozitoriju. U repozitorij se šalju samo šifrirane datoteke.",
+      "h1": "Vaš trezor, u vašem vlastitom repozitoriju.",
+      "lead": "Čuvajte svoj trezor u vlastitom privatnom GitHub ili GitLab repozitoriju. Tamo idu samo šifrirane datoteke.",
+      "sections": [
+        {
+          "h": "Mjesto koje već koristite",
+          "p": "Mnogi razvojni programeri već koriste GitHub ili GitLab. Čuvanje trezora u privatnom repozitoriju omogućuje vam prijenos između uređaja bez oslanjanja na zasebnu uslugu."
+        },
+        {
+          "h": "Samo šifrirane datoteke u repozitoriju",
+          "p": "Sve što se šalje u repozitorij najprije se šifrira na vašem uređaju. Čak ni netko s pristupom repozitoriju ne može pročitati sadržaj."
+        },
+        {
+          "h": "Provjerite je li repozitorij privatan",
+          "p": "Iako su datoteke šifrirane, preporučujemo da svoj trezor čuvate u privatnom repozitoriju."
+        }
+      ],
+      "faq": [
+        [
+          "Može li netko s pristupom repozitoriju vidjeti moje lozinke?",
+          "Ne. U repozitorij se šalju samo datoteke šifrirane algoritmom AES-256-GCM na vašem uređaju."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "Vaš vlastiti WebDAV poslužitelj",
+      "short": "Na vlastitom poslužitelju, kao što su Nextcloud ili Synology.",
+      "metaTitle": "Pohranite svoj trezor lozinki na Nextcloud ili Synology | Open Password",
+      "metaDescription": "Open Password može čuvati vaš trezor na vašem WebDAV poslužitelju, kao što su Nextcloud ili Synology. Na poslužitelj se šalju samo šifrirane datoteke.",
+      "h1": "Vaš trezor, na vašem vlastitom poslužitelju.",
+      "lead": "Koristite vlastiti WebDAV poslužitelj, kao što su Nextcloud ili Synology. Vaš trezor ostaje potpuno pod vašom kontrolom.",
+      "sections": [
+        {
+          "h": "Što je WebDAV?",
+          "p": "WebDAV je uobičajen standard za čitanje i pisanje datoteka na poslužitelju. Mnogi sustavi, uključujući Nextcloud i Synology, podržavaju ga."
+        },
+        {
+          "h": "Vaš hardver, vaša pravila",
+          "p": "Vaš trezor ostaje na vašem vlastitom poslužitelju, pa ne ovisite o infrastrukturi treće tvrtke."
+        },
+        {
+          "h": "Samo šifrirane datoteke na poslužitelju",
+          "p": "Čak i na vašem vlastitom poslužitelju, sve što se tamo šalje najprije se šifrira na vašem uređaju."
+        }
+      ],
+      "faq": [
+        [
+          "S kojim WebDAV poslužiteljima radi?",
+          "S poslužiteljima koji podržavaju WebDAV, kao što su Nextcloud i Synology."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Desktop aplikacija",
+      "short": "Čuvajte ga u aplikaciji na svojem računalu.",
+      "metaTitle": "Trezor lozinki na računalu | Open Password",
+      "metaDescription": "Open Password može čuvati vaš trezor u desktop aplikaciji na vašem računalu. Trezor ostaje šifriran na vašem uređaju.",
+      "h1": "Vaš trezor, na vašem računalu.",
+      "lead": "Čuvajte svoj trezor u desktop aplikaciji Open Password na svojem računalu.",
+      "sections": [
+        {
+          "h": "Na vašem računalu, šifriran",
+          "p": "Desktop aplikacija sprema vaš trezor na vaše računalo. Kao i uvijek, trezor se šifrira na vašem uređaju."
+        },
+        {
+          "h": "Neovisan o pregledniku",
+          "p": "Vaš trezor nije vezan uz jedan preglednik. Živi u aplikaciji na vašem računalu."
+        },
+        {
+          "h": "Uz vaše druge trezore",
+          "p": "Svoj desktop trezor možete koristiti zajedno s trezorima pohranjenima u drugoj pohrani."
+        }
+      ],
+      "faq": [
+        [
+          "Košta li desktop aplikacija išta?",
+          "Ne. Open Password je besplatan i otvorenog koda."
+        ]
+      ]
+    }
+  ]
+}

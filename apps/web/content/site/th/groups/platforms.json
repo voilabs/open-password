@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "แพลตฟอร์ม",
+  "menuIntro": "ในเบราว์เซอร์ บนโทรศัพท์ บนคอมพิวเตอร์ของคุณ",
+  "metaTitle": "แพลตฟอร์ม: เบราว์เซอร์, Android, iOS, เดสก์ท็อป | Open Password",
+  "metaDescription": "Open Password ทำงานเป็นส่วนขยายของ Chrome, Edge และ Brave รวมถึงแอป Android และ iOS และแอปเดสก์ท็อป รองรับ 52 ภาษา",
+  "h1": "อยู่กับคุณทุกที่",
+  "lead": "ส่วนขยายของ Chrome, Edge และ Brave แอป Android และ iOS และแอปเดสก์ท็อป รองรับ 52 ภาษา",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "ส่วนขยายเบราว์เซอร์",
+      "short": "สำหรับ Chrome, Edge และ Brave",
+      "metaTitle": "ส่วนขยายตัวจัดการรหัสผ่านสำหรับ Chrome, Edge และ Brave | Open Password",
+      "metaDescription": "ส่วนขยายเบราว์เซอร์ Open Password ใช้งานได้ใน Chrome, Edge และ Brave ช่วยกรอกบัญชีของคุณบนหน้าเข้าสู่ระบบและแนะนำรหัสผ่านที่แข็งแกร่งในแบบฟอร์มสมัครสมาชิก",
+      "h1": "ในเบราว์เซอร์ของคุณ ทุกการเข้าสู่ระบบ",
+      "lead": "ส่วนขยาย Open Password ใช้งานได้ใน Chrome, Edge และ Brave",
+      "sections": [
+        {
+          "h": "บนหน้าเข้าสู่ระบบและสมัครสมาชิก",
+          "p": "บนหน้าเข้าสู่ระบบ ส่วนขยายจะกรอกบัญชีของคุณด้วยการ์ดขนาดเล็กและเสนอให้บันทึกการเข้าสู่ระบบใหม่ ส่วนในแบบฟอร์มสมัครสมาชิกจะแนะนำรหัสผ่านที่แข็งแกร่งให้"
+        },
+        {
+          "h": "พาสคีย์และ 2FA",
+          "p": "ส่วนขยายสามารถสร้างพาสคีย์และใช้เข้าสู่ระบบได้ และยังเพิ่มรหัส 2FA จาก QR code บนหน้าเว็บได้โดยตรงอีกด้วย"
+        },
+        {
+          "h": "ที่เก็บตู้เซฟของคุณ",
+          "p": "ด้วยส่วนขยายนี้ คุณสามารถเก็บตู้เซฟไว้ในเบราว์เซอร์นี้เท่านั้น ในที่เก็บส่วนตัว หรือบนเซิร์ฟเวอร์ WebDAV ของคุณเองก็ได้"
+        }
+      ],
+      "faq": [
+        [
+          "รองรับ Firefox ไหม",
+          "ในขณะนี้ส่วนขยายรองรับสำหรับ Chrome, Edge และ Brave"
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "ปลดล็อกด้วยลายนิ้วมือและเชื่อมต่อกับการกรอกอัตโนมัติ",
+      "metaTitle": "ตัวจัดการรหัสผ่าน Android | Open Password",
+      "metaDescription": "แอป Open Password สำหรับ Android ปลดล็อกด้วยลายนิ้วมือและเชื่อมต่อกับการกรอกอัตโนมัติของโทรศัพท์ ฟรีและโอเพนซอร์ส",
+      "h1": "แตะครั้งเดียวบน Android",
+      "lead": "แอป Android ปลดล็อกด้วยลายนิ้วมือและเชื่อมต่อกับการกรอกอัตโนมัติของโทรศัพท์ของคุณ",
+      "sections": [
+        {
+          "h": "ปลดล็อกด้วยลายนิ้วมือ",
+          "p": "คุณเปิดตู้เซฟได้ด้วยลายนิ้วมือโดยไม่ต้องพิมพ์รหัสผ่านหลักทุกครั้ง"
+        },
+        {
+          "h": "กรอกอัตโนมัติในแอปต่าง ๆ",
+          "p": "Open Password เชื่อมต่อกับการกรอกอัตโนมัติของโทรศัพท์ คุณจึงใช้ตู้เซฟเดียวกันบนหน้าจอเข้าสู่ระบบของแอปต่าง ๆ ได้"
+        },
+        {
+          "h": "ตู้เซฟเดียวกันบนทุกอุปกรณ์",
+          "p": "หากคุณเก็บตู้เซฟไว้ในที่เก็บส่วนตัวหรือบนเซิร์ฟเวอร์ WebDAV คุณสามารถใช้ตู้เซฟเดียวกันได้ทั้งบนคอมพิวเตอร์และโทรศัพท์"
+        }
+      ],
+      "faq": [
+        [
+          "แอป Android มีค่าใช้จ่ายไหม",
+          "ไม่มี แอปนี้ฟรีและเป็นโอเพนซอร์ส"
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "ปลดล็อกด้วย Face ID และเชื่อมต่อกับการกรอกอัตโนมัติ",
+      "metaTitle": "ตัวจัดการรหัสผ่าน iPhone | Open Password",
+      "metaDescription": "แอป Open Password สำหรับ iOS ปลดล็อกด้วย Face ID และเชื่อมต่อกับการกรอกอัตโนมัติของ iPhone ฟรีและโอเพนซอร์ส",
+      "h1": "ปลดล็อกด้วย Face ID บน iPhone",
+      "lead": "แอป iOS ปลดล็อกด้วย Face ID และเชื่อมต่อกับการกรอกอัตโนมัติของโทรศัพท์ของคุณ",
+      "sections": [
+        {
+          "h": "ปลดล็อกด้วย Face ID",
+          "p": "คุณเปิดตู้เซฟได้ด้วย Face ID โดยไม่ต้องพิมพ์รหัสผ่านหลักทุกครั้ง"
+        },
+        {
+          "h": "กรอกอัตโนมัติในแอปต่าง ๆ",
+          "p": "Open Password เชื่อมต่อกับการกรอกอัตโนมัติของ iPhone คุณจึงใช้ตู้เซฟเดียวกันได้ทั้งใน Safari และในแอปต่าง ๆ"
+        },
+        {
+          "h": "ตู้เซฟเดียวกันบนทุกอุปกรณ์",
+          "p": "หากคุณเก็บตู้เซฟไว้ในที่เก็บส่วนตัวหรือบนเซิร์ฟเวอร์ WebDAV คุณสามารถใช้ตู้เซฟเดียวกันได้ทั้งบนคอมพิวเตอร์และโทรศัพท์"
+        }
+      ],
+      "faq": [
+        [
+          "แอป iOS มีค่าใช้จ่ายไหม",
+          "ไม่มี แอปนี้ฟรีและเป็นโอเพนซอร์ส"
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "แอปเดสก์ท็อป",
+      "short": "เก็บตู้เซฟไว้บนคอมพิวเตอร์ของคุณ",
+      "metaTitle": "แอปตัวจัดการรหัสผ่านบนเดสก์ท็อป | Open Password",
+      "metaDescription": "แอปเดสก์ท็อป Open Password เก็บตู้เซฟไว้บนคอมพิวเตอร์ของคุณ ฟรี โอเพนซอร์ส และไม่ใช้เซิร์ฟเวอร์",
+      "h1": "บนคอมพิวเตอร์ของคุณ ตู้เซฟของคุณเอง",
+      "lead": "แอปเดสก์ท็อปเก็บตู้เซฟไว้บนคอมพิวเตอร์ของคุณ",
+      "sections": [
+        {
+          "h": "จัดเก็บบนคอมพิวเตอร์ของคุณ",
+          "p": "แอปเดสก์ท็อปเป็นตัวเลือกที่เก็บสำหรับตู้เซฟของคุณ โดยตู้เซฟจะอยู่บนคอมพิวเตอร์ของคุณแบบเข้ารหัส"
+        },
+        {
+          "h": "ใช้งานร่วมกับตู้เซฟอื่นได้",
+          "p": "คุณสามารถใช้ตู้เซฟบนเดสก์ท็อปเคียงข้างกับตู้เซฟที่เก็บไว้ในที่เก็บส่วนตัวหรือบนเซิร์ฟเวอร์ WebDAV ได้"
+        },
+        {
+          "h": "ฟรีและโอเพนซอร์ส",
+          "p": "แอปเดสก์ท็อปใช้สัญญาอนุญาต MIT เช่นกัน ไม่มีโฆษณา ไม่มีตัวติดตาม ไม่มีการเก็บข้อมูล"
+        }
+      ],
+      "faq": [
+        [
+          "แอปเดสก์ท็อปมีค่าใช้จ่ายไหม",
+          "ไม่มี แอปนี้ฟรีและเป็นโอเพนซอร์ส"
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

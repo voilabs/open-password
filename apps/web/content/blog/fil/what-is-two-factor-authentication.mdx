@@ -1,0 +1,36 @@
+---
+title: "Ano ang two-factor authentication (2FA)? Bakit mo ito dapat i-on ngayon"
+description: "Pinoprotektahan ng 2FA ang iyong account kahit na mag-leak ang iyong password. Paano gumagana ang mga verification code, SMS laban sa mga authenticator app, at bakit mahalaga ang mga recovery code."
+date: 2026-11-19
+tags: [2fa, seguridad, gabay]
+---
+
+Nagli-leak ang mga password. Nanakaw ang database ng isang site, o na-type mo ang iyong password sa isang pekeng pahina. Ang two-factor authentication (2FA) ang pangalawang kandado na pumapasok doon: kahit na lumabas na ang iyong password, walang makakapasok sa iyong account kung wala ang pangalawang hakbang.
+
+## Paano gumagana ang 2FA?
+
+Kapag nag-sign in ka, hihilingin ang pangalawang patunay bukod sa iyong password. Ang pinakakaraniwang anyo ay isang **anim na digit na code** na nagbabago bawat 30 segundo. Nagmumula ang mga code na ito sa pamantayang tinatawag na TOTP: habang nagse-set up, may ibinabahaging secret key sa pagitan ng site at ng iyong app (karaniwan sa pamamagitan ng QR code). Pagkatapos nito, kinakalkula ng magkabilang panig ang parehong code mula sa key na iyon at sa kasalukuyang oras.
+
+## SMS o isang authenticator app?
+
+- Mas mabuti ang mga **SMS code** kaysa sa wala, ngunit maaaring mailipat sa ibang tao ang numero ng iyong telepono sa pamamagitan ng SIM-swap fraud.
+- Gumagawa ang mga **authenticator app** (TOTP) ng mga code sa iyong telepono o sa iyong password manager; walang dumadaan sa network, kaya mas ligtas ang mga ito.
+- Ang mga **passkey at security key** ang mga opsyong pinakalumalaban sa phishing.
+
+<Callout>
+Hangga't maaari, gumamit ng authenticator app o passkey sa halip na SMS.
+</Callout>
+
+## Huwag kalimutan ang mga recovery code
+
+Kapag na-on mo ang 2FA, karaniwang binibigyan ka ng mga site ng isang set ng mga **recovery code**. Kung mawala mo ang iyong telepono, makakapasok ka ulit sa iyong account gamit ang mga ito. Itago ang mga ito sa ligtas na lugar; magandang lugar ang mga secure note ng iyong password manager.
+
+## 2FA gamit ang Open Password
+
+Itinatago ng Open Password ang iyong mga 2FA code at maaari pa itong idagdag mula sa QR code sa pahina, kaya hindi mo na kailangang ilabas ang iyong telepono at i-scan ito gamit ang hiwalay na app. Nakatago ang mga code katabi ng account na kinabibilangan nila, gamit ang parehong encryption. Hinahanap din ng pagsusuri sa kalusugan ng password ang mga account na walang naka-on na 2FA.
+
+## Buod
+
+1. I-on ang 2FA para sa iyong mahahalagang account (email, bangko, trabaho) ngayon.
+2. Mas piliin ang authenticator app o passkey kaysa sa SMS.
+3. Itago sa ligtas na lugar ang iyong mga recovery code.

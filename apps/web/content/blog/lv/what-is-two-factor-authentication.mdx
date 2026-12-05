@@ -1,0 +1,36 @@
+---
+title: "Kas ir divpakāpju autentifikācija (2FA)? Kāpēc to vajadzētu ieslēgt jau šodien"
+description: "2FA aizsargā jūsu kontu pat tad, ja parole noplūst. Kā darbojas verifikācijas kodi, SMS pret autentifikatora lietotnēm un kāpēc atkopšanas kodi ir tik svarīgi."
+date: 2026-11-19
+tags: [2fa, drošība, ceļvedis]
+---
+
+Paroles mēdz noplūst. Tiek nozagta kādas vietnes datubāze, vai arī jūs nejauši ievadāt paroli viltotā lapā. Divpakāpju autentifikācija (2FA) ir otrā slēdzene, kas nostrādā šādā brīdī: pat ja jūsu parole ir zināma citiem, neviens netiek jūsu kontā bez otrā soļa.
+
+## Kā darbojas 2FA?
+
+Kad pierakstāties, papildus parolei tiek pieprasīts otrs apstiprinājums. Visizplatītākais veids ir **sešciparu kods**, kas mainās ik pēc 30 sekundēm. Šie kodi rodas pēc standarta ar nosaukumu TOTP: iestatīšanas laikā starp vietni un jūsu lietotni tiek koplietota slepena atslēga (parasti ar QR kodu). Pēc tam abas puses no šīs atslēgas un pašreizējā laika aprēķina vienu un to pašu kodu.
+
+## SMS vai autentifikatora lietotne?
+
+- **SMS kodi** ir labāk nekā nekas, taču jūsu tālruņa numuru var pārņemt cita persona, izmantojot SIM kartes apmaiņas krāpšanu.
+- **Autentifikatora lietotnes** (TOTP) ģenerē kodus jūsu tālrunī vai paroļu pārvaldniekā; tīklā nekas netiek pārraidīts, tāpēc tās ir drošākas.
+- **Piekļuves atslēgas un drošības atslēgas** ir visnoturīgākās pret pikšķerēšanu.
+
+<Callout>
+Kur vien iespējams, SMS vietā izmantojiet autentifikatora lietotni vai piekļuves atslēgu.
+</Callout>
+
+## Neaizmirstiet par atkopšanas kodiem
+
+Ieslēdzot 2FA, vietnes parasti izsniedz **atkopšanas kodus**. Ja pazaudēsiet tālruni, tie ļaus jums atgūt piekļuvi kontam. Glabājiet tos drošā vietā — jūsu paroļu pārvaldnieka drošās piezīmes ir tam piemērota vieta.
+
+## 2FA ar Open Password
+
+Open Password glabā jūsu 2FA kodus un pat spēj tos pievienot tieši no lapā redzamā QR koda, tāpēc jums nav jāņem rokās tālrunis un jāskenē kods ar atsevišķu lietotni. Kodi atrodas blakus attiecīgajam kontam ar tādu pašu šifrēšanu. Paroļu drošības pārbaude arī atrod kontus, kuriem 2FA nav ieslēgta.
+
+## Kopsavilkums
+
+1. Ieslēdziet 2FA saviem svarīgākajiem kontiem (e-pastam, bankai, darbam) jau šodien.
+2. Dodiet priekšroku autentifikatora lietotnei vai piekļuves atslēgai, nevis SMS.
+3. Glabājiet savus atkopšanas kodus drošā vietā.

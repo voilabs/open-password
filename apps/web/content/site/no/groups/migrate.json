@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Migreringsveiledninger",
+  "menuIntro": "Flytt over fra din gamle passordbehandler på minutter.",
+  "metaTitle": "Veiledninger for å bytte passordbehandler | Open Password",
+  "metaDescription": "Hvordan bytter du fra Bitwarden, Proton Pass, Chrome eller Edge til Open Password? Steg-for-steg-veiledninger for migrering.",
+  "h1": "Flytt over fra din gamle passordbehandler.",
+  "lead": "Open Password importerer fra Bitwarden, Proton Pass, Chrome og Edge. En steg-for-steg-veiledning for hver.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Bytt fra Bitwarden",
+      "short": "Flytt Bitwarden-oppføringene dine til Open Password.",
+      "metaTitle": "Bitwarden-alternativ: bytt fra Bitwarden til Open Password",
+      "metaDescription": "Hvordan flytter du lagrede Bitwarden-passord til Open Password? Eksporter, importer og slett den eksporterte filen. Gratis, åpen kildekode og serverløs.",
+      "h1": "Bytt fra Bitwarden til Open Password.",
+      "lead": "Open Password kan importere Bitwarden-oppføringene dine. Byttet tar tre steg.",
+      "sections": [
+        {
+          "h": "1. Eksporter fra Bitwarden",
+          "p": "Bruk Bitwardens eksportvalg til å lagre passordene dine til en fil. Denne filen er vanligvis ikke kryptert, så oppbevar den et trygt sted."
+        },
+        {
+          "h": "2. Importer til Open Password",
+          "p": "I importdelen av Open Password velger du Bitwarden som kilde og velger filen du eksporterte. Oppføringene dine legges til i hvelvet og krypteres på enheten din."
+        },
+        {
+          "h": "3. Slett den eksporterte filen",
+          "p": "Når importen er ferdig, husk å slette den ukrypterte eksportfilen fra datamaskinen din."
+        }
+      ],
+      "faq": [
+        [
+          "Blir alle Bitwarden-oppføringene mine flyttet?",
+          "Open Password støtter import fra Bitwarden. Vi anbefaler å sjekke noen oppføringer etter importen."
+        ],
+        [
+          "Bør jeg slette den gamle appen etter å ha byttet?",
+          "Når du er sikker på at oppføringene dine er kommet inn i Open Password, kan du slette dataene dine fra den gamle appen."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Bytt fra Proton Pass",
+      "short": "Flytt Proton Pass-oppføringene dine til Open Password.",
+      "metaTitle": "Proton Pass-alternativ: bytt fra Proton Pass til Open Password",
+      "metaDescription": "Hvordan flytter du lagrede Proton Pass-passord til Open Password? Eksporter, importer og slett den eksporterte filen. Gratis, åpen kildekode og serverløs.",
+      "h1": "Bytt fra Proton Pass til Open Password.",
+      "lead": "Open Password kan importere Proton Pass-oppføringene dine. Byttet tar tre steg.",
+      "sections": [
+        {
+          "h": "1. Eksporter fra Proton Pass",
+          "p": "Bruk Proton Pass sitt eksportvalg til å lagre passordene dine til en fil. Denne filen er vanligvis ikke kryptert, så oppbevar den et trygt sted."
+        },
+        {
+          "h": "2. Importer til Open Password",
+          "p": "I importdelen av Open Password velger du Proton Pass som kilde og velger filen du eksporterte. Oppføringene dine legges til i hvelvet og krypteres på enheten din."
+        },
+        {
+          "h": "3. Slett den eksporterte filen",
+          "p": "Når importen er ferdig, husk å slette den ukrypterte eksportfilen fra datamaskinen din."
+        }
+      ],
+      "faq": [
+        [
+          "Blir alle Proton Pass-oppføringene mine flyttet?",
+          "Open Password støtter import fra Proton Pass. Vi anbefaler å sjekke noen oppføringer etter importen."
+        ],
+        [
+          "Bør jeg slette den gamle appen etter å ha byttet?",
+          "Når du er sikker på at oppføringene dine er kommet inn i Open Password, kan du slette dataene dine fra den gamle appen."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Bytt fra Chrome",
+      "short": "Flytt Chrome-oppføringene dine til Open Password.",
+      "metaTitle": "Chrome-alternativ: bytt fra Chrome til Open Password",
+      "metaDescription": "Hvordan flytter du lagrede Chrome-passord til Open Password? Eksporter, importer og slett den eksporterte filen. Gratis, åpen kildekode og serverløs.",
+      "h1": "Bytt fra Chrome til Open Password.",
+      "lead": "Open Password kan importere Chrome-oppføringene dine. Byttet tar tre steg.",
+      "sections": [
+        {
+          "h": "1. Eksporter fra Chrome",
+          "p": "Bruk Chromes eksportvalg til å lagre passordene dine til en fil. Denne filen er vanligvis ikke kryptert, så oppbevar den et trygt sted."
+        },
+        {
+          "h": "2. Importer til Open Password",
+          "p": "I importdelen av Open Password velger du Chrome som kilde og velger filen du eksporterte. Oppføringene dine legges til i hvelvet og krypteres på enheten din."
+        },
+        {
+          "h": "3. Slett den eksporterte filen",
+          "p": "Når importen er ferdig, husk å slette den ukrypterte eksportfilen fra datamaskinen din."
+        }
+      ],
+      "faq": [
+        [
+          "Blir alle Chrome-oppføringene mine flyttet?",
+          "Open Password støtter import fra Chrome. Vi anbefaler å sjekke noen oppføringer etter importen."
+        ],
+        [
+          "Bør jeg slette den gamle appen etter å ha byttet?",
+          "Når du er sikker på at oppføringene dine er kommet inn i Open Password, kan du slette dataene dine fra den gamle appen."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Bytt fra Edge",
+      "short": "Flytt Edge-oppføringene dine til Open Password.",
+      "metaTitle": "Edge-alternativ: bytt fra Edge til Open Password",
+      "metaDescription": "Hvordan flytter du lagrede Edge-passord til Open Password? Eksporter, importer og slett den eksporterte filen. Gratis, åpen kildekode og serverløs.",
+      "h1": "Bytt fra Edge til Open Password.",
+      "lead": "Open Password kan importere Edge-oppføringene dine. Byttet tar tre steg.",
+      "sections": [
+        {
+          "h": "1. Eksporter fra Edge",
+          "p": "Bruk Edges eksportvalg til å lagre passordene dine til en fil. Denne filen er vanligvis ikke kryptert, så oppbevar den et trygt sted."
+        },
+        {
+          "h": "2. Importer til Open Password",
+          "p": "I importdelen av Open Password velger du Edge som kilde og velger filen du eksporterte. Oppføringene dine legges til i hvelvet og krypteres på enheten din."
+        },
+        {
+          "h": "3. Slett den eksporterte filen",
+          "p": "Når importen er ferdig, husk å slette den ukrypterte eksportfilen fra datamaskinen din."
+        }
+      ],
+      "faq": [
+        [
+          "Blir alle Edge-oppføringene mine flyttet?",
+          "Open Password støtter import fra Edge. Vi anbefaler å sjekke noen oppføringer etter importen."
+        ],
+        [
+          "Bør jeg slette den gamle appen etter å ha byttet?",
+          "Når du er sikker på at oppføringene dine er kommet inn i Open Password, kan du slette dataene dine fra den gamle appen."
+        ]
+      ]
+    }
+  ]
+}

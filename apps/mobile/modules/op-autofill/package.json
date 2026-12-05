@@ -1,0 +1,7 @@
+{
+  "name": "op-autofill",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.ts",
+  "description": "Open Password system autofill bridge (local Expo module)"
+}

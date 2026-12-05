@@ -1,0 +1,36 @@
+---
+title: "Xác thực hai yếu tố (2FA) là gì? Vì sao bạn nên bật ngay hôm nay"
+description: "2FA bảo vệ tài khoản của bạn ngay cả khi mật khẩu bị lộ. Cách mã xác minh hoạt động, so sánh SMS với ứng dụng xác thực và tầm quan trọng của mã khôi phục."
+date: 2026-11-19
+tags: [2fa, bảo mật, hướng dẫn]
+---
+
+Mật khẩu luôn có thể bị rò rỉ. Cơ sở dữ liệu của một trang web bị đánh cắp, hoặc bạn lỡ nhập mật khẩu vào một trang giả mạo. Xác thực hai yếu tố (2FA) là lớp khóa thứ hai phát huy tác dụng ngay lúc đó: ngay cả khi mật khẩu đã lộ, không ai có thể vào tài khoản của bạn nếu thiếu bước xác nhận thứ hai.
+
+## 2FA hoạt động như thế nào?
+
+Khi bạn đăng nhập, hệ thống sẽ yêu cầu thêm một bằng chứng thứ hai bên cạnh mật khẩu. Dạng phổ biến nhất là **mã gồm sáu chữ số** thay đổi sau mỗi 30 giây. Các mã này hoạt động theo chuẩn gọi là TOTP: khi thiết lập, một khóa bí mật được chia sẻ giữa trang web và ứng dụng của bạn (thường thông qua mã QR). Sau đó, cả hai bên cùng tính ra một mã giống nhau từ khóa bí mật đó và thời gian hiện tại.
+
+## Dùng SMS hay ứng dụng xác thực?
+
+- **Mã qua SMS** tốt hơn là không có gì, nhưng số điện thoại của bạn có thể bị chiếm đoạt thông qua hình thức lừa đảo đổi SIM (SIM-swap).
+- **Ứng dụng xác thực** (TOTP) tạo mã ngay trên điện thoại hoặc trong trình quản lý mật khẩu của bạn; không có gì truyền qua mạng nên an toàn hơn.
+- **Khóa truy cập và khóa bảo mật phần cứng** là những lựa chọn chống lừa đảo tốt nhất.
+
+<Callout>
+Bất cứ nơi nào có thể, hãy dùng ứng dụng xác thực hoặc khóa truy cập thay cho SMS.
+</Callout>
+
+## Đừng quên mã khôi phục
+
+Khi bật 2FA, các trang web thường cấp cho bạn một bộ **mã khôi phục**. Nếu bạn làm mất điện thoại, những mã này sẽ giúp bạn lấy lại quyền truy cập vào tài khoản. Hãy cất chúng ở một nơi an toàn; phần ghi chú bảo mật trong trình quản lý mật khẩu là một lựa chọn tốt.
+
+## Dùng 2FA với Open Password
+
+Open Password lưu trữ các mã 2FA của bạn và thậm chí có thể thêm trực tiếp từ mã QR ngay trên trang web, nhờ vậy bạn không cần rút điện thoại ra quét bằng một ứng dụng riêng. Các mã này nằm ngay cạnh tài khoản tương ứng, với cùng một lớp mã hóa. Tính năng kiểm tra sức khỏe mật khẩu cũng giúp tìm ra những tài khoản chưa bật 2FA.
+
+## Tóm tắt
+
+1. Bật 2FA cho các tài khoản quan trọng của bạn (email, ngân hàng, công việc) ngay hôm nay.
+2. Ưu tiên ứng dụng xác thực hoặc khóa truy cập hơn là SMS.
+3. Cất giữ mã khôi phục ở nơi an toàn.

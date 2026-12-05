@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Securitate",
+  "menuIntro": "Parola ta principală nu părăsește niciodată dispozitivul.",
+  "metaTitle": "Securitate și criptare | Open Password",
+  "metaDescription": "Open Password îți criptează seiful cu AES-256-GCM și derivă cheia cu PBKDF2 în 600.000 de runde. Fără server, fără cont. Nimeni în afară de tine nu îl poate deschide.",
+  "h1": "Tu ții cheia, seiful rămâne încuiat.",
+  "lead": "Seiful tău este criptat pe dispozitivul tău cu o cheie derivată din parola ta principală. Abia după aceea este salvat undeva.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Criptare",
+      "short": "AES-256-GCM și PBKDF2 în 600.000 de runde.",
+      "metaTitle": "Criptare AES-256-GCM și PBKDF2 | Open Password",
+      "metaDescription": "Open Password îți criptează seiful cu AES-256-GCM. Cheia este derivată din parola ta principală cu PBKDF2 în 600.000 de runde, pe dispozitivul tău, înainte de salvare.",
+      "h1": "Mai întâi criptează, apoi salvează.",
+      "lead": "Seiful tău este criptat pe dispozitivul tău cu o cheie derivată din parola ta principală. Abia după aceea este salvat undeva.",
+      "sections": [
+        {
+          "h": "Cheia: PBKDF2, 600.000 de runde",
+          "p": "Parola ta principală nu este folosită direct ca cheie. O cheie este derivată din ea cu PBKDF2 în 600.000 de runde. Aceste runde fac fiecare încercare lentă și costisitoare pentru oricine încearcă să îți ghicească parola principală."
+        },
+        {
+          "h": "Seiful: AES-256-GCM",
+          "p": "Seiful este criptat cu această cheie folosind AES-256-GCM. Modul GCM verifică și dacă datele criptate au fost modificate, astfel încât un seif alterat este detectat."
+        },
+        {
+          "h": "Criptarea are loc pe dispozitivul tău",
+          "p": "Toate acestea se întâmplă pe dispozitivul tău. În stocare ajung doar fișiere criptate, fie că este vorba de un browser sau de propriul tău server."
+        }
+      ],
+      "faq": [
+        [
+          "Este parola mea principală stocată undeva?",
+          "Nu. Parola ta principală nu părăsește niciodată dispozitivul și nu este stocată nicăieri."
+        ],
+        [
+          "La ce folosesc cele 600.000 de runde PBKDF2?",
+          "Încetinesc intenționat derivarea cheii, ceea ce face mult mai grea găsirea parolei principale prin încercări repetate."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Design fără server",
+      "short": "Fără server, fără cont, nimeni nu îl poate deschide.",
+      "metaTitle": "Manager de parole fără server | Open Password",
+      "metaDescription": "Nu există niciun server sau sistem de conturi în spatele Open Password. Parola ta principală nu părăsește dispozitivul și nimeni în afară de tine nu îți poate deschide seiful, inclusiv dezvoltatorul.",
+      "h1": "Fără server. Fără cont. Doar tu.",
+      "lead": "Nu există niciun server sau sistem de conturi în spatele Open Password. De aceea nimeni în afară de tine nu îți poate deschide seiful, inclusiv dezvoltatorul.",
+      "sections": [
+        {
+          "h": "Nu îți creezi un cont",
+          "p": "Nu te înregistrezi ca să folosești Open Password. Setezi o parolă principală, iar seiful tău se deschide cu ea."
+        },
+        {
+          "h": "Nici dezvoltatorul nu îl poate deschide",
+          "p": "Parola ta principală nu părăsește niciodată dispozitivul și nu este stocată nicăieri, așa că cheia seifului tău există doar la tine. Dezvoltatorul nu are niciun seif pe care să îl poată deschide."
+        },
+        {
+          "h": "Există un preț",
+          "p": "Dacă îți uiți parola principală, nu există nicio cale de a-ți recupera seiful. Nu există e-mail de resetare și nici linie de asistență, așa că îți recomandăm să notezi parola principală într-un loc sigur."
+        }
+      ],
+      "faq": [
+        [
+          "Ce se întâmplă dacă îmi uit parola principală?",
+          "Nu există nicio cale de a-ți recupera seiful. Parola principală nu este stocată nicăieri, așa că nimeni nu o poate reseta."
+        ],
+        [
+          "Trebuie să îmi creez un cont?",
+          "Nu. Nu există niciun server sau sistem de conturi în spate."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Open source",
+      "short": "Cu licență MIT. Fără reclame, fără trackere, fără colectare de date.",
+      "metaTitle": "Manager de parole open source (MIT) | Open Password",
+      "metaDescription": "Open Password este un manager de parole open source cu licență MIT. Fără reclame, fără trackere, fără colectare de date. Oricine poate inspecta codul.",
+      "h1": "Open source. Fără reclame. Fără trackere.",
+      "lead": "Open Password este open source cu licență MIT: fără reclame, fără trackere, fără colectare de date.",
+      "sections": [
+        {
+          "h": "Oricine poate vedea codul",
+          "p": "Faptul că este open source înseamnă că oricine poate inspecta cum funcționează Open Password. Tu, sau cineva în care ai încredere, poate verifica dacă criptarea face ceea ce se afirmă."
+        },
+        {
+          "h": "Licența MIT",
+          "p": "MIT este una dintre cele mai permisive licențe open-source. Poți folosi, modifica și distribui codul."
+        },
+        {
+          "h": "Fără reclame, fără trackere, fără colectare de date",
+          "p": "Open Password nu te urmărește, nu colectează date de utilizare și nu afișează reclame. Este gratuit."
+        }
+      ],
+      "faq": [
+        [
+          "Este Open Password chiar gratuit?",
+          "Da. Este un proiect open-source cu licență MIT, fără reclame, fără trackere și fără colectare de date."
+        ],
+        [
+          "Unde pot vedea codul sursă?",
+          "Codul sursă este deschis. Îl poți accesa prin linkul GitHub de pe site."
+        ]
+      ]
+    }
+  ]
+}

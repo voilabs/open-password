@@ -1,0 +1,279 @@
+{
+  "slug": "tools",
+  "title": "Nástroje",
+  "menuIntro": "Vyzkoušejte a otestujte ověřovací systémy ve svém prohlížeči.",
+  "metaTitle": "Bezplatné nástroje pro testování ověřování | Open Password",
+  "metaDescription": "Tester přístupových klíčů WebAuthn, generátory kódů TOTP a HOTP, dekodér JWT, generátor PKCE, odvozování klíče PBKDF2, kontrola síly hesla a nástroj pro Basic Auth. Vše běží v prohlížeči, nic se nikam neodesílá.",
+  "h1": "Otestujte ověřování.",
+  "lead": "Od přístupových klíčů po TOTP, od JWT po PKCE – vyzkoušejte si ověřovací systémy jeden po druhém. Každý nástroj běží ve vašem prohlížeči a nic z toho, co zadáte, neputuje na server.",
+  "items": [
+    {
+      "slug": "webauthn-passkey-tester",
+      "title": "Tester přístupových klíčů WebAuthn",
+      "short": "Vytvořte přístupový klíč, přihlaste se a prohlédněte si odpověď pole po poli.",
+      "metaTitle": "Testovací nástroj přístupových klíčů WebAuthn: registrace a přihlášení | Open Password",
+      "metaDescription": "Vytvořte si v prohlížeči přístupový klíč přes WebAuthn a přihlaste se jím. Okamžitě uvidíte clientDataJSON, příznaky authenticatorData, algoritmus i čítač.",
+      "h1": "Otestujte svůj přístupový klíč.",
+      "lead": "Vytvořte na svém zařízení přístupový klíč a pak se jím přihlaste. Nástroj dekóduje odpověď vrácenou prohlížečem a vysvětlí každé pole.",
+      "sections": [
+        {
+          "h": "Registrace: navigator.credentials.create",
+          "p": "Při registraci web vygeneruje náhodnou výzvu (challenge) a prohlížeč požádá autentizátor na vašem zařízení o nový pár klíčů. Soukromý klíč zůstává v zařízení; na web odchází pouze veřejný klíč a podepsaná data."
+        },
+        {
+          "h": "Přihlášení: navigator.credentials.get",
+          "p": "Při přihlášení web odešle novou výzvu a autentizátor ji podepíše soukromým klíčem. Web ověří podpis veřejným klíčem, který dostal při registraci. V žádném kroku se nepoužívá heslo."
+        },
+        {
+          "h": "Co znamenají příznaky",
+          "p": "V authenticatorData znamená UP, že je uživatel přítomen, UV, že byla ověřena jeho identita (otisk prstu, PIN), a BE a BS značí, že přístupový klíč lze zálohovat a je zálohovaný, tedy synchronizovaný."
+        }
+      ],
+      "faq": [
+        [
+          "Odesílá tento nástroj můj přístupový klíč někam pryč?",
+          "Ne. Registrace i přihlášení probíhají kompletně ve vašem prohlížeči a odpovědi se dekódují jen na této stránce. Žádné ověření na straně serveru neprobíhá."
+        ],
+        [
+          "Jak smažu testovací přístupový klíč, který jsem vytvořil?",
+          "Můžete ho smazat tam, kde jste ho uložili: v nastavení hesel prohlížeče, ve správci hesel telefonu nebo ve svém trezoru Open Password."
+        ],
+        [
+          "Proč se zobrazuje chyba?",
+          "WebAuthn funguje pouze přes HTTPS nebo na localhostu. Pokud operaci zrušíte nebo vaše zařízení nemá žádný autentizátor, zobrazí se chyba NotAllowedError."
+        ]
+      ]
+    },
+    {
+      "slug": "totp-generator",
+      "title": "Generátor kódů TOTP",
+      "short": "Vygenerujte a ověřte 6místný kód 2FA z tajného klíče.",
+      "metaTitle": "Generátor a testovací nástroj kódů TOTP (RFC 6238) | Open Password",
+      "metaDescription": "Vygenerujte kód TOTP z tajného klíče Base32 nebo odkazu otpauth://. Změňte interval, počet číslic i algoritmus a ověřte kód. Běží ve vašem prohlížeči.",
+      "h1": "Vygenerujte kódy 2FA.",
+      "lead": "Zadejte tajný klíč a nástroj vygeneruje kód TOTP, který se obnovuje každých 30 sekund. Ideální pro otestování vlastního nastavení 2FA.",
+      "sections": [
+        {
+          "h": "Jak TOTP funguje",
+          "p": "TOTP spojí tajný klíč s číslem aktuálního časového kroku pomocí HMAC a výsledek zkrátí na 6 číslic. Váš telefon i server znají stejný klíč a stejný čas, takže dojdou ke stejnému kódu."
+        },
+        {
+          "h": "Odkazy otpauth://",
+          "p": "QR kód, který skenujete při nastavování 2FA, je ve skutečnosti odkaz otpauth://. Obsahuje tajný klíč, název účtu, počet číslic a interval. Nástroj tento odkaz umí přečíst přímo."
+        },
+        {
+          "h": "Chraňte svůj tajný klíč",
+          "p": "Kdokoli zná tajný klíč, dokáže generovat vaše kódy. Tento nástroj klíč nikam neodesílá, ale klíče ke svým skutečným účtům uchovávejte pouze v trezoru, kterému důvěřujete."
+        }
+      ],
+      "faq": [
+        [
+          "Proč se můj kód neshoduje s kódem v telefonu?",
+          "Nejčastěji se liší hodiny na zařízeních. Zkontrolujte také, zda jsou algoritmus, počet číslic a interval stejné jako při nastavení."
+        ],
+        [
+          "Které algoritmy jsou podporovány?",
+          "SHA-1, SHA-256 a SHA-512. Většina webů používá SHA-1, 6 číslic a 30 sekund."
+        ]
+      ]
+    },
+    {
+      "slug": "hotp-generator",
+      "title": "Generátor kódů HOTP",
+      "short": "Generujte jednorázové kódy založené na čítači.",
+      "metaTitle": "Generátor kódů HOTP (RFC 4226) | Open Password",
+      "metaDescription": "Vygenerujte kód HOTP z tajného klíče a hodnoty čítače a zobrazte následující kódy. Otestujte jednorázová hesla založená na čítači ve svém prohlížeči.",
+      "h1": "Generujte kódy pomocí čítače.",
+      "lead": "HOTP používá místo času čítač. Zadejte klíč a čítač a nástroj ukáže kód pro tento čítač i několik následujících.",
+      "sections": [
+        {
+          "h": "Rozdíl mezi HOTP a TOTP",
+          "p": "TOTP se mění každých 30 sekund. HOTP závisí na čítači, který se zvýší při každém použití, a kód zůstává platný, dokud ho nepoužijete."
+        },
+        {
+          "h": "Resynchronizační okno",
+          "p": "Pokaždé, když zařízení vygeneruje kód, čítač se zvýší, ale pokud kód nepoužijete, server může zůstat pozadu. Proto servery obvykle přijímají i několik dalších hodnot čítače."
+        },
+        {
+          "h": "Kde se používá",
+          "p": "Dnes se s HOTP setkáte hlavně u hardwarových klíčů a některých podnikových systémů. Samotný algoritmus je také základem pro TOTP."
+        }
+      ],
+      "faq": [
+        [
+          "Je bezpečnější HOTP, nebo TOTP?",
+          "Oba využívají stejný základ HMAC. Kódy TOTP rychle vyprší, takže ukradený kód je použitelný kratší dobu."
+        ],
+        [
+          "Proč na čítači záleží?",
+          "Kód je odvozen výhradně z klíče a čítače. Stejný čítač dá vždy stejný kód."
+        ]
+      ]
+    },
+    {
+      "slug": "jwt-decoder",
+      "title": "Dekodér JWT",
+      "short": "Přečtěte si hlavičku, payload a platnost tokenu.",
+      "metaTitle": "Dekodér JWT a kontrola podpisu HS256 | Open Password",
+      "metaDescription": "Dekódujte hlavičku a payload JSON Web Tokenu, převeďte exp, iat a nbf na čitelná data a ověřte podpis HS256 pomocí tajného klíče. Token se nikam neodesílá.",
+      "h1": "Otevřete a přečtěte JWT.",
+      "lead": "Vložte JSON Web Token a zobrazte zvlášť hlavičku, payload a podpis. Časy se převedou na čitelná data a podle potřeby můžete ověřit i podpis HS256.",
+      "sections": [
+        {
+          "h": "Tři části, dvě tečky",
+          "p": "JWT tvoří tři části v Base64URL oddělené tečkami: hlavička obsahuje algoritmus, payload nese deklarace (claims) a poslední část obsahuje podpis prvních dvou."
+        },
+        {
+          "h": "Payload není zašifrovaný",
+          "p": "Payload v JWT je pouze zakódovaný, nikoli zašifrovaný. Kdokoli token získá, může ho přečíst, proto do něj nikdy nevkládejte hesla ani tajemství."
+        },
+        {
+          "h": "Časy a podpis",
+          "p": "exp ukazuje, kdy token vyprší, iat kdy byl vydán a nbf odkdy je platný. Nikdy nedůvěřujte tokenu bez ověření jeho podpisu."
+        }
+      ],
+      "faq": [
+        [
+          "Odesílá se můj token na server?",
+          "Ne. Dekódování i ověření podpisu probíhají ve vašem prohlížeči pomocí Web Crypto API."
+        ],
+        [
+          "Které podpisy mohu ověřit?",
+          "Tento nástroj ověřuje podpisy HS256, HS384 a HS512 pomocí tajného klíče. U podpisů veřejným klíčem, jako je RS256, je payload pouze dekódován."
+        ]
+      ]
+    },
+    {
+      "slug": "pkce-generator",
+      "title": "Generátor OAuth PKCE",
+      "short": "Vygenerujte code_verifier a S256 code_challenge.",
+      "metaTitle": "Generátor PKCE code verifier a challenge pro OAuth 2.0 | Open Password",
+      "metaDescription": "Vygenerujte PKCE code_verifier a S256 code_challenge pro OAuth 2.0 a OpenID Connect. S ukázkou autorizační URL přímo v prohlížeči.",
+      "h1": "Vygenerujte pár PKCE.",
+      "lead": "Jedním kliknutím vygenerujte pár code_verifier a code_challenge potřebný při testování toku OAuth a podívejte se, jak vstupuje do autorizačního požadavku.",
+      "sections": [
+        {
+          "h": "Co PKCE řeší",
+          "p": "PKCE brání tomu, aby autorizační kód zneužil někdo, kdo jej po cestě zachytí. Aplikace nejprve vygeneruje tajný verifier a do požadavku vloží jen jeho hash."
+        },
+        {
+          "h": "Transformace S256",
+          "p": "code_challenge je hodnota SHA-256 hashe z code_verifier ve tvaru Base64URL. Při výměně kódu pošle aplikace samotný verifier a server zkontroluje, že hash sedí."
+        },
+        {
+          "h": "Nový pár pro každý požadavek",
+          "p": "Verifier by měl být pro každý autorizační požadavek vygenerován znovu a náhodně. Tento nástroj jej vytváří s kryptografickou náhodností v délce 43 až 128 znaků."
+        }
+      ],
+      "faq": [
+        [
+          "Proč S256 místo metody plain?",
+          "U metody plain je challenge totožná s verifierem a při přenosu je čitelná. Metodu S256 je nutné upřednostnit v každém případě."
+        ],
+        [
+          "Je PKCE jen pro mobilní aplikace?",
+          "Ne. Současná doporučení OAuth radí používat PKCE u všech klientů, včetně serverových aplikací, které mají client secret."
+        ]
+      ]
+    },
+    {
+      "slug": "pbkdf2-key-derivation",
+      "title": "Odvozování klíče PBKDF2",
+      "short": "Odvoďte klíč z hesla a změřte vliv počtu kol.",
+      "metaTitle": "Odvozování klíče PBKDF2 a test rychlosti | Open Password",
+      "metaDescription": "Odvoďte klíč PBKDF2-HMAC-SHA256 z hesla, soli a počtu kol. Změřte, jak dlouho trvá 600 000 kol na vašem zařízení a jak moc zpomalí útočníka.",
+      "h1": "Vyzkoušejte počet kol v praxi.",
+      "lead": "Zadejte heslo a sůl a zvolte počet kol. Nástroj odvodí klíč a změří, jak dlouho to na vašem zařízení trvá. Open Password toto provádí v 600 000 kolech při otevírání vašeho trezoru.",
+      "sections": [
+        {
+          "h": "Proč je pomalost výhodou",
+          "p": "PBKDF2 záměrně opakuje stejnou práci mnohokrát za sebou. Při otevírání trezoru si toho téměř nevšimnete, ale pro útočníka zkoušejícího miliony hesel se každý pokus prodraží."
+        },
+        {
+          "h": "Co dělá sůl (salt)",
+          "p": "Sůl zajistí, že stejné heslo vytvoří v každém trezoru jiný klíč. Předem vypočítané tabulky jsou tak nepoužitelné."
+        },
+        {
+          "h": "Počet kol sám nestačí",
+          "p": "Počet kol útok zpomalí, ale slabé hlavní heslo nezachrání. Dlouhé, neuhodnutelné hlavní heslo je vždy první linií obrany."
+        }
+      ],
+      "faq": [
+        [
+          "Kolik kol bych měl použít?",
+          "OWASP doporučuje pro PBKDF2-HMAC-SHA256 alespoň 600 000 kol. Stejný počet používá i Open Password."
+        ],
+        [
+          "Mám v tomto nástroji zkoušet své skutečné hlavní heslo?",
+          "Není to potřeba. I když nástroj nic neodesílá, osvojte si zvyk nezadávat svá skutečná hesla do testovacích nástrojů."
+        ]
+      ]
+    },
+    {
+      "slug": "password-strength-checker",
+      "title": "Kontrola síly hesla",
+      "short": "Změřte, jak odolné je heslo.",
+      "metaTitle": "Kontrola síly hesla: jak bezpečné je vaše heslo? | Open Password",
+      "metaDescription": "Zkontrolujte délku hesla, rozmanitost znaků, opakování a známé vzory a podívejte se na odhadovanou dobu prolomení. Heslo nikdy neopustí váš prohlížeč.",
+      "h1": "Jak silné je vaše heslo?",
+      "lead": "Napište heslo a nástroj zkontroluje jeho délku, rozmanitost znaků, opakované a po sobě jdoucí znaky i známé vzory.",
+      "sections": [
+        {
+          "h": "Délka je na prvním místě",
+          "p": "Každý znak navíc násobí počet možností, které je třeba vyzkoušet. Náhodné 16znakové heslo je mnohem silnější než složité 8znakové."
+        },
+        {
+          "h": "Vzory snižují sílu",
+          "p": "123456, qwerty, letopočty a opakující se písmena jsou první věci, které útočníci zkoušejí. Nástroj tyto vzory najde a sníží skóre."
+        },
+        {
+          "h": "Nejlepší řešení: nikdy si ho nepamatovat",
+          "p": "Opravdu silná hesla jsou náhodná a nedají se zapamatovat. Správce hesel vygeneruje a uloží samostatné náhodné heslo pro každý web."
+        }
+      ],
+      "faq": [
+        [
+          "Odesílá se heslo, které napíšu, někam pryč?",
+          "Ne. Všechny kontroly probíhají na této stránce, ve vašem prohlížeči."
+        ],
+        [
+          "Je doba prolomení přesná?",
+          "Ne, jde o hrubý odhad. Skutečný čas závisí na hardwaru útočníka a na tom, jak daný web heslo ukládá."
+        ]
+      ]
+    },
+    {
+      "slug": "basic-auth-generator",
+      "title": "Hlavička Basic Auth",
+      "short": "Vygenerujte hlavičku Authorization z uživatelského jména a hesla.",
+      "metaTitle": "Generátor a dekodér hlavičky HTTP Basic Auth | Open Password",
+      "metaDescription": "Vygenerujte hlavičku HTTP Basic Authorization z uživatelského jména a hesla nebo dekódujte stávající. S příkladem curl přímo v prohlížeči.",
+      "h1": "Sestavte hlavičku Basic Auth.",
+      "lead": "Zadejte uživatelské jméno a heslo a nástroj vám dá hlavičku Authorization i hotový příkaz curl. Můžete také vložit existující hlavičku a dekódovat ji.",
+      "sections": [
+        {
+          "h": "Jednoduché, ale nezašifrované",
+          "p": "Basic Auth spojí uživatelské jméno a heslo dvojtečkou a zakóduje je do Base64. Base64 není šifrování: každý, kdo hlavičku uvidí, ji dokáže převést zpět."
+        },
+        {
+          "h": "Pouze přes HTTPS",
+          "p": "Proto by se Basic Auth mělo používat výhradně přes spojení HTTPS. Jinak lze heslo přečíst na síti v prostém textu."
+        },
+        {
+          "h": "Kde se s tím setkáte",
+          "p": "Testovací prostředí, interní nástroje, některá API a servery WebDAV používají Basic Auth. Kdykoli můžete, použijte místo vlastního hesla heslo pro aplikaci nebo token."
+        }
+      ],
+      "faq": [
+        [
+          "Může uživatelské jméno obsahovat dvojtečku?",
+          "Ne. Basic Auth dělí řetězec na první dvojtečce, takže ji uživatelské jméno nesmí obsahovat. Heslo může."
+        ],
+        [
+          "Způsobují znaky mimo ASCII problémy?",
+          "Nástroj kóduje text jako UTF-8. Většina současných serverů to čte správně."
+        ]
+      ]
+    }
+  ]
+}

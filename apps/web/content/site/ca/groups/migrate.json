@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Guies de migració",
+  "menuIntro": "Trasllada't des del teu antic gestor de contrasenyes en minuts.",
+  "metaTitle": "Guies per canviar de gestor de contrasenyes | Open Password",
+  "metaDescription": "Com es passa de Bitwarden, Proton Pass, Chrome o Edge a Open Password? Guies de migració pas a pas.",
+  "h1": "Trasllada't des del teu antic gestor de contrasenyes.",
+  "lead": "Open Password importa des de Bitwarden, Proton Pass, Chrome i Edge. Una guia pas a pas per a cadascun.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Canvia des de Bitwarden",
+      "short": "Trasllada les teves entrades de Bitwarden a Open Password.",
+      "metaTitle": "Alternativa a Bitwarden: canvia de Bitwarden a Open Password",
+      "metaDescription": "Com es mouen les contrasenyes desades a Bitwarden cap a Open Password? Exporta, importa i elimina el fitxer exportat. Gratuït, de codi obert i sense servidor.",
+      "h1": "Canvia de Bitwarden a Open Password.",
+      "lead": "Open Password pot importar les teves entrades de Bitwarden. El canvi es fa en tres passos.",
+      "sections": [
+        {
+          "h": "1. Exporta des de Bitwarden",
+          "p": "Fes servir l'opció d'exportació de Bitwarden per desar les teves contrasenyes en un fitxer. Aquest fitxer normalment no està xifrat, així que guarda'l en un lloc segur."
+        },
+        {
+          "h": "2. Importa a Open Password",
+          "p": "A la secció d'importació d'Open Password, tria Bitwarden com a origen i selecciona el fitxer que has exportat. Les teves entrades s'afegeixen a la caixa forta i es xifren al teu dispositiu."
+        },
+        {
+          "h": "3. Elimina el fitxer exportat",
+          "p": "Quan s'acabi la importació, recorda eliminar el fitxer d'exportació sense xifrar del teu ordinador."
+        }
+      ],
+      "faq": [
+        [
+          "Es mouran totes les meves entrades de Bitwarden?",
+          "Open Password admet la importació des de Bitwarden. Et recomanem comprovar unes quantes entrades després de la importació."
+        ],
+        [
+          "Hauria d'eliminar l'aplicació antiga després del canvi?",
+          "Un cop estiguis segur que les teves entrades han arribat a Open Password, pots eliminar les teves dades de l'aplicació antiga."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Canvia des de Proton Pass",
+      "short": "Trasllada les teves entrades de Proton Pass a Open Password.",
+      "metaTitle": "Alternativa a Proton Pass: canvia de Proton Pass a Open Password",
+      "metaDescription": "Com es mouen les contrasenyes desades a Proton Pass cap a Open Password? Exporta, importa i elimina el fitxer exportat. Gratuït, de codi obert i sense servidor.",
+      "h1": "Canvia de Proton Pass a Open Password.",
+      "lead": "Open Password pot importar les teves entrades de Proton Pass. El canvi es fa en tres passos.",
+      "sections": [
+        {
+          "h": "1. Exporta des de Proton Pass",
+          "p": "Fes servir l'opció d'exportació de Proton Pass per desar les teves contrasenyes en un fitxer. Aquest fitxer normalment no està xifrat, així que guarda'l en un lloc segur."
+        },
+        {
+          "h": "2. Importa a Open Password",
+          "p": "A la secció d'importació d'Open Password, tria Proton Pass com a origen i selecciona el fitxer que has exportat. Les teves entrades s'afegeixen a la caixa forta i es xifren al teu dispositiu."
+        },
+        {
+          "h": "3. Elimina el fitxer exportat",
+          "p": "Quan s'acabi la importació, recorda eliminar el fitxer d'exportació sense xifrar del teu ordinador."
+        }
+      ],
+      "faq": [
+        [
+          "Es mouran totes les meves entrades de Proton Pass?",
+          "Open Password admet la importació des de Proton Pass. Et recomanem comprovar unes quantes entrades després de la importació."
+        ],
+        [
+          "Hauria d'eliminar l'aplicació antiga després del canvi?",
+          "Un cop estiguis segur que les teves entrades han arribat a Open Password, pots eliminar les teves dades de l'aplicació antiga."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Canvia des de Chrome",
+      "short": "Trasllada les teves entrades de Chrome a Open Password.",
+      "metaTitle": "Alternativa a Chrome: canvia de Chrome a Open Password",
+      "metaDescription": "Com es mouen les contrasenyes desades a Chrome cap a Open Password? Exporta, importa i elimina el fitxer exportat. Gratuït, de codi obert i sense servidor.",
+      "h1": "Canvia de Chrome a Open Password.",
+      "lead": "Open Password pot importar les teves entrades de Chrome. El canvi es fa en tres passos.",
+      "sections": [
+        {
+          "h": "1. Exporta des de Chrome",
+          "p": "Fes servir l'opció d'exportació de Chrome per desar les teves contrasenyes en un fitxer. Aquest fitxer normalment no està xifrat, així que guarda'l en un lloc segur."
+        },
+        {
+          "h": "2. Importa a Open Password",
+          "p": "A la secció d'importació d'Open Password, tria Chrome com a origen i selecciona el fitxer que has exportat. Les teves entrades s'afegeixen a la caixa forta i es xifren al teu dispositiu."
+        },
+        {
+          "h": "3. Elimina el fitxer exportat",
+          "p": "Quan s'acabi la importació, recorda eliminar el fitxer d'exportació sense xifrar del teu ordinador."
+        }
+      ],
+      "faq": [
+        [
+          "Es mouran totes les meves entrades de Chrome?",
+          "Open Password admet la importació des de Chrome. Et recomanem comprovar unes quantes entrades després de la importació."
+        ],
+        [
+          "Hauria d'eliminar l'aplicació antiga després del canvi?",
+          "Un cop estiguis segur que les teves entrades han arribat a Open Password, pots eliminar les teves dades de l'aplicació antiga."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Canvia des d'Edge",
+      "short": "Trasllada les teves entrades d'Edge a Open Password.",
+      "metaTitle": "Alternativa a Edge: canvia d'Edge a Open Password",
+      "metaDescription": "Com es mouen les contrasenyes desades a Edge cap a Open Password? Exporta, importa i elimina el fitxer exportat. Gratuït, de codi obert i sense servidor.",
+      "h1": "Canvia d'Edge a Open Password.",
+      "lead": "Open Password pot importar les teves entrades d'Edge. El canvi es fa en tres passos.",
+      "sections": [
+        {
+          "h": "1. Exporta des d'Edge",
+          "p": "Fes servir l'opció d'exportació d'Edge per desar les teves contrasenyes en un fitxer. Aquest fitxer normalment no està xifrat, així que guarda'l en un lloc segur."
+        },
+        {
+          "h": "2. Importa a Open Password",
+          "p": "A la secció d'importació d'Open Password, tria Edge com a origen i selecciona el fitxer que has exportat. Les teves entrades s'afegeixen a la caixa forta i es xifren al teu dispositiu."
+        },
+        {
+          "h": "3. Elimina el fitxer exportat",
+          "p": "Quan s'acabi la importació, recorda eliminar el fitxer d'exportació sense xifrar del teu ordinador."
+        }
+      ],
+      "faq": [
+        [
+          "Es mouran totes les meves entrades d'Edge?",
+          "Open Password admet la importació des d'Edge. Et recomanem comprovar unes quantes entrades després de la importació."
+        ],
+        [
+          "Hauria d'eliminar l'aplicació antiga després del canvi?",
+          "Un cop estiguis segur que les teves entrades han arribat a Open Password, pots eliminar les teves dades de l'aplicació antiga."
+        ]
+      ]
+    }
+  ]
+}

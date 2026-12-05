@@ -1,0 +1,39 @@
+---
+title: "Apa itu kunci sandi (passkey) dan bagaimana cara kerjanya? Panduan singkat masuk tanpa kata sandi"
+description: "Kunci sandi memungkinkan Anda masuk tanpa mengetik kata sandi dan tahan terhadap phishing. Begini cara kerjanya, mengapa lebih aman, dan di mana kunci sandi disimpan."
+date: 2026-11-24
+tags: [kunci sandi, keamanan, panduan]
+---
+
+Kunci sandi (passkey) adalah metode masuk yang dibuat untuk menggantikan kata sandi. Metode ini berbasis standar WebAuthn, didukung oleh FIDO Alliance dan perusahaan teknologi besar, serta sudah didukung oleh banyak situs ternama.
+
+## Singkatnya: apa itu kunci sandi?
+
+Kunci sandi adalah kunci digital yang Anda gunakan untuk sebuah situs **sebagai pengganti kata sandi**. Anda tidak mengetiknya, tidak menghafalnya, dan tidak menuliskannya. Saat Anda masuk, perangkat Anda meminta konfirmasi dengan sidik jari, pengenalan wajah, atau kunci layar perangkat, dan kunci tersebut yang menyelesaikan sisanya.
+
+## Bagaimana cara kerjanya?
+
+Kunci sandi menggunakan kriptografi kunci publik dan memiliki dua bagian:
+
+- **Kunci publik** diberikan kepada situs. Sekalipun bocor, kunci ini tidak berguna sendirian.
+- **Kunci privat** tetap berada di perangkat Anda atau di pengelola kata sandi Anda dan tidak pernah dikirim ke situs.
+
+Saat Anda masuk, situs mengirimkan sebuah "tantangan" (challenge), perangkat Anda menandatanganinya dengan kunci privat, lalu situs memeriksa tanda tangan tersebut menggunakan kunci publik. Karena tidak ada rahasia bersama yang disimpan di kedua sisi, penyerang yang mencuri database situs tetap tidak dapat masuk sebagai Anda.
+
+## Mengapa lebih aman daripada kata sandi?
+
+1. **Tahan phishing:** kunci sandi hanya bekerja pada domain tempat ia dibuat. Anda tidak bisa memberikannya ke situs palsu "secara tidak sengaja".
+2. **Mustahil ditebak:** tidak ada bagian di dalamnya yang dikarang oleh manusia.
+3. **Tidak pernah dipakai ulang:** kunci terpisah dibuat untuk setiap situs.
+
+<Callout>
+Kunci sandi jauh lebih aman daripada kata sandi, tetapi belum semua situs mendukungnya. Untuk sementara waktu kita masih akan menggunakan keduanya secara berdampingan.
+</Callout>
+
+## Di mana kunci sandi saya disimpan?
+
+Hal itu bergantung pada aplikasi yang Anda gunakan. Open Password membuat kunci sandi, menggunakannya untuk masuk, dan menyimpannya di samping kata sandi Anda di dalam brankas yang sama. Brankas tersebut dienkripsi di perangkat Anda dan berada di tempat yang Anda pilih: di browser Anda, di repositori GitHub atau GitLab pribadi, di server WebDAV Anda sendiri, atau di aplikasi desktop.
+
+## Ringkasan
+
+Kunci sandi adalah cara masuk tanpa kata sandi yang tahan terhadap phishing. Beralih ke kunci sandi di situs-situs yang mendukungnya adalah salah satu cara termudah untuk membuat akun Anda lebih aman.

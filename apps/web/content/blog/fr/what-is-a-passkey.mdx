@@ -1,0 +1,39 @@
+---
+title: "Qu'est-ce qu'une passkey et comment fonctionne-t-elle ? Guide rapide de la connexion sans mot de passe"
+description: "Une passkey vous permet de vous connecter sans saisir de mot de passe et résiste au phishing. Voici comment elle fonctionne, pourquoi elle est plus sûre et où elle est stockée."
+date: 2026-11-24
+tags: [passkeys, sécurité, guide]
+---
+
+Les passkeys (clés d'accès) sont une méthode de connexion conçue pour remplacer les mots de passe. Elles reposent sur la norme WebAuthn, soutenue par l'alliance FIDO et les grandes entreprises technologiques, et de nombreux sites majeurs les prennent déjà en charge.
+
+## En bref : qu'est-ce qu'une passkey ?
+
+Une passkey est une clé numérique que vous utilisez sur un site **à la place d'un mot de passe**. Vous n'avez pas à la saisir, à la retenir ni à la noter. Lorsque vous vous connectez, votre appareil vous demande de confirmer avec votre empreinte digitale, la reconnaissance faciale ou le code de verrouillage de l'appareil, et la clé fait le reste.
+
+## Comment ça fonctionne ?
+
+Une passkey utilise la cryptographie à clé publique et se compose de deux parties :
+
+- **La clé publique** est transmise au site. Même si elle fuit, elle est inutile à elle seule.
+- **La clé privée** reste sur votre appareil ou dans votre gestionnaire de mots de passe et n'est jamais envoyée au site.
+
+Lorsque vous vous connectez, le site envoie un « défi », votre appareil le signe avec la clé privée, et le site vérifie la signature avec la clé publique. Comme il n'y a aucun secret partagé, un attaquant qui vole la base de données du site ne peut toujours pas se connecter à votre place.
+
+## Pourquoi est-ce plus sûr qu'un mot de passe ?
+
+1. **Résistante au phishing :** une passkey ne fonctionne que sur le domaine pour lequel elle a été créée. Vous ne pouvez pas la donner « par erreur » à un faux site.
+2. **Impossible à deviner :** rien dedans n'a été inventé par un être humain.
+3. **Jamais réutilisée :** une clé distincte est créée pour chaque site.
+
+<Callout>
+Les passkeys sont bien plus sûres que les mots de passe, mais tous les sites ne les prennent pas encore en charge. Nous continuerons d'utiliser les deux côte à côte pendant un certain temps.
+</Callout>
+
+## Où sont stockées mes passkeys ?
+
+Cela dépend de l'application que vous utilisez. Open Password crée des passkeys, permet de s'y connecter et les conserve à côté de vos mots de passe dans le même coffre. Le coffre est chiffré sur votre appareil et vit là où vous le décidez : dans votre navigateur, dans un dépôt privé GitHub ou GitLab, sur votre propre serveur WebDAV ou dans l'application de bureau.
+
+## En résumé
+
+Une passkey est un moyen de se connecter sans mot de passe et résistant au phishing. Passer aux passkeys sur les sites qui les proposent est l'un des moyens les plus simples de renforcer la sécurité de vos comptes.

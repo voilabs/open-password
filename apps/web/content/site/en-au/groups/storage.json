@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Storage",
+  "menuIntro": "You choose where your vault lives.",
+  "metaTitle": "Choose where your vault is stored | Open Password",
+  "metaDescription": "Open Password can keep your vault in this browser, in your private GitHub or GitLab repository, on your own WebDAV server such as Nextcloud or Synology, or in the desktop app.",
+  "h1": "You choose where your vault lives.",
+  "lead": "Whichever you choose, only encrypted files go there.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "In this browser",
+      "short": "Goes nowhere. The vault stays in this browser.",
+      "metaTitle": "Store your vault in the browser | Open Password",
+      "metaDescription": "Open Password can keep your vault in this browser only. The vault is not sent anywhere and stays encrypted on your device.",
+      "h1": "Your vault, in this browser only.",
+      "lead": "The simplest option: your vault goes nowhere and stays in this browser, encrypted.",
+      "sections": [
+        {
+          "h": "Nothing to set up",
+          "p": "You do not need a separate account, repository or server. Once you install the extension and set your master password, your vault is created in this browser."
+        },
+        {
+          "h": "Who is it for?",
+          "p": "If you work on a single computer in a single browser, this is the simplest option."
+        },
+        {
+          "h": "You can move later",
+          "p": "If you later want to use your vault on other devices, you can export it and switch to a different storage."
+        }
+      ],
+      "faq": [
+        [
+          "Does a vault in the browser sync to other devices?",
+          "With this option the vault stays in this browser only. For several devices, you can choose a repository or a WebDAV server."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub or GitLab",
+      "short": "Keep it in your own private repository.",
+      "metaTitle": "Store your password vault on GitHub or GitLab | Open Password",
+      "metaDescription": "Open Password can keep your vault in your own private GitHub or GitLab repository. Only encrypted files are sent to the repository.",
+      "h1": "Your vault, in your own repository.",
+      "lead": "Keep your vault in your own private GitHub or GitLab repository. Only encrypted files go there.",
+      "sections": [
+        {
+          "h": "A place you already use",
+          "p": "Many developers already use GitHub or GitLab. Keeping your vault in a private repository lets you move it between devices without trusting a separate service."
+        },
+        {
+          "h": "Only encrypted files in the repository",
+          "p": "Everything sent to the repository is encrypted on your device first. Even someone with access to the repository cannot read the contents."
+        },
+        {
+          "h": "Make sure the repository is private",
+          "p": "Even though the files are encrypted, we recommend keeping your vault in a private repository."
+        }
+      ],
+      "faq": [
+        [
+          "Can someone with access to the repository see my passwords?",
+          "No. Only files encrypted with AES-256-GCM on your device are sent to the repository."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "Your own WebDAV server",
+      "short": "On your own server, such as Nextcloud or Synology.",
+      "metaTitle": "Store your password vault on Nextcloud or Synology | Open Password",
+      "metaDescription": "Open Password can keep your vault on your own WebDAV server, such as Nextcloud or Synology. Only encrypted files are sent to the server.",
+      "h1": "Your vault, on your own server.",
+      "lead": "Use your own WebDAV server, such as Nextcloud or Synology. Your vault stays entirely under your control.",
+      "sections": [
+        {
+          "h": "What is WebDAV?",
+          "p": "WebDAV is a common standard for reading and writing files on a server. Many systems, including Nextcloud and Synology, support it."
+        },
+        {
+          "h": "Your hardware, your rules",
+          "p": "Your vault stays on your own server, so you do not depend on a third company's infrastructure."
+        },
+        {
+          "h": "Only encrypted files on the server",
+          "p": "Even on your own server, everything sent there is encrypted on your device first."
+        }
+      ],
+      "faq": [
+        [
+          "Which WebDAV servers does it work with?",
+          "Servers that support WebDAV, such as Nextcloud and Synology."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Desktop app",
+      "short": "Keep it in the app on your computer.",
+      "metaTitle": "Password vault on the desktop | Open Password",
+      "metaDescription": "Open Password can keep your vault in the desktop app on your computer. The vault stays encrypted on your device.",
+      "h1": "Your vault, on your computer.",
+      "lead": "Keep your vault in the Open Password desktop app on your computer.",
+      "sections": [
+        {
+          "h": "On your computer, encrypted",
+          "p": "The desktop app stores your vault on your computer. As always, the vault is encrypted on your device."
+        },
+        {
+          "h": "Independent of the browser",
+          "p": "Your vault is not tied to a single browser. It lives in the app on your computer."
+        },
+        {
+          "h": "Alongside your other vaults",
+          "p": "You can use your desktop vault together with vaults kept in other storage."
+        }
+      ],
+      "faq": [
+        [
+          "Does the desktop app cost anything?",
+          "No. Open Password is free and open source."
+        ]
+      ]
+    }
+  ]
+}

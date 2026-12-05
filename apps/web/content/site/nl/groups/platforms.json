@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "Platforms",
+  "menuIntro": "In je browser, op je telefoon, op je computer.",
+  "metaTitle": "Platforms: browser, Android, iOS, desktop | Open Password",
+  "metaDescription": "Open Password werkt als extensie voor Chrome, Edge en Brave, als app voor Android en iOS en als desktop-app. Beschikbaar in 52 talen.",
+  "h1": "Overal bij je.",
+  "lead": "Extensie voor Chrome, Edge en Brave, app voor Android en iOS, desktop-app. In 52 talen.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "Browserextensie",
+      "short": "Voor Chrome, Edge en Brave.",
+      "metaTitle": "Wachtwoordbeheerder-extensie voor Chrome, Edge en Brave | Open Password",
+      "metaDescription": "De Open Password-extensie werkt in Chrome, Edge en Brave. Vult je account in op inlogpagina's en stelt sterke wachtwoorden voor in registratieformulieren.",
+      "h1": "In je browser, bij elke login.",
+      "lead": "De Open Password-extensie werkt in Chrome, Edge en Brave.",
+      "sections": [
+        {
+          "h": "Op inlog- en registratiepagina's",
+          "p": "De extensie vult je account in op inlogpagina's met een kleine kaart, stelt voor nieuwe logins op te slaan en stelt in registratieformulieren een sterk wachtwoord voor."
+        },
+        {
+          "h": "Passkeys en 2FA",
+          "p": "De extensie maakt passkeys aan en laat je ermee inloggen. 2FA-codes voegt ze zelfs toe vanaf een QR-code op de pagina."
+        },
+        {
+          "h": "Waar je kluis staat",
+          "p": "Met de extensie kun je je kluis alleen in deze browser, in een privérepository of op je eigen WebDAV-server bewaren."
+        }
+      ],
+      "faq": [
+        [
+          "Is er ondersteuning voor Firefox?",
+          "Op dit moment is de extensie er voor Chrome, Edge en Brave."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "Ontgrendel met je vingerafdruk, werkt met automatisch invullen.",
+      "metaTitle": "Wachtwoordbeheerder voor Android | Open Password",
+      "metaDescription": "De Open Password-app voor Android ontgrendel je met je vingerafdruk en koppelt aan het automatisch invullen van je telefoon. Gratis en open source.",
+      "h1": "Eén tik op Android.",
+      "lead": "De Android-app ontgrendel je met je vingerafdruk en koppelt aan het automatisch invullen van je telefoon.",
+      "sections": [
+        {
+          "h": "Ontgrendelen met je vingerafdruk",
+          "p": "Je opent je kluis met je vingerafdruk, zonder elke keer je hoofdwachtwoord te typen."
+        },
+        {
+          "h": "Automatisch invullen in apps",
+          "p": "Open Password koppelt aan de invulfunctie van je telefoon. Ook op inlogschermen in apps gebruik je dezelfde kluis."
+        },
+        {
+          "h": "Dezelfde kluis op elk apparaat",
+          "p": "Bewaar je kluis in een repository of op een WebDAV-server, dan gebruik je dezelfde kluis op je computer en op je telefoon."
+        }
+      ],
+      "faq": [
+        [
+          "Kost de Android-app geld?",
+          "Nee, hij is gratis en open source."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "Ontgrendel met Face ID, werkt met automatisch invullen.",
+      "metaTitle": "Wachtwoordbeheerder voor iPhone | Open Password",
+      "metaDescription": "De Open Password-app voor iOS ontgrendel je met Face ID en koppelt aan het automatisch invullen van je iPhone. Gratis en open source.",
+      "h1": "Ontgrendel met Face ID op je iPhone.",
+      "lead": "De iOS-app ontgrendel je met Face ID en koppelt aan het automatisch invullen van je telefoon.",
+      "sections": [
+        {
+          "h": "Ontgrendelen met Face ID",
+          "p": "Je opent je kluis met Face ID, zonder elke keer je hoofdwachtwoord te typen."
+        },
+        {
+          "h": "Automatisch invullen in apps",
+          "p": "Open Password koppelt aan de invulfunctie van je iPhone. In Safari en in apps gebruik je dezelfde kluis."
+        },
+        {
+          "h": "Dezelfde kluis op elk apparaat",
+          "p": "Bewaar je kluis in een repository of op een WebDAV-server, dan gebruik je dezelfde kluis op je computer en op je telefoon."
+        }
+      ],
+      "faq": [
+        [
+          "Kost de iOS-app geld?",
+          "Nee, hij is gratis en open source."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "Desktop-app",
+      "short": "Bewaar je kluis op je computer.",
+      "metaTitle": "Desktop-app voor wachtwoordbeheer | Open Password",
+      "metaDescription": "De Open Password desktop-app bewaart je kluis op je computer. Gratis, open source en serverloos.",
+      "h1": "Je eigen kluis, op je computer.",
+      "lead": "De desktop-app bewaart je kluis op je computer.",
+      "sections": [
+        {
+          "h": "Bewaard op je computer",
+          "p": "De desktop-app is een opslagoptie voor je kluis: de kluis staat versleuteld op je computer."
+        },
+        {
+          "h": "Samen met andere kluizen",
+          "p": "Je kunt de kluis op je desktop gebruiken naast kluizen in een repository of op een WebDAV-server."
+        },
+        {
+          "h": "Gratis en open source",
+          "p": "Ook de desktop-app valt onder de MIT-licentie, zonder advertenties, trackers of gegevensverzameling."
+        }
+      ],
+      "faq": [
+        [
+          "Kost de desktop-app geld?",
+          "Nee, hij is gratis en open source."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

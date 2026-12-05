@@ -1,0 +1,279 @@
+{
+  "slug": "tools",
+  "title": "Tools",
+  "menuIntro": "Try and test authentication systems in your browser.",
+  "metaTitle": "Free authentication testing tools | Open Password",
+  "metaDescription": "WebAuthn passkey tester, TOTP and HOTP code generators, JWT decoder, PKCE generator, PBKDF2 derivation, password strength and Basic Auth tools. All run in your browser, nothing is sent.",
+  "h1": "Test authentication.",
+  "lead": "From passkeys to TOTP, from JWT to PKCE, try authentication systems one by one. Every tool runs in your browser, and nothing you enter goes to a server.",
+  "items": [
+    {
+      "slug": "webauthn-passkey-tester",
+      "title": "WebAuthn passkey tester",
+      "short": "Create a passkey, sign in, inspect the response field by field.",
+      "metaTitle": "WebAuthn passkey test tool: try registration and sign-in | Open Password",
+      "metaDescription": "Create a passkey with WebAuthn in your browser and sign in with it. See clientDataJSON, authenticatorData flags, the algorithm and the counter instantly.",
+      "h1": "Test your passkey.",
+      "lead": "Create a passkey on your device, then sign in with it. The tool decodes the response returned by the browser and explains every field.",
+      "sections": [
+        {
+          "h": "Registration: navigator.credentials.create",
+          "p": "At registration the site generates a random challenge, and the browser asks the authenticator on your device for a new key pair. The private key stays on the device; only the public key and signed data go to the site."
+        },
+        {
+          "h": "Sign-in: navigator.credentials.get",
+          "p": "At sign-in the site sends a fresh challenge and the authenticator signs it with the private key. The site checks the signature with the public key it received at registration. No password is involved at any step."
+        },
+        {
+          "h": "What the flags mean",
+          "p": "In authenticatorData, UP means the user is present, UV means their identity was verified (fingerprint, PIN), and BE and BS mean the passkey is backup eligible and backed up, that is, synced."
+        }
+      ],
+      "faq": [
+        [
+          "Does this tool send my passkey anywhere?",
+          "No. Registration and sign-in happen entirely in your browser, and the responses are decoded only on this page. No server-side verification is done."
+        ],
+        [
+          "How do I delete the test passkey I created?",
+          "You can delete it where you saved it: your browser's password settings, your phone's password manager or your Open Password vault."
+        ],
+        [
+          "Why do I get an error?",
+          "WebAuthn only works over HTTPS or on localhost. If you cancel the operation or your device has no authenticator, you will see a NotAllowedError."
+        ]
+      ]
+    },
+    {
+      "slug": "totp-generator",
+      "title": "TOTP code generator",
+      "short": "Generate and verify a 6-digit 2FA code from a secret key.",
+      "metaTitle": "TOTP code generator and test tool (RFC 6238) | Open Password",
+      "metaDescription": "Generate a TOTP code from a Base32 secret key or an otpauth:// link. Change the period, digits and algorithm, and verify a code. Runs in your browser.",
+      "h1": "Generate 2FA codes.",
+      "lead": "Enter a secret key and the tool generates a TOTP code that refreshes every 30 seconds. Ideal for testing your own 2FA setup.",
+      "sections": [
+        {
+          "h": "How TOTP works",
+          "p": "TOTP combines the secret key with the number of the current time step using HMAC and cuts the result down to 6 digits. Your phone and the server know the same key and the same time, so they arrive at the same code."
+        },
+        {
+          "h": "otpauth:// links",
+          "p": "The QR code you scan when setting up 2FA is really an otpauth:// link. It contains the secret key, the account name, the number of digits and the period. The tool can read this link directly."
+        },
+        {
+          "h": "Protect your secret key",
+          "p": "Anyone who knows the secret key can generate your codes. This tool does not send the key anywhere, but keep the keys of your real accounts only in a vault you trust."
+        }
+      ],
+      "faq": [
+        [
+          "Why does my code not match the one on my phone?",
+          "Most often the clocks on the devices differ. Also make sure the algorithm, digits and period are the same as in the setup."
+        ],
+        [
+          "Which algorithms are supported?",
+          "SHA-1, SHA-256 and SHA-512. Most sites use SHA-1, 6 digits and 30 seconds."
+        ]
+      ]
+    },
+    {
+      "slug": "hotp-generator",
+      "title": "HOTP code generator",
+      "short": "Generate counter-based one-time codes.",
+      "metaTitle": "HOTP code generator (RFC 4226) | Open Password",
+      "metaDescription": "Generate an HOTP code from a secret key and a counter value, and list the next codes. Test counter-based one-time passwords in your browser.",
+      "h1": "Generate codes with a counter.",
+      "lead": "HOTP uses a counter instead of time. Enter the key and the counter, and the tool shows the code for that counter and the next few.",
+      "sections": [
+        {
+          "h": "The difference between HOTP and TOTP",
+          "p": "TOTP changes every 30 seconds. HOTP depends on a counter that goes up with each use, and a code stays valid until you use it."
+        },
+        {
+          "h": "The resync window",
+          "p": "Each time the device generates a code the counter goes up, but if the code is not used, the server can fall behind. That is why servers usually accept the next few counters too."
+        },
+        {
+          "h": "Where it is used",
+          "p": "Today you mostly meet HOTP in hardware keys and some enterprise systems. The algorithm itself is also the basis of TOTP."
+        }
+      ],
+      "faq": [
+        [
+          "Is HOTP or TOTP more secure?",
+          "Both use the same HMAC foundation. TOTP codes expire quickly, so a stolen code is useful for a shorter time."
+        ],
+        [
+          "Why does the counter matter?",
+          "The code is derived entirely from the key and the counter. The same counter always gives the same code."
+        ]
+      ]
+    },
+    {
+      "slug": "jwt-decoder",
+      "title": "JWT decoder",
+      "short": "Read a token's header, payload and expiry.",
+      "metaTitle": "JWT decoder and HS256 signature check | Open Password",
+      "metaDescription": "Decode the header and payload of a JSON Web Token, turn exp, iat and nbf into readable dates, and verify an HS256 signature with a secret key. The token is not sent anywhere.",
+      "h1": "Open and read a JWT.",
+      "lead": "Paste a JSON Web Token and see the header, payload and signature separately. Times are turned into readable dates, and you can verify the HS256 signature if you like.",
+      "sections": [
+        {
+          "h": "Three parts, two dots",
+          "p": "A JWT is three Base64URL parts separated by dots: the header holds the algorithm, the payload holds the claims, and the last part holds the signature over the first two."
+        },
+        {
+          "h": "The payload is not encrypted",
+          "p": "A JWT's payload is only encoded, not encrypted. Anyone who gets hold of the token can read it, so never put passwords or secrets inside."
+        },
+        {
+          "h": "Times and the signature",
+          "p": "exp shows when the token expires, iat when it was issued and nbf when it becomes valid. Never trust a token without verifying its signature."
+        }
+      ],
+      "faq": [
+        [
+          "Does my token go to a server?",
+          "No. Decoding and signature verification happen in your browser, with the Web Crypto API."
+        ],
+        [
+          "Which signatures can I verify?",
+          "This tool verifies HS256, HS384 and HS512 signatures with a secret key. For public-key signatures such as RS256, the payload is only decoded."
+        ]
+      ]
+    },
+    {
+      "slug": "pkce-generator",
+      "title": "OAuth PKCE generator",
+      "short": "Generate a code_verifier and an S256 code_challenge.",
+      "metaTitle": "OAuth 2.0 PKCE code verifier and challenge generator | Open Password",
+      "metaDescription": "Generate a PKCE code_verifier and S256 code_challenge for OAuth 2.0 and OpenID Connect. With a sample authorisation URL, in your browser.",
+      "h1": "Generate a PKCE pair.",
+      "lead": "Generate the code_verifier and code_challenge pair you need when testing an OAuth flow with one click, and see how it goes into the authorisation request.",
+      "sections": [
+        {
+          "h": "What PKCE solves",
+          "p": "PKCE stops someone who intercepts the authorisation code from using it. The app first generates a secret verifier and puts only its hash in the request."
+        },
+        {
+          "h": "The S256 transform",
+          "p": "The code_challenge is the Base64URL form of the SHA-256 hash of the code_verifier. When exchanging the code, the app sends the verifier itself, and the server checks that the hash matches."
+        },
+        {
+          "h": "A new pair for every request",
+          "p": "The verifier should be generated fresh and at random for every authorisation request. This tool generates it with cryptographic randomness, between 43 and 128 characters long."
+        }
+      ],
+      "faq": [
+        [
+          "Why S256 instead of the plain method?",
+          "With the plain method the challenge is the verifier itself and can be seen in transit. S256 should be preferred in every case."
+        ],
+        [
+          "Is PKCE only for mobile apps?",
+          "No. Current OAuth recommendations advise using PKCE with all clients, including server-side apps that have a client secret."
+        ]
+      ]
+    },
+    {
+      "slug": "pbkdf2-key-derivation",
+      "title": "PBKDF2 key derivation",
+      "short": "Derive a key from a password and measure the effect of rounds.",
+      "metaTitle": "PBKDF2 key derivation and speed test | Open Password",
+      "metaDescription": "Derive a PBKDF2-HMAC-SHA256 key from a password, salt and round count. Measure how long 600,000 rounds take on your device and see how much they slow an attacker down.",
+      "h1": "Feel the round count.",
+      "lead": "Enter a password and a salt and choose the number of rounds. The tool derives the key and measures how long it takes on your device. Open Password does this with 600,000 rounds when it opens your vault.",
+      "sections": [
+        {
+          "h": "Why slow is good",
+          "p": "PBKDF2 deliberately repeats the same work many times. You do not notice it when you open your vault, but for an attacker trying millions of passwords every guess becomes expensive."
+        },
+        {
+          "h": "What the salt does",
+          "p": "A salt makes the same password produce a different key in every vault. That makes precomputed tables useless."
+        },
+        {
+          "h": "Rounds are not enough",
+          "p": "Rounds slow an attack down but cannot save a weak master password. A long, unguessable master password is always the first line of defence."
+        }
+      ],
+      "faq": [
+        [
+          "How many rounds should I use?",
+          "OWASP recommends at least 600,000 rounds for PBKDF2-HMAC-SHA256. Open Password uses this number too."
+        ],
+        [
+          "Should I try my real master password with this tool?",
+          "No need. Even though the tool sends nothing, make it a habit not to type your real passwords into test tools."
+        ]
+      ]
+    },
+    {
+      "slug": "password-strength-checker",
+      "title": "Password strength checker",
+      "short": "Measure how resistant a password is.",
+      "metaTitle": "Password strength checker: how secure is your password? | Open Password",
+      "metaDescription": "Check a password's length, character variety, repeats and known patterns, and see the estimated time to crack. The password never leaves your browser.",
+      "h1": "How strong is your password?",
+      "lead": "Type a password and the tool checks its length, character variety, repeated and sequential characters, and known patterns.",
+      "sections": [
+        {
+          "h": "Length comes first",
+          "p": "Every extra character multiplies the number of possibilities to try. A random 16-character password is far stronger than a complicated 8-character one."
+        },
+        {
+          "h": "Patterns lower the strength",
+          "p": "123456, qwerty, years and repeated letters are the first things attackers try. The tool finds these patterns and lowers the score."
+        },
+        {
+          "h": "Best of all: never remember it",
+          "p": "Truly strong passwords are random and impossible to memorise. A password manager generates and stores a separate random password for every site."
+        }
+      ],
+      "faq": [
+        [
+          "Is the password I type sent anywhere?",
+          "No. All checks run on this page, in your browser."
+        ],
+        [
+          "Is the crack time exact?",
+          "No, it is a rough estimate. The real time depends on the attacker's hardware and on how the site stores the password."
+        ]
+      ]
+    },
+    {
+      "slug": "basic-auth-generator",
+      "title": "Basic Auth header",
+      "short": "Generate an Authorization header from a username and password.",
+      "metaTitle": "HTTP Basic Auth header generator and decoder | Open Password",
+      "metaDescription": "Generate an HTTP Basic Authorization header from a username and password, or decode an existing one. With a curl example, in your browser.",
+      "h1": "Build a Basic Auth header.",
+      "lead": "Enter a username and password and the tool gives you the Authorization header and a ready-made curl command. You can also paste an existing header and decode it.",
+      "sections": [
+        {
+          "h": "Simple, but not encrypted",
+          "p": "Basic Auth joins the username and password with a colon and encodes them in Base64. Base64 is not encryption: anyone who sees the header can reverse it."
+        },
+        {
+          "h": "Over HTTPS only",
+          "p": "That is why Basic Auth should only be used over an HTTPS connection. Otherwise the password can be read in plain text on the network."
+        },
+        {
+          "h": "Where you meet it",
+          "p": "Test environments, internal tools, some APIs and WebDAV servers use Basic Auth. When you can, use an app-specific password or a token instead of your own password."
+        }
+      ],
+      "faq": [
+        [
+          "Can a username contain a colon?",
+          "No. Basic Auth splits at the first colon, so a username cannot contain one. A password can."
+        ],
+        [
+          "Do non-ASCII characters cause problems?",
+          "The tool encodes the text as UTF-8. Most current servers read this correctly."
+        ]
+      ]
+    }
+  ]
+}

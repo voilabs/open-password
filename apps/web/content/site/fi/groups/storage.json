@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Tallennus",
+  "menuIntro": "Valitset itse, missä holvisi on.",
+  "metaTitle": "Valitse, missä holvisi säilytetään | Open Password",
+  "metaDescription": "Open Password voi pitää holvisi tässä selaimessa, yksityisessä GitHub- tai GitLab-repossasi, omalla WebDAV-palvelimellasi kuten Nextcloud tai Synology, tai työpöytäsovelluksessa.",
+  "h1": "Valitset itse, missä holvisi on.",
+  "lead": "Minkä tahansa valitsetkin, sinne lähtevät vain salatut tiedostot.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "Tässä selaimessa",
+      "short": "Ei lähde mihinkään. Holvi pysyy tässä selaimessa.",
+      "metaTitle": "Säilytä holvisi selaimessa | Open Password",
+      "metaDescription": "Open Password voi pitää holvisi vain tässä selaimessa. Holvia ei lähetetä minnekään, ja se pysyy salattuna laitteellasi.",
+      "h1": "Holvisi, vain tässä selaimessa.",
+      "lead": "Yksinkertaisin vaihtoehto: holvisi ei lähde mihinkään ja pysyy tässä selaimessa salattuna.",
+      "sections": [
+        {
+          "h": "Ei käyttöönotettavaa",
+          "p": "Et tarvitse erillistä tiliä, repoa tai palvelinta. Kun asennat laajennuksen ja asetat pääsalasanasi, holvisi luodaan tähän selaimeen."
+        },
+        {
+          "h": "Kenelle se sopii?",
+          "p": "Jos työskentelet yhdellä tietokoneella yhdessä selaimessa, tämä on yksinkertaisin vaihtoehto."
+        },
+        {
+          "h": "Voit siirtää sen myöhemmin",
+          "p": "Jos haluat myöhemmin käyttää holviasi muilla laitteilla, voit viedä sen ja vaihtaa toiseen tallennuspaikkaan."
+        }
+      ],
+      "faq": [
+        [
+          "Synkronoituuko selaimessa oleva holvi muille laitteille?",
+          "Tällä vaihtoehdolla holvi pysyy vain tässä selaimessa. Useita laitteita varten voit valita repon tai WebDAV-palvelimen."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub tai GitLab",
+      "short": "Pidä se omassa yksityisessä repossa.",
+      "metaTitle": "Säilytä salasanaholvisi GitHubissa tai GitLabissa | Open Password",
+      "metaDescription": "Open Password voi pitää holvisi omassa yksityisessä GitHub- tai GitLab-repossasi. Repoon lähetetään vain salattuja tiedostoja.",
+      "h1": "Holvisi, omassa repossasi.",
+      "lead": "Pidä holvisi omassa yksityisessä GitHub- tai GitLab-repossasi. Sinne lähtevät vain salatut tiedostot.",
+      "sections": [
+        {
+          "h": "Paikka, jota jo käytät",
+          "p": "Monet kehittäjät käyttävät jo GitHubia tai GitLabia. Holvin pitäminen yksityisessä repossa antaa sinun siirtää sitä laitteiden välillä luottamatta erilliseen palveluun."
+        },
+        {
+          "h": "Repossa vain salattuja tiedostoja",
+          "p": "Kaikki repoon lähetettävä salataan ensin laitteellasi. Edes joku, jolla on pääsy repoon, ei voi lukea sisältöä."
+        },
+        {
+          "h": "Varmista, että repo on yksityinen",
+          "p": "Vaikka tiedostot ovat salattuja, suosittelemme pitämään holvisi yksityisessä repossa."
+        }
+      ],
+      "faq": [
+        [
+          "Näkeekö joku, jolla on pääsy repoon, salasanani?",
+          "Ei. Repoon lähetetään vain laitteellasi AES-256-GCM:llä salattuja tiedostoja."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "Oma WebDAV-palvelimesi",
+      "short": "Omalla palvelimellasi, kuten Nextcloud tai Synology.",
+      "metaTitle": "Säilytä salasanaholvisi Nextcloudissa tai Synologyssa | Open Password",
+      "metaDescription": "Open Password voi pitää holvisi omalla WebDAV-palvelimellasi, kuten Nextcloudissa tai Synologyssa. Palvelimelle lähetetään vain salattuja tiedostoja.",
+      "h1": "Holvisi, omalla palvelimellasi.",
+      "lead": "Käytä omaa WebDAV-palvelintasi, kuten Nextcloudia tai Synologya. Holvisi pysyy täysin omassa hallinnassasi.",
+      "sections": [
+        {
+          "h": "Mikä on WebDAV?",
+          "p": "WebDAV on yleinen standardi tiedostojen lukemiseen ja kirjoittamiseen palvelimella. Monet järjestelmät, mukaan lukien Nextcloud ja Synology, tukevat sitä."
+        },
+        {
+          "h": "Sinun laitteistosi, sinun sääntösi",
+          "p": "Holvisi pysyy omalla palvelimellasi, joten et ole riippuvainen kolmannen yrityksen infrastruktuurista."
+        },
+        {
+          "h": "Palvelimella vain salattuja tiedostoja",
+          "p": "Jopa omalla palvelimellasi kaikki sinne lähetettävä salataan ensin laitteellasi."
+        }
+      ],
+      "faq": [
+        [
+          "Minkä WebDAV-palvelimien kanssa se toimii?",
+          "WebDAVia tukevien palvelimien kanssa, kuten Nextcloud ja Synology."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Työpöytäsovellus",
+      "short": "Pidä se tietokoneesi sovelluksessa.",
+      "metaTitle": "Salasanaholvi työpöydällä | Open Password",
+      "metaDescription": "Open Password voi pitää holvisi tietokoneesi työpöytäsovelluksessa. Holvi pysyy salattuna laitteellasi.",
+      "h1": "Holvisi, tietokoneellasi.",
+      "lead": "Pidä holvisi tietokoneesi Open Password -työpöytäsovelluksessa.",
+      "sections": [
+        {
+          "h": "Tietokoneellasi, salattuna",
+          "p": "Työpöytäsovellus tallentaa holvisi tietokoneellesi. Kuten aina, holvi salataan laitteellasi."
+        },
+        {
+          "h": "Riippumaton selaimesta",
+          "p": "Holvisi ei ole sidottu yhteen selaimeen. Se on tietokoneesi sovelluksessa."
+        },
+        {
+          "h": "Muiden holviesi rinnalla",
+          "p": "Voit käyttää työpöytäholviasi yhdessä muissa tallennuspaikoissa säilytettävien holvien kanssa."
+        }
+      ],
+      "faq": [
+        [
+          "Maksaako työpöytäsovellus jotain?",
+          "Ei. Open Password on ilmainen ja avoimen lähdekoodin."
+        ]
+      ]
+    }
+  ]
+}

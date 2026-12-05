@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Lưu trữ",
+  "menuIntro": "Kho đặt ở đâu do bạn chọn.",
+  "metaTitle": "Chọn nơi lưu trữ kho của bạn | Open Password",
+  "metaDescription": "Open Password có thể giữ kho của bạn trong trình duyệt này, trong kho lưu trữ GitHub hoặc GitLab riêng tư của bạn, trên máy chủ WebDAV của bạn như Nextcloud hoặc Synology, hoặc trong ứng dụng máy tính.",
+  "h1": "Kho đặt ở đâu do bạn chọn.",
+  "lead": "Dù bạn chọn nơi nào, chỉ các tệp đã mã hóa mới được gửi đến đó.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "Trong trình duyệt này",
+      "short": "Không đi đâu cả. Kho chỉ nằm trong trình duyệt này.",
+      "metaTitle": "Lưu trữ kho của bạn trong trình duyệt | Open Password",
+      "metaDescription": "Open Password có thể chỉ giữ kho của bạn trong trình duyệt này. Kho không được gửi đi đâu cả và luôn được mã hóa trên thiết bị của bạn.",
+      "h1": "Kho của bạn, chỉ trong trình duyệt này.",
+      "lead": "Tùy chọn đơn giản nhất: kho của bạn không đi đâu cả và nằm lại trong trình duyệt này ở trạng thái được mã hóa.",
+      "sections": [
+        {
+          "h": "Không cần thiết lập gì thêm",
+          "p": "Bạn không cần tài khoản riêng, kho lưu trữ hay máy chủ. Ngay khi cài đặt tiện ích và đặt mật khẩu chính, kho của bạn được tạo ngay trong trình duyệt này."
+        },
+        {
+          "h": "Phù hợp với ai?",
+          "p": "Nếu bạn chỉ làm việc trên một máy tính và một trình duyệt, đây là lựa chọn đơn giản nhất."
+        },
+        {
+          "h": "Bạn có thể chuyển sang nơi khác sau",
+          "p": "Nếu sau này bạn muốn dùng kho của mình trên các thiết bị khác, bạn có thể xuất ra và chuyển sang một nơi lưu trữ khác."
+        }
+      ],
+      "faq": [
+        [
+          "Kho trong trình duyệt có đồng bộ sang các thiết bị khác không?",
+          "Với tùy chọn này, kho chỉ ở trong trình duyệt này. Để dùng trên nhiều thiết bị, bạn có thể chọn một kho lưu trữ hoặc máy chủ WebDAV."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub hoặc GitLab",
+      "short": "Giữ trong kho lưu trữ riêng tư của chính bạn.",
+      "metaTitle": "Lưu trữ kho mật khẩu trên GitHub hoặc GitLab | Open Password",
+      "metaDescription": "Open Password có thể giữ kho của bạn trong kho lưu trữ GitHub hoặc GitLab riêng tư của bạn. Chỉ các tệp đã mã hóa mới được gửi lên kho lưu trữ.",
+      "h1": "Kho của bạn, trong kho lưu trữ của chính bạn.",
+      "lead": "Giữ kho của bạn trong kho lưu trữ GitHub hoặc GitLab riêng tư của bạn. Chỉ các tệp đã mã hóa mới đi tới đó.",
+      "sections": [
+        {
+          "h": "Một nơi bạn vốn đã quen dùng",
+          "p": "Nhiều lập trình viên đã sử dụng sẵn GitHub hoặc GitLab. Giữ kho trong một kho lưu trữ riêng tư giúp bạn mang dữ liệu qua lại giữa các thiết bị mà không cần tin cậy một dịch vụ riêng biệt nào khác."
+        },
+        {
+          "h": "Chỉ có tệp đã mã hóa trong kho lưu trữ",
+          "p": "Mọi thứ được gửi tới kho lưu trữ đều được mã hóa trên thiết bị của bạn trước. Ngay cả người có quyền truy cập vào kho lưu trữ cũng không thể đọc nội dung bên trong."
+        },
+        {
+          "h": "Hãy đảm bảo kho lưu trữ ở chế độ riêng tư",
+          "p": "Dù các tệp đã được mã hóa, chúng tôi vẫn khuyên bạn nên giữ kho mật khẩu trong một kho lưu trữ riêng tư."
+        }
+      ],
+      "faq": [
+        [
+          "Người có quyền truy cập kho lưu trữ có thấy mật khẩu của tôi không?",
+          "Không. Chỉ những tệp đã mã hóa bằng AES-256-GCM trên thiết bị của bạn mới được gửi tới kho lưu trữ."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "Máy chủ WebDAV của riêng bạn",
+      "short": "Trên máy chủ của bạn, chẳng hạn Nextcloud hoặc Synology.",
+      "metaTitle": "Lưu trữ kho mật khẩu trên Nextcloud hoặc Synology | Open Password",
+      "metaDescription": "Open Password có thể giữ kho của bạn trên máy chủ WebDAV của riêng bạn, như Nextcloud hoặc Synology. Chỉ các tệp đã mã hóa mới được gửi lên máy chủ.",
+      "h1": "Kho của bạn, trên máy chủ của riêng bạn.",
+      "lead": "Sử dụng máy chủ WebDAV của riêng bạn, chẳng hạn Nextcloud hoặc Synology. Kho của bạn hoàn toàn nằm trong tầm kiểm soát của bạn.",
+      "sections": [
+        {
+          "h": "WebDAV là gì?",
+          "p": "WebDAV là một tiêu chuẩn phổ biến để đọc và ghi tệp trên máy chủ. Nhiều hệ thống, bao gồm Nextcloud và Synology, đều hỗ trợ chuẩn này."
+        },
+        {
+          "h": "Phần cứng của bạn, quy tắc của bạn",
+          "p": "Kho của bạn nằm trên máy chủ của riêng bạn, nên bạn không phụ thuộc vào hạ tầng của một công ty thứ ba."
+        },
+        {
+          "h": "Chỉ có tệp đã mã hóa trên máy chủ",
+          "p": "Ngay cả trên máy chủ của chính bạn, mọi thứ được gửi lên đó đều được mã hóa trên thiết bị của bạn trước."
+        }
+      ],
+      "faq": [
+        [
+          "Nó hoạt động với những máy chủ WebDAV nào?",
+          "Những máy chủ hỗ trợ WebDAV, chẳng hạn như Nextcloud và Synology."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Ứng dụng máy tính",
+      "short": "Giữ kho trong ứng dụng trên máy tính của bạn.",
+      "metaTitle": "Kho mật khẩu trên máy tính | Open Password",
+      "metaDescription": "Open Password có thể giữ kho của bạn trong ứng dụng máy tính trên máy tính của bạn. Kho luôn được mã hóa trên thiết bị của bạn.",
+      "h1": "Kho của bạn, trên máy tính của bạn.",
+      "lead": "Giữ kho của bạn trong ứng dụng máy tính Open Password trên máy tính của bạn.",
+      "sections": [
+        {
+          "h": "Trên máy tính của bạn, được mã hóa",
+          "p": "Ứng dụng máy tính lưu kho của bạn trên máy tính của bạn. Như mọi khi, kho được mã hóa trên thiết bị của bạn."
+        },
+        {
+          "h": "Độc lập với trình duyệt",
+          "p": "Kho của bạn không bị gắn chặt vào một trình duyệt duy nhất. Nó nằm trong ứng dụng trên máy tính của bạn."
+        },
+        {
+          "h": "Song song với các kho khác của bạn",
+          "p": "Bạn có thể dùng kho trên máy tính cùng với các kho được giữ ở những nơi lưu trữ khác."
+        }
+      ],
+      "faq": [
+        [
+          "Ứng dụng máy tính có mất phí không?",
+          "Không. Open Password miễn phí và mã nguồn mở."
+        ]
+      ]
+    }
+  ]
+}

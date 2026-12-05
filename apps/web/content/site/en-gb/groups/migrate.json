@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Migration guides",
+  "menuIntro": "Move over from your old password manager in minutes.",
+  "metaTitle": "Guides to switching password managers | Open Password",
+  "metaDescription": "How do you switch from Bitwarden, Proton Pass, Chrome or Edge to Open Password? Step-by-step migration guides.",
+  "h1": "Move over from your old password manager.",
+  "lead": "Open Password imports from Bitwarden, Proton Pass, Chrome and Edge. A step-by-step guide for each.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Switch from Bitwarden",
+      "short": "Move your Bitwarden entries to Open Password.",
+      "metaTitle": "Bitwarden alternative: switch from Bitwarden to Open Password",
+      "metaDescription": "How do you move your saved Bitwarden passwords to Open Password? Export, import and delete the exported file. Free, open source and serverless.",
+      "h1": "Switch from Bitwarden to Open Password.",
+      "lead": "Open Password can import your Bitwarden entries. The switch takes three steps.",
+      "sections": [
+        {
+          "h": "1. Export from Bitwarden",
+          "p": "Use Bitwarden's export option to save your passwords to a file. This file is usually not encrypted, so keep it somewhere safe."
+        },
+        {
+          "h": "2. Import into Open Password",
+          "p": "In Open Password's import section, choose Bitwarden as the source and select the file you exported. Your entries are added to your vault and encrypted on your device."
+        },
+        {
+          "h": "3. Delete the exported file",
+          "p": "When the import is done, remember to delete the unencrypted export file from your computer."
+        }
+      ],
+      "faq": [
+        [
+          "Will all my Bitwarden entries be moved?",
+          "Open Password supports importing from Bitwarden. We recommend checking a few entries after the import."
+        ],
+        [
+          "Should I delete the old app after switching?",
+          "Once you are sure your entries have arrived in Open Password, you can delete your data from the old app."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Switch from Proton Pass",
+      "short": "Move your Proton Pass entries to Open Password.",
+      "metaTitle": "Proton Pass alternative: switch from Proton Pass to Open Password",
+      "metaDescription": "How do you move your saved Proton Pass passwords to Open Password? Export, import and delete the exported file. Free, open source and serverless.",
+      "h1": "Switch from Proton Pass to Open Password.",
+      "lead": "Open Password can import your Proton Pass entries. The switch takes three steps.",
+      "sections": [
+        {
+          "h": "1. Export from Proton Pass",
+          "p": "Use Proton Pass's export option to save your passwords to a file. This file is usually not encrypted, so keep it somewhere safe."
+        },
+        {
+          "h": "2. Import into Open Password",
+          "p": "In Open Password's import section, choose Proton Pass as the source and select the file you exported. Your entries are added to your vault and encrypted on your device."
+        },
+        {
+          "h": "3. Delete the exported file",
+          "p": "When the import is done, remember to delete the unencrypted export file from your computer."
+        }
+      ],
+      "faq": [
+        [
+          "Will all my Proton Pass entries be moved?",
+          "Open Password supports importing from Proton Pass. We recommend checking a few entries after the import."
+        ],
+        [
+          "Should I delete the old app after switching?",
+          "Once you are sure your entries have arrived in Open Password, you can delete your data from the old app."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Switch from Chrome",
+      "short": "Move your Chrome entries to Open Password.",
+      "metaTitle": "Chrome alternative: switch from Chrome to Open Password",
+      "metaDescription": "How do you move your saved Chrome passwords to Open Password? Export, import and delete the exported file. Free, open source and serverless.",
+      "h1": "Switch from Chrome to Open Password.",
+      "lead": "Open Password can import your Chrome entries. The switch takes three steps.",
+      "sections": [
+        {
+          "h": "1. Export from Chrome",
+          "p": "Use Chrome's export option to save your passwords to a file. This file is usually not encrypted, so keep it somewhere safe."
+        },
+        {
+          "h": "2. Import into Open Password",
+          "p": "In Open Password's import section, choose Chrome as the source and select the file you exported. Your entries are added to your vault and encrypted on your device."
+        },
+        {
+          "h": "3. Delete the exported file",
+          "p": "When the import is done, remember to delete the unencrypted export file from your computer."
+        }
+      ],
+      "faq": [
+        [
+          "Will all my Chrome entries be moved?",
+          "Open Password supports importing from Chrome. We recommend checking a few entries after the import."
+        ],
+        [
+          "Should I delete the old app after switching?",
+          "Once you are sure your entries have arrived in Open Password, you can delete your data from the old app."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Switch from Edge",
+      "short": "Move your Edge entries to Open Password.",
+      "metaTitle": "Edge alternative: switch from Edge to Open Password",
+      "metaDescription": "How do you move your saved Edge passwords to Open Password? Export, import and delete the exported file. Free, open source and serverless.",
+      "h1": "Switch from Edge to Open Password.",
+      "lead": "Open Password can import your Edge entries. The switch takes three steps.",
+      "sections": [
+        {
+          "h": "1. Export from Edge",
+          "p": "Use Edge's export option to save your passwords to a file. This file is usually not encrypted, so keep it somewhere safe."
+        },
+        {
+          "h": "2. Import into Open Password",
+          "p": "In Open Password's import section, choose Edge as the source and select the file you exported. Your entries are added to your vault and encrypted on your device."
+        },
+        {
+          "h": "3. Delete the exported file",
+          "p": "When the import is done, remember to delete the unencrypted export file from your computer."
+        }
+      ],
+      "faq": [
+        [
+          "Will all my Edge entries be moved?",
+          "Open Password supports importing from Edge. We recommend checking a few entries after the import."
+        ],
+        [
+          "Should I delete the old app after switching?",
+          "Once you are sure your entries have arrived in Open Password, you can delete your data from the old app."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Miongozo ya uhamiaji",
+  "menuIntro": "Hamia kutoka kwa kidhibiti chako cha zamani cha nenosiri kwa dakika chache.",
+  "metaTitle": "Miongozo ya kubadilisha vidhibiti vya nenosiri | Open Password",
+  "metaDescription": "Unahamia vipi kutoka Bitwarden, Proton Pass, Chrome au Edge kwenda Open Password? Miongozo ya uhamiaji hatua kwa hatua.",
+  "h1": "Hamia kutoka kwa kidhibiti chako cha zamani cha nenosiri.",
+  "lead": "Open Password huleta data kutoka Bitwarden, Proton Pass, Chrome na Edge. Mwongozo wa hatua kwa hatua kwa kila kimoja.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Hamia kutoka Bitwarden",
+      "short": "Hamisha maingizo yako ya Bitwarden kwenda Open Password.",
+      "metaTitle": "Mbadala wa Bitwarden: hamia kutoka Bitwarden kwenda Open Password",
+      "metaDescription": "Unahamisha vipi manenosiri yako yaliyohifadhiwa katika Bitwarden kwenda Open Password? Hamisha, leta na ufute faili iliyohamishwa. Bure, chanzo huria na bila seva.",
+      "h1": "Hamia kutoka Bitwarden kwenda Open Password.",
+      "lead": "Open Password inaweza kuleta maingizo yako ya Bitwarden. Uhamiaji huchukua hatua tatu.",
+      "sections": [
+        {
+          "h": "1. Hamisha kutoka Bitwarden",
+          "p": "Tumia chaguo la kuhamisha la Bitwarden ili kuhifadhi manenosiri yako kwenye faili. Faili hii kwa kawaida haijasimbwa kwa njia fiche, hivyo iweke mahali salama."
+        },
+        {
+          "h": "2. Leta ndani ya Open Password",
+          "p": "Katika sehemu ya kuleta ya Open Password, chagua Bitwarden kama chanzo na uchague faili uliyohamisha. Maingizo yako huongezwa kwenye hazina yako na kusimbwa kwa njia fiche kwenye kifaa chako."
+        },
+        {
+          "h": "3. Futa faili iliyohamishwa",
+          "p": "Uletaji unapokamilika, kumbuka kufuta faili ya kuhamisha isiyosimbwa kwa njia fiche kutoka kwenye kompyuta yako."
+        }
+      ],
+      "faq": [
+        [
+          "Je, maingizo yangu yote ya Bitwarden yatahamishwa?",
+          "Open Password inasaidia kuleta kutoka Bitwarden. Tunapendekeza kukagua maingizo machache baada ya kuleta."
+        ],
+        [
+          "Je, nifute programu ya zamani baada ya kuhamia?",
+          "Ukishahakikisha maingizo yako yamefika katika Open Password, unaweza kufuta data yako kutoka kwa programu ya zamani."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Hamia kutoka Proton Pass",
+      "short": "Hamisha maingizo yako ya Proton Pass kwenda Open Password.",
+      "metaTitle": "Mbadala wa Proton Pass: hamia kutoka Proton Pass kwenda Open Password",
+      "metaDescription": "Unahamisha vipi manenosiri yako yaliyohifadhiwa katika Proton Pass kwenda Open Password? Hamisha, leta na ufute faili iliyohamishwa. Bure, chanzo huria na bila seva.",
+      "h1": "Hamia kutoka Proton Pass kwenda Open Password.",
+      "lead": "Open Password inaweza kuleta maingizo yako ya Proton Pass. Uhamiaji huchukua hatua tatu.",
+      "sections": [
+        {
+          "h": "1. Hamisha kutoka Proton Pass",
+          "p": "Tumia chaguo la kuhamisha la Proton Pass ili kuhifadhi manenosiri yako kwenye faili. Faili hii kwa kawaida haijasimbwa kwa njia fiche, hivyo iweke mahali salama."
+        },
+        {
+          "h": "2. Leta ndani ya Open Password",
+          "p": "Katika sehemu ya kuleta ya Open Password, chagua Proton Pass kama chanzo na uchague faili uliyohamisha. Maingizo yako huongezwa kwenye hazina yako na kusimbwa kwa njia fiche kwenye kifaa chako."
+        },
+        {
+          "h": "3. Futa faili iliyohamishwa",
+          "p": "Uletaji unapokamilika, kumbuka kufuta faili ya kuhamisha isiyosimbwa kwa njia fiche kutoka kwenye kompyuta yako."
+        }
+      ],
+      "faq": [
+        [
+          "Je, maingizo yangu yote ya Proton Pass yatahamishwa?",
+          "Open Password inasaidia kuleta kutoka Proton Pass. Tunapendekeza kukagua maingizo machache baada ya kuleta."
+        ],
+        [
+          "Je, nifute programu ya zamani baada ya kuhamia?",
+          "Ukishahakikisha maingizo yako yamefika katika Open Password, unaweza kufuta data yako kutoka kwa programu ya zamani."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Hamia kutoka Chrome",
+      "short": "Hamisha maingizo yako ya Chrome kwenda Open Password.",
+      "metaTitle": "Mbadala wa Chrome: hamia kutoka Chrome kwenda Open Password",
+      "metaDescription": "Unahamisha vipi manenosiri yako yaliyohifadhiwa katika Chrome kwenda Open Password? Hamisha, leta na ufute faili iliyohamishwa. Bure, chanzo huria na bila seva.",
+      "h1": "Hamia kutoka Chrome kwenda Open Password.",
+      "lead": "Open Password inaweza kuleta maingizo yako ya Chrome. Uhamiaji huchukua hatua tatu.",
+      "sections": [
+        {
+          "h": "1. Hamisha kutoka Chrome",
+          "p": "Tumia chaguo la kuhamisha la Chrome ili kuhifadhi manenosiri yako kwenye faili. Faili hii kwa kawaida haijasimbwa kwa njia fiche, hivyo iweke mahali salama."
+        },
+        {
+          "h": "2. Leta ndani ya Open Password",
+          "p": "Katika sehemu ya kuleta ya Open Password, chagua Chrome kama chanzo na uchague faili uliyohamisha. Maingizo yako huongezwa kwenye hazina yako na kusimbwa kwa njia fiche kwenye kifaa chako."
+        },
+        {
+          "h": "3. Futa faili iliyohamishwa",
+          "p": "Uletaji unapokamilika, kumbuka kufuta faili ya kuhamisha isiyosimbwa kwa njia fiche kutoka kwenye kompyuta yako."
+        }
+      ],
+      "faq": [
+        [
+          "Je, maingizo yangu yote ya Chrome yatahamishwa?",
+          "Open Password inasaidia kuleta kutoka Chrome. Tunapendekeza kukagua maingizo machache baada ya kuleta."
+        ],
+        [
+          "Je, nifute programu ya zamani baada ya kuhamia?",
+          "Ukishahakikisha maingizo yako yamefika katika Open Password, unaweza kufuta data yako kutoka kwa programu ya zamani."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Hamia kutoka Edge",
+      "short": "Hamisha maingizo yako ya Edge kwenda Open Password.",
+      "metaTitle": "Mbadala wa Edge: hamia kutoka Edge kwenda Open Password",
+      "metaDescription": "Unahamisha vipi manenosiri yako yaliyohifadhiwa katika Edge kwenda Open Password? Hamisha, leta na ufute faili iliyohamishwa. Bure, chanzo huria na bila seva.",
+      "h1": "Hamia kutoka Edge kwenda Open Password.",
+      "lead": "Open Password inaweza kuleta maingizo yako ya Edge. Uhamiaji huchukua hatua tatu.",
+      "sections": [
+        {
+          "h": "1. Hamisha kutoka Edge",
+          "p": "Tumia chaguo la kuhamisha la Edge ili kuhifadhi manenosiri yako kwenye faili. Faili hii kwa kawaida haijasimbwa kwa njia fiche, hivyo iweke mahali salama."
+        },
+        {
+          "h": "2. Leta ndani ya Open Password",
+          "p": "Katika sehemu ya kuleta ya Open Password, chagua Edge kama chanzo na uchague faili uliyohamisha. Maingizo yako huongezwa kwenye hazina yako na kusimbwa kwa njia fiche kwenye kifaa chako."
+        },
+        {
+          "h": "3. Futa faili iliyohamishwa",
+          "p": "Uletaji unapokamilika, kumbuka kufuta faili ya kuhamisha isiyosimbwa kwa njia fiche kutoka kwenye kompyuta yako."
+        }
+      ],
+      "faq": [
+        [
+          "Je, maingizo yangu yote ya Edge yatahamishwa?",
+          "Open Password inasaidia kuleta kutoka Edge. Tunapendekeza kukagua maingizo machache baada ya kuleta."
+        ],
+        [
+          "Je, nifute programu ya zamani baada ya kuhamia?",
+          "Ukishahakikisha maingizo yako yamefika katika Open Password, unaweza kufuta data yako kutoka kwa programu ya zamani."
+        ]
+      ]
+    }
+  ]
+}

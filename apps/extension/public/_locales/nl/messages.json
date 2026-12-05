@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "Bewerken"
+  },
+  "genLength": {
+    "message": "Lengte"
+  },
+  "settingsHeading": {
+    "message": "Instellingen"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Client-side zero-knowledge wachtwoordbeheerder met GitHub-synchronisatie en TOTP."
+  },
+  "cmdOpenPopup": {
+    "message": "Open Password openen"
+  },
+  "cmdQuickAutofill": {
+    "message": "Automatisch invullen in actief tabblad"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Instellingen"
+  },
+  "cancel": {
+    "message": "Annuleren"
+  },
+  "ok": {
+    "message": "OK"
+  },
+  "close": {
+    "message": "Sluiten"
+  },
+  "closeWithEsc": {
+    "message": "Sluiten (Esc)"
+  },
+  "show": {
+    "message": "Tonen"
+  },
+  "hide": {
+    "message": "Verbergen"
+  },
+  "copy": {
+    "message": "Kopiëren"
+  },
+  "copied": {
+    "message": "Gekopieerd"
+  },
+  "save": {
+    "message": "Opslaan"
+  },
+  "update": {
+    "message": "Bijwerken"
+  },
+  "edit": {
+    "message": "Bewerken"
+  },
+  "delete": {
+    "message": "Verwijderen"
+  },
+  "reset": {
+    "message": "Opnieuw instellen"
+  },
+  "unlock": {
+    "message": "Ontgrendelen"
+  },
+  "fill": {
+    "message": "Invullen"
+  },
+  "signIn": {
+    "message": "Inloggen"
+  },
+  "useThisPassword": {
+    "message": "Dit wachtwoord gebruiken"
+  },
+  "regenerate": {
+    "message": "Opnieuw genereren"
+  },
+  "excludeAmbiguous": {
+    "message": "Geen verwarrende"
+  },
+  "passwordStrengthAria": {
+    "message": "Wachtwoordsterkte: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Zeer zwak"
+  },
+  "strengthWeak": {
+    "message": "Zwak"
+  },
+  "strengthMedium": {
+    "message": "Gemiddeld"
+  },
+  "strengthStrong": {
+    "message": "Sterk"
+  },
+  "strengthVeryStrong": {
+    "message": "Zeer sterk"
+  },
+  "entropyBits": {
+    "message": "~$1 bits"
+  },
+  "inlineNoFields": {
+    "message": "Geen invulbare velden gevonden op deze pagina."
+  },
+  "inlineFilled": {
+    "message": "Ingevuld"
+  },
+  "inlineTotpCopied": {
+    "message": "2FA-code gekopieerd naar klembord"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · ontgrendelen"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 accounts"
+  },
+  "inlineNoUsername": {
+    "message": "(geen gebruikersnaam)"
+  },
+  "inlineHideForSession": {
+    "message": "Niet tonen voor $1 in deze sessie"
+  },
+  "inlineOtherAccounts": {
+    "message": "Andere accounts ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Wachtwoord bijgewerkt"
+  },
+  "inlineSavedToVault": {
+    "message": "Opgeslagen in kluis"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Wachtwoord bijwerken?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Wachtwoord opslaan?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Hoofdwachtwoord om op te slaan"
+  },
+  "inlineNeverOnSite": {
+    "message": "Nooit op deze site"
+  },
+  "inlineNotNow": {
+    "message": "Niet nu"
+  },
+  "genNoPasswordField": {
+    "message": "Wachtwoordveld niet gevonden."
+  },
+  "genTitle": {
+    "message": "Suggestie voor sterk wachtwoord"
+  },
+  "genSubCopy": {
+    "message": "Vult in, kopieert en slaat op bij registratie"
+  },
+  "genSubNoCopy": {
+    "message": "Vult in en slaat op bij registratie"
+  },
+  "genUsePasswordTitle": {
+    "message": "Dit wachtwoord gebruiken"
+  },
+  "genFilled": {
+    "message": "Ingevuld"
+  },
+  "genFilledAndCopied": {
+    "message": "Ingevuld en gekopieerd"
+  },
+  "genUse": {
+    "message": "Gebruiken"
+  },
+  "otpClickToFill": {
+    "message": "Klik om in te vullen"
+  },
+  "otpNoCodeField": {
+    "message": "Codeveld niet gevonden op deze pagina."
+  },
+  "otpFilled": {
+    "message": "Code ingevuld"
+  },
+  "otpTitle": {
+    "message": "Tweestapsverificatiecode"
+  },
+  "otpMasterPwToView": {
+    "message": "Hoofdwachtwoord om code te zien"
+  },
+  "pkSavedToVault": {
+    "message": "Passkey opgeslagen in kluis"
+  },
+  "pkSignedIn": {
+    "message": "Ingelogd met passkey"
+  },
+  "pkSavePrompt": {
+    "message": "Passkey opslaan?"
+  },
+  "pkSignInTitle": {
+    "message": "Inloggen met passkey"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · kluis vergrendeld"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Hoofdwachtwoord"
+  },
+  "pkSaveDescription": {
+    "message": "De passkey wordt versleuteld opgeslagen in je kluis en gesynchroniseerd."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Ander apparaat gebruiken"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "Geen passkey in kluis voor deze site."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Ander apparaat of beveiligingssleutel gebruiken"
+  },
+  "totpSecondsLeft": {
+    "message": "Nog $1 seconden"
+  },
+  "totpSecondsShort": {
+    "message": "$1 s"
+  },
+  "totpCopyCode": {
+    "message": "2FA-code kopiëren"
+  },
+  "storageLocalTitle": {
+    "message": "Dit apparaat"
+  },
+  "storageLocalSub": {
+    "message": "Geen synchronisatie"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Privérepository"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / zelf gehost"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Desktop"
+  },
+  "storageDesktopSub": {
+    "message": "Lokale serversync"
+  },
+  "storageLocalNotice": {
+    "message": "De kluis wordt alleen versleuteld in deze browser bewaard. Hij wordt niet gesynchroniseerd met andere apparaten; browsergegevens wissen verwijdert de kluis."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Privérepository"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Fine-grained token"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: lezen en schrijven"
+  },
+  "storageBranchLabel": {
+    "message": "Branch"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "GitLab-URL"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Privéproject"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Projecttoegangstoken"
+  },
+  "storageGitlabTokenHint": {
+    "message": "api-bereik, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "Map-URL"
+  },
+  "storageUsernameLabel": {
+    "message": "Gebruikersnaam"
+  },
+  "storagePasswordLabel": {
+    "message": "Wachtwoord"
+  },
+  "storageWebdavPassHint": {
+    "message": "liefst een app-wachtwoord"
+  },
+  "storageDesktopNotice": {
+    "message": "Werkt door met de lokale versleutelde cache als de desktop-app gesloten is; synchroniseert automatisch zodra hij opent."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "URL lokale server"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Koppeltoken"
+  },
+  "storageOptionalHint": {
+    "message": "optioneel"
+  },
+  "storageCurrentBadge": {
+    "message": "Huidig"
+  },
+  "storageOriginDenied": {
+    "message": "Toegang voor $1 geweigerd."
+  },
+  "storageChangeTitle": {
+    "message": "Opslag wijzigen"
+  },
+  "storageCurrentLabel": {
+    "message": "Huidig:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Kluis verplaatsen naar $1?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "Synchronisatie wordt uitgeschakeld; de kluis blijft alleen op dit apparaat. De versleutelde kopie op de oude opslag wordt niet verwijderd."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Alle versleutelde items worden naar de nieuwe opslag geüpload. De kopie op de oude opslag wordt niet verwijderd; je moet je andere apparaten met de nieuwe opslag verbinden."
+  },
+  "storageMoveAction": {
+    "message": "Verplaatsen"
+  },
+  "storageMasterPwHint": {
+    "message": "ter bevestiging"
+  },
+  "storageMoving": {
+    "message": "Verplaatsen…"
+  },
+  "storageMoveButton": {
+    "message": "Kluis verplaatsen"
+  },
+  "resetDeviceTitle": {
+    "message": "Dit apparaat resetten?"
+  },
+  "resetDeviceMsg": {
+    "message": "De lokale cache en instellingen op dit apparaat worden verwijderd. De kluis op externe opslag blijft ongewijzigd; je kunt opnieuw verbinden met dezelfde instellingen en hetzelfde hoofdwachtwoord."
+  },
+  "vaultLocked": {
+    "message": "Kluis vergrendeld"
+  },
+  "desktopOnline": {
+    "message": "● Desktopserver verbonden"
+  },
+  "desktopOffline": {
+    "message": "○ Desktop offline (lokale cache)"
+  },
+  "derivingKey": {
+    "message": "Sleutel afleiden (600.000 PBKDF2-ronden)…"
+  },
+  "resetThisDevice": {
+    "message": "Dit apparaat resetten"
+  },
+  "setupPasswordsMismatch": {
+    "message": "Wachtwoorden komen niet overeen."
+  },
+  "setupZeroKnowledge": {
+    "message": "Zero-knowledge wachtwoordbeheerder"
+  },
+  "setupStorageLocation": {
+    "message": "Opslaglocatie"
+  },
+  "setupCryptoNote": {
+    "message": "Alle gegevens worden op je apparaat versleuteld."
+  },
+  "setupTitle": {
+    "message": "$1 instellen"
+  },
+  "setupNewVault": {
+    "message": "Nieuwe kluis"
+  },
+  "setupExistingVault": {
+    "message": "Bestaande kluis"
+  },
+  "setupMasterPwHint": {
+    "message": "minstens 12 tekens"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Hoofdwachtwoord (herhalen)"
+  },
+  "setupMasterPwWarning": {
+    "message": "Je hoofdwachtwoord wordt nooit verzonden en kan niet worden hersteld."
+  },
+  "setupDerivingKey": {
+    "message": "Sleutel afleiden…"
+  },
+  "setupCreateVault": {
+    "message": "Kluis aanmaken"
+  },
+  "setupConnectVault": {
+    "message": "Verbinden met kluis"
+  },
+  "healthTitle": {
+    "message": "Wachtwoordgezondheid"
+  },
+  "healthAnalyzedCount": {
+    "message": "$1 items met wachtwoord geanalyseerd"
+  },
+  "healthWeakTitle": {
+    "message": "Zwakke wachtwoorden ($1)"
+  },
+  "healthNoWeak": {
+    "message": "Geen zwakke wachtwoorden gevonden."
+  },
+  "healthReusedTitle": {
+    "message": "Hergebruikte wachtwoorden ($1 groepen)"
+  },
+  "healthNoReused": {
+    "message": "Alle wachtwoorden zijn uniek."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 accounts gebruiken hetzelfde wachtwoord"
+  },
+  "healthMissing2faTitle": {
+    "message": "2FA ontbreekt (TOTP / Passkey) ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "Alle accounts hebben 2FA of Passkey."
+  },
+  "healthEditArrow": {
+    "message": "Bewerken →"
+  },
+  "editorNotTotpQr": {
+    "message": "De gevonden QR-code is geen 2FA-code (otpauth)."
+  },
+  "editorNoActiveTab": {
+    "message": "Actief tabblad niet gevonden."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Titel"
+  },
+  "editorRemoveFavorite": {
+    "message": "Uit favorieten verwijderen"
+  },
+  "editorAddFavorite": {
+    "message": "Aan favorieten toevoegen"
+  },
+  "editorUsernameLabel": {
+    "message": "Gebruikersnaam / e-mail"
+  },
+  "editorGeneratePassword": {
+    "message": "Wachtwoord genereren"
+  },
+  "editorWebsitesLabel": {
+    "message": "Websites"
+  },
+  "editorWebsitesHint": {
+    "message": "één adres per regel"
+  },
+  "editorTotpLabel": {
+    "message": "Tweestapsverificatie"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// of Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "QR van scherm scannen"
+  },
+  "editorScanQrPage": {
+    "message": "QR-code op pagina scannen"
+  },
+  "editorPickQrPage": {
+    "message": "of kies de QR op de pagina / trek een kader eromheen"
+  },
+  "editorNotesLabel": {
+    "message": "Notities"
+  },
+  "editorAddToVault": {
+    "message": "Toevoegen aan kluis"
+  },
+  "filterAll": {
+    "message": "Alle items"
+  },
+  "filterFav": {
+    "message": "Favorieten"
+  },
+  "filterTotp": {
+    "message": "Tweestapsverificatie"
+  },
+  "filterTrash": {
+    "message": "Prullenbak"
+  },
+  "sortUpdated": {
+    "message": "Laatst bijgewerkt"
+  },
+  "sortTitle": {
+    "message": "Op naam"
+  },
+  "sortCreated": {
+    "message": "Aangemaakt"
+  },
+  "relJustNow": {
+    "message": "zojuist"
+  },
+  "detailRestore": {
+    "message": "Herstellen"
+  },
+  "detailPermanentDelete": {
+    "message": "Definitief verwijderen"
+  },
+  "detailMore": {
+    "message": "Meer"
+  },
+  "detailCopyPassword": {
+    "message": "Wachtwoord kopiëren"
+  },
+  "detailUsername": {
+    "message": "Gebruikersnaam"
+  },
+  "detailPasskey": {
+    "message": "Passkey"
+  },
+  "detailTotp": {
+    "message": "Eenmalige code"
+  },
+  "detailPasswordStrength": {
+    "message": "Wachtwoordsterkte"
+  },
+  "detailWebsite": {
+    "message": "Website"
+  },
+  "detailOpenInNewTab": {
+    "message": "Openen in nieuw tabblad"
+  },
+  "detailPasswordHistory": {
+    "message": "Wachtwoordgeschiedenis ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Klik om te kopiëren"
+  },
+  "detailLastModified": {
+    "message": "Laatst gewijzigd"
+  },
+  "detailCreated": {
+    "message": "Aangemaakt"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "\"$1\" definitief verwijderen?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "\"$1\" naar prullenbak verplaatsen?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "Het item wordt definitief verwijderd. Dit kan niet ongedaan worden gemaakt."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "Het item gaat naar de prullenbak; je kunt het later terugzetten of definitief verwijderen."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "Naar prullenbak"
+  },
+  "ctxFillPage": {
+    "message": "Invullen op pagina"
+  },
+  "ctxCopyUsername": {
+    "message": "Gebruikersnaam kopiëren"
+  },
+  "ctxCopyTotp": {
+    "message": "2FA-code kopiëren"
+  },
+  "ctxOpenSite": {
+    "message": "Site openen"
+  },
+  "vaultNewEntry": {
+    "message": "Nieuw item"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Items zoeken"
+  },
+  "vaultMenu": {
+    "message": "Menu"
+  },
+  "vaultDesktopConnected": {
+    "message": "Desktop verbonden"
+  },
+  "vaultLastSync": {
+    "message": "Laatst gesynchroniseerd $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Nog niet gesynchroniseerd"
+  },
+  "vaultSyncNow": {
+    "message": "Nu synchroniseren"
+  },
+  "vaultLock": {
+    "message": "Vergrendelen"
+  },
+  "vaultSettings": {
+    "message": "Instellingen"
+  },
+  "vaultAutoSubmit": {
+    "message": "Automatisch verzenden na invullen"
+  },
+  "vaultFilterAria": {
+    "message": "Filter"
+  },
+  "vaultTagsGroup": {
+    "message": "Labels"
+  },
+  "vaultSortAria": {
+    "message": "Sorteren"
+  },
+  "vaultSortTitle": {
+    "message": "Sorteren: $1"
+  },
+  "vaultForThisSite": {
+    "message": "Voor deze site"
+  },
+  "vaultResultsCount": {
+    "message": "Resultaten · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Geen overeenkomende items"
+  },
+  "vaultNoEntries": {
+    "message": "Nog geen items"
+  },
+  "vaultTabGenerator": {
+    "message": "Wachtwoord genereren"
+  },
+  "vaultTabSecurity": {
+    "message": "Beveiliging"
+  },
+  "vaultGenSubtitle": {
+    "message": "Op je apparaat gegenereerd met cryptografische willekeur"
+  },
+  "vaultSelectEntry": {
+    "message": "Selecteer een item"
+  },
+  "vaultOrAddNew": {
+    "message": "of voeg een nieuwe toe met +"
+  },
+  "optionsCloseTab": {
+    "message": "Tabblad sluiten"
+  },
+  "settingsBackToVault": {
+    "message": "← Terug naar kluis"
+  },
+  "settingsTabGeneral": {
+    "message": "Algemeen"
+  },
+  "settingsTabSecurity": {
+    "message": "Beveiliging"
+  },
+  "settingsTabImport": {
+    "message": "Importeren"
+  },
+  "settingsTabExport": {
+    "message": "Exporteren"
+  },
+  "settingsTabStorage": {
+    "message": "Opslag"
+  },
+  "settingsTabDevice": {
+    "message": "Apparaat"
+  },
+  "autoLockNever": {
+    "message": "Tot vergrendeld (uit)"
+  },
+  "autoLock1m": {
+    "message": "1 minuut"
+  },
+  "autoLock5m": {
+    "message": "5 minuten"
+  },
+  "autoLock15m": {
+    "message": "15 minuten"
+  },
+  "autoLock30m": {
+    "message": "30 minuten"
+  },
+  "autoLock60m": {
+    "message": "60 minuten"
+  },
+  "clipOff": {
+    "message": "Uit"
+  },
+  "clip15s": {
+    "message": "15 seconden"
+  },
+  "clip30s": {
+    "message": "30 seconden"
+  },
+  "clip60s": {
+    "message": "60 seconden"
+  },
+  "settingsImportEmpty": {
+    "message": "Geen items om te importeren gevonden in het bestand."
+  },
+  "settingsImportSuccess": {
+    "message": "$1 items geïmporteerd."
+  },
+  "settingsNewPwTooShort": {
+    "message": "Het nieuwe hoofdwachtwoord moet minstens 12 tekens hebben."
+  },
+  "settingsNewPwMismatch": {
+    "message": "Nieuwe wachtwoorden komen niet overeen."
+  },
+  "settingsRekeySuccess": {
+    "message": "Hoofdwachtwoord bijgewerkt en kluis opnieuw versleuteld."
+  },
+  "settingsResetMsg": {
+    "message": "De versleutelde cache en sessie in de browser worden gewist. De kluis op externe opslag (GitHub, GitLab, WebDAV of Desktop) wordt niet verwijderd; bij een lokale kluis worden de items definitief verwijderd."
+  },
+  "settingsResetConfirm": {
+    "message": "Apparaat herstellen"
+  },
+  "settingsLocalVault": {
+    "message": "Lokale kluis"
+  },
+  "settingsTheme": {
+    "message": "Thema"
+  },
+  "settingsThemeAuto": {
+    "message": "Automatisch"
+  },
+  "settingsThemeDark": {
+    "message": "Donker"
+  },
+  "settingsThemeLight": {
+    "message": "Licht"
+  },
+  "settingsAutofill": {
+    "message": "Automatisch invullen"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Inloggegevens invullen"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Vul opgeslagen gebruikersnamen en wachtwoorden snel in met de kaart op de pagina."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "2FA (TOTP) invullen"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Stel automatisch eenmalige codes voor in velden voor tweestapsverificatie."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "2FA-code automatisch kopiëren"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "Kopieer na het invullen van de login de 2FA-code naar het klembord, indien aanwezig."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Klik na het invullen van gebruikersnaam en wachtwoord automatisch op de inlogknop."
+  },
+  "settingsAutoSave": {
+    "message": "Automatisch opslaan"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Vraag tonen om op te slaan en bij te werken"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Vraag om op te slaan in de kluis wanneer een nieuwe login of wachtwoordwijziging wordt gedetecteerd."
+  },
+  "settingsAutoSuggest": {
+    "message": "Wachtwoordvoorstellen"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Wachtwoorden voorstellen bij registratie"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Toon de kaart met de sterke-wachtwoordgenerator bij nieuwe wachtwoordvelden."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Gegenereerd wachtwoord kopiëren"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Kopieer wachtwoorden die door de generator op de pagina zijn ingevuld automatisch naar het klembord."
+  },
+  "settingsPasskeys": {
+    "message": "Passkeys"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Passkeys opslaan"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Bied aan om op te slaan in de kluis wanneer een website een nieuwe passkey wil aanmaken."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Inloggen met passkey"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Bied inloggen met één klik aan met opgeslagen passkeys."
+  },
+  "settingsAppearance": {
+    "message": "Weergave"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Site-pictogrammen (favicons) tonen"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Toon site-pictogrammen uit de lokale cache van de browser."
+  },
+  "settingsPauseListTitle": {
+    "message": "Pauzelijst"
+  },
+  "settingsPauseListSub": {
+    "message": "Domeinen waar automatisch invullen, voorstellen en automatisch opslaan niet werken"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "Domein toevoegen"
+  },
+  "settingsRemoveHostAria": {
+    "message": "$1 verwijderen"
+  },
+  "settingsShortcuts": {
+    "message": "Sneltoetsen"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Niet toegewezen"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Sneltoetsen instellen"
+  },
+  "settingsAutoLock": {
+    "message": "Automatisch vergrendelen"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "De kluis blijft ontgrendeld tot je hem vergrendelt (ook als de browser sluit)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "De kluis vergrendelt automatisch na de ingestelde periode van inactiviteit."
+  },
+  "settingsAutoLockAria": {
+    "message": "Tijd tot automatisch vergrendelen"
+  },
+  "settingsClipboardClear": {
+    "message": "Klembord automatisch wissen"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Gekopieerde wachtwoorden of TOTP-codes worden na de ingestelde tijd van het klembord gewist."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Tijd tot klembord wissen"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Hoofdwachtwoord wijzigen"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Huidig hoofdwachtwoord"
+  },
+  "settingsNewMasterPw": {
+    "message": "Nieuw hoofdwachtwoord"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Nieuw wachtwoord (herhalen)"
+  },
+  "settingsImportTitle": {
+    "message": "Importeren uit een andere wachtwoordbeheerder"
+  },
+  "settingsImportDesc": {
+    "message": "Kies je exportbestand van Proton Pass (CSV of onversleutelde JSON), Bitwarden, Chrome / Edge of Open Password. TOTP-codes en labels worden automatisch geïmporteerd."
+  },
+  "settingsChooseFile": {
+    "message": "Bestand kiezen (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Kluis exporteren ($1 items)"
+  },
+  "settingsExportDesc": {
+    "message": "Al je items worden gedownload als onversleuteld CSV- of JSON-bestand. Bewaar het op een veilige plek."
+  },
+  "settingsDownloadCsv": {
+    "message": "Downloaden als CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "Downloaden als JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Opslag en synchronisatie"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "Je kunt de kluis verplaatsen naar GitHub, GitLab, WebDAV, Desktop of lokale opslag."
+  },
+  "settingsDangerZone": {
+    "message": "Gevarenzone"
+  },
+  "settingsResetDesc": {
+    "message": "Wist de lokale cache en opgeslagen configuratie in de browser."
+  },
+  "errMasterPwMin": {
+    "message": "Het hoofdwachtwoord moet minstens 12 tekens hebben."
+  },
+  "errLocalOnlyNew": {
+    "message": "De optie ‘Dit apparaat’ kan alleen worden gebruikt bij het aanmaken van een nieuwe kluis."
+  },
+  "errNoWriteAccess": {
+    "message": "Dit account heeft geen schrijfrechten op de opslag."
+  },
+  "errNoWriteAccessNew": {
+    "message": "Dit account heeft geen schrijfrechten op de nieuwe opslag."
+  },
+  "errTargetVaultExists": {
+    "message": "Er staat al een kluis in de gekozen opslag. Kies een lege repository of map."
+  },
+  "errEntryNotFound": {
+    "message": "Item niet gevonden."
+  },
+  "errTabUrlReadFailed": {
+    "message": "Kon de URL van het tabblad niet lezen. Vernieuw de pagina en probeer het opnieuw."
+  },
+  "errEntrySiteMismatch": {
+    "message": "Dit item komt niet overeen met het adres van de huidige site."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "Uit veiligheid werkt automatisch invullen alleen op HTTPS-pagina's."
+  },
+  "errPasskeyNotFound": {
+    "message": "Passkey niet gevonden."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "Deze passkey staat niet in de toegestane lijst van de site."
+  },
+  "errPageNotAutofillable": {
+    "message": "Kan op deze pagina niet invullen."
+  },
+  "errAutoLockRange": {
+    "message": "Moet 0 (uit) zijn of tussen 1 en 240 minuten."
+  },
+  "errClipboardRange": {
+    "message": "Moet 0 (uit) zijn of tussen 10 en 300 seconden."
+  },
+  "errInvalidDomain": {
+    "message": "Voer een geldig domein in (bijv. example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "Dit item heeft geen 2FA."
+  },
+  "errQrNotFoundInArea": {
+    "message": "Geen QR-code gevonden in het geselecteerde gebied."
+  },
+  "errQrCaptureFailed": {
+    "message": "Kon geen schermafbeelding maken. Klik op het extensiepictogram en probeer het opnieuw."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "Kon geen schermafbeelding van deze pagina maken. (Werkt niet op interne Chrome-pagina's.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "Ongeldige schermafbeeldingsgegevens."
+  },
+  "errBackgroundNoResponse": {
+    "message": "Geen antwoord van de achtergrondservice ontvangen."
+  },
+  "qrPickerTip": {
+    "message": "Klik op de QR-code of teken een gebied · Esc om te annuleren"
+  },
+  "vaultDefaultName": {
+    "message": "Persoonlijk"
+  },
+  "errVaultDefaultRemove": {
+    "message": "De eerste kluis kan alleen worden verwijderd door het apparaat te herstellen."
+  },
+  "vaultsTitle": {
+    "message": "Kluizen"
+  },
+  "vaultsAdd": {
+    "message": "Kluis toevoegen"
+  },
+  "vaultsAddHint": {
+    "message": "Verbind een andere kluis, bijvoorbeeld een teamkluis die op dezelfde opslag wordt gedeeld."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Naam van kluis, bijv. Team"
+  },
+  "vaultsRemove": {
+    "message": "Van dit apparaat verwijderen"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "“$NAME$” van dit apparaat verwijderen? De gegevens in de opslag worden niet verwijderd.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Naam wijzigen"
+  },
+  "vaultsNotSetUp": {
+    "message": "Niet ingesteld"
+  },
+  "vaultsCancelAdd": {
+    "message": "Annuleren"
+  },
+  "vaultsActive": {
+    "message": "Actief"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "In alle kluizen zoeken"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "Bij wisselen blijven de andere kluizen ontgrendeld en worden logins ingevuld vanuit elke ontgrendelde kluis."
+  },
+  "inlineSaveLogin": {
+    "message": "Login opslaan"
+  },
+  "inlineUpdateLogin": {
+    "message": "Login bijwerken"
+  },
+  "inlineVault": {
+    "message": "Kluis"
+  },
+  "inlinePasswordLabel": {
+    "message": "Wachtwoord"
+  },
+  "inlineMoreOptions": {
+    "message": "Meer opties"
+  },
+  "vaultsAll": {
+    "message": "Alle"
+  },
+  "vaultsOpen": {
+    "message": "Ontgrendeld"
+  },
+  "vaultsLocked": {
+    "message": "Vergrendeld"
+  },
+  "vaultsCount": {
+    "message": "$1 items"
+  },
+  "vaultsSwitchTo": {
+    "message": "Wisselen"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Kluizen die met dit apparaat zijn verbonden. Nieuwe items gaan naar de standaardkluis, tenzij je een andere kiest. Elke kluis heeft eigen opslag en een eigen hoofdwachtwoord; alle andere instellingen zijn gedeeld."
+  },
+  "vaultsBehavior": {
+    "message": "Gedrag"
+  },
+  "vaultsCountDevice": {
+    "message": "$1 kluizen op dit apparaat"
+  },
+  "vaultsDefault": {
+    "message": "Standaard"
+  },
+  "vaultsMakeDefault": {
+    "message": "Als standaard instellen"
+  },
+  "pkSaveTo": {
+    "message": "Passkey opslaan"
+  },
+  "inlineAccount": {
+    "message": "Account"
+  },
+  "inlineSite": {
+    "message": "Site"
+  },
+  "detailEmail": {
+    "message": "E-mail"
+  },
+  "editorPasskeysLabel": {
+    "message": "Passkeys"
+  },
+  "editorPasskeysHint": {
+    "message": "Verwijderen wordt toegepast bij opslaan. Open de site en maak in de accountinstellingen een passkey aan om er een toe te voegen; die wordt hier automatisch opgeslagen."
+  },
+  "editorPasskeysEmpty": {
+    "message": "Geen passkeys voor dit account"
+  },
+  "editorPasskeyRemove": {
+    "message": "Passkey verwijderen"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "Deze passkey werkt niet meer voor $1 via Open Password. Verwijder hem ook in de accountinstellingen van de site."
+  },
+  "editorPasskeyAdd": {
+    "message": "Site openen om een passkey toe te voegen"
+  },
+  "emptyVaultTitle": {
+    "message": "Kluis leegmaken"
+  },
+  "emptyVaultDesc": {
+    "message": "Verwijdert alle items in een kluis definitief, inclusief de prullenbak. De gesynchroniseerde opslag wordt ook leeggemaakt."
+  },
+  "emptyVaultButton": {
+    "message": "Leegmaken…"
+  },
+  "emptyStepWarn": {
+    "message": "Waarschuwing"
+  },
+  "emptyStepName": {
+    "message": "Naam van kluis"
+  },
+  "emptyStepPassword": {
+    "message": "Hoofdwachtwoord"
+  },
+  "emptyWarn1": {
+    "message": "Alle logins, notities, 2FA-codes en passkeys in deze kluis worden definitief verwijderd."
+  },
+  "emptyWarn2": {
+    "message": "Het verwijderen wordt met de opslag gesynchroniseerd, dus andere apparaten en teamleden raken deze items ook kwijt."
+  },
+  "emptyWarn3": {
+    "message": "Dit kan niet ongedaan worden gemaakt. Exporteer eerst een back-up als je iets nodig zou kunnen hebben."
+  },
+  "emptyTypeName": {
+    "message": "Typ de naam van de kluis om door te gaan: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Voer ter bevestiging het hoofdwachtwoord van $1 in."
+  },
+  "emptyNext": {
+    "message": "Volgende"
+  },
+  "emptyConfirm": {
+    "message": "Kluis leegmaken"
+  },
+  "emptyNameMismatch": {
+    "message": "De naam van de kluis komt niet overeen."
+  },
+  "emptyVaultDone": {
+    "message": "De kluis is leeggemaakt."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Favicons vernieuwen"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Laadt site-pictogrammen opnieuw. Ze komen uit de cache van Chrome; bezoek een site één keer als het pictogram nog ontbreekt."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Favicons vernieuwd."
+  },
+  "settingsLanguage": {
+    "message": "Taal"
+  },
+  "settingsLanguageDesc": {
+    "message": "Taal van de interface van de extensie."
+  },
+  "settingsLanguageAuto": {
+    "message": "Automatisch (browsertaal)"
+  }
+}

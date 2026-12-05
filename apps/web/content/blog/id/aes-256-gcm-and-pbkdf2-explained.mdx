@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM dan PBKDF2: cara kerja enkripsi yang melindungi brankas Anda"
+description: "Bagaimana kata sandi utama Anda menjadi kunci, fungsi 600.000 putaran, dan bagaimana AES-256-GCM melindungi brankas Anda, dijelaskan dengan bahasa sederhana."
+date: 2026-11-03
+tags: [enkripsi, keamanan, teknis]
+---
+
+Pengelola kata sandi sering dipasarkan dengan istilah seperti "enkripsi tingkat militer", tanpa banyak penjelasan tentang maksudnya. Beginilah cara Open Password melindungi brankas Anda, dalam dua langkah: pertama sebuah kunci diturunkan, lalu brankas dienkripsi.
+
+## Langkah 1: mengubah kata sandi utama menjadi kunci (PBKDF2)
+
+Kata sandi utama Anda tidak digunakan secara langsung sebagai kunci enkripsi. Kata sandi tersebut terlebih dahulu diubah menjadi kunci menggunakan algoritma bernama PBKDF2. PBKDF2 sengaja mengulang proses ini **berkali-kali**; di Open Password jumlahnya adalah **600.000 putaran**.
+
+Mengapa sebanyak itu? Jika penyerang berhasil mendapatkan file brankas Anda, satu-satunya yang dapat mereka lakukan adalah mencoba menebak kata sandi utama Anda. Dengan 600.000 putaran kerja untuk setiap tebakan, jumlah tebakan yang dapat mereka lakukan per detik menurun drastis. Bagi Anda, jeda tersebut terlalu singkat untuk disadari saat membuka brankas.
+
+<Callout>
+OWASP merekomendasikan minimal 600.000 putaran untuk PBKDF2-HMAC-SHA256. Banyaknya putaran memang memperlambat serangan, tetapi tidak dapat menyelamatkan kata sandi utama yang lemah dengan sendirinya; kata sandi utama Anda tetap harus panjang.
+</Callout>
+
+## Langkah 2: mengenkripsi brankas (AES-256-GCM)
+
+Dengan kunci yang sudah diturunkan, brankas dienkripsi menggunakan **AES-256-GCM**:
+
+- **AES** adalah standar enkripsi yang paling banyak digunakan di dunia.
+- **256** adalah panjang kuncinya (256 bit). Dengan pengetahuan yang kita miliki saat ini, memecahkannya dengan brute force tidaklah praktis.
+- Mode **GCM**, selain mengenkripsi data, **juga memeriksa apakah data telah diubah**. Jika seseorang memodifikasi brankas yang terenkripsi, hal itu akan terdeteksi saat Anda membukanya.
+
+## Semuanya terjadi di perangkat Anda
+
+Kedua langkah tersebut terjadi di perangkat Anda. Hanya file terenkripsi yang dikirim ke penyimpanan, baik itu browser Anda, GitHub, maupun server Anda sendiri. Kata sandi utama Anda tidak pernah meninggalkan perangkat Anda dan tidak disimpan di mana pun.
+
+## Ringkasan
+
+PBKDF2 membuat upaya menebak kata sandi utama Anda menjadi lambat, dan AES-256-GCM membuat brankas Anda tidak dapat dibaca serta mendeteksi perubahan. Keduanya bekerja bersama memastikan tidak ada orang lain selain Anda yang dapat membukanya.

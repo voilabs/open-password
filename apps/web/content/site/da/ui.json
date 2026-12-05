@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "Open Password er en gratis adgangskodeadministrator med åben kildekode. Den krypterer adgangskoder, adgangsnøgler og 2FA-koder på din enhed og har hverken server eller kontosystem bag sig."
+  },
+  "common": {
+    "download": "Download gratis",
+    "downloadShort": "Download",
+    "howProtected": "Sådan beskyttes den",
+    "readMore": "Læs mere",
+    "seeAll": "Se alle",
+    "home": "Forside",
+    "faq": "Ofte stillede spørgsmål",
+    "faqLines": ["Ofte stillede", "spørgsmål."],
+    "faqAbbr": "FAQ",
+    "faqLong": "Ofte stillede spørgsmål",
+    "otherTopics": "{group}: andre emner",
+    "freeOpen": "Gratis og åben kildekode",
+    "ctaLine": "Gratis. Åben kildekode.",
+    "ctaYours": "Din.",
+    "sourceCode": "Kildekode",
+    "blog": "Blog",
+    "language": "Sprog",
+    "languages": "{n} sprog",
+    "mainMenu": "Hovedmenu",
+    "mobileMenu": "Mobilmenu",
+    "openMenu": "Åbn menuen",
+    "closeMenu": "Luk menuen",
+    "breadcrumb": "Placering"
+  },
+  "footer": {
+    "tagline": "Gratis adgangskodeadministrator med åben kildekode og uden server. Dine adgangskoder er kun dine.",
+    "license": "MIT-licens. Ingen reklamer, ingen sporing og ingen dataindsamling."
+  },
+  "home": {
+    "metaTitle": "Open Password: gratis adgangskodeadministrator uden server",
+    "metaDescription": "Gem adgangskoder, adgangsnøgler og 2FA-koder i én boks. Boksen krypteres på din enhed med AES-256-GCM. Ingen server, ingen konto, ingen reklamer.",
+    "heroLines": ["Det er dig,", "der åbner boksen."],
+    "heroLead": "Adgangskoder, adgangsnøgler og 2FA-koder i én boks, krypteret på din enhed. Ingen server, ingen konto, gratis og med åben kildekode.",
+    "facts": ["GCM-kryptering", "PBKDF2-runder", "sprog at vælge mellem"],
+    "featuresLines": ["Alt samlet", "i én boks."],
+    "featuresLead": "Adgangskoder, adgangsnøgler og 2FA-koder. Alt samme sted, med samme kryptering.",
+    "features": [
+      ["Udfylder selv", "Et lille kort på loginsider udfylder din konto og foreslår at gemme nye logins."],
+      ["Foreslår stærke adgangskoder", "Opretter adgangskoder, der ikke kan gættes, i tilmeldingsformularer."],
+      ["Adgangsnøgler", "Opretter adgangsnøgler og logger ind med dem."],
+      ["2FA-koder", "Gemmer koderne og kan endda tilføje dem fra en QR-kode på siden."],
+      ["Flere bokse", "Personlig boks, teamboks: hver ligger på sit eget lager."],
+      ["Adgangskodetjek", "Finder svage og genbrugte adgangskoder og konti uden 2FA."]
+    ],
+    "securityLines": ["Hovedadgangskoden", "forlader aldrig", "din enhed."],
+    "securityLead": "Derfor kan ingen andre end dig åbne boksen, heller ikke udvikleren. Det har en pris: glemmer du din hovedadgangskode, er der ingen vej tilbage.",
+    "steps": [
+      ["Hovedadgangskode", "Bliver på din enhed og gemmes ingen steder."],
+      ["PBKDF2", "Nøglen udledes med 600.000 runder."],
+      ["Nøgle", "Findes kun i hukommelsen under denne session."],
+      ["AES-256-GCM", "Boksen krypteres med denne nøgle."],
+      ["Krypteret fil", "Først derefter gemmes den."]
+    ],
+    "storageLines": ["Du vælger,", "hvor boksen ligger."],
+    "storage": [
+      ["I denne browser", "Intet forlader enheden. Boksen ligger kun i denne browser."],
+      ["På dit eget lager", "I dit private GitHub- eller GitLab-repo."],
+      ["På din egen server", "På en WebDAV-server som Nextcloud eller Synology."],
+      ["På skrivebordet", "I Open Password-appen på din computer."]
+    ],
+    "storageNote": "Uanset hvad du vælger, sendes der kun krypterede filer dertil.",
+    "platformsLines": ["Med dig", "overalt."],
+    "platforms": [
+      ["Browserudvidelse", "Til Chrome, Edge og Brave."],
+      ["Android og iOS", "Åbnes med Face ID eller fingeraftryk og kobles til telefonens autoudfyldning."],
+      ["Skrivebordsapp", "Opbevar din boks på computeren."]
+    ],
+    "closeLines": ["Gratis.", "Åben kildekode.", "Din."],
+    "closeText": "Åben kildekode under MIT-licens. Ingen reklamer, ingen sporing og ingen dataindsamling. Importerer fra Bitwarden, Proton Pass, Chrome og Edge."
+  },
+  "autofill": {
+    "lines": ["På loginsiden", "altid ved din side."],
+    "lead": "Et lille kort åbner sig, du vælger din konto, og resten klarer den selv. Når du logger ind et nyt sted, foreslår den også at gemme det.",
+    "replay": "Afspil igen",
+    "formTitle": "Log ind på github.com",
+    "email": "E-mail",
+    "password": "Adgangskode",
+    "signIn": "Log ind",
+    "signedIn": "Logget ind",
+    "fill": "Udfyld",
+    "filled": "Udfyldt",
+    "account": "bruger@eksempel.dk"
+  },
+  "import": {
+    "lines": ["Flytningen tager", "et minut."],
+    "lead": "Importerer fra Bitwarden, Proton Pass, Chrome og Edge og eksporterer som CSV eller JSON.",
+    "label": "Du kan importere fra: {list}"
+  },
+  "homeFaq": [
+    ["Hvad sker der, hvis jeg glemmer min hovedadgangskode?", "Der er ingen måde at redde boksen på. Din hovedadgangskode gemmes ingen steder, så hverken udvikleren eller andre kan nulstille den."],
+    ["Hvor ligger mine data?", "Hvor du vil: i denne browser, i dit private GitHub- eller GitLab-repo, på din egen WebDAV-server eller i skrivebordsappen. Der sendes kun krypterede filer dertil."],
+    ["Skal jeg oprette en konto?", "Nej. Der er ingen server eller noget kontosystem bag. Du vælger bare en hovedadgangskode."],
+    ["Er den virkelig gratis?", "Ja. Open Password er et projekt med åben kildekode under MIT-licens. Ingen reklamer, ingen sporing og ingen dataindsamling."],
+    ["Hvilke enheder virker den på?", "Der er en udvidelse til Chrome, Edge og Brave, en app til Android og iOS og en skrivebordsapp. Den kan bruges på 52 sprog."]
+  ],
+  "faqPage": {
+    "metaTitle": "Ofte stillede spørgsmål | Open Password",
+    "metaDescription": "Ofte stillede spørgsmål om Open Password: glemt hovedadgangskode, kryptering, lagring, platforme, adgangsnøgler, 2FA og skift fra anden app.",
+    "h1": "Ofte stillede spørgsmål.",
+    "lead": "Alt, du kan komme i tanke om, om hovedadgangskode, kryptering, lagring, platforme og skift fra en anden app."
+  },
+  "blog": {
+    "title": "Blog",
+    "metaTitle": "Blog: guides til adgangskodesikkerhed | Open Password",
+    "lead": "Enkle og brugbare artikler om adgangskoder, adgangsnøgler, totrinsbekræftelse og kryptering.",
+    "latest": "Seneste indlæg",
+    "all": "Alle indlæg",
+    "read": "Læs",
+    "min": "min. læsning",
+    "more": "Flere indlæg",
+    "cta": "Opbevar dine adgangskoder i din egen boks.",
+    "note": "Bemærk"
+  },
+  "generator": {
+    "title": "Adgangskodegenerator",
+    "note": "Adgangskoden genereres i din browser med kryptografiske tilfældige tal og sendes ingen steder hen.",
+    "length": "Længde",
+    "ambiguous": "Udelad tegn, der ligner hinanden",
+    "copy": "Kopiér",
+    "copied": "Kopieret",
+    "again": "Generer ny",
+    "bits": "~$1 bit",
+    "strength": ["Meget svag", "Svag", "Middel", "Stærk", "Meget stærk"],
+    "crack": {
+      "label": "Tid til at knække med 10 milliarder forsøg i sekundet",
+      "units": ["sekunder", "minutter", "timer", "dage", "år", "millioner år"],
+      "forever": "længere end universets alder"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+---
+title: "Kaj je ključ za dostop in kako deluje? Kratek vodnik po prijavi brez gesla"
+description: "Ključ za dostop vam omogoča prijavo brez vnašanja gesla in je odporen proti lažnemu predstavljanju. Tukaj je opisano, kako deluje, zakaj je varnejši in kje je shranjen."
+date: 2026-11-24
+tags: [ključi za dostop, varnost, vodnik]
+---
+
+Ključi za dostop so način prijave, zasnovan za zamenjavo gesel. Temeljijo na standardu WebAuthn, podpirata pa ga združenje FIDO Alliance in velika tehnološka podjetja; številna večja spletna mesta jih že podpirajo.
+
+## Na kratko: kaj je ključ za dostop?
+
+Ključ za dostop je digitalni ključ, ki ga uporabite za spletno mesto **namesto gesla**. Ne vtipkate ga, ne zapomnite si ga in ne zapišete ga. Ko se prijavite, vas naprava prosi za potrditev s prstnim odtisom, prepoznavo obraza ali zaklepom naprave, ključ pa opravi preostalo.
+
+## Kako deluje?
+
+Ključ za dostop uporablja kriptografijo javnih ključev in ima dva dela:
+
+- **Javni ključ** se posreduje spletnemu mestu. Tudi če uide, je sam po sebi neuporaben.
+- **Zasebni ključ** ostane v vaši napravi ali v vašem upravitelju gesel in se nikoli ne pošlje spletnemu mestu.
+
+Ko se prijavite, spletno mesto pošlje »izziv«, vaša naprava ga podpiše z zasebnim ključem, spletno mesto pa preveri podpis z javnim ključem. Ker ni skupne skrivnosti, se napadalec, ki ukrade zbirko podatkov spletnega mesta, še vedno ne more prijaviti kot vi.
+
+## Zakaj je varnejši od gesla?
+
+1. **Odporen proti lažnemu predstavljanju:** ključ za dostop deluje samo na domeni, za katero je bil ustvarjen. Ne morete ga »pomotoma« izročiti lažni strani.
+2. **Nemogoče ga je uganiti:** nič v njem si ni izmislil človek.
+3. **Nikoli ni ponovno uporabljen:** za vsako spletno mesto se ustvari ločen ključ.
+
+<Callout>
+Ključi za dostop so veliko varnejši od gesel, vendar jih vsako spletno mesto še ne podpira. Nekaj časa bomo oboje uporabljali vzporedno.
+</Callout>
+
+## Kje so shranjeni moji ključi za dostop?
+
+To je odvisno od aplikacije, ki jo uporabljate. Open Password ustvari ključe za dostop, se z njimi prijavlja in jih hrani ob vaših geslih v istem trezorju. Trezor se šifrira v vaši napravi in živi tam, kjer izberete vi: v vašem brskalniku, v zasebnem repozitoriju GitHub ali GitLab, na vašem lastnem strežniku WebDAV ali v namizni aplikaciji.
+
+## Povzetek
+
+Ključ za dostop je način prijave brez gesla, ki je odporen proti lažnemu predstavljanju. Prehod na ključe za dostop na spletnih mestih, ki jih podpirajo, je eden najpreprostejših načinov za večjo varnost vaših računov.

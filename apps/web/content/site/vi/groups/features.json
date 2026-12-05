@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Tính năng",
+  "menuIntro": "Mật khẩu, khóa truy cập và mã 2FA trong một kho.",
+  "metaTitle": "Tính năng | Trình quản lý mật khẩu Open Password",
+  "metaDescription": "Tự động điền, khóa truy cập, mã 2FA, tạo mật khẩu, sức khỏe mật khẩu và nhiều kho. Mọi tính năng của Open Password trên một trang.",
+  "h1": "Tất cả trong một kho.",
+  "lead": "Open Password lưu giữ mật khẩu, khóa truy cập và mã 2FA của bạn trong một kho duy nhất và điền giúp bạn khi đăng nhập vào các trang web.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Tự động điền",
+      "short": "Điền tài khoản của bạn trên trang đăng nhập chỉ với một chạm.",
+      "metaTitle": "Tự động điền mật khẩu | Open Password",
+      "metaDescription": "Open Password điền tài khoản của bạn bằng một thẻ nhỏ trên trang đăng nhập và đề nghị lưu các lần đăng nhập mới. Hoạt động trên Chrome, Edge, Brave, Android và iOS.",
+      "h1": "Để thông tin đăng nhập tự điền.",
+      "lead": "Khi bạn vào trang đăng nhập, một thẻ nhỏ sẽ mở ra. Bạn chọn tài khoản của mình và Open Password sẽ lo phần còn lại.",
+      "sections": [
+        {
+          "h": "Một thẻ nhỏ trên trang đăng nhập",
+          "p": "Khi bạn muốn đăng nhập vào một trang web, Open Password hiển thị các tài khoản khớp từ kho của bạn trong một thẻ nhỏ. Khi bạn chọn một tài khoản, các trường tên người dùng và mật khẩu sẽ được điền sẵn cho bạn, nên không cần sao chép và dán mật khẩu."
+        },
+        {
+          "h": "Đề nghị lưu lần đăng nhập mới",
+          "p": "Khi bạn đăng nhập vào một trang web chưa có trong kho, Open Password đề nghị lưu thông tin đăng nhập đó. Kho của bạn tự đầy dần lên trong quá trình bạn sử dụng."
+        },
+        {
+          "h": "Trong trình duyệt và trên điện thoại",
+          "p": "Tính năng tự động điền hoạt động trong tiện ích Chrome, Edge và Brave. Ứng dụng Android và iOS kết nối với tính năng tự động điền của điện thoại, giúp bạn dùng cùng một kho trong cả các ứng dụng."
+        }
+      ],
+      "faq": [
+        [
+          "Tính năng tự động điền hoạt động trên những trình duyệt nào?",
+          "Có tiện ích trình duyệt dành cho Chrome, Edge và Brave."
+        ],
+        [
+          "Tính năng này có tự động điền trên điện thoại của tôi không?",
+          "Có. Ứng dụng Android và iOS kết nối với tính năng tự động điền của điện thoại."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Khóa truy cập",
+      "short": "Tạo khóa truy cập và đăng nhập bằng chúng.",
+      "metaTitle": "Trình quản lý khóa truy cập | Open Password",
+      "metaDescription": "Open Password tạo khóa truy cập và đăng nhập bằng chúng. Các khóa truy cập của bạn nằm trong cùng kho với mật khẩu, được mã hóa trên thiết bị của bạn.",
+      "h1": "Đăng nhập không mật khẩu, cùng một kho.",
+      "lead": "Open Password tạo khóa truy cập và dùng chúng để đăng nhập. Khóa truy cập của bạn nằm cạnh mật khẩu với cùng lớp mã hóa.",
+      "sections": [
+        {
+          "h": "Khóa truy cập là gì?",
+          "p": "Khóa truy cập là một khóa cho phép bạn đăng nhập mà không cần gõ mật khẩu. Thay vì mật khẩu, bạn chứng minh danh tính với trang web bằng một khóa lưu trên thiết bị của mình, nên không thể bị đoán hay bị dùng lại trên trang web khác."
+        },
+        {
+          "h": "Tạo, lưu trữ, đăng nhập",
+          "p": "Trên trang web hỗ trợ khóa truy cập, Open Password có thể tạo khóa truy cập mới và dùng nó cho những lần đăng nhập sau. Khóa truy cập được lưu trong kho của bạn nên không bị gắn chặt vào một thiết bị duy nhất."
+        },
+        {
+          "h": "Cùng lớp mã hóa với phần còn lại của kho",
+          "p": "Khóa truy cập được mã hóa trên thiết bị của bạn, giống hệt mật khẩu. Dù bạn giữ kho ở đâu, chỉ các tệp đã mã hóa mới được gửi tới đó."
+        }
+      ],
+      "faq": [
+        [
+          "Khóa truy cập của tôi được lưu ở đâu?",
+          "Trong kho bạn đã chọn, được mã hóa trên thiết bị của bạn: trong trình duyệt, kho lưu trữ riêng tư, máy chủ của riêng bạn hoặc ứng dụng máy tính."
+        ],
+        [
+          "Tôi có phải xóa mật khẩu để dùng khóa truy cập không?",
+          "Không. Bạn có thể giữ cả mật khẩu lẫn khóa truy cập trong cùng một kho."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "Mã 2FA",
+      "short": "Lưu mã xác thực hai yếu tố và thêm chúng từ mã QR.",
+      "metaTitle": "Trình quản lý và xác thực mã 2FA | Open Password",
+      "metaDescription": "Open Password lưu mã xác thực hai yếu tố (2FA) và thậm chí có thể thêm chúng từ mã QR trên trang. Mã của bạn nằm trong cùng kho với mật khẩu.",
+      "h1": "Mọi mã 2FA của bạn trong một kho.",
+      "lead": "Open Password lưu các mã xác thực hai yếu tố của bạn và thậm chí có thể thêm chúng từ mã QR trên trang.",
+      "sections": [
+        {
+          "h": "Xác thực hai yếu tố là gì?",
+          "p": "Xác thực hai yếu tố (2FA) yêu cầu một bằng chứng thứ hai bên cạnh mật khẩu: thường là mã gồm sáu chữ số thay đổi sau mỗi 30 giây. Ngay cả khi mật khẩu bị đánh cắp, không ai có thể vào tài khoản của bạn nếu thiếu mã này."
+        },
+        {
+          "h": "Thêm từ mã QR trong một bước",
+          "p": "Khi một trang web hiển thị mã QR trong lúc thiết lập 2FA, Open Password có thể đọc trực tiếp từ trang và thêm vào. Bạn không cần rút điện thoại ra để quét bằng một ứng dụng riêng."
+        },
+        {
+          "h": "Nằm cạnh mật khẩu của bạn",
+          "p": "Mã 2FA của bạn nằm ngay cạnh tài khoản tương ứng và được bảo vệ bởi cùng lớp mã hóa. Tính năng sức khỏe mật khẩu cũng tìm ra những tài khoản chưa có 2FA."
+        }
+      ],
+      "faq": [
+        [
+          "Giữ mã 2FA ở cùng nơi với mật khẩu có an toàn không?",
+          "Kho được mã hóa bằng AES-256-GCM với khóa tạo ra từ mật khẩu chính của bạn, và mật khẩu chính không bao giờ rời khỏi thiết bị."
+        ],
+        [
+          "Làm thế nào để tôi thêm mã QR?",
+          "Trong quá trình thiết lập 2FA, Open Password có thể đọc trực tiếp mã QR hiển thị trên trang."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Tạo mật khẩu",
+      "short": "Gợi ý mật khẩu mạnh trên các biểu mẫu đăng ký.",
+      "metaTitle": "Trình tạo mật khẩu mạnh | Open Password",
+      "metaDescription": "Open Password gợi ý các mật khẩu mạnh, không thể đoán trên biểu mẫu đăng ký và lưu vào kho của bạn. Dùng mật khẩu riêng cho mỗi trang web trở nên dễ dàng.",
+      "h1": "Một mật khẩu mới cho mỗi trang web.",
+      "lead": "Trên các biểu mẫu đăng ký, Open Password gợi ý một mật khẩu mạnh. Bạn không cần phải nhớ nó. Kho của bạn sẽ nhớ giúp bạn.",
+      "sections": [
+        {
+          "h": "Tại sao mỗi trang web cần một mật khẩu khác nhau?",
+          "p": "Nếu bạn dùng cùng một mật khẩu trên nhiều trang web, vụ rò rỉ ở một trang sẽ làm lộ luôn các tài khoản khác của bạn. Một mật khẩu ngẫu nhiên riêng cho từng trang sẽ cắt đứt chuỗi rủi ro đó."
+        },
+        {
+          "h": "Gợi ý ngay khi bạn đăng ký",
+          "p": "Khi bạn tạo tài khoản trên một trang web, Open Password gợi ý một mật khẩu mạnh ngay trong ô mật khẩu. Khi bạn chấp nhận, mật khẩu được điền vào biểu mẫu và lưu vào kho."
+        },
+        {
+          "h": "Mật khẩu duy nhất bạn cần nhớ",
+          "p": "Tất cả những mật khẩu ngẫu nhiên đó nằm gọn trong kho của bạn. Thứ duy nhất bạn cần ghi nhớ trong đầu là mật khẩu chính của mình."
+        }
+      ],
+      "faq": [
+        [
+          "Tôi có thể đổi mật khẩu được gợi ý không?",
+          "Có. Bạn không bắt buộc phải dùng gợi ý đó. Bạn có thể lưu bất kỳ mật khẩu nào mình muốn."
+        ],
+        [
+          "Trình tạo mật khẩu có đặt luôn mật khẩu chính cho tôi không?",
+          "Không. Bạn tự chọn mật khẩu chính cho mình và nó không được lưu ở đâu cả."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Sức khỏe mật khẩu",
+      "short": "Tìm mật khẩu yếu, bị dùng lại và chưa bật 2FA.",
+      "metaTitle": "Kiểm tra bảo mật mật khẩu | Open Password",
+      "metaDescription": "Open Password tìm các mật khẩu yếu và bị dùng lại trong kho của bạn, cùng những tài khoản chưa bật 2FA. Nó cho thấy tài khoản nào cần gia cố trước.",
+      "h1": "Tìm ra những mắt xích yếu.",
+      "lead": "Open Password tìm các mật khẩu yếu và bị dùng lại trong kho của bạn, cũng như những tài khoản chưa có 2FA.",
+      "sections": [
+        {
+          "h": "Mật khẩu yếu",
+          "p": "Những mật khẩu ngắn hoặc dễ đoán là thứ đầu tiên kẻ tấn công thử. Sức khỏe mật khẩu liệt kê chúng ra, và bạn có thể thay bằng mật khẩu mạnh từ trình tạo mật khẩu."
+        },
+        {
+          "h": "Mật khẩu bị dùng lại",
+          "p": "Dùng chung một mật khẩu cho nhiều tài khoản khiến một vụ rò rỉ lan sang hàng loạt tài khoản khác. Sức khỏe mật khẩu hiển thị cùng nhau những tài khoản đang dùng chung mật khẩu."
+        },
+        {
+          "h": "Tài khoản chưa có 2FA",
+          "p": "Những tài khoản tắt xác thực hai yếu tố sẽ bị lộ ngay khi mật khẩu bị đánh cắp. Sức khỏe mật khẩu cũng đánh dấu các tài khoản này."
+        }
+      ],
+      "faq": [
+        [
+          "Quá trình kiểm tra có gửi mật khẩu của tôi lên máy chủ không?",
+          "Phía sau Open Password không có máy chủ nào cả. Kho của bạn được mã hóa trên thiết bị của bạn."
+        ],
+        [
+          "Tôi nên làm gì sau khi kiểm tra?",
+          "Cách tốt nhất để bắt đầu là đổi mật khẩu trên các tài khoản được liệt kê và bật 2FA ở những nơi có hỗ trợ."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Nhiều kho",
+      "short": "Giữ kho cá nhân và kho nhóm song song với nhau.",
+      "metaTitle": "Kho cá nhân và kho nhóm | Open Password",
+      "metaDescription": "Open Password giữ nhiều kho song song với nhau, chẳng hạn một kho cá nhân và một kho nhóm. Mỗi kho nằm ở nơi lưu trữ riêng.",
+      "h1": "Một kho cá nhân, một kho nhóm.",
+      "lead": "Giữ nhiều kho song song với nhau. Mỗi kho nằm ở nơi lưu trữ riêng, tách biệt khỏi các kho khác.",
+      "sections": [
+        {
+          "h": "Tách riêng nhưng dùng chung một nơi",
+          "p": "Tạo một kho riêng để tách tài khoản công việc khỏi tài khoản cá nhân. Bạn sử dụng tất cả trong cùng một ứng dụng, nhưng chúng không bao giờ lẫn vào nhau."
+        },
+        {
+          "h": "Mỗi kho ở một nơi lưu trữ riêng",
+          "p": "Kho cá nhân của bạn có thể ở trong trình duyệt này trong khi kho nhóm nằm ở một kho lưu trữ GitHub dùng chung hoặc trên máy chủ WebDAV. Bạn quyết định mỗi kho nằm ở đâu."
+        },
+        {
+          "h": "Cùng một lớp mã hóa",
+          "p": "Dù là kho nào, mọi thứ được gửi đến nơi lưu trữ đều được mã hóa trên thiết bị của bạn trước."
+        }
+      ],
+      "faq": [
+        [
+          "Tôi có thể có bao nhiêu kho?",
+          "Bạn có thể giữ nhiều kho song song nhau, mỗi kho ở nơi lưu trữ riêng."
+        ],
+        [
+          "Làm thế nào để chia sẻ một kho nhóm?",
+          "Đặt kho nhóm tại nơi lưu trữ mà cả nhóm của bạn truy cập được, chẳng hạn một kho lưu trữ GitHub hoặc GitLab riêng tư."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Nhập và xuất",
+      "short": "Chuyển sang từ Bitwarden, Proton Pass, Chrome và Edge.",
+      "metaTitle": "Nhập và xuất mật khẩu | Open Password",
+      "metaDescription": "Open Password nhập được từ Bitwarden, Proton Pass, Chrome và Edge, và xuất ra dạng CSV hoặc JSON. Chuyển trình quản lý mật khẩu chỉ mất vài phút.",
+      "h1": "Chuyển sang chỉ mất một phút.",
+      "lead": "Open Password nhập từ Bitwarden, Proton Pass, Chrome và Edge, và xuất ra dưới dạng CSV hoặc JSON.",
+      "sections": [
+        {
+          "h": "Các nguồn được hỗ trợ",
+          "p": "Bạn có thể đưa tệp đã xuất từ Bitwarden, Proton Pass, Chrome hoặc Edge vào Open Password. Chúng tôi đã viết một hướng dẫn chuyển đổi riêng cho từng nguồn."
+        },
+        {
+          "h": "Bạn không bị trói buộc",
+          "p": "Bạn có thể xuất kho của mình ra dạng CSV hoặc JSON bất cứ lúc nào. Dữ liệu của bạn luôn nằm trong tay bạn."
+        },
+        {
+          "h": "Cẩn thận với tệp đã xuất",
+          "p": "Các tệp xuất ra thường không được mã hóa. Hãy nhớ xóa tệp đó ngay sau khi nhập xong."
+        }
+      ],
+      "faq": [
+        [
+          "Tôi có thể nhập từ những ứng dụng nào?",
+          "Bitwarden, Proton Pass, Chrome và Edge."
+        ],
+        [
+          "Tôi có thể xuất ra những định dạng nào?",
+          "CSV hoặc JSON."
+        ]
+      ]
+    }
+  ]
+}

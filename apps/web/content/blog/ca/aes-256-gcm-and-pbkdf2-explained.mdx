@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM i PBKDF2: com funciona el xifratge que protegeix la teva caixa forta"
+description: "Com es converteix la teva contrasenya mestra en una clau, per a què serveixen les 600.000 rondes i com protegeix AES-256-GCM la teva caixa forta, explicat de manera clara."
+date: 2026-11-03
+tags: [xifratge, seguretat, tècnic]
+---
+
+Sovint els gestors de contrasenyes es venen amb frases com "xifratge de grau militar", sense explicar gaire què vol dir això. Aquí tens com protegeix Open Password la teva caixa forta, en dos passos: primer es deriva una clau i després es xifra la caixa forta.
+
+## Pas 1: convertir la contrasenya mestra en una clau (PBKDF2)
+
+La teva contrasenya mestra no s'utilitza directament com a clau de xifratge. Primer es transforma en una clau mitjançant un algoritme anomenat PBKDF2. PBKDF2 repeteix aquesta operació expressament **moltes vegades**; a Open Password el nombre és de **600.000 rondes**.
+
+Per què tantes? Si un atacant aconsegueix el fitxer de la teva caixa forta, l'únic que pot fer és intentar endevinar la teva contrasenya mestra. Amb 600.000 rondes de càlcul per cada intent, la quantitat de proves que pot fer cada segon cau en picat. Per a tu, en canvi, és una espera massa curta per notar-la quan obres la caixa forta.
+
+<Callout>
+OWASP recomana com a mínim 600.000 rondes per a PBKDF2-HMAC-SHA256. Les rondes alenteixen un atac, però no poden salvar per si soles una contrasenya mestra feble; la teva contrasenya mestra ha de continuar sent llarga.
+</Callout>
+
+## Pas 2: xifrar la caixa forta (AES-256-GCM)
+
+Amb la clau derivada, la caixa forta es xifra amb **AES-256-GCM**:
+
+- **AES** és l'estàndard de xifratge més utilitzat del món.
+- **256** és la longitud de la clau (256 bits). Amb el que sabem avui dia, trencar-la per força bruta no és viable a la pràctica.
+- El mode **GCM**, a més de xifrar les dades, **també comprova si s'han modificat**. Si algú manipula la caixa forta xifrada, es detecta en obrir-la.
+
+## Tot passa al teu dispositiu
+
+Tots dos passos tenen lloc al teu dispositiu. A l'emmagatzematge només hi van fitxers xifrats, ja sigui al teu navegador, a GitHub o al teu propi servidor. La teva contrasenya mestra no surt mai del teu dispositiu i no es desa enlloc.
+
+## Resum
+
+PBKDF2 fa que endevinar la teva contrasenya mestra sigui lent, i AES-256-GCM fa que la teva caixa forta sigui il·legible i a prova de manipulacions. Junts asseguren que ningú més que tu la pugui obrir.

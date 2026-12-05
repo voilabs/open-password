@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Poradniki przenoszenia",
+  "menuIntro": "Przenieś się ze starego menedżera haseł w kilka minut.",
+  "metaTitle": "Jak zmienić menedżer haseł: poradniki | Open Password",
+  "metaDescription": "Jak przejść z Bitwarden, Proton Pass, Chrome lub Edge na Open Password? Poradniki przenoszenia krok po kroku.",
+  "h1": "Przenieś się ze starego menedżera haseł.",
+  "lead": "Open Password importuje z Bitwarden, Proton Pass, Chrome i Edge. Do każdego jest poradnik krok po kroku.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Przejście z Bitwarden",
+      "short": "Przenieś wpisy z Bitwarden do Open Password.",
+      "metaTitle": "Alternatywa dla Bitwarden: przejście na Open Password",
+      "metaDescription": "Jak przenieść hasła z Bitwarden do Open Password? Wyeksportuj, zaimportuj i usuń wyeksportowany plik. Darmowy, open source i bez serwera.",
+      "h1": "Przejdź z Bitwarden na Open Password.",
+      "lead": "Open Password może zaimportować wpisy z Bitwarden. Przeprowadzka kończy się w trzech krokach.",
+      "sections": [
+        {
+          "h": "1. Wyeksportuj z Bitwarden",
+          "p": "Użyj opcji eksportu w Bitwarden, aby zapisać swoje hasła do pliku. Taki plik zwykle nie jest zaszyfrowany, więc trzymaj go w bezpiecznym miejscu."
+        },
+        {
+          "h": "2. Zaimportuj do Open Password",
+          "p": "W sekcji importu w Open Password wybierz jako źródło Bitwarden i wskaż wyeksportowany plik. Wpisy trafią do sejfu i zostaną zaszyfrowane na Twoim urządzeniu."
+        },
+        {
+          "h": "3. Usuń wyeksportowany plik",
+          "p": "Po zakończeniu importu nie zapomnij usunąć niezaszyfrowanego pliku eksportu z komputera."
+        }
+      ],
+      "faq": [
+        [
+          "Czy wszystkie moje wpisy z Bitwarden zostaną przeniesione?",
+          "Open Password obsługuje import z Bitwarden. Po imporcie zalecamy sprawdzić kilka wpisów."
+        ],
+        [
+          "Czy po przeniesieniu usunąć starą aplikację?",
+          "Gdy upewnisz się, że wpisy są już w Open Password, możesz usunąć dane ze starej aplikacji."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Przejście z Proton Pass",
+      "short": "Przenieś wpisy z Proton Pass do Open Password.",
+      "metaTitle": "Alternatywa dla Proton Pass: przejście na Open Password",
+      "metaDescription": "Jak przenieść hasła z Proton Pass do Open Password? Wyeksportuj, zaimportuj i usuń wyeksportowany plik. Darmowy, open source i bez serwera.",
+      "h1": "Przejdź z Proton Pass na Open Password.",
+      "lead": "Open Password może zaimportować wpisy z Proton Pass. Przeprowadzka kończy się w trzech krokach.",
+      "sections": [
+        {
+          "h": "1. Wyeksportuj z Proton Pass",
+          "p": "Użyj opcji eksportu w Proton Pass, aby zapisać swoje hasła do pliku. Taki plik zwykle nie jest zaszyfrowany, więc trzymaj go w bezpiecznym miejscu."
+        },
+        {
+          "h": "2. Zaimportuj do Open Password",
+          "p": "W sekcji importu w Open Password wybierz jako źródło Proton Pass i wskaż wyeksportowany plik. Wpisy trafią do sejfu i zostaną zaszyfrowane na Twoim urządzeniu."
+        },
+        {
+          "h": "3. Usuń wyeksportowany plik",
+          "p": "Po zakończeniu importu nie zapomnij usunąć niezaszyfrowanego pliku eksportu z komputera."
+        }
+      ],
+      "faq": [
+        [
+          "Czy wszystkie moje wpisy z Proton Pass zostaną przeniesione?",
+          "Open Password obsługuje import z Proton Pass. Po imporcie zalecamy sprawdzić kilka wpisów."
+        ],
+        [
+          "Czy po przeniesieniu usunąć starą aplikację?",
+          "Gdy upewnisz się, że wpisy są już w Open Password, możesz usunąć dane ze starej aplikacji."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Przejście z Chrome",
+      "short": "Przenieś wpisy z Chrome do Open Password.",
+      "metaTitle": "Alternatywa dla haseł Chrome: przejście na Open Password",
+      "metaDescription": "Jak przenieść hasła zapisane w Chrome do Open Password? Wyeksportuj, zaimportuj i usuń wyeksportowany plik. Darmowy, open source i bez serwera.",
+      "h1": "Przejdź z Chrome na Open Password.",
+      "lead": "Open Password może zaimportować wpisy z Chrome. Przeprowadzka kończy się w trzech krokach.",
+      "sections": [
+        {
+          "h": "1. Wyeksportuj z Chrome",
+          "p": "Użyj opcji eksportu w Chrome, aby zapisać swoje hasła do pliku. Taki plik zwykle nie jest zaszyfrowany, więc trzymaj go w bezpiecznym miejscu."
+        },
+        {
+          "h": "2. Zaimportuj do Open Password",
+          "p": "W sekcji importu w Open Password wybierz jako źródło Chrome i wskaż wyeksportowany plik. Wpisy trafią do sejfu i zostaną zaszyfrowane na Twoim urządzeniu."
+        },
+        {
+          "h": "3. Usuń wyeksportowany plik",
+          "p": "Po zakończeniu importu nie zapomnij usunąć niezaszyfrowanego pliku eksportu z komputera."
+        }
+      ],
+      "faq": [
+        [
+          "Czy wszystkie moje wpisy z Chrome zostaną przeniesione?",
+          "Open Password obsługuje import z Chrome. Po imporcie zalecamy sprawdzić kilka wpisów."
+        ],
+        [
+          "Czy po przeniesieniu usunąć starą aplikację?",
+          "Gdy upewnisz się, że wpisy są już w Open Password, możesz usunąć dane ze starej aplikacji."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Przejście z Edge",
+      "short": "Przenieś wpisy z Edge do Open Password.",
+      "metaTitle": "Alternatywa dla haseł Edge: przejście na Open Password",
+      "metaDescription": "Jak przenieść hasła zapisane w Edge do Open Password? Wyeksportuj, zaimportuj i usuń wyeksportowany plik. Darmowy, open source i bez serwera.",
+      "h1": "Przejdź z Edge na Open Password.",
+      "lead": "Open Password może zaimportować wpisy z Edge. Przeprowadzka kończy się w trzech krokach.",
+      "sections": [
+        {
+          "h": "1. Wyeksportuj z Edge",
+          "p": "Użyj opcji eksportu w Edge, aby zapisać swoje hasła do pliku. Taki plik zwykle nie jest zaszyfrowany, więc trzymaj go w bezpiecznym miejscu."
+        },
+        {
+          "h": "2. Zaimportuj do Open Password",
+          "p": "W sekcji importu w Open Password wybierz jako źródło Edge i wskaż wyeksportowany plik. Wpisy trafią do sejfu i zostaną zaszyfrowane na Twoim urządzeniu."
+        },
+        {
+          "h": "3. Usuń wyeksportowany plik",
+          "p": "Po zakończeniu importu nie zapomnij usunąć niezaszyfrowanego pliku eksportu z komputera."
+        }
+      ],
+      "faq": [
+        [
+          "Czy wszystkie moje wpisy z Edge zostaną przeniesione?",
+          "Open Password obsługuje import z Edge. Po imporcie zalecamy sprawdzić kilka wpisów."
+        ],
+        [
+          "Czy po przeniesieniu usunąć starą aplikację?",
+          "Gdy upewnisz się, że wpisy są już w Open Password, możesz usunąć dane ze starej aplikacji."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "Open Password è un gestore di password gratuito e open source. Cifra password, passkey e codici 2FA sul tuo dispositivo, senza server né sistema di account."
+  },
+  "common": {
+    "download": "Scarica gratis",
+    "downloadShort": "Scarica",
+    "howProtected": "Come è protetto",
+    "readMore": "Leggi tutto",
+    "seeAll": "Vedi tutto",
+    "home": "Home",
+    "faq": "Domande frequenti",
+    "faqLines": ["Domande", "frequenti."],
+    "faqAbbr": "FAQ",
+    "faqLong": "Domande frequenti",
+    "otherTopics": "{group}: altri argomenti",
+    "freeOpen": "Gratuito e open source",
+    "ctaLine": "Gratis. Open source.",
+    "ctaYours": "Tua.",
+    "sourceCode": "Codice sorgente",
+    "blog": "Blog",
+    "language": "Lingua",
+    "languages": "{n} lingue",
+    "mainMenu": "Menu principale",
+    "mobileMenu": "Menu mobile",
+    "openMenu": "Apri il menu",
+    "closeMenu": "Chiudi il menu",
+    "breadcrumb": "Percorso"
+  },
+  "footer": {
+    "tagline": "Gestore di password gratuito, open source e senza server. Le tue password sono solo tue.",
+    "license": "Licenza MIT. Nessuna pubblicità, nessun tracker, nessuna raccolta di dati."
+  },
+  "home": {
+    "metaTitle": "Open Password: gestore di password gratuito e senza server",
+    "metaDescription": "Tieni password, passkey e codici 2FA in una sola cassaforte, cifrata sul tuo dispositivo con AES-256-GCM. Niente server, niente account, niente pubblicità.",
+    "heroLines": ["La cassaforte", "la apri tu."],
+    "heroLead": "Password, passkey e codici 2FA in una sola cassaforte, cifrata sul tuo dispositivo. Niente server, niente account, gratis e open source.",
+    "facts": ["cifratura GCM", "iterazioni PBKDF2", "lingue disponibili"],
+    "featuresLines": ["Tutto in una", "cassaforte."],
+    "featuresLead": "Password, passkey e codici 2FA. Tutto nello stesso posto, con la stessa cifratura.",
+    "features": [
+      ["Compila da solo", "Nelle pagine di accesso mostra una piccola scheda che compila il tuo account e propone di salvare i nuovi accessi."],
+      ["Suggerisce password forti", "Nei moduli di registrazione genera password impossibili da indovinare."],
+      ["Passkey", "Crea passkey e le usa per accedere."],
+      ["Codici 2FA", "Conserva i codici e puoi aggiungerli anche dal codice QR presente nella pagina."],
+      ["Più casseforti", "Cassaforte personale, cassaforte del team: ognuna resta nel proprio archivio."],
+      ["Controllo password", "Trova le password deboli, riutilizzate o senza 2FA."]
+    ],
+    "securityLines": ["La tua password", "principale non lascia", "mai il dispositivo."],
+    "securityLead": "Per questo nessuno, sviluppatore compreso, può aprire la tua cassaforte. Ha un prezzo: se dimentichi la password principale, non c'è modo di recuperarla.",
+    "steps": [
+      ["Password principale", "Resta sul tuo dispositivo, non viene salvata da nessuna parte."],
+      ["PBKDF2", "La chiave viene derivata in 600.000 iterazioni."],
+      ["Chiave", "Vive solo in memoria, per la durata della sessione."],
+      ["AES-256-GCM", "La cassaforte viene cifrata con questa chiave."],
+      ["File cifrato", "Solo a questo punto viene salvato."]
+    ],
+    "storageLines": ["Dove tenere la", "cassaforte lo scegli tu."],
+    "storage": [
+      ["In questo browser", "Non va da nessuna parte: la cassaforte resta solo in questo browser."],
+      ["Nel tuo repository", "In un repository GitHub o GitLab privato."],
+      ["Sul tuo server", "Su un server WebDAV come Nextcloud o Synology."],
+      ["Sul desktop", "Nell'app Open Password sul tuo computer."]
+    ],
+    "storageNote": "Qualunque cosa scegli, lì arrivano solo file cifrati.",
+    "platformsLines": ["Ovunque", "con te."],
+    "platforms": [
+      ["Estensione per browser", "Per Chrome, Edge e Brave."],
+      ["Android e iOS", "Si apre con Face ID o impronta digitale e si collega alla compilazione automatica del telefono."],
+      ["App desktop", "Tieni la cassaforte sul tuo computer."]
+    ],
+    "closeLines": ["Gratis.", "Open source.", "Tua."],
+    "closeText": "Open source con licenza MIT. Nessuna pubblicità, nessun tracker, nessuna raccolta di dati. Importa da Bitwarden, Proton Pass, Chrome ed Edge."
+  },
+  "autofill": {
+    "lines": ["Nella pagina di accesso", "sempre al tuo fianco."],
+    "lead": "Si apre una piccola scheda, scegli il tuo account e al resto pensa lei. Quando fai un nuovo accesso, propone anche di salvarlo.",
+    "replay": "Riproduci di nuovo",
+    "formTitle": "Accedi a github.com",
+    "email": "E-mail",
+    "password": "Password",
+    "signIn": "Accedi",
+    "signedIn": "Accesso effettuato",
+    "fill": "Compila",
+    "filled": "Compilato",
+    "account": "utente@esempio.it"
+  },
+  "import": {
+    "lines": ["Il passaggio", "dura un minuto."],
+    "lead": "Importa da Bitwarden, Proton Pass, Chrome ed Edge; esporta in CSV o JSON.",
+    "label": "Puoi importare da: {list}"
+  },
+  "homeFaq": [
+    ["Cosa succede se dimentico la password principale?", "Non c'è modo di recuperare la cassaforte. Poiché la password principale non è salvata da nessuna parte, né lo sviluppatore né altri possono reimpostarla."],
+    ["Dove sono i miei dati?", "Dove vuoi tu: in questo browser, in un repository GitHub o GitLab privato, sul tuo server WebDAV o nell'app desktop. Lì arrivano solo file cifrati."],
+    ["Devo creare un account?", "No. Non c'è un server né un sistema di account: imposti solo una password principale."],
+    ["È davvero gratuito?", "Sì. Open Password è un progetto open source con licenza MIT, senza pubblicità, tracker o raccolta di dati."],
+    ["Su quali dispositivi funziona?", "Ci sono l'estensione per Chrome, Edge e Brave, l'app per Android e iOS e l'app desktop. È disponibile in 52 lingue."]
+  ],
+  "faqPage": {
+    "metaTitle": "Domande frequenti | Open Password",
+    "metaDescription": "Le domande più frequenti su Open Password: password principale dimenticata, cifratura, archiviazione, piattaforme, passkey, 2FA e migrazione.",
+    "h1": "Domande frequenti.",
+    "lead": "Tutto quello che puoi chiederti su password principale, cifratura, archiviazione, piattaforme e migrazione."
+  },
+  "blog": {
+    "title": "Blog",
+    "metaTitle": "Blog: guide alla sicurezza delle password | Open Password",
+    "lead": "Articoli chiari e pratici su password, passkey, verifica in due passaggi e cifratura.",
+    "latest": "Ultimo articolo",
+    "all": "Tutti gli articoli",
+    "read": "Leggi",
+    "min": "min di lettura",
+    "more": "Altri articoli",
+    "cta": "Tieni le tue password nella tua cassaforte.",
+    "note": "Nota"
+  },
+  "generator": {
+    "title": "Generatore di password",
+    "note": "La password viene generata nel tuo browser con numeri casuali crittografici e non viene inviata da nessuna parte.",
+    "length": "Lunghezza",
+    "ambiguous": "Escludi caratteri ambigui",
+    "copy": "Copia",
+    "copied": "Copiato",
+    "again": "Rigenera",
+    "bits": "~$1 bit",
+    "strength": ["Molto debole", "Debole", "Media", "Forte", "Molto forte"],
+    "crack": {
+      "label": "Tempo per violarla a 10 miliardi di tentativi al secondo",
+      "units": ["secondi", "minuti", "ore", "giorni", "anni", "milioni di anni"],
+      "forever": "più dell'età dell'universo"
+    }
+  }
+}

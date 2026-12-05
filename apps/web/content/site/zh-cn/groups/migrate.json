@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "迁移指南",
+  "menuIntro": "几分钟内从旧密码管理器迁移过来。",
+  "metaTitle": "更换密码管理器指南 | Open Password",
+  "metaDescription": "如何从 Bitwarden、Proton Pass、Chrome 或 Edge 切换到 Open Password？一步步带你完成迁移。",
+  "h1": "从旧密码管理器迁移过来。",
+  "lead": "Open Password 支持从 Bitwarden、Proton Pass、Chrome 和 Edge 导入。这里提供各自的详细分步指南。",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "从 Bitwarden 切换",
+      "short": "将你的 Bitwarden 条目迁移到 Open Password。",
+      "metaTitle": "Bitwarden 替代方案：从 Bitwarden 切换到 Open Password",
+      "metaDescription": "如何将保存的 Bitwarden 密码迁移到 Open Password？导出、导入并删除导出文件。免费、开源且无服务器。",
+      "h1": "从 Bitwarden 切换到 Open Password。",
+      "lead": "Open Password 可以导入你的 Bitwarden 条目。整个切换过程只需三步。",
+      "sections": [
+        {
+          "h": "1. 从 Bitwarden 导出",
+          "p": "使用 Bitwarden 的导出功能将密码保存到文件中。该文件通常未加密，请妥善保管。"
+        },
+        {
+          "h": "2. 导入到 Open Password",
+          "p": "在 Open Password 的导入页面中，选择 Bitwarden 作为来源并选中你导出的文件。你的条目将被添加到密码库中，并在你的设备上加密。"
+        },
+        {
+          "h": "3. 删除导出的文件",
+          "p": "导入完成后，请记得从电脑上删除未加密的导出文件。"
+        }
+      ],
+      "faq": [
+        [
+          "我的所有 Bitwarden 条目都会被迁移过来吗？",
+          "Open Password 支持从 Bitwarden 导入。我们建议在导入后检查几条记录。"
+        ],
+        [
+          "切换后应该删除旧应用吗？",
+          "确认所有条目都已成功进入 Open Password 后，你就可以从旧应用中删除数据了。"
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "从 Proton Pass 切换",
+      "short": "将你的 Proton Pass 条目迁移到 Open Password。",
+      "metaTitle": "Proton Pass 替代方案：从 Proton Pass 切换到 Open Password",
+      "metaDescription": "如何将保存的 Proton Pass 密码迁移到 Open Password？导出、导入并删除导出文件。免费、开源且无服务器。",
+      "h1": "从 Proton Pass 切换到 Open Password。",
+      "lead": "Open Password 可以导入你的 Proton Pass 条目。整个切换过程只需三步。",
+      "sections": [
+        {
+          "h": "1. 从 Proton Pass 导出",
+          "p": "使用 Proton Pass 的导出功能将密码保存到文件中。该文件通常未加密，请妥善保管。"
+        },
+        {
+          "h": "2. 导入到 Open Password",
+          "p": "在 Open Password 的导入页面中，选择 Proton Pass 作为来源并选中你导出的文件。你的条目将被添加到密码库中，并在你的设备上加密。"
+        },
+        {
+          "h": "3. 删除导出的文件",
+          "p": "导入完成后，请记得从电脑上删除未加密的导出文件。"
+        }
+      ],
+      "faq": [
+        [
+          "我的所有 Proton Pass 条目都会被迁移过来吗？",
+          "Open Password 支持从 Proton Pass 导入。我们建议在导入后检查几条记录。"
+        ],
+        [
+          "切换后应该删除旧应用吗？",
+          "确认所有条目都已成功进入 Open Password 后，你就可以从旧应用中删除数据了。"
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "从 Chrome 切换",
+      "short": "将你的 Chrome 条目迁移到 Open Password。",
+      "metaTitle": "Chrome 替代方案：从 Chrome 切换到 Open Password",
+      "metaDescription": "如何将保存的 Chrome 密码迁移到 Open Password？导出、导入并删除导出文件。免费、开源且无服务器。",
+      "h1": "从 Chrome 切换到 Open Password。",
+      "lead": "Open Password 可以导入你的 Chrome 条目。整个切换过程只需三步。",
+      "sections": [
+        {
+          "h": "1. 从 Chrome 导出",
+          "p": "使用 Chrome 的导出功能将密码保存到文件中。该文件通常未加密，请妥善保管。"
+        },
+        {
+          "h": "2. 导入到 Open Password",
+          "p": "在 Open Password 的导入页面中，选择 Chrome 作为来源并选中你导出的文件。你的条目将被添加到密码库中，并在你的设备上加密。"
+        },
+        {
+          "h": "3. 删除导出的文件",
+          "p": "导入完成后，请记得从电脑上删除未加密的导出文件。"
+        }
+      ],
+      "faq": [
+        [
+          "我的所有 Chrome 条目都会被迁移过来吗？",
+          "Open Password 支持从 Chrome 导入。我们建议在导入后检查几条记录。"
+        ],
+        [
+          "切换后应该删除旧应用吗？",
+          "确认所有条目都已成功进入 Open Password 后，你就可以从旧应用中删除数据了。"
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "从 Edge 切换",
+      "short": "将你的 Edge 条目迁移到 Open Password。",
+      "metaTitle": "Edge 替代方案：从 Edge 切换到 Open Password",
+      "metaDescription": "如何将保存的 Edge 密码迁移到 Open Password？导出、导入并删除导出文件。免费、开源且无服务器。",
+      "h1": "从 Edge 切换到 Open Password。",
+      "lead": "Open Password 可以导入你的 Edge 条目。整个切换过程只需三步。",
+      "sections": [
+        {
+          "h": "1. 从 Edge 导出",
+          "p": "使用 Edge 的导出功能将密码保存到文件中。该文件通常未加密，请妥善保管。"
+        },
+        {
+          "h": "2. 导入到 Open Password",
+          "p": "在 Open Password 的导入页面中，选择 Edge 作为来源并选中你导出的文件。你的条目将被添加到密码库中，并在你的设备上加密。"
+        },
+        {
+          "h": "3. 删除导出的文件",
+          "p": "导入完成后，请记得从电脑上删除未加密的导出文件。"
+        }
+      ],
+      "faq": [
+        [
+          "我的所有 Edge 条目都会被迁移过来吗？",
+          "Open Password 支持从 Edge 导入。我们建议在导入后检查几条记录。"
+        ],
+        [
+          "切换后应该删除旧应用吗？",
+          "确认所有条目都已成功进入 Open Password 后，你就可以从旧应用中删除数据了。"
+        ]
+      ]
+    }
+  ]
+}

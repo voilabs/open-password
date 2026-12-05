@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Funcions",
+  "menuIntro": "Contrasenyes, claus d'accés i codis 2FA en una sola caixa forta.",
+  "metaTitle": "Funcions | Gestor de contrasenyes Open Password",
+  "metaDescription": "Emplenament automàtic, claus d'accés, codis 2FA, generador de contrasenyes, salut de les contrasenyes i diverses caixes fortes. Totes les funcions d'Open Password en una sola pàgina.",
+  "h1": "Tot en una sola caixa forta.",
+  "lead": "Open Password desa les teves contrasenyes, claus d'accés i codis 2FA en una única caixa forta i els emplena per tu quan inicies la sessió als llocs web.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Emplenament automàtic",
+      "short": "Emplena el teu compte a les pàgines d'inici de sessió amb un sol toc.",
+      "metaTitle": "Emplenament automàtic de contrasenyes | Open Password",
+      "metaDescription": "Open Password emplena el teu compte amb una targeta petita a les pàgines d'inici de sessió i et proposa desar els accessos nous. Funciona a Chrome, Edge, Brave, Android i iOS.",
+      "h1": "Deixa que els accessos s'emplenin sols.",
+      "lead": "Quan arribes a una pàgina d'inici de sessió, s'obre una targeta petita. Tries el teu compte i Open Password fa la resta.",
+      "sections": [
+        {
+          "h": "Una targeta petita a les pàgines d'inici de sessió",
+          "p": "Quan vols iniciar la sessió en un lloc web, Open Password mostra els comptes coincidents de la teva caixa forta en una targeta petita. Quan en tries un, els camps de nom d'usuari i contrasenya s'emplenen per tu, així que no cal copiar i enganxar la contrasenya."
+        },
+        {
+          "h": "Proposa desar els accessos nous",
+          "p": "Quan inicies la sessió en un lloc web que no és a la teva caixa forta, Open Password et proposa desar-ne l'accés. La teva caixa forta es va omplint a mesura que la fas servir."
+        },
+        {
+          "h": "Al navegador i al telèfon",
+          "p": "L'emplenament automàtic funciona a l'extensió per a Chrome, Edge i Brave. L'aplicació d'Android i iOS es connecta a l'emplenament automàtic del teu telèfon, de manera que també fas servir la mateixa caixa forta a les aplicacions."
+        }
+      ],
+      "faq": [
+        [
+          "En quins navegadors funciona l'emplenament automàtic?",
+          "Hi ha una extensió per al navegador per a Chrome, Edge i Brave."
+        ],
+        [
+          "També fa l'emplenament automàtic al meu telèfon?",
+          "Sí. L'aplicació d'Android i iOS es connecta a l'emplenament automàtic del teu telèfon."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Claus d'accés",
+      "short": "Crea claus d'accés i hi inicia la sessió.",
+      "metaTitle": "Gestor de claus d'accés | Open Password",
+      "metaDescription": "Open Password crea claus d'accés i hi inicia la sessió. Les teves claus d'accés es guarden a la mateixa caixa forta que les contrasenyes, xifrades al teu dispositiu.",
+      "h1": "Inici de sessió sense contrasenya, la mateixa caixa forta.",
+      "lead": "Open Password crea claus d'accés i hi inicia la sessió. Les teves claus d'accés es guarden al costat de les contrasenyes, amb el mateix xifrat.",
+      "sections": [
+        {
+          "h": "Què és una clau d'accés?",
+          "p": "Una clau d'accés és una clau que et permet iniciar la sessió sense escriure cap contrasenya. En lloc d'una contrasenya, demostres qui ets al lloc web amb una clau desada al teu dispositiu, de manera que no es pot endevinar ni reutilitzar en un altre lloc."
+        },
+        {
+          "h": "Crea, desa, inicia la sessió",
+          "p": "En un lloc web que admeti claus d'accés, Open Password pot crear una clau d'accés nova i fer-la servir per a inicis de sessió posteriors. La clau d'accés es desa a la teva caixa forta, així que no queda lligada a un sol dispositiu."
+        },
+        {
+          "h": "El mateix xifrat que la resta de la caixa forta",
+          "p": "Les claus d'accés es xifren al teu dispositiu, igual que les contrasenyes. Sigui on sigui que desis la caixa forta, només hi van fitxers xifrats."
+        }
+      ],
+      "faq": [
+        [
+          "On es desen les meves claus d'accés?",
+          "A la caixa forta que hagis triat, xifrades al teu dispositiu: al navegador, en un repositori privat, al teu propi servidor o a l'aplicació d'escriptori."
+        ],
+        [
+          "He d'eliminar la meva contrasenya per fer servir una clau d'accés?",
+          "No. Pots mantenir tant una contrasenya com una clau d'accés a la mateixa caixa forta."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "Codis 2FA",
+      "short": "Desa els codis en dos passos i els afegeix des d'un codi QR.",
+      "metaTitle": "Gestor de codis 2FA i autenticador | Open Password",
+      "metaDescription": "Open Password desa codis d'autenticació en dos passos (2FA) i fins i tot els pot afegir des d'un codi QR a la pàgina. Els teus codis es guarden a la mateixa caixa forta que les contrasenyes.",
+      "h1": "Tots els teus codis 2FA en una sola caixa forta.",
+      "lead": "Open Password desa els teus codis d'autenticació en dos passos i fins i tot els pot afegir des d'un codi QR a la pàgina.",
+      "sections": [
+        {
+          "h": "Què és l'autenticació en dos passos?",
+          "p": "L'autenticació en dos passos (2FA) demana una segona prova a banda de la contrasenya: normalment un codi de sis xifres que canvia cada 30 segons. Fins i tot si et roben la contrasenya, ningú no pot entrar al teu compte sense aquest codi."
+        },
+        {
+          "h": "Afegeix des d'un codi QR en un sol pas",
+          "p": "Quan un lloc web mostra un codi QR durant la configuració del 2FA, Open Password el pot llegir directament des de la pàgina i afegir-lo. No cal que treguis el telèfon ni l'escanejis amb una aplicació a part."
+        },
+        {
+          "h": "Al costat de la contrasenya",
+          "p": "Els teus codis 2FA es guarden al costat del compte corresponent i estan protegits pel mateix xifrat. La salut de les contrasenyes també troba els comptes que no tenen 2FA."
+        }
+      ],
+      "faq": [
+        [
+          "És segur desar els codis 2FA al mateix lloc que les contrasenyes?",
+          "La caixa forta es xifra amb AES-256-GCM mitjançant una clau generada a partir de la teva contrasenya mestra, i la contrasenya mestra no surt mai del teu dispositiu."
+        ],
+        [
+          "Com afegeixo un codi QR?",
+          "Durant la configuració del 2FA, Open Password pot llegir directament el codi QR que es mostra a la pàgina."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Generador de contrasenyes",
+      "short": "Proposa contrasenyes fortes als formularis de registre.",
+      "metaTitle": "Generador de contrasenyes fortes | Open Password",
+      "metaDescription": "Open Password proposa contrasenyes fortes i impossibles d'endevinar als formularis de registre i les desa a la teva caixa forta. Fer servir una contrasenya diferent per a cada lloc web es torna fàcil.",
+      "h1": "Una contrasenya nova per a cada lloc web.",
+      "lead": "Als formularis de registre, Open Password proposa una contrasenya forta. No l'has de recordar tu. Ja ho fa la teva caixa forta.",
+      "sections": [
+        {
+          "h": "Per què una contrasenya diferent per a cada lloc web?",
+          "p": "Si fas servir la mateixa contrasenya en diversos llocs web, una filtració en un d'ells també exposa els teus altres comptes. Una contrasenya aleatòria separada per a cada lloc trenca aquesta cadena."
+        },
+        {
+          "h": "Un suggeriment quan et registres",
+          "p": "Quan crees un compte en un lloc web, Open Password proposa una contrasenya forta al camp de contrasenya. Quan l'acceptes, s'emplena al formulari i es desa a la teva caixa forta."
+        },
+        {
+          "h": "L'única contrasenya que has de recordar",
+          "p": "Totes aquestes contrasenyes aleatòries es queden a la teva caixa forta. L'única cosa que has de tenir al cap és la teva contrasenya mestra."
+        }
+      ],
+      "faq": [
+        [
+          "Puc canviar la contrasenya proposada?",
+          "Sí. No cal que facis servir el suggeriment. Pots desar qualsevol contrasenya que vulguis."
+        ],
+        [
+          "El generador també defineix la meva contrasenya mestra?",
+          "No. La contrasenya mestra la tries tu mateix i no es desa enlloc."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Salut de les contrasenyes",
+      "short": "Troba contrasenyes febles, reutilitzades i comptes sense 2FA.",
+      "metaTitle": "Comprovació de seguretat de contrasenyes | Open Password",
+      "metaDescription": "Open Password troba les contrasenyes febles i reutilitzades de la teva caixa forta, i els comptes sense 2FA. Et mostra quin compte cal reforçar primer.",
+      "h1": "Troba els punts febles.",
+      "lead": "Open Password troba les contrasenyes febles i reutilitzades de la teva caixa forta, i els comptes que no tenen 2FA.",
+      "sections": [
+        {
+          "h": "Contrasenyes febles",
+          "p": "Les contrasenyes curtes o fàcils d'endevinar són les primeres que proven els atacants. La salut de les contrasenyes les llista i les pots substituir per unes de fortes del generador de contrasenyes."
+        },
+        {
+          "h": "Contrasenyes reutilitzades",
+          "p": "Fer servir la mateixa contrasenya en diversos comptes escampa una sola filtració per molts d'ells. La salut de les contrasenyes mostra junts els comptes que comparteixen contrasenya."
+        },
+        {
+          "h": "Comptes sense 2FA",
+          "p": "Els comptes amb l'autenticació en dos passos desactivada queden exposats un cop es roba la contrasenya. La salut de les contrasenyes també marca aquests comptes."
+        }
+      ],
+      "faq": [
+        [
+          "La comprovació envia les meves contrasenyes a algun servidor?",
+          "No hi ha cap servidor al darrere d'Open Password. La teva caixa forta es xifra al teu dispositiu."
+        ],
+        [
+          "Què he de fer després de la comprovació?",
+          "El millor començament és canviar la contrasenya dels comptes llistats i, sempre que sigui possible, activar el 2FA."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Diverses caixes fortes",
+      "short": "Mantén una caixa forta personal i una caixa d'equip una al costat de l'altra.",
+      "metaTitle": "Caixes fortes personals i d'equip | Open Password",
+      "metaDescription": "Open Password manté diverses caixes fortes una al costat de l'altra, com ara una caixa personal i una caixa d'equip. Cada caixa forta viu al seu propi emmagatzematge.",
+      "h1": "Una caixa personal, una caixa d'equip.",
+      "lead": "Mantén diverses caixes fortes una al costat de l'altra. Cadascuna viu al seu propi emmagatzematge, separada de les altres.",
+      "sections": [
+        {
+          "h": "Separa-les, fes-les servir juntes",
+          "p": "Crea una caixa forta a part per mantenir els comptes de feina separats dels personals. Les fas servir totes des de la mateixa aplicació, però no es barregen mai."
+        },
+        {
+          "h": "Cada caixa forta al seu propi emmagatzematge",
+          "p": "La teva caixa personal es pot quedar en aquest navegador mentre la caixa d'equip viu en un repositori compartit de GitHub o en un servidor WebDAV. Tu decideixes on viu cada caixa."
+        },
+        {
+          "h": "El mateix xifrat",
+          "p": "Sigui quina sigui la caixa forta, tot el que s'envia a l'emmagatzematge es xifra primer al teu dispositiu."
+        }
+      ],
+      "faq": [
+        [
+          "Quantes caixes fortes puc tenir?",
+          "Pots mantenir diverses caixes fortes una al costat de l'altra, cadascuna al seu propi emmagatzematge."
+        ],
+        [
+          "Com comparteixo una caixa d'equip?",
+          "Desa la caixa d'equip en un emmagatzematge al qual pugui accedir el teu equip, com ara un repositori privat de GitHub o GitLab."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Importació i exportació",
+      "short": "Trasllada't des de Bitwarden, Proton Pass, Chrome i Edge.",
+      "metaTitle": "Importa i exporta contrasenyes | Open Password",
+      "metaDescription": "Open Password importa des de Bitwarden, Proton Pass, Chrome i Edge, i exporta en CSV o JSON. Canviar de gestor de contrasenyes porta només uns minuts.",
+      "h1": "Canviar-te'n porta un minut.",
+      "lead": "Open Password importa des de Bitwarden, Proton Pass, Chrome i Edge, i exporta en CSV o JSON.",
+      "sections": [
+        {
+          "h": "Orígens compatibles",
+          "p": "Pots portar a Open Password el fitxer que hagis exportat des de Bitwarden, Proton Pass, Chrome o Edge. Hem escrit una guia de migració separada per a cada origen."
+        },
+        {
+          "h": "No quedes lligat",
+          "p": "Pots exportar la teva caixa forta en CSV o JSON en qualsevol moment. Les teves dades són sempre a les teves mans."
+        },
+        {
+          "h": "Tingues cura del fitxer exportat",
+          "p": "Els fitxers exportats normalment no estan xifrats. Recorda eliminar el fitxer un cop s'hagi completat la importació."
+        }
+      ],
+      "faq": [
+        [
+          "Des de quines aplicacions puc importar?",
+          "Bitwarden, Proton Pass, Chrome i Edge."
+        ],
+        [
+          "A quins formats puc exportar?",
+          "CSV o JSON."
+        ]
+      ]
+    }
+  ]
+}

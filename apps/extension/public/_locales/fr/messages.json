@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "Modifier"
+  },
+  "genLength": {
+    "message": "Longueur"
+  },
+  "settingsHeading": {
+    "message": "Paramètres"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Gestionnaire de mots de passe zéro connaissance côté client avec synchronisation GitHub et TOTP."
+  },
+  "cmdOpenPopup": {
+    "message": "Ouvrir Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "Remplir automatiquement dans l’onglet actif"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Paramètres"
+  },
+  "cancel": {
+    "message": "Annuler"
+  },
+  "ok": {
+    "message": "OK"
+  },
+  "close": {
+    "message": "Fermer"
+  },
+  "closeWithEsc": {
+    "message": "Fermer (Échap)"
+  },
+  "show": {
+    "message": "Afficher"
+  },
+  "hide": {
+    "message": "Masquer"
+  },
+  "copy": {
+    "message": "Copier"
+  },
+  "copied": {
+    "message": "Copié"
+  },
+  "save": {
+    "message": "Enregistrer"
+  },
+  "update": {
+    "message": "Mettre à jour"
+  },
+  "edit": {
+    "message": "Modifier"
+  },
+  "delete": {
+    "message": "Supprimer"
+  },
+  "reset": {
+    "message": "Réinitialiser"
+  },
+  "unlock": {
+    "message": "Déverrouiller"
+  },
+  "fill": {
+    "message": "Remplir"
+  },
+  "signIn": {
+    "message": "Se connecter"
+  },
+  "useThisPassword": {
+    "message": "Utiliser ce mot de passe"
+  },
+  "regenerate": {
+    "message": "Régénérer"
+  },
+  "excludeAmbiguous": {
+    "message": "Sans ambigus"
+  },
+  "passwordStrengthAria": {
+    "message": "Force du mot de passe : $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Très faible"
+  },
+  "strengthWeak": {
+    "message": "Faible"
+  },
+  "strengthMedium": {
+    "message": "Moyen"
+  },
+  "strengthStrong": {
+    "message": "Fort"
+  },
+  "strengthVeryStrong": {
+    "message": "Très fort"
+  },
+  "entropyBits": {
+    "message": "~$1 bits"
+  },
+  "inlineNoFields": {
+    "message": "Aucun champ à remplir trouvé sur cette page."
+  },
+  "inlineFilled": {
+    "message": "Rempli"
+  },
+  "inlineTotpCopied": {
+    "message": "Code 2FA copié dans le presse-papiers"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · déverrouiller"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 comptes"
+  },
+  "inlineNoUsername": {
+    "message": "(aucun identifiant)"
+  },
+  "inlineHideForSession": {
+    "message": "Ne plus afficher pour $1 durant cette session"
+  },
+  "inlineOtherAccounts": {
+    "message": "Autres comptes ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Mot de passe mis à jour"
+  },
+  "inlineSavedToVault": {
+    "message": "Enregistré dans le coffre"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Mettre à jour le mot de passe ?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Enregistrer le mot de passe ?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Mot de passe principal pour enregistrer"
+  },
+  "inlineNeverOnSite": {
+    "message": "Jamais sur ce site"
+  },
+  "inlineNotNow": {
+    "message": "Pas maintenant"
+  },
+  "genNoPasswordField": {
+    "message": "Champ de mot de passe introuvable."
+  },
+  "genTitle": {
+    "message": "Suggestion de mot de passe fort"
+  },
+  "genSubCopy": {
+    "message": "Remplit, copie et enregistre lors de l’inscription"
+  },
+  "genSubNoCopy": {
+    "message": "Remplit et enregistre lors de l’inscription"
+  },
+  "genUsePasswordTitle": {
+    "message": "Utiliser ce mot de passe"
+  },
+  "genFilled": {
+    "message": "Rempli"
+  },
+  "genFilledAndCopied": {
+    "message": "Rempli et copié"
+  },
+  "genUse": {
+    "message": "Utiliser"
+  },
+  "otpClickToFill": {
+    "message": "Cliquer pour remplir"
+  },
+  "otpNoCodeField": {
+    "message": "Champ de code introuvable sur cette page."
+  },
+  "otpFilled": {
+    "message": "Code rempli"
+  },
+  "otpTitle": {
+    "message": "Code d’authentification à deux facteurs"
+  },
+  "otpMasterPwToView": {
+    "message": "Mot de passe principal pour voir le code"
+  },
+  "pkSavedToVault": {
+    "message": "Passkey enregistrée dans le coffre"
+  },
+  "pkSignedIn": {
+    "message": "Connecté avec la passkey"
+  },
+  "pkSavePrompt": {
+    "message": "Enregistrer la passkey ?"
+  },
+  "pkSignInTitle": {
+    "message": "Se connecter avec une passkey"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · coffre verrouillé"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Mot de passe principal"
+  },
+  "pkSaveDescription": {
+    "message": "La passkey est chiffrée, enregistrée dans votre coffre et synchronisée sur vos appareils."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Utiliser un autre appareil"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "Aucune passkey dans le coffre pour ce site."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Utiliser un autre appareil ou une clé de sécurité"
+  },
+  "totpSecondsLeft": {
+    "message": "$1 secondes restantes"
+  },
+  "totpSecondsShort": {
+    "message": "$1 s"
+  },
+  "totpCopyCode": {
+    "message": "Copier le code 2FA"
+  },
+  "storageLocalTitle": {
+    "message": "Cet appareil"
+  },
+  "storageLocalSub": {
+    "message": "Sans synchronisation"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Dépôt privé"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / auto-hébergé"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Bureau"
+  },
+  "storageDesktopSub": {
+    "message": "Sync serveur local"
+  },
+  "storageLocalNotice": {
+    "message": "Le coffre est stocké chiffré uniquement dans ce navigateur. Effacer les données supprimera le coffre."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Dépôt privé"
+  },
+  "storageRepoPlaceholder": {
+    "message": "utilisateur/coffre"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Jeton granulaire"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contenu : lecture et écriture"
+  },
+  "storageBranchLabel": {
+    "message": "Branche"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "URL GitLab"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Projet privé"
+  },
+  "storageGitlabProjectHint": {
+    "message": "groupe/projet"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Jeton d’accès au projet"
+  },
+  "storageGitlabTokenHint": {
+    "message": "portée api, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "URL du dossier"
+  },
+  "storageUsernameLabel": {
+    "message": "Identifiant"
+  },
+  "storagePasswordLabel": {
+    "message": "Mot de passe"
+  },
+  "storageWebdavPassHint": {
+    "message": "mot de passe d’application si possible"
+  },
+  "storageDesktopNotice": {
+    "message": "Continue de fonctionner avec le cache local chiffré lorsque l’application bureau est fermée."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "URL du serveur local"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Jeton d’appairage"
+  },
+  "storageOptionalHint": {
+    "message": "facultatif"
+  },
+  "storageCurrentBadge": {
+    "message": "Actuel"
+  },
+  "storageOriginDenied": {
+    "message": "L’autorisation d’accès pour $1 n’a pas été accordée."
+  },
+  "storageChangeTitle": {
+    "message": "Changer de stockage"
+  },
+  "storageCurrentLabel": {
+    "message": "Actuel :"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Déplacer le coffre vers $1 ?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "La synchronisation sera désactivée ; le coffre restera uniquement sur cet appareil."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Toutes les entrées chiffrées seront envoyées vers le nouveau stockage."
+  },
+  "storageMoveAction": {
+    "message": "Déplacer"
+  },
+  "storageMasterPwHint": {
+    "message": "pour confirmer"
+  },
+  "storageMoving": {
+    "message": "Déplacement…"
+  },
+  "storageMoveButton": {
+    "message": "Déplacer le coffre"
+  },
+  "resetDeviceTitle": {
+    "message": "Réinitialiser cet appareil ?"
+  },
+  "resetDeviceMsg": {
+    "message": "Le cache local et les paramètres seront supprimés. Le coffre distant n’est pas affecté."
+  },
+  "vaultLocked": {
+    "message": "Coffre verrouillé"
+  },
+  "desktopOnline": {
+    "message": "● Serveur bureau connecté"
+  },
+  "desktopOffline": {
+    "message": "○ Bureau hors ligne (cache local)"
+  },
+  "derivingKey": {
+    "message": "Dérivation de la clé (600 000 tours PBKDF2)…"
+  },
+  "resetThisDevice": {
+    "message": "Réinitialiser cet appareil"
+  },
+  "setupPasswordsMismatch": {
+    "message": "Les mots de passe ne correspondent pas."
+  },
+  "setupZeroKnowledge": {
+    "message": "Gestionnaire de mots de passe zéro connaissance"
+  },
+  "setupStorageLocation": {
+    "message": "Emplacement de stockage"
+  },
+  "setupCryptoNote": {
+    "message": "Toutes les données sont chiffrées sur votre appareil."
+  },
+  "setupTitle": {
+    "message": "Configuration de $1"
+  },
+  "setupNewVault": {
+    "message": "Nouveau coffre"
+  },
+  "setupExistingVault": {
+    "message": "Coffre existant"
+  },
+  "setupMasterPwHint": {
+    "message": "au moins 12 caractères"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Mot de passe principal (répéter)"
+  },
+  "setupMasterPwWarning": {
+    "message": "Votre mot de passe principal n’est jamais envoyé et ne peut pas être récupéré."
+  },
+  "setupDerivingKey": {
+    "message": "Dérivation de la clé…"
+  },
+  "setupCreateVault": {
+    "message": "Créer le coffre"
+  },
+  "setupConnectVault": {
+    "message": "Se connecter au coffre"
+  },
+  "healthTitle": {
+    "message": "Santé des mots de passe"
+  },
+  "healthAnalyzedCount": {
+    "message": "$1 entrées analysées"
+  },
+  "healthWeakTitle": {
+    "message": "Mots de passe faibles ($1)"
+  },
+  "healthNoWeak": {
+    "message": "Aucun mot de passe faible trouvé."
+  },
+  "healthReusedTitle": {
+    "message": "Mots de passe réutilisés ($1 groupes)"
+  },
+  "healthNoReused": {
+    "message": "Tous les mots de passe sont uniques."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 comptes utilisent le même mot de passe"
+  },
+  "healthMissing2faTitle": {
+    "message": "2FA manquante (TOTP / Passkey) ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "Tous les comptes ont une 2FA ou une Passkey."
+  },
+  "healthEditArrow": {
+    "message": "Modifier →"
+  },
+  "editorNotTotpQr": {
+    "message": "Le QR code trouvé n’est pas un code 2FA (otpauth)."
+  },
+  "editorNoActiveTab": {
+    "message": "Onglet actif introuvable."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Titre"
+  },
+  "editorRemoveFavorite": {
+    "message": "Retirer des favoris"
+  },
+  "editorAddFavorite": {
+    "message": "Ajouter aux favoris"
+  },
+  "editorUsernameLabel": {
+    "message": "Identifiant / e-mail"
+  },
+  "editorGeneratePassword": {
+    "message": "Générer un mot de passe"
+  },
+  "editorWebsitesLabel": {
+    "message": "Sites web"
+  },
+  "editorWebsitesHint": {
+    "message": "une adresse par ligne"
+  },
+  "editorTotpLabel": {
+    "message": "Authentification à deux facteurs"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// ou Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "Scanner le QR à l’écran"
+  },
+  "editorScanQrPage": {
+    "message": "Scanner le QR code sur la page"
+  },
+  "editorPickQrPage": {
+    "message": "ou sélectionner un QR sur la page"
+  },
+  "editorNotesLabel": {
+    "message": "Notes"
+  },
+  "editorAddToVault": {
+    "message": "Ajouter au coffre"
+  },
+  "filterAll": {
+    "message": "Toutes les entrées"
+  },
+  "filterFav": {
+    "message": "Favoris"
+  },
+  "filterTotp": {
+    "message": "Double facteur"
+  },
+  "filterTrash": {
+    "message": "Corbeille"
+  },
+  "sortUpdated": {
+    "message": "Dernière modification"
+  },
+  "sortTitle": {
+    "message": "Par nom"
+  },
+  "sortCreated": {
+    "message": "Création"
+  },
+  "relJustNow": {
+    "message": "à l’instant"
+  },
+  "detailRestore": {
+    "message": "Restaurer"
+  },
+  "detailPermanentDelete": {
+    "message": "Supprimer définitivement"
+  },
+  "detailMore": {
+    "message": "Plus"
+  },
+  "detailCopyPassword": {
+    "message": "Copier le mot de passe"
+  },
+  "detailUsername": {
+    "message": "Identifiant"
+  },
+  "detailPasskey": {
+    "message": "Clé d'accès"
+  },
+  "detailTotp": {
+    "message": "Code à usage unique"
+  },
+  "detailPasswordStrength": {
+    "message": "Force"
+  },
+  "detailWebsite": {
+    "message": "Site web"
+  },
+  "detailOpenInNewTab": {
+    "message": "Ouvrir dans un nouvel onglet"
+  },
+  "detailPasswordHistory": {
+    "message": "Historique ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Cliquer pour copier"
+  },
+  "detailLastModified": {
+    "message": "Dernière modification"
+  },
+  "detailCreated": {
+    "message": "Créé"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "Supprimer définitivement « $1 » ?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "Déplacer « $1 » vers la corbeille ?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "L’entrée sera définitivement supprimée. Cette action est irréversible."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "L’entrée sera déplacée vers la corbeille et pourra être restaurée."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "Mettre à la corbeille"
+  },
+  "ctxFillPage": {
+    "message": "Remplir sur la page"
+  },
+  "ctxCopyUsername": {
+    "message": "Copier l’identifiant"
+  },
+  "ctxCopyTotp": {
+    "message": "Copier le code 2FA"
+  },
+  "ctxOpenSite": {
+    "message": "Ouvrir le site"
+  },
+  "vaultNewEntry": {
+    "message": "Nouvelle entrée"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Rechercher"
+  },
+  "vaultMenu": {
+    "message": "Menu"
+  },
+  "vaultDesktopConnected": {
+    "message": "Bureau connecté"
+  },
+  "vaultLastSync": {
+    "message": "Dernière sync $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Pas encore synchronisé"
+  },
+  "vaultSyncNow": {
+    "message": "Synchroniser"
+  },
+  "vaultLock": {
+    "message": "Verrouiller"
+  },
+  "vaultSettings": {
+    "message": "Paramètres"
+  },
+  "vaultAutoSubmit": {
+    "message": "Valider automatiquement après remplissage"
+  },
+  "vaultFilterAria": {
+    "message": "Filtre"
+  },
+  "vaultTagsGroup": {
+    "message": "Étiquettes"
+  },
+  "vaultSortAria": {
+    "message": "Trier"
+  },
+  "vaultSortTitle": {
+    "message": "Tri : $1"
+  },
+  "vaultForThisSite": {
+    "message": "Pour ce site"
+  },
+  "vaultResultsCount": {
+    "message": "Résultats · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Aucune entrée correspondante"
+  },
+  "vaultNoEntries": {
+    "message": "Aucune entrée pour le moment"
+  },
+  "vaultTabGenerator": {
+    "message": "Générateur"
+  },
+  "vaultTabSecurity": {
+    "message": "Sécurité"
+  },
+  "vaultGenSubtitle": {
+    "message": "Généré sur votre appareil de manière cryptographique"
+  },
+  "vaultSelectEntry": {
+    "message": "Sélectionnez une entrée"
+  },
+  "vaultOrAddNew": {
+    "message": "ou ajoutez-en une avec +"
+  },
+  "optionsCloseTab": {
+    "message": "Fermer l’onglet"
+  },
+  "settingsBackToVault": {
+    "message": "← Retour au coffre"
+  },
+  "settingsTabGeneral": {
+    "message": "Général"
+  },
+  "settingsTabSecurity": {
+    "message": "Sécurité"
+  },
+  "settingsTabImport": {
+    "message": "Importer"
+  },
+  "settingsTabExport": {
+    "message": "Exporter"
+  },
+  "settingsTabStorage": {
+    "message": "Stockage"
+  },
+  "settingsTabDevice": {
+    "message": "Appareil"
+  },
+  "autoLockNever": {
+    "message": "Jusqu’au verrouillage (désactivé)"
+  },
+  "autoLock1m": {
+    "message": "1 minute"
+  },
+  "autoLock5m": {
+    "message": "5 minutes"
+  },
+  "autoLock15m": {
+    "message": "15 minutes"
+  },
+  "autoLock30m": {
+    "message": "30 minutes"
+  },
+  "autoLock60m": {
+    "message": "60 minutes"
+  },
+  "clipOff": {
+    "message": "Désactivé"
+  },
+  "clip15s": {
+    "message": "15 secondes"
+  },
+  "clip30s": {
+    "message": "30 secondes"
+  },
+  "clip60s": {
+    "message": "60 secondes"
+  },
+  "settingsImportEmpty": {
+    "message": "Aucune entrée à importer trouvée dans le fichier."
+  },
+  "settingsImportSuccess": {
+    "message": "$1 entrées importées avec succès."
+  },
+  "settingsNewPwTooShort": {
+    "message": "Le nouveau mot de passe principal doit contenir au moins 12 caractères."
+  },
+  "settingsNewPwMismatch": {
+    "message": "Les nouveaux mots de passe ne correspondent pas."
+  },
+  "settingsRekeySuccess": {
+    "message": "Mot de passe principal mis à jour et coffre rechiffré."
+  },
+  "settingsResetMsg": {
+    "message": "Le cache et la session seront effacés. Le coffre distant n’est pas supprimé."
+  },
+  "settingsResetConfirm": {
+    "message": "Réinitialiser l’appareil"
+  },
+  "settingsLocalVault": {
+    "message": "Coffre local"
+  },
+  "settingsTheme": {
+    "message": "Thème"
+  },
+  "settingsThemeAuto": {
+    "message": "Automatique"
+  },
+  "settingsThemeDark": {
+    "message": "Sombre"
+  },
+  "settingsThemeLight": {
+    "message": "Clair"
+  },
+  "settingsAutofill": {
+    "message": "Remplissage automatique"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Remplir les identifiants"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Remplissez rapidement vos identifiants avec la carte intégrée."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "Remplir la 2FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Suggérer automatiquement les codes à usage unique."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "Copier automatiquement le code 2FA"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "Copie le code 2FA dans le presse-papiers après le remplissage."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Clique automatiquement sur le bouton de connexion après remplissage."
+  },
+  "settingsAutoSave": {
+    "message": "Enregistrement automatique"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Afficher l’invite d’enregistrement"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Propose d’enregistrer lors d’une nouvelle connexion ou modification."
+  },
+  "settingsAutoSuggest": {
+    "message": "Suggestions de mot de passe"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Suggérer des mots de passe à l’inscription"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Affiche le générateur sur les champs de nouveau mot de passe."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Copier le mot de passe généré"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Copie automatiquement les mots de passe générés."
+  },
+  "settingsPasskeys": {
+    "message": "Clés d'accès"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Enregistrer les passkeys"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Propose d’enregistrer les nouvelles passkeys dans le coffre."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Connexion par passkey"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Propose l’authentification en un clic avec vos passkeys."
+  },
+  "settingsAppearance": {
+    "message": "Apparence"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Afficher les icônes des sites"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Affiche les icônes depuis le cache local du navigateur."
+  },
+  "settingsPauseListTitle": {
+    "message": "Liste d’exclusion"
+  },
+  "settingsPauseListSub": {
+    "message": "Domaines où le remplissage et l’enregistrement sont désactivés"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://exemple.fr"
+  },
+  "settingsAddDomain": {
+    "message": "Ajouter un domaine"
+  },
+  "settingsRemoveHostAria": {
+    "message": "Supprimer $1"
+  },
+  "settingsShortcuts": {
+    "message": "Raccourcis clavier"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Non assigné"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Configurer les raccourcis"
+  },
+  "settingsAutoLock": {
+    "message": "Verrouillage automatique"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "Le coffre reste déverrouillé jusqu’au verrouillage manuel."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "Le coffre se verrouille après une période d’inactivité."
+  },
+  "settingsAutoLockAria": {
+    "message": "Délai de verrouillage automatique"
+  },
+  "settingsClipboardClear": {
+    "message": "Effacement du presse-papiers"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Les mots de passe ou codes copiés sont effacés après le délai."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Délai d’effacement du presse-papiers"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Changer le mot de passe principal"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Mot de passe principal actuel"
+  },
+  "settingsNewMasterPw": {
+    "message": "Nouveau mot de passe principal"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Nouveau mot de passe (répéter)"
+  },
+  "settingsImportTitle": {
+    "message": "Importer depuis un autre gestionnaire"
+  },
+  "settingsImportDesc": {
+    "message": "Sélectionnez votre fichier Proton Pass, Bitwarden, Chrome / Edge ou Open Password."
+  },
+  "settingsChooseFile": {
+    "message": "Choisir un fichier (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Exporter le coffre ($1 entrées)"
+  },
+  "settingsExportDesc": {
+    "message": "Toutes vos entrées sont téléchargées en CSV ou JSON non chiffré."
+  },
+  "settingsDownloadCsv": {
+    "message": "Télécharger en CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "Télécharger en JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Stockage et synchronisation"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "Déplacez votre coffre vers GitHub, GitLab, WebDAV, Bureau ou en local."
+  },
+  "settingsDangerZone": {
+    "message": "Zone de danger"
+  },
+  "settingsResetDesc": {
+    "message": "Efface le cache local et la configuration enregistrée."
+  },
+  "errMasterPwMin": {
+    "message": "Le mot de passe principal doit contenir au moins 12 caractères."
+  },
+  "errLocalOnlyNew": {
+    "message": "L’option « Cet appareil » ne peut être utilisée que pour un nouveau coffre."
+  },
+  "errNoWriteAccess": {
+    "message": "Ce compte n’a pas les droits d’écriture sur ce stockage."
+  },
+  "errNoWriteAccessNew": {
+    "message": "Ce compte n’a pas les droits d’écriture sur le nouveau stockage."
+  },
+  "errTargetVaultExists": {
+    "message": "Un coffre existe déjà dans ce stockage."
+  },
+  "errEntryNotFound": {
+    "message": "Entrée introuvable."
+  },
+  "errTabUrlReadFailed": {
+    "message": "Impossible de lire l’URL de l’onglet. Actualisez la page."
+  },
+  "errEntrySiteMismatch": {
+    "message": "Cette entrée ne correspond pas au site actuel."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "Par sécurité, le remplissage ne fonctionne que sur les pages HTTPS."
+  },
+  "errPasskeyNotFound": {
+    "message": "Passkey introuvable."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "Cette passkey n’est pas autorisée par ce site."
+  },
+  "errPageNotAutofillable": {
+    "message": "Impossible de remplir sur cette page."
+  },
+  "errAutoLockRange": {
+    "message": "Doit être 0 (désactivé) ou entre 1 et 240 minutes."
+  },
+  "errClipboardRange": {
+    "message": "Doit être 0 (désactivé) ou entre 10 et 300 secondes."
+  },
+  "errInvalidDomain": {
+    "message": "Entrez un domaine valide (ex. exemple.fr)."
+  },
+  "errEntryNoTotp": {
+    "message": "Cette entrée n’a pas de 2FA."
+  },
+  "errQrNotFoundInArea": {
+    "message": "Aucun QR code trouvé dans la zone sélectionnée."
+  },
+  "errQrCaptureFailed": {
+    "message": "Capture d’écran impossible. Cliquez sur l’icône de l’extension."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "Impossible de capturer cette page."
+  },
+  "errQrInvalidImageData": {
+    "message": "Données d’image non valides."
+  },
+  "errBackgroundNoResponse": {
+    "message": "Aucune réponse du service d’arrière-plan."
+  },
+  "qrPickerTip": {
+    "message": "Cliquez sur le QR code ou tracez un cadre · Échap pour annuler"
+  },
+  "vaultDefaultName": {
+    "message": "Personnel"
+  },
+  "errVaultDefaultRemove": {
+    "message": "Le premier coffre ne peut être supprimé qu'en réinitialisant l'appareil."
+  },
+  "vaultsTitle": {
+    "message": "Coffres"
+  },
+  "vaultsAdd": {
+    "message": "Ajouter un coffre"
+  },
+  "vaultsAddHint": {
+    "message": "Connectez un autre coffre, par exemple un coffre d'équipe partagé sur le même stockage."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Nom du coffre, ex. Équipe"
+  },
+  "vaultsRemove": {
+    "message": "Retirer de cet appareil"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "Retirer « $NAME$ » de cet appareil ? Les données de son stockage ne sont pas supprimées.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Renommer"
+  },
+  "vaultsNotSetUp": {
+    "message": "Non configuré"
+  },
+  "vaultsCancelAdd": {
+    "message": "Annuler"
+  },
+  "vaultsActive": {
+    "message": "Actif"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "Rechercher dans tous les coffres"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "Changer de coffre laisse les autres déverrouillés, et les identifiants sont remplis depuis tous les coffres déverrouillés."
+  },
+  "inlineSaveLogin": {
+    "message": "Enregistrer l'identifiant"
+  },
+  "inlineUpdateLogin": {
+    "message": "Mettre à jour l'identifiant"
+  },
+  "inlineVault": {
+    "message": "Coffre"
+  },
+  "inlinePasswordLabel": {
+    "message": "Mot de passe"
+  },
+  "inlineMoreOptions": {
+    "message": "Plus d'options"
+  },
+  "vaultsAll": {
+    "message": "Tous"
+  },
+  "vaultsOpen": {
+    "message": "Déverrouillé"
+  },
+  "vaultsLocked": {
+    "message": "Verrouillé"
+  },
+  "vaultsCount": {
+    "message": "$1 éléments"
+  },
+  "vaultsSwitchTo": {
+    "message": "Basculer"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Coffres connectés à cet appareil. Les nouveaux éléments vont dans le coffre par défaut, sauf si vous en choisissez un autre. Chaque coffre a son propre stockage et mot de passe maître ; tous les autres paramètres sont partagés."
+  },
+  "vaultsBehavior": {
+    "message": "Comportement"
+  },
+  "vaultsCountDevice": {
+    "message": "$1 coffres sur cet appareil"
+  },
+  "vaultsDefault": {
+    "message": "Par défaut"
+  },
+  "vaultsMakeDefault": {
+    "message": "Définir par défaut"
+  },
+  "pkSaveTo": {
+    "message": "Enregistrer la clé d'accès"
+  },
+  "inlineAccount": {
+    "message": "Compte"
+  },
+  "inlineSite": {
+    "message": "Site"
+  },
+  "detailEmail": {
+    "message": "E-mail"
+  },
+  "editorPasskeysLabel": {
+    "message": "Clés d'accès"
+  },
+  "editorPasskeysHint": {
+    "message": "La suppression prend effet à l'enregistrement. Pour en ajouter une, ouvrez le site et créez une clé d'accès dans les paramètres du compte ; elle sera enregistrée ici automatiquement."
+  },
+  "editorPasskeysEmpty": {
+    "message": "Aucune clé d'accès pour ce compte"
+  },
+  "editorPasskeyRemove": {
+    "message": "Supprimer la clé d'accès"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "Cette clé d'accès ne fonctionnera plus pour $1 via Open Password. Supprimez-la aussi dans les paramètres du compte du site."
+  },
+  "editorPasskeyAdd": {
+    "message": "Ouvrir le site pour ajouter une clé d'accès"
+  },
+  "emptyVaultTitle": {
+    "message": "Vider le coffre"
+  },
+  "emptyVaultDesc": {
+    "message": "Supprime définitivement tous les éléments d'un coffre, corbeille comprise. Le stockage synchronisé est aussi vidé."
+  },
+  "emptyVaultButton": {
+    "message": "Vider…"
+  },
+  "emptyStepWarn": {
+    "message": "Avertissement"
+  },
+  "emptyStepName": {
+    "message": "Nom du coffre"
+  },
+  "emptyStepPassword": {
+    "message": "Mot de passe maître"
+  },
+  "emptyWarn1": {
+    "message": "Tous les identifiants, notes, codes 2FA et clés d'accès de ce coffre sont supprimés définitivement."
+  },
+  "emptyWarn2": {
+    "message": "La suppression est synchronisée avec le stockage : les autres appareils et membres de l'équipe perdent aussi ces éléments."
+  },
+  "emptyWarn3": {
+    "message": "Cette action est irréversible. Exportez d'abord une sauvegarde si vous pourriez avoir besoin de quelque chose."
+  },
+  "emptyTypeName": {
+    "message": "Pour continuer, saisissez le nom du coffre : $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Saisissez le mot de passe maître de $1 pour confirmer."
+  },
+  "emptyNext": {
+    "message": "Suivant"
+  },
+  "emptyConfirm": {
+    "message": "Vider le coffre"
+  },
+  "emptyNameMismatch": {
+    "message": "Le nom du coffre ne correspond pas."
+  },
+  "emptyVaultDone": {
+    "message": "Le coffre a été vidé."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Actualiser les favicons"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Recharge les icônes des sites. Elles proviennent du cache de Chrome ; visitez un site une fois si son icône manque encore."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Favicons actualisées."
+  },
+  "settingsLanguage": {
+    "message": "Langue"
+  },
+  "settingsLanguageDesc": {
+    "message": "Langue de l'interface de l'extension."
+  },
+  "settingsLanguageAuto": {
+    "message": "Automatique (langue du navigateur)"
+  }
+}

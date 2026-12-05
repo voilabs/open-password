@@ -1,0 +1,36 @@
+---
+title: "Mi az a kétlépcsős azonosítás (2FA)? Miért érdemes még ma bekapcsolni"
+description: "A kétlépcsős azonosítás akkor is védi a fiókodat, ha kiszivárog a jelszavad. Hogyan működnek az ellenőrző kódok, SMS vagy hitelesítő alkalmazás, és miért fontosak a helyreállítási kódok."
+date: 2026-11-19
+tags: [2fa, biztonság, útmutató]
+---
+
+A jelszavak kiszivárognak. Ellopják egy webhely adatbázisát, vagy véletlenül egy hamis oldalra írod be a jelszavadat. A kétlépcsős azonosítás (2FA) az a második zár, amely ilyenkor lép életbe: még ha a jelszavad ki is került, senki sem jut be a fiókodba a második lépés nélkül.
+
+## Hogyan működik a 2FA?
+
+Bejelentkezéskor a jelszavad mellett egy második igazolást is kér a rendszer. Ennek leggyakoribb formája egy **hatjegyű kód**, amely 30 másodpercenként változik. Ezek a kódok egy TOTP nevű szabványból származnak: a beállítás során egy titkos kulcs kerül megosztásra a webhely és az alkalmazásod között (rendszerint egy QR-kódon keresztül). Ezután mindkét fél ugyanazt a kódot számítja ki ebből a kulcsból és a pontos időből.
+
+## SMS vagy hitelesítő alkalmazás?
+
+- Az **SMS-kódok** jobbak a semminél, de a telefonszámod SIM-csere (SIM-swap) csalással átvihető valaki máshoz.
+- A **hitelesítő alkalmazások** (TOTP) a telefonodon vagy a jelszókezelődben állítják elő a kódokat; semmi nem utazik a hálózaton, ezért biztonságosabbak.
+- A **hozzáférési kulcsok és hardveres biztonsági kulcsok** a leginkább adathalászat-álló megoldások.
+
+<Callout>
+Ahol csak tudsz, SMS helyett használj hitelesítő alkalmazást vagy hozzáférési kulcsot.
+</Callout>
+
+## Ne feledkezz meg a helyreállítási kódokról
+
+Amikor bekapcsolod a kétlépcsős azonosítást, a webhelyek általában adnak egy sor **helyreállítási kódot**. Ha elveszíted a telefonodat, ezekkel tudsz újra bejutni a fiókodba. Tartsd őket biztonságos helyen – a jelszókezelőd biztonságos jegyzetei erre kiválóak.
+
+## 2FA az Open Passworddal
+
+Az Open Password tárolja a kétlépcsős azonosítási kódjaidat, sőt közvetlenül az oldalon lévő QR-kódból is hozzá tudja adni őket, így nem kell elővenned a telefonodat, és egy külön alkalmazással beolvasnod. A kódok ahhoz a fiókhoz kapcsolódva, ugyanazzal a titkosítással kerülnek eltárolásra. A jelszó-egészség ellenőrzés azt is megmutatja, mely fiókoknál nincs még bekapcsolva a 2FA.
+
+## Összefoglalás
+
+1. Kapcsold be még ma a 2FA-t a fontos fiókjaidnál (e-mail, bank, munka).
+2. Válassz hitelesítő alkalmazást vagy hozzáférési kulcsot az SMS helyett.
+3. Őrizd meg a helyreállítási kódjaidat egy biztonságos helyen.

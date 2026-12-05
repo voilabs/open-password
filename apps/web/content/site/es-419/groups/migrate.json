@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Guías de migración",
+  "menuIntro": "Múdate desde tu antiguo administrador de contraseñas en minutos.",
+  "metaTitle": "Guías para cambiar de administrador de contraseñas | Open Password",
+  "metaDescription": "¿Cómo cambiarte de Bitwarden, Proton Pass, Chrome o Edge a Open Password? Guías de migración paso a paso.",
+  "h1": "Múdate desde tu antiguo administrador de contraseñas.",
+  "lead": "Open Password importa desde Bitwarden, Proton Pass, Chrome y Edge. Una guía paso a paso para cada uno.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Cambiar desde Bitwarden",
+      "short": "Pasa tus entradas de Bitwarden a Open Password.",
+      "metaTitle": "Alternativa a Bitwarden: cambia de Bitwarden a Open Password",
+      "metaDescription": "¿Cómo mover tus contraseñas guardadas en Bitwarden a Open Password? Exporta, importa y borra el archivo exportado. Gratis, de código abierto y sin servidor.",
+      "h1": "Cambia de Bitwarden a Open Password.",
+      "lead": "Open Password puede importar tus entradas de Bitwarden. El cambio toma tres pasos.",
+      "sections": [
+        {
+          "h": "1. Exporta desde Bitwarden",
+          "p": "Usa la opción de exportación de Bitwarden para guardar tus contraseñas en un archivo. Este archivo normalmente no está cifrado, así que guárdalo en un lugar seguro."
+        },
+        {
+          "h": "2. Importa en Open Password",
+          "p": "En la sección de importación de Open Password, elige Bitwarden como origen y selecciona el archivo que exportaste. Tus entradas se agregan a tu bóveda y se cifran en tu dispositivo."
+        },
+        {
+          "h": "3. Borra el archivo exportado",
+          "p": "Cuando termine la importación, recuerda borrar de tu computadora el archivo exportado sin cifrar."
+        }
+      ],
+      "faq": [
+        [
+          "¿Se moverán todas mis entradas de Bitwarden?",
+          "Open Password admite la importación desde Bitwarden. Te recomendamos revisar algunas entradas después de importar."
+        ],
+        [
+          "¿Debo borrar la aplicación anterior después de cambiarme?",
+          "Cuando estés seguro de que tus entradas llegaron a Open Password, puedes borrar tus datos de la aplicación anterior."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Cambiar desde Proton Pass",
+      "short": "Pasa tus entradas de Proton Pass a Open Password.",
+      "metaTitle": "Alternativa a Proton Pass: cambia de Proton Pass a Open Password",
+      "metaDescription": "¿Cómo mover tus contraseñas guardadas en Proton Pass a Open Password? Exporta, importa y borra el archivo exportado. Gratis, de código abierto y sin servidor.",
+      "h1": "Cambia de Proton Pass a Open Password.",
+      "lead": "Open Password puede importar tus entradas de Proton Pass. El cambio toma tres pasos.",
+      "sections": [
+        {
+          "h": "1. Exporta desde Proton Pass",
+          "p": "Usa la opción de exportación de Proton Pass para guardar tus contraseñas en un archivo. Este archivo normalmente no está cifrado, así que guárdalo en un lugar seguro."
+        },
+        {
+          "h": "2. Importa en Open Password",
+          "p": "En la sección de importación de Open Password, elige Proton Pass como origen y selecciona el archivo que exportaste. Tus entradas se agregan a tu bóveda y se cifran en tu dispositivo."
+        },
+        {
+          "h": "3. Borra el archivo exportado",
+          "p": "Cuando termine la importación, recuerda borrar de tu computadora el archivo exportado sin cifrar."
+        }
+      ],
+      "faq": [
+        [
+          "¿Se moverán todas mis entradas de Proton Pass?",
+          "Open Password admite la importación desde Proton Pass. Te recomendamos revisar algunas entradas después de importar."
+        ],
+        [
+          "¿Debo borrar la aplicación anterior después de cambiarme?",
+          "Cuando estés seguro de que tus entradas llegaron a Open Password, puedes borrar tus datos de la aplicación anterior."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Cambiar desde Chrome",
+      "short": "Pasa tus entradas de Chrome a Open Password.",
+      "metaTitle": "Alternativa a Chrome: cambia de Chrome a Open Password",
+      "metaDescription": "¿Cómo mover tus contraseñas guardadas en Chrome a Open Password? Exporta, importa y borra el archivo exportado. Gratis, de código abierto y sin servidor.",
+      "h1": "Cambia de Chrome a Open Password.",
+      "lead": "Open Password puede importar tus entradas de Chrome. El cambio toma tres pasos.",
+      "sections": [
+        {
+          "h": "1. Exporta desde Chrome",
+          "p": "Usa la opción de exportación de Chrome para guardar tus contraseñas en un archivo. Este archivo normalmente no está cifrado, así que guárdalo en un lugar seguro."
+        },
+        {
+          "h": "2. Importa en Open Password",
+          "p": "En la sección de importación de Open Password, elige Chrome como origen y selecciona el archivo que exportaste. Tus entradas se agregan a tu bóveda y se cifran en tu dispositivo."
+        },
+        {
+          "h": "3. Borra el archivo exportado",
+          "p": "Cuando termine la importación, recuerda borrar de tu computadora el archivo exportado sin cifrar."
+        }
+      ],
+      "faq": [
+        [
+          "¿Se moverán todas mis entradas de Chrome?",
+          "Open Password admite la importación desde Chrome. Te recomendamos revisar algunas entradas después de importar."
+        ],
+        [
+          "¿Debo borrar la aplicación anterior después de cambiarme?",
+          "Cuando estés seguro de que tus entradas llegaron a Open Password, puedes borrar tus datos de la aplicación anterior."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Cambiar desde Edge",
+      "short": "Pasa tus entradas de Edge a Open Password.",
+      "metaTitle": "Alternativa a Edge: cambia de Edge a Open Password",
+      "metaDescription": "¿Cómo mover tus contraseñas guardadas en Edge a Open Password? Exporta, importa y borra el archivo exportado. Gratis, de código abierto y sin servidor.",
+      "h1": "Cambia de Edge a Open Password.",
+      "lead": "Open Password puede importar tus entradas de Edge. El cambio toma tres pasos.",
+      "sections": [
+        {
+          "h": "1. Exporta desde Edge",
+          "p": "Usa la opción de exportación de Edge para guardar tus contraseñas en un archivo. Este archivo normalmente no está cifrado, así que guárdalo en un lugar seguro."
+        },
+        {
+          "h": "2. Importa en Open Password",
+          "p": "En la sección de importación de Open Password, elige Edge como origen y selecciona el archivo que exportaste. Tus entradas se agregan a tu bóveda y se cifran en tu dispositivo."
+        },
+        {
+          "h": "3. Borra el archivo exportado",
+          "p": "Cuando termine la importación, recuerda borrar de tu computadora el archivo exportado sin cifrar."
+        }
+      ],
+      "faq": [
+        [
+          "¿Se moverán todas mis entradas de Edge?",
+          "Open Password admite la importación desde Edge. Te recomendamos revisar algunas entradas después de importar."
+        ],
+        [
+          "¿Debo borrar la aplicación anterior después de cambiarme?",
+          "Cuando estés seguro de que tus entradas llegaron a Open Password, puedes borrar tus datos de la aplicación anterior."
+        ]
+      ]
+    }
+  ]
+}

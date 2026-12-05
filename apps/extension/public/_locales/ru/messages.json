@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "Изменить"
+  },
+  "genLength": {
+    "message": "Длина"
+  },
+  "settingsHeading": {
+    "message": "Настройки"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Менеджер паролей с нулевым разглашением на стороне клиента, синхронизацией GitHub и TOTP."
+  },
+  "cmdOpenPopup": {
+    "message": "Открыть Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "Автозаполнение на активной вкладке"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Настройки"
+  },
+  "cancel": {
+    "message": "Отмена"
+  },
+  "ok": {
+    "message": "ОК"
+  },
+  "close": {
+    "message": "Закрыть"
+  },
+  "closeWithEsc": {
+    "message": "Закрыть (Esc)"
+  },
+  "show": {
+    "message": "Показать"
+  },
+  "hide": {
+    "message": "Скрыть"
+  },
+  "copy": {
+    "message": "Копировать"
+  },
+  "copied": {
+    "message": "Скопировано"
+  },
+  "save": {
+    "message": "Сохранить"
+  },
+  "update": {
+    "message": "Обновить"
+  },
+  "edit": {
+    "message": "Изменить"
+  },
+  "delete": {
+    "message": "Удалить"
+  },
+  "reset": {
+    "message": "Сбросить"
+  },
+  "unlock": {
+    "message": "Разблокировать"
+  },
+  "fill": {
+    "message": "Заполнить"
+  },
+  "signIn": {
+    "message": "Войти"
+  },
+  "useThisPassword": {
+    "message": "Использовать этот пароль"
+  },
+  "regenerate": {
+    "message": "Сгенерировать снова"
+  },
+  "excludeAmbiguous": {
+    "message": "Без похожих"
+  },
+  "passwordStrengthAria": {
+    "message": "Надёжность пароля: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Очень слабый"
+  },
+  "strengthWeak": {
+    "message": "Слабый"
+  },
+  "strengthMedium": {
+    "message": "Средний"
+  },
+  "strengthStrong": {
+    "message": "Сильный"
+  },
+  "strengthVeryStrong": {
+    "message": "Очень сильный"
+  },
+  "entropyBits": {
+    "message": "~$1 бит"
+  },
+  "inlineNoFields": {
+    "message": "На этой странице не найдено полей для заполнения."
+  },
+  "inlineFilled": {
+    "message": "Заполнено"
+  },
+  "inlineTotpCopied": {
+    "message": "Код 2FA скопирован в буфер обмена"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · разблокировать"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 аккаунтов"
+  },
+  "inlineNoUsername": {
+    "message": "(без имени)"
+  },
+  "inlineHideForSession": {
+    "message": "Не показывать для $1 в этой сессии"
+  },
+  "inlineOtherAccounts": {
+    "message": "Другие аккаунты ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Пароль обновлён"
+  },
+  "inlineSavedToVault": {
+    "message": "Сохранено в хранилище"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Обновить пароль?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Сохранить пароль?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Мастер-пароль для сохранения"
+  },
+  "inlineNeverOnSite": {
+    "message": "Никогда на этом сайте"
+  },
+  "inlineNotNow": {
+    "message": "Не сейчас"
+  },
+  "genNoPasswordField": {
+    "message": "Поле пароля не найдено."
+  },
+  "genTitle": {
+    "message": "Предложение надёжного пароля"
+  },
+  "genSubCopy": {
+    "message": "Заполняет, копирует в буфер и сохраняет при регистрации"
+  },
+  "genSubNoCopy": {
+    "message": "Заполняет и сохраняет при регистрации"
+  },
+  "genUsePasswordTitle": {
+    "message": "Использовать этот пароль"
+  },
+  "genFilled": {
+    "message": "Заполнено"
+  },
+  "genFilledAndCopied": {
+    "message": "Заполнено и скопировано"
+  },
+  "genUse": {
+    "message": "Использовать"
+  },
+  "otpClickToFill": {
+    "message": "Нажмите для заполнения"
+  },
+  "otpNoCodeField": {
+    "message": "Поле для кода на странице не найдено."
+  },
+  "otpFilled": {
+    "message": "Код заполнен"
+  },
+  "otpTitle": {
+    "message": "Код двухфакторной аутентификации"
+  },
+  "otpMasterPwToView": {
+    "message": "Мастер-пароль для просмотра кода"
+  },
+  "pkSavedToVault": {
+    "message": "Passkey сохранён в хранилище"
+  },
+  "pkSignedIn": {
+    "message": "Вход выполнен через passkey"
+  },
+  "pkSavePrompt": {
+    "message": "Сохранить passkey?"
+  },
+  "pkSignInTitle": {
+    "message": "Войти с помощью passkey"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · хранилище заблокировано"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Мастер-пароль"
+  },
+  "pkSaveDescription": {
+    "message": "Ключ доступа шифруется, сохраняется в хранилище и синхронизируется между вашими устройствами."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Другое устройство"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "В хранилище нет ключа доступа для этого сайта."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Другое устройство или ключ безопасности"
+  },
+  "totpSecondsLeft": {
+    "message": "Осталось $1 с"
+  },
+  "totpSecondsShort": {
+    "message": "$1с"
+  },
+  "totpCopyCode": {
+    "message": "Копировать код 2FA"
+  },
+  "storageLocalTitle": {
+    "message": "Это устройство"
+  },
+  "storageLocalSub": {
+    "message": "Без синхронизации"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Приватный репозиторий"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / свой сервер"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "ПК-приложение"
+  },
+  "storageDesktopSub": {
+    "message": "Локальная синхронизация"
+  },
+  "storageLocalNotice": {
+    "message": "Хранилище хранится в зашифрованном виде только в этом браузере. Оно не синхронизируется с другими устройствами; очистка данных браузера удалит хранилище."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Приватный репозиторий"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Fine-grained токен"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: чтение и запись"
+  },
+  "storageBranchLabel": {
+    "message": "Ветка"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "Адрес GitLab"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Приватный проект"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Токен доступа проекта"
+  },
+  "storageGitlabTokenHint": {
+    "message": "область api, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "Адрес папки"
+  },
+  "storageUsernameLabel": {
+    "message": "Имя пользователя"
+  },
+  "storagePasswordLabel": {
+    "message": "Пароль"
+  },
+  "storageWebdavPassHint": {
+    "message": "по возможности пароль приложения"
+  },
+  "storageDesktopNotice": {
+    "message": "Когда настольное приложение закрыто, работа продолжается с локальным зашифрованным кешем; при открытии синхронизация выполняется автоматически."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "Адрес локального сервера"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Токен сопряжения"
+  },
+  "storageOptionalHint": {
+    "message": "необязательно"
+  },
+  "storageCurrentBadge": {
+    "message": "Текущее"
+  },
+  "storageOriginDenied": {
+    "message": "Разрешение на доступ к $1 не предоставлено."
+  },
+  "storageChangeTitle": {
+    "message": "Изменить хранилище"
+  },
+  "storageCurrentLabel": {
+    "message": "Текущее:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Перенести сейф в $1?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "Синхронизация будет отключена; хранилище останется только на этом устройстве. Зашифрованная копия в старом хранилище не удаляется."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Все зашифрованные записи будут загружены в новое хранилище. Копия в старом не удаляется; другие устройства нужно будет подключить к новому хранилищу."
+  },
+  "storageMoveAction": {
+    "message": "Перенести"
+  },
+  "storageMasterPwHint": {
+    "message": "для подтверждения"
+  },
+  "storageMoving": {
+    "message": "Перенос…"
+  },
+  "storageMoveButton": {
+    "message": "Перенести сейф"
+  },
+  "resetDeviceTitle": {
+    "message": "Сбросить это устройство?"
+  },
+  "resetDeviceMsg": {
+    "message": "Локальный кеш и настройки на этом устройстве будут удалены. Хранилище в удалённом месте не затрагивается; вы сможете подключиться снова с теми же настройками и мастер-паролем."
+  },
+  "vaultLocked": {
+    "message": "Хранилище заблокировано"
+  },
+  "desktopOnline": {
+    "message": "● Сервер приложения подключён"
+  },
+  "desktopOffline": {
+    "message": "○ Приложение офлайн (локальный кеш)"
+  },
+  "derivingKey": {
+    "message": "Вычисление ключа (600 000 раундов PBKDF2)…"
+  },
+  "resetThisDevice": {
+    "message": "Сбросить это устройство"
+  },
+  "setupPasswordsMismatch": {
+    "message": "Пароли не совпадают."
+  },
+  "setupZeroKnowledge": {
+    "message": "Менеджер паролей с нулевым разглашением"
+  },
+  "setupStorageLocation": {
+    "message": "Место хранения"
+  },
+  "setupCryptoNote": {
+    "message": "Все данные шифруются на вашем устройстве."
+  },
+  "setupTitle": {
+    "message": "Настройка $1"
+  },
+  "setupNewVault": {
+    "message": "Новое хранилище"
+  },
+  "setupExistingVault": {
+    "message": "Существующее хранилище"
+  },
+  "setupMasterPwHint": {
+    "message": "минимум 12 символов"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Мастер-пароль (повторно)"
+  },
+  "setupMasterPwWarning": {
+    "message": "Мастер-пароль никуда не отправляется и не может быть восстановлен. Если вы его забудете, доступ к данным будет потерян."
+  },
+  "setupDerivingKey": {
+    "message": "Вычисление ключа…"
+  },
+  "setupCreateVault": {
+    "message": "Создать хранилище"
+  },
+  "setupConnectVault": {
+    "message": "Подключиться"
+  },
+  "healthTitle": {
+    "message": "Безопасность паролей"
+  },
+  "healthAnalyzedCount": {
+    "message": "Проанализировано $1 записей"
+  },
+  "healthWeakTitle": {
+    "message": "Слабые пароли ($1)"
+  },
+  "healthNoWeak": {
+    "message": "Слабые пароли не найдены."
+  },
+  "healthReusedTitle": {
+    "message": "Повторяющиеся пароли ($1 групп)"
+  },
+  "healthNoReused": {
+    "message": "Все пароли уникальны."
+  },
+  "healthReusedGroupCount": {
+    "message": "Один пароль у аккаунтов: $1"
+  },
+  "healthMissing2faTitle": {
+    "message": "Без 2FA (TOTP / Passkey) ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "У всех аккаунтов есть 2FA или ключ доступа."
+  },
+  "healthEditArrow": {
+    "message": "Изменить →"
+  },
+  "editorNotTotpQr": {
+    "message": "Найденный QR-код не является кодом 2FA (otpauth)."
+  },
+  "editorNoActiveTab": {
+    "message": "Активная вкладка не найдена."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Название"
+  },
+  "editorRemoveFavorite": {
+    "message": "Убрать из избранного"
+  },
+  "editorAddFavorite": {
+    "message": "В избранное"
+  },
+  "editorUsernameLabel": {
+    "message": "Логин / эл. почта"
+  },
+  "editorGeneratePassword": {
+    "message": "Сгенерировать пароль"
+  },
+  "editorWebsitesLabel": {
+    "message": "Веб-сайты"
+  },
+  "editorWebsitesHint": {
+    "message": "один адрес на строку"
+  },
+  "editorTotpLabel": {
+    "message": "Двухфакторная аутентификация"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// или Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "Сканировать QR с экрана"
+  },
+  "editorScanQrPage": {
+    "message": "Сканировать QR-код на странице"
+  },
+  "editorPickQrPage": {
+    "message": "или выберите QR на странице / обведите область вокруг"
+  },
+  "editorNotesLabel": {
+    "message": "Заметки"
+  },
+  "editorAddToVault": {
+    "message": "Добавить в хранилище"
+  },
+  "filterAll": {
+    "message": "Все записи"
+  },
+  "filterFav": {
+    "message": "Избранное"
+  },
+  "filterTotp": {
+    "message": "Двухфакторная аутентификация"
+  },
+  "filterTrash": {
+    "message": "Корзина"
+  },
+  "sortUpdated": {
+    "message": "По изменению"
+  },
+  "sortTitle": {
+    "message": "По названию"
+  },
+  "sortCreated": {
+    "message": "По дате создания"
+  },
+  "relJustNow": {
+    "message": "только что"
+  },
+  "detailRestore": {
+    "message": "Восстановить"
+  },
+  "detailPermanentDelete": {
+    "message": "Удалить навсегда"
+  },
+  "detailMore": {
+    "message": "Ещё"
+  },
+  "detailCopyPassword": {
+    "message": "Копировать пароль"
+  },
+  "detailUsername": {
+    "message": "Имя пользователя"
+  },
+  "detailPasskey": {
+    "message": "Ключ доступа"
+  },
+  "detailTotp": {
+    "message": "Одноразовый код"
+  },
+  "detailPasswordStrength": {
+    "message": "Надёжность пароля"
+  },
+  "detailWebsite": {
+    "message": "Веб-сайт"
+  },
+  "detailOpenInNewTab": {
+    "message": "Открыть в новой вкладке"
+  },
+  "detailPasswordHistory": {
+    "message": "История паролей ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Нажмите, чтобы скопировать"
+  },
+  "detailLastModified": {
+    "message": "Изменено"
+  },
+  "detailCreated": {
+    "message": "Создано"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "Удалить «$1» навсегда?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "Переместить «$1» в корзину?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "Запись будет удалена навсегда. Это действие нельзя отменить."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "Запись будет перемещена в корзину; позже её можно восстановить или удалить навсегда."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "В корзину"
+  },
+  "ctxFillPage": {
+    "message": "Заполнить на странице"
+  },
+  "ctxCopyUsername": {
+    "message": "Копировать имя пользователя"
+  },
+  "ctxCopyTotp": {
+    "message": "Копировать код 2FA"
+  },
+  "ctxOpenSite": {
+    "message": "Открыть сайт"
+  },
+  "vaultNewEntry": {
+    "message": "Новая запись"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Поиск записей"
+  },
+  "vaultMenu": {
+    "message": "Меню"
+  },
+  "vaultDesktopConnected": {
+    "message": "Приложение подключено"
+  },
+  "vaultLastSync": {
+    "message": "Синхронизация $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Ещё не синхронизировано"
+  },
+  "vaultSyncNow": {
+    "message": "Синхронизировать"
+  },
+  "vaultLock": {
+    "message": "Заблокировать"
+  },
+  "vaultSettings": {
+    "message": "Настройки"
+  },
+  "vaultAutoSubmit": {
+    "message": "Отправлять после заполнения"
+  },
+  "vaultFilterAria": {
+    "message": "Фильтр"
+  },
+  "vaultTagsGroup": {
+    "message": "Теги"
+  },
+  "vaultSortAria": {
+    "message": "Сортировка"
+  },
+  "vaultSortTitle": {
+    "message": "Сортировка: $1"
+  },
+  "vaultForThisSite": {
+    "message": "Для этого сайта"
+  },
+  "vaultResultsCount": {
+    "message": "Результаты · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Совпадений не найдено"
+  },
+  "vaultNoEntries": {
+    "message": "Записей пока нет"
+  },
+  "vaultTabGenerator": {
+    "message": "Генератор"
+  },
+  "vaultTabSecurity": {
+    "message": "Безопасность"
+  },
+  "vaultGenSubtitle": {
+    "message": "Создаётся на вашем устройстве криптографически случайно"
+  },
+  "vaultSelectEntry": {
+    "message": "Выберите запись"
+  },
+  "vaultOrAddNew": {
+    "message": "или добавьте новую кнопкой +"
+  },
+  "optionsCloseTab": {
+    "message": "Закрыть вкладку"
+  },
+  "settingsBackToVault": {
+    "message": "← Назад в хранилище"
+  },
+  "settingsTabGeneral": {
+    "message": "Общие"
+  },
+  "settingsTabSecurity": {
+    "message": "Безопасность"
+  },
+  "settingsTabImport": {
+    "message": "Импорт"
+  },
+  "settingsTabExport": {
+    "message": "Экспорт"
+  },
+  "settingsTabStorage": {
+    "message": "Хранилище"
+  },
+  "settingsTabDevice": {
+    "message": "Устройство"
+  },
+  "autoLockNever": {
+    "message": "До блокировки вручную (выкл.)"
+  },
+  "autoLock1m": {
+    "message": "1 минута"
+  },
+  "autoLock5m": {
+    "message": "5 минут"
+  },
+  "autoLock15m": {
+    "message": "15 минут"
+  },
+  "autoLock30m": {
+    "message": "30 минут"
+  },
+  "autoLock60m": {
+    "message": "60 минут"
+  },
+  "clipOff": {
+    "message": "Выкл."
+  },
+  "clip15s": {
+    "message": "15 секунд"
+  },
+  "clip30s": {
+    "message": "30 секунд"
+  },
+  "clip60s": {
+    "message": "60 секунд"
+  },
+  "settingsImportEmpty": {
+    "message": "В файле не найдено записей для импорта."
+  },
+  "settingsImportSuccess": {
+    "message": "Импортировано записей: $1."
+  },
+  "settingsNewPwTooShort": {
+    "message": "Новый мастер-пароль должен содержать не менее 12 символов."
+  },
+  "settingsNewPwMismatch": {
+    "message": "Новые пароли не совпадают."
+  },
+  "settingsRekeySuccess": {
+    "message": "Мастер-пароль обновлён, хранилище перешифровано."
+  },
+  "settingsResetMsg": {
+    "message": "Зашифрованный кеш и сеанс в браузере будут очищены. Хранилище на удалённом месте (GitHub, GitLab, WebDAV или приложение) не удаляется; при локальном хранилище записи будут удалены навсегда."
+  },
+  "settingsResetConfirm": {
+    "message": "Сбросить устройство"
+  },
+  "settingsLocalVault": {
+    "message": "Локальное хранилище"
+  },
+  "settingsTheme": {
+    "message": "Тема"
+  },
+  "settingsThemeAuto": {
+    "message": "Авто"
+  },
+  "settingsThemeDark": {
+    "message": "Тёмная"
+  },
+  "settingsThemeLight": {
+    "message": "Светлая"
+  },
+  "settingsAutofill": {
+    "message": "Автозаполнение"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Заполнять данные входа"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Быстро заполняйте сохранённые имена и пароли через карточку на странице."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "Заполнять 2FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Автоматически предлагать одноразовые коды в полях двухфакторной аутентификации."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "Копировать код 2FA"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "После заполнения входа копировать код 2FA в буфер, если он есть."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Автоматически нажимать кнопку входа после заполнения имени и пароля."
+  },
+  "settingsAutoSave": {
+    "message": "Автосохранение"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Предлагать сохранить и обновить"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Спрашивать о сохранении при обнаружении нового входа или смены пароля."
+  },
+  "settingsAutoSuggest": {
+    "message": "Подсказки паролей"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Предлагать пароли при регистрации"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Показывать карточку генератора надёжного пароля в полях нового пароля."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Копировать созданный пароль"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Автоматически копировать в буфер пароли, заполненные генератором на странице."
+  },
+  "settingsPasskeys": {
+    "message": "Ключи доступа"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Сохранять ключи доступа"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Предлагать сохранить в хранилище, когда сайт создаёт новый ключ доступа."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Вход с ключом доступа"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Предлагать вход в один клик с сохранёнными ключами доступа."
+  },
+  "settingsAppearance": {
+    "message": "Внешний вид"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Показывать значки сайтов (favicon)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Показывать значки сайтов из локального кеша браузера."
+  },
+  "settingsPauseListTitle": {
+    "message": "Список паузы"
+  },
+  "settingsPauseListSub": {
+    "message": "Домены, где не работают автозаполнение, подсказки и автосохранение"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "Добавить домен"
+  },
+  "settingsRemoveHostAria": {
+    "message": "Удалить $1"
+  },
+  "settingsShortcuts": {
+    "message": "Сочетания клавиш"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Не назначено"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Настроить сочетания"
+  },
+  "settingsAutoLock": {
+    "message": "Автоблокировка"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "Хранилище остаётся разблокированным, пока вы его не заблокируете (даже после закрытия браузера)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "Хранилище блокируется автоматически после заданного периода бездействия."
+  },
+  "settingsAutoLockAria": {
+    "message": "Время до автоблокировки"
+  },
+  "settingsClipboardClear": {
+    "message": "Очистка буфера обмена"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Скопированные пароли и коды TOTP удаляются из буфера по истечении времени."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Время до очистки буфера"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Сменить мастер-пароль"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Текущий мастер-пароль"
+  },
+  "settingsNewMasterPw": {
+    "message": "Новый мастер-пароль"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Новый пароль (повтор)"
+  },
+  "settingsImportTitle": {
+    "message": "Импорт из другого менеджера паролей"
+  },
+  "settingsImportDesc": {
+    "message": "Выберите файл экспорта Proton Pass (CSV или незашифрованный JSON), Bitwarden, Chrome / Edge или Open Password. Коды TOTP и теги импортируются автоматически."
+  },
+  "settingsChooseFile": {
+    "message": "Выбрать файл (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Экспорт хранилища ($1 записей)"
+  },
+  "settingsExportDesc": {
+    "message": "Все записи скачиваются в незашифрованном файле CSV или JSON. Храните его в надёжном месте."
+  },
+  "settingsDownloadCsv": {
+    "message": "Скачать CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "Скачать JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Хранение и синхронизация"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "Хранилище можно перенести в GitHub, GitLab, WebDAV, настольное приложение или локально."
+  },
+  "settingsDangerZone": {
+    "message": "Опасная зона"
+  },
+  "settingsResetDesc": {
+    "message": "Очищает локальный кеш и сохранённую конфигурацию в браузере."
+  },
+  "errMasterPwMin": {
+    "message": "Мастер-пароль должен содержать не менее 12 символов."
+  },
+  "errLocalOnlyNew": {
+    "message": "Вариант «Это устройство» доступен только при создании нового хранилища."
+  },
+  "errNoWriteAccess": {
+    "message": "У этой учётной записи нет прав на запись в хранилище."
+  },
+  "errNoWriteAccessNew": {
+    "message": "У этой учётной записи нет прав на запись в новое хранилище."
+  },
+  "errTargetVaultExists": {
+    "message": "В выбранном месте уже есть хранилище. Выберите пустой репозиторий или папку."
+  },
+  "errEntryNotFound": {
+    "message": "Запись не найдена."
+  },
+  "errTabUrlReadFailed": {
+    "message": "Не удалось прочитать адрес вкладки. Обновите страницу и повторите попытку."
+  },
+  "errEntrySiteMismatch": {
+    "message": "Эта запись не соответствует адресу текущего сайта."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "В целях безопасности автозаполнение работает только на страницах HTTPS."
+  },
+  "errPasskeyNotFound": {
+    "message": "Ключ доступа не найден."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "Этого ключа доступа нет в списке разрешённых сайтом."
+  },
+  "errPageNotAutofillable": {
+    "message": "На этой странице нельзя заполнить данные."
+  },
+  "errAutoLockRange": {
+    "message": "Должно быть 0 (выкл.) или от 1 до 240 минут."
+  },
+  "errClipboardRange": {
+    "message": "Должно быть 0 (выкл.) или от 10 до 300 секунд."
+  },
+  "errInvalidDomain": {
+    "message": "Введите корректный домен (например, example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "У этой записи нет 2FA."
+  },
+  "errQrNotFoundInArea": {
+    "message": "В выбранной области QR-код не найден."
+  },
+  "errQrCaptureFailed": {
+    "message": "Не удалось сделать снимок экрана. Нажмите значок расширения и повторите попытку."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "Не удалось сделать снимок этой страницы (не работает на внутренних страницах Chrome)."
+  },
+  "errQrInvalidImageData": {
+    "message": "Неверные данные снимка экрана."
+  },
+  "errBackgroundNoResponse": {
+    "message": "Фоновая служба не отвечает."
+  },
+  "qrPickerTip": {
+    "message": "Нажмите на QR-код или выделите область · Esc для отмены"
+  },
+  "vaultDefaultName": {
+    "message": "Личное"
+  },
+  "errVaultDefaultRemove": {
+    "message": "Первое хранилище можно удалить только сбросом устройства."
+  },
+  "vaultsTitle": {
+    "message": "Хранилища"
+  },
+  "vaultsAdd": {
+    "message": "Добавить хранилище"
+  },
+  "vaultsAddHint": {
+    "message": "Подключите ещё одно хранилище, например командное, в том же месте хранения."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Название, например Команда"
+  },
+  "vaultsRemove": {
+    "message": "Удалить с этого устройства"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "Удалить «$NAME$» с этого устройства? Данные в его хранилище не удаляются.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Переименовать"
+  },
+  "vaultsNotSetUp": {
+    "message": "Не настроено"
+  },
+  "vaultsCancelAdd": {
+    "message": "Отмена"
+  },
+  "vaultsActive": {
+    "message": "Активно"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "Искать во всех хранилищах"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "При переключении остальные хранилища остаются разблокированными, а данные входа подставляются из всех разблокированных хранилищ."
+  },
+  "inlineSaveLogin": {
+    "message": "Сохранить вход"
+  },
+  "inlineUpdateLogin": {
+    "message": "Обновить вход"
+  },
+  "inlineVault": {
+    "message": "Хранилище"
+  },
+  "inlinePasswordLabel": {
+    "message": "Пароль"
+  },
+  "inlineMoreOptions": {
+    "message": "Другие параметры"
+  },
+  "vaultsAll": {
+    "message": "Все"
+  },
+  "vaultsOpen": {
+    "message": "Разблокировано"
+  },
+  "vaultsLocked": {
+    "message": "Заблокировано"
+  },
+  "vaultsCount": {
+    "message": "Записей: $1"
+  },
+  "vaultsSwitchTo": {
+    "message": "Перейти"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Хранилища, подключённые к этому устройству. Новые записи попадают в хранилище по умолчанию, если вы не выберете другое. У каждого хранилища своё место хранения и мастер-пароль; остальные настройки общие."
+  },
+  "vaultsBehavior": {
+    "message": "Поведение"
+  },
+  "vaultsCountDevice": {
+    "message": "Хранилищ на устройстве: $1"
+  },
+  "vaultsDefault": {
+    "message": "По умолчанию"
+  },
+  "vaultsMakeDefault": {
+    "message": "Сделать основным"
+  },
+  "pkSaveTo": {
+    "message": "Сохранить ключ доступа"
+  },
+  "inlineAccount": {
+    "message": "Аккаунт"
+  },
+  "inlineSite": {
+    "message": "Сайт"
+  },
+  "detailEmail": {
+    "message": "Эл. почта"
+  },
+  "editorPasskeysLabel": {
+    "message": "Ключи доступа"
+  },
+  "editorPasskeysHint": {
+    "message": "Удаление применяется при сохранении. Чтобы добавить ключ, откройте сайт и создайте ключ доступа в настройках аккаунта; он сохранится здесь автоматически."
+  },
+  "editorPasskeysEmpty": {
+    "message": "У этого аккаунта нет ключей доступа"
+  },
+  "editorPasskeyRemove": {
+    "message": "Удалить ключ доступа"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "Этот ключ доступа больше не будет работать для $1 через Open Password. Удалите его также в настройках аккаунта на сайте."
+  },
+  "editorPasskeyAdd": {
+    "message": "Открыть сайт, чтобы добавить ключ доступа"
+  },
+  "emptyVaultTitle": {
+    "message": "Очистить хранилище"
+  },
+  "emptyVaultDesc": {
+    "message": "Безвозвратно удаляет все записи хранилища, включая корзину. Синхронизированное хранилище тоже очищается."
+  },
+  "emptyVaultButton": {
+    "message": "Очистить…"
+  },
+  "emptyStepWarn": {
+    "message": "Предупреждение"
+  },
+  "emptyStepName": {
+    "message": "Название хранилища"
+  },
+  "emptyStepPassword": {
+    "message": "Мастер-пароль"
+  },
+  "emptyWarn1": {
+    "message": "Все данные входа, заметки, коды 2FA и ключи доступа в этом хранилище будут удалены навсегда."
+  },
+  "emptyWarn2": {
+    "message": "Удаление синхронизируется с хранилищем, поэтому другие устройства и участники команды тоже потеряют эти записи."
+  },
+  "emptyWarn3": {
+    "message": "Это действие нельзя отменить. Сначала экспортируйте резервную копию, если что-то может понадобиться."
+  },
+  "emptyTypeName": {
+    "message": "Чтобы продолжить, введите название хранилища: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Введите мастер-пароль хранилища $1 для подтверждения."
+  },
+  "emptyNext": {
+    "message": "Далее"
+  },
+  "emptyConfirm": {
+    "message": "Очистить хранилище"
+  },
+  "emptyNameMismatch": {
+    "message": "Название хранилища не совпадает."
+  },
+  "emptyVaultDone": {
+    "message": "Хранилище очищено."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Обновить значки сайтов"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Перезагружает значки сайтов. Они берутся из кеша Chrome; если значка всё ещё нет, откройте сайт один раз."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Значки сайтов обновлены."
+  },
+  "settingsLanguage": {
+    "message": "Язык"
+  },
+  "settingsLanguageDesc": {
+    "message": "Язык интерфейса расширения."
+  },
+  "settingsLanguageAuto": {
+    "message": "Автоматически (язык браузера)"
+  }
+}

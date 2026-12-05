@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Hướng dẫn chuyển đổi",
+  "menuIntro": "Chuyển từ trình quản lý mật khẩu cũ của bạn sang chỉ trong vài phút.",
+  "metaTitle": "Hướng dẫn chuyển trình quản lý mật khẩu | Open Password",
+  "metaDescription": "Làm thế nào để chuyển từ Bitwarden, Proton Pass, Chrome hoặc Edge sang Open Password? Hướng dẫn chuyển đổi từng bước.",
+  "h1": "Chuyển từ trình quản lý mật khẩu cũ của bạn sang.",
+  "lead": "Open Password nhập được từ Bitwarden, Proton Pass, Chrome và Edge. Có hướng dẫn từng bước cho từng trình quản lý.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Chuyển từ Bitwarden",
+      "short": "Chuyển các mục từ Bitwarden sang Open Password.",
+      "metaTitle": "Thay thế Bitwarden: chuyển từ Bitwarden sang Open Password",
+      "metaDescription": "Làm thế nào để chuyển các mật khẩu đã lưu trên Bitwarden sang Open Password? Xuất, nhập và xóa tệp đã xuất. Miễn phí, mã nguồn mở và không cần máy chủ.",
+      "h1": "Chuyển từ Bitwarden sang Open Password.",
+      "lead": "Open Password có thể nhập các mục từ Bitwarden của bạn. Quá trình chuyển gồm ba bước.",
+      "sections": [
+        {
+          "h": "1. Xuất từ Bitwarden",
+          "p": "Dùng tùy chọn xuất của Bitwarden để lưu mật khẩu của bạn ra một tệp. Tệp này thường không được mã hóa, nên hãy giữ nó ở nơi an toàn."
+        },
+        {
+          "h": "2. Nhập vào Open Password",
+          "p": "Trong phần nhập của Open Password, chọn Bitwarden làm nguồn và chọn tệp bạn vừa xuất. Các mục của bạn sẽ được thêm vào kho và mã hóa trên thiết bị của bạn."
+        },
+        {
+          "h": "3. Xóa tệp đã xuất",
+          "p": "Khi việc nhập hoàn tất, hãy nhớ xóa tệp xuất chưa mã hóa khỏi máy tính của bạn."
+        }
+      ],
+      "faq": [
+        [
+          "Tất cả các mục Bitwarden của tôi có được chuyển sang không?",
+          "Open Password hỗ trợ nhập từ Bitwarden. Chúng tôi khuyên bạn nên kiểm tra lại vài mục sau khi nhập."
+        ],
+        [
+          "Tôi có nên xóa ứng dụng cũ sau khi chuyển không?",
+          "Khi đã chắc chắn các mục của mình đã có mặt trong Open Password, bạn có thể xóa dữ liệu khỏi ứng dụng cũ."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Chuyển từ Proton Pass",
+      "short": "Chuyển các mục từ Proton Pass sang Open Password.",
+      "metaTitle": "Thay thế Proton Pass: chuyển từ Proton Pass sang Open Password",
+      "metaDescription": "Làm thế nào để chuyển các mật khẩu đã lưu trên Proton Pass sang Open Password? Xuất, nhập và xóa tệp đã xuất. Miễn phí, mã nguồn mở và không cần máy chủ.",
+      "h1": "Chuyển từ Proton Pass sang Open Password.",
+      "lead": "Open Password có thể nhập các mục từ Proton Pass của bạn. Quá trình chuyển gồm ba bước.",
+      "sections": [
+        {
+          "h": "1. Xuất từ Proton Pass",
+          "p": "Dùng tùy chọn xuất của Proton Pass để lưu mật khẩu của bạn ra một tệp. Tệp này thường không được mã hóa, nên hãy giữ nó ở nơi an toàn."
+        },
+        {
+          "h": "2. Nhập vào Open Password",
+          "p": "Trong phần nhập của Open Password, chọn Proton Pass làm nguồn và chọn tệp bạn vừa xuất. Các mục của bạn sẽ được thêm vào kho và mã hóa trên thiết bị của bạn."
+        },
+        {
+          "h": "3. Xóa tệp đã xuất",
+          "p": "Khi việc nhập hoàn tất, hãy nhớ xóa tệp xuất chưa mã hóa khỏi máy tính của bạn."
+        }
+      ],
+      "faq": [
+        [
+          "Tất cả các mục Proton Pass của tôi có được chuyển sang không?",
+          "Open Password hỗ trợ nhập từ Proton Pass. Chúng tôi khuyên bạn nên kiểm tra lại vài mục sau khi nhập."
+        ],
+        [
+          "Tôi có nên xóa ứng dụng cũ sau khi chuyển không?",
+          "Khi đã chắc chắn các mục của mình đã có mặt trong Open Password, bạn có thể xóa dữ liệu khỏi ứng dụng cũ."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Chuyển từ Chrome",
+      "short": "Chuyển các mục từ Chrome sang Open Password.",
+      "metaTitle": "Thay thế Chrome: chuyển từ Chrome sang Open Password",
+      "metaDescription": "Làm thế nào để chuyển các mật khẩu đã lưu trên Chrome sang Open Password? Xuất, nhập và xóa tệp đã xuất. Miễn phí, mã nguồn mở và không cần máy chủ.",
+      "h1": "Chuyển từ Chrome sang Open Password.",
+      "lead": "Open Password có thể nhập các mục từ Chrome của bạn. Quá trình chuyển gồm ba bước.",
+      "sections": [
+        {
+          "h": "1. Xuất từ Chrome",
+          "p": "Dùng tùy chọn xuất của Chrome để lưu mật khẩu của bạn ra một tệp. Tệp này thường không được mã hóa, nên hãy giữ nó ở nơi an toàn."
+        },
+        {
+          "h": "2. Nhập vào Open Password",
+          "p": "Trong phần nhập của Open Password, chọn Chrome làm nguồn và chọn tệp bạn vừa xuất. Các mục của bạn sẽ được thêm vào kho và mã hóa trên thiết bị của bạn."
+        },
+        {
+          "h": "3. Xóa tệp đã xuất",
+          "p": "Khi việc nhập hoàn tất, hãy nhớ xóa tệp xuất chưa mã hóa khỏi máy tính của bạn."
+        }
+      ],
+      "faq": [
+        [
+          "Tất cả các mục Chrome của tôi có được chuyển sang không?",
+          "Open Password hỗ trợ nhập từ Chrome. Chúng tôi khuyên bạn nên kiểm tra lại vài mục sau khi nhập."
+        ],
+        [
+          "Tôi có nên xóa ứng dụng cũ sau khi chuyển không?",
+          "Khi đã chắc chắn các mục của mình đã có mặt trong Open Password, bạn có thể xóa dữ liệu khỏi ứng dụng cũ."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Chuyển từ Edge",
+      "short": "Chuyển các mục từ Edge sang Open Password.",
+      "metaTitle": "Thay thế Edge: chuyển từ Edge sang Open Password",
+      "metaDescription": "Làm thế nào để chuyển các mật khẩu đã lưu trên Edge sang Open Password? Xuất, nhập và xóa tệp đã xuất. Miễn phí, mã nguồn mở và không cần máy chủ.",
+      "h1": "Chuyển từ Edge sang Open Password.",
+      "lead": "Open Password có thể nhập các mục từ Edge của bạn. Quá trình chuyển gồm ba bước.",
+      "sections": [
+        {
+          "h": "1. Xuất từ Edge",
+          "p": "Dùng tùy chọn xuất của Edge để lưu mật khẩu của bạn ra một tệp. Tệp này thường không được mã hóa, nên hãy giữ nó ở nơi an toàn."
+        },
+        {
+          "h": "2. Nhập vào Open Password",
+          "p": "Trong phần nhập của Open Password, chọn Edge làm nguồn và chọn tệp bạn vừa xuất. Các mục của bạn sẽ được thêm vào kho và mã hóa trên thiết bị của bạn."
+        },
+        {
+          "h": "3. Xóa tệp đã xuất",
+          "p": "Khi việc nhập hoàn tất, hãy nhớ xóa tệp xuất chưa mã hóa khỏi máy tính của bạn."
+        }
+      ],
+      "faq": [
+        [
+          "Tất cả các mục Edge của tôi có được chuyển sang không?",
+          "Open Password hỗ trợ nhập từ Edge. Chúng tôi khuyên bạn nên kiểm tra lại vài mục sau khi nhập."
+        ],
+        [
+          "Tôi có nên xóa ứng dụng cũ sau khi chuyển không?",
+          "Khi đã chắc chắn các mục của mình đã có mặt trong Open Password, bạn có thể xóa dữ liệu khỏi ứng dụng cũ."
+        ]
+      ]
+    }
+  ]
+}

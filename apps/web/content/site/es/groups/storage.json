@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Almacenamiento",
+  "menuIntro": "Tú eliges dónde vive tu bóveda.",
+  "metaTitle": "Elige dónde guardar tu bóveda | Open Password",
+  "metaDescription": "Open Password guarda tu bóveda en este navegador, en tu repositorio privado de GitHub o GitLab, en tu propio servidor WebDAV como Nextcloud o Synology, o en la aplicación de escritorio.",
+  "h1": "Tú eliges dónde vive tu bóveda.",
+  "lead": "Elijas lo que elijas, allí solo llegan archivos cifrados.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "En este navegador",
+      "short": "No va a ningún sitio: la bóveda se queda en este navegador.",
+      "metaTitle": "Guardar la bóveda en el navegador | Open Password",
+      "metaDescription": "Open Password puede guardar tu bóveda solo en este navegador. La bóveda no se envía a ningún sitio y permanece cifrada en tu dispositivo.",
+      "h1": "Tu bóveda, solo en este navegador.",
+      "lead": "La opción más sencilla: tu bóveda no va a ningún sitio y se queda cifrada en este navegador.",
+      "sections": [
+        {
+          "h": "Sin configuración",
+          "p": "No hace falta una cuenta, un repositorio ni un servidor aparte. Al instalar la extensión y elegir tu contraseña maestra, tu bóveda se crea en este navegador."
+        },
+        {
+          "h": "¿Para quién es?",
+          "p": "Si trabajas en un solo ordenador y con un solo navegador, es la opción más simple."
+        },
+        {
+          "h": "Puedes mudarte después",
+          "p": "Si más adelante quieres usar tu bóveda en otros dispositivos, puedes exportarla y pasarla a otro almacenamiento."
+        }
+      ],
+      "faq": [
+        [
+          "¿La bóveda del navegador se sincroniza con otros dispositivos?",
+          "Con esta opción la bóveda solo vive en este navegador. Para varios dispositivos puedes elegir un repositorio o un servidor WebDAV."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub o GitLab",
+      "short": "En tu propio repositorio privado.",
+      "metaTitle": "Guardar la bóveda de contraseñas en GitHub o GitLab | Open Password",
+      "metaDescription": "Open Password puede guardar tu bóveda en tu propio repositorio privado de GitHub o GitLab. Al repositorio solo se envían archivos cifrados.",
+      "h1": "Tu bóveda, en tu propio repositorio.",
+      "lead": "Guarda tu bóveda en tu repositorio privado de GitHub o GitLab. Allí solo llegan archivos cifrados.",
+      "sections": [
+        {
+          "h": "Un sitio que quizá ya usas",
+          "p": "Muchos desarrolladores ya usan GitHub o GitLab. Guardar la bóveda en un repositorio privado te permite moverla entre tus dispositivos sin depender de otro servicio."
+        },
+        {
+          "h": "En el repositorio, solo archivos cifrados",
+          "p": "Todo lo que llega al repositorio se cifra antes en tu dispositivo. Ni siquiera quien tenga acceso al repositorio puede leer el contenido."
+        },
+        {
+          "h": "Asegúrate de que el repositorio sea privado",
+          "p": "Aunque los archivos están cifrados, te recomendamos guardar la bóveda en un repositorio privado (private)."
+        }
+      ],
+      "faq": [
+        [
+          "¿Alguien con acceso al repositorio puede ver mis contraseñas?",
+          "No. Al repositorio solo llegan archivos cifrados con AES-256-GCM en tu dispositivo."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "Tu propio servidor WebDAV",
+      "short": "En tu servidor, como Nextcloud o Synology.",
+      "metaTitle": "Guardar la bóveda en Nextcloud o Synology | Open Password",
+      "metaDescription": "Open Password puede guardar tu bóveda en tu propio servidor WebDAV, como Nextcloud o Synology. Al servidor solo se envían archivos cifrados.",
+      "h1": "Tu bóveda, en tu propio servidor.",
+      "lead": "Usa tu propio servidor WebDAV, como Nextcloud o Synology. Tu bóveda queda totalmente bajo tu control.",
+      "sections": [
+        {
+          "h": "¿Qué es WebDAV?",
+          "p": "WebDAV es un estándar muy extendido para leer y escribir archivos en un servidor. Muchos sistemas lo admiten, como Nextcloud y Synology."
+        },
+        {
+          "h": "Tu hardware, tus reglas",
+          "p": "Tu bóveda vive en tu servidor, sin depender de la infraestructura de una tercera empresa."
+        },
+        {
+          "h": "En el servidor, solo archivos cifrados",
+          "p": "Aunque el servidor sea tuyo, todo lo que llega allí se cifra antes en tu dispositivo."
+        }
+      ],
+      "faq": [
+        [
+          "¿Con qué servidores WebDAV funciona?",
+          "Con los servidores compatibles con WebDAV, como Nextcloud y Synology."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Aplicación de escritorio",
+      "short": "En la aplicación de tu ordenador.",
+      "metaTitle": "Bóveda de contraseñas en el escritorio | Open Password",
+      "metaDescription": "Open Password puede guardar tu bóveda en la aplicación de escritorio de tu ordenador. La bóveda permanece cifrada en tu dispositivo.",
+      "h1": "Tu bóveda, en tu ordenador.",
+      "lead": "Guarda tu bóveda en la aplicación de escritorio de Open Password de tu ordenador.",
+      "sections": [
+        {
+          "h": "En tu ordenador, cifrada",
+          "p": "La aplicación de escritorio guarda tu bóveda en tu ordenador. Como siempre, la bóveda se cifra en tu dispositivo."
+        },
+        {
+          "h": "Independiente del navegador",
+          "p": "Tu bóveda no queda atada a un solo navegador; vive en la aplicación de tu ordenador."
+        },
+        {
+          "h": "Junto a las demás bóvedas",
+          "p": "Puedes usar la bóveda del escritorio junto a tus bóvedas de otros almacenamientos."
+        }
+      ],
+      "faq": [
+        [
+          "¿La aplicación de escritorio es de pago?",
+          "No. Open Password es gratis y de código abierto."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "Rediger"
+  },
+  "genLength": {
+    "message": "Lengde"
+  },
+  "settingsHeading": {
+    "message": "Innstillinger"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Klientside nullkunnskap passordbehandler med GitHub-synkronisering og TOTP."
+  },
+  "cmdOpenPopup": {
+    "message": "Åpne Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "Autofyll i aktiv fane"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Innstillinger"
+  },
+  "cancel": {
+    "message": "Avbryt"
+  },
+  "ok": {
+    "message": "OK"
+  },
+  "close": {
+    "message": "Lukk"
+  },
+  "closeWithEsc": {
+    "message": "Lukk (Esc)"
+  },
+  "show": {
+    "message": "Vis"
+  },
+  "hide": {
+    "message": "Skjul"
+  },
+  "copy": {
+    "message": "Kopier"
+  },
+  "copied": {
+    "message": "Kopiert"
+  },
+  "save": {
+    "message": "Lagre"
+  },
+  "update": {
+    "message": "Oppdater"
+  },
+  "edit": {
+    "message": "Rediger"
+  },
+  "delete": {
+    "message": "Slett"
+  },
+  "reset": {
+    "message": "Tilbakestill"
+  },
+  "unlock": {
+    "message": "Lås opp"
+  },
+  "fill": {
+    "message": "Fyll ut"
+  },
+  "signIn": {
+    "message": "Logg inn"
+  },
+  "useThisPassword": {
+    "message": "Bruk dette passordet"
+  },
+  "regenerate": {
+    "message": "Generer på nytt"
+  },
+  "excludeAmbiguous": {
+    "message": "Ingen tvetydige"
+  },
+  "passwordStrengthAria": {
+    "message": "Passordstyrke: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Svært svakt"
+  },
+  "strengthWeak": {
+    "message": "Svakt"
+  },
+  "strengthMedium": {
+    "message": "Middels"
+  },
+  "strengthStrong": {
+    "message": "Sterkt"
+  },
+  "strengthVeryStrong": {
+    "message": "Svært sterkt"
+  },
+  "entropyBits": {
+    "message": "~$1 biter"
+  },
+  "inlineNoFields": {
+    "message": "Fant ingen felt å fylle ut på siden."
+  },
+  "inlineFilled": {
+    "message": "Fylt ut"
+  },
+  "inlineTotpCopied": {
+    "message": "2FA-kode kopiert til utklippstavlen"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · lås opp"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 kontoer"
+  },
+  "inlineNoUsername": {
+    "message": "(uten brukernavn)"
+  },
+  "inlineHideForSession": {
+    "message": "Ikke vis for $1 denne økten"
+  },
+  "inlineOtherAccounts": {
+    "message": "Andre kontoer ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Passordet er oppdatert"
+  },
+  "inlineSavedToVault": {
+    "message": "Lagret i hvelvet"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Oppdatere passordet?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Lagre passordet?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Hovedpassord for å lagre"
+  },
+  "inlineNeverOnSite": {
+    "message": "Aldri på dette nettstedet"
+  },
+  "inlineNotNow": {
+    "message": "Ikke nå"
+  },
+  "genNoPasswordField": {
+    "message": "Fant ikke passordfeltet."
+  },
+  "genTitle": {
+    "message": "Forslag til sterkt passord"
+  },
+  "genSubCopy": {
+    "message": "Fyller ut, kopierer til utklippstavlen og lagrer ved registrering"
+  },
+  "genSubNoCopy": {
+    "message": "Fyller ut og lagrer ved registrering"
+  },
+  "genUsePasswordTitle": {
+    "message": "Bruk dette passordet"
+  },
+  "genFilled": {
+    "message": "Fylt ut"
+  },
+  "genFilledAndCopied": {
+    "message": "Fylt ut og kopiert"
+  },
+  "genUse": {
+    "message": "Bruk"
+  },
+  "otpClickToFill": {
+    "message": "Klikk for å fylle ut"
+  },
+  "otpNoCodeField": {
+    "message": "Fant ikke kodefeltet på siden."
+  },
+  "otpFilled": {
+    "message": "Koden er fylt ut"
+  },
+  "otpTitle": {
+    "message": "Kode for tofaktorautentisering"
+  },
+  "otpMasterPwToView": {
+    "message": "Hovedpassord for å se koden"
+  },
+  "pkSavedToVault": {
+    "message": "Tilgangsnøkkelen er lagret i hvelvet"
+  },
+  "pkSignedIn": {
+    "message": "Logget på med tilgangsnøkkel"
+  },
+  "pkSavePrompt": {
+    "message": "Lagre tilgangsnøkkel?"
+  },
+  "pkSignInTitle": {
+    "message": "Logg på med tilgangsnøkkel"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · hvelv låst"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Hovedpassord"
+  },
+  "pkSaveDescription": {
+    "message": "Tilgangsnøkkelen krypteres, lagres i hvelvet og synkroniseres på tvers av enhetene dine."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Bruk en annen enhet"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "Hvelvet har ingen tilgangsnøkkel for dette nettstedet."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Bruk en annen enhet eller sikkerhetsnøkkel"
+  },
+  "totpSecondsLeft": {
+    "message": "$1 sekunder igjen"
+  },
+  "totpSecondsShort": {
+    "message": "$1 s"
+  },
+  "totpCopyCode": {
+    "message": "Kopier 2FA-kode"
+  },
+  "storageLocalTitle": {
+    "message": "Denne enheten"
+  },
+  "storageLocalSub": {
+    "message": "Ingen synkronisering"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Privat repo"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / egen server"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Skrivebord"
+  },
+  "storageDesktopSub": {
+    "message": "Synkronisering med lokal server"
+  },
+  "storageLocalNotice": {
+    "message": "Hvelvet lagres kryptert bare i denne nettleseren. Det synkroniseres ikke til andre enheter; sletting av nettleserdata sletter hvelvet."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Privat repo"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Finkornet token"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: lese og skrive"
+  },
+  "storageBranchLabel": {
+    "message": "Gren"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "GitLab-adresse"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Privat prosjekt"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Tilgangstoken for prosjekt"
+  },
+  "storageGitlabTokenHint": {
+    "message": "api-omfang, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "Mappeadresse"
+  },
+  "storageUsernameLabel": {
+    "message": "Brukernavn"
+  },
+  "storagePasswordLabel": {
+    "message": "Passord"
+  },
+  "storageWebdavPassHint": {
+    "message": "helst et apppassord"
+  },
+  "storageDesktopNotice": {
+    "message": "Fortsetter med den lokale krypterte hurtigbufferen når skrivebordsappen er lukket, og synkroniserer automatisk når den åpnes."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "Lokal serveradresse"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Sammenkoblingstoken"
+  },
+  "storageOptionalHint": {
+    "message": "valgfritt"
+  },
+  "storageCurrentBadge": {
+    "message": "Nåværende"
+  },
+  "storageOriginDenied": {
+    "message": "Tilgangstillatelse ble avslått for $1."
+  },
+  "storageChangeTitle": {
+    "message": "Bytt lagring"
+  },
+  "storageCurrentLabel": {
+    "message": "Nåværende:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Flytte hvelv til $1?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "Synkronisering slås av, og hvelvet blir bare liggende på denne enheten. Den krypterte kopien på den gamle lagringen slettes ikke."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Alle krypterte oppføringer lastes opp til den nye lagringen. Kopien på den gamle slettes ikke; du må koble de andre enhetene dine til den nye lagringen."
+  },
+  "storageMoveAction": {
+    "message": "Flytt"
+  },
+  "storageMasterPwHint": {
+    "message": "for å bekrefte"
+  },
+  "storageMoving": {
+    "message": "Flytter …"
+  },
+  "storageMoveButton": {
+    "message": "Flytt hvelvet"
+  },
+  "resetDeviceTitle": {
+    "message": "Tilbakestille denne enheten?"
+  },
+  "resetDeviceMsg": {
+    "message": "Lokal hurtigbuffer og innstillinger på denne enheten slettes. Hvelvet på ekstern lagring påvirkes ikke; du kan koble til igjen med samme innstillinger og hovedpassord."
+  },
+  "vaultLocked": {
+    "message": "Hvelv låst"
+  },
+  "desktopOnline": {
+    "message": "● Skrivebordsserveren er tilkoblet"
+  },
+  "desktopOffline": {
+    "message": "○ Skrivebordet er frakoblet (lokal hurtigbuffer)"
+  },
+  "derivingKey": {
+    "message": "Lager nøkkel (600 000 PBKDF2-runder) …"
+  },
+  "resetThisDevice": {
+    "message": "Tilbakestill denne enheten"
+  },
+  "setupPasswordsMismatch": {
+    "message": "Passordene samsvarer ikke."
+  },
+  "setupZeroKnowledge": {
+    "message": "Passordbehandler med nullkunnskap"
+  },
+  "setupStorageLocation": {
+    "message": "Lagringssted"
+  },
+  "setupCryptoNote": {
+    "message": "Alle data krypteres på enheten din."
+  },
+  "setupTitle": {
+    "message": "Oppsett av $1"
+  },
+  "setupNewVault": {
+    "message": "Nytt hvelv"
+  },
+  "setupExistingVault": {
+    "message": "Eksisterende hvelv"
+  },
+  "setupMasterPwHint": {
+    "message": "minst 12 tegn"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Hovedpassord (gjenta)"
+  },
+  "setupMasterPwWarning": {
+    "message": "Hovedpassordet sendes aldri noe sted og kan ikke gjenopprettes. Glemmer du det, får du ikke tilgang til dataene dine."
+  },
+  "setupDerivingKey": {
+    "message": "Lager nøkkel …"
+  },
+  "setupCreateVault": {
+    "message": "Opprett hvelv"
+  },
+  "setupConnectVault": {
+    "message": "Koble til hvelv"
+  },
+  "healthTitle": {
+    "message": "Passordhelse"
+  },
+  "healthAnalyzedCount": {
+    "message": "$1 oppføringer analysert"
+  },
+  "healthWeakTitle": {
+    "message": "Svake passord ($1)"
+  },
+  "healthNoWeak": {
+    "message": "Fant ingen svake passord."
+  },
+  "healthReusedTitle": {
+    "message": "Gjenbrukte passord ($1 grupper)"
+  },
+  "healthNoReused": {
+    "message": "Alle passord er unike."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 kontoer bruker samme passord"
+  },
+  "healthMissing2faTitle": {
+    "message": "Mangler 2FA ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "Alle kontoer har 2FA eller en tilgangsnøkkel."
+  },
+  "healthEditArrow": {
+    "message": "Rediger →"
+  },
+  "editorNotTotpQr": {
+    "message": "QR-koden som ble funnet, er ikke en 2FA-kode (otpauth)."
+  },
+  "editorNoActiveTab": {
+    "message": "Fant ingen aktiv fane."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Tittel"
+  },
+  "editorRemoveFavorite": {
+    "message": "Fjern fra favoritter"
+  },
+  "editorAddFavorite": {
+    "message": "Legg til i favoritter"
+  },
+  "editorUsernameLabel": {
+    "message": "Brukernavn"
+  },
+  "editorGeneratePassword": {
+    "message": "Generer passord"
+  },
+  "editorWebsitesLabel": {
+    "message": "Nettsteder"
+  },
+  "editorWebsitesHint": {
+    "message": "én adresse per linje"
+  },
+  "editorTotpLabel": {
+    "message": "Tofaktorautentisering"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// eller Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "Skann QR fra skjermen"
+  },
+  "editorScanQrPage": {
+    "message": "Skann QR-kode på siden"
+  },
+  "editorPickQrPage": {
+    "message": "eller velg QR på siden / tegn et område rundt den"
+  },
+  "editorNotesLabel": {
+    "message": "Notater"
+  },
+  "editorAddToVault": {
+    "message": "Legg til i hvelvet"
+  },
+  "filterAll": {
+    "message": "Alle oppføringer"
+  },
+  "filterFav": {
+    "message": "Favoritter"
+  },
+  "filterTotp": {
+    "message": "Tofaktorautentisering"
+  },
+  "filterTrash": {
+    "message": "Papirkurv"
+  },
+  "sortUpdated": {
+    "message": "Sist oppdatert"
+  },
+  "sortTitle": {
+    "message": "Etter navn"
+  },
+  "sortCreated": {
+    "message": "Opprettet"
+  },
+  "relJustNow": {
+    "message": "akkurat nå"
+  },
+  "detailRestore": {
+    "message": "Gjenopprett"
+  },
+  "detailPermanentDelete": {
+    "message": "Slett permanent"
+  },
+  "detailMore": {
+    "message": "Mer"
+  },
+  "detailCopyPassword": {
+    "message": "Kopier passord"
+  },
+  "detailUsername": {
+    "message": "Brukernavn"
+  },
+  "detailPasskey": {
+    "message": "Tilgangsnøkkel"
+  },
+  "detailTotp": {
+    "message": "Engangskode"
+  },
+  "detailPasswordStrength": {
+    "message": "Passordstyrke"
+  },
+  "detailWebsite": {
+    "message": "Nettsted"
+  },
+  "detailOpenInNewTab": {
+    "message": "Åpne i ny fane"
+  },
+  "detailPasswordHistory": {
+    "message": "Passordhistorikk ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Klikk for å kopiere"
+  },
+  "detailLastModified": {
+    "message": "Sist endret"
+  },
+  "detailCreated": {
+    "message": "Opprettet"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "Slette \"$1\" permanent?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "Flytte \"$1\" til papirkurv?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "Oppføringen slettes permanent. Dette kan ikke angres."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "Oppføringen flyttes til papirkurven; du kan gjenopprette eller slette den permanent senere."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "Flytt til papirkurven"
+  },
+  "ctxFillPage": {
+    "message": "Fyll ut på siden"
+  },
+  "ctxCopyUsername": {
+    "message": "Kopier brukernavn"
+  },
+  "ctxCopyTotp": {
+    "message": "Kopier 2FA-kode"
+  },
+  "ctxOpenSite": {
+    "message": "Åpne nettsted"
+  },
+  "vaultNewEntry": {
+    "message": "Ny oppføring"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Søk i oppføringer"
+  },
+  "vaultMenu": {
+    "message": "Meny"
+  },
+  "vaultDesktopConnected": {
+    "message": "Skrivebord tilkoblet"
+  },
+  "vaultLastSync": {
+    "message": "Sist synkronisert $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Ikke synkronisert ennå"
+  },
+  "vaultSyncNow": {
+    "message": "Synkroniser nå"
+  },
+  "vaultLock": {
+    "message": "Lås"
+  },
+  "vaultSettings": {
+    "message": "Innstillinger"
+  },
+  "vaultAutoSubmit": {
+    "message": "Send automatisk etter utfylling"
+  },
+  "vaultFilterAria": {
+    "message": "Filter"
+  },
+  "vaultTagsGroup": {
+    "message": "Etiketter"
+  },
+  "vaultSortAria": {
+    "message": "Sorter"
+  },
+  "vaultSortTitle": {
+    "message": "Sorter: $1"
+  },
+  "vaultForThisSite": {
+    "message": "For dette nettstedet"
+  },
+  "vaultResultsCount": {
+    "message": "Resultater · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Ingen samsvarende oppføringer"
+  },
+  "vaultNoEntries": {
+    "message": "Ingen oppføringer ennå"
+  },
+  "vaultTabGenerator": {
+    "message": "Generer passord"
+  },
+  "vaultTabSecurity": {
+    "message": "Sikkerhet"
+  },
+  "vaultGenSubtitle": {
+    "message": "Lages på enheten din med kryptografisk tilfeldighet"
+  },
+  "vaultSelectEntry": {
+    "message": "Velg en oppføring"
+  },
+  "vaultOrAddNew": {
+    "message": "eller legg til en ny med +"
+  },
+  "optionsCloseTab": {
+    "message": "Lukk fanen"
+  },
+  "settingsBackToVault": {
+    "message": "← Tilbake til hvelvet"
+  },
+  "settingsTabGeneral": {
+    "message": "Generelt"
+  },
+  "settingsTabSecurity": {
+    "message": "Sikkerhet"
+  },
+  "settingsTabImport": {
+    "message": "Importer"
+  },
+  "settingsTabExport": {
+    "message": "Eksporter"
+  },
+  "settingsTabStorage": {
+    "message": "Lagring"
+  },
+  "settingsTabDevice": {
+    "message": "Enhet"
+  },
+  "autoLockNever": {
+    "message": "Til låst (av)"
+  },
+  "autoLock1m": {
+    "message": "1 minutt"
+  },
+  "autoLock5m": {
+    "message": "5 minutter"
+  },
+  "autoLock15m": {
+    "message": "15 minutter"
+  },
+  "autoLock30m": {
+    "message": "30 minutter"
+  },
+  "autoLock60m": {
+    "message": "60 minutter"
+  },
+  "clipOff": {
+    "message": "Av"
+  },
+  "clip15s": {
+    "message": "15 sekunder"
+  },
+  "clip30s": {
+    "message": "30 sekunder"
+  },
+  "clip60s": {
+    "message": "60 sekunder"
+  },
+  "settingsImportEmpty": {
+    "message": "Fant ingen oppføringer å importere i filen."
+  },
+  "settingsImportSuccess": {
+    "message": "$1 oppføringer importert."
+  },
+  "settingsNewPwTooShort": {
+    "message": "Det nye hovedpassordet må ha minst 12 tegn."
+  },
+  "settingsNewPwMismatch": {
+    "message": "De nye passordene samsvarer ikke."
+  },
+  "settingsRekeySuccess": {
+    "message": "Hovedpassordet er oppdatert, og hvelvet er kryptert på nytt."
+  },
+  "settingsResetMsg": {
+    "message": "Kryptert hurtigbuffer og økt i nettleseren tømmes. Hvelvet på ekstern lagring (GitHub, GitLab, WebDAV eller Skrivebord) slettes ikke; med et lokalt hvelv slettes oppføringene permanent."
+  },
+  "settingsResetConfirm": {
+    "message": "Tilbakestill enheten"
+  },
+  "settingsLocalVault": {
+    "message": "Lokalt hvelv"
+  },
+  "settingsTheme": {
+    "message": "Tema"
+  },
+  "settingsThemeAuto": {
+    "message": "Auto"
+  },
+  "settingsThemeDark": {
+    "message": "Mørkt"
+  },
+  "settingsThemeLight": {
+    "message": "Lyst"
+  },
+  "settingsAutofill": {
+    "message": "Autoutfylling"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Fyll ut påloggingsinformasjon"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Fyll raskt ut lagrede brukernavn og passord med kortet på siden."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "Fyll ut 2FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Foreslå engangskoder automatisk i felt for tofaktorautentisering."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "Kopier 2FA-kode automatisk"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "Kopier 2FA-koden til utklippstavlen etter pålogging hvis den finnes."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Klikk automatisk på påloggingsknappen etter at brukernavn og passord er fylt ut."
+  },
+  "settingsAutoSave": {
+    "message": "Lagre automatisk"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Vis spørsmål om lagring og oppdatering"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Spør om lagring i hvelvet når en ny pålogging eller passordendring oppdages."
+  },
+  "settingsAutoSuggest": {
+    "message": "Passordforslag"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Foreslå passord ved registrering"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Vis kortet med generator for sterke passord i felt for nytt passord."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Kopier generert passord"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Kopier automatisk passord som generatoren på siden fyller ut, til utklippstavlen."
+  },
+  "settingsPasskeys": {
+    "message": "Tilgangsnøkler"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Lagre tilgangsnøkler"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Tilby å lagre i hvelvet når et nettsted vil opprette en ny tilgangsnøkkel."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Logg på med tilgangsnøkkel"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Tilby pålogging med ett klikk med lagrede tilgangsnøkler."
+  },
+  "settingsAppearance": {
+    "message": "Utseende"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Vis nettstedsikoner (favicons)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Vis nettstedsikoner fra nettleserens lokale hurtigbuffer."
+  },
+  "settingsPauseListTitle": {
+    "message": "Pauseliste"
+  },
+  "settingsPauseListSub": {
+    "message": "Domener der autoutfylling, forslag og automatisk lagring ikke kjører"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "Legg til domene"
+  },
+  "settingsRemoveHostAria": {
+    "message": "Fjern $1"
+  },
+  "settingsShortcuts": {
+    "message": "Hurtigtaster"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Ikke tilordnet"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Konfigurer hurtigtaster"
+  },
+  "settingsAutoLock": {
+    "message": "Automatisk låsing"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "Hvelvet forblir ulåst til du låser det (også hvis nettleseren lukkes)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "Hvelvet låses automatisk etter den angitte perioden uten aktivitet."
+  },
+  "settingsAutoLockAria": {
+    "message": "Tid til automatisk låsing"
+  },
+  "settingsClipboardClear": {
+    "message": "Tøm utklippstavlen automatisk"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Kopierte passord og TOTP-koder fjernes fra utklippstavlen etter angitt tid."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Tid til tømming av utklippstavlen"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Endre hovedpassord"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Nåværende hovedpassord"
+  },
+  "settingsNewMasterPw": {
+    "message": "Nytt hovedpassord"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Nytt passord (gjenta)"
+  },
+  "settingsImportTitle": {
+    "message": "Importer fra en annen passordbehandler"
+  },
+  "settingsImportDesc": {
+    "message": "Velg eksportfilen fra Proton Pass (CSV eller ukryptert JSON), Bitwarden, Chrome / Edge eller Open Password. TOTP-koder og etiketter importeres automatisk."
+  },
+  "settingsChooseFile": {
+    "message": "Velg fil (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Eksporter hvelv ($1 oppføringer)"
+  },
+  "settingsExportDesc": {
+    "message": "Alle oppføringer lastes ned som en ukryptert CSV- eller JSON-fil. Oppbevar filen på et trygt sted."
+  },
+  "settingsDownloadCsv": {
+    "message": "Last ned som CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "Last ned som JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Lagring og synkronisering"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "Du kan flytte hvelvet til GitHub, GitLab, WebDAV, Skrivebord eller lokal lagring."
+  },
+  "settingsDangerZone": {
+    "message": "Faresone"
+  },
+  "settingsResetDesc": {
+    "message": "Tømmer lokal hurtigbuffer og lagret konfigurasjon i nettleseren."
+  },
+  "errMasterPwMin": {
+    "message": "Hovedpassordet må ha minst 12 tegn."
+  },
+  "errLocalOnlyNew": {
+    "message": "Alternativet «Denne enheten» kan bare brukes når du oppretter et nytt hvelv."
+  },
+  "errNoWriteAccess": {
+    "message": "Kontoen har ikke skrivetilgang til lagringen."
+  },
+  "errNoWriteAccessNew": {
+    "message": "Kontoen har ikke skrivetilgang til den nye lagringen."
+  },
+  "errTargetVaultExists": {
+    "message": "Det finnes allerede et hvelv på den valgte lagringen. Velg et tomt repo eller en tom mappe."
+  },
+  "errEntryNotFound": {
+    "message": "Fant ikke oppføringen."
+  },
+  "errTabUrlReadFailed": {
+    "message": "Kunne ikke lese fanens adresse. Last inn siden på nytt og prøv igjen."
+  },
+  "errEntrySiteMismatch": {
+    "message": "Oppføringen samsvarer ikke med adressen til nettstedet."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "Av sikkerhetshensyn fungerer autoutfylling bare på HTTPS-sider."
+  },
+  "errPasskeyNotFound": {
+    "message": "Fant ikke tilgangsnøkkelen."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "Tilgangsnøkkelen er ikke på nettstedets liste over tillatte nøkler."
+  },
+  "errPageNotAutofillable": {
+    "message": "Kan ikke fylle ut på denne siden."
+  },
+  "errAutoLockRange": {
+    "message": "Må være 0 (av) eller mellom 1 og 240 minutter."
+  },
+  "errClipboardRange": {
+    "message": "Må være 0 (av) eller mellom 10 og 300 sekunder."
+  },
+  "errInvalidDomain": {
+    "message": "Skriv inn et gyldig domene (f.eks. example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "Oppføringen har ikke 2FA."
+  },
+  "errQrNotFoundInArea": {
+    "message": "Fant ingen QR-kode i det valgte området."
+  },
+  "errQrCaptureFailed": {
+    "message": "Kunne ikke ta skjermbilde. Klikk på utvidelsesikonet og prøv igjen."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "Kunne ikke ta skjermbilde av denne siden. (Fungerer ikke på Chromes interne sider.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "Ugyldige skjermbildedata."
+  },
+  "errBackgroundNoResponse": {
+    "message": "Fikk ikke svar fra bakgrunnstjenesten."
+  },
+  "qrPickerTip": {
+    "message": "Klikk på QR-koden eller tegn et område · Esc for å avbryte"
+  },
+  "vaultDefaultName": {
+    "message": "Personlig"
+  },
+  "errVaultDefaultRemove": {
+    "message": "Det første hvelvet kan bare fjernes ved å tilbakestille enheten."
+  },
+  "vaultsTitle": {
+    "message": "Hvelv"
+  },
+  "vaultsAdd": {
+    "message": "Legg til hvelv"
+  },
+  "vaultsAddHint": {
+    "message": "Koble til et annet hvelv, for eksempel et teamhvelv som deles på samme lagring."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Navn på hvelv, f.eks. Team"
+  },
+  "vaultsRemove": {
+    "message": "Fjern fra denne enheten"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "Fjerne «$NAME$» fra denne enheten? Dataene på lagringen slettes ikke.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Gi nytt navn"
+  },
+  "vaultsNotSetUp": {
+    "message": "Ikke konfigurert"
+  },
+  "vaultsCancelAdd": {
+    "message": "Avbryt"
+  },
+  "vaultsActive": {
+    "message": "Aktivt"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "Søk i alle hvelv"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "Når du bytter hvelv, forblir de andre ulåst, og pålogginger fylles ut fra alle ulåste hvelv."
+  },
+  "inlineSaveLogin": {
+    "message": "Lagre pålogging"
+  },
+  "inlineUpdateLogin": {
+    "message": "Oppdater pålogging"
+  },
+  "inlineVault": {
+    "message": "Hvelv"
+  },
+  "inlinePasswordLabel": {
+    "message": "Passord"
+  },
+  "inlineMoreOptions": {
+    "message": "Flere alternativer"
+  },
+  "vaultsAll": {
+    "message": "Alle"
+  },
+  "vaultsOpen": {
+    "message": "Ulåst"
+  },
+  "vaultsLocked": {
+    "message": "Låst"
+  },
+  "vaultsCount": {
+    "message": "$1 oppføringer"
+  },
+  "vaultsSwitchTo": {
+    "message": "Bytt"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Hvelv som er koblet til denne enheten. Nye oppføringer havner i standardhvelvet med mindre du velger et annet. Hvert hvelv har egen lagring og eget hovedpassord; alle andre innstillinger deles."
+  },
+  "vaultsBehavior": {
+    "message": "Atferd"
+  },
+  "vaultsCountDevice": {
+    "message": "$1 hvelv på denne enheten"
+  },
+  "vaultsDefault": {
+    "message": "Standard"
+  },
+  "vaultsMakeDefault": {
+    "message": "Gjør til standard"
+  },
+  "pkSaveTo": {
+    "message": "Lagre tilgangsnøkkel"
+  },
+  "inlineAccount": {
+    "message": "Konto"
+  },
+  "inlineSite": {
+    "message": "Nettsted"
+  },
+  "detailEmail": {
+    "message": "E-post"
+  },
+  "editorPasskeysLabel": {
+    "message": "Tilgangsnøkler"
+  },
+  "editorPasskeysHint": {
+    "message": "Fjerning trer i kraft når du lagrer. For å legge til en, åpne nettstedet og opprett en tilgangsnøkkel i kontoinnstillingene; den lagres her automatisk."
+  },
+  "editorPasskeysEmpty": {
+    "message": "Ingen tilgangsnøkler for denne kontoen"
+  },
+  "editorPasskeyRemove": {
+    "message": "Fjern tilgangsnøkkel"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "Tilgangsnøkkelen vil ikke lenger fungere for $1 via Open Password. Fjern den også i nettstedets kontoinnstillinger."
+  },
+  "editorPasskeyAdd": {
+    "message": "Åpne nettstedet for å legge til en tilgangsnøkkel"
+  },
+  "emptyVaultTitle": {
+    "message": "Tøm hvelvet"
+  },
+  "emptyVaultDesc": {
+    "message": "Sletter alle oppføringer i et hvelv permanent, inkludert papirkurven. Den synkroniserte lagringen tømmes også."
+  },
+  "emptyVaultButton": {
+    "message": "Tøm …"
+  },
+  "emptyStepWarn": {
+    "message": "Advarsel"
+  },
+  "emptyStepName": {
+    "message": "Navn på hvelv"
+  },
+  "emptyStepPassword": {
+    "message": "Hovedpassord"
+  },
+  "emptyWarn1": {
+    "message": "Alle pålogginger, notater, 2FA-koder og tilgangsnøkler i hvelvet slettes permanent."
+  },
+  "emptyWarn2": {
+    "message": "Slettingen synkroniseres til lagringen, så andre enheter og teammedlemmer mister også oppføringene."
+  },
+  "emptyWarn3": {
+    "message": "Dette kan ikke angres. Eksporter en sikkerhetskopi først hvis du kan trenge noe."
+  },
+  "emptyTypeName": {
+    "message": "Skriv inn navnet på hvelvet for å fortsette: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Skriv inn hovedpassordet for $1 for å bekrefte."
+  },
+  "emptyNext": {
+    "message": "Neste"
+  },
+  "emptyConfirm": {
+    "message": "Tøm hvelvet"
+  },
+  "emptyNameMismatch": {
+    "message": "Navnet på hvelvet stemmer ikke."
+  },
+  "emptyVaultDone": {
+    "message": "Hvelvet er tømt."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Oppdater favicons"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Laster inn nettstedsikoner på nytt. De kommer fra Chromes hurtigbuffer; besøk nettstedet én gang hvis ikonet fortsatt mangler."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Favicons er oppdatert."
+  },
+  "settingsLanguage": {
+    "message": "Språk"
+  },
+  "settingsLanguageDesc": {
+    "message": "Språket i utvidelsens grensesnitt."
+  },
+  "settingsLanguageAuto": {
+    "message": "Automatisk (nettleserens språk)"
+  }
+}

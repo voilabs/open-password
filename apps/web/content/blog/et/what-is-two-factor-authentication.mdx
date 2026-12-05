@@ -1,0 +1,36 @@
+---
+title: "Mis on kaheastmeline autentimine (2FA)? Miks peaksite selle juba täna sisse lülitama"
+description: "2FA kaitseb teie kontot ka siis, kui parool lekib. Kuidas kinnituskoodid töötavad, SMS vs. autentimisrakendused ja miks taastekoodid on olulised."
+date: 2026-11-19
+tags: [2fa, turvalisus, juhend]
+---
+
+Paroolid lekivad. Saidi andmebaas varastatakse või sisestate oma parooli võltslehele. Kaheastmeline autentimine (2FA) on teine lukk, mis sel juhul tööle hakkab: isegi kui teie parool on väljas, ei pääse keegi teie kontole ilma teise sammuta.
+
+## Kuidas 2FA töötab?
+
+Sisselogimisel küsitakse parooli kõrval teist kinnitust. Kõige levinum vorm on **kuuekohaline kood**, mis muutub iga 30 sekundi järel. Need koodid pärinevad standardist nimega TOTP: seadistamise ajal jagatakse saidi ja teie rakenduse vahel salajast võtit (tavaliselt QR-koodi kaudu). Pärast seda arvutavad mõlemad pooled sellest võtmest ja hetkeajast sama koodi.
+
+## SMS või autentimisrakendus?
+
+- **SMS-koodid** on paremad kui mitte midagi, kuid teie telefoninumbri saab SIM-vahetuse pettusega üle võtta.
+- **Autentimisrakendused** (TOTP) loovad koode teie telefonis või paroolihalduris; üle võrgu ei liigu midagi, seega on need turvalisemad.
+- **Pääsuvõtmed ja turvavõtmed** on kõige andmepüügikindlamad valikud.
+
+<Callout>
+Võimaluse korral kasutage SMS-i asemel autentimisrakendust või pääsuvõtit.
+</Callout>
+
+## Ärge unustage taastekoode
+
+Kui lülitate 2FA sisse, annavad saidid teile tavaliselt komplekti **taastekoode**. Kui kaotate oma telefoni, aitavad need teid kontole tagasi. Hoidke neid kindlas kohas; teie paroolihalduri turvalised märkmed on selleks hea koht.
+
+## 2FA Open Passwordis
+
+Open Password salvestab teie 2FA-koodid ja saab neid lisada isegi otse lehel olevast QR-koodist, nii et te ei pea telefoni välja võtma ega seda eraldi rakendusega skannima. Koodid asuvad sama krüpteeringuga vastava konto kõrval. Paroolide tervise kontroll leiab üles ka kontod, millel 2FA pole sisse lülitatud.
+
+## Kokkuvõte
+
+1. Lülitage olulistel kontodel (e-post, pank, töö) 2FA sisse juba täna.
+2. Eelistage SMS-ile autentimisrakendust või pääsuvõtit.
+3. Hoidke oma taastekoode kindlas kohas.

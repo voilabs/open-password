@@ -1,0 +1,143 @@
+{
+  "slug": "migrate",
+  "title": "Mga gabay sa paglipat",
+  "menuIntro": "Lumipat mula sa dati mong password manager sa loob ng ilang minuto.",
+  "metaTitle": "Mga gabay sa paglipat ng password manager | Open Password",
+  "metaDescription": "Paano lumipat mula sa Bitwarden, Proton Pass, Chrome, o Edge papunta sa Open Password? Sunod-sunod na mga gabay sa paglipat.",
+  "h1": "Lumipat mula sa dati mong password manager.",
+  "lead": "Nag-i-import ang Open Password mula sa Bitwarden, Proton Pass, Chrome, at Edge. May sunod-sunod na gabay para sa bawat isa.",
+  "items": [
+    {
+      "slug": "bitwarden",
+      "title": "Lumipat mula sa Bitwarden",
+      "short": "Ilipat ang iyong mga entry sa Bitwarden papunta sa Open Password.",
+      "metaTitle": "Alternatibo sa Bitwarden: lumipat mula sa Bitwarden papunta sa Open Password",
+      "metaDescription": "Paano mo ililipat ang iyong mga naka-save na password sa Bitwarden papunta sa Open Password? Mag-export, mag-import, at burahin ang na-export na file. Libre, open-source, at walang server.",
+      "h1": "Lumipat mula sa Bitwarden papunta sa Open Password.",
+      "lead": "Mai-import ng Open Password ang iyong mga entry sa Bitwarden. Tatlong hakbang lang ang paglipat.",
+      "sections": [
+        {
+          "h": "1. Mag-export mula sa Bitwarden",
+          "p": "Gamitin ang opsyon sa pag-export ng Bitwarden para i-save sa isang file ang iyong mga password. Karaniwang hindi naka-encrypt ang file na ito, kaya itago ito sa ligtas na lugar."
+        },
+        {
+          "h": "2. Mag-import sa Open Password",
+          "p": "Sa seksyon ng pag-import ng Open Password, piliin ang Bitwarden bilang pinagmulan at piliin ang file na in-export mo. Idaragdag sa vault mo ang iyong mga entry at ie-encrypt sa iyong device."
+        },
+        {
+          "h": "3. Burahin ang na-export na file",
+          "p": "Kapag tapos na ang pag-import, tandaang burahin sa iyong computer ang hindi naka-encrypt na file na in-export."
+        }
+      ],
+      "faq": [
+        [
+          "Malilipat ba ang lahat ng mga entry ko sa Bitwarden?",
+          "Sinusuportahan ng Open Password ang pag-import mula sa Bitwarden. Inirerekomenda naming suriin ang ilang entry pagkatapos ng pag-import."
+        ],
+        [
+          "Dapat ko bang burahin ang lumang app pagkatapos lumipat?",
+          "Kapag sigurado ka nang nakarating sa Open Password ang mga entry mo, maaari mo nang burahin ang iyong data sa lumang app."
+        ]
+      ]
+    },
+    {
+      "slug": "proton-pass",
+      "title": "Lumipat mula sa Proton Pass",
+      "short": "Ilipat ang iyong mga entry sa Proton Pass papunta sa Open Password.",
+      "metaTitle": "Alternatibo sa Proton Pass: lumipat mula sa Proton Pass papunta sa Open Password",
+      "metaDescription": "Paano mo ililipat ang iyong mga naka-save na password sa Proton Pass papunta sa Open Password? Mag-export, mag-import, at burahin ang na-export na file. Libre, open-source, at walang server.",
+      "h1": "Lumipat mula sa Proton Pass papunta sa Open Password.",
+      "lead": "Mai-import ng Open Password ang iyong mga entry sa Proton Pass. Tatlong hakbang lang ang paglipat.",
+      "sections": [
+        {
+          "h": "1. Mag-export mula sa Proton Pass",
+          "p": "Gamitin ang opsyon sa pag-export ng Proton Pass para i-save sa isang file ang iyong mga password. Karaniwang hindi naka-encrypt ang file na ito, kaya itago ito sa ligtas na lugar."
+        },
+        {
+          "h": "2. Mag-import sa Open Password",
+          "p": "Sa seksyon ng pag-import ng Open Password, piliin ang Proton Pass bilang pinagmulan at piliin ang file na in-export mo. Idaragdag sa vault mo ang iyong mga entry at ie-encrypt sa iyong device."
+        },
+        {
+          "h": "3. Burahin ang na-export na file",
+          "p": "Kapag tapos na ang pag-import, tandaang burahin sa iyong computer ang hindi naka-encrypt na file na in-export."
+        }
+      ],
+      "faq": [
+        [
+          "Malilipat ba ang lahat ng mga entry ko sa Proton Pass?",
+          "Sinusuportahan ng Open Password ang pag-import mula sa Proton Pass. Inirerekomenda naming suriin ang ilang entry pagkatapos ng pag-import."
+        ],
+        [
+          "Dapat ko bang burahin ang lumang app pagkatapos lumipat?",
+          "Kapag sigurado ka nang nakarating sa Open Password ang mga entry mo, maaari mo nang burahin ang iyong data sa lumang app."
+        ]
+      ]
+    },
+    {
+      "slug": "chrome",
+      "title": "Lumipat mula sa Chrome",
+      "short": "Ilipat ang iyong mga entry sa Chrome papunta sa Open Password.",
+      "metaTitle": "Alternatibo sa Chrome: lumipat mula sa Chrome papunta sa Open Password",
+      "metaDescription": "Paano mo ililipat ang iyong mga naka-save na password sa Chrome papunta sa Open Password? Mag-export, mag-import, at burahin ang na-export na file. Libre, open-source, at walang server.",
+      "h1": "Lumipat mula sa Chrome papunta sa Open Password.",
+      "lead": "Mai-import ng Open Password ang iyong mga entry sa Chrome. Tatlong hakbang lang ang paglipat.",
+      "sections": [
+        {
+          "h": "1. Mag-export mula sa Chrome",
+          "p": "Gamitin ang opsyon sa pag-export ng Chrome para i-save sa isang file ang iyong mga password. Karaniwang hindi naka-encrypt ang file na ito, kaya itago ito sa ligtas na lugar."
+        },
+        {
+          "h": "2. Mag-import sa Open Password",
+          "p": "Sa seksyon ng pag-import ng Open Password, piliin ang Chrome bilang pinagmulan at piliin ang file na in-export mo. Idaragdag sa vault mo ang iyong mga entry at ie-encrypt sa iyong device."
+        },
+        {
+          "h": "3. Burahin ang na-export na file",
+          "p": "Kapag tapos na ang pag-import, tandaang burahin sa iyong computer ang hindi naka-encrypt na file na in-export."
+        }
+      ],
+      "faq": [
+        [
+          "Malilipat ba ang lahat ng mga entry ko sa Chrome?",
+          "Sinusuportahan ng Open Password ang pag-import mula sa Chrome. Inirerekomenda naming suriin ang ilang entry pagkatapos ng pag-import."
+        ],
+        [
+          "Dapat ko bang burahin ang lumang app pagkatapos lumipat?",
+          "Kapag sigurado ka nang nakarating sa Open Password ang mga entry mo, maaari mo nang burahin ang iyong data sa lumang app."
+        ]
+      ]
+    },
+    {
+      "slug": "edge",
+      "title": "Lumipat mula sa Edge",
+      "short": "Ilipat ang iyong mga entry sa Edge papunta sa Open Password.",
+      "metaTitle": "Alternatibo sa Edge: lumipat mula sa Edge papunta sa Open Password",
+      "metaDescription": "Paano mo ililipat ang iyong mga naka-save na password sa Edge papunta sa Open Password? Mag-export, mag-import, at burahin ang na-export na file. Libre, open-source, at walang server.",
+      "h1": "Lumipat mula sa Edge papunta sa Open Password.",
+      "lead": "Mai-import ng Open Password ang iyong mga entry sa Edge. Tatlong hakbang lang ang paglipat.",
+      "sections": [
+        {
+          "h": "1. Mag-export mula sa Edge",
+          "p": "Gamitin ang opsyon sa pag-export ng Edge para i-save sa isang file ang iyong mga password. Karaniwang hindi naka-encrypt ang file na ito, kaya itago ito sa ligtas na lugar."
+        },
+        {
+          "h": "2. Mag-import sa Open Password",
+          "p": "Sa seksyon ng pag-import ng Open Password, piliin ang Edge bilang pinagmulan at piliin ang file na in-export mo. Idaragdag sa vault mo ang iyong mga entry at ie-encrypt sa iyong device."
+        },
+        {
+          "h": "3. Burahin ang na-export na file",
+          "p": "Kapag tapos na ang pag-import, tandaang burahin sa iyong computer ang hindi naka-encrypt na file na in-export."
+        }
+      ],
+      "faq": [
+        [
+          "Malilipat ba ang lahat ng mga entry ko sa Edge?",
+          "Sinusuportahan ng Open Password ang pag-import mula sa Edge. Inirerekomenda naming suriin ang ilang entry pagkatapos ng pag-import."
+        ],
+        [
+          "Dapat ko bang burahin ang lumang app pagkatapos lumipat?",
+          "Kapag sigurado ka nang nakarating sa Open Password ang mga entry mo, maaari mo nang burahin ang iyong data sa lumang app."
+        ]
+      ]
+    }
+  ]
+}

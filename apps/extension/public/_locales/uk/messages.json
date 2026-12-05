@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "Редагувати"
+  },
+  "genLength": {
+    "message": "Довжина"
+  },
+  "settingsHeading": {
+    "message": "Налаштування"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Клієнтський менеджер паролів із нульовим розголошенням, синхронізацією GitHub та TOTP."
+  },
+  "cmdOpenPopup": {
+    "message": "Відкрити Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "Автозаповнення в активній вкладці"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Налаштування"
+  },
+  "cancel": {
+    "message": "Скасувати"
+  },
+  "ok": {
+    "message": "ОК"
+  },
+  "close": {
+    "message": "Закрити"
+  },
+  "closeWithEsc": {
+    "message": "Закрити (Esc)"
+  },
+  "show": {
+    "message": "Показати"
+  },
+  "hide": {
+    "message": "Сховати"
+  },
+  "copy": {
+    "message": "Копіювати"
+  },
+  "copied": {
+    "message": "Скопійовано"
+  },
+  "save": {
+    "message": "Зберегти"
+  },
+  "update": {
+    "message": "Оновити"
+  },
+  "edit": {
+    "message": "Редагувати"
+  },
+  "delete": {
+    "message": "Видалити"
+  },
+  "reset": {
+    "message": "Скинути"
+  },
+  "unlock": {
+    "message": "Розблокувати"
+  },
+  "fill": {
+    "message": "Заповнити"
+  },
+  "signIn": {
+    "message": "Увійти"
+  },
+  "useThisPassword": {
+    "message": "Використати цей пароль"
+  },
+  "regenerate": {
+    "message": "Згенерувати знову"
+  },
+  "excludeAmbiguous": {
+    "message": "Без схожих"
+  },
+  "passwordStrengthAria": {
+    "message": "Надійність пароля: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Дуже слабкий"
+  },
+  "strengthWeak": {
+    "message": "Слабкий"
+  },
+  "strengthMedium": {
+    "message": "Середній"
+  },
+  "strengthStrong": {
+    "message": "Сильний"
+  },
+  "strengthVeryStrong": {
+    "message": "Дуже сильний"
+  },
+  "entropyBits": {
+    "message": "~$1 біт"
+  },
+  "inlineNoFields": {
+    "message": "На цій сторінці не знайдено полів для заповнення."
+  },
+  "inlineFilled": {
+    "message": "Заповнено"
+  },
+  "inlineTotpCopied": {
+    "message": "Код 2FA скопійовано"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · розблокувати"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 акаунтів"
+  },
+  "inlineNoUsername": {
+    "message": "(без імені користувача)"
+  },
+  "inlineHideForSession": {
+    "message": "Не показувати для $1 у цій сесії"
+  },
+  "inlineOtherAccounts": {
+    "message": "Інші акаунти ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Пароль оновлено"
+  },
+  "inlineSavedToVault": {
+    "message": "Збережено в сховищі"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Оновити пароль?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Зберегти пароль?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Головний пароль для збереження"
+  },
+  "inlineNeverOnSite": {
+    "message": "Ніколи для цього сайту"
+  },
+  "inlineNotNow": {
+    "message": "Не зараз"
+  },
+  "genNoPasswordField": {
+    "message": "Поле пароля не знайдено."
+  },
+  "genTitle": {
+    "message": "Надійний пароль"
+  },
+  "genSubCopy": {
+    "message": "Заповнює, копіює в буфер і зберігає під час реєстрації"
+  },
+  "genSubNoCopy": {
+    "message": "Заповнює і зберігає під час реєстрації"
+  },
+  "genUsePasswordTitle": {
+    "message": "Використати цей пароль"
+  },
+  "genFilled": {
+    "message": "Заповнено"
+  },
+  "genFilledAndCopied": {
+    "message": "Заповнено й скопійовано"
+  },
+  "genUse": {
+    "message": "Використати"
+  },
+  "otpClickToFill": {
+    "message": "Натисніть, щоб заповнити"
+  },
+  "otpNoCodeField": {
+    "message": "Поле для коду на сторінці не знайдено."
+  },
+  "otpFilled": {
+    "message": "Код заповнено"
+  },
+  "otpTitle": {
+    "message": "Код двофакторної автентифікації"
+  },
+  "otpMasterPwToView": {
+    "message": "Головний пароль, щоб побачити код"
+  },
+  "pkSavedToVault": {
+    "message": "Ключ доступу збережено в сховищі"
+  },
+  "pkSignedIn": {
+    "message": "Вхід виконано за ключем доступу"
+  },
+  "pkSavePrompt": {
+    "message": "Зберегти ключ доступу?"
+  },
+  "pkSignInTitle": {
+    "message": "Увійти за ключем доступу"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · сховище заблоковане"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Майстер-пароль"
+  },
+  "pkSaveDescription": {
+    "message": "Ключ доступу шифрується, зберігається в сховищі й синхронізується між вашими пристроями."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Інший пристрій"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "У сховищі немає ключа доступу для цього сайту."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Інший пристрій або ключ безпеки"
+  },
+  "totpSecondsLeft": {
+    "message": "Залишилось $1 с"
+  },
+  "totpSecondsShort": {
+    "message": "$1 с"
+  },
+  "totpCopyCode": {
+    "message": "Копіювати код 2FA"
+  },
+  "storageLocalTitle": {
+    "message": "Цей пристрій"
+  },
+  "storageLocalSub": {
+    "message": "Без синхронізації"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Приватний репозиторій"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / власний сервер"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Настільний застосунок"
+  },
+  "storageDesktopSub": {
+    "message": "Синхронізація з локальним сервером"
+  },
+  "storageLocalNotice": {
+    "message": "Сховище зберігається в зашифрованому вигляді лише в цьому браузері. Воно не синхронізується з іншими пристроями; очищення даних браузера видалить сховище."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Приватний репозиторій"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Fine-grained токен"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: читання й запис"
+  },
+  "storageBranchLabel": {
+    "message": "Гілка"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "Адреса GitLab"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Приватний проєкт"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Токен доступу проєкту"
+  },
+  "storageGitlabTokenHint": {
+    "message": "область api, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "Адреса папки"
+  },
+  "storageUsernameLabel": {
+    "message": "Ім'я користувача"
+  },
+  "storagePasswordLabel": {
+    "message": "Пароль"
+  },
+  "storageWebdavPassHint": {
+    "message": "за можливості пароль застосунку"
+  },
+  "storageDesktopNotice": {
+    "message": "Коли настільний застосунок закритий, робота триває з локальним зашифрованим кешем; після відкриття синхронізація відбувається автоматично."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "Адреса локального сервера"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Токен сполучення"
+  },
+  "storageOptionalHint": {
+    "message": "необов'язково"
+  },
+  "storageCurrentBadge": {
+    "message": "Поточне"
+  },
+  "storageOriginDenied": {
+    "message": "Доступ до $1 не надано."
+  },
+  "storageChangeTitle": {
+    "message": "Змінити сховище"
+  },
+  "storageCurrentLabel": {
+    "message": "Поточне:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Перемістити сховище до $1?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "Синхронізацію буде вимкнено; сховище залишиться лише на цьому пристрої. Зашифровану копію в старому місці не буде видалено."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Усі зашифровані записи буде завантажено в нове місце. Копію в старому не буде видалено; інші пристрої потрібно буде підключити до нового місця."
+  },
+  "storageMoveAction": {
+    "message": "Перенести"
+  },
+  "storageMasterPwHint": {
+    "message": "для підтвердження"
+  },
+  "storageMoving": {
+    "message": "Перенесення…"
+  },
+  "storageMoveButton": {
+    "message": "Перенести сховище"
+  },
+  "resetDeviceTitle": {
+    "message": "Скинути цей пристрій?"
+  },
+  "resetDeviceMsg": {
+    "message": "Локальний кеш і налаштування на цьому пристрої буде видалено. Сховище у віддаленому місці не зачіпається; ви зможете підключитися знову з тими самими налаштуваннями й головним паролем."
+  },
+  "vaultLocked": {
+    "message": "Сховище заблоковано"
+  },
+  "desktopOnline": {
+    "message": "● Сервер застосунку підключено"
+  },
+  "desktopOffline": {
+    "message": "○ Застосунок офлайн (локальний кеш)"
+  },
+  "derivingKey": {
+    "message": "Створення ключа (600 000 раундів PBKDF2)…"
+  },
+  "resetThisDevice": {
+    "message": "Скинути цей пристрій"
+  },
+  "setupPasswordsMismatch": {
+    "message": "Паролі не збігаються."
+  },
+  "setupZeroKnowledge": {
+    "message": "Менеджер паролів із нульовим розголошенням"
+  },
+  "setupStorageLocation": {
+    "message": "Місце зберігання"
+  },
+  "setupCryptoNote": {
+    "message": "Усі дані шифруються на вашому пристрої."
+  },
+  "setupTitle": {
+    "message": "Налаштування $1"
+  },
+  "setupNewVault": {
+    "message": "Нове сховище"
+  },
+  "setupExistingVault": {
+    "message": "Наявне сховище"
+  },
+  "setupMasterPwHint": {
+    "message": "щонайменше 12 символів"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Головний пароль (повторіть)"
+  },
+  "setupMasterPwWarning": {
+    "message": "Головний пароль нікуди не надсилається й не може бути відновлений. Якщо ви його забудете, доступ до даних буде втрачено."
+  },
+  "setupDerivingKey": {
+    "message": "Створення ключа…"
+  },
+  "setupCreateVault": {
+    "message": "Створити сховище"
+  },
+  "setupConnectVault": {
+    "message": "Підключитися до сховища"
+  },
+  "healthTitle": {
+    "message": "Безпека паролів"
+  },
+  "healthAnalyzedCount": {
+    "message": "Проаналізовано $1 записів"
+  },
+  "healthWeakTitle": {
+    "message": "Слабкі паролі ($1)"
+  },
+  "healthNoWeak": {
+    "message": "Слабких паролів не знайдено."
+  },
+  "healthReusedTitle": {
+    "message": "Повторювані паролі ($1 груп)"
+  },
+  "healthNoReused": {
+    "message": "Усі паролі унікальні."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 акаунтів використовують однаковий пароль"
+  },
+  "healthMissing2faTitle": {
+    "message": "Без 2FA ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "Усі облікові записи мають 2FA або ключ доступу."
+  },
+  "healthEditArrow": {
+    "message": "Редагувати →"
+  },
+  "editorNotTotpQr": {
+    "message": "Знайдений QR-код не є кодом 2FA (otpauth)."
+  },
+  "editorNoActiveTab": {
+    "message": "Активну вкладку не знайдено."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Назва"
+  },
+  "editorRemoveFavorite": {
+    "message": "Прибрати з обраного"
+  },
+  "editorAddFavorite": {
+    "message": "Додати до обраного"
+  },
+  "editorUsernameLabel": {
+    "message": "Ім'я користувача"
+  },
+  "editorGeneratePassword": {
+    "message": "Створити пароль"
+  },
+  "editorWebsitesLabel": {
+    "message": "Сайти"
+  },
+  "editorWebsitesHint": {
+    "message": "одна адреса в рядку"
+  },
+  "editorTotpLabel": {
+    "message": "Двофакторна автентифікація"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// або Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "Сканувати QR з екрана"
+  },
+  "editorScanQrPage": {
+    "message": "Сканувати QR-код на сторінці"
+  },
+  "editorPickQrPage": {
+    "message": "або виберіть QR на сторінці / обведіть область навколо"
+  },
+  "editorNotesLabel": {
+    "message": "Нотатки"
+  },
+  "editorAddToVault": {
+    "message": "Додати до сховища"
+  },
+  "filterAll": {
+    "message": "Усі записи"
+  },
+  "filterFav": {
+    "message": "Обране"
+  },
+  "filterTotp": {
+    "message": "Двофакторна автентифікація"
+  },
+  "filterTrash": {
+    "message": "Кошик"
+  },
+  "sortUpdated": {
+    "message": "За зміною"
+  },
+  "sortTitle": {
+    "message": "За назвою"
+  },
+  "sortCreated": {
+    "message": "За створенням"
+  },
+  "relJustNow": {
+    "message": "щойно"
+  },
+  "detailRestore": {
+    "message": "Відновити"
+  },
+  "detailPermanentDelete": {
+    "message": "Видалити назавжди"
+  },
+  "detailMore": {
+    "message": "Більше"
+  },
+  "detailCopyPassword": {
+    "message": "Копіювати пароль"
+  },
+  "detailUsername": {
+    "message": "Ім'я користувача"
+  },
+  "detailPasskey": {
+    "message": "Ключ доступу"
+  },
+  "detailTotp": {
+    "message": "Одноразовий код"
+  },
+  "detailPasswordStrength": {
+    "message": "Надійність пароля"
+  },
+  "detailWebsite": {
+    "message": "Сайт"
+  },
+  "detailOpenInNewTab": {
+    "message": "Відкрити в новій вкладці"
+  },
+  "detailPasswordHistory": {
+    "message": "Історія паролів ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Натисніть, щоб скопіювати"
+  },
+  "detailLastModified": {
+    "message": "Змінено"
+  },
+  "detailCreated": {
+    "message": "Створено"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "Видалити «$1» назавжди?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "Перемістити «$1» до кошика?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "Запис буде видалено назавжди. Цю дію не можна скасувати."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "Запис буде переміщено в кошик; пізніше його можна відновити або видалити назавжди."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "У кошик"
+  },
+  "ctxFillPage": {
+    "message": "Заповнити на сторінці"
+  },
+  "ctxCopyUsername": {
+    "message": "Копіювати ім'я користувача"
+  },
+  "ctxCopyTotp": {
+    "message": "Копіювати код 2FA"
+  },
+  "ctxOpenSite": {
+    "message": "Відкрити сайт"
+  },
+  "vaultNewEntry": {
+    "message": "Новий запис"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Пошук записів"
+  },
+  "vaultMenu": {
+    "message": "Меню"
+  },
+  "vaultDesktopConnected": {
+    "message": "Застосунок підключено"
+  },
+  "vaultLastSync": {
+    "message": "Синхронізація $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Ще не синхронізовано"
+  },
+  "vaultSyncNow": {
+    "message": "Синхронізувати"
+  },
+  "vaultLock": {
+    "message": "Заблокувати"
+  },
+  "vaultSettings": {
+    "message": "Налаштування"
+  },
+  "vaultAutoSubmit": {
+    "message": "Надсилати після заповнення"
+  },
+  "vaultFilterAria": {
+    "message": "Фільтр"
+  },
+  "vaultTagsGroup": {
+    "message": "Теги"
+  },
+  "vaultSortAria": {
+    "message": "Сортування"
+  },
+  "vaultSortTitle": {
+    "message": "Сортування: $1"
+  },
+  "vaultForThisSite": {
+    "message": "Для цього сайту"
+  },
+  "vaultResultsCount": {
+    "message": "Результати · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Немає відповідних записів"
+  },
+  "vaultNoEntries": {
+    "message": "Записів поки немає"
+  },
+  "vaultTabGenerator": {
+    "message": "Створити пароль"
+  },
+  "vaultTabSecurity": {
+    "message": "Безпека"
+  },
+  "vaultGenSubtitle": {
+    "message": "Створюється на вашому пристрої криптографічно випадково"
+  },
+  "vaultSelectEntry": {
+    "message": "Виберіть запис"
+  },
+  "vaultOrAddNew": {
+    "message": "або додайте новий кнопкою +"
+  },
+  "optionsCloseTab": {
+    "message": "Закрити вкладку"
+  },
+  "settingsBackToVault": {
+    "message": "← До сховища"
+  },
+  "settingsTabGeneral": {
+    "message": "Загальні"
+  },
+  "settingsTabSecurity": {
+    "message": "Безпека"
+  },
+  "settingsTabImport": {
+    "message": "Імпорт"
+  },
+  "settingsTabExport": {
+    "message": "Експорт"
+  },
+  "settingsTabStorage": {
+    "message": "Сховище"
+  },
+  "settingsTabDevice": {
+    "message": "Пристрій"
+  },
+  "autoLockNever": {
+    "message": "До блокування вручну (вимк.)"
+  },
+  "autoLock1m": {
+    "message": "1 хвилина"
+  },
+  "autoLock5m": {
+    "message": "5 хвилин"
+  },
+  "autoLock15m": {
+    "message": "15 хвилин"
+  },
+  "autoLock30m": {
+    "message": "30 хвилин"
+  },
+  "autoLock60m": {
+    "message": "60 хвилин"
+  },
+  "clipOff": {
+    "message": "Вимк."
+  },
+  "clip15s": {
+    "message": "15 секунд"
+  },
+  "clip30s": {
+    "message": "30 секунд"
+  },
+  "clip60s": {
+    "message": "60 секунд"
+  },
+  "settingsImportEmpty": {
+    "message": "У файлі не знайдено записів для імпорту."
+  },
+  "settingsImportSuccess": {
+    "message": "Успішно імпортовано $1 записів."
+  },
+  "settingsNewPwTooShort": {
+    "message": "Новий головний пароль має містити щонайменше 12 символів."
+  },
+  "settingsNewPwMismatch": {
+    "message": "Нові паролі не збігаються."
+  },
+  "settingsRekeySuccess": {
+    "message": "Головний пароль оновлено, сховище перешифровано."
+  },
+  "settingsResetMsg": {
+    "message": "Зашифрований кеш і сеанс у браузері буде очищено. Сховище у віддаленому місці (GitHub, GitLab, WebDAV або застосунок) не видаляється; у разі локального сховища записи буде видалено назавжди."
+  },
+  "settingsResetConfirm": {
+    "message": "Скинути пристрій"
+  },
+  "settingsLocalVault": {
+    "message": "Локальне сховище"
+  },
+  "settingsTheme": {
+    "message": "Тема"
+  },
+  "settingsThemeAuto": {
+    "message": "Авто"
+  },
+  "settingsThemeDark": {
+    "message": "Темна"
+  },
+  "settingsThemeLight": {
+    "message": "Світла"
+  },
+  "settingsAutofill": {
+    "message": "Автозаповнення"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Заповнювати дані входу"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Швидко заповнюйте збережені імена й паролі через картку на сторінці."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "Заповнювати 2FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Автоматично пропонувати одноразові коди в полях двофакторної автентифікації."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "Копіювати код 2FA"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "Після заповнення входу копіювати код 2FA в буфер, якщо він є."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Автоматично натискати кнопку входу після заповнення імені й пароля."
+  },
+  "settingsAutoSave": {
+    "message": "Автозбереження"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Пропонувати зберегти й оновити"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Питати про збереження, коли виявлено новий вхід або зміну пароля."
+  },
+  "settingsAutoSuggest": {
+    "message": "Пропозиції паролів"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Пропонувати паролі під час реєстрації"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Показувати картку генератора надійного пароля в полях нового пароля."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Копіювати створений пароль"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Автоматично копіювати в буфер паролі, заповнені генератором на сторінці."
+  },
+  "settingsPasskeys": {
+    "message": "Ключі доступу"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Зберігати ключі доступу"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Пропонувати зберегти в сховищі, коли сайт створює новий ключ доступу."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Вхід за ключем доступу"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Пропонувати вхід одним натисканням за збереженими ключами доступу."
+  },
+  "settingsAppearance": {
+    "message": "Вигляд"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Показувати значки сайтів (favicon)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Показувати значки сайтів із локального кешу браузера."
+  },
+  "settingsPauseListTitle": {
+    "message": "Список паузи"
+  },
+  "settingsPauseListSub": {
+    "message": "Домени, де не працюють автозаповнення, пропозиції й автозбереження"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "Додати домен"
+  },
+  "settingsRemoveHostAria": {
+    "message": "Видалити $1"
+  },
+  "settingsShortcuts": {
+    "message": "Сполучення клавіш"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Не призначено"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Налаштувати сполучення"
+  },
+  "settingsAutoLock": {
+    "message": "Автоблокування"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "Сховище залишається розблокованим, доки ви його не заблокуєте (навіть після закриття браузера)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "Сховище блокується автоматично після заданого часу бездіяльності."
+  },
+  "settingsAutoLockAria": {
+    "message": "Час до автоблокування"
+  },
+  "settingsClipboardClear": {
+    "message": "Очищення буфера обміну"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Скопійовані паролі й коди TOTP видаляються з буфера після закінчення часу."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Час до очищення буфера"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Змінити головний пароль"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Поточний головний пароль"
+  },
+  "settingsNewMasterPw": {
+    "message": "Новий головний пароль"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Новий пароль (повторіть)"
+  },
+  "settingsImportTitle": {
+    "message": "Імпорт з іншого менеджера паролів"
+  },
+  "settingsImportDesc": {
+    "message": "Виберіть файл експорту Proton Pass (CSV або незашифрований JSON), Bitwarden, Chrome / Edge чи Open Password. Коди TOTP і теги імпортуються автоматично."
+  },
+  "settingsChooseFile": {
+    "message": "Вибрати файл (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Експорт сховища ($1 записів)"
+  },
+  "settingsExportDesc": {
+    "message": "Усі записи завантажуються в незашифрованому файлі CSV або JSON. Зберігайте його в надійному місці."
+  },
+  "settingsDownloadCsv": {
+    "message": "Завантажити CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "Завантажити JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Зберігання й синхронізація"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "Сховище можна перенести в GitHub, GitLab, WebDAV, настільний застосунок або локально."
+  },
+  "settingsDangerZone": {
+    "message": "Небезпечна зона"
+  },
+  "settingsResetDesc": {
+    "message": "Очищає локальний кеш і збережену конфігурацію в браузері."
+  },
+  "errMasterPwMin": {
+    "message": "Головний пароль має містити щонайменше 12 символів."
+  },
+  "errLocalOnlyNew": {
+    "message": "Варіант «Цей пристрій» доступний лише під час створення нового сховища."
+  },
+  "errNoWriteAccess": {
+    "message": "Цей обліковий запис не має права запису в сховище."
+  },
+  "errNoWriteAccessNew": {
+    "message": "Цей обліковий запис не має права запису в нове сховище."
+  },
+  "errTargetVaultExists": {
+    "message": "У вибраному місці вже є сховище. Виберіть порожній репозиторій або папку."
+  },
+  "errEntryNotFound": {
+    "message": "Запис не знайдено."
+  },
+  "errTabUrlReadFailed": {
+    "message": "Не вдалося прочитати адресу вкладки. Оновіть сторінку й повторіть спробу."
+  },
+  "errEntrySiteMismatch": {
+    "message": "Цей запис не відповідає адресі поточного сайту."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "З міркувань безпеки автозаповнення працює лише на сторінках HTTPS."
+  },
+  "errPasskeyNotFound": {
+    "message": "Ключ доступу не знайдено."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "Цього ключа доступу немає в списку дозволених сайтом."
+  },
+  "errPageNotAutofillable": {
+    "message": "На цій сторінці не можна заповнити дані."
+  },
+  "errAutoLockRange": {
+    "message": "Має бути 0 (вимк.) або від 1 до 240 хвилин."
+  },
+  "errClipboardRange": {
+    "message": "Має бути 0 (вимк.) або від 10 до 300 секунд."
+  },
+  "errInvalidDomain": {
+    "message": "Введіть правильний домен (наприклад, example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "Цей запис не має 2FA."
+  },
+  "errQrNotFoundInArea": {
+    "message": "У вибраній області QR-код не знайдено."
+  },
+  "errQrCaptureFailed": {
+    "message": "Не вдалося зробити знімок екрана. Натисніть значок розширення й повторіть спробу."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "Не вдалося зробити знімок цієї сторінки (не працює на внутрішніх сторінках Chrome)."
+  },
+  "errQrInvalidImageData": {
+    "message": "Неправильні дані знімка екрана."
+  },
+  "errBackgroundNoResponse": {
+    "message": "Фонова служба не відповідає."
+  },
+  "qrPickerTip": {
+    "message": "Натисніть на QR-код або виділіть область · Esc для скасування"
+  },
+  "vaultDefaultName": {
+    "message": "Особисте"
+  },
+  "errVaultDefaultRemove": {
+    "message": "Перше сховище можна видалити лише скиданням пристрою."
+  },
+  "vaultsTitle": {
+    "message": "Сховища"
+  },
+  "vaultsAdd": {
+    "message": "Додати сховище"
+  },
+  "vaultsAddHint": {
+    "message": "Підключіть ще одне сховище, наприклад командне, у тому самому місці зберігання."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Назва, наприклад Команда"
+  },
+  "vaultsRemove": {
+    "message": "Видалити з цього пристрою"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "Видалити «$NAME$» з цього пристрою? Дані в його сховищі не видаляються.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Перейменувати"
+  },
+  "vaultsNotSetUp": {
+    "message": "Не налаштовано"
+  },
+  "vaultsCancelAdd": {
+    "message": "Скасувати"
+  },
+  "vaultsActive": {
+    "message": "Активне"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "Шукати в усіх сховищах"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "Під час перемикання інші сховища залишаються розблокованими, а дані входу підставляються з усіх розблокованих сховищ."
+  },
+  "inlineSaveLogin": {
+    "message": "Зберегти вхід"
+  },
+  "inlineUpdateLogin": {
+    "message": "Оновити вхід"
+  },
+  "inlineVault": {
+    "message": "Сховище"
+  },
+  "inlinePasswordLabel": {
+    "message": "Пароль"
+  },
+  "inlineMoreOptions": {
+    "message": "Інші параметри"
+  },
+  "vaultsAll": {
+    "message": "Усі"
+  },
+  "vaultsOpen": {
+    "message": "Розблоковано"
+  },
+  "vaultsLocked": {
+    "message": "Заблоковано"
+  },
+  "vaultsCount": {
+    "message": "Записів: $1"
+  },
+  "vaultsSwitchTo": {
+    "message": "Перейти"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Сховища, підключені до цього пристрою. Нові записи потрапляють у сховище за замовчуванням, якщо ви не виберете інше. Кожне сховище має власне місце зберігання й головний пароль; решта налаштувань спільні."
+  },
+  "vaultsBehavior": {
+    "message": "Поведінка"
+  },
+  "vaultsCountDevice": {
+    "message": "Сховищ на пристрої: $1"
+  },
+  "vaultsDefault": {
+    "message": "За замовчуванням"
+  },
+  "vaultsMakeDefault": {
+    "message": "Зробити основним"
+  },
+  "pkSaveTo": {
+    "message": "Зберегти ключ доступу"
+  },
+  "inlineAccount": {
+    "message": "Обліковий запис"
+  },
+  "inlineSite": {
+    "message": "Сайт"
+  },
+  "detailEmail": {
+    "message": "Ел. пошта"
+  },
+  "editorPasskeysLabel": {
+    "message": "Ключі доступу"
+  },
+  "editorPasskeysHint": {
+    "message": "Видалення застосовується після збереження. Щоб додати ключ, відкрийте сайт і створіть ключ доступу в налаштуваннях облікового запису; він збережеться тут автоматично."
+  },
+  "editorPasskeysEmpty": {
+    "message": "У цього облікового запису немає ключів доступу"
+  },
+  "editorPasskeyRemove": {
+    "message": "Видалити ключ доступу"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "Цей ключ доступу більше не працюватиме для $1 через Open Password. Видаліть його також у налаштуваннях облікового запису на сайті."
+  },
+  "editorPasskeyAdd": {
+    "message": "Відкрити сайт, щоб додати ключ доступу"
+  },
+  "emptyVaultTitle": {
+    "message": "Очистити сховище"
+  },
+  "emptyVaultDesc": {
+    "message": "Безповоротно видаляє всі записи сховища, включно з кошиком. Синхронізоване сховище теж очищується."
+  },
+  "emptyVaultButton": {
+    "message": "Очистити…"
+  },
+  "emptyStepWarn": {
+    "message": "Попередження"
+  },
+  "emptyStepName": {
+    "message": "Назва сховища"
+  },
+  "emptyStepPassword": {
+    "message": "Головний пароль"
+  },
+  "emptyWarn1": {
+    "message": "Усі дані входу, нотатки, коди 2FA й ключі доступу в цьому сховищі буде видалено назавжди."
+  },
+  "emptyWarn2": {
+    "message": "Видалення синхронізується зі сховищем, тож інші пристрої й учасники команди теж втратять ці записи."
+  },
+  "emptyWarn3": {
+    "message": "Цю дію не можна скасувати. Спершу експортуйте резервну копію, якщо щось може знадобитися."
+  },
+  "emptyTypeName": {
+    "message": "Щоб продовжити, введіть назву сховища: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Введіть головний пароль сховища $1 для підтвердження."
+  },
+  "emptyNext": {
+    "message": "Далі"
+  },
+  "emptyConfirm": {
+    "message": "Очистити сховище"
+  },
+  "emptyNameMismatch": {
+    "message": "Назва сховища не збігається."
+  },
+  "emptyVaultDone": {
+    "message": "Сховище очищено."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Оновити значки сайтів"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Перезавантажує значки сайтів. Вони беруться з кешу Chrome; якщо значка досі немає, відкрийте сайт один раз."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Значки сайтів оновлено."
+  },
+  "settingsLanguage": {
+    "message": "Мова"
+  },
+  "settingsLanguageDesc": {
+    "message": "Мова інтерфейсу розширення."
+  },
+  "settingsLanguageAuto": {
+    "message": "Автоматично (мова браузера)"
+  }
+}

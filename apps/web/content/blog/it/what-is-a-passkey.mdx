@@ -1,0 +1,39 @@
+---
+title: "Cos'è una passkey e come funziona? Breve guida all'accesso senza password"
+description: "Una passkey ti permette di accedere senza digitare una password e resiste al phishing. Ecco come funziona, perché è più sicura e dove viene salvata."
+date: 2026-11-24
+tags: [passkey, sicurezza, guida]
+---
+
+Le passkey sono un metodo di accesso progettato per sostituire le password. Si basano sullo standard WebAuthn, sostenuto dalla FIDO Alliance e dalle principali aziende tecnologiche, e molti grandi siti le supportano già.
+
+## In breve: cos'è una passkey?
+
+Una passkey è una chiave digitale che usi per un sito **al posto della password**. Non devi digitarla, ricordarla o scriverla da nessuna parte. Quando accedi, il tuo dispositivo ti chiede di confermare con l'impronta digitale, il riconoscimento facciale o il blocco del dispositivo, e la chiave fa il resto.
+
+## Come funziona?
+
+Una passkey utilizza la crittografia a chiave pubblica ed è composta da due parti:
+
+- **La chiave pubblica** viene consegnata al sito. Anche se dovesse trapelare, da sola è inutile.
+- **La chiave privata** resta sul tuo dispositivo o nel tuo gestore di password e non viene mai inviata al sito.
+
+Quando accedi, il sito invia una "sfida", il tuo dispositivo la firma con la chiave privata e il sito verifica la firma con la chiave pubblica. Poiché non esiste alcun segreto condiviso, un attaccante che ruba il database del sito non può comunque accedere al posto tuo.
+
+## Perché è più sicura di una password?
+
+1. **Resistente al phishing:** una passkey funziona solo sul dominio per cui è stata creata. Non puoi consegnarla a un sito falso "per sbaglio".
+2. **Impossibile da indovinare:** nulla al suo interno è stato inventato da una persona.
+3. **Mai riutilizzata:** viene creata una chiave distinta per ogni sito.
+
+<Callout>
+Le passkey sono molto più sicure delle password, ma non tutti i siti le supportano ancora. Per un po' continueremo a usare entrambe fianco a fianco.
+</Callout>
+
+## Dove vengono salvate le mie passkey?
+
+Dipende dall'app che usi. Open Password crea passkey, le usa per accedere e le conserva accanto alle tue password nella stessa cassaforte. La cassaforte è cifrata sul tuo dispositivo e vive dove scegli tu: nel browser, in un repository GitHub o GitLab privato, sul tuo server WebDAV o nell'app desktop.
+
+## In sintesi
+
+Una passkey è un modo per accedere senza password e resistente al phishing. Passare alle passkey sui siti che le supportano è uno dei modi più semplici per rendere più sicuri i tuoi account.

@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Saugojimas",
+  "menuIntro": "Kur laikyti saugyklą, pasirenkate jūs.",
+  "metaTitle": "Pasirinkite, kur laikyti savo saugyklą | Open Password",
+  "metaDescription": "Open Password gali laikyti jūsų saugyklą šioje naršyklėje, jūsų privačioje GitHub arba GitLab repozitorijoje, jūsų WebDAV serveryje, pavyzdžiui, Nextcloud ar Synology, arba kompiuterio programoje.",
+  "h1": "Kur laikyti saugyklą, pasirenkate jūs.",
+  "lead": "Kad ir ką pasirinktumėte, ten keliauja tik užšifruoti failai.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "Šioje naršyklėje",
+      "short": "Niekur neišsiunčiama. Saugykla lieka šioje naršyklėje.",
+      "metaTitle": "Laikykite saugyklą naršyklėje | Open Password",
+      "metaDescription": "Open Password gali laikyti jūsų saugyklą tik šioje naršyklėje. Saugykla niekur nesiunčiama ir lieka užšifruota jūsų įrenginyje.",
+      "h1": "Jūsų saugykla, tik šioje naršyklėje.",
+      "lead": "Paprasčiausias variantas: jūsų saugykla niekur nekeliauja ir lieka šioje naršyklėje, užšifruota.",
+      "sections": [
+        {
+          "h": "Nieko nereikia nustatinėti",
+          "p": "Jums nereikia atskiros paskyros, repozitorijos ar serverio. Įdiegus plėtinį ir nustačius pagrindinį slaptažodį, saugykla sukuriama šioje naršyklėje."
+        },
+        {
+          "h": "Kam tai skirta?",
+          "p": "Jei dirbate viename kompiuteryje ir vienoje naršyklėje, tai yra paprasčiausias pasirinkimas."
+        },
+        {
+          "h": "Vėliau galite perkelti",
+          "p": "Jei vėliau norėsite naudoti savo saugyklą kituose įrenginiuose, galite ją eksportuoti ir pereiti prie kitos saugojimo vietos."
+        }
+      ],
+      "faq": [
+        [
+          "Ar naršyklėje esanti saugykla sinchronizuojama su kitais įrenginiais?",
+          "Pasirinkus šį būdą, saugykla lieka tik šioje naršyklėje. Keliems įrenginiams galite pasirinkti repozitoriją arba WebDAV serverį."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub arba GitLab",
+      "short": "Laikykite ją savo privačioje repozitorijoje.",
+      "metaTitle": "Laikykite slaptažodžių saugyklą GitHub arba GitLab | Open Password",
+      "metaDescription": "Open Password gali laikyti jūsų saugyklą jūsų privačioje GitHub arba GitLab repozitorijoje. Į repozitoriją siunčiami tik užšifruoti failai.",
+      "h1": "Jūsų saugykla, jūsų pačių repozitorijoje.",
+      "lead": "Laikykite savo saugyklą savo privačioje GitHub arba GitLab repozitorijoje. Ten siunčiami tik užšifruoti failai.",
+      "sections": [
+        {
+          "h": "Vieta, kuria jau naudojatės",
+          "p": "Daugelis kūrėjų jau naudojasi GitHub arba GitLab. Laikydami saugyklą privačioje repozitorijoje galite perkelti ją tarp įrenginių nepasikliaudami atskira tarnyba."
+        },
+        {
+          "h": "Repozitorijoje – tik užšifruoti failai",
+          "p": "Viskas, kas siunčiama į repozitoriją, pirmiausia užšifruojama jūsų įrenginyje. Net ir prieigos prie repozitorijos turintis asmuo negali perskaityti jos turinio."
+        },
+        {
+          "h": "Įsitikinkite, kad repozitorija yra privati",
+          "p": "Nors failai ir užšifruoti, rekomenduojame savo saugyklą laikyti privačioje repozitorijoje."
+        }
+      ],
+      "faq": [
+        [
+          "Ar kas nors, turintis prieigą prie repozitorijos, gali matyti mano slaptažodžius?",
+          "Ne. Į repozitoriją siunčiami tik jūsų įrenginyje AES-256-GCM užšifruoti failai."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "Jūsų WebDAV serveris",
+      "short": "Jūsų pačių serveryje, pavyzdžiui, Nextcloud arba Synology.",
+      "metaTitle": "Laikykite slaptažodžių saugyklą Nextcloud arba Synology | Open Password",
+      "metaDescription": "Open Password gali laikyti jūsų saugyklą jūsų WebDAV serveryje, pavyzdžiui, Nextcloud arba Synology. Į serverį siunčiami tik užšifruoti failai.",
+      "h1": "Jūsų saugykla, jūsų pačių serveryje.",
+      "lead": "Naudokite savo WebDAV serverį, pavyzdžiui, Nextcloud arba Synology. Jūsų saugykla lieka visiškai jūsų kontrolėje.",
+      "sections": [
+        {
+          "h": "Kas yra WebDAV?",
+          "p": "WebDAV yra plačiai paplitęs standartas failams skaityti ir rašyti serveryje. Jį palaiko daugelis sistemų, įskaitant Nextcloud ir Synology."
+        },
+        {
+          "h": "Jūsų įranga, jūsų taisyklės",
+          "p": "Jūsų saugykla lieka jūsų pačių serveryje, todėl nepriklausote nuo trečiosios įmonės infrastruktūros."
+        },
+        {
+          "h": "Serveryje – tik užšifruoti failai",
+          "p": "Net ir į jūsų pačių serverį viskas, kas siunčiama, pirmiausia užšifruojama jūsų įrenginyje."
+        }
+      ],
+      "faq": [
+        [
+          "Su kuriais WebDAV serveriais tai veikia?",
+          "Su serveriais, kurie palaiko WebDAV, pavyzdžiui, Nextcloud ir Synology."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Kompiuterio programa",
+      "short": "Laikykite ją savo kompiuterio programoje.",
+      "metaTitle": "Slaptažodžių saugykla kompiuteryje | Open Password",
+      "metaDescription": "Open Password gali laikyti jūsų saugyklą kompiuterio programoje jūsų kompiuteryje. Saugykla lieka užšifruota jūsų įrenginyje.",
+      "h1": "Jūsų saugykla, jūsų kompiuteryje.",
+      "lead": "Laikykite savo saugyklą Open Password kompiuterio programoje savo kompiuteryje.",
+      "sections": [
+        {
+          "h": "Jūsų kompiuteryje, užšifruota",
+          "p": "Kompiuterio programa saugo jūsų saugyklą jūsų kompiuteryje. Kaip visada, saugykla užšifruojama jūsų įrenginyje."
+        },
+        {
+          "h": "Nepriklausoma nuo naršyklės",
+          "p": "Jūsų saugykla nėra pririšta prie vienos naršyklės. Ji laikoma programoje jūsų kompiuteryje."
+        },
+        {
+          "h": "Šalia kitų jūsų saugyklų",
+          "p": "Kompiuterio saugyklą galite naudoti kartu su saugyklomis, laikomomis kitose saugojimo vietose."
+        }
+      ],
+      "faq": [
+        [
+          "Ar kompiuterio programa ką nors kainuoja?",
+          "Ne. Open Password yra nemokama ir atvirojo kodo."
+        ]
+      ]
+    }
+  ]
+}

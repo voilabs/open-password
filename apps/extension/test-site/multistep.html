@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <title>Çok adımlı giriş · OP Test</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" src="common.js"></script>
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1>Çok adımlı giriş</h1>
+    <p class="sub">Google/Microsoft gibi: önce e-posta, <b>İleri</b>'den sonra aynı sayfada şifre adımı. Form etiketi yok. Sayfada bir de gizli <code>hiddenPassword</code> tuzak alanı var — eklenti oraya yazmamalı.</p>
+
+    <!-- Tuzak: Google'ın e-posta adımındaki gizli şifre alanının benzeri -->
+    <input type="password" name="hiddenPassword" tabindex="-1" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px" />
+
+    <div id="step1">
+      <label for="email">E-posta</label>
+      <input id="email" type="email" name="identifier" autocomplete="username" />
+      <div class="row mt">
+        <button class="link" type="button" id="forgot">E-postanızı mı unuttunuz?</button>
+        <span style="flex:1"></span>
+        <button class="primary" type="button" id="next"><span>İleri</span></button>
+      </div>
+    </div>
+
+    <div id="step2" class="hidden">
+      <p class="sub" style="margin:0 0 4px">Hoş geldin, <b id="who"></b></p>
+      <label for="pw">Şifre</label>
+      <input id="pw" type="password" name="Passwd" autocomplete="current-password" />
+      <div class="row mt">
+        <button class="link" type="button" id="back">Geri</button>
+        <span style="flex:1"></span>
+        <button class="primary" type="button" id="signin">Giriş yap</button>
+      </div>
+    </div>
+  </div>
+  <div class="card"><h2>Olaylar</h2><div id="log"></div></div>
+</main>
+<script type="module">
+  import { log, signedIn } from './common.js';
+  const $ = (id) => document.getElementById(id);
+  const trap = document.querySelector('[name=hiddenPassword]');
+
+  $('forgot').onclick = () => log('“E-postanızı mı unuttunuz?” tıklandı — otomatik gönderme buna BASMAMALI', false);
+  $('back').onclick = () => log('“Geri” tıklandı — otomatik gönderme buna BASMAMALI', false);
+  $('email').addEventListener('input', () => log(`E-posta girildi: ${$('email').value}`));
+
+  $('next').onclick = () => {
+    if (!$('email').value) return log('İleri: e-posta boş', false);
+    log('İleri tıklandı → şifre adımı yükleniyor…', true);
+    $('next').disabled = true;
+    setTimeout(() => {
+      $('who').textContent = $('email').value;
+      $('step1').classList.add('hidden');
+      $('step2').classList.remove('hidden');
+      log('Şifre adımı göründü — eklenti şifreyi kendisi doldurmalı');
+    }, 700);
+  };
+  $('pw').addEventListener('input', () => log(`Şifre girildi (${$('pw').value.length} karakter)`, true));
+  $('signin').onclick = () => {
+    if (trap.value) log(`HATA: gizli tuzak alana yazıldı (${trap.value.length} karakter)`, false);
+    if (!$('pw').value) return log('Giriş: şifre boş', false);
+    log('Giriş yap tıklandı', true);
+    signedIn('çok adımlı giriş', $('email').value, `Şifre uzunluğu: ${$('pw').value.length}\nTuzak alan: ${trap.value ? 'DOLDURULDU ❌' : 'boş ✅'}`);
+  };
+</script>
+</body>
+</html>

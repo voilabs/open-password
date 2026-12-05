@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Značajke",
+  "menuIntro": "Lozinke, pristupni ključevi i 2FA kodovi u jednom trezoru.",
+  "metaTitle": "Značajke | Open Password upravitelj lozinki",
+  "metaDescription": "Automatsko ispunjavanje, pristupni ključevi, 2FA kodovi, generator lozinki, zdravlje lozinki i više trezora. Sve značajke Open Passworda na jednoj stranici.",
+  "h1": "Sve u jednom trezoru.",
+  "lead": "Open Password čuva vaše lozinke, pristupne ključeve i 2FA kodove u jednom trezoru i ispunjava ih umjesto vas kad se prijavljujete na stranice.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Automatsko ispunjavanje",
+      "short": "Ispunjava vaš račun na stranicama za prijavu jednim dodirom.",
+      "metaTitle": "Automatsko ispunjavanje lozinki | Open Password",
+      "metaDescription": "Open Password ispunjava vaš račun malom karticom na stranicama za prijavu i predlaže spremanje novih prijava. Radi u Chromeu, Edgeu, Braveu, na Androidu i iOS-u.",
+      "h1": "Neka se prijave same ispunjavaju.",
+      "lead": "Kad dođete na stranicu za prijavu, otvori se mala kartica. Odaberete svoj račun, a Open Password obavlja ostalo.",
+      "sections": [
+        {
+          "h": "Mala kartica na stranicama za prijavu",
+          "p": "Kad se želite prijaviti na stranicu, Open Password u maloj kartici prikazuje podudarajuće račune iz vašeg trezora. Kad odaberete jedan, polja korisničkog imena i lozinke ispunjavaju se umjesto vas, pa nema potrebe za kopiranjem i lijepljenjem lozinke."
+        },
+        {
+          "h": "Predlaže spremanje novih prijava",
+          "p": "Kad se prijavite na stranicu koja nije u vašem trezoru, Open Password predlaže spremanje prijave. Vaš se trezor sam puni usput."
+        },
+        {
+          "h": "U pregledniku i na telefonu",
+          "p": "Automatsko ispunjavanje radi u proširenju za Chrome, Edge i Brave. Aplikacija za Android i iOS povezuje se s automatskim ispunjavanjem vašeg telefona, pa isti trezor koristite i u aplikacijama."
+        }
+      ],
+      "faq": [
+        [
+          "U kojim preglednicima radi automatsko ispunjavanje?",
+          "Postoji proširenje za preglednike Chrome, Edge i Brave."
+        ],
+        [
+          "Radi li automatsko ispunjavanje i na telefonu?",
+          "Da. Aplikacija za Android i iOS povezuje se s automatskim ispunjavanjem vašeg telefona."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Pristupni ključevi",
+      "short": "Stvara pristupne ključeve i prijavljuje se njima.",
+      "metaTitle": "Upravitelj pristupnih ključeva | Open Password",
+      "metaDescription": "Open Password stvara pristupne ključeve i prijavljuje se njima. Vaši pristupni ključevi nalaze se u istom trezoru kao i vaše lozinke, šifrirani na vašem uređaju.",
+      "h1": "Prijava bez lozinke, isti trezor.",
+      "lead": "Open Password stvara pristupne ključeve i prijavljuje se njima. Vaši pristupni ključevi stoje uz vaše lozinke, uz isto šifriranje.",
+      "sections": [
+        {
+          "h": "Što je pristupni ključ?",
+          "p": "Pristupni ključ je ključ koji vam omogućuje prijavu bez upisivanja lozinke. Umjesto lozinke, stranici dokazujete tko ste pomoću ključa pohranjenog na vašem uređaju, pa se ne može pogoditi ni ponovno upotrijebiti na drugoj stranici."
+        },
+        {
+          "h": "Stvorite, spremite, prijavite se",
+          "p": "Na stranici koja podržava pristupne ključeve, Open Password može stvoriti novi pristupni ključ i koristiti ga za buduće prijave. Pristupni ključ sprema se u vaš trezor, pa nije vezan uz jedan uređaj."
+        },
+        {
+          "h": "Isto šifriranje kao i ostatak trezora",
+          "p": "Pristupni ključevi šifriraju se na vašem uređaju, baš kao i lozinke. Gdje god čuvali trezor, tamo idu samo šifrirane datoteke."
+        }
+      ],
+      "faq": [
+        [
+          "Gdje se pohranjuju moji pristupni ključevi?",
+          "U trezoru koji ste odabrali, šifrirani na vašem uređaju: u pregledniku, privatnom repozitoriju, na vlastitom poslužitelju ili u desktop aplikaciji."
+        ],
+        [
+          "Moram li izbrisati lozinku da bih koristio pristupni ključ?",
+          "Ne. U istom trezoru možete čuvati i lozinku i pristupni ključ."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "2FA kodovi",
+      "short": "Sprema dvofaktorske kodove i dodaje ih iz QR koda.",
+      "metaTitle": "Upravitelj 2FA kodova i autentifikator | Open Password",
+      "metaDescription": "Open Password sprema kodove dvofaktorske autentifikacije (2FA) i može ih dodati izravno iz QR koda na stranici. Vaši kodovi nalaze se u istom trezoru kao i lozinke.",
+      "h1": "Svi vaši 2FA kodovi u jednom trezoru.",
+      "lead": "Open Password sprema vaše kodove dvofaktorske autentifikacije i može ih dodati čak i iz QR koda na stranici.",
+      "sections": [
+        {
+          "h": "Što je dvofaktorska autentifikacija?",
+          "p": "Dvofaktorska autentifikacija (2FA) uz lozinku traži i drugi dokaz: obično šesteroznamenkasti kod koji se mijenja svakih 30 sekundi. Čak i ako vam lozinka bude ukradena, nitko ne može ući u vaš račun bez tog koda."
+        },
+        {
+          "h": "Dodavanje iz QR koda u jednom koraku",
+          "p": "Kad stranica tijekom postavljanja 2FA prikaže QR kod, Open Password ga može pročitati sa stranice i dodati. Ne morate vaditi telefon i skenirati ga zasebnom aplikacijom."
+        },
+        {
+          "h": "Uz vašu lozinku",
+          "p": "Vaši 2FA kodovi nalaze se uz odgovarajući račun i zaštićeni su istim šifriranjem. Zdravlje lozinki pronalazi i račune koji nemaju uključen 2FA."
+        }
+      ],
+      "faq": [
+        [
+          "Je li sigurno čuvati 2FA kodove na istom mjestu kao i lozinke?",
+          "Trezor je šifriran algoritmom AES-256-GCM pomoću ključa izvedenog iz vaše glavne lozinke, a vaša glavna lozinka nikad ne napušta vaš uređaj."
+        ],
+        [
+          "Kako dodati QR kod?",
+          "Tijekom postavljanja 2FA, Open Password može izravno pročitati QR kod prikazan na stranici."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Generator lozinki",
+      "short": "Predlaže jake lozinke u obrascima za registraciju.",
+      "metaTitle": "Generator jakih lozinki | Open Password",
+      "metaDescription": "Open Password predlaže jake lozinke koje se ne mogu pogoditi u obrascima za registraciju i sprema ih u vaš trezor. Korištenje različite lozinke za svaku stranicu postaje jednostavno.",
+      "h1": "Nova lozinka za svaku stranicu.",
+      "lead": "U obrascima za registraciju Open Password predlaže jaku lozinku. Ne morate je pamtiti. Pamti je vaš trezor.",
+      "sections": [
+        {
+          "h": "Zašto različita lozinka za svaku stranicu?",
+          "p": "Ako istu lozinku koristite na više stranica, curenje podataka na jednoj stranici izlaže i vaše ostale račune. Zasebna nasumična lozinka za svaku stranicu prekida taj lanac."
+        },
+        {
+          "h": "Prijedlog prilikom registracije",
+          "p": "Kad stvarate račun na stranici, Open Password u polju za lozinku predlaže jaku lozinku. Kad je prihvatite, ispunjava se u obrazac i sprema u vaš trezor."
+        },
+        {
+          "h": "Jedina lozinka koju trebate zapamtiti",
+          "p": "Sve te nasumične lozinke ostaju u vašem trezoru. Jedino što trebate držati u glavi jest vaša glavna lozinka."
+        }
+      ],
+      "faq": [
+        [
+          "Mogu li promijeniti predloženu lozinku?",
+          "Da. Ne morate upotrijebiti prijedlog. Možete spremiti bilo koju lozinku koju želite."
+        ],
+        [
+          "Postavlja li generator i moju glavnu lozinku?",
+          "Ne. Glavnu lozinku birate sami i ona se ne sprema nigdje."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Zdravlje lozinki",
+      "short": "Pronalazi slabe, ponovno korištene lozinke i račune bez 2FA.",
+      "metaTitle": "Provjera sigurnosti lozinki | Open Password",
+      "metaDescription": "Open Password pronalazi slabe i ponovno korištene lozinke u vašem trezoru te račune bez 2FA. Pokazuje koji račun najprije treba ojačati.",
+      "h1": "Pronađite slabe karike.",
+      "lead": "Open Password pronalazi slabe i ponovno korištene lozinke u vašem trezoru te račune koji nemaju 2FA.",
+      "sections": [
+        {
+          "h": "Slabe lozinke",
+          "p": "Kratke ili lako pogodive lozinke prve su koje napadači isprobavaju. Zdravlje lozinki ih popisuje, a vi ih možete zamijeniti jakima iz generatora lozinki."
+        },
+        {
+          "h": "Ponovno korištene lozinke",
+          "p": "Korištenje iste lozinke na više računa širi jedno curenje na mnoge od njih. Zdravlje lozinki zajedno prikazuje račune koji dijele istu lozinku."
+        },
+        {
+          "h": "Računi bez 2FA",
+          "p": "Računi s isključenom dvofaktorskom autentifikacijom izloženi su čim se lozinka ukrade. Zdravlje lozinki označava i te račune."
+        }
+      ],
+      "faq": [
+        [
+          "Šalje li provjera moje lozinke na poslužitelj?",
+          "Iza Open Passworda nema poslužitelja. Vaš se trezor šifrira na vašem uređaju."
+        ],
+        [
+          "Što trebam učiniti nakon provjere?",
+          "Najbolji početak je promijeniti lozinku na navedenim računima i, gdje god je moguće, uključiti 2FA."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Više trezora",
+      "short": "Čuvajte osobni i timski trezor jedan uz drugog.",
+      "metaTitle": "Osobni i timski trezori | Open Password",
+      "metaDescription": "Open Password čuva više trezora jedan uz drugog, primjerice osobni trezor i timski trezor. Svaki trezor živi u vlastitoj pohrani.",
+      "h1": "Osobni trezor, timski trezor.",
+      "lead": "Čuvajte više trezora jedan uz drugog. Svaki živi u vlastitoj pohrani, odvojeno od ostalih.",
+      "sections": [
+        {
+          "h": "Držite ih odvojeno, koristite ih zajedno",
+          "p": "Stvorite zaseban trezor kako biste poslovne račune odvojili od osobnih. Sve ih koristite iz iste aplikacije, ali se nikad ne miješaju."
+        },
+        {
+          "h": "Svaki trezor u vlastitoj pohrani",
+          "p": "Vaš osobni trezor može ostati u ovom pregledniku dok vaš timski trezor živi u dijeljenom GitHub repozitoriju ili na WebDAV poslužitelju. Sami odlučujete gdje svaki trezor živi."
+        },
+        {
+          "h": "Isto šifriranje",
+          "p": "Koji god trezor bio u pitanju, sve što se šalje u pohranu najprije se šifrira na vašem uređaju."
+        }
+      ],
+      "faq": [
+        [
+          "Koliko trezora mogu imati?",
+          "Možete držati više trezora jedan uz drugog, svaki u vlastitoj pohrani."
+        ],
+        [
+          "Kako mogu dijeliti timski trezor?",
+          "Čuvajte timski trezor u pohrani kojoj vaš tim može pristupiti, primjerice u privatnom GitHub ili GitLab repozitoriju."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Uvoz i izvoz",
+      "short": "Prijeđite s Bitwardena, Proton Passa, Chromea i Edgea.",
+      "metaTitle": "Uvoz i izvoz lozinki | Open Password",
+      "metaDescription": "Open Password uvozi iz Bitwardena, Proton Passa, Chromea i Edgea, a izvozi kao CSV ili JSON. Promjena upravitelja lozinki traje nekoliko minuta.",
+      "h1": "Prelazak traje jednu minutu.",
+      "lead": "Open Password uvozi iz Bitwardena, Proton Passa, Chromea i Edgea, a izvozi kao CSV ili JSON.",
+      "sections": [
+        {
+          "h": "Podržani izvori",
+          "p": "Datoteku koju ste izvezli iz Bitwardena, Proton Passa, Chromea ili Edgea možete unijeti u Open Password. Za svaki izvor napisali smo poseban vodič za prelazak."
+        },
+        {
+          "h": "Niste vezani uz jednu aplikaciju",
+          "p": "Svoj trezor u svakom trenutku možete izvesti kao CSV ili JSON. Vaši su podaci uvijek u vašim rukama."
+        },
+        {
+          "h": "Pripazite na izvezenu datoteku",
+          "p": "Izvezene datoteke obično nisu šifrirane. Ne zaboravite izbrisati datoteku čim uvoz završi."
+        }
+      ],
+      "faq": [
+        [
+          "Iz kojih aplikacija mogu uvesti podatke?",
+          "Bitwarden, Proton Pass, Chrome i Edge."
+        ],
+        [
+          "U koje formate mogu izvesti podatke?",
+          "CSV ili JSON."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM e PBKDF2: como funciona a cifragem que protege o seu cofre"
+description: "Como a sua palavra-passe mestra se transforma numa chave, para que servem as 600.000 iterações e como o AES-256-GCM protege o seu cofre, explicado em linguagem simples."
+date: 2026-11-03
+tags: [cifragem, segurança, técnico]
+---
+
+Os gestores de palavras-passe são muitas vezes promovidos com expressões como "cifragem de nível militar", explicando pouco sobre o que isso significa. Eis como o Open Password protege o seu cofre, em dois passos: primeiro é derivada uma chave e depois o cofre é cifrado.
+
+## Passo 1: transformar a palavra-passe mestra numa chave (PBKDF2)
+
+A sua palavra-passe mestra não é usada diretamente como chave de cifragem. É primeiro convertida numa chave através de um algoritmo chamado PBKDF2. O PBKDF2 repete deliberadamente este cálculo **muitas vezes**; no Open Password, esse número é de **600.000 iterações**.
+
+Porquê tantas? Se um atacante obtiver o ficheiro do seu cofre, a única coisa que pode fazer é tentar adivinhar a sua palavra-passe mestra. Com 600.000 iterações de trabalho por tentativa, o número de palpites que consegue fazer por segundo cai drasticamente. Para si, trata-se de um atraso demasiado curto para notar quando abre o cofre.
+
+<Callout>
+A OWASP recomenda pelo menos 600.000 iterações para PBKDF2-HMAC-SHA256. As iterações abrandam um ataque, mas não conseguem salvar uma palavra-passe mestra fraca por si só; a sua palavra-passe mestra continua a precisar de ser longa.
+</Callout>
+
+## Passo 2: cifrar o cofre (AES-256-GCM)
+
+Com a chave derivada, o cofre é cifrado com **AES-256-GCM**:
+
+- **AES** é a norma de cifragem mais utilizada no mundo.
+- **256** é o comprimento da chave (256 bits). Com o que sabemos hoje, quebrá-la por força bruta não é praticável.
+- O modo **GCM**, além de cifrar os dados, **também verifica se foram alterados**. Se alguém adulterar o cofre cifrado, isso é detetado quando o abrir.
+
+## Tudo acontece no seu dispositivo
+
+Ambos os passos acontecem no seu dispositivo. Apenas ficheiros cifrados seguem para o armazenamento, quer seja o seu navegador, o GitHub ou o seu próprio servidor. A sua palavra-passe mestra nunca sai do seu dispositivo e não fica guardada em lado nenhum.
+
+## Resumo
+
+O PBKDF2 torna lento adivinhar a sua palavra-passe mestra, e o AES-256-GCM torna o seu cofre ilegível e sensível a adulterações. Em conjunto, garantem que ninguém além de si o consegue abrir.

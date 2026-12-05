@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "Edita"
+  },
+  "genLength": {
+    "message": "Longitud"
+  },
+  "settingsHeading": {
+    "message": "Configuració"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Gestor de contrasenyes de coneixement zero al client amb sincronització GitHub i TOTP."
+  },
+  "cmdOpenPopup": {
+    "message": "Obre Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "Emplena automàticament a la pestanya activa"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Configuració"
+  },
+  "cancel": {
+    "message": "Cancel·la"
+  },
+  "ok": {
+    "message": "D’acord"
+  },
+  "close": {
+    "message": "Tanca"
+  },
+  "closeWithEsc": {
+    "message": "Tanca (Esc)"
+  },
+  "show": {
+    "message": "Mostra"
+  },
+  "hide": {
+    "message": "Amaga"
+  },
+  "copy": {
+    "message": "Copia"
+  },
+  "copied": {
+    "message": "Copiat"
+  },
+  "save": {
+    "message": "Desa"
+  },
+  "update": {
+    "message": "Actualitza"
+  },
+  "edit": {
+    "message": "Edita"
+  },
+  "delete": {
+    "message": "Suprimeix"
+  },
+  "reset": {
+    "message": "Restableix"
+  },
+  "unlock": {
+    "message": "Desbloqueja"
+  },
+  "fill": {
+    "message": "Emplena"
+  },
+  "signIn": {
+    "message": "Inicia sessió"
+  },
+  "useThisPassword": {
+    "message": "Usa aquesta contrasenya"
+  },
+  "regenerate": {
+    "message": "Regenera"
+  },
+  "excludeAmbiguous": {
+    "message": "Sense caràcters ambigus"
+  },
+  "passwordStrengthAria": {
+    "message": "Seguretat de la contrasenya: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Molt feble"
+  },
+  "strengthWeak": {
+    "message": "Feble"
+  },
+  "strengthMedium": {
+    "message": "Mitjana"
+  },
+  "strengthStrong": {
+    "message": "Forta"
+  },
+  "strengthVeryStrong": {
+    "message": "Molt forta"
+  },
+  "entropyBits": {
+    "message": "~$1 bits"
+  },
+  "inlineNoFields": {
+    "message": "No s'han trobat camps per omplir en aquesta pàgina."
+  },
+  "inlineFilled": {
+    "message": "Emplenat"
+  },
+  "inlineTotpCopied": {
+    "message": "S'ha copiat el codi 2FA al porta-retalls"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · desbloqueja"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 comptes"
+  },
+  "inlineNoUsername": {
+    "message": "(sense nom d'usuari)"
+  },
+  "inlineHideForSession": {
+    "message": "No mostris per a $1 en aquesta sessió"
+  },
+  "inlineOtherAccounts": {
+    "message": "Altres comptes ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "S'ha actualitzat la contrasenya"
+  },
+  "inlineSavedToVault": {
+    "message": "Desat a la caixa forta"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Vols actualitzar la contrasenya?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Vols desar la contrasenya?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Contrasenya mestra per desar"
+  },
+  "inlineNeverOnSite": {
+    "message": "Mai en aquest lloc"
+  },
+  "inlineNotNow": {
+    "message": "Ara no"
+  },
+  "genNoPasswordField": {
+    "message": "No s'ha trobat el camp de contrasenya."
+  },
+  "genTitle": {
+    "message": "Suggeriment de contrasenya segura"
+  },
+  "genSubCopy": {
+    "message": "Omple, copia al porta-retalls i desa en registrar-te"
+  },
+  "genSubNoCopy": {
+    "message": "Omple i desa en registrar-te"
+  },
+  "genUsePasswordTitle": {
+    "message": "Utilitza aquesta contrasenya"
+  },
+  "genFilled": {
+    "message": "Omplert"
+  },
+  "genFilledAndCopied": {
+    "message": "Omplert i copiat"
+  },
+  "genUse": {
+    "message": "Utilitza"
+  },
+  "otpClickToFill": {
+    "message": "Fes clic per omplir"
+  },
+  "otpNoCodeField": {
+    "message": "No s'ha trobat el camp del codi en aquesta pàgina."
+  },
+  "otpFilled": {
+    "message": "S'ha omplert el codi"
+  },
+  "otpTitle": {
+    "message": "Codi d'autenticació en dos passos"
+  },
+  "otpMasterPwToView": {
+    "message": "Contrasenya mestra per veure el codi"
+  },
+  "pkSavedToVault": {
+    "message": "S'ha desat la clau d'accés a la caixa forta"
+  },
+  "pkSignedIn": {
+    "message": "Has iniciat la sessió amb una clau d'accés"
+  },
+  "pkSavePrompt": {
+    "message": "Vols desar la clau d'accés?"
+  },
+  "pkSignInTitle": {
+    "message": "Inicia la sessió amb una clau d'accés"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · caixa bloquejada"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Contrasenya mestra"
+  },
+  "pkSaveDescription": {
+    "message": "La clau d'accés es xifra, es desa a la caixa forta i se sincronitza entre tots els teus dispositius."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Utilitza un altre dispositiu"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "No hi ha cap clau d'accés per a aquest lloc a la caixa forta."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Utilitza un altre dispositiu o una clau de seguretat"
+  },
+  "totpSecondsLeft": {
+    "message": "Queden $1 s"
+  },
+  "totpSecondsShort": {
+    "message": "$1 s"
+  },
+  "totpCopyCode": {
+    "message": "Copia el codi 2FA"
+  },
+  "storageLocalTitle": {
+    "message": "Aquest dispositiu"
+  },
+  "storageLocalSub": {
+    "message": "Sense sincronització"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Repositori privat"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / servidor propi"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Escriptori"
+  },
+  "storageDesktopSub": {
+    "message": "Sincronització amb servidor local"
+  },
+  "storageLocalNotice": {
+    "message": "La caixa forta només es desa xifrada en aquest navegador. No se sincronitza amb altres dispositius; esborrar les dades del navegador eliminarà la caixa forta."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Repositori privat"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Testimoni detallat"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: lectura i escriptura"
+  },
+  "storageBranchLabel": {
+    "message": "Branca"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "URL de GitLab"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Projecte privat"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Testimoni d'accés al projecte"
+  },
+  "storageGitlabTokenHint": {
+    "message": "abast api, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "URL de la carpeta"
+  },
+  "storageUsernameLabel": {
+    "message": "Nom d'usuari"
+  },
+  "storagePasswordLabel": {
+    "message": "Contrasenya"
+  },
+  "storageWebdavPassHint": {
+    "message": "preferiblement una contrasenya d'aplicació"
+  },
+  "storageDesktopNotice": {
+    "message": "Continua funcionant amb la memòria cau local xifrada quan l'aplicació d'escriptori està tancada; se sincronitza automàticament en obrir-la."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "URL del servidor local"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Testimoni d'emparellament"
+  },
+  "storageOptionalHint": {
+    "message": "opcional"
+  },
+  "storageCurrentBadge": {
+    "message": "Actual"
+  },
+  "storageOriginDenied": {
+    "message": "S’ha denegat el permís d’accés per a $1."
+  },
+  "storageChangeTitle": {
+    "message": "Canvia l'emmagatzematge"
+  },
+  "storageCurrentLabel": {
+    "message": "Actual:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Moure la caixa a $1?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "La sincronització es desactivarà; la caixa forta només quedarà en aquest dispositiu. La còpia xifrada de l'emmagatzematge antic no s'esborrarà."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Totes les entrades xifrades es pujaran al nou emmagatzematge. La còpia antiga no s'esborrarà; hauràs de connectar els altres dispositius al nou emmagatzematge."
+  },
+  "storageMoveAction": {
+    "message": "Mou"
+  },
+  "storageMasterPwHint": {
+    "message": "per confirmar"
+  },
+  "storageMoving": {
+    "message": "S'està movent…"
+  },
+  "storageMoveButton": {
+    "message": "Mou la caixa forta"
+  },
+  "resetDeviceTitle": {
+    "message": "Vols restablir aquest dispositiu?"
+  },
+  "resetDeviceMsg": {
+    "message": "S'esborraran la memòria cau local i la configuració d'aquest dispositiu. La caixa forta de l'emmagatzematge remot no es veu afectada; et pots tornar a connectar amb la mateixa configuració i contrasenya mestra."
+  },
+  "vaultLocked": {
+    "message": "Caixa bloquejada"
+  },
+  "desktopOnline": {
+    "message": "● Servidor d'escriptori connectat"
+  },
+  "desktopOffline": {
+    "message": "○ Escriptori fora de línia (memòria cau local)"
+  },
+  "derivingKey": {
+    "message": "S'està generant la clau (600.000 rondes PBKDF2)…"
+  },
+  "resetThisDevice": {
+    "message": "Restableix aquest dispositiu"
+  },
+  "setupPasswordsMismatch": {
+    "message": "Les contrasenyes no coincideixen."
+  },
+  "setupZeroKnowledge": {
+    "message": "Gestor de contrasenyes de coneixement zero"
+  },
+  "setupStorageLocation": {
+    "message": "Ubicació de l'emmagatzematge"
+  },
+  "setupCryptoNote": {
+    "message": "Totes les dades es xifren al teu dispositiu."
+  },
+  "setupTitle": {
+    "message": "Configuració de $1"
+  },
+  "setupNewVault": {
+    "message": "Caixa forta nova"
+  },
+  "setupExistingVault": {
+    "message": "Caixa forta existent"
+  },
+  "setupMasterPwHint": {
+    "message": "almenys 12 caràcters"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Contrasenya mestra (repeteix-la)"
+  },
+  "setupMasterPwWarning": {
+    "message": "La contrasenya mestra no s'envia enlloc i no es pot recuperar. Si l'oblides, no podràs accedir a les teves dades."
+  },
+  "setupDerivingKey": {
+    "message": "S'està generant la clau…"
+  },
+  "setupCreateVault": {
+    "message": "Crea la caixa forta"
+  },
+  "setupConnectVault": {
+    "message": "Connecta't a la caixa forta"
+  },
+  "healthTitle": {
+    "message": "Salut de les contrasenyes"
+  },
+  "healthAnalyzedCount": {
+    "message": "$1 entrades analitzades"
+  },
+  "healthWeakTitle": {
+    "message": "Contrasenyes febles ($1)"
+  },
+  "healthNoWeak": {
+    "message": "No s'han trobat contrasenyes febles."
+  },
+  "healthReusedTitle": {
+    "message": "Contrasenyes reutilitzades ($1 grups)"
+  },
+  "healthNoReused": {
+    "message": "Totes les contrasenyes són úniques."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 comptes usen la mateixa contrasenya"
+  },
+  "healthMissing2faTitle": {
+    "message": "Falta 2FA ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "Tots els comptes tenen 2FA o clau d'accés."
+  },
+  "healthEditArrow": {
+    "message": "Edita →"
+  },
+  "editorNotTotpQr": {
+    "message": "El codi QR trobat no és un codi 2FA (otpauth)."
+  },
+  "editorNoActiveTab": {
+    "message": "No s'ha trobat cap pestanya activa."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Títol"
+  },
+  "editorRemoveFavorite": {
+    "message": "Treu de preferits"
+  },
+  "editorAddFavorite": {
+    "message": "Afegeix a preferits"
+  },
+  "editorUsernameLabel": {
+    "message": "Nom d'usuari"
+  },
+  "editorGeneratePassword": {
+    "message": "Genera una contrasenya"
+  },
+  "editorWebsitesLabel": {
+    "message": "Llocs web"
+  },
+  "editorWebsitesHint": {
+    "message": "una adreça per línia"
+  },
+  "editorTotpLabel": {
+    "message": "Autenticació en dos passos"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// o Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "Escaneja un QR de la pantalla"
+  },
+  "editorScanQrPage": {
+    "message": "Escaneja el codi QR de la pàgina"
+  },
+  "editorPickQrPage": {
+    "message": "o selecciona el QR a la pàgina / dibuixa'n una àrea al voltant"
+  },
+  "editorNotesLabel": {
+    "message": "Notes"
+  },
+  "editorAddToVault": {
+    "message": "Afegeix a la caixa forta"
+  },
+  "filterAll": {
+    "message": "Totes les entrades"
+  },
+  "filterFav": {
+    "message": "Preferits"
+  },
+  "filterTotp": {
+    "message": "Autenticació en dos passos"
+  },
+  "filterTrash": {
+    "message": "Paperera"
+  },
+  "sortUpdated": {
+    "message": "Última actualització"
+  },
+  "sortTitle": {
+    "message": "Per nom"
+  },
+  "sortCreated": {
+    "message": "Data de creació"
+  },
+  "relJustNow": {
+    "message": "ara mateix"
+  },
+  "detailRestore": {
+    "message": "Restaura"
+  },
+  "detailPermanentDelete": {
+    "message": "Elimina definitivament"
+  },
+  "detailMore": {
+    "message": "Més"
+  },
+  "detailCopyPassword": {
+    "message": "Copia la contrasenya"
+  },
+  "detailUsername": {
+    "message": "Nom d'usuari"
+  },
+  "detailPasskey": {
+    "message": "Clau d'accés"
+  },
+  "detailTotp": {
+    "message": "Codi d'un sol ús"
+  },
+  "detailPasswordStrength": {
+    "message": "Força de la contrasenya"
+  },
+  "detailWebsite": {
+    "message": "Lloc web"
+  },
+  "detailOpenInNewTab": {
+    "message": "Obre en una pestanya nova"
+  },
+  "detailPasswordHistory": {
+    "message": "Historial de contrasenyes ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Fes clic per copiar"
+  },
+  "detailLastModified": {
+    "message": "Última modificació"
+  },
+  "detailCreated": {
+    "message": "Creat"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "Suprimir \"$1\" permanentment?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "Moure \"$1\" a la paperera?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "L'entrada s'eliminarà definitivament. Aquesta acció no es pot desfer."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "L'entrada es mourà a la paperera; més endavant la pots restaurar o eliminar definitivament."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "Mou a la paperera"
+  },
+  "ctxFillPage": {
+    "message": "Omple a la pàgina"
+  },
+  "ctxCopyUsername": {
+    "message": "Copia el nom d'usuari"
+  },
+  "ctxCopyTotp": {
+    "message": "Copia el codi 2FA"
+  },
+  "ctxOpenSite": {
+    "message": "Obre el lloc"
+  },
+  "vaultNewEntry": {
+    "message": "Entrada nova"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Cerca entrades"
+  },
+  "vaultMenu": {
+    "message": "Menú"
+  },
+  "vaultDesktopConnected": {
+    "message": "Escriptori connectat"
+  },
+  "vaultLastSync": {
+    "message": "Darrera sincronització $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Encara no s'ha sincronitzat"
+  },
+  "vaultSyncNow": {
+    "message": "Sincronitza ara"
+  },
+  "vaultLock": {
+    "message": "Bloqueja"
+  },
+  "vaultSettings": {
+    "message": "Configuració"
+  },
+  "vaultAutoSubmit": {
+    "message": "Envia automàticament després d'omplir"
+  },
+  "vaultFilterAria": {
+    "message": "Filtre"
+  },
+  "vaultTagsGroup": {
+    "message": "Etiquetes"
+  },
+  "vaultSortAria": {
+    "message": "Ordena"
+  },
+  "vaultSortTitle": {
+    "message": "Ordena: $1"
+  },
+  "vaultForThisSite": {
+    "message": "Per a aquest lloc"
+  },
+  "vaultResultsCount": {
+    "message": "Resultats · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Cap entrada coincident"
+  },
+  "vaultNoEntries": {
+    "message": "Encara no hi ha entrades"
+  },
+  "vaultTabGenerator": {
+    "message": "Genera una contrasenya"
+  },
+  "vaultTabSecurity": {
+    "message": "Seguretat"
+  },
+  "vaultGenSubtitle": {
+    "message": "Generada al teu dispositiu amb aleatorietat criptogràfica"
+  },
+  "vaultSelectEntry": {
+    "message": "Selecciona una entrada"
+  },
+  "vaultOrAddNew": {
+    "message": "o afegeix-ne una de nova amb +"
+  },
+  "optionsCloseTab": {
+    "message": "Tanca la pestanya"
+  },
+  "settingsBackToVault": {
+    "message": "← Torna a la caixa forta"
+  },
+  "settingsTabGeneral": {
+    "message": "General"
+  },
+  "settingsTabSecurity": {
+    "message": "Seguretat"
+  },
+  "settingsTabImport": {
+    "message": "Importa"
+  },
+  "settingsTabExport": {
+    "message": "Exporta"
+  },
+  "settingsTabStorage": {
+    "message": "Emmagatzematge"
+  },
+  "settingsTabDevice": {
+    "message": "Dispositiu"
+  },
+  "autoLockNever": {
+    "message": "Fins que es bloquegi (desactivat)"
+  },
+  "autoLock1m": {
+    "message": "1 minut"
+  },
+  "autoLock5m": {
+    "message": "5 minuts"
+  },
+  "autoLock15m": {
+    "message": "15 minuts"
+  },
+  "autoLock30m": {
+    "message": "30 minuts"
+  },
+  "autoLock60m": {
+    "message": "60 minuts"
+  },
+  "clipOff": {
+    "message": "Desactivat"
+  },
+  "clip15s": {
+    "message": "15 segons"
+  },
+  "clip30s": {
+    "message": "30 segons"
+  },
+  "clip60s": {
+    "message": "60 segons"
+  },
+  "settingsImportEmpty": {
+    "message": "No s'han trobat entrades per importar al fitxer."
+  },
+  "settingsImportSuccess": {
+    "message": "$1 entrades importades correctament."
+  },
+  "settingsNewPwTooShort": {
+    "message": "La nova contrasenya mestra ha de tenir almenys 12 caràcters."
+  },
+  "settingsNewPwMismatch": {
+    "message": "Les noves contrasenyes no coincideixen."
+  },
+  "settingsRekeySuccess": {
+    "message": "S'ha actualitzat la contrasenya mestra i s'ha tornat a xifrar la caixa forta."
+  },
+  "settingsResetMsg": {
+    "message": "S'esborraran la memòria cau xifrada i la sessió del navegador. La caixa forta de l'emmagatzematge remot (GitHub, GitLab, WebDAV o Escriptori) no s'elimina; si fas servir una caixa forta local, les entrades s'eliminaran definitivament."
+  },
+  "settingsResetConfirm": {
+    "message": "Restableix el dispositiu"
+  },
+  "settingsLocalVault": {
+    "message": "Caixa forta local"
+  },
+  "settingsTheme": {
+    "message": "Tema"
+  },
+  "settingsThemeAuto": {
+    "message": "Automàtic"
+  },
+  "settingsThemeDark": {
+    "message": "Fosc"
+  },
+  "settingsThemeLight": {
+    "message": "Clar"
+  },
+  "settingsAutofill": {
+    "message": "Emplenament automàtic"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Omple les credencials"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Omple ràpidament els noms d'usuari i les contrasenyes desats amb la targeta de la pàgina."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "Omple el 2FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Suggereix automàticament codis d'un sol ús als camps d'autenticació en dos passos."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "Copia automàticament el codi 2FA"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "Copia el codi 2FA al porta-retalls després d'omplir l'inici de sessió, si n'hi ha."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Fa clic automàticament al botó d'inici de sessió després d'omplir el nom i la contrasenya."
+  },
+  "settingsAutoSave": {
+    "message": "Desament automàtic"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Mostra l'avís de desar i actualitzar"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Pregunta si vols desar a la caixa forta quan es detecta un inici de sessió nou o un canvi de contrasenya."
+  },
+  "settingsAutoSuggest": {
+    "message": "Suggeriments de contrasenya"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Suggereix contrasenyes als formularis de registre"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Mostra la targeta del generador de contrasenyes segures als camps de contrasenya nova."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Copia la contrasenya generada"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Copia automàticament al porta-retalls les contrasenyes que omple el generador de la pàgina."
+  },
+  "settingsPasskeys": {
+    "message": "Claus d'accés"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Desa les claus d'accés"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Ofereix desar a la caixa forta quan un lloc web vol crear una clau d'accés nova."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Inicia la sessió amb clau d'accés"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Ofereix l'autenticació amb un clic amb les claus d'accés desades."
+  },
+  "settingsAppearance": {
+    "message": "Aparença"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Mostra les icones dels llocs (favicon)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Mostra les icones dels llocs des de la memòria cau local del navegador."
+  },
+  "settingsPauseListTitle": {
+    "message": "Llista de pausa"
+  },
+  "settingsPauseListSub": {
+    "message": "Dominis on no funcionen l'emplenament automàtic, els suggeriments ni el desament automàtic"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "Afegeix un domini"
+  },
+  "settingsRemoveHostAria": {
+    "message": "Elimina $1"
+  },
+  "settingsShortcuts": {
+    "message": "Dreceres de teclat"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Sense assignar"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Configura les dreceres"
+  },
+  "settingsAutoLock": {
+    "message": "Bloqueig automàtic"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "La caixa forta es manté desbloquejada fins que la bloquegis (fins i tot si es tanca el navegador)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "La caixa forta es bloqueja automàticament després del temps d'inactivitat establert."
+  },
+  "settingsAutoLockAria": {
+    "message": "Temps fins al bloqueig automàtic"
+  },
+  "settingsClipboardClear": {
+    "message": "Buida automàticament el porta-retalls"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Les contrasenyes i els codis TOTP copiats s'eliminen del porta-retalls quan s'acaba el temps."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Temps fins a buidar el porta-retalls"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Canvia la contrasenya mestra"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Contrasenya mestra actual"
+  },
+  "settingsNewMasterPw": {
+    "message": "Contrasenya mestra nova"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Contrasenya nova (repeteix-la)"
+  },
+  "settingsImportTitle": {
+    "message": "Importa des d'un altre gestor de contrasenyes"
+  },
+  "settingsImportDesc": {
+    "message": "Selecciona el fitxer d'exportació de Proton Pass (CSV o JSON sense xifrar), Bitwarden, Chrome / Edge o Open Password. Els codis TOTP i les etiquetes s'importen automàticament."
+  },
+  "settingsChooseFile": {
+    "message": "Tria un fitxer (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Exporta la caixa ($1 entrades)"
+  },
+  "settingsExportDesc": {
+    "message": "Totes les entrades es baixen com a fitxer CSV o JSON sense xifrar. Desa el fitxer en un lloc segur."
+  },
+  "settingsDownloadCsv": {
+    "message": "Baixa com a CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "Baixa com a JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Emmagatzematge i sincronització"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "Pots moure la caixa forta a GitHub, GitLab, WebDAV, Escriptori o emmagatzematge local."
+  },
+  "settingsDangerZone": {
+    "message": "Zona de perill"
+  },
+  "settingsResetDesc": {
+    "message": "Esborra la memòria cau local i la configuració desada al navegador."
+  },
+  "errMasterPwMin": {
+    "message": "La contrasenya mestra ha de tenir almenys 12 caràcters."
+  },
+  "errLocalOnlyNew": {
+    "message": "L'opció «Aquest dispositiu» només es pot fer servir en crear una caixa forta nova."
+  },
+  "errNoWriteAccess": {
+    "message": "Aquest compte no té permís d'escriptura a l'emmagatzematge."
+  },
+  "errNoWriteAccessNew": {
+    "message": "Aquest compte no té permís d'escriptura al nou emmagatzematge."
+  },
+  "errTargetVaultExists": {
+    "message": "Ja hi ha una caixa forta a l'emmagatzematge seleccionat. Tria un repositori o una carpeta buits."
+  },
+  "errEntryNotFound": {
+    "message": "No s'ha trobat l'entrada."
+  },
+  "errTabUrlReadFailed": {
+    "message": "No s'ha pogut llegir l'URL de la pestanya. Actualitza la pàgina i torna-ho a provar."
+  },
+  "errEntrySiteMismatch": {
+    "message": "Aquesta entrada no coincideix amb l'adreça del lloc actual."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "Per seguretat, l'emplenament automàtic només funciona en pàgines HTTPS."
+  },
+  "errPasskeyNotFound": {
+    "message": "No s'ha trobat la clau d'accés."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "Aquesta clau d'accés no és a la llista permesa del lloc."
+  },
+  "errPageNotAutofillable": {
+    "message": "No es pot omplir en aquesta pàgina."
+  },
+  "errAutoLockRange": {
+    "message": "Ha de ser 0 (desactivat) o entre 1 i 240 minuts."
+  },
+  "errClipboardRange": {
+    "message": "Ha de ser 0 (desactivat) o entre 10 i 300 segons."
+  },
+  "errInvalidDomain": {
+    "message": "Introdueix un domini vàlid (p. ex., example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "Aquesta entrada no té 2FA."
+  },
+  "errQrNotFoundInArea": {
+    "message": "No s'ha trobat cap codi QR a l'àrea seleccionada."
+  },
+  "errQrCaptureFailed": {
+    "message": "No s'ha pogut fer la captura de pantalla. Fes clic a la icona de l'extensió i torna-ho a provar."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "No s'ha pogut capturar aquesta pàgina. (No funciona a les pàgines internes de Chrome.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "Les dades de la captura no són vàlides."
+  },
+  "errBackgroundNoResponse": {
+    "message": "El servei en segon pla no respon."
+  },
+  "qrPickerTip": {
+    "message": "Fes clic al codi QR o dibuixa una àrea · Esc per cancel·lar"
+  },
+  "vaultDefaultName": {
+    "message": "Personal"
+  },
+  "errVaultDefaultRemove": {
+    "message": "La primera caixa forta només es pot treure restablint el dispositiu."
+  },
+  "vaultsTitle": {
+    "message": "Caixes fortes"
+  },
+  "vaultsAdd": {
+    "message": "Afegeix una caixa forta"
+  },
+  "vaultsAddHint": {
+    "message": "Connecta una altra caixa forta, per exemple una d'equip compartida al mateix emmagatzematge."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Nom de la caixa forta, p. ex. Equip"
+  },
+  "vaultsRemove": {
+    "message": "Treu d'aquest dispositiu"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "Vols treure «$NAME$» d'aquest dispositiu? Les dades del seu emmagatzematge no s'esborren.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Canvia el nom"
+  },
+  "vaultsNotSetUp": {
+    "message": "Sense configurar"
+  },
+  "vaultsCancelAdd": {
+    "message": "Cancel·la"
+  },
+  "vaultsActive": {
+    "message": "Activa"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "Cerca a totes les caixes fortes"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "En canviar de caixa forta, les altres continuen desbloquejades i els inicis de sessió s'omplen des de totes les desbloquejades."
+  },
+  "inlineSaveLogin": {
+    "message": "Desa l'inici de sessió"
+  },
+  "inlineUpdateLogin": {
+    "message": "Actualitza l'inici de sessió"
+  },
+  "inlineVault": {
+    "message": "Caixa forta"
+  },
+  "inlinePasswordLabel": {
+    "message": "Contrasenya"
+  },
+  "inlineMoreOptions": {
+    "message": "Més opcions"
+  },
+  "vaultsAll": {
+    "message": "Totes"
+  },
+  "vaultsOpen": {
+    "message": "Desbloquejada"
+  },
+  "vaultsLocked": {
+    "message": "Bloquejada"
+  },
+  "vaultsCount": {
+    "message": "$1 elements"
+  },
+  "vaultsSwitchTo": {
+    "message": "Canvia"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Caixes fortes connectades a aquest dispositiu. Els elements nous van a la caixa forta predeterminada, tret que en triïs una altra. Cada caixa forta té el seu propi emmagatzematge i contrasenya mestra; la resta de la configuració és compartida."
+  },
+  "vaultsBehavior": {
+    "message": "Comportament"
+  },
+  "vaultsCountDevice": {
+    "message": "$1 caixes fortes en aquest dispositiu"
+  },
+  "vaultsDefault": {
+    "message": "Predeterminada"
+  },
+  "vaultsMakeDefault": {
+    "message": "Defineix com a predeterminada"
+  },
+  "pkSaveTo": {
+    "message": "Desa la clau d'accés"
+  },
+  "inlineAccount": {
+    "message": "Compte"
+  },
+  "inlineSite": {
+    "message": "Lloc"
+  },
+  "detailEmail": {
+    "message": "Correu electrònic"
+  },
+  "editorPasskeysLabel": {
+    "message": "Claus d'accés"
+  },
+  "editorPasskeysHint": {
+    "message": "L'eliminació s'aplica en desar. Per afegir-ne una, obre el lloc i crea una clau d'accés a la configuració del compte; es desarà aquí automàticament."
+  },
+  "editorPasskeysEmpty": {
+    "message": "Aquest compte no té claus d'accés"
+  },
+  "editorPasskeyRemove": {
+    "message": "Elimina la clau d'accés"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "Aquesta clau d'accés deixarà de funcionar per a $1 des d'Open Password. Elimina-la també de la configuració del compte del lloc."
+  },
+  "editorPasskeyAdd": {
+    "message": "Obre el lloc per afegir una clau d'accés"
+  },
+  "emptyVaultTitle": {
+    "message": "Buida la caixa forta"
+  },
+  "emptyVaultDesc": {
+    "message": "Elimina definitivament tots els elements d'una caixa forta, inclosa la paperera. L'emmagatzematge sincronitzat també es buida."
+  },
+  "emptyVaultButton": {
+    "message": "Buida…"
+  },
+  "emptyStepWarn": {
+    "message": "Avís"
+  },
+  "emptyStepName": {
+    "message": "Nom de la caixa forta"
+  },
+  "emptyStepPassword": {
+    "message": "Contrasenya mestra"
+  },
+  "emptyWarn1": {
+    "message": "Tots els inicis de sessió, notes, codis 2FA i claus d'accés d'aquesta caixa forta s'eliminen definitivament."
+  },
+  "emptyWarn2": {
+    "message": "L'eliminació se sincronitza amb l'emmagatzematge, de manera que altres dispositius i membres de l'equip també perden aquests elements."
+  },
+  "emptyWarn3": {
+    "message": "Això no es pot desfer. Exporta primer una còpia de seguretat si pots necessitar alguna cosa."
+  },
+  "emptyTypeName": {
+    "message": "Per continuar, escriu el nom de la caixa forta: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Introdueix la contrasenya mestra de $1 per confirmar."
+  },
+  "emptyNext": {
+    "message": "Següent"
+  },
+  "emptyConfirm": {
+    "message": "Buida la caixa forta"
+  },
+  "emptyNameMismatch": {
+    "message": "El nom de la caixa forta no coincideix."
+  },
+  "emptyVaultDone": {
+    "message": "S'ha buidat la caixa forta."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Actualitza les icones"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Torna a carregar les icones dels llocs. Provenen de la memòria cau de Chrome; si encara en falta alguna, visita el lloc una vegada."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "S'han actualitzat les icones."
+  },
+  "settingsLanguage": {
+    "message": "Idioma"
+  },
+  "settingsLanguageDesc": {
+    "message": "Idioma de la interfície de l'extensió."
+  },
+  "settingsLanguageAuto": {
+    "message": "Automàtic (idioma del navegador)"
+  }
+}

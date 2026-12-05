@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Storan",
+  "menuIntro": "Anda memilih di mana peti besi anda disimpan.",
+  "metaTitle": "Pilih di mana peti besi anda disimpan | Open Password",
+  "metaDescription": "Open Password boleh menyimpan peti besi anda dalam pelayar ini, dalam repositori GitHub atau GitLab peribadi anda, pada pelayan WebDAV anda sendiri seperti Nextcloud atau Synology, atau dalam aplikasi desktop.",
+  "h1": "Anda memilih di mana peti besi anda disimpan.",
+  "lead": "Mana-mana yang anda pilih, hanya fail tersulit dihantar ke sana.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "Dalam pelayar ini",
+      "short": "Tidak dihantar ke mana-mana. Peti besi kekal dalam pelayar ini.",
+      "metaTitle": "Simpan peti besi anda dalam pelayar | Open Password",
+      "metaDescription": "Open Password boleh menyimpan peti besi anda dalam pelayar ini sahaja. Peti besi tidak dihantar ke mana-mana dan kekal disulitkan pada peranti anda.",
+      "h1": "Peti besi anda, dalam pelayar ini sahaja.",
+      "lead": "Pilihan paling ringkas: peti besi anda tidak dihantar ke mana-mana dan kekal dalam pelayar ini, disulitkan.",
+      "sections": [
+        {
+          "h": "Tiada apa-apa perlu disediakan",
+          "p": "Anda tidak memerlukan akaun, repositori atau pelayan berasingan. Sebaik sahaja anda memasang sambungan dan menetapkan kata laluan induk anda, peti besi anda dicipta dalam pelayar ini."
+        },
+        {
+          "h": "Untuk siapakah ia?",
+          "p": "Jika anda bekerja pada satu komputer dalam satu pelayar, ini ialah pilihan yang paling ringkas."
+        },
+        {
+          "h": "Anda boleh berpindah kemudian",
+          "p": "Jika kemudian anda mahu menggunakan peti besi anda pada peranti lain, anda boleh mengeksportnya dan bertukar ke storan yang berbeza."
+        }
+      ],
+      "faq": [
+        [
+          "Adakah peti besi dalam pelayar disegerakkan ke peranti lain?",
+          "Dengan pilihan ini peti besi hanya kekal dalam pelayar ini. Untuk beberapa peranti, anda boleh memilih repositori atau pelayan WebDAV."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub atau GitLab",
+      "short": "Simpannya dalam repositori peribadi anda sendiri.",
+      "metaTitle": "Simpan peti besi kata laluan anda di GitHub atau GitLab | Open Password",
+      "metaDescription": "Open Password boleh menyimpan peti besi anda dalam repositori GitHub atau GitLab peribadi anda sendiri. Hanya fail tersulit dihantar ke repositori.",
+      "h1": "Peti besi anda, dalam repositori anda sendiri.",
+      "lead": "Simpan peti besi anda dalam repositori GitHub atau GitLab peribadi anda sendiri. Hanya fail tersulit dihantar ke sana.",
+      "sections": [
+        {
+          "h": "Tempat yang sudah anda gunakan",
+          "p": "Ramai pembangun sudah menggunakan GitHub atau GitLab. Menyimpan peti besi anda dalam repositori peribadi membolehkan anda memindahkannya antara peranti tanpa mempercayai perkhidmatan berasingan."
+        },
+        {
+          "h": "Hanya fail tersulit dalam repositori",
+          "p": "Semua yang dihantar ke repositori disulitkan pada peranti anda terlebih dahulu. Malah seseorang yang mempunyai akses kepada repositori tidak dapat membaca kandungannya."
+        },
+        {
+          "h": "Pastikan repositori itu peribadi",
+          "p": "Walaupun fail tersebut disulitkan, kami mengesyorkan menyimpan peti besi anda dalam repositori peribadi."
+        }
+      ],
+      "faq": [
+        [
+          "Bolehkah seseorang yang mempunyai akses kepada repositori melihat kata laluan saya?",
+          "Tidak. Hanya fail yang disulitkan dengan AES-256-GCM pada peranti anda dihantar ke repositori."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "Pelayan WebDAV anda sendiri",
+      "short": "Pada pelayan anda sendiri, seperti Nextcloud atau Synology.",
+      "metaTitle": "Simpan peti besi kata laluan anda di Nextcloud atau Synology | Open Password",
+      "metaDescription": "Open Password boleh menyimpan peti besi anda pada pelayan WebDAV anda sendiri, seperti Nextcloud atau Synology. Hanya fail tersulit dihantar ke pelayan.",
+      "h1": "Peti besi anda, pada pelayan anda sendiri.",
+      "lead": "Gunakan pelayan WebDAV anda sendiri, seperti Nextcloud atau Synology. Peti besi anda kekal sepenuhnya di bawah kawalan anda.",
+      "sections": [
+        {
+          "h": "Apakah itu WebDAV?",
+          "p": "WebDAV ialah piawaian umum untuk membaca dan menulis fail pada pelayan. Banyak sistem, termasuk Nextcloud dan Synology, menyokongnya."
+        },
+        {
+          "h": "Perkakasan anda, peraturan anda",
+          "p": "Peti besi anda kekal pada pelayan anda sendiri, jadi anda tidak bergantung pada infrastruktur syarikat pihak ketiga."
+        },
+        {
+          "h": "Hanya fail tersulit pada pelayan",
+          "p": "Walaupun pada pelayan anda sendiri, semua yang dihantar ke sana disulitkan pada peranti anda terlebih dahulu."
+        }
+      ],
+      "faq": [
+        [
+          "Pelayan WebDAV manakah yang serasi dengannya?",
+          "Pelayan yang menyokong WebDAV, seperti Nextcloud dan Synology."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Aplikasi desktop",
+      "short": "Simpannya dalam aplikasi pada komputer anda.",
+      "metaTitle": "Peti besi kata laluan pada desktop | Open Password",
+      "metaDescription": "Open Password boleh menyimpan peti besi anda dalam aplikasi desktop pada komputer anda. Peti besi kekal disulitkan pada peranti anda.",
+      "h1": "Peti besi anda, pada komputer anda.",
+      "lead": "Simpan peti besi anda dalam aplikasi desktop Open Password pada komputer anda.",
+      "sections": [
+        {
+          "h": "Pada komputer anda, tersulit",
+          "p": "Aplikasi desktop menyimpan peti besi anda pada komputer anda. Seperti biasa, peti besi disulitkan pada peranti anda."
+        },
+        {
+          "h": "Bebas daripada pelayar",
+          "p": "Peti besi anda tidak terikat kepada satu pelayar sahaja. Ia berada dalam aplikasi pada komputer anda."
+        },
+        {
+          "h": "Di samping peti besi anda yang lain",
+          "p": "Anda boleh menggunakan peti besi desktop anda bersama-sama dengan peti besi yang disimpan dalam storan lain."
+        }
+      ],
+      "faq": [
+        [
+          "Adakah aplikasi desktop berbayar?",
+          "Tidak. Open Password ialah percuma dan sumber terbuka."
+        ]
+      ]
+    }
+  ]
+}

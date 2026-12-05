@@ -1,0 +1,279 @@
+{
+  "slug": "tools",
+  "title": "Alat",
+  "menuIntro": "Cuba dan uji sistem pengesahan dalam pelayar anda.",
+  "metaTitle": "Alat ujian pengesahan percuma | Open Password",
+  "metaDescription": "Penguji kunci laluan WebAuthn, penjana kod TOTP dan HOTP, penyahkod JWT, penjana PKCE, penjanaan PBKDF2, kekuatan kata laluan dan alat Basic Auth. Semuanya berjalan dalam pelayar anda, tiada apa-apa dihantar.",
+  "h1": "Uji pengesahan.",
+  "lead": "Daripada kunci laluan ke TOTP, daripada JWT ke PKCE, cuba sistem pengesahan satu demi satu. Setiap alat berjalan dalam pelayar anda, dan tiada apa yang anda masukkan dihantar ke pelayan.",
+  "items": [
+    {
+      "slug": "webauthn-passkey-tester",
+      "title": "Penguji kunci laluan WebAuthn",
+      "short": "Cipta kunci laluan, log masuk, periksa respons medan demi medan.",
+      "metaTitle": "Alat ujian kunci laluan WebAuthn: cuba pendaftaran dan log masuk | Open Password",
+      "metaDescription": "Cipta kunci laluan dengan WebAuthn dalam pelayar anda dan log masuk dengannya. Lihat clientDataJSON, bendera authenticatorData, algoritma dan pembilang dengan serta-merta.",
+      "h1": "Uji kunci laluan anda.",
+      "lead": "Cipta kunci laluan pada peranti anda, kemudian log masuk dengannya. Alat ini menyahkod respons yang dikembalikan oleh pelayar dan menerangkan setiap medan.",
+      "sections": [
+        {
+          "h": "Pendaftaran: navigator.credentials.create",
+          "p": "Semasa pendaftaran, laman web menjana cabaran rawak, dan pelayar meminta pengesah pada peranti anda untuk pasangan kunci baharu. Kunci peribadi kekal pada peranti; hanya kunci awam dan data bertandatangan dihantar ke laman web."
+        },
+        {
+          "h": "Log masuk: navigator.credentials.get",
+          "p": "Semasa log masuk, laman web menghantar cabaran baharu dan pengesah menandatanganinya dengan kunci peribadi. Laman web menyemak tandatangan menggunakan kunci awam yang diterimanya semasa pendaftaran. Tiada kata laluan terlibat pada mana-mana langkah."
+        },
+        {
+          "h": "Maksud bendera",
+          "p": "Dalam authenticatorData, UP bermaksud pengguna hadir, UV bermaksud identiti mereka disahkan (cap jari, PIN), dan BE serta BS bermaksud kunci laluan layak disandarkan dan telah disandarkan, iaitu disegerakkan."
+        }
+      ],
+      "faq": [
+        [
+          "Adakah alat ini menghantar kunci laluan saya ke mana-mana?",
+          "Tidak. Pendaftaran dan log masuk berlaku sepenuhnya dalam pelayar anda, dan respons dinyahkod hanya pada halaman ini. Tiada pengesahan di pihak pelayan dilakukan."
+        ],
+        [
+          "Bagaimanakah cara memadamkan kunci laluan ujian yang saya cipta?",
+          "Anda boleh memadamkannya di tempat anda menyimpannya: tetapan kata laluan pelayar anda, pengurus kata laluan telefon anda atau peti besi Open Password anda."
+        ],
+        [
+          "Mengapakah saya mendapat ralat?",
+          "WebAuthn hanya berfungsi melalui HTTPS atau pada localhost. Jika anda membatalkan operasi atau peranti anda tiada pengesah, anda akan melihat NotAllowedError."
+        ]
+      ]
+    },
+    {
+      "slug": "totp-generator",
+      "title": "Penjana kod TOTP",
+      "short": "Jana dan sahkan kod 2FA 6 digit daripada kunci rahsia.",
+      "metaTitle": "Penjana kod dan alat ujian TOTP (RFC 6238) | Open Password",
+      "metaDescription": "Jana kod TOTP daripada kunci rahsia Base32 atau pautan otpauth://. Tukar tempoh, digit dan algoritma, serta sahkan kod. Berjalan dalam pelayar anda.",
+      "h1": "Jana kod 2FA.",
+      "lead": "Masukkan kunci rahsia dan alat ini menjana kod TOTP yang segar semula setiap 30 saat. Sesuai untuk menguji persediaan 2FA anda sendiri.",
+      "sections": [
+        {
+          "h": "Cara TOTP berfungsi",
+          "p": "TOTP menggabungkan kunci rahsia dengan nombor langkah masa semasa menggunakan HMAC dan memendekkan hasilnya kepada 6 digit. Telefon anda dan pelayan mengetahui kunci yang sama dan masa yang sama, jadi kedua-duanya mendapat kod yang sama."
+        },
+        {
+          "h": "Pautan otpauth://",
+          "p": "Kod QR yang anda imbas semasa menyediakan 2FA sebenarnya ialah pautan otpauth://. Ia mengandungi kunci rahsia, nama akaun, bilangan digit dan tempoh. Alat ini boleh membaca pautan ini secara langsung."
+        },
+        {
+          "h": "Lindungi kunci rahsia anda",
+          "p": "Sesiapa yang mengetahui kunci rahsia boleh menjana kod anda. Alat ini tidak menghantar kunci ke mana-mana, tetapi simpan kunci akaun sebenar anda hanya dalam peti besi yang anda percayai."
+        }
+      ],
+      "faq": [
+        [
+          "Mengapakah kod saya tidak sepadan dengan kod di telefon saya?",
+          "Selalunya jam pada peranti berbeza. Pastikan juga algoritma, digit dan tempoh adalah sama seperti dalam persediaan."
+        ],
+        [
+          "Algoritma manakah yang disokong?",
+          "SHA-1, SHA-256 dan SHA-512. Kebanyakan laman web menggunakan SHA-1, 6 digit dan 30 saat."
+        ]
+      ]
+    },
+    {
+      "slug": "hotp-generator",
+      "title": "Penjana kod HOTP",
+      "short": "Jana kod sekali guna berasaskan pembilang.",
+      "metaTitle": "Penjana kod HOTP (RFC 4226) | Open Password",
+      "metaDescription": "Jana kod HOTP daripada kunci rahsia dan nilai pembilang, dan senaraikan kod seterusnya. Uji kata laluan sekali guna berasaskan pembilang dalam pelayar anda.",
+      "h1": "Jana kod dengan pembilang.",
+      "lead": "HOTP menggunakan pembilang dan bukannya masa. Masukkan kunci dan pembilang, dan alat ini menunjukkan kod untuk pembilang tersebut dan beberapa kod berikutnya.",
+      "sections": [
+        {
+          "h": "Perbezaan antara HOTP dan TOTP",
+          "p": "TOTP bertukar setiap 30 saat. HOTP bergantung pada pembilang yang meningkat dengan setiap penggunaan, dan kod kekal sah sehingga anda menggunakannya."
+        },
+        {
+          "h": "Tetingkap penyegerakan semula",
+          "p": "Setiap kali peranti menjana kod, pembilang meningkat, tetapi jika kod tidak digunakan, pelayan boleh ketinggalan. Sebab itu pelayan biasanya menerima beberapa pembilang seterusnya juga."
+        },
+        {
+          "h": "Di mana ia digunakan",
+          "p": "Hari ini anda kebanyakannya menemui HOTP dalam kunci perkakasan dan beberapa sistem perusahaan. Algoritma itu sendiri juga menjadi asas kepada TOTP."
+        }
+      ],
+      "faq": [
+        [
+          "Adakah HOTP atau TOTP lebih selamat?",
+          "Kedua-duanya menggunakan asas HMAC yang sama. Kod TOTP tamat tempoh dengan cepat, jadi kod yang dicuri berguna untuk masa yang lebih singkat."
+        ],
+        [
+          "Mengapakah pembilang penting?",
+          "Kod dijana sepenuhnya daripada kunci dan pembilang. Pembilang yang sama sentiasa memberikan kod yang sama."
+        ]
+      ]
+    },
+    {
+      "slug": "jwt-decoder",
+      "title": "Penyahkod JWT",
+      "short": "Baca pengepala, muatan dan tempoh tamat token.",
+      "metaTitle": "Penyahkod JWT dan semakan tandatangan HS256 | Open Password",
+      "metaDescription": "Nyahkod pengepala dan muatan JSON Web Token, tukar exp, iat dan nbf kepada tarikh yang boleh dibaca, dan sahkan tandatangan HS256 dengan kunci rahsia. Token tidak dihantar ke mana-mana.",
+      "h1": "Buka dan baca JWT.",
+      "lead": "Tampal JSON Web Token dan lihat pengepala, muatan serta tandatangan secara berasingan. Masa ditukar kepada tarikh yang boleh dibaca, dan anda boleh mengesahkan tandatangan HS256 jika mahu.",
+      "sections": [
+        {
+          "h": "Tiga bahagian, dua titik",
+          "p": "JWT ialah tiga bahagian Base64URL yang dipisahkan oleh titik: pengepala menyimpan algoritma, muatan menyimpan tuntutan (claims), dan bahagian terakhir menyimpan tandatangan bagi dua bahagian pertama."
+        },
+        {
+          "h": "Muatan tidak disulitkan",
+          "p": "Muatan JWT hanya dikodkan, bukan disulitkan. Sesiapa yang mendapat token itu boleh membacanya, jadi jangan sekali-kali meletakkan kata laluan atau rahsia di dalamnya."
+        },
+        {
+          "h": "Masa dan tandatangan",
+          "p": "exp menunjukkan bila token tamat tempoh, iat bila ia dikeluarkan dan nbf bila ia mula sah. Jangan sekali-kali mempercayai token tanpa mengesahkan tandatangannya."
+        }
+      ],
+      "faq": [
+        [
+          "Adakah token saya dihantar ke pelayan?",
+          "Tidak. Penyahkodan dan pengesahan tandatangan berlaku dalam pelayar anda, menggunakan Web Crypto API."
+        ],
+        [
+          "Tandatangan manakah yang boleh saya sahkan?",
+          "Alat ini mengesahkan tandatangan HS256, HS384 dan HS512 dengan kunci rahsia. Untuk tandatangan kunci awam seperti RS256, muatan hanya dinyahkod."
+        ]
+      ]
+    },
+    {
+      "slug": "pkce-generator",
+      "title": "Penjana PKCE OAuth",
+      "short": "Jana code_verifier dan code_challenge S256.",
+      "metaTitle": "Penjana code verifier dan challenge PKCE OAuth 2.0 | Open Password",
+      "metaDescription": "Jana code_verifier PKCE dan code_challenge S256 untuk OAuth 2.0 dan OpenID Connect. Dengan contoh URL keizinan, dalam pelayar anda.",
+      "h1": "Jana pasangan PKCE.",
+      "lead": "Jana pasangan code_verifier dan code_challenge yang anda perlukan semasa menguji aliran OAuth dengan satu klik, dan lihat bagaimana ia dimasukkan ke dalam permintaan keizinan.",
+      "sections": [
+        {
+          "h": "Apa yang diselesaikan oleh PKCE",
+          "p": "PKCE menghalang seseorang yang memintas kod keizinan daripada menggunakannya. Aplikasi terlebih dahulu menjana verifier rahsia dan hanya meletakkan hashnya dalam permintaan."
+        },
+        {
+          "h": "Transformasi S256",
+          "p": "code_challenge ialah bentuk Base64URL bagi hash SHA-256 kepada code_verifier. Semasa menukar kod, aplikasi menghantar verifier itu sendiri, dan pelayan menyemak sama ada hashnya sepadan."
+        },
+        {
+          "h": "Pasangan baharu untuk setiap permintaan",
+          "p": "Verifier harus dijana secara baharu dan rawak untuk setiap permintaan keizinan. Alat ini menjananya dengan kerawakan kriptografi, antara 43 hingga 128 aksara panjang."
+        }
+      ],
+      "faq": [
+        [
+          "Mengapakah S256 dan bukannya kaedah plain?",
+          "Dengan kaedah plain, challenge ialah verifier itu sendiri dan boleh dilihat dalam transit. S256 harus diutamakan dalam setiap keadaan."
+        ],
+        [
+          "Adakah PKCE hanya untuk aplikasi mudah alih?",
+          "Tidak. Syor OAuth terkini menasihatkan penggunaan PKCE dengan semua klien, termasuk aplikasi pihak pelayan yang mempunyai rahsia klien."
+        ]
+      ]
+    },
+    {
+      "slug": "pbkdf2-key-derivation",
+      "title": "Penjanaan kunci PBKDF2",
+      "short": "Jana kunci daripada kata laluan dan ukur kesan pusingan.",
+      "metaTitle": "Penjanaan kunci PBKDF2 dan ujian kelajuan | Open Password",
+      "metaDescription": "Jana kunci PBKDF2-HMAC-SHA256 daripada kata laluan, salt dan bilangan pusingan. Ukur berapa lama 600,000 pusingan diambil pada peranti anda dan lihat sejauh mana ia memperlahankan penyerang.",
+      "h1": "Rasai bilangan pusingan.",
+      "lead": "Masukkan kata laluan dan salt serta pilih bilangan pusingan. Alat ini menjana kunci dan mengukur berapa lama masa yang diambil pada peranti anda. Open Password melakukan ini dengan 600,000 pusingan apabila ia membuka peti besi anda.",
+      "sections": [
+        {
+          "h": "Mengapa perlahan itu baik",
+          "p": "PBKDF2 sengaja mengulangi kerja yang sama berkali-kali. Anda tidak menyedarinya apabila anda membuka peti besi anda, tetapi bagi penyerang yang mencuba jutaan kata laluan, setiap tekaan menjadi mahal."
+        },
+        {
+          "h": "Apakah fungsi salt",
+          "p": "Salt menjadikan kata laluan yang sama menghasilkan kunci yang berbeza dalam setiap peti besi. Itu menjadikan jadual prapengiraan tidak berguna."
+        },
+        {
+          "h": "Pusingan sahaja tidak mencukupi",
+          "p": "Pusingan memperlahankan serangan tetapi tidak dapat menyelamatkan kata laluan induk yang lemah. Kata laluan induk yang panjang dan sukar diteka sentiasa menjadi barisan pertahanan pertama."
+        }
+      ],
+      "faq": [
+        [
+          "Berapa banyak pusingan yang perlu saya gunakan?",
+          "OWASP mengesyorkan sekurang-kurangnya 600,000 pusingan untuk PBKDF2-HMAC-SHA256. Open Password juga menggunakan bilangan ini."
+        ],
+        [
+          "Perlukah saya mencuba kata laluan induk sebenar saya dengan alat ini?",
+          "Tidak perlu. Walaupun alat ini tidak menghantar apa-apa, jadikan amalan untuk tidak menaip kata laluan sebenar anda ke dalam alat ujian."
+        ]
+      ]
+    },
+    {
+      "slug": "password-strength-checker",
+      "title": "Penyemak kekuatan kata laluan",
+      "short": "Ukur sejauh mana ketahanan sesuatu kata laluan.",
+      "metaTitle": "Penyemak kekuatan kata laluan: sejauh mana selamatnya kata laluan anda? | Open Password",
+      "metaDescription": "Semak panjang kata laluan, kepelbagaian aksara, pengulangan dan corak yang diketahui, serta lihat anggaran masa untuk dipecahkan. Kata laluan tidak pernah meninggalkan pelayar anda.",
+      "h1": "Sejauh mana kuatnya kata laluan anda?",
+      "lead": "Taip kata laluan dan alat ini menyemak panjangnya, kepelbagaian aksara, aksara berulang dan berurutan, serta corak yang diketahui.",
+      "sections": [
+        {
+          "h": "Panjang diutamakan dahulu",
+          "p": "Setiap aksara tambahan menggandakan bilangan kemungkinan untuk dicuba. Kata laluan rawak 16 aksara jauh lebih kuat daripada kata laluan rumit 8 aksara."
+        },
+        {
+          "h": "Corak merendahkan kekuatan",
+          "p": "123456, qwerty, tahun dan huruf berulang ialah perkara pertama yang dicuba oleh penyerang. Alat ini mengesan corak tersebut dan menurunkan skor."
+        },
+        {
+          "h": "Paling baik: jangan hafal langsung",
+          "p": "Kata laluan yang benar-benar kuat adalah rawak dan mustahil untuk dihafal. Pengurus kata laluan menjana dan menyimpan kata laluan rawak yang berasingan untuk setiap laman web."
+        }
+      ],
+      "faq": [
+        [
+          "Adakah kata laluan yang saya taip dihantar ke mana-mana?",
+          "Tidak. Semua semakan berjalan pada halaman ini, dalam pelayar anda."
+        ],
+        [
+          "Adakah masa untuk dipecahkan itu tepat?",
+          "Tidak, ia adalah anggaran kasar. Masa sebenar bergantung pada perkakasan penyerang dan cara laman web menyimpan kata laluan."
+        ]
+      ]
+    },
+    {
+      "slug": "basic-auth-generator",
+      "title": "Pengepala Basic Auth",
+      "short": "Jana pengepala Authorization daripada nama pengguna dan kata laluan.",
+      "metaTitle": "Penjana dan penyahkod pengepala HTTP Basic Auth | Open Password",
+      "metaDescription": "Jana pengepala HTTP Basic Authorization daripada nama pengguna dan kata laluan, atau nyahkod pengepala sedia ada. Dengan contoh curl, dalam pelayar anda.",
+      "h1": "Bina pengepala Basic Auth.",
+      "lead": "Masukkan nama pengguna dan kata laluan dan alat ini memberi anda pengepala Authorization serta arahan curl yang sedia digunakan. Anda juga boleh menampal pengepala sedia ada dan menyahkodnya.",
+      "sections": [
+        {
+          "h": "Ringkas, tetapi tidak disulitkan",
+          "p": "Basic Auth menggabungkan nama pengguna dan kata laluan dengan titik bertindih dan mengekodkannya dalam Base64. Base64 bukan penyulitan: sesiapa yang melihat pengepala boleh menterbalikkannya."
+        },
+        {
+          "h": "Melalui HTTPS sahaja",
+          "p": "Sebab itu Basic Auth hanya patut digunakan melalui sambungan HTTPS. Jika tidak, kata laluan boleh dibaca dalam teks biasa pada rangkaian."
+        },
+        {
+          "h": "Di mana anda menemuinya",
+          "p": "Persekitaran ujian, alat dalaman, sesetengah API dan pelayan WebDAV menggunakan Basic Auth. Jika boleh, gunakan kata laluan khusus aplikasi atau token dan bukannya kata laluan anda sendiri."
+        }
+      ],
+      "faq": [
+        [
+          "Bolehkah nama pengguna mengandungi titik bertindih?",
+          "Tidak. Basic Auth memisahkan pada titik bertindih pertama, jadi nama pengguna tidak boleh mengandunginya. Kata laluan boleh."
+        ],
+        [
+          "Adakah aksara bukan ASCII menimbulkan masalah?",
+          "Alat ini mengekod teks sebagai UTF-8. Kebanyakan pelayan semasa membacanya dengan betul."
+        ]
+      ]
+    }
+  ]
+}

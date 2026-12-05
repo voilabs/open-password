@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "Redaguoti"
+  },
+  "genLength": {
+    "message": "Ilgis"
+  },
+  "settingsHeading": {
+    "message": "Nustatymai"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "Kliento pusės nulinio žinojimo slaptažodžių tvarkyklė su GitHub sinchronizavimu ir TOTP."
+  },
+  "cmdOpenPopup": {
+    "message": "Atidaryti Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "Automatiškai užpildyti aktyvioje kortelėje"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — Nustatymai"
+  },
+  "cancel": {
+    "message": "Atšaukti"
+  },
+  "ok": {
+    "message": "Gerai"
+  },
+  "close": {
+    "message": "Uždaryti"
+  },
+  "closeWithEsc": {
+    "message": "Uždaryti (Esc)"
+  },
+  "show": {
+    "message": "Rodyti"
+  },
+  "hide": {
+    "message": "Slėpti"
+  },
+  "copy": {
+    "message": "Kopijuoti"
+  },
+  "copied": {
+    "message": "Nukopijuota"
+  },
+  "save": {
+    "message": "Išsaugoti"
+  },
+  "update": {
+    "message": "Atnaujinti"
+  },
+  "edit": {
+    "message": "Redaguoti"
+  },
+  "delete": {
+    "message": "Ištrinti"
+  },
+  "reset": {
+    "message": "Atstatyti"
+  },
+  "unlock": {
+    "message": "Atrakinti"
+  },
+  "fill": {
+    "message": "Užpildyti"
+  },
+  "signIn": {
+    "message": "Prisijungti"
+  },
+  "useThisPassword": {
+    "message": "Naudoti šį slaptažodį"
+  },
+  "regenerate": {
+    "message": "Generuoti iš naujo"
+  },
+  "excludeAmbiguous": {
+    "message": "Be panašių simbolių"
+  },
+  "passwordStrengthAria": {
+    "message": "Slaptažodžio stiprumas: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "Labai silpnas"
+  },
+  "strengthWeak": {
+    "message": "Silpnas"
+  },
+  "strengthMedium": {
+    "message": "Vidutinis"
+  },
+  "strengthStrong": {
+    "message": "Stiprus"
+  },
+  "strengthVeryStrong": {
+    "message": "Labai stiprus"
+  },
+  "entropyBits": {
+    "message": "~$1 bitų"
+  },
+  "inlineNoFields": {
+    "message": "Šiame puslapyje nėra pildomų laukų."
+  },
+  "inlineFilled": {
+    "message": "Užpildyta"
+  },
+  "inlineTotpCopied": {
+    "message": "2FA kodas nukopijuotas į iškarpinę"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · atrakinti"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 paskyros"
+  },
+  "inlineNoUsername": {
+    "message": "(be naudotojo vardo)"
+  },
+  "inlineHideForSession": {
+    "message": "Nerodyti $1 šioje sesijoje"
+  },
+  "inlineOtherAccounts": {
+    "message": "Kitos paskyros ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "Slaptažodis atnaujintas"
+  },
+  "inlineSavedToVault": {
+    "message": "Išsaugota saugykloje"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "Atnaujinti slaptažodį?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "Išsaugoti slaptažodį?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "Pagrindinis slaptažodis išsaugojimui"
+  },
+  "inlineNeverOnSite": {
+    "message": "Niekada šioje svetainėje"
+  },
+  "inlineNotNow": {
+    "message": "Ne dabar"
+  },
+  "genNoPasswordField": {
+    "message": "Slaptažodžio laukas nerastas."
+  },
+  "genTitle": {
+    "message": "Stipraus slaptažodžio pasiūlymas"
+  },
+  "genSubCopy": {
+    "message": "Užpildo, nukopijuoja į iškarpinę ir išsaugo registruojantis"
+  },
+  "genSubNoCopy": {
+    "message": "Užpildo ir išsaugo registruojantis"
+  },
+  "genUsePasswordTitle": {
+    "message": "Naudoti šį slaptažodį"
+  },
+  "genFilled": {
+    "message": "Užpildyta"
+  },
+  "genFilledAndCopied": {
+    "message": "Užpildyta ir nukopijuota"
+  },
+  "genUse": {
+    "message": "Naudoti"
+  },
+  "otpClickToFill": {
+    "message": "Spustelėkite, kad užpildytumėte"
+  },
+  "otpNoCodeField": {
+    "message": "Šiame puslapyje kodo laukas nerastas."
+  },
+  "otpFilled": {
+    "message": "Kodas užpildytas"
+  },
+  "otpTitle": {
+    "message": "Dviejų veiksnių autentifikavimo kodas"
+  },
+  "otpMasterPwToView": {
+    "message": "Pagrindinis slaptažodis kodui peržiūrėti"
+  },
+  "pkSavedToVault": {
+    "message": "Prieigos raktas išsaugotas saugykloje"
+  },
+  "pkSignedIn": {
+    "message": "Prisijungta prieigos raktu"
+  },
+  "pkSavePrompt": {
+    "message": "Išsaugoti prieigos raktą?"
+  },
+  "pkSignInTitle": {
+    "message": "Prisijungti prieigos raktu"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · saugykla užrakinta"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "Pagrindinis slaptažodis"
+  },
+  "pkSaveDescription": {
+    "message": "Prieigos raktas užšifruojamas, išsaugomas saugykloje ir sinchronizuojamas visuose jūsų įrenginiuose."
+  },
+  "pkUseAnotherDevice": {
+    "message": "Naudoti kitą įrenginį"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "Saugykloje nėra šios svetainės prieigos rakto."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "Naudoti kitą įrenginį arba saugos raktą"
+  },
+  "totpSecondsLeft": {
+    "message": "Liko $1 sek."
+  },
+  "totpSecondsShort": {
+    "message": "$1 s"
+  },
+  "totpCopyCode": {
+    "message": "Kopijuoti 2FA kodą"
+  },
+  "storageLocalTitle": {
+    "message": "Šis įrenginys"
+  },
+  "storageLocalSub": {
+    "message": "Be sinchronizavimo"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "Privati saugykla"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / savas serveris"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud, Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "Kompiuteris"
+  },
+  "storageDesktopSub": {
+    "message": "Sinchronizavimas su vietiniu serveriu"
+  },
+  "storageLocalNotice": {
+    "message": "Saugykla užšifruota saugoma tik šioje naršyklėje. Ji nesinchronizuojama su kitais įrenginiais; išvalius naršyklės duomenis saugykla bus ištrinta."
+  },
+  "storageGithubRepoLabel": {
+    "message": "Privati saugykla"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "Detalus prieigos raktas"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: skaitymas ir rašymas"
+  },
+  "storageBranchLabel": {
+    "message": "Šaka"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "GitLab adresas"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "Privatus projektas"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "Projekto prieigos raktas"
+  },
+  "storageGitlabTokenHint": {
+    "message": "api sritis, Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "Aplanko adresas"
+  },
+  "storageUsernameLabel": {
+    "message": "Naudotojo vardas"
+  },
+  "storagePasswordLabel": {
+    "message": "Slaptažodis"
+  },
+  "storageWebdavPassHint": {
+    "message": "geriausia programos slaptažodis"
+  },
+  "storageDesktopNotice": {
+    "message": "Kai kompiuterio programa uždaryta, veikia su vietine užšifruota talpykla; atidarius sinchronizuojama automatiškai."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "Vietinio serverio adresas"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "Susiejimo raktas"
+  },
+  "storageOptionalHint": {
+    "message": "neprivaloma"
+  },
+  "storageCurrentBadge": {
+    "message": "Dabartinė"
+  },
+  "storageOriginDenied": {
+    "message": "Prieigos leidimas $1 nesuteiktas."
+  },
+  "storageChangeTitle": {
+    "message": "Keisti saugojimo vietą"
+  },
+  "storageCurrentLabel": {
+    "message": "Dabartinė:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "Perkelti saugyklą į $1?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "Sinchronizavimas bus išjungtas; saugykla liks tik šiame įrenginyje. Užšifruota kopija senoje vietoje nebus ištrinta."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "Visi užšifruoti įrašai bus įkelti į naują vietą. Sena kopija nebus ištrinta; kitus įrenginius reikės prijungti prie naujos vietos."
+  },
+  "storageMoveAction": {
+    "message": "Perkelti"
+  },
+  "storageMasterPwHint": {
+    "message": "patvirtinimui"
+  },
+  "storageMoving": {
+    "message": "Perkeliama…"
+  },
+  "storageMoveButton": {
+    "message": "Perkelti saugyklą"
+  },
+  "resetDeviceTitle": {
+    "message": "Atkurti šį įrenginį?"
+  },
+  "resetDeviceMsg": {
+    "message": "Šio įrenginio vietinė talpykla ir nustatymai bus ištrinti. Nuotolinėje vietoje esanti saugykla nepaliečiama; galite vėl prisijungti su tais pačiais nustatymais ir pagrindiniu slaptažodžiu."
+  },
+  "vaultLocked": {
+    "message": "Saugykla užrakinta"
+  },
+  "desktopOnline": {
+    "message": "● Kompiuterio serveris prijungtas"
+  },
+  "desktopOffline": {
+    "message": "○ Kompiuteris neprisijungęs (vietinė talpykla)"
+  },
+  "derivingKey": {
+    "message": "Kuriamas raktas (600 000 PBKDF2 ciklų)…"
+  },
+  "resetThisDevice": {
+    "message": "Atkurti šį įrenginį"
+  },
+  "setupPasswordsMismatch": {
+    "message": "Slaptažodžiai nesutampa."
+  },
+  "setupZeroKnowledge": {
+    "message": "Nulinių žinių slaptažodžių tvarkyklė"
+  },
+  "setupStorageLocation": {
+    "message": "Saugojimo vieta"
+  },
+  "setupCryptoNote": {
+    "message": "Visi duomenys užšifruojami jūsų įrenginyje."
+  },
+  "setupTitle": {
+    "message": "$1 sąranka"
+  },
+  "setupNewVault": {
+    "message": "Nauja saugykla"
+  },
+  "setupExistingVault": {
+    "message": "Esama saugykla"
+  },
+  "setupMasterPwHint": {
+    "message": "bent 12 simbolių"
+  },
+  "setupMasterPwConfirm": {
+    "message": "Pagrindinis slaptažodis (pakartokite)"
+  },
+  "setupMasterPwWarning": {
+    "message": "Pagrindinis slaptažodis niekur nesiunčiamas ir negali būti atkurtas. Jį pamiršę negalėsite pasiekti duomenų."
+  },
+  "setupDerivingKey": {
+    "message": "Kuriamas raktas…"
+  },
+  "setupCreateVault": {
+    "message": "Sukurti saugyklą"
+  },
+  "setupConnectVault": {
+    "message": "Prisijungti prie saugyklos"
+  },
+  "healthTitle": {
+    "message": "Slaptažodžių būklė"
+  },
+  "healthAnalyzedCount": {
+    "message": "Išanalizuota $1 įrašų"
+  },
+  "healthWeakTitle": {
+    "message": "Silpni slaptažodžiai ($1)"
+  },
+  "healthNoWeak": {
+    "message": "Silpnų slaptažodžių nerasta."
+  },
+  "healthReusedTitle": {
+    "message": "Pakartotinai naudoti slaptažodžiai ($1 grupės)"
+  },
+  "healthNoReused": {
+    "message": "Visi slaptažodžiai unikalūs."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 paskyros naudoja tą patį slaptažodį"
+  },
+  "healthMissing2faTitle": {
+    "message": "Trūksta 2FA ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "Visos paskyros turi 2FA arba prieigos raktą."
+  },
+  "healthEditArrow": {
+    "message": "Redaguoti →"
+  },
+  "editorNotTotpQr": {
+    "message": "Rastas QR kodas nėra 2FA (otpauth) kodas."
+  },
+  "editorNoActiveTab": {
+    "message": "Aktyvus skirtukas nerastas."
+  },
+  "editorTitlePlaceholder": {
+    "message": "Pavadinimas"
+  },
+  "editorRemoveFavorite": {
+    "message": "Pašalinti iš mėgstamų"
+  },
+  "editorAddFavorite": {
+    "message": "Pridėti prie mėgstamų"
+  },
+  "editorUsernameLabel": {
+    "message": "Naudotojo vardas"
+  },
+  "editorGeneratePassword": {
+    "message": "Sugeneruoti slaptažodį"
+  },
+  "editorWebsitesLabel": {
+    "message": "Svetainės"
+  },
+  "editorWebsitesHint": {
+    "message": "po vieną adresą eilutėje"
+  },
+  "editorTotpLabel": {
+    "message": "Dviejų veiksnių autentifikavimas"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// arba Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "Nuskaityti QR iš ekrano"
+  },
+  "editorScanQrPage": {
+    "message": "Nuskaityti QR kodą puslapyje"
+  },
+  "editorPickQrPage": {
+    "message": "arba pasirinkite QR puslapyje / apibrėžkite sritį aplink jį"
+  },
+  "editorNotesLabel": {
+    "message": "Pastabos"
+  },
+  "editorAddToVault": {
+    "message": "Pridėti į saugyklą"
+  },
+  "filterAll": {
+    "message": "Visi įrašai"
+  },
+  "filterFav": {
+    "message": "Mėgstami"
+  },
+  "filterTotp": {
+    "message": "Dviejų veiksnių autentifikavimas"
+  },
+  "filterTrash": {
+    "message": "Šiukšlinė"
+  },
+  "sortUpdated": {
+    "message": "Paskutinį kartą atnaujinta"
+  },
+  "sortTitle": {
+    "message": "Pagal pavadinimą"
+  },
+  "sortCreated": {
+    "message": "Sukurta"
+  },
+  "relJustNow": {
+    "message": "ką tik"
+  },
+  "detailRestore": {
+    "message": "Atkurti"
+  },
+  "detailPermanentDelete": {
+    "message": "Ištrinti visam laikui"
+  },
+  "detailMore": {
+    "message": "Daugiau"
+  },
+  "detailCopyPassword": {
+    "message": "Kopijuoti slaptažodį"
+  },
+  "detailUsername": {
+    "message": "Naudotojo vardas"
+  },
+  "detailPasskey": {
+    "message": "Prieigos raktas"
+  },
+  "detailTotp": {
+    "message": "Vienkartinis kodas"
+  },
+  "detailPasswordStrength": {
+    "message": "Slaptažodžio stiprumas"
+  },
+  "detailWebsite": {
+    "message": "Svetainė"
+  },
+  "detailOpenInNewTab": {
+    "message": "Atidaryti naujame skirtuke"
+  },
+  "detailPasswordHistory": {
+    "message": "Slaptažodžių istorija ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "Spustelėkite, kad nukopijuotumėte"
+  },
+  "detailLastModified": {
+    "message": "Paskutinį kartą keista"
+  },
+  "detailCreated": {
+    "message": "Sukurta"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "Visam laikui ištrinti \"$1\"?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "Perkelti \"$1\" į šiukšlinę?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "Įrašas bus ištrintas visam laikui. Šio veiksmo atšaukti negalima."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "Įrašas bus perkeltas į šiukšlinę; vėliau galėsite jį atkurti arba ištrinti visam laikui."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "Perkelti į šiukšlinę"
+  },
+  "ctxFillPage": {
+    "message": "Užpildyti puslapyje"
+  },
+  "ctxCopyUsername": {
+    "message": "Kopijuoti naudotojo vardą"
+  },
+  "ctxCopyTotp": {
+    "message": "Kopijuoti 2FA kodą"
+  },
+  "ctxOpenSite": {
+    "message": "Atidaryti svetainę"
+  },
+  "vaultNewEntry": {
+    "message": "Naujas įrašas"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "Ieškoti įrašų"
+  },
+  "vaultMenu": {
+    "message": "Meniu"
+  },
+  "vaultDesktopConnected": {
+    "message": "Kompiuteris prijungtas"
+  },
+  "vaultLastSync": {
+    "message": "Paskutinis sinchronizavimas $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "Dar nesinchronizuota"
+  },
+  "vaultSyncNow": {
+    "message": "Sinchronizuoti dabar"
+  },
+  "vaultLock": {
+    "message": "Užrakinti"
+  },
+  "vaultSettings": {
+    "message": "Nustatymai"
+  },
+  "vaultAutoSubmit": {
+    "message": "Automatiškai pateikti užpildžius"
+  },
+  "vaultFilterAria": {
+    "message": "Filtras"
+  },
+  "vaultTagsGroup": {
+    "message": "Žymos"
+  },
+  "vaultSortAria": {
+    "message": "Rikiuoti"
+  },
+  "vaultSortTitle": {
+    "message": "Rūšiavimas: $1"
+  },
+  "vaultForThisSite": {
+    "message": "Šiai svetainei"
+  },
+  "vaultResultsCount": {
+    "message": "Rezultatai · $1"
+  },
+  "vaultNoMatches": {
+    "message": "Atitinkančių įrašų nėra"
+  },
+  "vaultNoEntries": {
+    "message": "Įrašų dar nėra"
+  },
+  "vaultTabGenerator": {
+    "message": "Sugeneruoti slaptažodį"
+  },
+  "vaultTabSecurity": {
+    "message": "Sauga"
+  },
+  "vaultGenSubtitle": {
+    "message": "Sugeneruojama jūsų įrenginyje naudojant kriptografinį atsitiktinumą"
+  },
+  "vaultSelectEntry": {
+    "message": "Pasirinkite įrašą"
+  },
+  "vaultOrAddNew": {
+    "message": "arba pridėkite naują su +"
+  },
+  "optionsCloseTab": {
+    "message": "Uždaryti skirtuką"
+  },
+  "settingsBackToVault": {
+    "message": "← Atgal į saugyklą"
+  },
+  "settingsTabGeneral": {
+    "message": "Bendra"
+  },
+  "settingsTabSecurity": {
+    "message": "Sauga"
+  },
+  "settingsTabImport": {
+    "message": "Importas"
+  },
+  "settingsTabExport": {
+    "message": "Eksportas"
+  },
+  "settingsTabStorage": {
+    "message": "Saugojimas"
+  },
+  "settingsTabDevice": {
+    "message": "Įrenginys"
+  },
+  "autoLockNever": {
+    "message": "Kol užrakinsite (išjungta)"
+  },
+  "autoLock1m": {
+    "message": "1 minutė"
+  },
+  "autoLock5m": {
+    "message": "5 minutės"
+  },
+  "autoLock15m": {
+    "message": "15 minučių"
+  },
+  "autoLock30m": {
+    "message": "30 minučių"
+  },
+  "autoLock60m": {
+    "message": "60 minučių"
+  },
+  "clipOff": {
+    "message": "Išjungta"
+  },
+  "clip15s": {
+    "message": "15 sekundžių"
+  },
+  "clip30s": {
+    "message": "30 sekundžių"
+  },
+  "clip60s": {
+    "message": "60 sekundžių"
+  },
+  "settingsImportEmpty": {
+    "message": "Faile nerasta importuotinų įrašų."
+  },
+  "settingsImportSuccess": {
+    "message": "Sėkmingai importuota $1 įrašų."
+  },
+  "settingsNewPwTooShort": {
+    "message": "Naujas pagrindinis slaptažodis turi būti bent 12 simbolių."
+  },
+  "settingsNewPwMismatch": {
+    "message": "Nauji slaptažodžiai nesutampa."
+  },
+  "settingsRekeySuccess": {
+    "message": "Pagrindinis slaptažodis atnaujintas, saugykla iš naujo užšifruota."
+  },
+  "settingsResetMsg": {
+    "message": "Naršyklės užšifruota talpykla ir seansas bus išvalyti. Nuotolinėje vietoje (GitHub, GitLab, WebDAV ar Kompiuteris) esanti saugykla neištrinama; naudojant vietinę saugyklą įrašai bus ištrinti visam laikui."
+  },
+  "settingsResetConfirm": {
+    "message": "Atkurti įrenginį"
+  },
+  "settingsLocalVault": {
+    "message": "Vietinė saugykla"
+  },
+  "settingsTheme": {
+    "message": "Tema"
+  },
+  "settingsThemeAuto": {
+    "message": "Automatinė"
+  },
+  "settingsThemeDark": {
+    "message": "Tamsi"
+  },
+  "settingsThemeLight": {
+    "message": "Šviesi"
+  },
+  "settingsAutofill": {
+    "message": "Automatinis pildymas"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "Pildyti prisijungimo duomenis"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "Greitai užpildykite išsaugotus naudotojų vardus ir slaptažodžius kortele puslapyje."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "Pildyti 2FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "Automatiškai siūlyti vienkartinius kodus dviejų veiksnių autentifikavimo laukuose."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "Automatiškai kopijuoti 2FA kodą"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "Užpildžius prisijungimą nukopijuoti 2FA kodą į iškarpinę, jei jis yra."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "Užpildžius vardą ir slaptažodį automatiškai spustelėti prisijungimo mygtuką."
+  },
+  "settingsAutoSave": {
+    "message": "Automatinis išsaugojimas"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "Rodyti išsaugojimo ir atnaujinimo užklausą"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "Paklausti apie išsaugojimą, kai aptinkamas naujas prisijungimas ar slaptažodžio pakeitimas."
+  },
+  "settingsAutoSuggest": {
+    "message": "Slaptažodžių pasiūlymai"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "Siūlyti slaptažodžius registracijos formose"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "Rodyti stiprių slaptažodžių generatoriaus kortelę naujo slaptažodžio laukuose."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "Kopijuoti sugeneruotą slaptažodį"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "Automatiškai kopijuoti į iškarpinę slaptažodžius, kuriuos užpildo puslapio generatorius."
+  },
+  "settingsPasskeys": {
+    "message": "Prieigos raktai"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "Išsaugoti prieigos raktus"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "Pasiūlyti išsaugoti saugykloje, kai svetainė nori sukurti naują prieigos raktą."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "Prisijungimas prieigos raktu"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "Pasiūlyti prisijungimą vienu spustelėjimu su išsaugotais prieigos raktais."
+  },
+  "settingsAppearance": {
+    "message": "Išvaizda"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "Rodyti svetainių piktogramas (favicon)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "Rodyti svetainių piktogramas iš naršyklės vietinės talpyklos."
+  },
+  "settingsPauseListTitle": {
+    "message": "Pristabdymo sąrašas"
+  },
+  "settingsPauseListSub": {
+    "message": "Domenai, kuriuose neveikia automatinis pildymas, pasiūlymai ir išsaugojimas"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "Pridėti domeną"
+  },
+  "settingsRemoveHostAria": {
+    "message": "Pašalinti $1"
+  },
+  "settingsShortcuts": {
+    "message": "Spartieji klavišai"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "Nepriskirta"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "Konfigūruoti sparčiuosius klavišus"
+  },
+  "settingsAutoLock": {
+    "message": "Automatinis užrakinimas"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "Saugykla lieka atrakinta, kol ją užrakinsite (net uždarius naršyklę)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "Saugykla automatiškai užrakinama po nustatyto neveiklumo laiko."
+  },
+  "settingsAutoLockAria": {
+    "message": "Laikas iki automatinio užrakinimo"
+  },
+  "settingsClipboardClear": {
+    "message": "Automatiškai išvalyti iškarpinę"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "Nukopijuoti slaptažodžiai ir TOTP kodai pašalinami iš iškarpinės pasibaigus laikui."
+  },
+  "settingsClipboardClearAria": {
+    "message": "Laikas iki iškarpinės išvalymo"
+  },
+  "settingsChangeMasterPw": {
+    "message": "Keisti pagrindinį slaptažodį"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "Dabartinis pagrindinis slaptažodis"
+  },
+  "settingsNewMasterPw": {
+    "message": "Naujas pagrindinis slaptažodis"
+  },
+  "settingsNewPwRepeat": {
+    "message": "Naujas slaptažodis (pakartokite)"
+  },
+  "settingsImportTitle": {
+    "message": "Importuoti iš kitos slaptažodžių tvarkyklės"
+  },
+  "settingsImportDesc": {
+    "message": "Pasirinkite eksporto failą iš Proton Pass (CSV arba nešifruotas JSON), Bitwarden, Chrome / Edge ar Open Password. TOTP kodai ir žymos importuojami automatiškai."
+  },
+  "settingsChooseFile": {
+    "message": "Pasirinkti failą (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "Eksportuoti saugyklą ($1 įrašų)"
+  },
+  "settingsExportDesc": {
+    "message": "Visi įrašai atsisiunčiami kaip nešifruotas CSV arba JSON failas. Laikykite jį saugioje vietoje."
+  },
+  "settingsDownloadCsv": {
+    "message": "Atsisiųsti kaip CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "Atsisiųsti kaip JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "Saugojimas ir sinchronizavimas"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "Saugyklą galite perkelti į GitHub, GitLab, WebDAV, Kompiuterį ar vietinę saugojimo vietą."
+  },
+  "settingsDangerZone": {
+    "message": "Pavojinga zona"
+  },
+  "settingsResetDesc": {
+    "message": "Išvalo vietinę talpyklą ir išsaugotą konfigūraciją naršyklėje."
+  },
+  "errMasterPwMin": {
+    "message": "Pagrindinis slaptažodis turi būti bent 12 simbolių."
+  },
+  "errLocalOnlyNew": {
+    "message": "Parinktį „Šis įrenginys“ galima naudoti tik kuriant naują saugyklą."
+  },
+  "errNoWriteAccess": {
+    "message": "Ši paskyra neturi rašymo teisių į saugojimo vietą."
+  },
+  "errNoWriteAccessNew": {
+    "message": "Ši paskyra neturi rašymo teisių į naują saugojimo vietą."
+  },
+  "errTargetVaultExists": {
+    "message": "Pasirinktoje vietoje jau yra saugykla. Pasirinkite tuščią repozitoriją arba aplanką."
+  },
+  "errEntryNotFound": {
+    "message": "Įrašas nerastas."
+  },
+  "errTabUrlReadFailed": {
+    "message": "Nepavyko nuskaityti skirtuko adreso. Atnaujinkite puslapį ir bandykite dar kartą."
+  },
+  "errEntrySiteMismatch": {
+    "message": "Šis įrašas neatitinka dabartinės svetainės adreso."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "Saugumo sumetimais automatinis pildymas veikia tik HTTPS puslapiuose."
+  },
+  "errPasskeyNotFound": {
+    "message": "Prieigos raktas nerastas."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "Šio prieigos rakto nėra svetainės leidžiamų sąraše."
+  },
+  "errPageNotAutofillable": {
+    "message": "Šiame puslapyje pildyti negalima."
+  },
+  "errAutoLockRange": {
+    "message": "Turi būti 0 (išjungta) arba nuo 1 iki 240 minučių."
+  },
+  "errClipboardRange": {
+    "message": "Turi būti 0 (išjungta) arba nuo 10 iki 300 sekundžių."
+  },
+  "errInvalidDomain": {
+    "message": "Įveskite galiojantį domeną (pvz., example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "Šis įrašas neturi 2FA."
+  },
+  "errQrNotFoundInArea": {
+    "message": "Pasirinktoje srityje QR kodas nerastas."
+  },
+  "errQrCaptureFailed": {
+    "message": "Nepavyko padaryti ekrano kopijos. Spustelėkite plėtinio piktogramą ir bandykite dar kartą."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "Nepavyko padaryti šio puslapio ekrano kopijos. (Neveikia vidiniuose Chrome puslapiuose.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "Netinkami ekrano kopijos duomenys."
+  },
+  "errBackgroundNoResponse": {
+    "message": "Fono paslauga neatsako."
+  },
+  "qrPickerTip": {
+    "message": "Spustelėkite QR kodą arba pažymėkite sritį · Esc atšaukti"
+  },
+  "vaultDefaultName": {
+    "message": "Asmeninė"
+  },
+  "errVaultDefaultRemove": {
+    "message": "Pirmąją saugyklą galima pašalinti tik atkūrus įrenginį."
+  },
+  "vaultsTitle": {
+    "message": "Saugyklos"
+  },
+  "vaultsAdd": {
+    "message": "Pridėti saugyklą"
+  },
+  "vaultsAddHint": {
+    "message": "Prijunkite kitą saugyklą, pavyzdžiui, komandos saugyklą toje pačioje vietoje."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "Saugyklos pavadinimas, pvz., Komanda"
+  },
+  "vaultsRemove": {
+    "message": "Pašalinti iš šio įrenginio"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "Pašalinti „$NAME$“ iš šio įrenginio? Duomenys saugojimo vietoje nebus ištrinti.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "Pervadinti"
+  },
+  "vaultsNotSetUp": {
+    "message": "Nenustatyta"
+  },
+  "vaultsCancelAdd": {
+    "message": "Atšaukti"
+  },
+  "vaultsActive": {
+    "message": "Aktyvi"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "Ieškoti visose saugyklose"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "Perjungus saugyklą kitos lieka atrakintos, o prisijungimai pildomi iš visų atrakintų saugyklų."
+  },
+  "inlineSaveLogin": {
+    "message": "Išsaugoti prisijungimą"
+  },
+  "inlineUpdateLogin": {
+    "message": "Atnaujinti prisijungimą"
+  },
+  "inlineVault": {
+    "message": "Saugykla"
+  },
+  "inlinePasswordLabel": {
+    "message": "Slaptažodis"
+  },
+  "inlineMoreOptions": {
+    "message": "Daugiau parinkčių"
+  },
+  "vaultsAll": {
+    "message": "Visos"
+  },
+  "vaultsOpen": {
+    "message": "Atrakinta"
+  },
+  "vaultsLocked": {
+    "message": "Užrakinta"
+  },
+  "vaultsCount": {
+    "message": "Įrašai: $1"
+  },
+  "vaultsSwitchTo": {
+    "message": "Perjungti"
+  },
+  "vaultsSettingsDesc": {
+    "message": "Prie šio įrenginio prijungtos saugyklos. Nauji įrašai keliauja į numatytąją saugyklą, nebent pasirinksite kitą. Kiekviena saugykla turi savo saugojimo vietą ir pagrindinį slaptažodį; visi kiti nustatymai bendri."
+  },
+  "vaultsBehavior": {
+    "message": "Elgsena"
+  },
+  "vaultsCountDevice": {
+    "message": "Saugyklos šiame įrenginyje: $1"
+  },
+  "vaultsDefault": {
+    "message": "Numatytoji"
+  },
+  "vaultsMakeDefault": {
+    "message": "Nustatyti kaip numatytąją"
+  },
+  "pkSaveTo": {
+    "message": "Išsaugoti prieigos raktą"
+  },
+  "inlineAccount": {
+    "message": "Paskyra"
+  },
+  "inlineSite": {
+    "message": "Svetainė"
+  },
+  "detailEmail": {
+    "message": "El. paštas"
+  },
+  "editorPasskeysLabel": {
+    "message": "Prieigos raktai"
+  },
+  "editorPasskeysHint": {
+    "message": "Pašalinimas įsigalioja išsaugojus. Norėdami pridėti, atidarykite svetainę ir paskyros nustatymuose sukurkite prieigos raktą; jis čia išsaugomas automatiškai."
+  },
+  "editorPasskeysEmpty": {
+    "message": "Ši paskyra neturi prieigos raktų"
+  },
+  "editorPasskeyRemove": {
+    "message": "Pašalinti prieigos raktą"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "Šis prieigos raktas nebeveiks $1 per Open Password. Pašalinkite jį ir svetainės paskyros nustatymuose."
+  },
+  "editorPasskeyAdd": {
+    "message": "Atidaryti svetainę prieigos raktui pridėti"
+  },
+  "emptyVaultTitle": {
+    "message": "Išvalyti saugyklą"
+  },
+  "emptyVaultDesc": {
+    "message": "Visam laikui ištrina visus saugyklos įrašus, įskaitant šiukšlinę. Sinchronizuota saugojimo vieta taip pat išvaloma."
+  },
+  "emptyVaultButton": {
+    "message": "Išvalyti…"
+  },
+  "emptyStepWarn": {
+    "message": "Įspėjimas"
+  },
+  "emptyStepName": {
+    "message": "Saugyklos pavadinimas"
+  },
+  "emptyStepPassword": {
+    "message": "Pagrindinis slaptažodis"
+  },
+  "emptyWarn1": {
+    "message": "Visi šios saugyklos prisijungimai, pastabos, 2FA kodai ir prieigos raktai bus ištrinti visam laikui."
+  },
+  "emptyWarn2": {
+    "message": "Ištrynimas sinchronizuojamas su saugojimo vieta, todėl šių įrašų neteks ir kiti įrenginiai bei komandos nariai."
+  },
+  "emptyWarn3": {
+    "message": "To atšaukti negalima. Jei kažko gali prireikti, pirmiausia eksportuokite atsarginę kopiją."
+  },
+  "emptyTypeName": {
+    "message": "Norėdami tęsti, įveskite saugyklos pavadinimą: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "Patvirtinimui įveskite saugyklos $1 pagrindinį slaptažodį."
+  },
+  "emptyNext": {
+    "message": "Toliau"
+  },
+  "emptyConfirm": {
+    "message": "Išvalyti saugyklą"
+  },
+  "emptyNameMismatch": {
+    "message": "Saugyklos pavadinimas nesutampa."
+  },
+  "emptyVaultDone": {
+    "message": "Saugykla išvalyta."
+  },
+  "settingsRefreshFavicons": {
+    "message": "Atnaujinti piktogramas"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "Iš naujo įkelia svetainių piktogramas. Jos imamos iš Chrome talpyklos; jei piktogramos vis dar nėra, apsilankykite svetainėje vieną kartą."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "Piktogramos atnaujintos."
+  },
+  "settingsLanguage": {
+    "message": "Kalba"
+  },
+  "settingsLanguageDesc": {
+    "message": "Plėtinio sąsajos kalba."
+  },
+  "settingsLanguageAuto": {
+    "message": "Automatiškai (naršyklės kalba)"
+  }
+}

@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "ویرایش"
+  },
+  "genLength": {
+    "message": "طول"
+  },
+  "settingsHeading": {
+    "message": "تنظیمات"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "مدیر رمز عبور سمت کاربر با دانش صفر، همگام‌سازی GitHub و TOTP."
+  },
+  "cmdOpenPopup": {
+    "message": "باز کردن Open Password"
+  },
+  "cmdQuickAutofill": {
+    "message": "پر کردن خودکار در برگه فعال"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — تنظیمات"
+  },
+  "cancel": {
+    "message": "لغو"
+  },
+  "ok": {
+    "message": "تأیید"
+  },
+  "close": {
+    "message": "بستن"
+  },
+  "closeWithEsc": {
+    "message": "بستن (Esc)"
+  },
+  "show": {
+    "message": "نمایش"
+  },
+  "hide": {
+    "message": "پنهان کردن"
+  },
+  "copy": {
+    "message": "کپی"
+  },
+  "copied": {
+    "message": "کپی شد"
+  },
+  "save": {
+    "message": "ذخیره"
+  },
+  "update": {
+    "message": "به‌روزرسانی"
+  },
+  "edit": {
+    "message": "ویرایش"
+  },
+  "delete": {
+    "message": "حذف"
+  },
+  "reset": {
+    "message": "بازنشانی"
+  },
+  "unlock": {
+    "message": "باز کردن قفل"
+  },
+  "fill": {
+    "message": "پر کردن"
+  },
+  "signIn": {
+    "message": "ورود"
+  },
+  "useThisPassword": {
+    "message": "استفاده از این رمز عبور"
+  },
+  "regenerate": {
+    "message": "تولید مجدد"
+  },
+  "excludeAmbiguous": {
+    "message": "بدون نویسه‌های مشابه"
+  },
+  "passwordStrengthAria": {
+    "message": "قدرت رمز عبور: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "بسیار ضعیف"
+  },
+  "strengthWeak": {
+    "message": "ضعیف"
+  },
+  "strengthMedium": {
+    "message": "متوسط"
+  },
+  "strengthStrong": {
+    "message": "قوی"
+  },
+  "strengthVeryStrong": {
+    "message": "بسیار قوی"
+  },
+  "entropyBits": {
+    "message": "~$1 بیت"
+  },
+  "inlineNoFields": {
+    "message": "در این صفحه فیلدی برای پر کردن پیدا نشد."
+  },
+  "inlineFilled": {
+    "message": "پر شد"
+  },
+  "inlineTotpCopied": {
+    "message": "کد ۲FA در کلیپ‌بورد کپی شد"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · باز کردن قفل"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 حساب"
+  },
+  "inlineNoUsername": {
+    "message": "(بدون نام کاربری)"
+  },
+  "inlineHideForSession": {
+    "message": "در این نشست برای $1 نمایش داده نشود"
+  },
+  "inlineOtherAccounts": {
+    "message": "حساب‌های دیگر ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "گذرواژه به‌روز شد"
+  },
+  "inlineSavedToVault": {
+    "message": "در گاوصندوق ذخیره شد"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "گذرواژه به‌روز شود؟"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "گذرواژه ذخیره شود؟"
+  },
+  "inlineMasterPwToSave": {
+    "message": "گذرواژهٔ اصلی برای ذخیره"
+  },
+  "inlineNeverOnSite": {
+    "message": "هرگز در این سایت"
+  },
+  "inlineNotNow": {
+    "message": "اکنون نه"
+  },
+  "genNoPasswordField": {
+    "message": "فیلد گذرواژه پیدا نشد."
+  },
+  "genTitle": {
+    "message": "پیشنهاد گذرواژهٔ قوی"
+  },
+  "genSubCopy": {
+    "message": "پر می‌کند، در کلیپ‌بورد کپی می‌کند و هنگام ثبت‌نام ذخیره می‌کند"
+  },
+  "genSubNoCopy": {
+    "message": "پر می‌کند و هنگام ثبت‌نام ذخیره می‌کند"
+  },
+  "genUsePasswordTitle": {
+    "message": "استفاده از این گذرواژه"
+  },
+  "genFilled": {
+    "message": "پر شد"
+  },
+  "genFilledAndCopied": {
+    "message": "پر و کپی شد"
+  },
+  "genUse": {
+    "message": "استفاده"
+  },
+  "otpClickToFill": {
+    "message": "برای پر کردن کلیک کنید"
+  },
+  "otpNoCodeField": {
+    "message": "فیلد کد در این صفحه پیدا نشد."
+  },
+  "otpFilled": {
+    "message": "کد پر شد"
+  },
+  "otpTitle": {
+    "message": "کد احراز هویت دومرحله‌ای"
+  },
+  "otpMasterPwToView": {
+    "message": "گذرواژهٔ اصلی برای دیدن کد"
+  },
+  "pkSavedToVault": {
+    "message": "کلید عبور در گاوصندوق ذخیره شد"
+  },
+  "pkSignedIn": {
+    "message": "با کلید عبور وارد شدید"
+  },
+  "pkSavePrompt": {
+    "message": "کلید عبور ذخیره شود؟"
+  },
+  "pkSignInTitle": {
+    "message": "ورود با کلید عبور"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · گاوصندوق قفل است"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "رمز عبور اصلی"
+  },
+  "pkSaveDescription": {
+    "message": "کلید عبور رمزگذاری، در گاوصندوق ذخیره و بین همهٔ دستگاه‌هایتان همگام می‌شود."
+  },
+  "pkUseAnotherDevice": {
+    "message": "استفاده از دستگاه دیگر"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "کلید عبوری برای این سایت در گاوصندوق نیست."
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "استفاده از دستگاه دیگر یا کلید امنیتی"
+  },
+  "totpSecondsLeft": {
+    "message": "$1 ثانیه باقی‌مانده"
+  },
+  "totpSecondsShort": {
+    "message": "$1 ث"
+  },
+  "totpCopyCode": {
+    "message": "کپی کد ۲FA"
+  },
+  "storageLocalTitle": {
+    "message": "این دستگاه"
+  },
+  "storageLocalSub": {
+    "message": "بدون همگام‌سازی"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "مخزن خصوصی"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / میزبانی شخصی"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud، Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "دسکتاپ"
+  },
+  "storageDesktopSub": {
+    "message": "همگام‌سازی با سرور محلی"
+  },
+  "storageLocalNotice": {
+    "message": "گاوصندوق فقط در این مرورگر به‌صورت رمزگذاری‌شده نگه داشته می‌شود. با دستگاه‌های دیگر همگام نمی‌شود؛ پاک کردن داده‌های مرورگر گاوصندوق را حذف می‌کند."
+  },
+  "storageGithubRepoLabel": {
+    "message": "مخزن خصوصی"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "توکن جزئی"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: خواندن و نوشتن"
+  },
+  "storageBranchLabel": {
+    "message": "شاخه"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "نشانی GitLab"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "پروژهٔ خصوصی"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "توکن دسترسی پروژه"
+  },
+  "storageGitlabTokenHint": {
+    "message": "دامنهٔ api، Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "نشانی پوشه"
+  },
+  "storageUsernameLabel": {
+    "message": "نام کاربری"
+  },
+  "storagePasswordLabel": {
+    "message": "گذرواژه"
+  },
+  "storageWebdavPassHint": {
+    "message": "ترجیحاً گذرواژهٔ برنامه"
+  },
+  "storageDesktopNotice": {
+    "message": "وقتی برنامهٔ دسکتاپ بسته است با حافظهٔ پنهان رمزگذاری‌شدهٔ محلی کار می‌کند و با باز شدن آن خودکار همگام می‌شود."
+  },
+  "storageDesktopUrlLabel": {
+    "message": "نشانی سرور محلی"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "توکن جفت‌سازی"
+  },
+  "storageOptionalHint": {
+    "message": "اختیاری"
+  },
+  "storageCurrentBadge": {
+    "message": "فعلی"
+  },
+  "storageOriginDenied": {
+    "message": "مجوز دسترسی برای $1 داده نشد."
+  },
+  "storageChangeTitle": {
+    "message": "تغییر محل ذخیره‌سازی"
+  },
+  "storageCurrentLabel": {
+    "message": "فعلی:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "انتقال گاوصندوق به $1؟"
+  },
+  "storageMoveLocalMsg": {
+    "message": "همگام‌سازی خاموش می‌شود و گاوصندوق فقط روی این دستگاه می‌ماند. نسخهٔ رمزگذاری‌شده در محل قبلی حذف نمی‌شود."
+  },
+  "storageMoveRemoteMsg": {
+    "message": "همهٔ موارد رمزگذاری‌شده در محل جدید بارگذاری می‌شوند. نسخهٔ قبلی حذف نمی‌شود؛ باید دستگاه‌های دیگر را به محل جدید وصل کنید."
+  },
+  "storageMoveAction": {
+    "message": "انتقال"
+  },
+  "storageMasterPwHint": {
+    "message": "برای تأیید"
+  },
+  "storageMoving": {
+    "message": "در حال انتقال…"
+  },
+  "storageMoveButton": {
+    "message": "انتقال گاوصندوق"
+  },
+  "resetDeviceTitle": {
+    "message": "این دستگاه بازنشانی شود؟"
+  },
+  "resetDeviceMsg": {
+    "message": "حافظهٔ پنهان محلی و تنظیمات این دستگاه حذف می‌شود. گاوصندوق در محل دوردست تغییری نمی‌کند؛ می‌توانید با همان تنظیمات و گذرواژهٔ اصلی دوباره وصل شوید."
+  },
+  "vaultLocked": {
+    "message": "گاوصندوق قفل است"
+  },
+  "desktopOnline": {
+    "message": "● سرور دسکتاپ وصل است"
+  },
+  "desktopOffline": {
+    "message": "○ دسکتاپ آفلاین (حافظهٔ پنهان محلی)"
+  },
+  "derivingKey": {
+    "message": "در حال ساخت کلید (۶۰۰٬۰۰۰ دور PBKDF2)…"
+  },
+  "resetThisDevice": {
+    "message": "بازنشانی این دستگاه"
+  },
+  "setupPasswordsMismatch": {
+    "message": "گذرواژه‌ها یکسان نیستند."
+  },
+  "setupZeroKnowledge": {
+    "message": "مدیر گذرواژهٔ دانش صفر"
+  },
+  "setupStorageLocation": {
+    "message": "محل ذخیره‌سازی"
+  },
+  "setupCryptoNote": {
+    "message": "همهٔ داده‌ها روی دستگاه شما رمزگذاری می‌شوند."
+  },
+  "setupTitle": {
+    "message": "راه‌اندازی $1"
+  },
+  "setupNewVault": {
+    "message": "گاوصندوق جدید"
+  },
+  "setupExistingVault": {
+    "message": "گاوصندوق موجود"
+  },
+  "setupMasterPwHint": {
+    "message": "دست‌کم ۱۲ نویسه"
+  },
+  "setupMasterPwConfirm": {
+    "message": "گذرواژهٔ اصلی (تکرار)"
+  },
+  "setupMasterPwWarning": {
+    "message": "گذرواژهٔ اصلی به هیچ جا فرستاده نمی‌شود و قابل بازیابی نیست. اگر فراموشش کنید، به داده‌هایتان دسترسی نخواهید داشت."
+  },
+  "setupDerivingKey": {
+    "message": "در حال ساخت کلید…"
+  },
+  "setupCreateVault": {
+    "message": "ساخت گاوصندوق"
+  },
+  "setupConnectVault": {
+    "message": "اتصال به گاوصندوق"
+  },
+  "healthTitle": {
+    "message": "سلامت رمزهای عبور"
+  },
+  "healthAnalyzedCount": {
+    "message": "$1 مورد بررسی شد"
+  },
+  "healthWeakTitle": {
+    "message": "رمزهای ضعیف ($1)"
+  },
+  "healthNoWeak": {
+    "message": "گذرواژهٔ ضعیفی پیدا نشد."
+  },
+  "healthReusedTitle": {
+    "message": "رمزهای تکراری ($1 گروه)"
+  },
+  "healthNoReused": {
+    "message": "همهٔ گذرواژه‌ها یکتا هستند."
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 حساب از یک رمز مشترک استفاده می‌کنند"
+  },
+  "healthMissing2faTitle": {
+    "message": "بدون تأیید دومرحله‌ای ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "همهٔ حساب‌ها ۲FA یا کلید عبور دارند."
+  },
+  "healthEditArrow": {
+    "message": "ویرایش ←"
+  },
+  "editorNotTotpQr": {
+    "message": "کد QR پیدا‌شده کد ۲FA (otpauth) نیست."
+  },
+  "editorNoActiveTab": {
+    "message": "زبانهٔ فعال پیدا نشد."
+  },
+  "editorTitlePlaceholder": {
+    "message": "عنوان"
+  },
+  "editorRemoveFavorite": {
+    "message": "حذف از برگزیده‌ها"
+  },
+  "editorAddFavorite": {
+    "message": "افزودن به برگزیده‌ها"
+  },
+  "editorUsernameLabel": {
+    "message": "نام کاربری"
+  },
+  "editorGeneratePassword": {
+    "message": "ساخت گذرواژه"
+  },
+  "editorWebsitesLabel": {
+    "message": "وب‌سایت‌ها"
+  },
+  "editorWebsitesHint": {
+    "message": "هر نشانی در یک خط"
+  },
+  "editorTotpLabel": {
+    "message": "احراز هویت دومرحله‌ای"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// یا Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "اسکن QR از صفحه‌نمایش"
+  },
+  "editorScanQrPage": {
+    "message": "اسکن کد QR در صفحه"
+  },
+  "editorPickQrPage": {
+    "message": "یا QR را در صفحه انتخاب کنید / دورش کادر بکشید"
+  },
+  "editorNotesLabel": {
+    "message": "یادداشت‌ها"
+  },
+  "editorAddToVault": {
+    "message": "افزودن به گاوصندوق"
+  },
+  "filterAll": {
+    "message": "همهٔ موارد"
+  },
+  "filterFav": {
+    "message": "برگزیده‌ها"
+  },
+  "filterTotp": {
+    "message": "احراز هویت دومرحله‌ای"
+  },
+  "filterTrash": {
+    "message": "زباله‌دان"
+  },
+  "sortUpdated": {
+    "message": "آخرین به‌روزرسانی"
+  },
+  "sortTitle": {
+    "message": "بر اساس نام"
+  },
+  "sortCreated": {
+    "message": "تاریخ ساخت"
+  },
+  "relJustNow": {
+    "message": "همین حالا"
+  },
+  "detailRestore": {
+    "message": "بازیابی"
+  },
+  "detailPermanentDelete": {
+    "message": "حذف دائمی"
+  },
+  "detailMore": {
+    "message": "بیشتر"
+  },
+  "detailCopyPassword": {
+    "message": "کپی گذرواژه"
+  },
+  "detailUsername": {
+    "message": "نام کاربری"
+  },
+  "detailPasskey": {
+    "message": "کلید عبور"
+  },
+  "detailTotp": {
+    "message": "کد یک‌بارمصرف"
+  },
+  "detailPasswordStrength": {
+    "message": "قدرت گذرواژه"
+  },
+  "detailWebsite": {
+    "message": "وب‌سایت"
+  },
+  "detailOpenInNewTab": {
+    "message": "باز کردن در زبانهٔ جدید"
+  },
+  "detailPasswordHistory": {
+    "message": "تاریخچه رمزها ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "برای کپی کلیک کنید"
+  },
+  "detailLastModified": {
+    "message": "آخرین تغییر"
+  },
+  "detailCreated": {
+    "message": "ساخته‌شده"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "حذف دائمی «$1»؟"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "انتقال «$1» به زباله‌دان؟"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "این مورد برای همیشه حذف می‌شود. این کار برگشت‌پذیر نیست."
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "این مورد به زباله‌دان می‌رود؛ بعداً می‌توانید بازیابی یا برای همیشه حذفش کنید."
+  },
+  "vaultMoveToTrashAction": {
+    "message": "انتقال به زباله‌دان"
+  },
+  "ctxFillPage": {
+    "message": "پر کردن در صفحه"
+  },
+  "ctxCopyUsername": {
+    "message": "کپی نام کاربری"
+  },
+  "ctxCopyTotp": {
+    "message": "کپی کد ۲FA"
+  },
+  "ctxOpenSite": {
+    "message": "باز کردن سایت"
+  },
+  "vaultNewEntry": {
+    "message": "مورد جدید"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "جست‌وجوی موارد"
+  },
+  "vaultMenu": {
+    "message": "منو"
+  },
+  "vaultDesktopConnected": {
+    "message": "دسکتاپ وصل است"
+  },
+  "vaultLastSync": {
+    "message": "آخرین همگام‌سازی $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "هنوز همگام نشده"
+  },
+  "vaultSyncNow": {
+    "message": "همگام‌سازی اکنون"
+  },
+  "vaultLock": {
+    "message": "قفل"
+  },
+  "vaultSettings": {
+    "message": "تنظیمات"
+  },
+  "vaultAutoSubmit": {
+    "message": "ارسال خودکار پس از پر کردن"
+  },
+  "vaultFilterAria": {
+    "message": "پالایه"
+  },
+  "vaultTagsGroup": {
+    "message": "برچسب‌ها"
+  },
+  "vaultSortAria": {
+    "message": "مرتب‌سازی"
+  },
+  "vaultSortTitle": {
+    "message": "مرتب‌سازی: $1"
+  },
+  "vaultForThisSite": {
+    "message": "برای این سایت"
+  },
+  "vaultResultsCount": {
+    "message": "نتایج · $1"
+  },
+  "vaultNoMatches": {
+    "message": "مورد منطبقی نیست"
+  },
+  "vaultNoEntries": {
+    "message": "هنوز موردی نیست"
+  },
+  "vaultTabGenerator": {
+    "message": "ساخت گذرواژه"
+  },
+  "vaultTabSecurity": {
+    "message": "امنیت"
+  },
+  "vaultGenSubtitle": {
+    "message": "روی دستگاه شما با تصادفی‌سازی رمزنگاشتی ساخته می‌شود"
+  },
+  "vaultSelectEntry": {
+    "message": "یک مورد انتخاب کنید"
+  },
+  "vaultOrAddNew": {
+    "message": "یا با + مورد جدید بیفزایید"
+  },
+  "optionsCloseTab": {
+    "message": "بستن زبانه"
+  },
+  "settingsBackToVault": {
+    "message": "→ بازگشت به گاوصندوق"
+  },
+  "settingsTabGeneral": {
+    "message": "عمومی"
+  },
+  "settingsTabSecurity": {
+    "message": "امنیت"
+  },
+  "settingsTabImport": {
+    "message": "درون‌ریزی"
+  },
+  "settingsTabExport": {
+    "message": "برون‌بری"
+  },
+  "settingsTabStorage": {
+    "message": "ذخیره‌سازی"
+  },
+  "settingsTabDevice": {
+    "message": "دستگاه"
+  },
+  "autoLockNever": {
+    "message": "تا قفل شدن (خاموش)"
+  },
+  "autoLock1m": {
+    "message": "۱ دقیقه"
+  },
+  "autoLock5m": {
+    "message": "۵ دقیقه"
+  },
+  "autoLock15m": {
+    "message": "۱۵ دقیقه"
+  },
+  "autoLock30m": {
+    "message": "۳۰ دقیقه"
+  },
+  "autoLock60m": {
+    "message": "۶۰ دقیقه"
+  },
+  "clipOff": {
+    "message": "خاموش"
+  },
+  "clip15s": {
+    "message": "۱۵ ثانیه"
+  },
+  "clip30s": {
+    "message": "۳۰ ثانیه"
+  },
+  "clip60s": {
+    "message": "۶۰ ثانیه"
+  },
+  "settingsImportEmpty": {
+    "message": "موردی برای درون‌ریزی در پرونده پیدا نشد."
+  },
+  "settingsImportSuccess": {
+    "message": "$1 مورد با موفقیت وارد شد."
+  },
+  "settingsNewPwTooShort": {
+    "message": "گذرواژهٔ اصلی جدید باید دست‌کم ۱۲ نویسه باشد."
+  },
+  "settingsNewPwMismatch": {
+    "message": "گذرواژه‌های جدید یکسان نیستند."
+  },
+  "settingsRekeySuccess": {
+    "message": "گذرواژهٔ اصلی به‌روز شد و گاوصندوق دوباره رمزگذاری شد."
+  },
+  "settingsResetMsg": {
+    "message": "حافظهٔ پنهان رمزگذاری‌شده و نشست مرورگر پاک می‌شود. گاوصندوق در محل دوردست (GitHub، GitLab، WebDAV یا دسکتاپ) حذف نمی‌شود؛ در گاوصندوق محلی، موارد برای همیشه حذف می‌شوند."
+  },
+  "settingsResetConfirm": {
+    "message": "بازنشانی دستگاه"
+  },
+  "settingsLocalVault": {
+    "message": "گاوصندوق محلی"
+  },
+  "settingsTheme": {
+    "message": "پوسته"
+  },
+  "settingsThemeAuto": {
+    "message": "خودکار"
+  },
+  "settingsThemeDark": {
+    "message": "تیره"
+  },
+  "settingsThemeLight": {
+    "message": "روشن"
+  },
+  "settingsAutofill": {
+    "message": "پر کردن خودکار"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "پر کردن اطلاعات ورود"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "نام‌های کاربری و گذرواژه‌های ذخیره‌شده را با کارت درون صفحه سریع پر کنید."
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "پر کردن ۲FA (TOTP)"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "پیشنهاد خودکار کدهای یک‌بارمصرف در فیلدهای احراز هویت دومرحله‌ای."
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "کپی خودکار کد ۲FA"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "پس از پر کردن ورود، در صورت وجود، کد ۲FA در کلیپ‌بورد کپی شود."
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "پس از پر کردن نام کاربری و گذرواژه، دکمهٔ ورود خودکار زده شود."
+  },
+  "settingsAutoSave": {
+    "message": "ذخیرهٔ خودکار"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "نمایش درخواست ذخیره و به‌روزرسانی"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "هنگام تشخیص ورود جدید یا تغییر گذرواژه، برای ذخیره در گاوصندوق بپرسد."
+  },
+  "settingsAutoSuggest": {
+    "message": "پیشنهاد گذرواژه"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "پیشنهاد گذرواژه در فرم‌های ثبت‌نام"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "کارت سازندهٔ گذرواژهٔ قوی در فیلدهای گذرواژهٔ جدید نمایش داده شود."
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "کپی گذرواژهٔ ساخته‌شده"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "گذرواژه‌هایی که سازندهٔ درون صفحه پر می‌کند خودکار در کلیپ‌بورد کپی شوند."
+  },
+  "settingsPasskeys": {
+    "message": "کلیدهای عبور"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "ذخیرهٔ کلیدهای عبور"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "وقتی سایتی می‌خواهد کلید عبور جدید بسازد، ذخیره در گاوصندوق پیشنهاد شود."
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "ورود با کلید عبور"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "احراز هویت با یک کلیک با کلیدهای عبور ذخیره‌شده پیشنهاد شود."
+  },
+  "settingsAppearance": {
+    "message": "ظاهر"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "نمایش نماد سایت‌ها (favicon)"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "نماد سایت‌ها از حافظهٔ پنهان محلی مرورگر نمایش داده شود."
+  },
+  "settingsPauseListTitle": {
+    "message": "فهرست توقف"
+  },
+  "settingsPauseListSub": {
+    "message": "دامنه‌هایی که پر کردن خودکار، پیشنهاد و ذخیرهٔ خودکار در آن‌ها اجرا نمی‌شود"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "افزودن دامنه"
+  },
+  "settingsRemoveHostAria": {
+    "message": "حذف $1"
+  },
+  "settingsShortcuts": {
+    "message": "میان‌برهای صفحه‌کلید"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "تعیین نشده"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "پیکربندی میان‌برها"
+  },
+  "settingsAutoLock": {
+    "message": "قفل خودکار"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "گاوصندوق تا وقتی قفلش نکنید باز می‌ماند (حتی پس از بستن مرورگر)."
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "گاوصندوق پس از مدت بی‌کاری تعیین‌شده خودکار قفل می‌شود."
+  },
+  "settingsAutoLockAria": {
+    "message": "مدت تا قفل خودکار"
+  },
+  "settingsClipboardClear": {
+    "message": "پاک‌سازی خودکار کلیپ‌بورد"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "گذرواژه‌ها و کدهای TOTP کپی‌شده پس از پایان زمان از کلیپ‌بورد پاک می‌شوند."
+  },
+  "settingsClipboardClearAria": {
+    "message": "مدت تا پاک‌سازی کلیپ‌بورد"
+  },
+  "settingsChangeMasterPw": {
+    "message": "تغییر گذرواژهٔ اصلی"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "گذرواژهٔ اصلی فعلی"
+  },
+  "settingsNewMasterPw": {
+    "message": "گذرواژهٔ اصلی جدید"
+  },
+  "settingsNewPwRepeat": {
+    "message": "گذرواژهٔ جدید (تکرار)"
+  },
+  "settingsImportTitle": {
+    "message": "درون‌ریزی از مدیر گذرواژهٔ دیگر"
+  },
+  "settingsImportDesc": {
+    "message": "پروندهٔ برون‌بری Proton Pass (CSV یا JSON رمزگذاری‌نشده)، Bitwarden، Chrome / Edge یا Open Password را انتخاب کنید. کدهای TOTP و برچسب‌ها خودکار درون‌ریزی می‌شوند."
+  },
+  "settingsChooseFile": {
+    "message": "انتخاب پرونده (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "خروجی گاوصندوق ($1 مورد)"
+  },
+  "settingsExportDesc": {
+    "message": "همهٔ موارد به‌صورت پروندهٔ CSV یا JSON رمزگذاری‌نشده بارگیری می‌شوند. پرونده را در جای امنی نگه دارید."
+  },
+  "settingsDownloadCsv": {
+    "message": "بارگیری به‌صورت CSV"
+  },
+  "settingsDownloadJson": {
+    "message": "بارگیری به‌صورت JSON"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "ذخیره‌سازی و همگام‌سازی"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "می‌توانید گاوصندوق را به GitHub، GitLab، WebDAV، دسکتاپ یا ذخیره‌سازی محلی منتقل کنید."
+  },
+  "settingsDangerZone": {
+    "message": "منطقهٔ خطر"
+  },
+  "settingsResetDesc": {
+    "message": "حافظهٔ پنهان محلی و پیکربندی ذخیره‌شده در مرورگر را پاک می‌کند."
+  },
+  "errMasterPwMin": {
+    "message": "گذرواژهٔ اصلی باید دست‌کم ۱۲ نویسه باشد."
+  },
+  "errLocalOnlyNew": {
+    "message": "گزینهٔ «این دستگاه» فقط هنگام ساخت گاوصندوق جدید قابل استفاده است."
+  },
+  "errNoWriteAccess": {
+    "message": "این حساب اجازهٔ نوشتن در محل ذخیره‌سازی را ندارد."
+  },
+  "errNoWriteAccessNew": {
+    "message": "این حساب اجازهٔ نوشتن در محل ذخیره‌سازی جدید را ندارد."
+  },
+  "errTargetVaultExists": {
+    "message": "در محل انتخاب‌شده از قبل گاوصندوق هست. مخزن یا پوشهٔ خالی انتخاب کنید."
+  },
+  "errEntryNotFound": {
+    "message": "مورد پیدا نشد."
+  },
+  "errTabUrlReadFailed": {
+    "message": "نشانی زبانه خوانده نشد. صفحه را تازه کنید و دوباره امتحان کنید."
+  },
+  "errEntrySiteMismatch": {
+    "message": "این مورد با نشانی سایت فعلی جور نیست."
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "به دلایل امنیتی، پر کردن خودکار فقط در صفحه‌های HTTPS کار می‌کند."
+  },
+  "errPasskeyNotFound": {
+    "message": "کلید عبور پیدا نشد."
+  },
+  "errPasskeyNotAllowed": {
+    "message": "این کلید عبور در فهرست مجاز سایت نیست."
+  },
+  "errPageNotAutofillable": {
+    "message": "در این صفحه نمی‌توان پر کرد."
+  },
+  "errAutoLockRange": {
+    "message": "باید ۰ (خاموش) یا بین ۱ تا ۲۴۰ دقیقه باشد."
+  },
+  "errClipboardRange": {
+    "message": "باید ۰ (خاموش) یا بین ۱۰ تا ۳۰۰ ثانیه باشد."
+  },
+  "errInvalidDomain": {
+    "message": "دامنهٔ معتبری وارد کنید (مثلاً example.com)."
+  },
+  "errEntryNoTotp": {
+    "message": "این مورد ۲FA ندارد."
+  },
+  "errQrNotFoundInArea": {
+    "message": "در ناحیهٔ انتخاب‌شده کد QR پیدا نشد."
+  },
+  "errQrCaptureFailed": {
+    "message": "نماگرفت گرفته نشد. روی نماد افزونه کلیک کنید و دوباره امتحان کنید."
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "از این صفحه نماگرفت گرفته نشد. (در صفحه‌های داخلی Chrome کار نمی‌کند.)"
+  },
+  "errQrInvalidImageData": {
+    "message": "دادهٔ نماگرفت نامعتبر است."
+  },
+  "errBackgroundNoResponse": {
+    "message": "سرویس پس‌زمینه پاسخ نداد."
+  },
+  "qrPickerTip": {
+    "message": "روی کد QR کلیک کنید یا محدوده‌ای بکشید · Esc برای لغو"
+  },
+  "vaultDefaultName": {
+    "message": "شخصی"
+  },
+  "errVaultDefaultRemove": {
+    "message": "نخستین گاوصندوق فقط با بازنشانی دستگاه حذف می‌شود."
+  },
+  "vaultsTitle": {
+    "message": "گاوصندوق‌ها"
+  },
+  "vaultsAdd": {
+    "message": "افزودن گاوصندوق"
+  },
+  "vaultsAddHint": {
+    "message": "گاوصندوق دیگری وصل کنید، مثلاً گاوصندوق تیمی که در همان محل ذخیره‌سازی مشترک است."
+  },
+  "vaultsNamePlaceholder": {
+    "message": "نام گاوصندوق، مثلاً تیم"
+  },
+  "vaultsRemove": {
+    "message": "حذف از این دستگاه"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "«$NAME$» از این دستگاه حذف شود؟ داده‌های محل ذخیره‌سازی حذف نمی‌شوند.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "تغییر نام"
+  },
+  "vaultsNotSetUp": {
+    "message": "راه‌اندازی نشده"
+  },
+  "vaultsCancelAdd": {
+    "message": "لغو"
+  },
+  "vaultsActive": {
+    "message": "فعال"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "جست‌وجو در همهٔ گاوصندوق‌ها"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "هنگام جابه‌جایی بین گاوصندوق‌ها، بقیه باز می‌مانند و اطلاعات ورود از همهٔ گاوصندوق‌های باز پر می‌شود."
+  },
+  "inlineSaveLogin": {
+    "message": "ذخیرهٔ ورود"
+  },
+  "inlineUpdateLogin": {
+    "message": "به‌روزرسانی ورود"
+  },
+  "inlineVault": {
+    "message": "گاوصندوق"
+  },
+  "inlinePasswordLabel": {
+    "message": "گذرواژه"
+  },
+  "inlineMoreOptions": {
+    "message": "گزینه‌های بیشتر"
+  },
+  "vaultsAll": {
+    "message": "همه"
+  },
+  "vaultsOpen": {
+    "message": "باز"
+  },
+  "vaultsLocked": {
+    "message": "قفل"
+  },
+  "vaultsCount": {
+    "message": "$1 مورد"
+  },
+  "vaultsSwitchTo": {
+    "message": "جابه‌جایی"
+  },
+  "vaultsSettingsDesc": {
+    "message": "گاوصندوق‌های وصل به این دستگاه. موارد جدید در گاوصندوق پیش‌فرض ذخیره می‌شوند مگر گاوصندوق دیگری انتخاب کنید. هر گاوصندوق محل ذخیره‌سازی و گذرواژهٔ اصلی خودش را دارد؛ بقیهٔ تنظیمات مشترک‌اند."
+  },
+  "vaultsBehavior": {
+    "message": "رفتار"
+  },
+  "vaultsCountDevice": {
+    "message": "$1 گاوصندوق روی این دستگاه"
+  },
+  "vaultsDefault": {
+    "message": "پیش‌فرض"
+  },
+  "vaultsMakeDefault": {
+    "message": "تنظیم به‌عنوان پیش‌فرض"
+  },
+  "pkSaveTo": {
+    "message": "ذخیرهٔ کلید عبور"
+  },
+  "inlineAccount": {
+    "message": "حساب"
+  },
+  "inlineSite": {
+    "message": "سایت"
+  },
+  "detailEmail": {
+    "message": "رایانامه"
+  },
+  "editorPasskeysLabel": {
+    "message": "کلیدهای عبور"
+  },
+  "editorPasskeysHint": {
+    "message": "حذف هنگام ذخیره اعمال می‌شود. برای افزودن، سایت را باز کنید و در تنظیمات حساب کلید عبور بسازید؛ خودکار اینجا ذخیره می‌شود."
+  },
+  "editorPasskeysEmpty": {
+    "message": "این حساب کلید عبوری ندارد"
+  },
+  "editorPasskeyRemove": {
+    "message": "حذف کلید عبور"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "این کلید عبور دیگر برای $1 از طریق Open Password کار نمی‌کند. آن را از تنظیمات حساب سایت هم حذف کنید."
+  },
+  "editorPasskeyAdd": {
+    "message": "باز کردن سایت برای افزودن کلید عبور"
+  },
+  "emptyVaultTitle": {
+    "message": "خالی کردن گاوصندوق"
+  },
+  "emptyVaultDesc": {
+    "message": "همهٔ موارد گاوصندوق، از جمله زباله‌دان، برای همیشه حذف می‌شوند. محل ذخیره‌سازی همگام‌شده هم خالی می‌شود."
+  },
+  "emptyVaultButton": {
+    "message": "خالی کردن…"
+  },
+  "emptyStepWarn": {
+    "message": "هشدار"
+  },
+  "emptyStepName": {
+    "message": "نام گاوصندوق"
+  },
+  "emptyStepPassword": {
+    "message": "گذرواژهٔ اصلی"
+  },
+  "emptyWarn1": {
+    "message": "همهٔ ورودها، یادداشت‌ها، کدهای ۲FA و کلیدهای عبور این گاوصندوق برای همیشه حذف می‌شوند."
+  },
+  "emptyWarn2": {
+    "message": "حذف با محل ذخیره‌سازی همگام می‌شود، پس دستگاه‌های دیگر و اعضای تیم هم این موارد را از دست می‌دهند."
+  },
+  "emptyWarn3": {
+    "message": "این کار برگشت‌پذیر نیست. اگر ممکن است به چیزی نیاز داشته باشید، اول نسخهٔ پشتیبان برون‌بری کنید."
+  },
+  "emptyTypeName": {
+    "message": "برای ادامه، نام گاوصندوق را بنویسید: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "برای تأیید، گذرواژهٔ اصلی $1 را وارد کنید."
+  },
+  "emptyNext": {
+    "message": "بعدی"
+  },
+  "emptyConfirm": {
+    "message": "خالی کردن گاوصندوق"
+  },
+  "emptyNameMismatch": {
+    "message": "نام گاوصندوق جور نیست."
+  },
+  "emptyVaultDone": {
+    "message": "گاوصندوق خالی شد."
+  },
+  "settingsRefreshFavicons": {
+    "message": "تازه‌سازی نماد سایت‌ها"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "نماد سایت‌ها را دوباره بارگیری می‌کند. نمادها از حافظهٔ پنهان Chrome می‌آیند؛ اگر نمادی هنوز نیست، یک بار به آن سایت بروید."
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "نماد سایت‌ها تازه شد."
+  },
+  "settingsLanguage": {
+    "message": "زبان"
+  },
+  "settingsLanguageDesc": {
+    "message": "زبان رابط افزونه."
+  },
+  "settingsLanguageAuto": {
+    "message": "خودکار (زبان مرورگر)"
+  }
+}

@@ -1,0 +1,39 @@
+---
+title: "Czym jest klucz dostępu (passkey) i jak działa? Krótki poradnik logowania bez hasła"
+description: "Klucz dostępu pozwala logować się bez wpisywania hasła i chroni przed phishingiem. Zobacz, jak działa, dlaczego jest bezpieczniejszy i gdzie jest przechowywany."
+date: 2026-11-24
+tags: [klucze dostępu, bezpieczeństwo, poradnik]
+---
+
+Klucze dostępu (ang. passkeys) to metoda logowania stworzona po to, by zastąpić hasła. Opierają się na standardzie WebAuthn, są wspierane przez FIDO Alliance oraz największe firmy technologiczne i obsługuje je już wiele popularnych serwisów.
+
+## W skrócie: czym jest klucz dostępu?
+
+Klucz dostępu to cyfrowy klucz, którego używasz na stronie **zamiast hasła**. Nie wpisujesz go, nie zapamiętujesz ani nie zapisujesz na kartce. Podczas logowania urządzenie prosi o potwierdzenie odciskiem palca, rozpoznawaniem twarzy lub blokadą ekranu, a klucz zajmuje się resztą.
+
+## Jak to działa?
+
+Klucz dostępu wykorzystuje kryptografię klucza publicznego i składa się z dwóch części:
+
+- **Klucz publiczny** jest przekazywany stronie. Nawet jeśli wycieknie, sam w sobie jest bezużyteczny.
+- **Klucz prywatny** pozostaje na Twoim urządzeniu lub w menedżerze haseł i nigdy nie jest wysyłany na stronę.
+
+Gdy się logujesz, strona wysyła „wyzwanie” (challenge), urządzenie podpisuje je kluczem prywatnym, a strona weryfikuje podpis za pomocą klucza publicznego. Ponieważ nie ma tu żadnego wspólnego sekretu, atakujący, który wykradnie bazę danych strony, nadal nie może zalogować się na Twoje konto.
+
+## Dlaczego jest bezpieczniejszy od hasła?
+
+1. **Odporność na phishing:** klucz dostępu działa wyłącznie w domenie, dla której został utworzony. Nie da się przekazać go fałszywej stronie „przez pomyłkę”.
+2. **Niemożliwy do odgadnięcia:** żaden jego element nie został wymyślony przez człowieka.
+3. **Brak ponownego użycia:** dla każdej strony tworzony jest osobny klucz.
+
+<Callout>
+Klucze dostępu są znacznie bezpieczniejsze od haseł, ale nie każda strona jeszcze je obsługuje. Przez jakiś czas będziemy używać obu metod równolegle.
+</Callout>
+
+## Gdzie przechowywane są moje klucze dostępu?
+
+To zależy od aplikacji, z której korzystasz. Open Password tworzy klucze dostępu, loguje za ich pomocą i trzyma je obok Twoich haseł w tym samym sejfie. Sejf jest szyfrowany na Twoim urządzeniu i znajduje się tam, gdzie wybierzesz: w przeglądarce, w prywatnym repozytorium GitHub lub GitLab, na własnym serwerze WebDAV albo w aplikacji desktopowej.
+
+## Podsumowanie
+
+Klucz dostępu to bezhasłowy, odporny na phishing sposób logowania. Przejście na klucze dostępu na stronach, które je obsługują, to jeden z najprostszych sposobów na zwiększenie bezpieczeństwa kont.

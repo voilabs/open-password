@@ -1,0 +1,160 @@
+{
+  "slug": "platforms",
+  "title": "플랫폼",
+  "menuIntro": "브라우저에서, 휴대폰에서, 컴퓨터에서.",
+  "metaTitle": "플랫폼: 브라우저, Android, iOS, 데스크톱 | Open Password",
+  "metaDescription": "Open Password는 Chrome, Edge, Brave 확장 프로그램과 Android 및 iOS 앱, 데스크톱 앱으로 제공됩니다. 52개 언어를 지원합니다.",
+  "h1": "당신이 있는 어디서나.",
+  "lead": "Chrome, Edge, Brave 확장 프로그램과 Android 및 iOS 앱, 데스크톱 앱. 52개 언어로 제공됩니다.",
+  "items": [
+    {
+      "slug": "browser-extension",
+      "title": "브라우저 확장 프로그램",
+      "short": "Chrome, Edge, Brave용입니다.",
+      "metaTitle": "Chrome, Edge, Brave 비밀번호 관리자 확장 프로그램 | Open Password",
+      "metaDescription": "Open Password 브라우저 확장 프로그램은 Chrome, Edge, Brave에서 작동합니다. 로그인 페이지에서 계정을 입력하고 가입 양식에서 강력한 비밀번호를 제안합니다.",
+      "h1": "브라우저에서, 모든 로그인마다.",
+      "lead": "Open Password 확장 프로그램은 Chrome, Edge, Brave에서 작동합니다.",
+      "sections": [
+        {
+          "h": "로그인 및 가입 페이지에서",
+          "p": "로그인 페이지에서는 확장 프로그램이 작은 카드로 계정을 입력하고 새 로그인을 저장하도록 제안합니다. 가입 양식에서는 강력한 비밀번호를 제안합니다."
+        },
+        {
+          "h": "패스키와 2단계 인증",
+          "p": "확장 프로그램은 패스키를 만들고 그것으로 로그인합니다. 페이지에 있는 QR 코드에서 2단계 인증(2FA) 코드를 추가할 수도 있습니다."
+        },
+        {
+          "h": "보관함이 보관되는 곳",
+          "p": "확장 프로그램을 사용하면 보관함을 이 브라우저에만 보관하거나, 비공개 저장소 또는 직접 운영하는 WebDAV 서버에 둘 수 있습니다."
+        }
+      ],
+      "faq": [
+        [
+          "Firefox도 지원하나요?",
+          "현재 확장 프로그램은 Chrome, Edge, Brave용으로 제공됩니다."
+        ]
+      ]
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "short": "지문으로 잠금을 해제하고 자동 입력과 연결됩니다.",
+      "metaTitle": "Android 비밀번호 관리자 | Open Password",
+      "metaDescription": "Open Password Android 앱은 지문으로 잠금을 해제하고 휴대폰의 자동 입력 기능과 연결됩니다. 무료 오픈 소스입니다.",
+      "h1": "Android에서 한 번의 터치로.",
+      "lead": "Android 앱은 지문으로 잠금을 해제하고 휴대폰의 자동 입력 기능과 연결됩니다.",
+      "sections": [
+        {
+          "h": "지문으로 잠금 해제",
+          "p": "매번 마스터 비밀번호를 입력할 필요 없이 지문으로 보관함을 열 수 있습니다."
+        },
+        {
+          "h": "앱에서 자동 입력",
+          "p": "Open Password는 휴대폰의 자동 입력 기능과 연결됩니다. 사용 중인 앱의 로그인 화면에서도 같은 보관함을 쓸 수 있습니다."
+        },
+        {
+          "h": "모든 기기에서 같은 보관함",
+          "p": "보관함을 저장소나 WebDAV 서버에 두면 컴퓨터와 휴대폰에서 같은 보관함을 사용할 수 있습니다."
+        }
+      ],
+      "faq": [
+        [
+          "Android 앱은 유료인가요?",
+          "아니요, 무료 오픈 소스입니다."
+        ]
+      ]
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "short": "Face ID로 잠금을 해제하고 자동 입력과 연결됩니다.",
+      "metaTitle": "iPhone 비밀번호 관리자 | Open Password",
+      "metaDescription": "Open Password iOS 앱은 Face ID로 잠금을 해제하고 iPhone의 자동 입력 기능과 연결됩니다. 무료 오픈 소스입니다.",
+      "h1": "iPhone에서 Face ID로 잠금 해제.",
+      "lead": "iOS 앱은 Face ID로 잠금을 해제하고 휴대폰의 자동 입력 기능과 연결됩니다.",
+      "sections": [
+        {
+          "h": "Face ID로 잠금 해제",
+          "p": "매번 마스터 비밀번호를 입력할 필요 없이 Face ID로 보관함을 열 수 있습니다."
+        },
+        {
+          "h": "앱에서 자동 입력",
+          "p": "Open Password는 iPhone의 자동 입력 기능과 연결됩니다. Safari와 앱에서 같은 보관함을 쓸 수 있습니다."
+        },
+        {
+          "h": "모든 기기에서 같은 보관함",
+          "p": "보관함을 저장소나 WebDAV 서버에 두면 컴퓨터와 휴대폰에서 같은 보관함을 사용할 수 있습니다."
+        }
+      ],
+      "faq": [
+        [
+          "iOS 앱은 유료인가요?",
+          "아니요, 무료 오픈 소스입니다."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop-app",
+      "title": "데스크톱 앱",
+      "short": "보관함을 컴퓨터에 보관합니다.",
+      "metaTitle": "데스크톱 비밀번호 관리자 앱 | Open Password",
+      "metaDescription": "Open Password 데스크톱 앱은 보관함을 컴퓨터에 보관합니다. 무료 오픈 소스이며 서버리스입니다.",
+      "h1": "내 컴퓨터에 두는 나만의 보관함.",
+      "lead": "데스크톱 앱은 보관함을 컴퓨터에 보관합니다.",
+      "sections": [
+        {
+          "h": "컴퓨터에 저장",
+          "p": "데스크톱 앱은 보관함을 위한 저장 방식 중 하나입니다. 보관함은 암호화된 상태로 컴퓨터에 머뭅니다."
+        },
+        {
+          "h": "다른 보관함과 함께",
+          "p": "데스크톱 보관함을 저장소나 WebDAV 서버에 둔 다른 보관함과 나란히 함께 사용할 수 있습니다."
+        },
+        {
+          "h": "무료 오픈 소스",
+          "p": "데스크톱 앱 역시 MIT 라이선스로 제공되며 광고, 추적기, 데이터 수집이 없습니다."
+        }
+      ],
+      "faq": [
+        [
+          "데스크톱 앱은 유료인가요?",
+          "아니요, 무료 오픈 소스입니다."
+        ]
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Command line (CLI)",
+      "short": "In the terminal, on servers, in scripts. The opw command.",
+      "metaTitle": "Command-line password manager (CLI) | Open Password",
+      "metaDescription": "Open your vault from the terminal with the Open Password CLI: copy passwords, get 2FA codes, import and export, and run a local vault server on a headless machine. Linux, macOS and Windows.",
+      "h1": "The same vault, in your terminal.",
+      "lead": "The opw command opens your vault in the terminal. It has a keyboard-driven screen, commands made for scripts and a vault server for headless machines.",
+      "sections": [
+        {
+          "h": "Move with the keyboard",
+          "p": "Type opw and a full-screen interface opens: search, open, copy. No mouse, no flicker."
+        },
+        {
+          "h": "Made for scripts",
+          "p": "One-line commands like opw copy, opw totp and opw export work in scripts and on servers. Several vaults and remote storage are supported."
+        },
+        {
+          "h": "A vault server on a server",
+          "p": "opw serve runs the same server as the desktop app on a headless machine. Your extension reads from there."
+        }
+      ],
+      "faq": [
+        [
+          "What do I need to run the CLI?",
+          "Node.js 22 or newer. It runs on Linux, macOS and Windows."
+        ],
+        [
+          "Does the CLI cost anything?",
+          "No, it is free and open source."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+---
+title: "Mikä on pääsyavain ja miten se toimii? Lyhyt opas salasanattomaan kirjautumiseen"
+description: "Pääsyavaimella kirjaudut sisään kirjoittamatta salasanaa ja suojaudut tietojenkalastelulta. Näin se toimii, miksi se on turvallisempi ja missä se säilytetään."
+date: 2026-11-24
+tags: [pääsyavaimet, tietoturva, opas]
+---
+
+Pääsyavaimet (passkeys) ovat kirjautumistapa, joka on suunniteltu korvaamaan salasanat. Ne perustuvat WebAuthn-standardiin, jota tukevat FIDO Alliance sekä suuret teknologiayritykset, ja monet tunnetut sivustot tukevat niitä jo nyt.
+
+## Lyhyesti: mikä on pääsyavain?
+
+Pääsyavain on digitaalinen avain, jota käytät sivustolla **salasanan sijaan**. Et kirjoita sitä, opettele sitä ulkoa tai kirjoita sitä muistiin. Kirjautuessasi laitteesi pyytää sinua vahvistamaan henkilöllisyytesi sormenjäljellä, kasvojentunnistuksella tai laitteen lukituksella, ja avain hoitaa loput.
+
+## Miten se toimii?
+
+Pääsyavain käyttää julkisen avaimen salausta ja koostuu kahdesta osasta:
+
+- **Julkinen avain** annetaan sivustolle. Vaikka se vuotaisi, sillä ei tee yksinään mitään.
+- **Yksityinen avain** pysyy laitteellasi tai salasanojen hallinnassasi, eikä sitä koskaan lähetetä sivustolle.
+
+Kun kirjaudut sisään, sivusto lähettää "haasteen", laitteesi allekirjoittaa sen yksityisellä avaimella, ja sivusto tarkistaa allekirjoituksen julkisella avaimella. Koska jaettua salaisuutta ei ole, sivuston tietokannan varastanut hyökkääjä ei silti pysty kirjautumaan tilillesi.
+
+## Miksi se on salasanaa turvallisempi?
+
+1. **Kestää tietojenkalastelun:** pääsyavain toimii vain siinä verkkotunnuksessa, jota varten se luotiin. Et voi luovuttaa sitä huijaussivustolle "vahingossa".
+2. **Mahdoton arvata:** mikään siinä ei ole ihmisen keksimää.
+3. **Ei koskaan uudelleenkäytetty:** jokaiselle sivustolle luodaan oma erillinen avain.
+
+<Callout>
+Pääsyavaimet ovat huomattavasti turvallisempia kuin salasanat, mutta kaikki sivustot eivät vielä tue niitä. Käytämme molempia rinnakkain vielä jonkin aikaa.
+</Callout>
+
+## Missä pääsyavaimiani säilytetään?
+
+Se riippuu käyttämästäsi sovelluksesta. Open Password luo pääsyavaimia, kirjautuu niillä sisään ja säilyttää ne salasanojesi rinnalla samassa holvissa. Holvi salataan laitteellasi ja sijaitsee siellä, missä valitset: selaimessasi, yksityisessä GitHub- tai GitLab-repossa, omalla WebDAV-palvelimellasi tai työpöytäsovelluksessa.
+
+## Yhteenveto
+
+Pääsyavain on salasanaton ja tietojenkalastelulta suojaava tapa kirjautua sisään. Pääsyavaimiin siirtyminen niitä tukevilla sivustoilla on yksi helpoimmista tavoista parantaa tiliesi turvallisuutta.

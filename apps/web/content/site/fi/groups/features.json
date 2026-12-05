@@ -1,0 +1,242 @@
+{
+  "slug": "features",
+  "title": "Ominaisuudet",
+  "menuIntro": "Salasanat, pääsyavaimet ja 2FA-koodit yhdessä holvissa.",
+  "metaTitle": "Ominaisuudet | Open Password -salasanojen hallinta",
+  "metaDescription": "Automaattinen täyttö, pääsyavaimet, 2FA-koodit, salasanageneraattori, salasanatarkastus ja useita holveja. Kaikki Open Passwordin ominaisuudet yhdellä sivulla.",
+  "h1": "Kaikki yhdessä holvissa.",
+  "lead": "Open Password säilyttää salasanasi, pääsyavaimesi ja 2FA-koodisi yhdessä holvissa ja täyttää ne puolestasi kirjautuessasi sivustoille.",
+  "items": [
+    {
+      "slug": "autofill",
+      "title": "Automaattinen täyttö",
+      "short": "Täyttää tilisi kirjautumissivuilla yhdellä napautuksella.",
+      "metaTitle": "Salasanojen automaattinen täyttö | Open Password",
+      "metaDescription": "Open Password täyttää tilisi kirjautumissivuilla pienellä kortilla ja ehdottaa uusien kirjautumisten tallentamista. Toimii Chromessa, Edgessä, Bravessa, Androidissa ja iOS:ssä.",
+      "h1": "Anna kirjautumisten täyttyä itsestään.",
+      "lead": "Kun tulet kirjautumissivulle, pieni kortti avautuu. Valitset tilisi, ja Open Password hoitaa loput.",
+      "sections": [
+        {
+          "h": "Pieni kortti kirjautumissivuilla",
+          "p": "Kun haluat kirjautua sivustolle, Open Password näyttää holvistasi löytyvät vastaavat tilit pienessä kortissa. Kun valitset yhden, käyttäjänimi- ja salasanakentät täytetään puolestasi, joten salasanaa ei tarvitse kopioida ja liittää."
+        },
+        {
+          "h": "Ehdottaa uusien kirjautumisten tallennusta",
+          "p": "Kun kirjaudut sivustolle, jota ei vielä ole holvissasi, Open Password ehdottaa kirjautumistietojen tallentamista. Holvisi täyttyy itsestään käytön myötä."
+        },
+        {
+          "h": "Selaimessa ja puhelimessasi",
+          "p": "Automaattinen täyttö toimii Chrome-, Edge- ja Brave-laajennuksessa. Android- ja iOS-sovellus liittyy puhelimesi omaan automaattiseen täyttöön, joten käytät samaa holvia myös sovelluksissa."
+        }
+      ],
+      "faq": [
+        [
+          "Missä selaimissa automaattinen täyttö toimii?",
+          "Selainlaajennus on saatavilla Chromelle, Edgelle ja Bravelle."
+        ],
+        [
+          "Täyttääkö se tiedot automaattisesti myös puhelimellani?",
+          "Kyllä. Android- ja iOS-sovellus liittyy puhelimesi automaattiseen täyttöön."
+        ]
+      ]
+    },
+    {
+      "slug": "passkeys",
+      "title": "Pääsyavaimet",
+      "short": "Luo pääsyavaimia ja kirjautuu niillä.",
+      "metaTitle": "Pääsyavainten hallinta | Open Password",
+      "metaDescription": "Open Password luo pääsyavaimia ja kirjautuu niillä. Pääsyavaimesi pysyvät samassa holvissa salasanojesi kanssa, laitteellasi salattuina.",
+      "h1": "Kirjautuminen ilman salasanaa, sama holvi.",
+      "lead": "Open Password luo pääsyavaimia ja kirjautuu niillä. Pääsyavaimesi ovat salasanojesi rinnalla saman salauksen suojassa.",
+      "sections": [
+        {
+          "h": "Mikä on pääsyavain?",
+          "p": "Pääsyavain on avain, jonka avulla voit kirjautua kirjoittamatta salasanaa. Salasanan sijaan todistat henkilöllisyytesi sivustolle laitteellasi olevalla avaimella, joten sitä ei voi arvata eikä käyttää uudelleen toisella sivustolla."
+        },
+        {
+          "h": "Luo, tallenna, kirjaudu",
+          "p": "Pääsyavaimia tukevilla sivustoilla Open Password voi luoda uuden pääsyavaimen ja käyttää sitä myöhempiin kirjautumisiin. Pääsyavain tallennetaan holviisi, joten se ei ole sidottu yhteen laitteeseen."
+        },
+        {
+          "h": "Sama salaus kuin muullakin holvilla",
+          "p": "Pääsyavaimet salataan laitteellasi aivan kuten salasanatkin. Missä tahansa pidätkin holviasi, sinne lähetetään vain salattuja tiedostoja."
+        }
+      ],
+      "faq": [
+        [
+          "Missä pääsyavaimiani säilytetään?",
+          "Valitsemassasi holvissa, laitteellasi salattuna: selaimessa, yksityisessä repossa, omalla palvelimellasi tai työpöytäsovelluksessa."
+        ],
+        [
+          "Pitääkö minun poistaa salasanani käyttääkseni pääsyavainta?",
+          "Ei. Voit säilyttää sekä salasanan että pääsyavaimen samassa holvissa."
+        ]
+      ]
+    },
+    {
+      "slug": "two-factor-authentication",
+      "title": "2FA-koodit",
+      "short": "Tallentaa kaksivaiheisen tunnistautumisen koodit ja lisää ne QR-koodista.",
+      "metaTitle": "2FA-koodien hallinta ja todentaja | Open Password",
+      "metaDescription": "Open Password tallentaa kaksivaiheisen tunnistautumisen (2FA) koodit ja osaa lisätä ne jopa sivulla olevasta QR-koodista. Koodisi pysyvät samassa holvissa salasanojesi kanssa.",
+      "h1": "Kaikki 2FA-koodisi yhdessä holvissa.",
+      "lead": "Open Password tallentaa kaksivaiheisen tunnistautumisen koodit ja osaa lisätä ne jopa sivulla näkyvästä QR-koodista.",
+      "sections": [
+        {
+          "h": "Mikä on kaksivaiheinen tunnistautuminen?",
+          "p": "Kaksivaiheinen tunnistautuminen (2FA) pyytää salasanan lisäksi toisen varmistuksen: yleensä kuusinumeroisen koodin, joka vaihtuu 30 sekunnin välein. Vaikka salasanasi varastettaisiin, kukaan ei pääse tilillesi ilman tätä koodia."
+        },
+        {
+          "h": "Lisää QR-koodista yhdellä askeleella",
+          "p": "Kun sivusto näyttää QR-koodin 2FA:n käyttöönotossa, Open Password osaa lukea sen suoraan sivulta ja lisätä sen. Sinun ei tarvitse ottaa puhelinta esiin ja skannata sitä erillisellä sovelluksella."
+        },
+        {
+          "h": "Salasanasi vieressä",
+          "p": "2FA-koodisi ovat vastaavan tilin vieressä ja saman salauksen suojassa. Salasanatarkastus löytää myös tilit, joilla ei ole 2FA:ta."
+        }
+      ],
+      "faq": [
+        [
+          "Onko turvallista pitää 2FA-koodeja samassa paikassa salasanojen kanssa?",
+          "Holvi salataan AES-256-GCM:llä avaimella, joka johdetaan pääsalasanastasi, eikä pääsalasanasi koskaan poistu laitteeltasi."
+        ],
+        [
+          "Miten lisään QR-koodin?",
+          "2FA:n käyttöönoton aikana Open Password osaa lukea sivulla näkyvän QR-koodin suoraan."
+        ]
+      ]
+    },
+    {
+      "slug": "password-generator",
+      "title": "Salasanageneraattori",
+      "short": "Ehdottaa vahvoja salasanoja rekisteröitymislomakkeisiin.",
+      "metaTitle": "Vahvojen salasanojen generaattori | Open Password",
+      "metaDescription": "Open Password ehdottaa vahvoja, arvaamattomia salasanoja rekisteröitymislomakkeisiin ja tallentaa ne holviisi. Eri salasanan käyttäminen jokaisella sivustolla on helppoa.",
+      "h1": "Uusi salasana jokaiselle sivustolle.",
+      "lead": "Rekisteröitymislomakkeissa Open Password ehdottaa vahvaa salasanaa. Sinun ei tarvitse muistaa sitä. Holvisi muistaa sen puolestasi.",
+      "sections": [
+        {
+          "h": "Miksi eri salasana jokaiselle sivustolle?",
+          "p": "Jos käytät samaa salasanaa useilla sivustoilla, yhden sivuston tietovuoto altistaa myös muut tilisi. Erillinen satunnainen salasana jokaiselle sivustolle katkaisee tämän ketjun."
+        },
+        {
+          "h": "Ehdotus rekisteröityessäsi",
+          "p": "Kun luot tilin sivustolle, Open Password ehdottaa salasanakentässä vahvaa salasanaa. Kun hyväksyt ehdotuksen, se täytetään lomakkeeseen ja tallennetaan holviisi."
+        },
+        {
+          "h": "Ainoa salasana, joka sinun tarvitsee muistaa",
+          "p": "Kaikki nämä satunnaiset salasanat pysyvät holvissasi. Ainoa asia, joka sinun täytyy pitää mielessäsi, on pääsalasanasi."
+        }
+      ],
+      "faq": [
+        [
+          "Voinko muuttaa ehdotettua salasanaa?",
+          "Kyllä. Sinun ei tarvitse käyttää ehdotusta. Voit tallentaa minkä tahansa haluamasi salasanan."
+        ],
+        [
+          "Asettaako generaattori myös pääsalasanani?",
+          "Ei. Valitset pääsalasanasi itse, eikä sitä tallenneta minnekään."
+        ]
+      ]
+    },
+    {
+      "slug": "password-health",
+      "title": "Salasanatarkastus",
+      "short": "Löytää heikot, uudelleen käytetyt ja ilman 2FA:ta olevat salasanat.",
+      "metaTitle": "Salasanojen tietoturvatarkastus | Open Password",
+      "metaDescription": "Open Password löytää holvistasi heikot ja uudelleen käytetyt salasanat sekä tilit ilman 2FA:ta. Se näyttää, mikä tili kannattaa vahvistaa ensin.",
+      "h1": "Löydä heikot lenkit.",
+      "lead": "Open Password löytää holvistasi heikot ja uudelleen käytetyt salasanat sekä tilit, joilla ei ole 2FA:ta.",
+      "sections": [
+        {
+          "h": "Heikot salasanat",
+          "p": "Lyhyet tai helposti arvattavat salasanat ovat ensimmäisiä, joita hyökkääjät kokeilevat. Salasanatarkastus listaa ne, ja voit vaihtaa tilalle vahvat salasanat salasanageneraattorilla."
+        },
+        {
+          "h": "Uudelleen käytetyt salasanat",
+          "p": "Saman salasanan käyttäminen useilla tileillä levittää yhden tietovuodon moneen tiliin. Salasanatarkastus näyttää saman salasanan jakavat tilit yhdessä."
+        },
+        {
+          "h": "Tilit ilman 2FA:ta",
+          "p": "Tilit, joilla kaksivaiheinen tunnistautuminen ei ole käytössä, ovat vaarassa heti kun salasana varastetaan. Salasanatarkastus merkitsee myös nämä tilit."
+        }
+      ],
+      "faq": [
+        [
+          "Lähettääkö tarkastus salasanani palvelimelle?",
+          "Open Passwordin taustalla ei ole palvelinta. Holvisi salataan laitteellasi."
+        ],
+        [
+          "Mitä minun pitäisi tehdä tarkastuksen jälkeen?",
+          "Paras alku on vaihtaa listattujen tilien salasana ja ottaa käyttöön 2FA aina kun se on mahdollista."
+        ]
+      ]
+    },
+    {
+      "slug": "multiple-vaults",
+      "title": "Useita holveja",
+      "short": "Pidä henkilökohtainen holvi ja tiimin holvi rinnakkain.",
+      "metaTitle": "Henkilökohtaiset ja tiimin holvit | Open Password",
+      "metaDescription": "Open Password pitää useita holveja rinnakkain, kuten henkilökohtaisen holvin ja tiimin holvin. Kukin holvi säilyy omassa tallennuspaikassaan.",
+      "h1": "Henkilökohtainen holvi, tiimin holvi.",
+      "lead": "Pidä useita holveja rinnakkain. Jokainen niistä säilyy omassa tallennuspaikassaan, erillään muista.",
+      "sections": [
+        {
+          "h": "Pidä erillään, käytä yhdessä",
+          "p": "Luo erillinen holvi pitääksesi työtilisi erillään henkilökohtaisista tileistä. Käytät niitä kaikkia samasta sovelluksesta, mutta ne eivät koskaan sekoitu."
+        },
+        {
+          "h": "Jokainen holvi omassa tallennuspaikassaan",
+          "p": "Henkilökohtainen holvisi voi pysyä tässä selaimessa, kun taas tiimin holvi on jaetussa GitHub-repossasi tai WebDAV-palvelimella. Päätät itse, missä kukin holvi säilyy."
+        },
+        {
+          "h": "Sama salaus",
+          "p": "Olipa kyse mistä tahansa holvista, kaikki tallennuspaikkaan lähetettävä salataan ensin laitteellasi."
+        }
+      ],
+      "faq": [
+        [
+          "Kuinka monta holvia minulla voi olla?",
+          "Voit pitää useita holveja rinnakkain, kunkin omassa tallennuspaikassaan."
+        ],
+        [
+          "Miten jaan tiimin holvin?",
+          "Pidä tiimin holvi tallennuspaikassa, johon tiimilläsi on pääsy, kuten yksityisessä GitHub- tai GitLab-repossa."
+        ]
+      ]
+    },
+    {
+      "slug": "import-export",
+      "title": "Tuonti ja vienti",
+      "short": "Siirry Bitwardenista, Proton Passista, Chromesta ja Edgestä.",
+      "metaTitle": "Salasanojen tuonti ja vienti | Open Password",
+      "metaDescription": "Open Password tuo tiedot Bitwardenista, Proton Passista, Chromesta ja Edgestä sekä vie ne CSV- tai JSON-muodossa. Salasanojen hallinnan vaihtaminen vie minuutteja.",
+      "h1": "Siirtyminen vie minuutin.",
+      "lead": "Open Password tuo tiedot Bitwardenista, Proton Passista, Chromesta ja Edgestä ja vie ne CSV- tai JSON-muodossa.",
+      "sections": [
+        {
+          "h": "Tuetut lähteet",
+          "p": "Voit tuoda Open Passwordiin tiedoston, jonka olet vienyt Bitwardenista, Proton Passista, Chromesta tai Edgestä. Olemme kirjoittaneet jokaiselle lähteelle oman siirtymisoppaan."
+        },
+        {
+          "h": "Et ole lukittuna yhteen paikkaan",
+          "p": "Voit viedä holvisi CSV- tai JSON-muodossa milloin tahansa. Tietosi ovat aina omissa käsissäsi."
+        },
+        {
+          "h": "Huolehdi viedystä tiedostosta",
+          "p": "Viedyt tiedostot eivät yleensä ole salattuja. Muista poistaa tiedosto, kun tuonti on valmis."
+        }
+      ],
+      "faq": [
+        [
+          "Mistä sovelluksista voin tuoda tietoja?",
+          "Bitwardenista, Proton Passista, Chromesta ja Edgestä."
+        ],
+        [
+          "Mihin muotoihin voin viedä tietoja?",
+          "CSV- tai JSON-muotoon."
+        ]
+      ]
+    }
+  ]
+}

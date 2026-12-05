@@ -1,0 +1,279 @@
+{
+  "slug": "tools",
+  "title": "Værktøjer",
+  "menuIntro": "Prøv og test godkendelsessystemer i din browser.",
+  "metaTitle": "Gratis testværktøjer til godkendelse | Open Password",
+  "metaDescription": "WebAuthn-adgangsnøgletester, TOTP- og HOTP-kodegeneratorer, JWT-afkodning, PKCE-generator, PBKDF2-udledning, adgangskodestyrke og Basic Auth-værktøjer. Alt kører i din browser, intet sendes.",
+  "h1": "Test godkendelse.",
+  "lead": "Fra adgangsnøgler til TOTP, fra JWT til PKCE: prøv godkendelsessystemer ét ad gangen. Hvert værktøj kører i din browser, og intet af det, du indtaster, sendes til en server.",
+  "items": [
+    {
+      "slug": "webauthn-passkey-tester",
+      "title": "WebAuthn-adgangsnøgletester",
+      "short": "Opret en adgangsnøgle, log ind, og inspicér svaret felt for felt.",
+      "metaTitle": "WebAuthn-testværktøj til adgangsnøgler: prøv registrering og login | Open Password",
+      "metaDescription": "Opret en adgangsnøgle med WebAuthn i din browser og log ind med den. Se clientDataJSON, authenticatorData-flag, algoritmen og tælleren med det samme.",
+      "h1": "Test din adgangsnøgle.",
+      "lead": "Opret en adgangsnøgle på din enhed, og log derefter ind med den. Værktøjet afkoder det svar, browseren returnerer, og forklarer hvert felt.",
+      "sections": [
+        {
+          "h": "Registrering: navigator.credentials.create",
+          "p": "Ved registrering genererer webstedet en tilfældig challenge, og browseren beder autentifikatoren på din enhed om et nyt nøglepar. Den private nøgle bliver på enheden; kun den offentlige nøgle og signerede data sendes til webstedet."
+        },
+        {
+          "h": "Login: navigator.credentials.get",
+          "p": "Ved login sender webstedet en ny challenge, og autentifikatoren signerer den med den private nøgle. Webstedet tjekker signaturen med den offentlige nøgle, det modtog ved registrering. Der indgår ingen adgangskode på noget trin."
+        },
+        {
+          "h": "Hvad flagene betyder",
+          "p": "I authenticatorData betyder UP, at brugeren er til stede, UV betyder, at vedkommendes identitet er bekræftet (fingeraftryk, PIN-kode), og BE og BS betyder, at adgangsnøglen kan sikkerhedskopieres og er sikkerhedskopieret, dvs. synkroniseret."
+        }
+      ],
+      "faq": [
+        [
+          "Sender dette værktøj min adgangsnøgle nogen steder hen?",
+          "Nej. Registrering og login sker udelukkende i din browser, og svarene afkodes kun på denne side. Der foretages ingen bekræftelse på serversiden."
+        ],
+        [
+          "Hvordan sletter jeg den testadgangsnøgle, jeg oprettede?",
+          "Du kan slette den dér, hvor du gemte den: din browsers adgangskodeindstillinger, din telefons adgangskodeadministrator eller din Open Password-boks."
+        ],
+        [
+          "Hvorfor får jeg en fejl?",
+          "WebAuthn virker kun over HTTPS eller på localhost. Hvis du annullerer handlingen, eller din enhed ikke har nogen autentifikator, vil du se en NotAllowedError."
+        ]
+      ]
+    },
+    {
+      "slug": "totp-generator",
+      "title": "TOTP-kodegenerator",
+      "short": "Generér og bekræft en 6-cifret 2FA-kode ud fra en hemmelig nøgle.",
+      "metaTitle": "TOTP-kodegenerator og testværktøj (RFC 6238) | Open Password",
+      "metaDescription": "Generér en TOTP-kode fra en hemmelig Base32-nøgle eller et otpauth://-link. Skift periode, cifre og algoritme, og bekræft en kode. Kører i din browser.",
+      "h1": "Generér 2FA-koder.",
+      "lead": "Indtast en hemmelig nøgle, og værktøjet genererer en TOTP-kode, der opdateres hvert 30. sekund. Ideel til at teste din egen 2FA-opsætning.",
+      "sections": [
+        {
+          "h": "Sådan virker TOTP",
+          "p": "TOTP kombinerer den hemmelige nøgle med nummeret på det aktuelle tidstrin ved hjælp af HMAC og skærer resultatet ned til 6 cifre. Din telefon og serveren kender den samme nøgle og det samme tidspunkt, så de når frem til den samme kode."
+        },
+        {
+          "h": "otpauth://-links",
+          "p": "Den QR-kode, du scanner, når du sætter 2FA op, er i virkeligheden et otpauth://-link. Det indeholder den hemmelige nøgle, kontonavnet, antallet af cifre og perioden. Værktøjet kan læse dette link direkte."
+        },
+        {
+          "h": "Beskyt din hemmelige nøgle",
+          "p": "Enhver, der kender den hemmelige nøgle, kan generere dine koder. Dette værktøj sender ikke nøglen nogen steder hen, men opbevar kun nøglerne til dine rigtige konti i en boks, du stoler på."
+        }
+      ],
+      "faq": [
+        [
+          "Hvorfor matcher min kode ikke den på min telefon?",
+          "Oftest er urene på enhederne forskellige. Sørg også for, at algoritme, cifre og periode er de samme som i opsætningen."
+        ],
+        [
+          "Hvilke algoritmer understøttes?",
+          "SHA-1, SHA-256 og SHA-512. De fleste websteder bruger SHA-1, 6 cifre og 30 sekunder."
+        ]
+      ]
+    },
+    {
+      "slug": "hotp-generator",
+      "title": "HOTP-kodegenerator",
+      "short": "Generér tællerbaserede engangskoder.",
+      "metaTitle": "HOTP-kodegenerator (RFC 4226) | Open Password",
+      "metaDescription": "Generér en HOTP-kode ud fra en hemmelig nøgle og en tællerværdi, og vis de næste koder. Test tællerbaserede engangsadgangskoder i din browser.",
+      "h1": "Generér koder med en tæller.",
+      "lead": "HOTP bruger en tæller i stedet for tid. Indtast nøglen og tælleren, så viser værktøjet koden for den tæller og de næste par stykker.",
+      "sections": [
+        {
+          "h": "Forskellen mellem HOTP og TOTP",
+          "p": "TOTP skifter hvert 30. sekund. HOTP afhænger af en tæller, der stiger ved hver brug, og en kode forbliver gyldig, indtil du bruger den."
+        },
+        {
+          "h": "Resynkroniseringsvinduet",
+          "p": "Hver gang enheden genererer en kode, stiger tælleren, men hvis koden ikke bruges, kan serveren sakke bagud. Derfor accepterer servere som regel også de næste par tællere."
+        },
+        {
+          "h": "Hvor det bruges",
+          "p": "I dag møder man mest HOTP i hardwarenøgler og visse virksomhedssystemer. Selve algoritmen er også grundlaget for TOTP."
+        }
+      ],
+      "faq": [
+        [
+          "Er HOTP eller TOTP sikrest?",
+          "Begge bruger det samme HMAC-grundlag. TOTP-koder udløber hurtigt, så en stjålet kode er kun brugbar i kortere tid."
+        ],
+        [
+          "Hvorfor betyder tælleren noget?",
+          "Koden udledes udelukkende af nøglen og tælleren. Den samme tæller giver altid den samme kode."
+        ]
+      ]
+    },
+    {
+      "slug": "jwt-decoder",
+      "title": "JWT-afkodning",
+      "short": "Læs et tokens header, payload og udløbstid.",
+      "metaTitle": "JWT-afkodning og HS256-signaturtjek | Open Password",
+      "metaDescription": "Afkod header og payload i et JSON Web Token, lav exp, iat og nbf om til læsbare datoer, og bekræft en HS256-signatur med en hemmelig nøgle. Tokenet sendes ikke nogen steder hen.",
+      "h1": "Åbn og læs et JWT.",
+      "lead": "Indsæt et JSON Web Token, og se header, payload og signatur hver for sig. Tidspunkter laves om til læsbare datoer, og du kan bekræfte HS256-signaturen, hvis du vil.",
+      "sections": [
+        {
+          "h": "Tre dele, to punktummer",
+          "p": "Et JWT er tre Base64URL-dele adskilt af punktummer: headeren indeholder algoritmen, payloaden indeholder claims, og den sidste del indeholder signaturen over de to første."
+        },
+        {
+          "h": "Payloaden er ikke krypteret",
+          "p": "Payloaden i et JWT er kun indkodet, ikke krypteret. Enhver, der får fat i tokenet, kan læse den, så læg aldrig adgangskoder eller hemmeligheder deri."
+        },
+        {
+          "h": "Tidspunkter og signaturen",
+          "p": "exp viser, hvornår tokenet udløber, iat hvornår det blev udstedt, og nbf hvornår det bliver gyldigt. Stol aldrig på et token uden at bekræfte dets signatur."
+        }
+      ],
+      "faq": [
+        [
+          "Sendes mit token til en server?",
+          "Nej. Afkodning og signaturbekræftelse sker i din browser med Web Crypto API."
+        ],
+        [
+          "Hvilke signaturer kan jeg bekræfte?",
+          "Dette værktøj bekræfter HS256-, HS384- og HS512-signaturer med en hemmelig nøgle. Ved signaturer med offentlig nøgle som f.eks. RS256 bliver payloaden kun afkodet."
+        ]
+      ]
+    },
+    {
+      "slug": "pkce-generator",
+      "title": "OAuth PKCE-generator",
+      "short": "Generér en code_verifier og en S256 code_challenge.",
+      "metaTitle": "OAuth 2.0 PKCE code_verifier- og challenge-generator | Open Password",
+      "metaDescription": "Generér en PKCE code_verifier og S256 code_challenge til OAuth 2.0 og OpenID Connect. Med eksempel på godkendelses-URL, i din browser.",
+      "h1": "Generér et PKCE-par.",
+      "lead": "Generér det code_verifier- og code_challenge-par, du skal bruge, når du tester et OAuth-flow med ét klik, og se, hvordan det indgår i godkendelsesanmodningen.",
+      "sections": [
+        {
+          "h": "Hvad PKCE løser",
+          "p": "PKCE forhindrer en person, der opsnapper godkendelseskoden, i at bruge den. Appen genererer først en hemmelig verifier og sender kun dens hash med i anmodningen."
+        },
+        {
+          "h": "S256-transformationen",
+          "p": "code_challenge er Base64URL-formen af SHA-256-hashet af code_verifier. Når koden byttes, sender appen selve verifieren, og serveren tjekker, at hashet stemmer overens."
+        },
+        {
+          "h": "Et nyt par til hver anmodning",
+          "p": "Verifieren bør genereres på ny og tilfældigt for hver godkendelsesanmodning. Dette værktøj genererer den med kryptografisk tilfældighed på mellem 43 og 128 tegn."
+        }
+      ],
+      "faq": [
+        [
+          "Hvorfor S256 i stedet for plain-metoden?",
+          "Med plain-metoden er challengen selve verifieren og kan ses undervejs. S256 bør foretrækkes i alle tilfælde."
+        ],
+        [
+          "Er PKCE kun til mobilapps?",
+          "Nej. Aktuelle OAuth-anbefalinger råder til at bruge PKCE i alle klienter, inklusive server-side-apps, der har en client secret."
+        ]
+      ]
+    },
+    {
+      "slug": "pbkdf2-key-derivation",
+      "title": "PBKDF2-nøgleudledning",
+      "short": "Udled en nøgle fra en adgangskode og mål effekten af runder.",
+      "metaTitle": "PBKDF2-nøgleudledning og hastighedstest | Open Password",
+      "metaDescription": "Udled en PBKDF2-HMAC-SHA256-nøgle fra en adgangskode, et salt og et antal runder. Mål, hvor lang tid 600.000 runder tager på din enhed, og se, hvor meget de bremser en angriber.",
+      "h1": "Mærk antallet af runder.",
+      "lead": "Indtast en adgangskode og et salt, og vælg antallet af runder. Værktøjet udleder nøglen og måler, hvor lang tid det tager på din enhed. Open Password gør dette med 600.000 runder, når det åbner din boks.",
+      "sections": [
+        {
+          "h": "Hvorfor langsom er godt",
+          "p": "PBKDF2 gentager med vilje det samme arbejde mange gange. Du mærker det ikke, når du åbner din boks, men for en angriber, der prøver millioner af adgangskoder, bliver hvert gæt dyrt."
+        },
+        {
+          "h": "Hvad saltet gør",
+          "p": "Et salt får den samme adgangskode til at give en forskellig nøgle i hver boks. Det gør forudberegnede tabeller ubrugelige."
+        },
+        {
+          "h": "Runder alene er ikke nok",
+          "p": "Runder bremser et angreb, men kan ikke redde en svag hovedadgangskode. En lang hovedadgangskode, der ikke kan gættes, er altid den første forsvarslinje."
+        }
+      ],
+      "faq": [
+        [
+          "Hvor mange runder bør jeg bruge?",
+          "OWASP anbefaler mindst 600.000 runder til PBKDF2-HMAC-SHA256. Open Password bruger også dette antal."
+        ],
+        [
+          "Skal jeg prøve min rigtige hovedadgangskode i dette værktøj?",
+          "Det er ikke nødvendigt. Selvom værktøjet ikke sender noget, er det en god vane ikke at skrive sine rigtige adgangskoder ind i testværktøjer."
+        ]
+      ]
+    },
+    {
+      "slug": "password-strength-checker",
+      "title": "Adgangskodestyrketester",
+      "short": "Mål, hvor modstandsdygtig en adgangskode er.",
+      "metaTitle": "Adgangskodestyrketester: hvor sikker er din adgangskode? | Open Password",
+      "metaDescription": "Tjek en adgangskodes længde, tegnvariation, gentagelser og kendte mønstre, og se den anslåede tid til at knække den. Adgangskoden forlader aldrig din browser.",
+      "h1": "Hvor stærk er din adgangskode?",
+      "lead": "Skriv en adgangskode, så tjekker værktøjet dens længde, tegnvariation, gentagne og fortløbende tegn samt kendte mønstre.",
+      "sections": [
+        {
+          "h": "Længde kommer først",
+          "p": "Hvert ekstra tegn ganger antallet af muligheder, der skal prøves. En tilfældig adgangskode på 16 tegn er langt stærkere end en indviklet på 8 tegn."
+        },
+        {
+          "h": "Mønstre sænker styrken",
+          "p": "123456, qwerty, årstal og gentagne bogstaver er det første, angribere prøver. Værktøjet finder disse mønstre og sænker bedømmelsen."
+        },
+        {
+          "h": "Bedst af alt: husk den aldrig",
+          "p": "Virkelig stærke adgangskoder er tilfældige og umulige at lære udenad. En adgangskodeadministrator genererer og gemmer en særskilt tilfældig adgangskode til hvert websted."
+        }
+      ],
+      "faq": [
+        [
+          "Sendes den adgangskode, jeg skriver, nogen steder hen?",
+          "Nej. Alle tjek kører på denne side, i din browser."
+        ],
+        [
+          "Er tiden til at knække præcis?",
+          "Nej, det er et groft skøn. Den reelle tid afhænger af angriberens hardware og af, hvordan webstedet opbevarer adgangskoden."
+        ]
+      ]
+    },
+    {
+      "slug": "basic-auth-generator",
+      "title": "Basic Auth-header",
+      "short": "Generér en Authorization-header ud fra et brugernavn og en adgangskode.",
+      "metaTitle": "HTTP Basic Auth-header-generator og -afkodning | Open Password",
+      "metaDescription": "Generér en HTTP Basic Authorization-header ud fra et brugernavn og en adgangskode, eller afkod en eksisterende. Med curl-eksempel, i din browser.",
+      "h1": "Byg en Basic Auth-header.",
+      "lead": "Indtast et brugernavn og en adgangskode, så giver værktøjet dig Authorization-headeren og en færdig curl-kommando. Du kan også indsætte en eksisterende header og afkode den.",
+      "sections": [
+        {
+          "h": "Simpel, men ikke krypteret",
+          "p": "Basic Auth sætter brugernavn og adgangskode sammen med et kolon og indkoder dem i Base64. Base64 er ikke kryptering: enhver, der ser headeren, kan vende den om."
+        },
+        {
+          "h": "Kun over HTTPS",
+          "p": "Derfor bør Basic Auth kun bruges over en HTTPS-forbindelse. Ellers kan adgangskoden læses i klartekst på netværket."
+        },
+        {
+          "h": "Hvor du møder det",
+          "p": "Testmiljøer, interne værktøjer, visse API'er og WebDAV-servere bruger Basic Auth. Brug en appspecifik adgangskode eller et token i stedet for din egen adgangskode, når du kan."
+        }
+      ],
+      "faq": [
+        [
+          "Må et brugernavn indeholde et kolon?",
+          "Nej. Basic Auth splitter ved det første kolon, så et brugernavn må ikke indeholde et. Det må en adgangskode godt."
+        ],
+        [
+          "Giver ikke-ASCII-tegn problemer?",
+          "Værktøjet indkoder teksten som UTF-8. De fleste nyere servere læser dette korrekt."
+        ]
+      ]
+    }
+  ]
+}

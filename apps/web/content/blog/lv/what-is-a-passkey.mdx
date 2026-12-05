@@ -1,0 +1,39 @@
+---
+title: "Kas ir piekļuves atslēga un kā tā darbojas? Īss ceļvedis pierakstīšanās procesā bez paroles"
+description: "Piekļuves atslēga ļauj pierakstīties, neievadot paroli, un aizsargā pret pikšķerēšanu. Kā tā darbojas, kāpēc tā ir drošāka un kur tā tiek glabāta."
+date: 2026-11-24
+tags: [piekļuves atslēgas, drošība, ceļvedis]
+---
+
+Piekļuves atslēgas ir pierakstīšanās metode, kas radīta, lai aizstātu paroles. Tās balstās uz WebAuthn standartu, ko atbalsta FIDO alianse un lielie tehnoloģiju uzņēmumi, un daudzas populāras vietnes tās jau atbalsta.
+
+## Īsumā: kas ir piekļuves atslēga?
+
+Piekļuves atslēga ir digitāla atslēga, ko izmantojat vietnē **paroles vietā**. Jūs to nerakstāt, neiegaumējat un nepierakstāt. Kad pierakstāties, ierīce lūdz to apstiprināt ar pirkstu nospiedumu, sejas atpazīšanu vai ierīces bloķēšanas kodu, un pārējo paveic atslēga.
+
+## Kā tā darbojas?
+
+Piekļuves atslēga izmanto publiskās atslēgas kriptogrāfiju, un tai ir divas daļas:
+
+- **Publiskā atslēga** tiek nodota vietnei. Pat ja tā noplūst, viena pati tā nav izmantojama.
+- **Privātā atslēga** paliek jūsu ierīcē vai paroļu pārvaldniekā un nekad netiek nosūtīta vietnei.
+
+Kad pierakstāties, vietne nosūta "izaicinājumu", jūsu ierīce to paraksta ar privāto atslēgu, un vietne pārbauda parakstu ar publisko atslēgu. Tā kā nav kopīga noslēpuma, uzbrucējs, kurš nozog vietnes datubāzi, tik un tā nevar pierakstīties jūsu vārdā.
+
+## Kāpēc tā ir drošāka par paroli?
+
+1. **Noturīga pret pikšķerēšanu:** piekļuves atslēga darbojas tikai tajā domēnā, kuram tā tika izveidota. Jūs nevarat to "nejauši" atdot viltotai vietnei.
+2. **Neiespējami uzminēt:** nevienu tās daļu nav izdomājis cilvēks.
+3. **Nekad netiek atkārtoti izmantota:** katrai vietnei tiek izveidota atsevišķa atslēga.
+
+<Callout>
+Piekļuves atslēgas ir daudz drošākas par parolēm, taču vēl ne katra vietne tās atbalsta. Kādu laiku turpināsim izmantot abas paralēli.
+</Callout>
+
+## Kur tiek glabātas manas piekļuves atslēgas?
+
+Tas atkarīgs no lietotnes, kuru izmantojat. Open Password izveido piekļuves atslēgas, pierakstās ar tām un glabā tās līdzās jūsu parolēm tajā pašā glabātavā. Glabātava tiek šifrēta jūsu ierīcē un atrodas tur, kur izvēlaties: jūsu pārlūkprogrammā, privātā GitHub vai GitLab krātuvē, jūsu pašu WebDAV serverī vai datora lietotnē.
+
+## Kopsavilkums
+
+Piekļuves atslēga ir pierakstīšanās veids bez paroles, kas aizsargā pret pikšķerēšanu. Pāreja uz piekļuves atslēgām vietnēs, kas tās atbalsta, ir viens no vienkāršākajiem veidiem, kā padarīt savus kontus drošākus.

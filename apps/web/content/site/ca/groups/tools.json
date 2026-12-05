@@ -1,0 +1,279 @@
+{
+  "slug": "tools",
+  "title": "Eines",
+  "menuIntro": "Prova i comprova sistemes d'autenticació al teu navegador.",
+  "metaTitle": "Eines gratuïtes de prova d'autenticació | Open Password",
+  "metaDescription": "Comprovador de claus d'accés WebAuthn, generadors de codis TOTP i HOTP, descodificador JWT, generador PKCE, derivació PBKDF2, seguretat de contrasenyes i eines Basic Auth. Tot s'executa al navegador, no s'envia res.",
+  "h1": "Comprova l'autenticació.",
+  "lead": "De claus d'accés a TOTP, de JWT a PKCE, prova els sistemes d'autenticació un per un. Cada eina s'executa al teu navegador i res del que hi introdueixis no va a cap servidor.",
+  "items": [
+    {
+      "slug": "webauthn-passkey-tester",
+      "title": "Comprovador de claus d'accés WebAuthn",
+      "short": "Crea una clau d'accés, inicia la sessió i inspecciona la resposta camp a camp.",
+      "metaTitle": "Eina de prova de claus d'accés WebAuthn: prova el registre i l'inici de sessió | Open Password",
+      "metaDescription": "Crea una clau d'accés amb WebAuthn al teu navegador i inicia-hi la sessió. Veu clientDataJSON, les marques d'authenticatorData, l'algorisme i el comptador a l'instant.",
+      "h1": "Prova la teva clau d'accés.",
+      "lead": "Crea una clau d'accés al teu dispositiu i després inicia-hi la sessió. L'eina descodifica la resposta que torna el navegador i explica cada camp.",
+      "sections": [
+        {
+          "h": "Registre: navigator.credentials.create",
+          "p": "En el registre, el lloc web genera un repte aleatori i el navegador demana a l'autenticador del teu dispositiu un nou parell de claus. La clau privada es queda al dispositiu; només la clau pública i les dades signades van al lloc web."
+        },
+        {
+          "h": "Inici de sessió: navigator.credentials.get",
+          "p": "En iniciar la sessió, el lloc web envia un repte nou i l'autenticador el signa amb la clau privada. El lloc web comprova la signatura amb la clau pública que va rebre en el registre. No intervé cap contrasenya en cap pas."
+        },
+        {
+          "h": "Què signifiquen les marques",
+          "p": "A authenticatorData, UP vol dir que l'usuari és present, UV que s'ha verificat la seva identitat (empremta digital, PIN), i BE i BS que la clau d'accés és elegible per a còpia de seguretat i ja té còpia, és a dir, està sincronitzada."
+        }
+      ],
+      "faq": [
+        [
+          "Aquesta eina envia la meva clau d'accés enlloc?",
+          "No. El registre i l'inici de sessió passen íntegrament al teu navegador, i les respostes es descodifiquen només en aquesta pàgina. No es fa cap verificació al servidor."
+        ],
+        [
+          "Com elimino la clau d'accés de prova que he creat?",
+          "La pots eliminar allà on l'hagis desat: a la configuració de contrasenyes del navegador, al gestor de contrasenyes del telèfon o a la teva caixa forta d'Open Password."
+        ],
+        [
+          "Per què obtinc un error?",
+          "WebAuthn només funciona amb HTTPS o a localhost. Si cancel·les l'operació o el teu dispositiu no té cap autenticador, veuràs un NotAllowedError."
+        ]
+      ]
+    },
+    {
+      "slug": "totp-generator",
+      "title": "Generador de codis TOTP",
+      "short": "Genera i verifica un codi 2FA de 6 xifres a partir d'una clau secreta.",
+      "metaTitle": "Generador i eina de prova de codis TOTP (RFC 6238) | Open Password",
+      "metaDescription": "Genera un codi TOTP a partir d'una clau secreta Base32 o un enllaç otpauth://. Canvia el període, les xifres i l'algorisme, i verifica un codi. S'executa al teu navegador.",
+      "h1": "Genera codis 2FA.",
+      "lead": "Introdueix una clau secreta i l'eina genera un codi TOTP que es renova cada 30 segons. Ideal per provar la teva pròpia configuració de 2FA.",
+      "sections": [
+        {
+          "h": "Com funciona TOTP",
+          "p": "TOTP combina la clau secreta amb el número de la franja de temps actual mitjançant HMAC i retalla el resultat a 6 xifres. El teu telèfon i el servidor coneixen la mateixa clau i la mateixa hora, així que arriben al mateix codi."
+        },
+        {
+          "h": "Enllaços otpauth://",
+          "p": "El codi QR que escanejes en configurar el 2FA és en realitat un enllaç otpauth://. Conté la clau secreta, el nom del compte, el nombre de xifres i el període. L'eina pot llegir aquest enllaç directament."
+        },
+        {
+          "h": "Protegeix la teva clau secreta",
+          "p": "Qualsevol que conegui la clau secreta pot generar els teus codis. Aquesta eina no envia la clau enlloc, però desa les claus dels teus comptes reals només en una caixa forta de confiança."
+        }
+      ],
+      "faq": [
+        [
+          "Per què el meu codi no coincideix amb el del telèfon?",
+          "Sovint els rellotges dels dispositius difereixen. Assegura't també que l'algorisme, les xifres i el període siguin els mateixos que a la configuració."
+        ],
+        [
+          "Quins algorismes són compatibles?",
+          "SHA-1, SHA-256 i SHA-512. La majoria de llocs web fan servir SHA-1, 6 xifres i 30 segons."
+        ]
+      ]
+    },
+    {
+      "slug": "hotp-generator",
+      "title": "Generador de codis HOTP",
+      "short": "Genera codis d'un sol ús basats en un comptador.",
+      "metaTitle": "Generador de codis HOTP (RFC 4226) | Open Password",
+      "metaDescription": "Genera un codi HOTP a partir d'una clau secreta i un valor de comptador, i llista els codis següents. Prova contrasenyes d'un sol ús basades en comptador al teu navegador.",
+      "h1": "Genera codis amb un comptador.",
+      "lead": "HOTP fa servir un comptador en lloc del temps. Introdueix la clau i el comptador, i l'eina mostra el codi per a aquest comptador i els següents.",
+      "sections": [
+        {
+          "h": "La diferència entre HOTP i TOTP",
+          "p": "TOTP canvia cada 30 segons. HOTP depèn d'un comptador que puja amb cada ús, i un codi continua sent vàlid fins que el fas servir."
+        },
+        {
+          "h": "La finestra de resincronització",
+          "p": "Cada vegada que el dispositiu genera un codi el comptador puja, però si el codi no es fa servir, el servidor pot quedar enrere. Per això els servidors solen acceptar també els propers comptadors."
+        },
+        {
+          "h": "On es fa servir",
+          "p": "Avui dia trobes HOTP sobretot en claus físiques i alguns sistemes empresarials. L'algorisme en si també és la base de TOTP."
+        }
+      ],
+      "faq": [
+        [
+          "És més segur HOTP o TOTP?",
+          "Tots dos fan servir la mateixa base HMAC. Els codis TOTP caduquen ràpidament, de manera que un codi robat és útil durant menys temps."
+        ],
+        [
+          "Per què importa el comptador?",
+          "El codi es deriva completament de la clau i del comptador. El mateix comptador sempre dona el mateix codi."
+        ]
+      ]
+    },
+    {
+      "slug": "jwt-decoder",
+      "title": "Descodificador JWT",
+      "short": "Llegeix la capçalera, el contingut i la caducitat d'un token.",
+      "metaTitle": "Descodificador JWT i comprovació de signatura HS256 | Open Password",
+      "metaDescription": "Descodifica la capçalera i el contingut d'un JSON Web Token, converteix exp, iat i nbf en dates llegibles i verifica una signatura HS256 amb una clau secreta. El token no s'envia enlloc.",
+      "h1": "Obre i llegeix un JWT.",
+      "lead": "Enganxa un JSON Web Token i veu la capçalera, el contingut i la signatura per separat. Les marques de temps es converteixen en dates llegibles i pots verificar la signatura HS256 si vols.",
+      "sections": [
+        {
+          "h": "Tres parts, dos punts",
+          "p": "Un JWT són tres parts Base64URL separades per punts: la capçalera conté l'algorisme, el contingut conté les declaracions i l'última part conté la signatura sobre les dues primeres."
+        },
+        {
+          "h": "El contingut no està xifrat",
+          "p": "El contingut d'un JWT només està codificat, no xifrat. Qualsevol que aconsegueixi el token el pot llegir, així que no hi posis mai contrasenyes ni secrets a dins."
+        },
+        {
+          "h": "Temps i signatura",
+          "p": "exp mostra quan caduca el token, iat quan es va emetre i nbf quan passa a ser vàlid. No confiïs mai en un token sense verificar-ne la signatura."
+        }
+      ],
+      "faq": [
+        [
+          "El meu token va a algun servidor?",
+          "No. La descodificació i la verificació de la signatura es fan al teu navegador, amb la Web Crypto API."
+        ],
+        [
+          "Quines signatures puc verificar?",
+          "Aquesta eina verifica signatures HS256, HS384 i HS512 amb una clau secreta. Per a signatures amb clau pública com RS256, el contingut només es descodifica."
+        ]
+      ]
+    },
+    {
+      "slug": "pkce-generator",
+      "title": "Generador PKCE d'OAuth",
+      "short": "Genera un code_verifier i un code_challenge S256.",
+      "metaTitle": "Generador de code verifier i challenge PKCE per a OAuth 2.0 | Open Password",
+      "metaDescription": "Genera un code_verifier i un code_challenge S256 PKCE per a OAuth 2.0 i OpenID Connect. Amb un URL d'autorització d'exemple, al teu navegador.",
+      "h1": "Genera un parell PKCE.",
+      "lead": "Genera amb un sol clic el parell code_verifier i code_challenge que necessites en provar un flux OAuth, i observa com entra a la sol·licitud d'autorització.",
+      "sections": [
+        {
+          "h": "Què resol PKCE",
+          "p": "PKCE evita que algú que intercepti el codi d'autorització el pugui fer servir. L'aplicació primer genera un verificador secret i posa només el seu resum a la sol·licitud."
+        },
+        {
+          "h": "La transformació S256",
+          "p": "El code_challenge és la forma Base64URL del resum SHA-256 del code_verifier. En bescanviar el codi, l'aplicació envia el verificador mateix i el servidor comprova que el resum coincideixi."
+        },
+        {
+          "h": "Un parell nou per a cada sol·licitud",
+          "p": "El verificador s'ha de generar de nou i aleatòriament per a cada sol·licitud d'autorització. Aquesta eina el genera amb aleatorietat criptogràfica, d'entre 43 i 128 caràcters de longitud."
+        }
+      ],
+      "faq": [
+        [
+          "Per què S256 en lloc del mètode plain?",
+          "Amb el mètode plain el challenge és el mateix verifier i es pot veure en trànsit. S'ha de preferir S256 en tots els casos."
+        ],
+        [
+          "PKCE és només per a aplicacions mòbils?",
+          "No. Les recomanacions actuals d'OAuth aconsellen fer servir PKCE amb tots els clients, incloses les aplicacions al servidor que tenen un client secret."
+        ]
+      ]
+    },
+    {
+      "slug": "pbkdf2-key-derivation",
+      "title": "Derivació de clau PBKDF2",
+      "short": "Deriva una clau d'una contrasenya i mesura l'efecte de les rondes.",
+      "metaTitle": "Derivació de clau PBKDF2 i prova de velocitat | Open Password",
+      "metaDescription": "Deriva una clau PBKDF2-HMAC-SHA256 a partir d'una contrasenya, sal i nombre de rondes. Mesura quant triguen 600.000 rondes al teu dispositiu i comprova quant alenteixen un atacant.",
+      "h1": "Nota el nombre de rondes.",
+      "lead": "Introdueix una contrasenya i una sal i tria el nombre de rondes. L'eina deriva la clau i mesura quant triga al teu dispositiu. Open Password ho fa amb 600.000 rondes quan obre la teva caixa forta.",
+      "sections": [
+        {
+          "h": "Per què lent és bo",
+          "p": "PBKDF2 repeteix deliberadament la mateixa feina moltes vegades. Tu no ho notes quan obres la caixa forta, però per a un atacant que prova milions de contrasenyes cada intent es torna costós."
+        },
+        {
+          "h": "Què fa la sal",
+          "p": "Una sal fa que la mateixa contrasenya produeixi una clau diferent a cada caixa forta. Això inutilitza les taules precalculades."
+        },
+        {
+          "h": "Les rondes no són suficients",
+          "p": "Les rondes alenteixen un atac però no poden salvar una contrasenya mestra feble. Una contrasenya mestra llarga i impossible d'endevinar és sempre la primera línia de defensa."
+        }
+      ],
+      "faq": [
+        [
+          "Quantes rondes hauria de fer servir?",
+          "OWASP recomana almenys 600.000 rondes per a PBKDF2-HMAC-SHA256. Open Password també fa servir aquesta xifra."
+        ],
+        [
+          "Hauria de provar la meva contrasenya mestra real amb aquesta eina?",
+          "No cal. Tot i que l'eina no envia res, agafa el costum de no escriure les teves contrasenyes reals en eines de prova."
+        ]
+      ]
+    },
+    {
+      "slug": "password-strength-checker",
+      "title": "Comprovador de seguretat de contrasenyes",
+      "short": "Mesura com de resistent és una contrasenya.",
+      "metaTitle": "Comprovador de seguretat de contrasenyes: com de segura és la teva contrasenya? | Open Password",
+      "metaDescription": "Comprova la longitud d'una contrasenya, la varietat de caràcters, les repeticions i els patrons coneguts, i veu el temps estimat per desxifrar-la. La contrasenya no surt mai del teu navegador.",
+      "h1": "Com de forta és la teva contrasenya?",
+      "lead": "Escriu una contrasenya i l'eina en comprova la longitud, la varietat de caràcters, els caràcters repetits i seqüencials i els patrons coneguts.",
+      "sections": [
+        {
+          "h": "La longitud va primer",
+          "p": "Cada caràcter addicional multiplica el nombre de possibilitats per provar. Una contrasenya aleatòria de 16 caràcters és molt més forta que una de complicada de 8 caràcters."
+        },
+        {
+          "h": "Els patrons rebaixen la força",
+          "p": "123456, qwerty, anys i lletres repetides són les primeres coses que proven els atacants. L'eina troba aquests patrons i baixa la puntuació."
+        },
+        {
+          "h": "El millor de tot: no recordar-la mai",
+          "p": "Les contrasenyes realment fortes són aleatòries i impossibles de memoritzar. Un gestor de contrasenyes genera i desa una contrasenya aleatòria separada per a cada lloc web."
+        }
+      ],
+      "faq": [
+        [
+          "La contrasenya que escric s'envia enlloc?",
+          "No. Totes les comprovacions s'executen en aquesta pàgina, al teu navegador."
+        ],
+        [
+          "El temps per desxifrar-la és exacte?",
+          "No, és una estimació aproximada. El temps real depèn del maquinari de l'atacant i de com desa la contrasenya el lloc web."
+        ]
+      ]
+    },
+    {
+      "slug": "basic-auth-generator",
+      "title": "Capçalera Basic Auth",
+      "short": "Genera una capçalera Authorization a partir d'un nom d'usuari i contrasenya.",
+      "metaTitle": "Generador i descodificador de capçaleres HTTP Basic Auth | Open Password",
+      "metaDescription": "Genera una capçalera HTTP Basic Authorization a partir d'un nom d'usuari i contrasenya, o descodifica'n una d'existent. Amb un exemple de curl, al teu navegador.",
+      "h1": "Construeix una capçalera Basic Auth.",
+      "lead": "Introdueix un nom d'usuari i una contrasenya i l'eina et dona la capçalera Authorization i una ordre curl llesta per fer servir. També pots enganxar una capçalera existent i descodificar-la.",
+      "sections": [
+        {
+          "h": "Senzilla, però no xifrada",
+          "p": "Basic Auth uneix el nom d'usuari i la contrasenya amb dos punts i els codifica en Base64. Base64 no és xifrat: qualsevol que vegi la capçalera ho pot revertir."
+        },
+        {
+          "h": "Només per HTTPS",
+          "p": "Per això Basic Auth només s'ha de fer servir sobre una connexió HTTPS. Altrament la contrasenya es pot llegir en text pla a la xarxa."
+        },
+        {
+          "h": "On te la trobes",
+          "p": "Entorns de proves, eines internes, algunes API i servidors WebDAV fan servir Basic Auth. Quan puguis, fes servir una contrasenya específica d'aplicació o un token en lloc de la teva pròpia contrasenya."
+        }
+      ],
+      "faq": [
+        [
+          "Pot contenir dos punts un nom d'usuari?",
+          "No. Basic Auth divideix pels primers dos punts, així que un nom d'usuari no en pot contenir. Una contrasenya sí."
+        ],
+        [
+          "Causen problemes els caràcters que no són ASCII?",
+          "L'eina codifica el text com a UTF-8. La majoria de servidors actuals ho llegeixen correctament."
+        ]
+      ]
+    }
+  ]
+}

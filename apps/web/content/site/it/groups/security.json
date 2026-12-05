@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Sicurezza",
+  "menuIntro": "La tua password principale non lascia mai il dispositivo.",
+  "metaTitle": "Sicurezza e cifratura | Open Password",
+  "metaDescription": "Open Password cifra la cassaforte con AES-256-GCM e deriva la chiave con PBKDF2 in 600.000 iterazioni. Niente server né account: solo tu apri la cassaforte.",
+  "h1": "La chiave è tua, la cassaforte è chiusa.",
+  "lead": "La cassaforte viene cifrata sul tuo dispositivo con una chiave derivata dalla tua password principale. Solo dopo viene salvata da qualche parte.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Cifratura",
+      "short": "AES-256-GCM e PBKDF2 a 600.000 iterazioni.",
+      "metaTitle": "Cifratura AES-256-GCM e PBKDF2 | Open Password",
+      "metaDescription": "Open Password cifra la cassaforte con AES-256-GCM; la chiave è derivata dalla password principale con PBKDF2 in 600.000 iterazioni. La cifratura avviene sul tuo dispositivo prima del salvataggio.",
+      "h1": "Prima cifra, poi salva.",
+      "lead": "La cassaforte viene cifrata sul tuo dispositivo con una chiave derivata dalla tua password principale. Solo dopo viene salvata da qualche parte.",
+      "sections": [
+        {
+          "h": "La chiave: PBKDF2, 600.000 iterazioni",
+          "p": "La password principale non viene usata direttamente come chiave. Con PBKDF2 si deriva una chiave in 600.000 iterazioni. Queste iterazioni rendono costoso e lento ogni tentativo di chi prova a indovinare la tua password principale."
+        },
+        {
+          "h": "La cassaforte: AES-256-GCM",
+          "p": "La cassaforte viene cifrata con questa chiave tramite AES-256-GCM. La modalità GCM controlla anche se i dati cifrati sono stati modificati, quindi una cassaforte manomessa viene riconosciuta."
+        },
+        {
+          "h": "La cifratura avviene sul tuo dispositivo",
+          "p": "Tutto questo succede sul tuo dispositivo. Nell'archivio, sia che si tratti del browser sia che si tratti del tuo server, arrivano solo file cifrati."
+        }
+      ],
+      "faq": [
+        [
+          "La mia password principale è salvata da qualche parte?",
+          "No. La password principale non lascia mai il tuo dispositivo e non viene salvata da nessuna parte."
+        ],
+        [
+          "A cosa servono le 600.000 iterazioni di PBKDF2?",
+          "Rallentano di proposito la derivazione della chiave, e questo rende molto più difficile trovare la password principale per tentativi."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Architettura senza server",
+      "short": "Niente server, niente account, nessun altro può aprirla.",
+      "metaTitle": "Gestore di password senza server | Open Password",
+      "metaDescription": "Dietro Open Password non ci sono server né sistemi di account. La tua password principale non lascia il dispositivo: nessuno, sviluppatore compreso, può aprire la tua cassaforte.",
+      "h1": "Niente server. Niente account. Solo tu.",
+      "lead": "Dietro Open Password non ci sono server né sistemi di account. Per questo nessuno, sviluppatore compreso, può aprire la tua cassaforte.",
+      "sections": [
+        {
+          "h": "Non crei nessun account",
+          "p": "Per usare Open Password non devi registrarti. Imposti una password principale e la cassaforte si apre con quella."
+        },
+        {
+          "h": "Nemmeno lo sviluppatore può aprirla",
+          "p": "Poiché la tua password principale non lascia il dispositivo e non è salvata da nessuna parte, la chiave della cassaforte esiste solo da te. Lo sviluppatore non ha nessuna cassaforte che possa aprire."
+        },
+        {
+          "h": "Ha un prezzo",
+          "p": "Se dimentichi la password principale, non c'è modo di recuperare la cassaforte. Non esistono e-mail di reimpostazione né assistenza: ti consigliamo di annotare la password principale in un luogo sicuro."
+        }
+      ],
+      "faq": [
+        [
+          "Cosa succede se dimentico la password principale?",
+          "Non c'è modo di recuperare la cassaforte. Poiché la password principale non è salvata da nessuna parte, nessuno può reimpostarla."
+        ],
+        [
+          "Devo creare un account?",
+          "No. Non c'è un server né un sistema di account."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Open source",
+      "short": "Licenza MIT; nessuna pubblicità, nessun tracker, nessuna raccolta di dati.",
+      "metaTitle": "Gestore di password open source (MIT) | Open Password",
+      "metaDescription": "Open Password è un gestore di password open source con licenza MIT. Nessuna pubblicità, nessun tracker, nessuna raccolta di dati; il codice può essere ispezionato da chiunque.",
+      "h1": "Open source. Niente pubblicità. Niente tracker.",
+      "lead": "Open Password è open source con licenza MIT: nessuna pubblicità, nessun tracker, nessuna raccolta di dati.",
+      "sections": [
+        {
+          "h": "Il codice è visibile a tutti",
+          "p": "Essere open source significa che chiunque può controllare come funziona Open Password. Puoi verificare tu, o qualcuno di cui ti fidi, che la cifratura sia fatta come dichiarato."
+        },
+        {
+          "h": "Licenza MIT",
+          "p": "MIT è una delle licenze open source più libere. Puoi usare, modificare e distribuire il codice."
+        },
+        {
+          "h": "Niente pubblicità, tracker o raccolta di dati",
+          "p": "Open Password non ti traccia, non raccoglie dati d'uso e non mostra pubblicità. È gratuito."
+        }
+      ],
+      "faq": [
+        [
+          "Open Password è davvero gratuito?",
+          "Sì. È un progetto open source con licenza MIT, senza pubblicità, tracker o raccolta di dati."
+        ],
+        [
+          "Dove posso vedere il codice sorgente?",
+          "Il codice sorgente è aperto: lo trovi tramite il link a GitHub sul sito."
+        ]
+      ]
+    }
+  ]
+}

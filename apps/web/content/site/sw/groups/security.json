@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Usalama",
+  "menuIntro": "Nenosiri lako kuu halitoki kwenye kifaa chako.",
+  "metaTitle": "Usalama na usimbaji fiche | Open Password",
+  "metaDescription": "Open Password husimba hazina yako kwa njia fiche kwa AES-256-GCM na huunda ufunguo kwa PBKDF2 katika mizunguko 600,000. Bila seva, bila akaunti. Hakuna mtu isipokuwa wewe anayeweza kuifungua.",
+  "h1": "Unashikilia ufunguo, hazina hubaki imefungwa.",
+  "lead": "Hazina yako husimbwa kwa njia fiche kwenye kifaa chako kwa ufunguo ulioundwa kutoka kwa nenosiri lako kuu. Baada ya hapo tu ndipo huhifadhiwa popote.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Usimbaji fiche",
+      "short": "AES-256-GCM na PBKDF2 yenye mizunguko 600,000.",
+      "metaTitle": "Usimbaji fiche wa AES-256-GCM na PBKDF2 | Open Password",
+      "metaDescription": "Open Password husimba hazina yako kwa njia fiche kwa AES-256-GCM. Ufunguo huundwa kutoka kwa nenosiri lako kuu kwa PBKDF2 katika mizunguko 600,000, kwenye kifaa chako kabla ya kuhifadhi.",
+      "h1": "Simba kwa njia fiche kwanza, kisha hifadhi.",
+      "lead": "Hazina yako husimbwa kwa njia fiche kwenye kifaa chako kwa ufunguo ulioundwa kutoka kwa nenosiri lako kuu. Baada ya hapo tu ndipo huhifadhiwa popote.",
+      "sections": [
+        {
+          "h": "Ufunguo: PBKDF2, mizunguko 600,000",
+          "p": "Nenosiri lako kuu halitumiki moja kwa moja kama ufunguo. Ufunguo huundwa kutoka kwalo kwa PBKDF2 katika mizunguko 600,000. Mizunguko hii hufanya kila jaribio liwe la polepole na ghali kwa yeyote anayejaribu kubashiri nenosiri lako kuu."
+        },
+        {
+          "h": "Hazina: AES-256-GCM",
+          "p": "Hazina husimbwa kwa njia fiche kwa ufunguo huu kwa kutumia AES-256-GCM. Hali ya GCM pia hukagua iwapo data iliyosimbwa imebadilishwa, hivyo hazina iliyochezewa hugunduliwa."
+        },
+        {
+          "h": "Usimbaji fiche hufanyika kwenye kifaa chako",
+          "p": "Yote haya hufanyika kwenye kifaa chako. Faili zilizosimbwa kwa njia fiche pekee ndizo huenda kwenye hifadhi, iwe ni kivinjari au seva yako mwenyewe."
+        }
+      ],
+      "faq": [
+        [
+          "Je, nenosiri langu kuu linahifadhiwa popote?",
+          "Hapana. Nenosiri lako kuu halitoki kwenye kifaa chako na halihifadhiwi popote."
+        ],
+        [
+          "Mizunguko 600,000 ya PBKDF2 ni ya nini?",
+          "Hupunguza makusudi kasi ya uundaji wa ufunguo, jambo linalofanya kupata nenosiri kuu kwa majaribio kuwa kugumu zaidi."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Muundo usio na seva",
+      "short": "Bila seva, bila akaunti, hakuna anayeweza kuifungua.",
+      "metaTitle": "Kidhibiti cha nenosiri kisicho na seva | Open Password",
+      "metaDescription": "Hakuna seva wala mfumo wa akaunti nyuma ya Open Password. Nenosiri lako kuu halitoki kwenye kifaa chako, na hakuna mtu mwingine isipokuwa wewe anayeweza kufungua hazina yako, akiwemo msanidi programu.",
+      "h1": "Bila seva. Bila akaunti. Wewe tu.",
+      "lead": "Hakuna seva wala mfumo wa akaunti nyuma ya Open Password. Ndiyo maana hakuna mtu mwingine isipokuwa wewe anayeweza kufungua hazina yako, akiwemo msanidi programu.",
+      "sections": [
+        {
+          "h": "Hauundi akaunti",
+          "p": "Haujisajili ili kutumia Open Password. Unaweka nenosiri kuu, na hazina yako hufunguka kwa hilo."
+        },
+        {
+          "h": "Msanidi programu hawezi kuifungua pia",
+          "p": "Nenosiri lako kuu halitoki kwenye kifaa chako na halihifadhiwi popote, hivyo ufunguo wa hazina yako upo kwako pekee. Msanidi programu hana hazina yoyote anayoweza kufungua."
+        },
+        {
+          "h": "Kuna gharama",
+          "p": "Ukisahau nenosiri lako kuu, hakuna njia ya kurejesha hazina yako. Hakuna barua pepe ya kuweka upya wala laini ya msaada, hivyo tunapendekeza uandike nenosiri lako kuu mahali salama."
+        }
+      ],
+      "faq": [
+        [
+          "Nini hutokea nikisahau nenosiri langu kuu?",
+          "Hakuna njia ya kurejesha hazina yako. Nenosiri lako kuu halihifadhiwi popote, hivyo hakuna anayeweza kuliweka upya."
+        ],
+        [
+          "Je, ninahitaji kuunda akaunti?",
+          "Hapana. Hakuna seva wala mfumo wa akaunti nyuma yake."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Chanzo huria",
+      "short": "Leseni ya MIT. Hakuna matangazo, hakuna wafuatiliaji, hakuna ukusanyaji wa data.",
+      "metaTitle": "Kidhibiti cha nenosiri cha chanzo huria (MIT) | Open Password",
+      "metaDescription": "Open Password ni kidhibiti cha nenosiri cha chanzo huria chini ya leseni ya MIT. Hakuna matangazo, hakuna wafuatiliaji, hakuna ukusanyaji wa data. Yeyote anaweza kukagua msimbo.",
+      "h1": "Chanzo huria. Bila matangazo. Bila wafuatiliaji.",
+      "lead": "Open Password ni chanzo huria chini ya leseni ya MIT: hakuna matangazo, hakuna wafuatiliaji, hakuna ukusanyaji wa data.",
+      "sections": [
+        {
+          "h": "Yeyote anaweza kuona msimbo",
+          "p": "Kuwa chanzo huria kunamaanisha yeyote anaweza kukagua jinsi Open Password inavyofanya kazi. Wewe, au mtu unayemwamini, mnaweza kuthibitisha kuwa usimbaji fiche unafanya kinachodaiwa."
+        },
+        {
+          "h": "Leseni ya MIT",
+          "p": "MIT ni mojawapo ya leseni huria zinazoruhusu zaidi za chanzo huria. Unaweza kutumia, kurekebisha na kusambaza msimbo."
+        },
+        {
+          "h": "Hakuna matangazo, hakuna wafuatiliaji, hakuna ukusanyaji wa data",
+          "p": "Open Password haikufuatilii, haikusanyi data ya matumizi na haionyeshi matangazo. Ni bure."
+        }
+      ],
+      "faq": [
+        [
+          "Je, Open Password ni bure kweli?",
+          "Ndiyo. Ni mradi wa chanzo huria chini ya leseni ya MIT, bila matangazo, bila wafuatiliaji na bila ukusanyaji wa data."
+        ],
+        [
+          "Ninaweza kuona msimbo chanzo wapi?",
+          "Msimbo chanzo uko wazi. Unaweza kuufikia kupitia kiungo cha GitHub kilicho kwenye tovuti."
+        ]
+      ]
+    }
+  ]
+}

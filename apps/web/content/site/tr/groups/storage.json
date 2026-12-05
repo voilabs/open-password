@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Depolama",
+  "menuIntro": "Kasan nerede dursun, sen seç.",
+  "metaTitle": "Kasanı nerede saklayacağını sen seç | Open Password",
+  "metaDescription": "Open Password kasanı bu tarayıcıda, özel GitHub ya da GitLab deponda, Nextcloud veya Synology gibi kendi WebDAV sunucunda ya da masaüstü uygulamasında saklar.",
+  "h1": "Kasan nerede dursun, sen seç.",
+  "lead": "Hangisini seçersen seç, oraya sadece şifreli dosyalar gider.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "Bu tarayıcıda",
+      "short": "Hiçbir yere gitmez, kasa bu tarayıcıda durur.",
+      "metaTitle": "Kasayı tarayıcıda saklamak | Open Password",
+      "metaDescription": "Open Password kasanı yalnızca bu tarayıcıda saklayabilir. Kasa hiçbir yere gönderilmez ve cihazında şifrelenmiş olarak durur.",
+      "h1": "Kasan sadece bu tarayıcıda.",
+      "lead": "En basit seçenek: kasan hiçbir yere gitmez, şifrelenmiş olarak bu tarayıcıda durur.",
+      "sections": [
+        {
+          "h": "Kurulum yok",
+          "p": "Ayrı bir hesap, depo ya da sunucu gerekmez. Eklentiyi kurup ana parolanı belirlediğinde kasan bu tarayıcıda oluşturulur."
+        },
+        {
+          "h": "Kime uygun?",
+          "p": "Tek bir bilgisayarda, tek bir tarayıcıda çalışıyorsan en sade seçenek budur."
+        },
+        {
+          "h": "Sonra taşıyabilirsin",
+          "p": "İleride kasanı başka cihazlarda da kullanmak istersen dışa aktarıp başka bir depolamaya geçebilirsin."
+        }
+      ],
+      "faq": [
+        [
+          "Tarayıcıdaki kasa başka cihaza senkronize olur mu?",
+          "Bu seçenekte kasa yalnızca bu tarayıcıda durur. Birden fazla cihaz için bir depo ya da WebDAV sunucusu seçebilirsin."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub ya da GitLab",
+      "short": "Kendi özel deponda dursun.",
+      "metaTitle": "Şifre kasasını GitHub ya da GitLab'de saklamak | Open Password",
+      "metaDescription": "Open Password kasanı kendi özel GitHub ya da GitLab deponda saklayabilir. Depoya yalnızca şifrelenmiş dosyalar gönderilir.",
+      "h1": "Kasan, kendi deponda.",
+      "lead": "Kasan kendi özel GitHub ya da GitLab deponda dursun. Oraya sadece şifreli dosyalar gider.",
+      "sections": [
+        {
+          "h": "Zaten kullandığın bir yer",
+          "p": "Birçok geliştirici zaten GitHub ya da GitLab kullanıyor. Kasanı özel bir depoda tutmak, ayrı bir hizmete güvenmeden cihazların arasında taşımanı sağlar."
+        },
+        {
+          "h": "Depoda sadece şifreli dosyalar",
+          "p": "Depoya giden her şey önce cihazında şifrelenir. Depoya erişen biri bile içeriği okuyamaz."
+        },
+        {
+          "h": "Deponun özel olduğundan emin ol",
+          "p": "Dosyalar şifreli olsa da kasanı özel (private) bir depoda tutmanı öneririz."
+        }
+      ],
+      "faq": [
+        [
+          "Depoya erişen biri şifrelerimi görebilir mi?",
+          "Hayır. Depoya yalnızca cihazında AES-256-GCM ile şifrelenmiş dosyalar gider."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "Kendi WebDAV sunucun",
+      "short": "Nextcloud, Synology gibi kendi sunucunda.",
+      "metaTitle": "Şifre kasasını Nextcloud ya da Synology'de saklamak | Open Password",
+      "metaDescription": "Open Password kasanı Nextcloud, Synology gibi kendi WebDAV sunucunda saklayabilir. Sunucuya yalnızca şifrelenmiş dosyalar gider.",
+      "h1": "Kasan, kendi sunucunda.",
+      "lead": "Nextcloud, Synology gibi kendi WebDAV sunucunu kullan. Kasan tamamen senin kontrolünde kalır.",
+      "sections": [
+        {
+          "h": "WebDAV nedir?",
+          "p": "WebDAV, dosyaları bir sunucuda okumak ve yazmak için kullanılan yaygın bir standarttır. Nextcloud ve Synology gibi birçok sistem bunu destekler."
+        },
+        {
+          "h": "Kendi donanımın, kendi kuralların",
+          "p": "Kasan kendi sunucunda durur, üçüncü bir şirketin altyapısına bağlı kalmazsın."
+        },
+        {
+          "h": "Sunucuda sadece şifreli dosyalar",
+          "p": "Kendi sunucun olsa bile oraya giden her şey önce cihazında şifrelenir."
+        }
+      ],
+      "faq": [
+        [
+          "Hangi WebDAV sunucularıyla çalışır?",
+          "Nextcloud, Synology gibi WebDAV destekleyen sunucularla."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Masaüstü uygulaması",
+      "short": "Bilgisayarındaki uygulamada dursun.",
+      "metaTitle": "Masaüstünde şifre kasası | Open Password",
+      "metaDescription": "Open Password kasanı bilgisayarındaki masaüstü uygulamasında saklayabilir. Kasa cihazında şifrelenmiş olarak durur.",
+      "h1": "Kasan, bilgisayarında.",
+      "lead": "Kasanı bilgisayarındaki Open Password masaüstü uygulamasında tut.",
+      "sections": [
+        {
+          "h": "Bilgisayarında, şifreli",
+          "p": "Masaüstü uygulaması kasanı bilgisayarında saklar. Kasa her zaman olduğu gibi cihazında şifrelenir."
+        },
+        {
+          "h": "Tarayıcıdan bağımsız",
+          "p": "Kasan tek bir tarayıcıya bağlı kalmaz; bilgisayarındaki uygulamada durur."
+        },
+        {
+          "h": "Diğer kasalarla yan yana",
+          "p": "Masaüstündeki kasanı, başka depolamalardaki kasalarınla birlikte kullanabilirsin."
+        }
+      ],
+      "faq": [
+        [
+          "Masaüstü uygulaması ücretli mi?",
+          "Hayır. Open Password ücretsiz ve açık kaynak."
+        ]
+      ]
+    }
+  ]
+}

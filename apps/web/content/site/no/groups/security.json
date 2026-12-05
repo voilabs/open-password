@@ -1,0 +1,110 @@
+{
+  "slug": "security",
+  "title": "Sikkerhet",
+  "menuIntro": "Hovedpassordet ditt forlater aldri enheten din.",
+  "metaTitle": "Sikkerhet og kryptering | Open Password",
+  "metaDescription": "Open Password krypterer hvelvet ditt med AES-256-GCM og utleder nøkkelen med PBKDF2 i 600 000 runder. Ingen server, ingen konto. Ingen andre enn du kan åpne det.",
+  "h1": "Du holder nøkkelen, hvelvet forblir låst.",
+  "lead": "Hvelvet ditt krypteres på enheten din med en nøkkel utledet fra hovedpassordet ditt. Først etterpå lagres det noe sted.",
+  "items": [
+    {
+      "slug": "encryption",
+      "title": "Kryptering",
+      "short": "AES-256-GCM og PBKDF2 med 600 000 runder.",
+      "metaTitle": "AES-256-GCM-kryptering og PBKDF2 | Open Password",
+      "metaDescription": "Open Password krypterer hvelvet ditt med AES-256-GCM. Nøkkelen utledes fra hovedpassordet ditt med PBKDF2 i 600 000 runder, på enheten din før lagring.",
+      "h1": "Krypter først, lagre deretter.",
+      "lead": "Hvelvet ditt krypteres på enheten din med en nøkkel utledet fra hovedpassordet ditt. Først etterpå lagres det noe sted.",
+      "sections": [
+        {
+          "h": "Nøkkelen: PBKDF2, 600 000 runder",
+          "p": "Hovedpassordet ditt brukes ikke direkte som nøkkel. En nøkkel utledes fra det med PBKDF2 i 600 000 runder. Disse rundene gjør hver gjetning treg og kostbar for alle som prøver å finne ut hovedpassordet ditt."
+        },
+        {
+          "h": "Hvelvet: AES-256-GCM",
+          "p": "Hvelvet krypteres med denne nøkkelen ved hjelp av AES-256-GCM. GCM-modus kontrollerer også om de krypterte dataene har blitt endret, slik at et manipulert hvelv blir oppdaget."
+        },
+        {
+          "h": "Kryptering skjer på enheten din",
+          "p": "Alt dette skjer på enheten din. Bare krypterte filer sendes til lagring, enten det er en nettleser eller din egen server."
+        }
+      ],
+      "faq": [
+        [
+          "Lagres hovedpassordet mitt noe sted?",
+          "Nei. Hovedpassordet ditt forlater aldri enheten din og lagres ingen steder."
+        ],
+        [
+          "Hva er de 600 000 PBKDF2-rundene til?",
+          "De gjør nøkkelutledningen tregere med vilje, noe som gjør det mye vanskeligere å finne hovedpassordet ved prøving og feiling."
+        ]
+      ]
+    },
+    {
+      "slug": "serverless",
+      "title": "Serverløs design",
+      "short": "Ingen server, ingen konto, ingen kan åpne det.",
+      "metaTitle": "Serverløs passordbehandler | Open Password",
+      "metaDescription": "Det finnes ingen server eller kontosystem bak Open Password. Hovedpassordet ditt forlater ikke enheten din, og ingen andre enn du kan åpne hvelvet ditt, utvikleren inkludert.",
+      "h1": "Ingen server. Ingen konto. Bare deg.",
+      "lead": "Det finnes ingen server eller kontosystem bak Open Password. Derfor kan ingen andre enn du åpne hvelvet ditt, utvikleren inkludert.",
+      "sections": [
+        {
+          "h": "Du oppretter ingen konto",
+          "p": "Du registrerer deg ikke for å bruke Open Password. Du setter et hovedpassord, og hvelvet ditt åpnes med det."
+        },
+        {
+          "h": "Utvikleren kan heller ikke åpne det",
+          "p": "Hovedpassordet ditt forlater aldri enheten din og lagres ingen steder, så nøkkelen til hvelvet ditt finnes bare hos deg. Utvikleren har ikke noe hvelv som kan åpnes."
+        },
+        {
+          "h": "Det har en pris",
+          "p": "Hvis du glemmer hovedpassordet ditt, finnes det ingen måte å gjenopprette hvelvet på. Det finnes ingen e-post for tilbakestilling og ingen brukerstøtte, så vi anbefaler å notere hovedpassordet et trygt sted."
+        }
+      ],
+      "faq": [
+        [
+          "Hva skjer hvis jeg glemmer hovedpassordet?",
+          "Det finnes ingen måte å gjenopprette hvelvet på. Hovedpassordet ditt lagres ingen steder, så ingen kan tilbakestille det."
+        ],
+        [
+          "Må jeg opprette en konto?",
+          "Nei. Det finnes ingen server eller kontosystem bak."
+        ]
+      ]
+    },
+    {
+      "slug": "open-source",
+      "title": "Åpen kildekode",
+      "short": "MIT-lisensiert. Ingen annonser, ingen sporing, ingen datainnsamling.",
+      "metaTitle": "Passordbehandler med åpen kildekode (MIT) | Open Password",
+      "metaDescription": "Open Password er en passordbehandler med åpen kildekode under MIT-lisensen. Ingen annonser, ingen sporing, ingen datainnsamling. Hvem som helst kan inspisere koden.",
+      "h1": "Åpen kildekode. Ingen annonser. Ingen sporing.",
+      "lead": "Open Password er åpen kildekode under MIT-lisensen: ingen annonser, ingen sporing, ingen datainnsamling.",
+      "sections": [
+        {
+          "h": "Hvem som helst kan se koden",
+          "p": "Å være åpen kildekode betyr at hvem som helst kan inspisere hvordan Open Password fungerer. Du, eller noen du stoler på, kan sjekke at krypteringen gjør det som hevdes."
+        },
+        {
+          "h": "MIT-lisensen",
+          "p": "MIT er en av de mest tillatende åpen kildekode-lisensene. Du kan bruke, endre og distribuere koden."
+        },
+        {
+          "h": "Ingen annonser, ingen sporing, ingen datainnsamling",
+          "p": "Open Password sporer deg ikke, samler ikke inn bruksdata og viser ikke annonser. Den er gratis."
+        }
+      ],
+      "faq": [
+        [
+          "Er Open Password virkelig gratis?",
+          "Ja. Det er et åpen kildekode-prosjekt under MIT-lisensen, uten annonser, uten sporing og uten datainnsamling."
+        ],
+        [
+          "Hvor kan jeg se kildekoden?",
+          "Kildekoden er åpen. Du finner den via GitHub-lenken på nettstedet."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "O Open Password é um gerenciador de senhas gratuito e de código aberto. Ele criptografa senhas, chaves de acesso e códigos 2FA no seu dispositivo, sem servidor nem sistema de contas por trás."
+  },
+  "common": {
+    "download": "Baixar grátis",
+    "downloadShort": "Baixar",
+    "howProtected": "Como é protegido",
+    "readMore": "Ler mais",
+    "seeAll": "Ver tudo",
+    "home": "Início",
+    "faq": "Perguntas frequentes",
+    "faqLines": ["Perguntas", "frequentes."],
+    "faqAbbr": "FAQ",
+    "faqLong": "Perguntas frequentes",
+    "otherTopics": "{group}: outros tópicos",
+    "freeOpen": "Gratuito e de código aberto",
+    "ctaLine": "Gratuito. Código aberto.",
+    "ctaYours": "Seu.",
+    "sourceCode": "Código-fonte",
+    "blog": "Blog",
+    "language": "Idioma",
+    "languages": "{n} idiomas",
+    "mainMenu": "Menu principal",
+    "mobileMenu": "Menu para celular",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu",
+    "breadcrumb": "Você está em"
+  },
+  "footer": {
+    "tagline": "Gerenciador de senhas gratuito, de código aberto e sem servidor. Suas senhas são só suas.",
+    "license": "Licença MIT. Sem anúncios, rastreadores nem coleta de dados."
+  },
+  "home": {
+    "metaTitle": "Open Password: gerenciador de senhas gratuito e sem servidor",
+    "metaDescription": "Guarde senhas, chaves de acesso e códigos 2FA em um só cofre. Ele é criptografado com AES-256-GCM no seu dispositivo. Sem servidor, conta ou anúncios.",
+    "heroLines": ["Só você", "abre o cofre."],
+    "heroLead": "Senhas, chaves de acesso e códigos 2FA em um só cofre, criptografado no seu dispositivo. Sem servidor, sem conta, gratuito e de código aberto.",
+    "facts": ["de criptografia GCM", "rodadas de PBKDF2", "idiomas disponíveis"],
+    "featuresLines": ["Tudo em", "um só cofre."],
+    "featuresLead": "Senhas, chaves de acesso e códigos 2FA. Tudo no mesmo lugar, com a mesma criptografia.",
+    "features": [
+      ["Preenche sozinho", "Nas páginas de login, um cartão discreto preenche sua conta e sugere salvar os novos acessos."],
+      ["Sugere senhas fortes", "Gera senhas imprevisíveis nos formulários de cadastro."],
+      ["Chaves de acesso", "Cria chaves de acesso e entra com elas."],
+      ["Códigos 2FA", "Guarda os códigos e até os adiciona a partir do QR code da página."],
+      ["Vários cofres", "Cofre pessoal, cofre de equipe: cada um fica no seu próprio armazenamento."],
+      ["Saúde das senhas", "Encontra senhas fracas, repetidas ou sem 2FA."]
+    ],
+    "securityLines": ["Sua senha mestra", "nunca sai", "do dispositivo."],
+    "securityLead": "Por isso ninguém além de você consegue abrir o cofre, nem mesmo o desenvolvedor. Há um custo: se você esquecer a senha mestra, não existe como recuperá-la.",
+    "steps": [
+      ["Senha mestra", "Fica no seu dispositivo e não é guardada em lugar nenhum."],
+      ["PBKDF2", "A chave é derivada em 600.000 rodadas."],
+      ["Chave", "Existe só nesta sessão, na memória."],
+      ["AES-256-GCM", "O cofre é criptografado com essa chave."],
+      ["Arquivo criptografado", "Só depois disso ele é salvo."]
+    ],
+    "storageLines": ["Onde o cofre fica,", "você escolhe."],
+    "storage": [
+      ["Neste navegador", "Não vai para lugar nenhum: o cofre fica apenas neste navegador."],
+      ["No seu repositório", "Em um repositório privado do GitHub ou do GitLab."],
+      ["No seu servidor", "Em um servidor WebDAV, como Nextcloud ou Synology."],
+      ["No computador", "No aplicativo Open Password do seu computador."]
+    ],
+    "storageNote": "Seja qual for a escolha, só arquivos criptografados chegam lá.",
+    "platformsLines": ["Com você", "em todo lugar."],
+    "platforms": [
+      ["Extensão de navegador", "Para Chrome, Edge e Brave."],
+      ["Android e iOS", "Abre com Face ID ou impressão digital e se conecta ao preenchimento automático do celular."],
+      ["Aplicativo de desktop", "Mantenha o cofre no seu computador."]
+    ],
+    "closeLines": ["Gratuito.", "Código aberto.", "Seu."],
+    "closeText": "Código aberto com licença MIT. Sem anúncios, rastreadores nem coleta de dados. Importa do Bitwarden, Proton Pass, Chrome e Edge."
+  },
+  "autofill": {
+    "lines": ["Na página de login,", "sempre por perto."],
+    "lead": "Um pequeno cartão aparece, você escolhe a conta e ele cuida do resto. Quando você faz um novo login, ele também sugere salvar.",
+    "replay": "Repetir",
+    "formTitle": "Entrar com github.com",
+    "email": "E-mail",
+    "password": "Senha",
+    "signIn": "Entrar",
+    "signedIn": "Login feito",
+    "fill": "Preencher",
+    "filled": "Preenchido",
+    "account": "usuario@exemplo.com"
+  },
+  "import": {
+    "lines": ["Mudar leva", "um minuto."],
+    "lead": "Importa do Bitwarden, Proton Pass, Chrome e Edge e exporta em CSV ou JSON.",
+    "label": "Dá para importar de: {list}"
+  },
+  "homeFaq": [
+    ["O que acontece se eu esquecer a senha mestra?", "Não há como recuperar o cofre. Como a senha mestra não é guardada em lugar nenhum, nem o desenvolvedor nem ninguém consegue redefini-la."],
+    ["Onde ficam meus dados?", "Onde você quiser: neste navegador, em um repositório privado do GitHub ou do GitLab, no seu servidor WebDAV ou no aplicativo de desktop. Só arquivos criptografados chegam lá."],
+    ["Preciso criar uma conta?", "Não. Não há servidor nem sistema de contas por trás; você só define uma senha mestra."],
+    ["É gratuito mesmo?", "Sim. O Open Password é um projeto de código aberto com licença MIT, sem anúncios, rastreadores nem coleta de dados."],
+    ["Em quais dispositivos funciona?", "Há extensão para Chrome, Edge e Brave, aplicativo para Android e iOS e aplicativo de desktop. Está disponível em 52 idiomas."]
+  ],
+  "faqPage": {
+    "metaTitle": "Perguntas frequentes | Open Password",
+    "metaDescription": "Perguntas frequentes sobre o Open Password: senha mestra esquecida, criptografia, armazenamento, plataformas, chaves de acesso, 2FA e migração.",
+    "h1": "Perguntas frequentes.",
+    "lead": "Tudo o que você pode querer saber sobre senha mestra, criptografia, armazenamento, plataformas e migração."
+  },
+  "blog": {
+    "title": "Blog",
+    "metaTitle": "Blog: guias de segurança de senhas | Open Password",
+    "lead": "Textos simples e práticos sobre senhas, chaves de acesso, verificação em duas etapas e criptografia.",
+    "latest": "Último artigo",
+    "all": "Todos os artigos",
+    "read": "Ler",
+    "min": "min de leitura",
+    "more": "Mais artigos",
+    "cta": "Guarde suas senhas no seu próprio cofre.",
+    "note": "Nota"
+  },
+  "generator": {
+    "title": "Gerador de senhas",
+    "note": "A senha é gerada no seu navegador com números aleatórios criptográficos e não é enviada a lugar nenhum.",
+    "length": "Comprimento",
+    "ambiguous": "Sem caracteres ambíguos",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "again": "Gerar novamente",
+    "bits": "~$1 bits",
+    "strength": ["Muito fraca", "Fraca", "Média", "Forte", "Muito forte"],
+    "crack": {
+      "label": "Tempo para quebrar a 10 bilhões de tentativas por segundo",
+      "units": ["segundos", "minutos", "horas", "dias", "anos", "milhões de anos"],
+      "forever": "mais que a idade do universo"
+    }
+  }
+}

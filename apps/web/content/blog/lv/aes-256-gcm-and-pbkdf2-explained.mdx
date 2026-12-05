@@ -1,0 +1,34 @@
+---
+title: "AES-256-GCM un PBKDF2: kā darbojas šifrēšana, kas aizsargā jūsu glabātavu"
+description: "Kā jūsu galvenā parole kļūst par atslēgu, kam vajadzīgas 600 000 kārtas un kā AES-256-GCM aizsargā jūsu glabātavu — skaidrojums vienkāršā valodā."
+date: 2026-11-03
+tags: [šifrēšana, drošība, tehniski]
+---
+
+Paroļu pārvaldniekus bieži reklamē ar tādiem saukļiem kā "militāra līmeņa šifrēšana", bet reti paskaidro, ko tas īsti nozīmē. Lūk, kā Open Password aizsargā jūsu glabātavu divos posmos: vispirms tiek izveidota atslēga, un pēc tam glabātava tiek šifrēta.
+
+## 1. posms: galvenās paroles pārvēršana par atslēgu (PBKDF2)
+
+Jūsu galvenā parole netiek izmantota tieši kā šifrēšanas atslēga. Vispirms tā tiek pārvērsta par atslēgu ar algoritmu PBKDF2. PBKDF2 šo darbību apzināti atkārto **daudz reižu**; Open Password lietotnē šis skaits ir **600 000 kārtu**.
+
+Kāpēc tik daudz? Ja uzbrucējs iegūst jūsu glabātavas failu, vienīgais, ko viņš var darīt, ir mēģināt uzminēt jūsu galveno paroli. Ar 600 000 kārtām katram minējumam minējumu skaits, ko uzbrucējs spēj veikt sekundē, krasi samazinās. Savukārt jums, atverot glabātavu, šī aizture ir tik īsa, ka to gandrīz nemana.
+
+<Callout>
+OWASP iesaka vismaz 600 000 kārtu algoritmam PBKDF2-HMAC-SHA256. Kārtas palēnina uzbrukumu, taču tās vienas pašas nespēj glābt vāju galveno paroli — jūsu galvenajai parolei tik un tā jābūt garai.
+</Callout>
+
+## 2. posms: glabātavas šifrēšana (AES-256-GCM)
+
+Ar izveidoto atslēgu glabātava tiek šifrēta, izmantojot **AES-256-GCM**:
+
+- **AES** ir visplašāk izmantotais šifrēšanas standarts pasaulē.
+- **256** ir atslēgas garums (256 biti). Ar mūsdienu tehnoloģijām to nav praktiski iespējams uzlauzt ar brutālu spēku.
+- **GCM** režīms papildus datu šifrēšanai **arī pārbauda, vai tie nav mainīti**. Ja kāds iejaucas šifrētajā glabātavā, tas tiek pamanīts brīdī, kad to atverat.
+
+## Viss notiek jūsu ierīcē
+
+Abi posmi notiek jūsu ierīcē. Uz krātuvi — vai tā būtu jūsu pārlūkprogramma, GitHub vai jūsu pašu serveris — nonāk tikai šifrēti faili. Jūsu galvenā parole nekad nepamet jūsu ierīci un nekur netiek glabāta.
+
+## Kopsavilkums
+
+PBKDF2 padara jūsu galvenās paroles minēšanu lēnu, bet AES-256-GCM padara jūsu glabātavu nelasāmu un aizsargātu pret nepamanītām izmaiņām. Kopā tie nodrošina, ka glabātavu nevar atvērt neviens cits, izņemot jūs.

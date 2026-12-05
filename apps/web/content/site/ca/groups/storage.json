@@ -1,0 +1,127 @@
+{
+  "slug": "storage",
+  "title": "Emmagatzematge",
+  "menuIntro": "Tu tries on viu la teva caixa forta.",
+  "metaTitle": "Tria on es desa la teva caixa forta | Open Password",
+  "metaDescription": "Open Password pot desar la teva caixa forta en aquest navegador, al teu repositori privat de GitHub o GitLab, al teu propi servidor WebDAV com Nextcloud o Synology, o a l'aplicació d'escriptori.",
+  "h1": "Tu tries on viu la teva caixa forta.",
+  "lead": "Triïs el que triïs, només hi arriben fitxers xifrats.",
+  "items": [
+    {
+      "slug": "browser",
+      "title": "En aquest navegador",
+      "short": "No va enlloc. La caixa forta es queda en aquest navegador.",
+      "metaTitle": "Desa la caixa forta al navegador | Open Password",
+      "metaDescription": "Open Password pot desar la teva caixa forta només en aquest navegador. La caixa no s'envia enlloc i roman xifrada al teu dispositiu.",
+      "h1": "La teva caixa forta, només en aquest navegador.",
+      "lead": "L'opció més senzilla: la teva caixa forta no va enlloc i es queda en aquest navegador, xifrada.",
+      "sections": [
+        {
+          "h": "Res per configurar",
+          "p": "No necessites cap compte separat, repositori ni servidor. Un cop instal·les l'extensió i defineixes la contrasenya mestra, la caixa forta es crea en aquest navegador."
+        },
+        {
+          "h": "Per a qui és?",
+          "p": "Si treballes en un sol ordinador i en un sol navegador, aquesta és l'opció més senzilla."
+        },
+        {
+          "h": "Et pots moure més endavant",
+          "p": "Si més endavant vols fer servir la caixa forta en altres dispositius, la pots exportar i canviar a un emmagatzematge diferent."
+        }
+      ],
+      "faq": [
+        [
+          "Una caixa forta al navegador se sincronitza amb altres dispositius?",
+          "Amb aquesta opció la caixa forta es queda només en aquest navegador. Per a diversos dispositius, pots triar un repositori o un servidor WebDAV."
+        ]
+      ]
+    },
+    {
+      "slug": "github-gitlab",
+      "title": "GitHub o GitLab",
+      "short": "Desa-la al teu propi repositori privat.",
+      "metaTitle": "Desa la teva caixa forta de contrasenyes a GitHub o GitLab | Open Password",
+      "metaDescription": "Open Password pot desar la teva caixa forta al teu propi repositori privat de GitHub o GitLab. Només s'envien fitxers xifrats al repositori.",
+      "h1": "La teva caixa forta, al teu propi repositori.",
+      "lead": "Desa la teva caixa forta al teu propi repositori privat de GitHub o GitLab. Només hi van fitxers xifrats.",
+      "sections": [
+        {
+          "h": "Un lloc que ja fas servir",
+          "p": "Molts desenvolupadors ja fan servir GitHub o GitLab. Desar la caixa forta en un repositori privat et permet moure-la entre dispositius sense haver de confiar en un servei separat."
+        },
+        {
+          "h": "Només fitxers xifrats al repositori",
+          "p": "Tot el que s'envia al repositori es xifra primer al teu dispositiu. Fins i tot algú amb accés al repositori no en pot llegir el contingut."
+        },
+        {
+          "h": "Assegura't que el repositori sigui privat",
+          "p": "Tot i que els fitxers estan xifrats, recomanem desar la caixa forta en un repositori privat."
+        }
+      ],
+      "faq": [
+        [
+          "Algú amb accés al repositori pot veure les meves contrasenyes?",
+          "No. Només s'envien al repositori fitxers xifrats amb AES-256-GCM al teu dispositiu."
+        ]
+      ]
+    },
+    {
+      "slug": "webdav",
+      "title": "El teu propi servidor WebDAV",
+      "short": "Al teu propi servidor, com Nextcloud o Synology.",
+      "metaTitle": "Desa la teva caixa forta de contrasenyes a Nextcloud o Synology | Open Password",
+      "metaDescription": "Open Password pot desar la teva caixa forta al teu propi servidor WebDAV, com ara Nextcloud o Synology. Només s'envien fitxers xifrats al servidor.",
+      "h1": "La teva caixa forta, al teu propi servidor.",
+      "lead": "Fes servir el teu propi servidor WebDAV, com Nextcloud o Synology. La teva caixa forta roman totalment sota el teu control.",
+      "sections": [
+        {
+          "h": "Què és WebDAV?",
+          "p": "WebDAV és un estàndard comú per llegir i escriure fitxers en un servidor. Molts sistemes, inclosos Nextcloud i Synology, l'admeten."
+        },
+        {
+          "h": "El teu maquinari, les teves normes",
+          "p": "La teva caixa forta es queda al teu propi servidor, de manera que no depens de la infraestructura d'una tercera empresa."
+        },
+        {
+          "h": "Només fitxers xifrats al servidor",
+          "p": "Fins i tot al teu propi servidor, tot el que s'hi envia es xifra primer al teu dispositiu."
+        }
+      ],
+      "faq": [
+        [
+          "Amb quins servidors WebDAV funciona?",
+          "Servidors que admetin WebDAV, com ara Nextcloud i Synology."
+        ]
+      ]
+    },
+    {
+      "slug": "desktop",
+      "title": "Aplicació d'escriptori",
+      "short": "Desa-la a l'aplicació del teu ordinador.",
+      "metaTitle": "Caixa forta de contrasenyes a l'escriptori | Open Password",
+      "metaDescription": "Open Password pot desar la teva caixa forta a l'aplicació d'escriptori del teu ordinador. La caixa forta roman xifrada al teu dispositiu.",
+      "h1": "La teva caixa forta, al teu ordinador.",
+      "lead": "Desa la teva caixa forta a l'aplicació d'escriptori d'Open Password del teu ordinador.",
+      "sections": [
+        {
+          "h": "Al teu ordinador, xifrada",
+          "p": "L'aplicació d'escriptori desa la teva caixa forta al teu ordinador. Com sempre, la caixa forta es xifra al teu dispositiu."
+        },
+        {
+          "h": "Independent del navegador",
+          "p": "La teva caixa forta no està lligada a un sol navegador. Viu a l'aplicació del teu ordinador."
+        },
+        {
+          "h": "Al costat de les teves altres caixes fortes",
+          "p": "Pots fer servir la teva caixa d'escriptori juntament amb caixes desades en altres emmagatzematges."
+        }
+      ],
+      "faq": [
+        [
+          "Té algun cost l'aplicació d'escriptori?",
+          "No. Open Password és gratuït i de codi obert."
+        ]
+      ]
+    }
+  ]
+}

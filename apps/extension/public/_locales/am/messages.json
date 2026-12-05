@@ -1,0 +1,1153 @@
+{
+  "inlineEdit": {
+    "message": "አርትዕ"
+  },
+  "genLength": {
+    "message": "ርዝመት"
+  },
+  "settingsHeading": {
+    "message": "ቅንብሮች"
+  },
+  "extName": {
+    "message": "Open Password"
+  },
+  "extShortName": {
+    "message": "OpenPW"
+  },
+  "extDescription": {
+    "message": "በደንበኛ በኩል የሚሰራ ዜሮ-እውቀት የይለፍ ቃል አስተዳዳሪ ከGitHub ማመሳሰል እና TOTP ጋር።"
+  },
+  "cmdOpenPopup": {
+    "message": "Open Password ክፈት"
+  },
+  "cmdQuickAutofill": {
+    "message": "በንቁ ትር ውስጥ በራስ-ሰር ሙላ"
+  },
+  "optionsPageTitle": {
+    "message": "Open Password — ቅንብሮች"
+  },
+  "cancel": {
+    "message": "ሰርዝ"
+  },
+  "ok": {
+    "message": "እሺ"
+  },
+  "close": {
+    "message": "ዝጋ"
+  },
+  "closeWithEsc": {
+    "message": "ዝጋ (Esc)"
+  },
+  "show": {
+    "message": "አሳይ"
+  },
+  "hide": {
+    "message": "ደብቅ"
+  },
+  "copy": {
+    "message": "ቅዳ"
+  },
+  "copied": {
+    "message": "ተቀድቷል"
+  },
+  "save": {
+    "message": "አስቀምጥ"
+  },
+  "update": {
+    "message": "አዘምን"
+  },
+  "edit": {
+    "message": "አርትዕ"
+  },
+  "delete": {
+    "message": "ሰርዝ"
+  },
+  "reset": {
+    "message": "ዳግም አስጀምር"
+  },
+  "unlock": {
+    "message": "ክፈት"
+  },
+  "fill": {
+    "message": "ሙላ"
+  },
+  "signIn": {
+    "message": "ግባ"
+  },
+  "useThisPassword": {
+    "message": "ይህን የይለፍ ቃል ተጠቀም"
+  },
+  "regenerate": {
+    "message": "እንደገና ፍጠር"
+  },
+  "excludeAmbiguous": {
+    "message": "ተመሳሳይ የሚመስሉ ቁምፊዎች የሉም"
+  },
+  "passwordStrengthAria": {
+    "message": "የይለፍ ቃል ጥንካሬ: $1"
+  },
+  "strengthVeryWeak": {
+    "message": "በጣም ደካማ"
+  },
+  "strengthWeak": {
+    "message": "ደካማ"
+  },
+  "strengthMedium": {
+    "message": "መካከለኛ"
+  },
+  "strengthStrong": {
+    "message": "ጠንካራ"
+  },
+  "strengthVeryStrong": {
+    "message": "በጣም ጠንካራ"
+  },
+  "entropyBits": {
+    "message": "~$1 ቢት"
+  },
+  "inlineNoFields": {
+    "message": "በዚህ ገጽ ላይ የሚሞላ መስክ አልተገኘም።"
+  },
+  "inlineFilled": {
+    "message": "ተሞልቷል"
+  },
+  "inlineTotpCopied": {
+    "message": "የ2FA ኮድ ወደ ቅንጥብ ሰሌዳ ተቀድቷል"
+  },
+  "inlineUnlockPlaceholder": {
+    "message": "$1 · ክፈት"
+  },
+  "inlineAccountsCount": {
+    "message": "$1 መለያዎች"
+  },
+  "inlineNoUsername": {
+    "message": "(የተጠቃሚ ስም የለም)"
+  },
+  "inlineHideForSession": {
+    "message": "በዚህ ክፍለ ጊዜ ለ $1 አታሳይ"
+  },
+  "inlineOtherAccounts": {
+    "message": "ሌሎች መለያዎች ($1)"
+  },
+  "inlinePasswordUpdated": {
+    "message": "የይለፍ ቃል ተዘምኗል"
+  },
+  "inlineSavedToVault": {
+    "message": "ወደ ካዝና ተቀምጧል"
+  },
+  "inlineUpdatePasswordPrompt": {
+    "message": "የይለፍ ቃሉ ይዘምን?"
+  },
+  "inlineSavePasswordPrompt": {
+    "message": "የይለፍ ቃሉ ይቀመጥ?"
+  },
+  "inlineMasterPwToSave": {
+    "message": "ለማስቀመጥ ዋና የይለፍ ቃል"
+  },
+  "inlineNeverOnSite": {
+    "message": "በዚህ ጣቢያ በጭራሽ"
+  },
+  "inlineNotNow": {
+    "message": "አሁን አይደለም"
+  },
+  "genNoPasswordField": {
+    "message": "የይለፍ ቃል መስክ አልተገኘም።"
+  },
+  "genTitle": {
+    "message": "ጠንካራ የይለፍ ቃል ጥቆማ"
+  },
+  "genSubCopy": {
+    "message": "ይሞላል፣ ወደ ቅንጥብ ሰሌዳ ይቀዳል እና ሲመዘገቡ ያስቀምጣል"
+  },
+  "genSubNoCopy": {
+    "message": "ይሞላል እና ሲመዘገቡ ያስቀምጣል"
+  },
+  "genUsePasswordTitle": {
+    "message": "ይህን የይለፍ ቃል ተጠቀም"
+  },
+  "genFilled": {
+    "message": "ተሞልቷል"
+  },
+  "genFilledAndCopied": {
+    "message": "ተሞልቶ ተቀድቷል"
+  },
+  "genUse": {
+    "message": "ተጠቀም"
+  },
+  "otpClickToFill": {
+    "message": "ለመሙላት ጠቅ ያድርጉ"
+  },
+  "otpNoCodeField": {
+    "message": "በዚህ ገጽ ላይ የኮድ መስክ አልተገኘም።"
+  },
+  "otpFilled": {
+    "message": "ኮዱ ተሞልቷል"
+  },
+  "otpTitle": {
+    "message": "የሁለት ደረጃ ማረጋገጫ ኮድ"
+  },
+  "otpMasterPwToView": {
+    "message": "ኮዱን ለማየት ዋና የይለፍ ቃል"
+  },
+  "pkSavedToVault": {
+    "message": "የመግቢያ ቁልፉ ወደ ካዝና ተቀምጧል"
+  },
+  "pkSignedIn": {
+    "message": "በመግቢያ ቁልፍ ገብተዋል"
+  },
+  "pkSavePrompt": {
+    "message": "የመግቢያ ቁልፉ ይቀመጥ?"
+  },
+  "pkSignInTitle": {
+    "message": "በመግቢያ ቁልፍ ይግቡ"
+  },
+  "pkVaultLocked": {
+    "message": "$1 · ካዝና ተቆልፏል"
+  },
+  "pkMasterPwPlaceholder": {
+    "message": "ዋና የይለፍ ቃል"
+  },
+  "pkSaveDescription": {
+    "message": "የመግቢያ ቁልፉ ተመስጥሮ በካዝናዎ ውስጥ ይቀመጣል እና በሁሉም መሣሪያዎችዎ ላይ ይሰምራል።"
+  },
+  "pkUseAnotherDevice": {
+    "message": "ሌላ መሣሪያ ተጠቀም"
+  },
+  "pkNoPasskeyForSite": {
+    "message": "ለዚህ ጣቢያ በካዝናው ውስጥ የመግቢያ ቁልፍ የለም።"
+  },
+  "pkUseAnotherDeviceOrKey": {
+    "message": "ሌላ መሣሪያ ወይም የደህንነት ቁልፍ ተጠቀም"
+  },
+  "totpSecondsLeft": {
+    "message": "$1 ሰከንዶች ቀርተዋል"
+  },
+  "totpSecondsShort": {
+    "message": "$1 ሰ"
+  },
+  "totpCopyCode": {
+    "message": "የ2FA ኮድ ቅዳ"
+  },
+  "storageLocalTitle": {
+    "message": "ይህ መሣሪያ"
+  },
+  "storageLocalSub": {
+    "message": "ማስመር የለም"
+  },
+  "storageGithubTitle": {
+    "message": "GitHub"
+  },
+  "storageGithubSub": {
+    "message": "የግል ማከማቻ"
+  },
+  "storageGitlabTitle": {
+    "message": "GitLab"
+  },
+  "storageGitlabSub": {
+    "message": "gitlab.com / የራስ አገልጋይ"
+  },
+  "storageWebdavTitle": {
+    "message": "WebDAV"
+  },
+  "storageWebdavSub": {
+    "message": "Nextcloud፣ Synology…"
+  },
+  "storageDesktopTitle": {
+    "message": "ዴስክቶፕ"
+  },
+  "storageDesktopSub": {
+    "message": "ከአካባቢ አገልጋይ ጋር ማስመር"
+  },
+  "storageLocalNotice": {
+    "message": "ካዝናው በዚህ አሳሽ ውስጥ ብቻ ተመስጥሮ ይቀመጣል። ከሌሎች መሣሪያዎች ጋር አይሰምርም፤ የአሳሽ ውሂብን ማጽዳት ካዝናውን ይሰርዛል።"
+  },
+  "storageGithubRepoLabel": {
+    "message": "የግል ማከማቻ"
+  },
+  "storageRepoPlaceholder": {
+    "message": "user/vault"
+  },
+  "storageGithubTokenLabel": {
+    "message": "ዝርዝር ቶከን"
+  },
+  "storageGithubTokenHint": {
+    "message": "Contents: ማንበብ እና መጻፍ"
+  },
+  "storageBranchLabel": {
+    "message": "ቅርንጫፍ"
+  },
+  "storageGitlabUrlLabel": {
+    "message": "የGitLab አድራሻ"
+  },
+  "storageGitlabProjectLabel": {
+    "message": "የግል ፕሮጀክት"
+  },
+  "storageGitlabProjectHint": {
+    "message": "group/project"
+  },
+  "storageGitlabTokenLabel": {
+    "message": "የፕሮጀክት መዳረሻ ቶከን"
+  },
+  "storageGitlabTokenHint": {
+    "message": "የapi ወሰን፣ Developer"
+  },
+  "storageWebdavUrlLabel": {
+    "message": "የአቃፊ አድራሻ"
+  },
+  "storageUsernameLabel": {
+    "message": "የተጠቃሚ ስም"
+  },
+  "storagePasswordLabel": {
+    "message": "የይለፍ ቃል"
+  },
+  "storageWebdavPassHint": {
+    "message": "ከተቻለ የመተግበሪያ ይለፍ ቃል"
+  },
+  "storageDesktopNotice": {
+    "message": "የዴስክቶፕ መተግበሪያው ሲዘጋ በአካባቢው በተመሰጠረ መሸጎጫ መሥራቱን ይቀጥላል፤ ሲከፈት በራስ-ሰር ያሰምራል።"
+  },
+  "storageDesktopUrlLabel": {
+    "message": "የአካባቢ አገልጋይ አድራሻ"
+  },
+  "storageDesktopTokenLabel": {
+    "message": "የማጣመሪያ ቶከን"
+  },
+  "storageOptionalHint": {
+    "message": "አማራጭ"
+  },
+  "storageCurrentBadge": {
+    "message": "የአሁኑ"
+  },
+  "storageOriginDenied": {
+    "message": "ለ $1 የመዳረሻ ፈቃድ አልተሰጠም።"
+  },
+  "storageChangeTitle": {
+    "message": "ማከማቻ ቀይር"
+  },
+  "storageCurrentLabel": {
+    "message": "የአሁኑ:"
+  },
+  "storageMoveConfirmTitle": {
+    "message": "ካዝናውን ወደ $1 ማዛወር?"
+  },
+  "storageMoveLocalMsg": {
+    "message": "ማስመር ይጠፋል፤ ካዝናው በዚህ መሣሪያ ላይ ብቻ ይቀራል። በአሮጌው ማከማቻ ያለው የተመሰጠረ ቅጂ አይሰረዝም።"
+  },
+  "storageMoveRemoteMsg": {
+    "message": "ሁሉም የተመሰጠሩ ግቤቶች ወደ አዲሱ ማከማቻ ይሰቀላሉ። አሮጌው ቅጂ አይሰረዝም፤ ሌሎች መሣሪያዎችዎን ከአዲሱ ማከማቻ ጋር ማገናኘት ያስፈልግዎታል።"
+  },
+  "storageMoveAction": {
+    "message": "አንቀሳቅስ"
+  },
+  "storageMasterPwHint": {
+    "message": "ለማረጋገጥ"
+  },
+  "storageMoving": {
+    "message": "በማንቀሳቀስ ላይ…"
+  },
+  "storageMoveButton": {
+    "message": "ካዝናውን አንቀሳቅስ"
+  },
+  "resetDeviceTitle": {
+    "message": "ይህ መሣሪያ ዳግም ይጀመር?"
+  },
+  "resetDeviceMsg": {
+    "message": "በዚህ መሣሪያ ያለው የአካባቢ መሸጎጫ እና ቅንብሮች ይሰረዛሉ። በሩቅ ማከማቻ ያለው ካዝና አይነካም፤ በተመሳሳይ ቅንብሮች እና ዋና የይለፍ ቃል እንደገና መገናኘት ይችላሉ።"
+  },
+  "vaultLocked": {
+    "message": "ካዝና ተቆልፏል"
+  },
+  "desktopOnline": {
+    "message": "● የዴስክቶፕ አገልጋይ ተገናኝቷል"
+  },
+  "desktopOffline": {
+    "message": "○ ዴስክቶፕ ከመስመር ውጭ (የአካባቢ መሸጎጫ)"
+  },
+  "derivingKey": {
+    "message": "ቁልፍ በመፍጠር ላይ (600,000 የPBKDF2 ዙሮች)…"
+  },
+  "resetThisDevice": {
+    "message": "ይህን መሣሪያ ዳግም አስጀምር"
+  },
+  "setupPasswordsMismatch": {
+    "message": "የይለፍ ቃላቱ አይዛመዱም።"
+  },
+  "setupZeroKnowledge": {
+    "message": "ዜሮ-እውቀት የይለፍ ቃል አቀናባሪ"
+  },
+  "setupStorageLocation": {
+    "message": "የማከማቻ ቦታ"
+  },
+  "setupCryptoNote": {
+    "message": "ሁሉም ውሂብ በመሣሪያዎ ላይ ይመሰጠራል።"
+  },
+  "setupTitle": {
+    "message": "የ $1 ማዋቀር"
+  },
+  "setupNewVault": {
+    "message": "አዲስ ካዝና"
+  },
+  "setupExistingVault": {
+    "message": "ያለ ካዝና"
+  },
+  "setupMasterPwHint": {
+    "message": "ቢያንስ 12 ቁምፊዎች"
+  },
+  "setupMasterPwConfirm": {
+    "message": "ዋና የይለፍ ቃል (ድገም)"
+  },
+  "setupMasterPwWarning": {
+    "message": "ዋና የይለፍ ቃልዎ ወደየትም አይላክም እና መልሶ ማግኘት አይቻልም። ከረሱት ውሂብዎን መድረስ አይችሉም።"
+  },
+  "setupDerivingKey": {
+    "message": "ቁልፍ በመፍጠር ላይ…"
+  },
+  "setupCreateVault": {
+    "message": "ካዝና ፍጠር"
+  },
+  "setupConnectVault": {
+    "message": "ከካዝና ጋር ተገናኝ"
+  },
+  "healthTitle": {
+    "message": "የይለፍ ቃል ጤና"
+  },
+  "healthAnalyzedCount": {
+    "message": "$1 ግቤቶች ተተንትነዋል"
+  },
+  "healthWeakTitle": {
+    "message": "ደካማ የይለፍ ቃላት ($1)"
+  },
+  "healthNoWeak": {
+    "message": "ደካማ የይለፍ ቃላት አልተገኙም።"
+  },
+  "healthReusedTitle": {
+    "message": "በድጋሚ ጥቅም ላይ የዋሉ ($1 ቡድኖች)"
+  },
+  "healthNoReused": {
+    "message": "ሁሉም የይለፍ ቃላት ልዩ ናቸው።"
+  },
+  "healthReusedGroupCount": {
+    "message": "$1 መለያዎች ተመሳሳይ የይለፍ ቃል ይጠቀማሉ"
+  },
+  "healthMissing2faTitle": {
+    "message": "2FA የሌላቸው ($1)"
+  },
+  "healthNoMissing2fa": {
+    "message": "ሁሉም መለያዎች 2FA ወይም የመግቢያ ቁልፍ አላቸው።"
+  },
+  "healthEditArrow": {
+    "message": "አርትዕ →"
+  },
+  "editorNotTotpQr": {
+    "message": "የተገኘው QR ኮድ የ2FA (otpauth) ኮድ አይደለም።"
+  },
+  "editorNoActiveTab": {
+    "message": "ንቁ ትር አልተገኘም።"
+  },
+  "editorTitlePlaceholder": {
+    "message": "ርዕስ"
+  },
+  "editorRemoveFavorite": {
+    "message": "ከተወዳጆች አስወግድ"
+  },
+  "editorAddFavorite": {
+    "message": "ወደ ተወዳጆች አክል"
+  },
+  "editorUsernameLabel": {
+    "message": "የተጠቃሚ ስም"
+  },
+  "editorGeneratePassword": {
+    "message": "የይለፍ ቃል ፍጠር"
+  },
+  "editorWebsitesLabel": {
+    "message": "ድር ጣቢያዎች"
+  },
+  "editorWebsitesHint": {
+    "message": "በአንድ መስመር አንድ አድራሻ"
+  },
+  "editorTotpLabel": {
+    "message": "የሁለት ደረጃ ማረጋገጫ"
+  },
+  "editorTotpHint": {
+    "message": "otpauth:// ወይም Base32"
+  },
+  "editorScanQrScreen": {
+    "message": "QRን ከማያ ገጹ ቃኝ"
+  },
+  "editorScanQrPage": {
+    "message": "በገጹ ላይ ያለውን QR ኮድ ቃኝ"
+  },
+  "editorPickQrPage": {
+    "message": "ወይም በገጹ ላይ QRን ምረጥ / በዙሪያው ቦታ ሳል"
+  },
+  "editorNotesLabel": {
+    "message": "ማስታወሻዎች"
+  },
+  "editorAddToVault": {
+    "message": "ወደ ካዝና አክል"
+  },
+  "filterAll": {
+    "message": "ሁሉም ግቤቶች"
+  },
+  "filterFav": {
+    "message": "ተወዳጆች"
+  },
+  "filterTotp": {
+    "message": "የሁለት ደረጃ ማረጋገጫ"
+  },
+  "filterTrash": {
+    "message": "መጣያ"
+  },
+  "sortUpdated": {
+    "message": "በቅርብ የተዘመነ"
+  },
+  "sortTitle": {
+    "message": "በስም"
+  },
+  "sortCreated": {
+    "message": "የተፈጠረበት"
+  },
+  "relJustNow": {
+    "message": "አሁን"
+  },
+  "detailRestore": {
+    "message": "መልስ"
+  },
+  "detailPermanentDelete": {
+    "message": "እስከመጨረሻው ሰርዝ"
+  },
+  "detailMore": {
+    "message": "ተጨማሪ"
+  },
+  "detailCopyPassword": {
+    "message": "የይለፍ ቃል ቅዳ"
+  },
+  "detailUsername": {
+    "message": "የተጠቃሚ ስም"
+  },
+  "detailPasskey": {
+    "message": "የመግቢያ ቁልፍ"
+  },
+  "detailTotp": {
+    "message": "የአንድ ጊዜ ኮድ"
+  },
+  "detailPasswordStrength": {
+    "message": "የይለፍ ቃል ጥንካሬ"
+  },
+  "detailWebsite": {
+    "message": "ድር ጣቢያ"
+  },
+  "detailOpenInNewTab": {
+    "message": "በአዲስ ትር ክፈት"
+  },
+  "detailPasswordHistory": {
+    "message": "የይለፍ ቃል ታሪክ ($1)"
+  },
+  "detailClickToCopy": {
+    "message": "ለመቅዳት ጠቅ ያድርጉ"
+  },
+  "detailLastModified": {
+    "message": "ለመጨረሻ ጊዜ የተቀየረ"
+  },
+  "detailCreated": {
+    "message": "የተፈጠረ"
+  },
+  "vaultDeletePermanentTitle": {
+    "message": "\"$1\"ን እስከመጨረሻው ይሰረዝ?"
+  },
+  "vaultMoveToTrashTitle": {
+    "message": "\"$1\"ን ወደ መጣያ ይዛወር?"
+  },
+  "vaultDeletePermanentMsg": {
+    "message": "ግቤቱ እስከመጨረሻው ይሰረዛል። ይህ እርምጃ ሊቀለበስ አይችልም።"
+  },
+  "vaultMoveToTrashMsg": {
+    "message": "ግቤቱ ወደ መጣያ ይወሰዳል፤ በኋላ መመለስ ወይም እስከመጨረሻው መሰረዝ ይችላሉ።"
+  },
+  "vaultMoveToTrashAction": {
+    "message": "ወደ መጣያ ውሰድ"
+  },
+  "ctxFillPage": {
+    "message": "በገጹ ላይ ሙላ"
+  },
+  "ctxCopyUsername": {
+    "message": "የተጠቃሚ ስም ቅዳ"
+  },
+  "ctxCopyTotp": {
+    "message": "የ2FA ኮድ ቅዳ"
+  },
+  "ctxOpenSite": {
+    "message": "ጣቢያውን ክፈት"
+  },
+  "vaultNewEntry": {
+    "message": "አዲስ ግቤት"
+  },
+  "vaultSearchPlaceholder": {
+    "message": "ግቤቶችን ፈልግ"
+  },
+  "vaultMenu": {
+    "message": "ምናሌ"
+  },
+  "vaultDesktopConnected": {
+    "message": "ዴስክቶፕ ተገናኝቷል"
+  },
+  "vaultLastSync": {
+    "message": "የመጨረሻ ማስመር $1"
+  },
+  "vaultNotSyncedYet": {
+    "message": "ገና አልሰመረም"
+  },
+  "vaultSyncNow": {
+    "message": "አሁን አስምር"
+  },
+  "vaultLock": {
+    "message": "ቆልፍ"
+  },
+  "vaultSettings": {
+    "message": "ቅንብሮች"
+  },
+  "vaultAutoSubmit": {
+    "message": "ከሞላ በኋላ በራስ-ሰር አስገባ"
+  },
+  "vaultFilterAria": {
+    "message": "ማጣሪያ"
+  },
+  "vaultTagsGroup": {
+    "message": "መለያዎች"
+  },
+  "vaultSortAria": {
+    "message": "ደርድር"
+  },
+  "vaultSortTitle": {
+    "message": "ደርድር: $1"
+  },
+  "vaultForThisSite": {
+    "message": "ለዚህ ጣቢያ"
+  },
+  "vaultResultsCount": {
+    "message": "ውጤቶች · $1"
+  },
+  "vaultNoMatches": {
+    "message": "የሚዛመዱ ግቤቶች የሉም"
+  },
+  "vaultNoEntries": {
+    "message": "እስካሁን ግቤቶች የሉም"
+  },
+  "vaultTabGenerator": {
+    "message": "የይለፍ ቃል ፍጠር"
+  },
+  "vaultTabSecurity": {
+    "message": "ደህንነት"
+  },
+  "vaultGenSubtitle": {
+    "message": "በመሣሪያዎ ላይ በክሪፕቶግራፊ ዘፈቀደነት የተፈጠረ"
+  },
+  "vaultSelectEntry": {
+    "message": "ግቤት ይምረጡ"
+  },
+  "vaultOrAddNew": {
+    "message": "ወይም በ+ አዲስ ያክሉ"
+  },
+  "optionsCloseTab": {
+    "message": "ትሩን ዝጋ"
+  },
+  "settingsBackToVault": {
+    "message": "← ወደ ካዝና ተመለስ"
+  },
+  "settingsTabGeneral": {
+    "message": "አጠቃላይ"
+  },
+  "settingsTabSecurity": {
+    "message": "ደህንነት"
+  },
+  "settingsTabImport": {
+    "message": "አስመጣ"
+  },
+  "settingsTabExport": {
+    "message": "ላክ"
+  },
+  "settingsTabStorage": {
+    "message": "ማከማቻ"
+  },
+  "settingsTabDevice": {
+    "message": "መሣሪያ"
+  },
+  "autoLockNever": {
+    "message": "እስኪቆለፍ ድረስ (ጠፍቷል)"
+  },
+  "autoLock1m": {
+    "message": "1 ደቂቃ"
+  },
+  "autoLock5m": {
+    "message": "5 ደቂቃዎች"
+  },
+  "autoLock15m": {
+    "message": "15 ደቂቃዎች"
+  },
+  "autoLock30m": {
+    "message": "30 ደቂቃዎች"
+  },
+  "autoLock60m": {
+    "message": "60 ደቂቃዎች"
+  },
+  "clipOff": {
+    "message": "ጠፍቷል"
+  },
+  "clip15s": {
+    "message": "15 ሰከንዶች"
+  },
+  "clip30s": {
+    "message": "30 ሰከንዶች"
+  },
+  "clip60s": {
+    "message": "60 ሰከንዶች"
+  },
+  "settingsImportEmpty": {
+    "message": "በፋይሉ ውስጥ የሚመጡ ግቤቶች አልተገኙም።"
+  },
+  "settingsImportSuccess": {
+    "message": "$1 ግቤቶች በተሳካ ሁኔታ ገብተዋል።"
+  },
+  "settingsNewPwTooShort": {
+    "message": "አዲሱ ዋና የይለፍ ቃል ቢያንስ 12 ቁምፊዎች መሆን አለበት።"
+  },
+  "settingsNewPwMismatch": {
+    "message": "አዲሶቹ የይለፍ ቃላት አይዛመዱም።"
+  },
+  "settingsRekeySuccess": {
+    "message": "ዋና የይለፍ ቃሉ ተዘምኗል፣ ካዝናውም እንደገና ተመስጥሯል።"
+  },
+  "settingsResetMsg": {
+    "message": "በአሳሹ ያለው የተመሰጠረ መሸጎጫ እና ክፍለ-ጊዜ ይጸዳሉ። በሩቅ ማከማቻ (GitHub፣ GitLab፣ WebDAV ወይም ዴስክቶፕ) ያለው ካዝና አይሰረዝም፤ የአካባቢ ካዝና ከሆነ ግቤቶቹ እስከመጨረሻው ይሰረዛሉ።"
+  },
+  "settingsResetConfirm": {
+    "message": "መሣሪያውን ዳግም አስጀምር"
+  },
+  "settingsLocalVault": {
+    "message": "የአካባቢ ካዝና"
+  },
+  "settingsTheme": {
+    "message": "ገጽታ"
+  },
+  "settingsThemeAuto": {
+    "message": "ራስ-ሰር"
+  },
+  "settingsThemeDark": {
+    "message": "ጨለማ"
+  },
+  "settingsThemeLight": {
+    "message": "ብርሃን"
+  },
+  "settingsAutofill": {
+    "message": "በራስ-ሰር መሙላት"
+  },
+  "settingsLoginAutofillTitle": {
+    "message": "የመግቢያ መረጃ ሙላ"
+  },
+  "settingsLoginAutofillDesc": {
+    "message": "በገጹ ላይ ባለው ካርድ የተቀመጡ የተጠቃሚ ስሞችንና የይለፍ ቃላትን በፍጥነት ይሙሉ።"
+  },
+  "settingsOtpAutofillTitle": {
+    "message": "2FA (TOTP) ሙላ"
+  },
+  "settingsOtpAutofillDesc": {
+    "message": "በሁለት ደረጃ ማረጋገጫ መስኮች የአንድ ጊዜ ኮዶችን በራስ-ሰር ጠቁም።"
+  },
+  "settingsAutoCopyTotpTitle": {
+    "message": "የ2FA ኮድ በራስ-ሰር ቅዳ"
+  },
+  "settingsAutoCopyTotpDesc": {
+    "message": "መግቢያውን ከሞሉ በኋላ የ2FA ኮድ ካለ ወደ ቅንጥብ ሰሌዳ ይቅዱ።"
+  },
+  "settingsAutoSubmitDesc": {
+    "message": "የተጠቃሚ ስምና የይለፍ ቃል ከሞላ በኋላ የመግቢያ አዝራሩን በራስ-ሰር ተጫን።"
+  },
+  "settingsAutoSave": {
+    "message": "በራስ-ሰር ማስቀመጥ"
+  },
+  "settingsPromptAutoSaveTitle": {
+    "message": "የማስቀመጥና የማዘመን ጥያቄ አሳይ"
+  },
+  "settingsPromptAutoSaveDesc": {
+    "message": "አዲስ መግቢያ ወይም የይለፍ ቃል ለውጥ ሲገኝ ወደ ካዝና ለማስቀመጥ ጠይቅ።"
+  },
+  "settingsAutoSuggest": {
+    "message": "የይለፍ ቃል ጥቆማዎች"
+  },
+  "settingsSuggestPasswordsTitle": {
+    "message": "በምዝገባ ቅጾች ላይ የይለፍ ቃል ጠቁም"
+  },
+  "settingsSuggestPasswordsDesc": {
+    "message": "በአዲስ የይለፍ ቃል መስኮች ላይ የጠንካራ የይለፍ ቃል ፈጣሪ ካርድ አሳይ።"
+  },
+  "settingsCopyGeneratedTitle": {
+    "message": "የተፈጠረውን የይለፍ ቃል ቅዳ"
+  },
+  "settingsCopyGeneratedDesc": {
+    "message": "የገጹ ፈጣሪ የሞላቸውን የይለፍ ቃላት በራስ-ሰር ወደ ቅንጥብ ሰሌዳ ቅዳ።"
+  },
+  "settingsPasskeys": {
+    "message": "የመግቢያ ቁልፎች"
+  },
+  "settingsSavePasskeysTitle": {
+    "message": "የመግቢያ ቁልፎችን አስቀምጥ"
+  },
+  "settingsSavePasskeysDesc": {
+    "message": "ድር ጣቢያ አዲስ የመግቢያ ቁልፍ ለመፍጠር ሲፈልግ ወደ ካዝና ለማስቀመጥ አቅርብ።"
+  },
+  "settingsAuthPasskeysTitle": {
+    "message": "በመግቢያ ቁልፍ ግባ"
+  },
+  "settingsAuthPasskeysDesc": {
+    "message": "በተቀመጡ የመግቢያ ቁልፎች በአንድ ጠቅታ ማረጋገጫ አቅርብ።"
+  },
+  "settingsAppearance": {
+    "message": "መልክ"
+  },
+  "settingsShowFaviconsTitle": {
+    "message": "የጣቢያ አዶዎችን (favicon) አሳይ"
+  },
+  "settingsShowFaviconsDesc": {
+    "message": "የጣቢያ አዶዎችን ከአሳሹ የአካባቢ መሸጎጫ አሳይ።"
+  },
+  "settingsPauseListTitle": {
+    "message": "የማቆሚያ ዝርዝር"
+  },
+  "settingsPauseListSub": {
+    "message": "በራስ-ሰር መሙላት፣ ጥቆማዎች እና በራስ-ሰር ማስቀመጥ የማይሠሩባቸው ጎራዎች"
+  },
+  "settingsPauseDomainPlaceholder": {
+    "message": "https://example.com"
+  },
+  "settingsAddDomain": {
+    "message": "ጎራ አክል"
+  },
+  "settingsRemoveHostAria": {
+    "message": "$1ን አስወግድ"
+  },
+  "settingsShortcuts": {
+    "message": "የቁልፍ ሰሌዳ አቋራጮች"
+  },
+  "settingsShortcutUnassigned": {
+    "message": "አልተመደበም"
+  },
+  "settingsConfigureShortcuts": {
+    "message": "አቋራጮችን አዋቅር"
+  },
+  "settingsAutoLock": {
+    "message": "በራስ-ሰር መቆለፍ"
+  },
+  "settingsAutoLockOffDesc": {
+    "message": "እስኪቆልፉት ድረስ ካዝናው ክፍት ሆኖ ይቆያል (አሳሹ ቢዘጋም)።"
+  },
+  "settingsAutoLockOnDesc": {
+    "message": "ከተቀመጠው የእንቅስቃሴ-አልባ ጊዜ በኋላ ካዝናው በራስ-ሰር ይቆለፋል።"
+  },
+  "settingsAutoLockAria": {
+    "message": "እስከ ራስ-ሰር መቆለፊያ ያለው ጊዜ"
+  },
+  "settingsClipboardClear": {
+    "message": "ቅንጥብ ሰሌዳን በራስ-ሰር አጽዳ"
+  },
+  "settingsClipboardClearDesc": {
+    "message": "የተቀዱ የይለፍ ቃላት ወይም የTOTP ኮዶች ጊዜው ሲያበቃ ከቅንጥብ ሰሌዳ ይወገዳሉ።"
+  },
+  "settingsClipboardClearAria": {
+    "message": "ቅንጥብ ሰሌዳ የሚጸዳበት ጊዜ"
+  },
+  "settingsChangeMasterPw": {
+    "message": "ዋና የይለፍ ቃል ቀይር"
+  },
+  "settingsCurrentMasterPw": {
+    "message": "የአሁኑ ዋና የይለፍ ቃል"
+  },
+  "settingsNewMasterPw": {
+    "message": "አዲስ ዋና የይለፍ ቃል"
+  },
+  "settingsNewPwRepeat": {
+    "message": "አዲስ የይለፍ ቃል (ድገም)"
+  },
+  "settingsImportTitle": {
+    "message": "ከሌላ የይለፍ ቃል አቀናባሪ አስመጣ"
+  },
+  "settingsImportDesc": {
+    "message": "የProton Pass (CSV ወይም ያልተመሰጠረ JSON)፣ Bitwarden፣ Chrome / Edge ወይም Open Password የመላኪያ ፋይል ይምረጡ። የTOTP ኮዶችና መለያዎች በራስ-ሰር ይመጣሉ።"
+  },
+  "settingsChooseFile": {
+    "message": "ፋይል ምረጥ (.csv / .json)"
+  },
+  "settingsExportTitle": {
+    "message": "ካዝና ላክ ($1 ግቤቶች)"
+  },
+  "settingsExportDesc": {
+    "message": "ሁሉም ግቤቶች ያልተመሰጠረ CSV ወይም JSON ፋይል ሆነው ይወርዳሉ። ፋይሉን ደህንነቱ በተጠበቀ ቦታ ያስቀምጡ።"
+  },
+  "settingsDownloadCsv": {
+    "message": "እንደ CSV አውርድ"
+  },
+  "settingsDownloadJson": {
+    "message": "እንደ JSON አውርድ"
+  },
+  "settingsStorageSyncTitle": {
+    "message": "ማከማቻ እና ማስመር"
+  },
+  "settingsStorageSyncDesc": {
+    "message": "ካዝናውን ወደ GitHub፣ GitLab፣ WebDAV፣ ዴስክቶፕ ወይም የአካባቢ ማከማቻ ማንቀሳቀስ ይችላሉ።"
+  },
+  "settingsDangerZone": {
+    "message": "አደገኛ ክፍል"
+  },
+  "settingsResetDesc": {
+    "message": "በአሳሹ ያለውን የአካባቢ መሸጎጫ እና የተቀመጠ ውቅር ያጸዳል።"
+  },
+  "errMasterPwMin": {
+    "message": "ዋና የይለፍ ቃል ቢያንስ 12 ቁምፊዎች መሆን አለበት።"
+  },
+  "errLocalOnlyNew": {
+    "message": "\"ይህ መሣሪያ\" አማራጭ አዲስ ካዝና ሲፈጠር ብቻ መጠቀም ይቻላል።"
+  },
+  "errNoWriteAccess": {
+    "message": "ይህ መለያ በማከማቻው ላይ የመጻፍ ፈቃድ የለውም።"
+  },
+  "errNoWriteAccessNew": {
+    "message": "ይህ መለያ በአዲሱ ማከማቻ ላይ የመጻፍ ፈቃድ የለውም።"
+  },
+  "errTargetVaultExists": {
+    "message": "በተመረጠው ማከማቻ ውስጥ ካዝና አስቀድሞ አለ። ባዶ ማከማቻ ወይም አቃፊ ይምረጡ።"
+  },
+  "errEntryNotFound": {
+    "message": "ግቤቱ አልተገኘም።"
+  },
+  "errTabUrlReadFailed": {
+    "message": "የትሩን አድራሻ ማንበብ አልተቻለም። ገጹን አድሰው እንደገና ይሞክሩ።"
+  },
+  "errEntrySiteMismatch": {
+    "message": "ይህ ግቤት ከአሁኑ ጣቢያ አድራሻ ጋር አይዛመድም።"
+  },
+  "errHttpsOnlyAutofill": {
+    "message": "ለደህንነት ሲባል በራስ-ሰር መሙላት የሚሠራው በHTTPS ገጾች ላይ ብቻ ነው።"
+  },
+  "errPasskeyNotFound": {
+    "message": "የመግቢያ ቁልፉ አልተገኘም።"
+  },
+  "errPasskeyNotAllowed": {
+    "message": "ይህ የመግቢያ ቁልፍ በጣቢያው የተፈቀደ ዝርዝር ውስጥ የለም።"
+  },
+  "errPageNotAutofillable": {
+    "message": "በዚህ ገጽ ላይ መሙላት አይቻልም።"
+  },
+  "errAutoLockRange": {
+    "message": "0 (ጠፍቷል) ወይም ከ1 እስከ 240 ደቂቃዎች መሆን አለበት።"
+  },
+  "errClipboardRange": {
+    "message": "0 (ጠፍቷል) ወይም ከ10 እስከ 300 ሰከንዶች መሆን አለበት።"
+  },
+  "errInvalidDomain": {
+    "message": "ትክክለኛ ጎራ ያስገቡ (ለምሳሌ example.com)።"
+  },
+  "errEntryNoTotp": {
+    "message": "ይህ ግቤት 2FA የለውም።"
+  },
+  "errQrNotFoundInArea": {
+    "message": "በተመረጠው ቦታ QR ኮድ አልተገኘም።"
+  },
+  "errQrCaptureFailed": {
+    "message": "ቅጽበታዊ ገጽ እይታ ማንሳት አልተቻለም። የቅጥያውን አዶ ጠቅ አድርገው እንደገና ይሞክሩ።"
+  },
+  "errQrVisibleCaptureFailed": {
+    "message": "የዚህን ገጽ ቅጽበታዊ እይታ ማንሳት አልተቻለም። (በChrome ውስጣዊ ገጾች ላይ አይሠራም።)"
+  },
+  "errQrInvalidImageData": {
+    "message": "የቅጽበታዊ እይታ ውሂብ ልክ አይደለም።"
+  },
+  "errBackgroundNoResponse": {
+    "message": "ከዳራ አገልግሎቱ ምላሽ አልተገኘም።"
+  },
+  "qrPickerTip": {
+    "message": "QR ኮዱን ጠቅ ያድርጉ ወይም ቦታ ይምረጡ · ለመሰረዝ Esc"
+  },
+  "vaultDefaultName": {
+    "message": "የግል"
+  },
+  "errVaultDefaultRemove": {
+    "message": "የመጀመሪያው ካዝና ሊወገድ የሚችለው መሣሪያውን ዳግም በማስጀመር ብቻ ነው።"
+  },
+  "vaultsTitle": {
+    "message": "ካዝናዎች"
+  },
+  "vaultsAdd": {
+    "message": "ካዝና አክል"
+  },
+  "vaultsAddHint": {
+    "message": "ሌላ ካዝና ያገናኙ፣ ለምሳሌ በተመሳሳይ ማከማቻ የሚጋራ የቡድን ካዝና።"
+  },
+  "vaultsNamePlaceholder": {
+    "message": "የካዝና ስም፣ ለምሳሌ ቡድን"
+  },
+  "vaultsRemove": {
+    "message": "ከዚህ መሣሪያ አስወግድ"
+  },
+  "vaultsRemoveConfirm": {
+    "message": "“$NAME$” ከዚህ መሣሪያ ይወገድ? በማከማቻው ያለው ውሂብ አይሰረዝም።",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "vaultsRename": {
+    "message": "እንደገና ሰይም"
+  },
+  "vaultsNotSetUp": {
+    "message": "አልተዋቀረም"
+  },
+  "vaultsCancelAdd": {
+    "message": "ይቅር"
+  },
+  "vaultsActive": {
+    "message": "ንቁ"
+  },
+  "settingsKeepVaultsTitle": {
+    "message": "በሁሉም ካዝናዎች ፈልግ"
+  },
+  "settingsKeepVaultsDesc": {
+    "message": "ካዝና ሲቀይሩ ሌሎቹ ክፍት ሆነው ይቆያሉ፣ መግቢያዎችም ከሁሉም ክፍት ካዝናዎች ይሞላሉ።"
+  },
+  "inlineSaveLogin": {
+    "message": "መግቢያ አስቀምጥ"
+  },
+  "inlineUpdateLogin": {
+    "message": "መግቢያ አዘምን"
+  },
+  "inlineVault": {
+    "message": "ካዝና"
+  },
+  "inlinePasswordLabel": {
+    "message": "የይለፍ ቃል"
+  },
+  "inlineMoreOptions": {
+    "message": "ተጨማሪ አማራጮች"
+  },
+  "vaultsAll": {
+    "message": "ሁሉም"
+  },
+  "vaultsOpen": {
+    "message": "ክፍት"
+  },
+  "vaultsLocked": {
+    "message": "የተቆለፈ"
+  },
+  "vaultsCount": {
+    "message": "$1 ንጥሎች"
+  },
+  "vaultsSwitchTo": {
+    "message": "ቀይር"
+  },
+  "vaultsSettingsDesc": {
+    "message": "ከዚህ መሣሪያ ጋር የተገናኙ ካዝናዎች። ሌላ ካልመረጡ አዲስ ንጥሎች ወደ ነባሪው ካዝና ይሄዳሉ። እያንዳንዱ ካዝና የራሱ ማከማቻና ዋና የይለፍ ቃል አለው፤ ሌሎች ቅንብሮች ሁሉ የጋራ ናቸው።"
+  },
+  "vaultsBehavior": {
+    "message": "ባህሪ"
+  },
+  "vaultsCountDevice": {
+    "message": "በዚህ መሣሪያ ላይ $1 ካዝናዎች"
+  },
+  "vaultsDefault": {
+    "message": "ነባሪ"
+  },
+  "vaultsMakeDefault": {
+    "message": "ነባሪ አድርግ"
+  },
+  "pkSaveTo": {
+    "message": "የመግቢያ ቁልፍ አስቀምጥ"
+  },
+  "inlineAccount": {
+    "message": "መለያ"
+  },
+  "inlineSite": {
+    "message": "ጣቢያ"
+  },
+  "detailEmail": {
+    "message": "ኢሜይል"
+  },
+  "editorPasskeysLabel": {
+    "message": "የመግቢያ ቁልፎች"
+  },
+  "editorPasskeysHint": {
+    "message": "ማስወገዱ ሲያስቀምጡ ተግባራዊ ይሆናል። ለማከል ጣቢያውን ከፍተው በመለያ ቅንብሮች ውስጥ የመግቢያ ቁልፍ ይፍጠሩ፤ እዚህ በራስ-ሰር ይቀመጣል።"
+  },
+  "editorPasskeysEmpty": {
+    "message": "ለዚህ መለያ የመግቢያ ቁልፍ የለም"
+  },
+  "editorPasskeyRemove": {
+    "message": "የመግቢያ ቁልፍ አስወግድ"
+  },
+  "editorPasskeyRemoveMsg": {
+    "message": "ይህ የመግቢያ ቁልፍ ከአሁን በኋላ በOpen Password ለ$1 አይሠራም። ከጣቢያው የመለያ ቅንብሮችም ያስወግዱት።"
+  },
+  "editorPasskeyAdd": {
+    "message": "የመግቢያ ቁልፍ ለማከል ጣቢያውን ክፈት"
+  },
+  "emptyVaultTitle": {
+    "message": "ካዝናውን ባዶ አድርግ"
+  },
+  "emptyVaultDesc": {
+    "message": "መጣያን ጨምሮ በካዝናው ያሉትን ሁሉንም ንጥሎች እስከመጨረሻው ይሰርዛል። የሰመረው ማከማቻም ባዶ ይሆናል።"
+  },
+  "emptyVaultButton": {
+    "message": "ባዶ አድርግ…"
+  },
+  "emptyStepWarn": {
+    "message": "ማስጠንቀቂያ"
+  },
+  "emptyStepName": {
+    "message": "የካዝና ስም"
+  },
+  "emptyStepPassword": {
+    "message": "ዋና የይለፍ ቃል"
+  },
+  "emptyWarn1": {
+    "message": "በዚህ ካዝና ውስጥ ያሉ ሁሉም መግቢያዎች፣ ማስታወሻዎች፣ የ2FA ኮዶች እና የመግቢያ ቁልፎች እስከመጨረሻው ይሰረዛሉ።"
+  },
+  "emptyWarn2": {
+    "message": "ስረዛው ከማከማቻው ጋር ይሰምራል፣ ስለዚህ ሌሎች መሣሪያዎችና የቡድን አባላትም እነዚህን ንጥሎች ያጣሉ።"
+  },
+  "emptyWarn3": {
+    "message": "ይህ ሊቀለበስ አይችልም። የሚያስፈልግዎ ነገር ሊኖር ከቻለ መጀመሪያ ምትኬ ይላኩ።"
+  },
+  "emptyTypeName": {
+    "message": "ለመቀጠል የካዝናውን ስም ይተይቡ: $1"
+  },
+  "emptyEnterPassword": {
+    "message": "ለማረጋገጥ የ$1 ዋና የይለፍ ቃል ያስገቡ።"
+  },
+  "emptyNext": {
+    "message": "ቀጣይ"
+  },
+  "emptyConfirm": {
+    "message": "ካዝናውን ባዶ አድርግ"
+  },
+  "emptyNameMismatch": {
+    "message": "የካዝናው ስም አይዛመድም።"
+  },
+  "emptyVaultDone": {
+    "message": "ካዝናው ባዶ ሆኗል።"
+  },
+  "settingsRefreshFavicons": {
+    "message": "የጣቢያ አዶዎችን አድስ"
+  },
+  "settingsRefreshFaviconsDesc": {
+    "message": "የጣቢያ አዶዎችን እንደገና ይጭናል። አዶዎቹ ከChrome መሸጎጫ ይመጣሉ፤ አሁንም ካልታየ ጣቢያውን አንድ ጊዜ ይጎብኙ።"
+  },
+  "settingsFaviconsRefreshed": {
+    "message": "የጣቢያ አዶዎች ታድሰዋል።"
+  },
+  "settingsLanguage": {
+    "message": "ቋንቋ"
+  },
+  "settingsLanguageDesc": {
+    "message": "የቅጥያው በይነገጽ ቋንቋ።"
+  },
+  "settingsLanguageAuto": {
+    "message": "ራስ-ሰር (የአሳሽ ቋንቋ)"
+  }
+}

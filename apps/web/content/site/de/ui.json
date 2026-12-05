@@ -1,0 +1,135 @@
+{
+  "site": {
+    "description": "Open Password ist ein kostenloser, quelloffener Passwort-Manager. Er verschlüsselt Passwörter, Passkeys und 2FA-Codes auf Ihrem Gerät. Es gibt keinen Server und kein Konto."
+  },
+  "common": {
+    "download": "Kostenlos herunterladen",
+    "downloadShort": "Herunterladen",
+    "howProtected": "So werden Ihre Daten geschützt",
+    "readMore": "Weiterlesen",
+    "seeAll": "Alle ansehen",
+    "home": "Startseite",
+    "faq": "Häufige Fragen",
+    "faqLines": ["Häufige", "Fragen."],
+    "faqAbbr": "FAQ",
+    "faqLong": "Häufig gestellte Fragen",
+    "otherTopics": "{group}: weitere Themen",
+    "freeOpen": "Kostenlos und quelloffen",
+    "ctaLine": "Kostenlos. Quelloffen.",
+    "ctaYours": "Ihrs.",
+    "sourceCode": "Quellcode",
+    "blog": "Blog",
+    "language": "Sprache",
+    "languages": "{n} Sprachen",
+    "mainMenu": "Hauptmenü",
+    "mobileMenu": "Mobiles Menü",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "breadcrumb": "Pfad"
+  },
+  "footer": {
+    "tagline": "Kostenloser, quelloffener Passwort-Manager ohne Server. Ihre Passwörter gehören nur Ihnen.",
+    "license": "MIT-Lizenz. Keine Werbung, keine Tracker, keine Datensammlung."
+  },
+  "home": {
+    "metaTitle": "Open Password: kostenloser, quelloffener Passwort-Manager",
+    "metaDescription": "Passwörter, Passkeys und 2FA-Codes in einem Tresor. Er wird auf Ihrem Gerät mit AES-256-GCM verschlüsselt. Kein Server, kein Konto, keine Werbung.",
+    "heroLines": ["Ihren Tresor", "öffnen nur Sie."],
+    "heroLead": "Passwörter, Passkeys und 2FA-Codes in einem Tresor, verschlüsselt auf Ihrem Gerät. Kein Server, kein Konto, kostenlos und quelloffen.",
+    "facts": ["GCM-Verschlüsselung", "PBKDF2-Runden", "Sprachen verfügbar"],
+    "featuresLines": ["Alles in", "einem Tresor."],
+    "featuresLead": "Passwörter, Passkeys und 2FA-Codes. Alles an einem Ort, mit derselben Verschlüsselung.",
+    "features": [
+      ["Füllt selbst aus", "Auf Anmeldeseiten füllt eine kleine Karte Ihr Konto aus und schlägt vor, neue Zugangsdaten zu speichern."],
+      ["Schlägt starke Passwörter vor", "In Registrierungsformularen erzeugt er unvorhersehbare Passwörter."],
+      ["Passkeys", "Erstellt Passkeys und meldet Sie damit an."],
+      ["2FA-Codes", "Speichert Codes und fügt sie sogar direkt aus dem QR-Code auf der Seite hinzu."],
+      ["Mehrere Tresore", "Persönlicher Tresor, Team-Tresor: Jeder liegt in seinem eigenen Speicher."],
+      ["Passwort-Check", "Findet schwache, mehrfach verwendete Passwörter und Konten ohne 2FA."]
+    ],
+    "securityLines": ["Ihr Master-Passwort", "verlässt Ihr Gerät", "nie."],
+    "securityLead": "Deshalb kann niemand außer Ihnen den Tresor öffnen, auch der Entwickler nicht. Das hat einen Preis: Wenn Sie Ihr Master-Passwort vergessen, gibt es keinen Weg zurück.",
+    "steps": [
+      ["Master-Passwort", "Bleibt auf Ihrem Gerät und wird nirgends gespeichert."],
+      ["PBKDF2", "Der Schlüssel wird in 600.000 Runden abgeleitet."],
+      ["Schlüssel", "Existiert nur in dieser Sitzung, im Arbeitsspeicher."],
+      ["AES-256-GCM", "Der Tresor wird mit diesem Schlüssel verschlüsselt."],
+      ["Verschlüsselte Datei", "Erst danach wird gespeichert."]
+    ],
+    "storageLines": ["Sie bestimmen,", "wo der Tresor liegt."],
+    "storage": [
+      ["In diesem Browser", "Nichts wird übertragen. Der Tresor bleibt nur in diesem Browser."],
+      ["In Ihrem eigenen Repo", "In Ihrem privaten GitHub- oder GitLab-Repository."],
+      ["Auf Ihrem eigenen Server", "Auf Ihrem WebDAV-Server, etwa Nextcloud oder Synology."],
+      ["Auf dem Desktop", "In der Open-Password-App auf Ihrem Computer."]
+    ],
+    "storageNote": "Wofür Sie sich auch entscheiden: Dorthin gelangen nur verschlüsselte Dateien.",
+    "platformsLines": ["Überall", "dabei."],
+    "platforms": [
+      ["Browser-Erweiterung", "Für Chrome, Edge und Brave."],
+      ["Android und iOS", "Wird per Face ID oder Fingerabdruck entsperrt und ist mit der Autofill-Funktion des Telefons verbunden."],
+      ["Desktop-App", "Halten Sie Ihren Tresor auf Ihrem Computer."]
+    ],
+    "closeLines": ["Kostenlos.", "Quelloffen.", "Ihrs."],
+    "closeText": "Quelloffen unter der MIT-Lizenz. Keine Werbung, keine Tracker, keine Datensammlung. Import aus Bitwarden, Proton Pass, Chrome und Edge."
+  },
+  "autofill": {
+    "lines": ["Auf jeder Anmeldeseite", "an Ihrer Seite."],
+    "lead": "Eine kleine Karte öffnet sich, Sie wählen Ihr Konto, den Rest erledigt Open Password. Bei einer neuen Anmeldung schlägt es auch das Speichern vor.",
+    "replay": "Erneut abspielen",
+    "formTitle": "Mit github.com anmelden",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "signIn": "Anmelden",
+    "signedIn": "Angemeldet",
+    "fill": "Ausfüllen",
+    "filled": "Ausgefüllt",
+    "account": "benutzer@beispiel.de"
+  },
+  "import": {
+    "lines": ["Der Umzug dauert", "eine Minute."],
+    "lead": "Import aus Bitwarden, Proton Pass, Chrome und Edge. Export als CSV oder JSON.",
+    "label": "Import möglich aus: {list}"
+  },
+  "homeFaq": [
+    ["Was passiert, wenn ich mein Master-Passwort vergesse?", "Es gibt keinen Weg, den Tresor wiederherzustellen. Da Ihr Master-Passwort nirgends gespeichert wird, kann weder der Entwickler noch sonst jemand es zurücksetzen."],
+    ["Wo liegen meine Daten?", "Wo Sie möchten: in diesem Browser, in Ihrem privaten GitHub- oder GitLab-Repository, auf Ihrem WebDAV-Server oder in der Desktop-App. Dorthin gelangen nur verschlüsselte Dateien."],
+    ["Muss ich ein Konto anlegen?", "Nein. Es gibt keinen Server und kein Kontosystem. Sie legen nur ein Master-Passwort fest."],
+    ["Ist es wirklich kostenlos?", "Ja. Open Password ist ein quelloffenes Projekt unter der MIT-Lizenz. Es gibt keine Werbung, keine Tracker und keine Datensammlung."],
+    ["Auf welchen Geräten läuft es?", "Es gibt eine Erweiterung für Chrome, Edge und Brave, eine App für Android und iOS sowie eine Desktop-App. Verfügbar in 52 Sprachen."]
+  ],
+  "faqPage": {
+    "metaTitle": "Häufige Fragen | Open Password",
+    "metaDescription": "Häufige Fragen zu Open Password: Master-Passwort vergessen, Verschlüsselung, Speicherorte, Plattformen, Passkeys, 2FA und Umzug.",
+    "h1": "Häufige Fragen.",
+    "lead": "Alles Wichtige zu Master-Passwort, Verschlüsselung, Speicherorten, Plattformen und Umzug."
+  },
+  "blog": {
+    "title": "Blog",
+    "metaTitle": "Blog: Ratgeber zur Passwortsicherheit | Open Password",
+    "lead": "Klare, praktische Artikel zu Passwörtern, Passkeys, Zwei-Faktor-Authentifizierung und Verschlüsselung.",
+    "latest": "Neuester Artikel",
+    "all": "Alle Artikel",
+    "read": "Lesen",
+    "min": "Min. Lesezeit",
+    "more": "Weitere Artikel",
+    "cta": "Bewahren Sie Ihre Passwörter im eigenen Tresor auf.",
+    "note": "Hinweis"
+  },
+  "generator": {
+    "title": "Passwort-Generator",
+    "note": "Das Passwort wird in Ihrem Browser mit kryptografischen Zufallszahlen erzeugt und nirgendwohin gesendet.",
+    "length": "Länge",
+    "ambiguous": "Keine mehrdeutigen Zeichen",
+    "copy": "Kopieren",
+    "copied": "Kopiert",
+    "again": "Neu generieren",
+    "bits": "~$1 Bit",
+    "strength": ["Sehr schwach", "Schwach", "Mittel", "Stark", "Sehr stark"],
+    "crack": {
+      "label": "Knackzeit bei 10 Milliarden Versuchen pro Sekunde",
+      "units": ["Sekunden", "Minuten", "Stunden", "Tage", "Jahre", "Mio. Jahre"],
+      "forever": "länger als das Alter des Universums"
+    }
+  }
+}

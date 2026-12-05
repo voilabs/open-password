@@ -1,0 +1,209 @@
+{
+  "slug": "tools",
+  "title": "Công cụ",
+  "menuIntro": "Tạo mật khẩu, kiểm tra rò rỉ, tạo mã 2FA hoặc ghi chú mã hóa. Tất cả chỉ chạy trong trình duyệt của bạn.",
+  "metaTitle": "Công cụ bảo mật và mật khẩu miễn phí | Open Password",
+  "metaDescription": "Trình tạo passphrase, kiểm tra mật khẩu bị rò rỉ, phân tích độ mạnh mật khẩu, trình tạo mã 2FA và mã QR, mã hóa văn bản AES-256-GCM và trình tạo tên người dùng. Tất cả chạy trong trình duyệt.",
+  "h1": "Các công cụ bảo mật chạy ngay trong trình duyệt của bạn.",
+  "lead": "Không máy chủ, không lưu vết, không gửi dữ liệu. Những công cụ thiết thực cho bảo mật mật khẩu và tài khoản hằng ngày của bạn.",
+  "items": [
+    {
+      "slug": "passphrase-generator",
+      "title": "Trình tạo passphrase",
+      "short": "Tạo mật khẩu chính mạnh, dễ nhớ dựa trên các từ.",
+      "metaTitle": "Trình tạo passphrase (mật khẩu theo cụm từ) | Open Password",
+      "metaDescription": "Tạo mật khẩu chính gồm nhiều từ với tính ngẫu nhiên mật mã, dễ nhớ và khó bị bẻ khóa. Kèm ước tính entropy và thời gian bẻ khóa.",
+      "h1": "Trình tạo passphrase.",
+      "lead": "Tạo mật khẩu chính gồm các từ được chọn ngẫu nhiên, dễ gõ nhưng không thể đoán ra.",
+      "sections": [
+        {
+          "h": "Tại sao chọn các từ thay vì ký tự ngẫu nhiên?",
+          "p": "Bạn cần ghi nhớ một mật khẩu chính duy nhất. Một passphrase gồm 6 từ ngẫu nhiên vừa dễ nhớ hơn rất nhiều so với mật khẩu phức tạp 12 ký tự, vừa có entropy toán học cao hơn."
+        },
+        {
+          "h": "Lựa chọn ngẫu nhiên mật mã",
+          "p": "Mỗi từ được chọn với xác suất ngang nhau bằng bộ tạo crypto.getRandomValues của trình duyệt. Khác với những câu do con người tự nghĩ ra, giữa các từ không có mối liên hệ ngữ nghĩa nào."
+        },
+        {
+          "h": "Bạn nên dùng mật khẩu chính ở đâu?",
+          "p": "Bạn có thể dùng phương pháp passphrase đặc biệt cho mật khẩu chính của trình quản lý mật khẩu, mã hóa ổ đĩa (FileVault, BitLocker) hoặc tài khoản email chính của mình."
+        }
+      ],
+      "faq": [
+        [
+          "Passphrase bao nhiêu từ được xem là an toàn?",
+          "Với các tài khoản hằng ngày, 4-5 từ là đủ; với các kho quan trọng như mật khẩu chính của trình quản lý mật khẩu, khuyến nghị dùng ít nhất 5-6 từ."
+        ],
+        [
+          "Từ tiếng Việt hay tiếng Anh tốt hơn?",
+          "Cả hai đều có thể an toàn; điều quan trọng là các từ phải được chọn hoàn toàn ngẫu nhiên từ một danh sách đủ lớn."
+        ]
+      ]
+    },
+    {
+      "slug": "breached-password-checker",
+      "title": "Kiểm tra mật khẩu bị rò rỉ",
+      "short": "Kiểm tra xem mật khẩu của bạn có xuất hiện trong các vụ rò rỉ dữ liệu mà không cần gửi mật khẩu đi.",
+      "metaTitle": "Kiểm tra mật khẩu bị rò rỉ (k-Anonymity) | Open Password",
+      "metaDescription": "Kiểm tra xem mật khẩu của bạn có nằm trong các vụ rò rỉ dữ liệu đã biết hay không bằng giao thức k-Anonymity của Have I Been Pwned mà vẫn bảo vệ quyền riêng tư.",
+      "h1": "Kiểm tra mật khẩu bị rò rỉ.",
+      "lead": "Tra cứu các vụ rò rỉ dữ liệu mà không gửi mật khẩu của bạn lên bất kỳ máy chủ nào, chỉ sử dụng tiền tố băm 5 ký tự.",
+      "sections": [
+        {
+          "h": "k-Anonymity hoạt động như thế nào?",
+          "p": "Trình duyệt của bạn tính mã băm SHA-1 của mật khẩu và chỉ gửi 5 ký tự đầu tiên lên máy chủ. Máy chủ trả về tất cả các mã băm rò rỉ bắt đầu bằng 5 ký tự đó; việc đối chiếu được thực hiện hoàn toàn trên thiết bị của bạn."
+        },
+        {
+          "h": "Bạn nên làm gì nếu mật khẩu bị rò rỉ?",
+          "p": "Hãy đổi ngay mật khẩu đó trên tất cả các trang web bạn đang dùng sang một mật khẩu mạnh và duy nhất. Kẻ tấn công thường tự động thử lại các mật khẩu bị rò rỉ trên các trang web khác."
+        },
+        {
+          "h": "Không nằm trong dữ liệu rò rỉ có nghĩa là an toàn không?",
+          "p": "Không. Một mật khẩu ngắn hoặc dễ đoán dù chưa lọt vào danh sách rò rỉ vẫn có thể bị bẻ khóa dễ dàng bằng tấn công vét cạn."
+        }
+      ],
+      "faq": [
+        [
+          "Nhập mật khẩu thật của tôi vào đây có an toàn không?",
+          "Có; theo giao thức k-Anonymity, bản thân mật khẩu hoặc toàn bộ mã băm không bao giờ rời khỏi thiết bị của bạn. Tuy nhiên, đổi mật khẩu mới sau khi kiểm tra vẫn luôn là thói quen tốt nhất."
+        ],
+        [
+          "Dữ liệu đến từ đâu?",
+          "Các truy vấn được thực hiện qua điểm cuối range ẩn danh của API Pwned Passwords thuộc Have I Been Pwned."
+        ]
+      ]
+    },
+    {
+      "slug": "password-strength-checker",
+      "title": "Phân tích độ mạnh mật khẩu",
+      "short": "Xem entropy, các mẫu yếu và thời gian bẻ khóa của mật khẩu.",
+      "metaTitle": "Phân tích độ mạnh và thời gian bẻ khóa mật khẩu | Open Password",
+      "metaDescription": "Đo lường ngay trong trình duyệt mức độ mạnh của một mật khẩu dựa trên độ dài, độ đa dạng ký tự và các mẫu quen thuộc.",
+      "h1": "Phân tích độ mạnh mật khẩu.",
+      "lead": "Kiểm tra ngay trên thiết bị xem một mật khẩu bền vững đến đâu và những mẫu nào đang làm nó yếu đi.",
+      "sections": [
+        {
+          "h": "Tại sao độ dài quan trọng hơn tất cả?",
+          "p": "Mỗi ký tự thêm vào mật khẩu sẽ nhân lên gấp bội số lượng tổ hợp có thể có. Một mật khẩu đơn giản dài 16 ký tự mạnh hơn gấp nhiều lần so với mật khẩu rất phức tạp dài 8 ký tự."
+        },
+        {
+          "h": "Các mẫu quen thuộc làm yếu mật khẩu như thế nào?",
+          "p": "Các dãy phím liền nhau (qwerty), chữ cái lặp lại, số năm và các từ phổ biến là những thứ được thử đầu tiên trong từ điển bẻ khóa mật khẩu."
+        },
+        {
+          "h": "Mỗi trang web một mật khẩu riêng",
+          "p": "Nếu bạn dùng chung một mật khẩu rất mạnh cho nhiều trang web, một vụ rò rỉ dữ liệu ở một trang sẽ khiến tất cả các tài khoản khác của bạn gặp nguy hiểm."
+        }
+      ],
+      "faq": [
+        [
+          "Độ dài mật khẩu lý tưởng là bao nhiêu?",
+          "Với hầu hết tài khoản, khuyến nghị tối thiểu là 16 ký tự. Khi dùng trình quản lý mật khẩu, bạn không cần phải nhớ những mật khẩu dài này."
+        ],
+        [
+          "Mật khẩu tôi nhập có bị lưu lại không?",
+          "Không. Mọi phép tính đều thực hiện trong bộ nhớ trình duyệt và biến mất khi bạn đóng trang."
+        ]
+      ]
+    },
+    {
+      "slug": "totp-authenticator",
+      "title": "Trình tạo mã 2FA (TOTP) và mã QR",
+      "short": "Tạo mã 2FA trực tiếp và mã QR từ khóa bí mật hoặc liên kết otpauth://.",
+      "metaTitle": "Trình tạo mã 2FA (TOTP) và mã QR | Open Password",
+      "metaDescription": "Tạo mã xác thực 2FA 6 chữ số trực tiếp và mã QR có thể quét được trong trình duyệt từ khóa bí mật Base32 hoặc URI otpauth://.",
+      "h1": "Trình tạo mã 2FA (TOTP) và mã QR.",
+      "lead": "Tính toán tức thì mã xác thực hai yếu tố, kiểm tra mã và tạo mã QR để quét bằng điện thoại.",
+      "sections": [
+        {
+          "h": "TOTP hoạt động như thế nào?",
+          "p": "Mật khẩu dùng một lần dựa trên thời gian (TOTP) kết hợp khóa bí mật dùng chung với thời gian Unix hiện tại bằng thuật toán HMAC để tạo ra một mã 6 chữ số mới sau mỗi 30 giây."
+        },
+        {
+          "h": "Mã QR và liên kết otpauth://",
+          "p": "Khi bạn nhập khóa bí mật, công cụ sẽ tự động tạo liên kết otpauth:// tiêu chuẩn và mã QR có thể quét để bạn dễ dàng chuyển sang thiết bị dự phòng."
+        },
+        {
+          "h": "Khác biệt với Open Password",
+          "p": "Công cụ này dành cho việc thử nghiệm và xác minh một lần. Để sử dụng hằng ngày, bạn có thể lưu mã 2FA trực tiếp bên cạnh mật khẩu trong kho Open Password của mình."
+        }
+      ],
+      "faq": [
+        [
+          "Tại sao mã của tôi không khớp với mã trên máy chủ?",
+          "Mã TOTP phụ thuộc vào đồng hồ hệ thống trên thiết bị của bạn. Nếu đồng hồ máy tính lệch quá vài giây, mã có thể không khớp."
+        ],
+        [
+          "Khóa bí mật của tôi có bị gửi lên máy chủ không?",
+          "Không. Cả phép tính HMAC lẫn việc vẽ mã QR đều được thực hiện hoàn toàn trong trình duyệt bằng Web Crypto API."
+        ]
+      ]
+    },
+    {
+      "slug": "aes-encryptor",
+      "title": "Ghi chú mã hóa AES-256-GCM",
+      "short": "Mã hóa văn bản hoặc mật khẩu nhạy cảm ngay trong trình duyệt để chia sẻ an toàn.",
+      "metaTitle": "Mã hóa văn bản trên trình duyệt bằng AES-256-GCM | Open Password",
+      "metaDescription": "Mã hóa bất kỳ văn bản, mã khôi phục hoặc mật khẩu nào trong trình duyệt bằng PBKDF2 và AES-256-GCM để chỉ người biết mật khẩu mới mở được.",
+      "h1": "Ghi chú mã hóa AES-256-GCM.",
+      "lead": "Thay vì gửi mật khẩu hoặc ghi chú bí mật dạng văn bản thuần qua email hay tin nhắn, hãy mã hóa ngay trong trình duyệt.",
+      "sections": [
+        {
+          "h": "Cùng chuẩn mã hóa với Open Password",
+          "p": "Mật khẩu bạn nhập được chuyển đổi thành khóa 256 bit qua 600.000 vòng PBKDF2-SHA256, và văn bản được mã hóa bằng AES-256-GCM với salt ngẫu nhiên."
+        },
+        {
+          "h": "Quy trình chia sẻ an toàn",
+          "p": "Bạn có thể gửi kết quả đã mã hóa (OP1:…) qua ứng dụng nhắn tin, còn mật khẩu chia sẻ thì truyền đạt qua điện thoại hoặc một kênh khác."
+        },
+        {
+          "h": "Salt và IV duy nhất cho mỗi lần mã hóa",
+          "p": "Ngay cả khi bạn mã hóa cùng một văn bản với cùng một mật khẩu hai lần, salt và IV ngẫu nhiên vẫn được tạo mới mỗi lần nên kết quả sẽ hoàn toàn khác nhau."
+        }
+      ],
+      "faq": [
+        [
+          "Người khác có thể giải mã văn bản đã mã hóa không?",
+          "Không ai có thể giải mã được văn bản nếu không biết mật khẩu chia sẻ, ngay cả khi họ có được chuỗi kết quả."
+        ],
+        [
+          "Công cụ này có lưu trữ văn bản trên máy chủ không?",
+          "Không. Toàn bộ dữ liệu tạo ra sau khi mã hóa nằm trực tiếp trong chuỗi văn bản OP1:; không có máy chủ nào cả."
+        ]
+      ]
+    },
+    {
+      "slug": "username-generator",
+      "title": "Trình tạo tên người dùng và bí danh",
+      "short": "Tạo tên người dùng duy nhất và email +bí danh cho từng trang web.",
+      "metaTitle": "Trình tạo tên người dùng và bí danh email | Open Password",
+      "metaDescription": "Tạo tên người dùng ngẫu nhiên và địa chỉ email +bí danh theo từng dịch vụ để tách biệt các tài khoản của bạn với nhau.",
+      "h1": "Trình tạo tên người dùng và bí danh.",
+      "lead": "Dùng chung một tên người dùng ở mọi nơi sẽ liên kết các tài khoản của bạn lại với nhau. Hãy tạo một danh tính riêng cho mỗi dịch vụ.",
+      "sections": [
+        {
+          "h": "Tại sao nên dùng tên người dùng khác nhau cho mỗi trang web?",
+          "p": "Việc dùng cùng một tên người dùng trên nhiều nền tảng khiến hồ sơ của bạn trên các trang khác nhau dễ bị đối chiếu và làm tăng nguy cơ bị tấn công lừa đảo."
+        },
+        {
+          "h": "Mẹo email +bí danh",
+          "p": "Các địa chỉ dạng ten+dichvu@tenmien.com vẫn gửi thẳng vào hộp thư chính trên hầu hết nhà cung cấp email (Gmail, Outlook, Proton, iCloud). Khi nhận được thư rác qua địa chỉ này, bạn sẽ biết ngay bên nào đã làm lộ dữ liệu."
+        },
+        {
+          "h": "Kết hợp cùng trình quản lý mật khẩu",
+          "p": "Lưu tên người dùng duy nhất bạn vừa tạo cùng với mật khẩu vào kho Open Password; như vậy bạn không cần phải ghi nhớ bất kỳ thông tin nào."
+        }
+      ],
+      "faq": [
+        [
+          "+Bí danh có hoạt động trên mọi nhà cung cấp email không?",
+          "Hầu hết các nhà cung cấp hiện đại bao gồm Gmail, Outlook, Proton Mail, Fastmail và iCloud đều hỗ trợ gắn thẻ dấu +."
+        ],
+        [
+          "Một số trang web không chấp nhận dấu +, tôi nên làm gì?",
+          "Với những trang web như vậy, bạn có thể dùng trình tạo tên người dùng ngẫu nhiên hoặc gồm hai từ ở thẻ đầu tiên của công cụ."
+        ]
+      ]
+    }
+  ]
+}
