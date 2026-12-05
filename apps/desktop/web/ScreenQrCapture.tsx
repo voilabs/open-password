@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, type PointerEvent } from 'react';
 import { createPortal } from 'react-dom';
 import { invoke } from '@tauri-apps/api/core';
 import { decodeTotpPixels } from '../src/qr';
+import { useT } from './i18n';
 
 export interface Crop { x: number; y: number; width: number; height: number }
 
@@ -15,6 +16,7 @@ export function ScreenQrCapture({ onValue, onError }: { onValue: (uri: string) =
   const start = useRef<{ x: number; y: number } | null>(null);
   const imageElement = useRef<HTMLImageElement>(null);
   const alive = useRef(true);
+  const t = useT();
   useEffect(() => {
     alive.current = true;
     void invoke<Array<{ id: number; name: string }>>('capture_screens').then(list => { if (alive.current) { setScreens(list); setScreen(String(list[0]?.id ?? '')); } }).catch(() => {});
@@ -49,9 +51,9 @@ export function ScreenQrCapture({ onValue, onError }: { onValue: (uri: string) =
     const xScale = img.naturalWidth / rect.width, yScale = img.naturalHeight / rect.height;
     const canvas = document.createElement('canvas');
     canvas.width = Math.max(1, Math.round(selected.width * xScale)); canvas.height = Math.max(1, Math.round(selected.height * yScale));
-    if (canvas.width * canvas.height > 16_000_000) { setError('Select a smaller area around the QR.'); return; }
+    if (canvas.width * canvas.height > 16_000_000) { setError(t('smallerArea')); return; }
     const ctx = canvas.getContext('2d', { willReadFrequently: true });
-    if (!ctx) { setError('Could not read this screen.'); return; }
+    if (!ctx) { setError(t('cannotReadScreen')); return; }
     ctx.drawImage(img, selected.x * xScale, selected.y * yScale, canvas.width, canvas.height, 0, 0, canvas.width, canvas.height);
     try {
       const uri = decodeTotpPixels(ctx.getImageData(0, 0, canvas.width, canvas.height).data, canvas.width, canvas.height);
@@ -60,10 +62,10 @@ export function ScreenQrCapture({ onValue, onError }: { onValue: (uri: string) =
     } catch (error) { setError((error as Error).message); }
   };
   return <div className="screen-qr-control">
-    {screens.length > 1 && <select className="field sel" aria-label="Display to capture" value={screen} onChange={event => setScreen(event.target.value)}>{screens.map(item => <option key={item.id} value={item.id}>{item.name}</option>)}</select>}
-    <button type="button" className="btn ghost sm" disabled={busy || !screen} onClick={() => void capture()}>{busy ? 'Capturing…' : 'Capture 2FA QR from screen'}</button>
-    {!screens.length && <small className="muted">Screen capture unavailable. Check screen recording permissions.</small>}
-    {image && createPortal(<div className="screen-qr-overlay" role="dialog" aria-modal="true" aria-label="Select the 2FA QR code" onPointerDown={event => {
+    {screens.length > 1 && <select className="field sel" aria-label={t('displayToCapture')} value={screen} onChange={event => setScreen(event.target.value)}>{screens.map(item => <option key={item.id} value={item.id}>{item.name}</option>)}</select>}
+    <button type="button" className="btn ghost sm" disabled={busy || !screen} onClick={() => void capture()}>{busy ? t('capturing') : t('captureQr')}</button>
+    {!screens.length && <small className="muted">{t('captureUnavailable')}</small>}
+    {image && createPortal(<div className="screen-qr-overlay" role="dialog" aria-modal="true" aria-label={t('selectQr')} onPointerDown={event => {
       if ((event.target as HTMLElement).closest('.screen-qr-toolbar')) return;
       event.currentTarget.setPointerCapture(event.pointerId); start.current = point(event); setCrop(null); setError('');
     }} onPointerMove={event => {
@@ -76,8 +78,8 @@ export function ScreenQrCapture({ onValue, onError }: { onValue: (uri: string) =
       const selected = { x: Math.min(origin.x, end.x), y: Math.min(origin.y, end.y), width: Math.abs(end.x - origin.x), height: Math.abs(end.y - origin.y) };
       if (selected.width > 8 && selected.height > 8) void select(selected);
     }} onPointerCancel={() => { start.current = null; setCrop(null); }}>
-      <img ref={imageElement} src={image} draggable={false} alt="Screen captured for local QR selection" onLoad={() => { void invoke('show_qr_capture').catch(error => { void finish(); onError(String(error)); }); }} onError={() => { void finish(); onError('Could not display the captured screen.'); }} />
-      <div className="screen-qr-toolbar"><b>Drag around the 2FA QR code</b><span>{error || 'Include its white border. Esc to cancel.'}</span><button autoFocus type="button" className="btn primary sm" onClick={() => void finish().catch(error => onError(String(error)))}>Cancel</button></div>
+      <img ref={imageElement} src={image} draggable={false} alt={t('capturedScreen')} onLoad={() => { void invoke('show_qr_capture').catch(error => { void finish(); onError(String(error)); }); }} onError={() => { void finish(); onError(t('cannotShowCapture')); }} />
+      <div className="screen-qr-toolbar"><b>{t('dragAroundQr')}</b><span>{error || t('includeBorder')}</span><button autoFocus type="button" className="btn primary sm" onClick={() => void finish().catch(error => onError(String(error)))}>{t('cancel')}</button></div>
       {crop && <div className="screen-qr-selection" style={{ left: crop.x, top: crop.y, width: crop.width, height: crop.height }} />}
     </div>, document.body)}
   </div>;

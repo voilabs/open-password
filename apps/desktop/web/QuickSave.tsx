@@ -7,6 +7,7 @@ import { native } from './platform';
 import { ScreenQrCapture } from './ScreenQrCapture';
 import logo from './assets/logo.png';
 import type { SyncState } from '../src/auto-sync';
+import { useT } from './i18n';
 
 export function QuickSave({ vault, name, syncState }: { vault: Vault; name: string; syncState?: SyncState }) {
   const [title, setTitle] = useState('');
@@ -17,6 +18,7 @@ export function QuickSave({ vault, name, syncState }: { vault: Vault; name: stri
   const [error, setError] = useState('');
   const [saved, setSaved] = useState(false);
   const [busy, setBusy] = useState(false);
+  const t = useT();
   const save = async (event: FormEvent) => {
     event.preventDefault(); setError(''); setBusy(true);
     try {
@@ -25,16 +27,16 @@ export function QuickSave({ vault, name, syncState }: { vault: Vault; name: stri
     } catch (e) { setError((e as Error).message); }
     finally { setBusy(false); }
   };
-  return <section className="quick-save"><header><img src={logo} width={32} height={32} alt=""/><div className="grow"><b>Save to Open Password</b><small className="muted">{name}</small></div><button type="button" className="iconbtn" aria-label="Close quick save" onClick={() => void native('hide_window')}>×</button></header>
-    {saved ? <div className="quick-saved" role="status"><h2>Saved securely.</h2><p className="muted">{!syncState ? 'Encrypted and saved in this app.' : syncState === 'synced' ? 'Encrypted and synced.' : syncState === 'retrying' ? 'Saved locally. Sync will retry when connected.' : 'Encrypted on this device. Syncing…'}</p><button type="button" className="btn primary" onClick={() => void native('hide_window')}>Done</button><button type="button" className="btn ghost" onClick={() => setSaved(false)}>Save another</button></div> : <form onSubmit={event => void save(event)}>
-      <p className="muted small">From any app: enter the login you want to keep.</p>
-      <label className="lbl">App or website name<input className="field" autoFocus required value={title} onChange={e => setTitle(e.target.value)}/></label>
-      <label className="lbl">Username or email<input className="field" value={username} onChange={e => setUsername(e.target.value)} autoComplete="off"/></label>
-      <label className="lbl">Password<div className="fbox"><input type="password" value={password} onChange={e => setPassword(e.target.value)} autoComplete="new-password"/><button type="button" className="btn ghost xs" onClick={() => setPassword(generatePassword())}>Generate</button></div></label>
-      <label className="lbl">Website (optional)<input className="field" value={url} onChange={e => setUrl(e.target.value)} placeholder="https://…"/></label>
-      <details><summary>2FA (optional)</summary><label className="lbl">Secret or otpauth URI<input className="field" type="password" value={totp} onChange={e => setTotp(e.target.value)}/></label><ScreenQrCapture onValue={setTotp} onError={setError}/></details>
+  return <section className="quick-save"><header><img src={logo} width={32} height={32} alt=""/><div className="grow"><b>{t('saveTo')}</b><small className="muted">{name}</small></div><button type="button" className="iconbtn" aria-label={t('closeQuickSave')} onClick={() => void native('hide_window')}>×</button></header>
+    {saved ? <div className="quick-saved" role="status"><h2>{t('savedSecurely')}</h2><p className="muted">{!syncState ? t('savedLocalApp') : syncState === 'synced' ? t('savedSynced') : syncState === 'retrying' ? t('savedRetrying') : t('savedSyncing')}</p><button type="button" className="btn primary" onClick={() => void native('hide_window')}>{t('done')}</button><button type="button" className="btn ghost" onClick={() => setSaved(false)}>{t('saveAnother')}</button></div> : <form onSubmit={event => void save(event)}>
+      <p className="muted small">{t('quickSaveIntro')}</p>
+      <label className="lbl">{t('appOrSite')}<input className="field" autoFocus required value={title} onChange={e => setTitle(e.target.value)}/></label>
+      <label className="lbl">{t('userOrEmail')}<input className="field" value={username} onChange={e => setUsername(e.target.value)} autoComplete="off"/></label>
+      <label className="lbl">{t('password')}<div className="fbox"><input type="password" value={password} onChange={e => setPassword(e.target.value)} autoComplete="new-password"/><button type="button" className="btn ghost xs" onClick={() => setPassword(generatePassword())}>{t('generate')}</button></div></label>
+      <label className="lbl">{t('websiteOptional')}<input className="field" value={url} onChange={e => setUrl(e.target.value)} placeholder="https://…"/></label>
+      <details><summary>{t('twoFaOptional')}</summary><label className="lbl">{t('secretOrUri')}<input className="field" type="password" value={totp} onChange={e => setTotp(e.target.value)}/></label><ScreenQrCapture onValue={setTotp} onError={setError}/></details>
       {error && <p className="err" role="alert">{error}</p>}
-      <button className="btn primary" disabled={busy}>{busy ? 'Saving…' : 'Save login'}</button>
+      <button className="btn primary" disabled={busy}>{busy ? t('saving') : t('saveLogin')}</button>
     </form>}
   </section>;
 }

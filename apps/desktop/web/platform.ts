@@ -128,10 +128,17 @@ export async function onViewMode(cb: (m: ViewMode) => void): Promise<() => void>
   return listen<ViewMode>('view-mode', (e) => cb(e.payload));
 }
 
-export async function native(cmd: 'open_quick_save' | 'hide_window' | 'quit'): Promise<void> {
-  if (!inTauri) return;
+export async function native<R = void>(cmd: string, args?: Record<string, unknown>): Promise<R> {
+  if (!inTauri) return undefined as R;
   const { invoke } = await import('@tauri-apps/api/core');
-  await invoke(cmd);
+  return invoke<R>(cmd, args);
+}
+
+/* the running app's version (package version outside Tauri, for the browser preview) */
+export async function appVersion(): Promise<string> {
+  if (!inTauri) return '0.2.0';
+  const { getVersion } = await import('@tauri-apps/api/app');
+  return getVersion();
 }
 
 export async function setCloseToTray(on: boolean): Promise<ServerStatus> {

@@ -4,6 +4,7 @@
 
 mod server;
 mod capture;
+mod update;
 
 use serde::{Deserialize, Serialize};
 use std::fs;
@@ -12,6 +13,14 @@ use tauri::tray::{MouseButton, MouseButtonState, TrayIconBuilder, TrayIconEvent}
 use tauri::menu::{Menu, MenuItem, PredefinedMenuItem};
 use tauri::{AppHandle, Emitter, LogicalPosition, LogicalSize, Manager, State, WebviewWindow, WindowEvent};
 use tauri_plugin_global_shortcut::{GlobalShortcutExt, ShortcutState};
+
+/// The tray menu's items, so their labels can follow the app's language.
+struct TrayItems(Vec<MenuItem<tauri::Wry>>);
+
+#[tauri::command]
+fn set_tray_labels(items: State<TrayItems>, labels: Vec<String>) {
+    for (item, label) in items.0.iter().zip(labels) { let _ = item.set_text(label); }
+}
 
 #[derive(Serialize, Deserialize, Default)]
 struct Settings {
@@ -224,6 +233,7 @@ pub fn run() {
             let separator = PredefinedMenuItem::separator(app)?;
             let exit = MenuItem::with_id(app, "quit", "Quit Open Password", true, None::<&str>)?;
             let menu = Menu::with_items(app, &[&quick, &save, &lock, &separator, &exit])?;
+            app.manage(TrayItems(vec![quick.clone(), save.clone(), lock.clone(), exit.clone()]));
             TrayIconBuilder::with_id("main")
                 .icon(app.default_window_icon().unwrap().clone())
                 .tooltip("Open Password")
@@ -261,7 +271,7 @@ pub fn run() {
                 }
             }
         })
-        .invoke_handler(tauri::generate_handler![capture::capture_screens, capture::begin_qr_capture, capture::show_qr_capture, capture::finish_qr_capture, server_status, set_server_enabled, set_desktop_session, set_vault_dir, set_token, set_close_to_tray, open_quick_save, hide_window, quit])
+        .invoke_handler(tauri::generate_handler![capture::capture_screens, capture::begin_qr_capture, capture::show_qr_capture, capture::finish_qr_capture, server_status, set_server_enabled, set_desktop_session, set_vault_dir, set_token, set_close_to_tray, open_quick_save, hide_window, quit, set_tray_labels, update::check_update, update::install_update])
         .run(tauri::generate_context!())
         .expect("error while running Open Password");
 }
