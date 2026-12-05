@@ -19,7 +19,7 @@ bun run start
 
 ## Release links
 
-Copy .env.example to .env.local and configure the public site URL before production. Download configuration is centralized in src/content/downloads.ts. Google Play and Chrome Web Store IDs are known but their listings are drafts. Their buttons remain Coming soon until the corresponding NEXT_PUBLIC_*_LIVE flag is explicitly enabled after publication.
+Copy .env.example to .env.local and configure the public site URL before production. Download configuration is centralized in src/content/downloads.ts. The Chrome Web Store, npm and GitHub Releases links are live; Google Play and the App Store show Coming soon until their `live` flag is set to `true` there.
 
 App Store is always Coming soon for this launch. Do not invent an Apple numeric app ID or add a placeholder store link. The GitHub repository is https://github.com/voilabs/open-password and is initially private.
 

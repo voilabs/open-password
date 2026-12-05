@@ -1,7 +1,7 @@
 name: Release
-# Push a tag like v0.2.0 (it must match the versions in the manifests) to build every
-# platform and collect the files in one draft release. Nothing is published until the
-# draft is reviewed and published by hand on GitHub.
+# Push a tag like v0.2.0 (it must match the versions in the manifests). The GitHub release
+# carries only the desktop installers: the extension is on the Chrome Web Store, the CLI on npm.
+# The release is kept as a draft while the installers build, then published.
 on:
   push:
     tags: ['v*']
@@ -16,10 +16,12 @@ concurrency:
   group: release-${{ github.event.inputs.tag || github.ref_name }}
 env:
   TAG: ${{ github.event.inputs.tag || github.ref_name }}
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
 
 jobs:
-  # extension ZIP and checksums; also creates the draft release the other jobs add to
-  extension-cli:
+  # checks the versions and tests, then prepares an empty draft release the desktop jobs fill
+  prepare:
     runs-on: ubuntu-latest
     outputs:
       release_id: ${{ steps.release.outputs.id }}
@@ -42,41 +44,43 @@ jobs:
       - run: npm ci
       - run: npm run typecheck
       - run: npm test
-      - run: npm run build
-      - run: npm run build:cli
-      - run: npm run package:release
       - name: Release notes
         run: |
           v="${TAG#v}"
           cat > notes.md <<EOF
-          Open Password ${v}
+          Open Password ${v} for the desktop. Download the installer for your system below.
 
-          | Platform | File |
+          | System | File |
           | --- | --- |
-          | Windows | \`Open.Password_${v}_x64-setup.exe\` or \`.msi\` (installs WebView2 if it is missing) |
-          | macOS (Apple silicon) | \`Open.Password_${v}_aarch64.dmg\` |
-          | macOS (Intel) | \`Open.Password_${v}_x64.dmg\` |
+          | Windows | \`Open.Password_${v}_x64-setup.exe\` (or \`.msi\`); installs WebView2 if it is missing |
+          | macOS, Apple silicon | \`Open.Password_${v}_aarch64.dmg\` |
+          | macOS, Intel | \`Open.Password_${v}_x64.dmg\` |
           | Linux | \`.AppImage\`, \`.deb\` or \`.rpm\` |
-          | Browser extension | \`open-password-extension-${v}.zip\` (load unpacked, or install from the Chrome Web Store) |
-          | Command line | \`npm install -g @voilabs/open-password\` (Node.js 22+), then \`open-password\` for the interface or \`opw --help\` for commands |
 
-          Desktop installers are not code-signed yet, so Windows SmartScreen and macOS Gatekeeper may warn on first launch.
-          The extension ZIP is listed in \`SHA256SUMS.txt\`.
+          The installers are not code-signed yet, so Windows SmartScreen and macOS Gatekeeper may warn on first launch.
+
+          Other ways to use Open Password:
+          - Browser extension: https://chromewebstore.google.com/detail/open-password/mgmohjcfpddioogaenbjpcicamopomgi
+          - Command line: \`npm install -g @voilabs/open-password\` (Node.js 22+)
+          - iOS and Android: coming soon
 
           Website: https://www.open-password.com
           EOF
       - id: release
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: ${{ env.TAG }}
-          name: Open Password ${{ env.TAG }}
-          body_path: notes.md
-          draft: true
-          prerelease: ${{ contains(env.TAG, '-') }}
-          files: release/v*/*
+        name: Draft release without files
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            # rebuilding a tag: start from an empty draft so only the new installers are attached
+            gh release edit "$TAG" --draft --title "Open Password $TAG" --notes-file notes.md
+            for a in $(gh release view "$TAG" --json assets --jq '.assets[].name'); do gh release delete-asset "$TAG" "$a" --yes; done
+          else
+            flags="--draft"; case "$TAG" in *-*) flags="$flags --prerelease";; esac
+            gh release create "$TAG" $flags --verify-tag --title "Open Password $TAG" --notes-file notes.md
+          fi
+          echo "id=$(gh api "repos/$GH_REPO/releases" --jq ".[] | select(.tag_name == \"$TAG\") | .id" | head -1)" >> "$GITHUB_OUTPUT"
 
   desktop:
-    needs: extension-cli
+    needs: prepare
     strategy:
       fail-fast: false
       matrix:
@@ -98,27 +102,34 @@ jobs:
         with:
           node-version: 22
           cache: npm
-          cache-dependency-path: apps/desktop/package-lock.json
       - name: Linux native dependencies
         if: runner.os == 'Linux'
-        run: sudo apt-get update && sudo apt-get install -y libwebkit2gtk-4.1-dev build-essential libssl-dev libayatana-appindicator3-dev librsvg2-dev pkg-config libclang-dev libxcb1-dev libxrandr-dev libdbus-1-dev libpipewire-0.3-dev libwayland-dev libegl-dev patchelf
+        run: sudo apt-get update && sudo apt-get install -y libwebkit2gtk-4.1-dev build-essential libssl-dev libayatana-appindicator3-dev librsvg2-dev pkg-config libclang-dev libxcb1-dev libxrandr-dev libdbus-1-dev libpipewire-0.3-dev libwayland-dev libegl-dev patchelf rpm
       - run: rustup update stable --no-self-update && rustup default stable
       - name: Both macOS architectures
         if: runner.os == 'macOS'
         run: rustup target add aarch64-apple-darwin x86_64-apple-darwin
+      - run: npm ci
       - run: npm --prefix apps/desktop ci
       - uses: tauri-apps/tauri-action@v0
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
         with:
           projectPath: apps/desktop
           tauriScript: npm run tauri --
-          releaseId: ${{ needs.extension-cli.outputs.release_id }}
+          releaseId: ${{ needs.prepare.outputs.release_id }}
           args: ${{ matrix.args }}
+
+  # publishes the draft once every installer is attached
+  publish:
+    needs: desktop
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh release edit "$TAG" --draft=false --latest
 
   # the command line goes to npm as @voilabs/open-password; skipped until an NPM_TOKEN secret exists
   npm:
-    needs: extension-cli
+    needs: prepare
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
