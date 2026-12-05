@@ -11,7 +11,7 @@ import { loadI18n } from "@/lib/i18n-server";
 type Props = { i18n: I18n; policy: MDXRemoteSerializeResult };
 export const getStaticProps: GetStaticProps<Props> = async () => ({ props: {
   i18n: loadI18n("en"),
-  policy: await serialize(await readFile(resolve(process.cwd(), "../../PRIVACY.md"), "utf8")),
+  policy: await serialize(await readFile(resolve(process.cwd(), "content/privacy.md"), "utf8")),
 } });
 
 export default function Privacy({ policy }: Props) {

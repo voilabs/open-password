@@ -18,7 +18,7 @@ if (process.platform === 'win32') {
 } else {
   execFileSync('zip', ['-q', '-r', extension, '.'], { cwd: join(root, 'apps/extension/dist'), stdio: 'inherit' });
 }
-for (const name of ['README.md', 'LICENSE', 'PRIVACY.md']) await copyFile(join(root, name), join(output, name));
+for (const name of ['README.md', 'LICENSE']) await copyFile(join(root, name), join(output, name));
 const desktopDir = join(root, 'apps/desktop/src-tauri/target/release/bundle');
 const frontend = await stat(join(root, 'apps/desktop/dist/index.html')).catch(() => null);
 async function collect(dir) {
