@@ -1,4 +1,3 @@
-import { DownloadLinks } from '@/components/DownloadLinks';
 import type { GetStaticPaths, GetStaticProps } from "next";
 import { FaqList } from "@/components/FaqList";
 import { Lines } from "@/components/Motion";
@@ -50,8 +49,7 @@ export default function ItemPage({ group: g, item: it }: Props) {
         crumbs={crumbs}
         faq={it.faq}
       />
-      <PageHero crumbs={crumbs} h1={it.h1} lead={it.lead} art={g.art} variant={L.hero} />
-      {g.slug === "platforms" && <section className={`${container} pb-10`}><DownloadLinks slug={it.slug} /></section>}
+      <PageHero crumbs={crumbs} h1={it.h1} lead={it.lead} art={g.art} variant={L.hero} download={g.slug === "platforms" ? it.slug : undefined} />
       {/* platform pages show the product itself, overlapping the bottom of the purple hero */}
       {g.slug === "platforms" && hasShot(it.slug) && (
         <section className="relative bg-[linear-gradient(to_bottom,var(--color-accent)_0_30%,transparent_30%)] pb-8">
