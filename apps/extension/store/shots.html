@@ -54,6 +54,7 @@ h1{font-size:46px;line-height:1.1;font-weight:600;letter-spacing:-.02em}
 <div id="root"></div>
 <script>
 const s = +(new URLSearchParams(location.search).get('s')||1);
+const locale = new URLSearchParams(location.search).get('locale') || 'en';
 const logo = 'icon.png';
 const C = {g:'#24292f',n:'#e50914',f:'#1877f2',a:'#ff9900',s:'#4a154b',l:'#0a66c2',d:'#5865f2',p:'#00457c'};
 const V = ['#7c4dff','#40c88c','#f0a040'];
@@ -117,4 +118,19 @@ if(s===5){
  <span class="mono" style="color:var(--fg)">vault.enc</span> &nbsp;·&nbsp; AES-256-GCM &nbsp;·&nbsp; PBKDF2-SHA256, 600,000 rounds<br>Only this file ever leaves your device.</div></div>`;
 }
 document.getElementById('root').innerHTML=`<div class="stage"><div class="copy"><div class="logo"><img src="${logo}">Open Password</div><h1>${copy[0]}</h1><p>${copy[1]}</p><div class="pts">${copy[2].map(x=>`<div>${x}</div>`).join('')}</div></div><div class="vis">${vis}</div></div>`;
+if(locale === 'tr') {
+ const tr = {
+  'Every vault in one list':'Tüm kasalar tek listede',
+  'Personal, work and team vaults side by side. Search once, fill from any unlocked vault.':'Kişisel, iş ve ekip kasalarını yan yana görün. Bir kez arayın, açık kasalardan doldurun.',
+  'Multiple vaults with their own storage':'Kendi depolaması olan birden fazla kasa', 'Favorites, tags and password health':'Favoriler, etiketler ve parola sağlığı', '52 languages':'52 dil',
+  'Sign in with one click':'Tek tıkla giriş yapın', 'A small card appears right where you type. Pick the account and it fills the form.':'Yazdığınız yerde küçük bir kart açılır. Hesabı seçin, form otomatik doldurulsun.', 'Works on HTTPS pages only':'Yalnızca HTTPS sayfalarında çalışır', 'Fills only entries that match the site':'Yalnızca siteyle eşleşen kayıtları doldurur', 'Filter accounts by vault':'Hesapları kasaya göre filtreleyin',
+  'Save logins as you go':'Girişleri anında kaydedin', 'When you sign in or sign up, Open Password offers to save it, into the vault you choose.':'Giriş yaptığınızda veya kayıt olduğunuzda Open Password seçtiğiniz kasaya kaydetmeyi önerir.', 'Separate username and email':'Kullanıcı adı ve e-posta ayrı', 'Strong password suggestions on sign-up':'Kayıtta güçlü parola önerileri', 'Update existing entries in place':'Mevcut kayıtları yerinde güncelleyin',
+  'Passkeys and 2FA codes, built in':'Passkey ve 2FA kodları yerleşik', 'Use passkeys from your vault and fill two-factor codes without reaching for your phone.':'Kasadaki passkeyleri kullanın, telefonunuza uzanmadan iki faktör kodlarını doldurun.', 'WebAuthn passkeys stored encrypted':'WebAuthn passkeyleri şifreli saklanır', 'TOTP codes, even from a QR on the page':'Sayfadaki QR kodundan bile TOTP kodları', 'Codes copy with one click':'Kodları tek tıkla kopyalayın',
+  'Your vault, your storage':'Kasanız, depolamanız', 'Encrypted on your device before it goes anywhere. Keep it in the browser or sync to storage you own.':'Her yere gitmeden önce cihazınızda şifrelenir. Tarayıcıda tutun veya sahip olduğunuz depolamayla senkronize edin.', 'AES-GCM, PBKDF2 with 600,000 rounds':'AES-GCM, 600.000 turlu PBKDF2', 'No developer server, no tracking':'Geliştirici sunucusu yok, takip yok', 'Master password never leaves your device':'Ana parolanız cihazınızdan çıkmaz',
+  'Search':'Ara','All':'Tümü','Personal':'Kişisel','Work':'İş','Family':'Aile','Fill login':'Girişi doldur','Save login?':'Giriş kaydedilsin mi?','Not now':'Şimdi değil','Save':'Kaydet','Title':'Başlık','Username':'Kullanıcı adı','Email':'E-posta','Password':'Parola','Vault':'Kasa','Sign in':'Giriş yap','Email or username':'E-posta veya kullanıcı adı','Two-step verification':'İki adımlı doğrulama','Enter the 6-digit code':'6 haneli kodu girin','Verify':'Doğrula','2FA code':'2FA kodu','Fill code':'Kodu doldur','Sign in with a passkey':'Passkey ile giriş yap','Use passkey':'Passkey kullan','Storage for “Work”':'“İş” kasasının depolaması','This browser':'Bu tarayıcı','Local, encrypted storage':'Yerel, şifreli depolama','Private repository':'Özel depo','Project or self-hosted':'Proje veya kendi sunucunuz','Nextcloud, Synology…':'Nextcloud, Synology…','Desktop app':'Masaüstü uygulaması','Open Password on this computer':'Bu bilgisayardaki Open Password','Connected':'Bağlı','Only this file ever leaves your device.':'Cihazınızdan yalnızca bu dosya çıkar.'
+ };
+ let html=document.getElementById('root').innerHTML;
+ for(const [en,trText] of Object.entries(tr)) html=html.split(en).join(trText);
+ document.getElementById('root').innerHTML=html;
+}
 </script></body></html>
