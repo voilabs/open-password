@@ -52,10 +52,8 @@ import {
   type Response,
   type StateInfo,
   type VaultRef,
-  type GithubLoginStatus,
 } from '../shared/messages';
 import { createLinkCode } from '@core/link';
-import { ensureVaultRepo, pollDeviceFlowOnce, startDeviceFlow, type DeviceCode } from '@core/storage/github-auth';
 import contentScriptPath from '../content/content.ts?script';
 import qrPickerPath from '../content/qr-picker.ts?script';
 import { bitmapFromDataUrl, decodeQr } from '../shared/qr';
@@ -1125,58 +1123,6 @@ function requireTab(ctx: Ctx): { tabId: number; tabUrl: string } {
 }
 
 
-// ---------------------------------------------------------------------------
-// "GitHub ile giriş yap" (device flow). Kullanıcı kodu girmek için GitHub sekmesine geçince popup kapanır;
-// yoklama burada sürer, durum oturum belleğinde (diske yazılmaz) tutulur ve popup tekrar açılınca okunur.
-// ---------------------------------------------------------------------------
-
-const GH_LOGIN = 'githubLogin';
-type GhStored = GithubLoginStatus | { state: 'pending-internal'; dc: DeviceCode; repo: string };
-let ghLoop = false;
-
-async function ghPublic(): Promise<GithubLoginStatus> {
-  const st = (await session.get<GhStored>(GH_LOGIN)) ?? { state: 'idle' };
-  if (st.state !== 'pending-internal') return st;
-  if (!ghLoop) void ghRun(); // servis çalışanı uykudan döndüyse yoklamayı sürdür
-  return { state: 'pending', userCode: st.dc.userCode, verificationUri: st.dc.verificationUri, expiresAt: st.dc.expiresAt };
-}
-
-async function ghRun(): Promise<void> {
-  ghLoop = true;
-  try {
-    for (;;) {
-      const st = await session.get<GhStored>(GH_LOGIN);
-      if (st?.state !== 'pending-internal') return;
-      await new Promise((r) => setTimeout(r, st.dc.interval * 1000));
-      const again = await session.get<GhStored>(GH_LOGIN); // iptal edildiyse dur
-      if (again?.state !== 'pending-internal' || again.dc.deviceCode !== st.dc.deviceCode) return;
-      const r = await pollDeviceFlowOnce(st.dc);
-      if (r.status === 'pending') {
-        // Her turda bir uzantı API'si çağrısı servis çalışanını uyanık tutar
-        await session.set(GH_LOGIN, { ...st, dc: { ...st.dc, interval: r.interval } });
-        continue;
-      }
-      const repo = await ensureVaultRepo(r.token, st.repo);
-      await session.set(GH_LOGIN, { state: 'done', login: repo.login, repo: repo.repo, branch: repo.branch, token: r.token });
-      return;
-    }
-  } catch (e) {
-    await session.set(GH_LOGIN, { state: 'error', error: (e as Error).message });
-  } finally {
-    ghLoop = false;
-  }
-}
-
-async function ghStart(repo: string): Promise<GithubLoginStatus> {
-  if (!(await chrome.permissions.contains({ origins: ['https://github.com/*'] }))) {
-    throw new Error(t('storageOriginDenied', 'github.com'));
-  }
-  const dc = await startDeviceFlow();
-  await session.set(GH_LOGIN, { state: 'pending-internal', dc, repo: repo.trim() });
-  void ghRun();
-  return ghPublic();
-}
-
 async function createLink(masterPassword: string): Promise<{ code: string }> {
   await requireVault();
   const meta = await cache.getMeta();
@@ -1215,18 +1161,8 @@ const handlers: Handlers = {
       entryVault,
     };
   },
-  setup: async (p) => {
-    const st = await setup(p);
-    await session.remove(GH_LOGIN); // giriş token'ı artık şifreli ayarlarda
-    return st;
-  },
+  setup: (p) => setup(p),
   'link:create': (p) => createLink(p.masterPassword),
-  'github:login:start': (p) => ghStart(p.repo),
-  'github:login:status': () => ghPublic(),
-  'github:login:clear': async () => {
-    await session.remove(GH_LOGIN);
-    return null;
-  },
   unlock: (p) => unlock(p.masterPassword),
   lock: async () => {
     await lock();

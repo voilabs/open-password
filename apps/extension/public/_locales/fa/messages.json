@@ -1153,24 +1153,6 @@
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
   },
-  "ghLoginButton": {
-    "message": "ورود با GitHub"
-  },
-  "ghLoginHint": {
-    "message": "نیازی به کپی توکن نیست. مخزن را خالی بگذارید تا یک مخزن خصوصی ساخته شود."
-  },
-  "ghLoginCode": {
-    "message": "این کد را در GitHub وارد کنید:"
-  },
-  "ghLoginOpen": {
-    "message": "کپی کد و باز کردن GitHub"
-  },
-  "ghLoginWaiting": {
-    "message": "در انتظار تأیید در GitHub…"
-  },
-  "ghLoginDone": {
-    "message": "وارد شده با نام $1"
-  },
   "linkHaveCode": {
     "message": "کد اتصال دارم"
   },

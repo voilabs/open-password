@@ -1153,24 +1153,6 @@
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
   },
-  "ghLoginButton": {
-    "message": "Σύνδεση με GitHub"
-  },
-  "ghLoginHint": {
-    "message": "Χωρίς αντιγραφή token. Αφήστε το αποθετήριο κενό για να δημιουργηθεί ιδιωτικό."
-  },
-  "ghLoginCode": {
-    "message": "Εισαγάγετε αυτόν τον κωδικό στο GitHub:"
-  },
-  "ghLoginOpen": {
-    "message": "Αντιγραφή κωδικού και άνοιγμα GitHub"
-  },
-  "ghLoginWaiting": {
-    "message": "Αναμονή έγκρισης στο GitHub…"
-  },
-  "ghLoginDone": {
-    "message": "Συνδεθήκατε ως $1"
-  },
   "linkHaveCode": {
     "message": "Έχω κωδικό σύνδεσης"
   },

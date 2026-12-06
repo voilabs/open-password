@@ -1153,24 +1153,6 @@
   "settingsLanguageAuto": {
     "message": "Otomatik (tarayıcı dili)"
   },
-  "ghLoginButton": {
-    "message": "GitHub ile giriş yap"
-  },
-  "ghLoginHint": {
-    "message": "Token kopyalamak yok. Repo alanını boş bırakırsan özel bir repo oluşturulur."
-  },
-  "ghLoginCode": {
-    "message": "Bu kodu GitHub'a gir:"
-  },
-  "ghLoginOpen": {
-    "message": "Kodu kopyala ve GitHub'ı aç"
-  },
-  "ghLoginWaiting": {
-    "message": "GitHub'da onay bekleniyor…"
-  },
-  "ghLoginDone": {
-    "message": "$1 olarak giriş yapıldı"
-  },
   "linkHaveCode": {
     "message": "Bağlantı kodum var"
   },

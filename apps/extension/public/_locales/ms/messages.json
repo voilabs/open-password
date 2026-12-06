@@ -1153,24 +1153,6 @@
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
   },
-  "ghLoginButton": {
-    "message": "Log masuk dengan GitHub"
-  },
-  "ghLoginHint": {
-    "message": "Tiada token untuk disalin. Biarkan repositori kosong untuk mencipta repositori peribadi."
-  },
-  "ghLoginCode": {
-    "message": "Masukkan kod ini di GitHub:"
-  },
-  "ghLoginOpen": {
-    "message": "Salin kod dan buka GitHub"
-  },
-  "ghLoginWaiting": {
-    "message": "Menunggu kelulusan di GitHub…"
-  },
-  "ghLoginDone": {
-    "message": "Dilog masuk sebagai $1"
-  },
   "linkHaveCode": {
     "message": "Saya ada kod pautan"
   },

@@ -1153,24 +1153,6 @@
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
   },
-  "ghLoginButton": {
-    "message": "Se connecter avec GitHub"
-  },
-  "ghLoginHint": {
-    "message": "Aucun jeton à copier. Laissez le dépôt vide pour en créer un privé."
-  },
-  "ghLoginCode": {
-    "message": "Saisissez ce code sur GitHub :"
-  },
-  "ghLoginOpen": {
-    "message": "Copier le code et ouvrir GitHub"
-  },
-  "ghLoginWaiting": {
-    "message": "En attente de validation sur GitHub…"
-  },
-  "ghLoginDone": {
-    "message": "Connecté en tant que $1"
-  },
   "linkHaveCode": {
     "message": "J'ai un code d'association"
   },

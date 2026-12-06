@@ -409,9 +409,7 @@ textarea.field { border-radius: var(--radius-card); }
 .update-banner .btn.primary { background: var(--accent-ink); color: var(--accent); }
 .update-banner .iconbtn { color: var(--accent-ink); }
 
-/* GitHub sign-in and device link codes */
-.ghlogin { display: grid; gap: 8px; padding: 14px; border-radius: var(--radius-card); background: var(--card); }
-.ghcode { font: 600 24px/1.2 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .2em; text-align: center; user-select: all; }
+/* Device link codes */
 .linkbox { display: flex; gap: 16px; align-items: flex-start; }
 .linkbox img { border-radius: 12px; background: #fff; flex-shrink: 0; }
 .linkcode { max-height: 72px; overflow-y: auto; word-break: break-all; font: 11px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; padding: 8px; margin: 6px 0 10px; border-radius: 10px; background: var(--card); user-select: all; }

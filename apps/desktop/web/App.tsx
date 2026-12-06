@@ -1,7 +1,7 @@
 import { TotpQr } from './TotpQr';
 import { ScreenQrCapture } from './ScreenQrCapture';
 import { QuickSave } from './QuickSave';
-import { GithubLogin, LinkCodeFields, LinkDevice } from './DeviceLink';
+import { LinkCodeFields, LinkDevice } from './DeviceLink';
 import { createLinkCode } from '../../../src/core/link';
 import { startAutoSync, type SyncState } from '../src/auto-sync';
 import brandLogo from './assets/logo.png';
@@ -309,7 +309,6 @@ function AddVault({ engine, canCancel, onCancel, onDone }: { engine: Engine; can
             <button type="button" className="btn ghost sm" onClick={() => void chooseFolder()}>{t('change')}</button>
           </div>
         )}
-        {kind === 'github' && <GithubLogin repo={f.repo ?? ''} onDone={(r) => setF((x) => ({ ...x, repo: r.repo, token: r.token, branch: r.branch }))} />}
         {kind === 'github' && <><Field label={t('repository')} ph="user/vault" v={f.repo} on={set('repo')} /><Field label={t('accessToken')} ph="github_pat_…" secret v={f.token} on={set('token')} /><Field label={t('branch')} v={f.branch} on={set('branch')} /></>}
         {kind === 'gitlab' && <><Field label={t('server')} v={f.baseUrl} on={set('baseUrl')} /><Field label={t('project')} ph="group/vault" v={f.project} on={set('project')} /><Field label={t('accessToken')} secret v={f.token} on={set('token')} /><Field label={t('branch')} v={f.branch} on={set('branch')} /></>}
         {kind === 'webdav' && <><Field label={t('folderUrl')} ph="https://cloud.example.com/remote.php/dav/files/me/OpenPassword/" v={f.url} on={set('url')} /><Field label={t('username')} v={f.user} on={set('user')} /><Field label={t('password')} secret v={f.pass} on={set('pass')} /></>}
