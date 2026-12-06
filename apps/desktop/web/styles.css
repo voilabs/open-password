@@ -408,6 +408,13 @@ textarea.field { border-radius: var(--radius-card); }
 .update-banner b { font-weight: 500; }
 .update-banner .btn.primary { background: var(--accent-ink); color: var(--accent); }
 .update-banner .iconbtn { color: var(--accent-ink); }
+.pring { flex: none; transform: rotate(-90deg); }
+.pring.spin { animation: pring-spin .9s linear infinite; }
+.pring circle { fill: none; stroke-width: 2.25; }
+.pring-track { stroke: currentColor; opacity: .2; }
+.pring-fill { stroke: currentColor; stroke-linecap: round; transition: stroke-dashoffset .25s var(--ease); }
+@keyframes pring-spin { from { transform: rotate(-90deg); } to { transform: rotate(270deg); } }
+@media (prefers-reduced-motion: reduce) { .pring.spin { animation-duration: 2.4s; } .pring-fill { transition: none; } }
 
 /* Device link codes */
 .linkbox { display: flex; gap: 16px; align-items: flex-start; }

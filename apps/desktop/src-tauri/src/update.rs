@@ -1,8 +1,10 @@
 //! Updates come from the project's GitHub releases. Nothing installs on its own: the app only
-//! checks, and when the user asks, downloads the installer for this system and opens it.
+//! checks, and when the user asks, downloads the installer for this system and runs it. On Windows
+//! the installer runs silently and the app starts again; download progress goes to the window as
+//! `update-progress` events.
 
 use serde::Serialize;
-use tauri::AppHandle;
+use tauri::{AppHandle, Emitter};
 use tauri_plugin_http::reqwest;
 
 const LATEST: &str = "https://api.github.com/repos/voilabs/open-password/releases/latest";
@@ -60,15 +62,33 @@ pub async fn check_update(app: AppHandle) -> Result<Option<UpdateInfo>, String> 
     }))
 }
 
-/// Downloads the installer and opens it. Returns "restart" when the app is about to quit so the
+#[derive(Serialize, Clone)]
+struct Progress {
+    done: u64,
+    total: Option<u64>,
+}
+
+/// Downloads the installer and runs it. Returns "restart" when the app is about to quit so the
 /// installer can replace it (Windows, AppImage), or "opened" when the user finishes by hand.
 #[tauri::command]
 pub async fn install_update(app: AppHandle, url: String) -> Result<String, String> {
     if !url.starts_with(ASSETS) { return Err("Not an Open Password release file.".into()); }
     let name = url.rsplit('/').next().filter(|n| !n.is_empty() && !n.contains("..")).ok_or("Bad file name.")?.to_string();
-    let res = client()?.get(&url).send().await.map_err(|e| e.to_string())?;
+    let mut res = client()?.get(&url).send().await.map_err(|e| e.to_string())?;
     if !res.status().is_success() { return Err(format!("Download failed: {}", res.status())); }
-    let bytes = res.bytes().await.map_err(|e| e.to_string())?;
+    let total = res.content_length();
+    let mut bytes: Vec<u8> = Vec::with_capacity(total.unwrap_or(0) as usize);
+    let mut last = 0u64;
+    let _ = app.emit("update-progress", Progress { done: 0, total });
+    while let Some(chunk) = res.chunk().await.map_err(|e| e.to_string())? {
+        bytes.extend_from_slice(&chunk);
+        let done = bytes.len() as u64;
+        // about every 256 KB is plenty for a progress ring
+        if done - last >= 256 * 1024 || Some(done) == total {
+            last = done;
+            let _ = app.emit("update-progress", Progress { done, total });
+        }
+    }
     let dir = std::env::temp_dir().join("open-password-update");
     std::fs::create_dir_all(&dir).map_err(|e| e.to_string())?;
     let file = dir.join(&name);
@@ -76,7 +96,22 @@ pub async fn install_update(app: AppHandle, url: String) -> Result<String, Strin
 
     #[cfg(target_os = "windows")]
     {
-        std::process::Command::new(&file).spawn().map_err(|e| e.to_string())?;
+        // A hidden helper waits for the app to quit, runs the installer silently (per-user install,
+        // so no UAC prompt), then starts the updated app from the same place.
+        use std::os::windows::process::CommandExt;
+        const CREATE_NO_WINDOW: u32 = 0x0800_0000;
+        let exe = std::env::current_exe().map_err(|e| e.to_string())?;
+        let q = |p: &std::path::Path| p.display().to_string().replace('\'', "''");
+        let script = format!(
+            "Start-Sleep -Seconds 2; Start-Process -FilePath '{}' -ArgumentList '/S' -Wait; Start-Process -FilePath '{}'",
+            q(&file),
+            q(&exe)
+        );
+        std::process::Command::new("powershell.exe")
+            .args(["-NoProfile", "-NonInteractive", "-WindowStyle", "Hidden", "-Command", &script])
+            .creation_flags(CREATE_NO_WINDOW)
+            .spawn()
+            .map_err(|e| e.to_string())?;
         quit_soon(app);
         return Ok("restart".into());
     }

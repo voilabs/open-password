@@ -4,9 +4,12 @@ import { useEffect, useState } from 'react';
 import { inTauri, native } from './platform';
 
 export type UpdateInfo = { version: string; notes: string; url: string | null; page: string };
-type State = { checking: boolean; info: UpdateInfo | null; checked: boolean; error: string };
+/* install: null when idle; "download" with progress (0–1, or null when the size is unknown), then
+   "install" while the installer replaces the app and it restarts */
+export type Install = { phase: 'download' | 'install'; progress: number | null } | null;
+type State = { checking: boolean; info: UpdateInfo | null; checked: boolean; error: string; install: Install };
 
-let state: State = { checking: false, info: null, checked: false, error: '' };
+let state: State = { checking: false, info: null, checked: false, error: '', install: null };
 const listeners = new Set<(s: State) => void>();
 const emit = (next: Partial<State>) => { state = { ...state, ...next }; listeners.forEach((l) => l(state)); };
 
@@ -18,8 +21,26 @@ export async function checkForUpdate(): Promise<void> {
   finally { emit({ checking: false }); }
 }
 
-/* "restart": the app quits for the installer; "opened": the installer is open beside the app */
-export const installUpdate = (url: string) => native<string>('install_update', { url });
+/* "restart": the app quits and comes back updated; "opened": the installer is open beside the app */
+export async function installUpdate(url: string): Promise<string> {
+  if (state.install) return 'busy';
+  emit({ install: { phase: 'download', progress: 0 }, error: '' });
+  const { listen } = await import('@tauri-apps/api/event');
+  const off = await listen<{ done: number; total: number | null }>('update-progress', ({ payload: p }) => {
+    const progress = p.total ? Math.min(1, p.done / p.total) : null;
+    emit({ install: { phase: progress === 1 ? 'install' : 'download', progress } });
+  });
+  try {
+    const r = await native<string>('install_update', { url });
+    emit({ install: r === 'restart' ? { phase: 'install', progress: 1 } : null });
+    return r;
+  } catch (e) {
+    emit({ install: null });
+    throw e;
+  } finally {
+    off();
+  }
+}
 
 export function useUpdate(): State {
   const [s, set] = useState(state);
