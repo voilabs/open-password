@@ -161,7 +161,11 @@ function Screens({ mode }: { mode: ViewMode }) {
     setRecords(await engine.list());
   };
   const vaults = { records, onAdd: () => { lock(); setAdding(true); }, onSwitch: (id: string) => { setPick(id); lock(); } };
-  return <Mini syncState={session.config.kind === 'local' ? undefined : syncState} session={session} vaults={vaults} onLock={lock} onShare={onShare} onRemoveVault={onRemoveVault} />;
+  const linkCode = session.config.kind !== 'local' ? async (password: string) => {
+    await engine.open(session.record, password, { sync: false }); // checks the master password
+    return createLinkCode(password, { name: session.record.name, storage: session.config as Exclude<StorageConfig, { kind: 'local' }> });
+  } : undefined;
+  return <Mini syncState={session.config.kind === 'local' ? undefined : syncState} session={session} vaults={vaults} onLock={lock} onShare={onShare} onRemoveVault={onRemoveVault} {...(linkCode ? { linkCode } : {})} />;
 }
 
 /* ================================================================ lock & setup */
@@ -907,7 +911,7 @@ function SetRow({ title, sub, led, tile, children }: { title: string; sub: strin
 
 /* ================================================================ quick view (tray) */
 
-function Mini({ session, vaults, onLock, onShare, onRemoveVault, syncState }: { syncState?: SyncState; session: OpenVault; vaults: Vaults; onLock: () => void; onShare?: () => Promise<void>; onRemoveVault: () => Promise<void> }) {
+function Mini({ session, vaults, onLock, onShare, onRemoveVault, syncState, linkCode }: { linkCode?: (password: string) => Promise<string>; syncState?: SyncState; session: OpenVault; vaults: Vaults; onLock: () => void; onShare?: () => Promise<void>; onRemoveVault: () => Promise<void> }) {
   const [tab, setTab] = useState<'vault' | 'generator' | 'security' | 'settings'>('vault');
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState<Filter>('all');
@@ -980,7 +984,7 @@ function Mini({ session, vaults, onLock, onShare, onRemoveVault, syncState }: { 
       ))}
       {tab === 'generator' && <Generator onCopy={text => void copy(text, t('password'))}/>}
       {tab === 'security' && <Health entries={all} onOpen={id => { setTab('vault'); openDetail(id); }}/>}
-      {tab === 'settings' && <Settings onImport={async (items) => { for (const it of items) await vault.add(it); setRev((r) => r + 1); }} onShare={onShare} onCopy={(text) => void copy(text, t('value'))} onRemoveVault={() => void onRemoveVault()} current={session.record} vaults={vaults}/>}
+      {tab === 'settings' && <Settings onImport={async (items) => { for (const it of items) await vault.add(it); setRev((r) => r + 1); }} onShare={onShare} onCopy={(text) => void copy(text, t('value'))} onRemoveVault={() => void onRemoveVault()} current={session.record} vaults={vaults} {...(linkCode ? { linkCode } : {})}/>}
     </div>
     <nav className="tabbar" aria-label={t('quickNav')}>{tabs.map(([id,label,icon]) => <button key={id} className={'tab ' + (tab === id ? 'on' : '')} aria-current={tab === id ? 'page' : undefined} onClick={() => switchTab(id)}>{icon}<span>{label}</span></button>)}</nav>
     {toast && <div className="toast" role="status">{toast}</div>}

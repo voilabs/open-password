@@ -579,12 +579,6 @@ export function SettingsScreen({
                 </div>
               </Card>
 
-              {state.storageKind && state.storageKind !== 'local' && (
-                <Card title={tr('linkTitle')} subtitle={tr('linkDesc')}>
-                  <LinkDeviceCard />
-                </Card>
-              )}
-
               <Card title={tr('settingsChangeMasterPw')}>
                 <form onSubmit={(e) => void handleRekey(e)} className="space-y-3">
                   <Field label={tr('settingsCurrentMasterPw')}>
@@ -659,6 +653,11 @@ export function SettingsScreen({
               <Card title={tr('vaultsTitle')} subtitle={tr('vaultsSettingsDesc')}>
                 <VaultsPanel state={state} onState={onState} onReload={() => location.reload()} />
               </Card>
+              {state.storageKind && state.storageKind !== 'local' && (
+                <Card title={tr('linkTitle')} subtitle={tr('linkDesc')}>
+                  <LinkDeviceCard />
+                </Card>
+              )}
               <Card title={tr('vaultsBehavior')}>
                 <CheckRow
                   checked={state.prefs.keepVaultsUnlocked}

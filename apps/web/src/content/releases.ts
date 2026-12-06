@@ -7,6 +7,26 @@ export type Release = {
 
 export const RELEASES: Release[] = [
   {
+    version: "0.2.6",
+    status: "published",
+    en: {
+      title: "Link codes, easier to find",
+      summary: "The device link code now shows up where you look for it.",
+      changes: [
+        "Desktop: Settings → Link a new device now appears in the app (it was missing in 0.2.5).",
+        "Extension: the link card moved to Settings → Storage, under your vaults.",
+      ],
+    },
+    tr: {
+      title: "Bağlantı kodu artık kolay bulunuyor",
+      summary: "Cihaz bağlantı kodu artık aradığın yerde.",
+      changes: [
+        "Masaüstü: Ayarlar → Yeni cihaz bağla artık uygulamada görünüyor (0.2.5'te eksikti).",
+        "Eklenti: bağlantı kartı Ayarlar → Depolama sekmesine, kasalarının altına taşındı.",
+      ],
+    },
+  },
+  {
     version: "0.2.5",
     status: "published",
     en: {
