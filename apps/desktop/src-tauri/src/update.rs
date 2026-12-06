@@ -41,7 +41,8 @@ fn client() -> Result<reqwest::Client, String> {
 #[tauri::command]
 pub async fn check_update(app: AppHandle) -> Result<Option<UpdateInfo>, String> {
     let res = client()?.get(LATEST).header("Accept", "application/vnd.github+json").send().await.map_err(|e| e.to_string())?;
-    if res.status().as_u16() == 404 { return Ok(None); }
+    // no published release at all is not "up to date": say so instead
+    if res.status().as_u16() == 404 { return Err("No published release was found on GitHub.".into()); }
     if !res.status().is_success() { return Err(format!("GitHub answered {}", res.status())); }
     let release: serde_json::Value = serde_json::from_str(&res.text().await.map_err(|e| e.to_string())?).map_err(|e| e.to_string())?;
     let tag = release["tag_name"].as_str().unwrap_or_default();
