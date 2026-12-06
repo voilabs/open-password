@@ -1,0 +1,60 @@
+{
+  "metaTitle": "Download Open Password: Windows, Mac, Linux, browser and terminal",
+  "metaDescription": "Every Open Password download in one place: the Chrome extension, the Windows, macOS and Linux app, and the command-line tool. All free and open source.",
+  "crumb": "Download",
+  "h1": "Open Password on every device",
+  "lead": "Every download in one place. All free, all open source; your vault stays the same on whichever device you open it.",
+  "forYou": "For this device",
+  "downloadFor": "Download for {os}",
+  "version": "Version {v}",
+  "also": {
+    "extension": "{browser} extension",
+    "extensionMeta": "Add it to this browser",
+    "mobile": "Phone app",
+    "mobileMeta": "iPhone and Android",
+    "desktop": "Desktop app",
+    "desktopMeta": "Windows, macOS and Linux",
+    "phoneNote": "Until then, use the desktop app or the browser extension on your computer."
+  },
+  "jump": {
+    "extension": "Browser extension",
+    "desktop": "Desktop",
+    "mobile": "Mobile",
+    "cli": "Command line"
+  },
+  "extension": {
+    "h": "Browser extension",
+    "p": "Fills in your account on login pages, offers to save new logins and suggests strong passwords on sign-up forms.",
+    "opera": "In Opera, add Opera's “Install Chrome Extensions” add-on first."
+  },
+  "desktop": {
+    "h": "Desktop app",
+    "p": "For Windows, macOS and Linux. It lives in the tray, opens with a shortcut and shares its vault with the browser extension.",
+    "note": "The installers are not code-signed yet, so Windows SmartScreen and macOS Gatekeeper may warn on first launch.",
+    "allReleases": "All releases and release notes",
+    "files": {
+      "windows": "Installer",
+      "msi": "MSI package, for managed installs",
+      "macArm": "Apple silicon (M series)",
+      "macIntel": "Mac with an Intel processor",
+      "appImage": "Runs on any distribution without installing",
+      "deb": "Debian, Ubuntu and derivatives",
+      "rpm": "Fedora, openSUSE and derivatives"
+    }
+  },
+  "mobile": {
+    "h": "Mobile",
+    "p": "The iPhone and Android apps are on their way. They will be here as soon as they are out.",
+    "ios": "iPhone and iPad",
+    "android": "Android"
+  },
+  "cli": {
+    "h": "Command line",
+    "p": "Manage your vaults from the terminal and use them in scripts. Runs on Linux, macOS, Windows and WSL.",
+    "requires": "Requires Node.js 22 or newer.",
+    "npm": "npm page",
+    "copy": "Copy",
+    "copied": "Copied"
+  },
+  "source": "Source code on GitHub"
+}

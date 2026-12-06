@@ -1,11 +1,32 @@
 {
   "slug": "migrate",
   "title": "Geçiş rehberleri",
-  "menuIntro": "Eski şifre yöneticinden dakikalar içinde taşın.",
+  "menuIntro": "Eski şifre yöneticinden ya da tarayıcından dakikalar içinde taşın.",
   "metaTitle": "Şifre yöneticisi değiştirme rehberleri | Open Password",
-  "metaDescription": "Bitwarden, Proton Pass, Chrome ve Edge'den Open Password'e nasıl geçilir? Adım adım geçiş rehberleri.",
+  "metaDescription": "Bitwarden, 1Password, LastPass, Proton Pass, Google Chrome, Edge ve Firefox'tan Open Password'e nasıl geçilir? Adım adım geçiş rehberleri.",
   "h1": "Eski şifre yöneticinden taşın.",
-  "lead": "Open Password Bitwarden, Proton Pass, Chrome ve Edge'den içe aktarır. Her biri için adım adım rehber.",
+  "lead": "Open Password Bitwarden, 1Password, LastPass, Proton Pass, Google Chrome, Edge ve Firefox'tan içe aktarır. Hangisinden geliyorsan, onun için adım adım bir rehber var.",
+  "labels": {
+    "what": "Neler taşınır",
+    "format": "Dosya biçimi",
+    "file": "İnen dosya",
+    "steps": "Adımlara geç",
+    "from": "Kaynak",
+    "to": "Hedef",
+    "logins": "Giriş bilgileri",
+    "notes": "Notlar",
+    "totp": "2FA (TOTP) kodları",
+    "folders": "Klasörler ve kasalar",
+    "passkeys": "Passkey'ler",
+    "cards": "Kartlar ve kimlikler",
+    "yes": "Taşınır",
+    "no": "Taşınmaz",
+    "tags": "Etiket olarak",
+    "none": "Bu üründe yok",
+    "choose": "Nereden geliyorsun?",
+    "guide": "Rehberi aç",
+    "fields": "Alan alan, özel alanlarla"
+  },
   "items": [
     {
       "slug": "bitwarden",
@@ -14,29 +35,167 @@
       "metaTitle": "Bitwarden alternatifi: Bitwarden'dan Open Password'e geçiş",
       "metaDescription": "Bitwarden kayıtlı şifrelerini Open Password'e nasıl taşırsın? Dışa aktar, içe aktar ve dışa aktarılan dosyayı sil. Ücretsiz, açık kaynak ve sunucusuz.",
       "h1": "Bitwarden'dan Open Password'e geç.",
-      "lead": "Open Password Bitwarden kayıtlarını içe aktarabilir. Geçiş üç adımda biter.",
+      "lead": "Open Password, Bitwarden'ın şifresiz JSON dışa aktarımındaki her şeyi okur: girişler, notlar, 2FA kodları, passkey'ler, kartlar, kimlikler, SSH anahtarları, özel alanlar ve klasörler.",
       "sections": [
         {
-          "h": "1. Bitwarden'dan dışa aktar",
-          "p": "Bitwarden'ın dışa aktarma seçeneğini kullanarak kayıtlı şifrelerini bir dosyaya aktar. Bu dosya genellikle şifrelenmemiş olur, bu yüzden güvenli bir yerde tut."
+          "h": "1. Bitwarden'da dışa aktarmayı aç",
+          "p": "Web kasasında Araçlar → Kasayı dışa aktar yolunu izle. Tarayıcı eklentisinde ya da masaüstü uygulamasında aynı seçenek Ayarlar altında, Kasa başlığında durur."
         },
         {
-          "h": "2. Open Password'e içe aktar",
-          "p": "Open Password'ün içe aktarma bölümünden kaynak olarak Bitwarden'ı seç ve dışa aktardığın dosyayı göster. Kayıtların kasana eklenir ve cihazında şifrelenir."
+          "h": "2. Biçim olarak şifresiz .json seç",
+          "p": "Açılan listeden düz .json'ı seç. Passkey'ler, kartlar, kimlikler ve özel alanlar yalnızca bu biçimde eksiksiz gelir; .csv yalnızca girişleri ve notları taşır. \"Şifreli .json\" seçeneğini Open Password okuyamaz."
         },
         {
-          "h": "3. Dışa aktarılan dosyayı sil",
-          "p": "İçe aktarma bittiğinde, şifrelenmemiş dışa aktarma dosyasını bilgisayarından silmeyi unutma."
+          "h": "3. Ana parolanla onayla ve dosyayı kaydet",
+          "p": "Bitwarden dışa aktarmadan önce ana parolanı ister. Dosya şifresiz olarak iner; onu herkesin erişebildiği bir klasöre ya da bulut senkronizasyonlu bir yere koyma."
+        },
+        {
+          "h": "4. Open Password'e içe aktar",
+          "p": "Open Password eklentisini aç, Ayarlar → İçe Aktar sekmesinde \"Dosya seç\"e bas ve indirdiğin dosyayı göster. Biçimi kendisi tanır; kayıtlar cihazında AES-256-GCM ile şifrelenip kasana eklenir ve kaç kayıt geldiği ekranda yazar."
+        },
+        {
+          "h": "5. Passkey'leri ve kartları kontrol et",
+          "p": "Passkey'i olan bir sitede çıkış yapıp passkey ile yeniden gir; Open Password passkey'i önerir. Kartlar ve kimlikler, numara ve son kullanma tarihi gibi her bilgisi ayrı bir özel alanda olacak şekilde gelir; kart numarası ve güvenlik kodu gizli alan olarak saklanır. Klasörlerin etiket olur."
+        },
+        {
+          "h": "6. Dışa aktarılan dosyayı sil",
+          "p": "İçe aktarma bitince dosyayı sil ve çöp kutusunu boşalt. Bitwarden hesabını kapatmadan önce birkaç gün Open Password'le giriş yapıp her şeyin yerinde olduğundan emin ol."
         }
       ],
       "faq": [
         [
-          "Bitwarden kayıtlarım eksiksiz taşınır mı?",
-          "Open Password Bitwarden'dan içe aktarmayı destekler. İçe aktarmadan sonra birkaç girişi kontrol etmeni öneririz."
+          "Şifreli Bitwarden dışa aktarımını kullanabilir miyim?",
+          "Hayır. Şifreli .json dosyasını yalnızca Bitwarden açabilir. Şifresiz .json ya da .csv dışa aktar, içe aktardıktan hemen sonra dosyayı sil."
         ],
         [
-          "Geçişten sonra eski uygulamayı silmeli miyim?",
-          "Kayıtlarının Open Password'e geldiğinden emin olduktan sonra eski uygulamadaki verilerini silebilirsin."
+          "JSON mu CSV mi seçmeliyim?",
+          "JSON. Bitwarden'ın CSV dosyasında passkey'ler, kartlar, kimlikler ve özel alanlar yoktur; JSON bunların hepsini taşır. Klasörler iki biçimde de etiket olur."
+        ],
+        [
+          "2FA kodlarım taşınır mı?",
+          "Evet. Bitwarden'da bir girişe kaydettiğin doğrulama anahtarı Open Password'e gelir ve kodları üretmeye devam eder."
+        ],
+        [
+          "Passkey'lerim taşınır mı?",
+          "Evet. Bitwarden JSON dışa aktarımı passkey'leri özel anahtarıyla birlikte verir. Open Password bunları kasana passkey olarak ekler; o sitelerde yeniden kayıt olmadan passkey ile giriş yaparsın."
+        ],
+        [
+          "Geçişten sonra Bitwarden'ı silmeli miyim?",
+          "Kayıtlarının geldiğini ve girişlerin çalıştığını gördükten sonra Bitwarden'daki verilerini silebilir, hesabını kapatabilirsin."
+        ]
+      ]
+    },
+    {
+      "slug": "1password",
+      "title": "1Password'den geçiş",
+      "short": "1Password kayıtlarını CSV ile taşı.",
+      "metaTitle": "1Password alternatifi: 1Password'den Open Password'e geçiş",
+      "metaDescription": "1Password kayıtlarını Open Password'e nasıl taşırsın? CSV olarak dışa aktar, içe aktar, dosyayı sil. Ücretsiz, açık kaynak ve sunucusuz.",
+      "h1": "1Password'den Open Password'e geç.",
+      "lead": "1Password masaüstü uygulaması kayıtlarını CSV olarak verir; Open Password o dosyayı doğrudan okur. Girişlerin, notların ve 2FA kodların gelir.",
+      "sections": [
+        {
+          "h": "1. 1Password masaüstü uygulamasını aç",
+          "p": "Dışa aktarma yalnızca 1Password'ün masaüstü uygulamasında var; tarayıcı eklentisinde ve mobilde bulunmaz. Uygulamanın kilidini aç."
+        },
+        {
+          "h": "2. Dosya → Dışa aktar'ı seç",
+          "p": "Menüden Dosya → Dışa aktar'a git, birden fazla hesabın varsa dışa aktaracağın hesabı seç ve 1Password hesap parolanla onayla."
+        },
+        {
+          "h": "3. Biçim olarak CSV seç",
+          "p": "Biçim listesinden CSV'yi seç. 1PUX biçimini Open Password şimdilik okuyamaz. 1Password dosyayı şifrelemeden kaydeder, onu paylaşılan ya da buluta eşitlenen bir klasöre koyma."
+        },
+        {
+          "h": "4. Open Password'e içe aktar",
+          "p": "Open Password eklentisinde Ayarlar → İçe Aktar sekmesinde \"Dosya seç\"e bas ve CSV dosyasını göster. Başlık, adres, kullanıcı adı, şifre, not ve OTP sütunları kasana geçer ve cihazında şifrelenir."
+        },
+        {
+          "h": "5. Birkaç girişi kontrol et",
+          "p": "2FA kodu olan bir hesabı ve sık kullandığın birkaç girişi aç. 1Password etiketlerin Open Password'de etiket olur, favorilerin de korunur; kasa düzeni taşınmaz. 1Password CSV'si passkey içermez, onları sitelerde Open Password ile yeniden oluşturman gerekir."
+        },
+        {
+          "h": "6. Dışa aktarılan dosyayı sil",
+          "p": "İçe aktarma bitince CSV dosyasını sil ve çöp kutusunu boşalt. Girişlerin çalıştığını gördükten sonra 1Password aboneliğini kapatabilirsin."
+        }
+      ],
+      "faq": [
+        [
+          "1PUX dosyasını kullanabilir miyim?",
+          "Şimdilik hayır. 1Password'den CSV olarak dışa aktar; Open Password CSV'yi doğrudan okur."
+        ],
+        [
+          "Neden tarayıcı eklentisinde dışa aktarma yok?",
+          "1Password dışa aktarmayı yalnızca masaüstü uygulamasında sunar. Windows, macOS ya da Linux'taki uygulamayı kullan."
+        ],
+        [
+          "2FA kodlarım taşınır mı?",
+          "Evet. 1Password'ün CSV dosyasındaki OTP sütunu Open Password'e gelir ve kodları üretmeye devam eder."
+        ],
+        [
+          "Etiketlerim ve kasalarım ne olacak?",
+          "1Password etiketlerin Open Password'de etiket olarak gelir. Kasa düzeni CSV'de yer almadığı için kayıtlar tek listeye girer."
+        ],
+        [
+          "Passkey'lerim taşınır mı?",
+          "Hayır. O sitelere bir kez parolayla gir ve Open Password ile yeni bir passkey oluştur."
+        ]
+      ]
+    },
+    {
+      "slug": "lastpass",
+      "title": "LastPass'ten geçiş",
+      "short": "LastPass kayıtlarını CSV ile taşı.",
+      "metaTitle": "LastPass alternatifi: LastPass'ten Open Password'e geçiş",
+      "metaDescription": "LastPass kayıtlarını Open Password'e nasıl taşırsın? CSV olarak dışa aktar, içe aktar, dosyayı sil. Ücretsiz, açık kaynak ve sunucusuz.",
+      "h1": "LastPass'ten Open Password'e geç.",
+      "lead": "LastPass kasasını bir CSV dosyası olarak verir; Open Password o dosyayı doğrudan okur. Girişlerin, notların ve 2FA anahtarların gelir, klasörlerin etiket olur.",
+      "sections": [
+        {
+          "h": "1. LastPass'te dışa aktarmayı aç",
+          "p": "LastPass tarayıcı eklentisini aç ve Hesap → Kasa'yı dışa aktar yolunu izle. Web kasasında aynı seçenek Gelişmiş seçenekler altında, Dışa aktar adıyla durur."
+        },
+        {
+          "h": "2. Ana parolanla onayla",
+          "p": "LastPass dışa aktarmadan önce ana parolanı, bazen de e-postana gelen bir onayı ister. Onayladıktan sonra dosya iner."
+        },
+        {
+          "h": "3. CSV dosyasını kaydet",
+          "p": "LastPass şifresiz bir CSV dosyası verir. Tarayıcı dosyayı indirmek yerine metin olarak açarsa, metni olduğu gibi .csv uzantılı bir dosyaya kaydet."
+        },
+        {
+          "h": "4. Open Password'e içe aktar",
+          "p": "Open Password eklentisinde Ayarlar → İçe Aktar sekmesinde \"Dosya seç\"e bas ve CSV dosyasını göster. Kayıtlar cihazında şifrelenerek kasana eklenir; LastPass klasörlerin etiket olarak gelir."
+        },
+        {
+          "h": "5. Notları, kartları ve 2FA kodlarını kontrol et",
+          "p": "Giriş bilgileri, notlar ve kaydettiğin TOTP anahtarları taşınır, favorilerin korunur. LastPass'te not olarak saklanan kartlar ve adresler alan alan ayrılır: kart numarası, son kullanma tarihi gibi her bilgi ayrı bir özel alanda gelir. Passkey'ler taşınmaz."
+        },
+        {
+          "h": "6. Dışa aktarılan dosyayı sil",
+          "p": "İçe aktarma bitince CSV dosyasını sil ve çöp kutusunu boşalt. Girişlerin çalıştığını gördükten sonra LastPass hesabını kapatabilirsin."
+        }
+      ],
+      "faq": [
+        [
+          "LastPass klasörlerim korunur mu?",
+          "Evet. CSV'deki klasör (grouping) sütunu Open Password'de etikete dönüşür."
+        ],
+        [
+          "2FA kodlarım taşınır mı?",
+          "Evet. LastPass'te bir girişe kaydettiğin TOTP anahtarı Open Password'e gelir."
+        ],
+        [
+          "Güvenli notlarım ve kartlarım ne olacak?",
+          "Notlar ayrı kayıtlar olarak gelir. Kart, adres gibi notlar alanlarına ayrılır; kart numarası ve güvenlik kodu gizli alan olarak saklanır."
+        ],
+        [
+          "Dışa aktarma dosyası tarayıcıda metin olarak açıldı, ne yapmalıyım?",
+          "Metnin tamamını seç, bir metin düzenleyiciye yapıştır ve .csv uzantısıyla kaydet. Sonra o dosyayı içe aktar."
+        ],
+        [
+          "Passkey'lerim taşınır mı?",
+          "Hayır. O sitelere bir kez parolayla gir ve Open Password ile yeni bir passkey oluştur."
         ]
       ]
     },
@@ -47,62 +206,106 @@
       "metaTitle": "Proton Pass alternatifi: Proton Pass'ten Open Password'e geçiş",
       "metaDescription": "Proton Pass kayıtlı şifrelerini Open Password'e nasıl taşırsın? Dışa aktar, içe aktar ve dışa aktarılan dosyayı sil. Ücretsiz, açık kaynak ve sunucusuz.",
       "h1": "Proton Pass'ten Open Password'e geç.",
-      "lead": "Open Password Proton Pass kayıtlarını içe aktarabilir. Geçiş üç adımda biter.",
+      "lead": "Open Password, Proton Pass'in şifresiz JSON ve CSV dışa aktarımlarını okur. Girişlerin, notların, 2FA kodların, kartların, kimliklerin ve ek alanların gelir; her Proton kasası bir etikete dönüşür.",
       "sections": [
         {
-          "h": "1. Proton Pass'ten dışa aktar",
-          "p": "Proton Pass'in dışa aktarma seçeneğini kullanarak kayıtlı şifrelerini bir dosyaya aktar. Bu dosya genellikle şifrelenmemiş olur, bu yüzden güvenli bir yerde tut."
+          "h": "1. Proton Pass'te dışa aktarmayı aç",
+          "p": "Proton Pass'te Ayarlar'a gir ve Dışa aktar bölümünü aç. Web uygulamasında, tarayıcı eklentisinde ve masaüstü uygulamasında aynı seçenek bulunur."
         },
         {
-          "h": "2. Open Password'e içe aktar",
-          "p": "Open Password'ün içe aktarma bölümünden kaynak olarak Proton Pass'i seç ve dışa aktardığın dosyayı göster. Kayıtların kasana eklenir ve cihazında şifrelenir."
+          "h": "2. Biçim olarak şifresiz JSON seç",
+          "p": "Kartların, kimliklerin ve ek alanların da gelmesi için JSON'u seç; CSV yalnızca girişleri taşır. PGP ile şifreleme seçeneğini kapalı bırak; şifreli dışa aktarımı Open Password okuyamaz ve bunu sana söyler."
         },
         {
-          "h": "3. Dışa aktarılan dosyayı sil",
-          "p": "İçe aktarma bittiğinde, şifrelenmemiş dışa aktarma dosyasını bilgisayarından silmeyi unutma."
+          "h": "3. JSON seçtiysen zip dosyasını aç",
+          "p": "Proton Pass JSON dışa aktarımını bir .zip içinde verir. Zip'i aç; Open Password'e içindeki data.json dosyasını göstereceksin. CSV seçtiysen bu adımı atla."
+        },
+        {
+          "h": "4. Open Password'e içe aktar",
+          "p": "Open Password eklentisinde Ayarlar → İçe Aktar sekmesinde \"Dosya seç\"e bas ve .csv ya da data.json dosyasını seç. Kayıtlar cihazında şifrelenerek kasana eklenir."
+        },
+        {
+          "h": "5. Etiketleri, kartları ve 2FA kodlarını kontrol et",
+          "p": "Her Proton kasasındaki kayıtlar o kasanın adıyla etiketlenir. Girişler, notlar, TOTP anahtarları ve ek alanlar taşınır; kartlar, kimlikler, Wi-Fi ve SSH kayıtları her bilgisi ayrı bir özel alanda olacak şekilde gelir. Proton'un passkey'leri başka bir uygulamanın kullanabileceği biçimde dışa aktarılmadığı için taşınmaz."
+        },
+        {
+          "h": "6. Dışa aktarılan dosyaları sil",
+          "p": "İçe aktarma bitince .csv, .zip ve çıkardığın data.json dosyalarını sil, çöp kutusunu boşalt. Ancak ondan sonra Proton Pass'teki verileri temizle."
         }
       ],
       "faq": [
         [
-          "Proton Pass kayıtlarım eksiksiz taşınır mı?",
-          "Open Password Proton Pass'ten içe aktarmayı destekler. İçe aktarmadan sonra birkaç girişi kontrol etmeni öneririz."
+          "Şifreli Proton Pass dışa aktarımını kullanabilir miyim?",
+          "Hayır. PGP ile şifrelenmiş dosyayı Open Password açamaz. Şifresiz CSV ya da JSON dışa aktar ve işin bitince sil."
         ],
         [
-          "Geçişten sonra eski uygulamayı silmeli miyim?",
-          "Kayıtlarının Open Password'e geldiğinden emin olduktan sonra eski uygulamadaki verilerini silebilirsin."
+          "Birden fazla Proton kasam var, karışır mı?",
+          "Karışmaz. Her kaydın üstüne geldiği Proton kasasının adı etiket olarak eklenir; Open Password'de etikete göre süzebilirsin."
+        ],
+        [
+          "Proton e-posta takma adlarım ne olacak?",
+          "Takma adın kendisi Proton'da kalır ve çalışmaya devam eder. Open Password'e yalnızca o girişte kullandığın adres, kullanıcı adı olarak gelir."
+        ],
+        [
+          "2FA kodlarım taşınır mı?",
+          "Evet. Proton Pass'te bir girişe eklediğin TOTP anahtarı Open Password'e gelir ve kodlar aynı şekilde üretilir."
+        ],
+        [
+          "Geçişten sonra Proton Pass'i silmeli miyim?",
+          "Kayıtlarının geldiğinden ve girişlerin çalıştığından emin olduktan sonra Proton Pass'teki verilerini silebilirsin."
         ]
       ]
     },
     {
       "slug": "chrome",
-      "title": "Chrome'dan geçiş",
-      "short": "Chrome kayıtlarını Open Password'e taşı.",
-      "metaTitle": "Chrome alternatifi: Chrome'dan Open Password'e geçiş",
+      "title": "Google Chrome'dan geçiş",
+      "short": "Google Şifre Yöneticisi kayıtlarını taşı.",
+      "metaTitle": "Google Şifre Yöneticisi alternatifi: Chrome'dan Open Password'e geçiş",
       "metaDescription": "Chrome kayıtlı şifrelerini Open Password'e nasıl taşırsın? Dışa aktar, içe aktar ve dışa aktarılan dosyayı sil. Ücretsiz, açık kaynak ve sunucusuz.",
-      "h1": "Chrome'dan Open Password'e geç.",
-      "lead": "Open Password Chrome kayıtlarını içe aktarabilir. Geçiş üç adımda biter.",
+      "h1": "Google Chrome'dan Open Password'e geç.",
+      "lead": "Chrome kayıtlı şifrelerini tek bir CSV dosyası olarak verir; Open Password o dosyayı doğrudan okur. Google hesabınla eşitlenen şifreler de aynı dosyaya girer.",
       "sections": [
         {
-          "h": "1. Chrome'dan dışa aktar",
-          "p": "Chrome'un dışa aktarma seçeneğini kullanarak kayıtlı şifrelerini bir dosyaya aktar. Bu dosya genellikle şifrelenmemiş olur, bu yüzden güvenli bir yerde tut."
+          "h": "1. Google Şifre Yöneticisi'ni aç",
+          "p": "Chrome'da adres çubuğuna chrome://password-manager/settings yaz. Aynı sayfaya Ayarlar → Otomatik doldurma ve şifreler → Google Şifre Yöneticisi yoluyla da ulaşırsın."
         },
         {
-          "h": "2. Open Password'e içe aktar",
-          "p": "Open Password'ün içe aktarma bölümünden kaynak olarak Chrome'u seç ve dışa aktardığın dosyayı göster. Kayıtların kasana eklenir ve cihazında şifrelenir."
+          "h": "2. Şifreleri dışa aktar",
+          "p": "\"Şifreleri dışa aktar\" satırında \"Dosyayı indir\"e bas ve işletim sisteminin parolasıyla onayla. Chrome \"Chrome Passwords.csv\" adında şifresiz bir dosya indirir."
         },
         {
-          "h": "3. Dışa aktarılan dosyayı sil",
-          "p": "İçe aktarma bittiğinde, şifrelenmemiş dışa aktarma dosyasını bilgisayarından silmeyi unutma."
+          "h": "3. Open Password'e içe aktar",
+          "p": "Open Password eklentisinde Ayarlar → İçe Aktar sekmesinde \"Dosya seç\"e bas ve CSV dosyasını göster. Site adresi, kullanıcı adı, şifre ve not sütunları kasana geçer ve cihazında şifrelenir."
+        },
+        {
+          "h": "4. Chrome'un şifre kaydetmesini kapat",
+          "p": "Google Şifre Yöneticisi ayarlarında \"Şifreleri kaydetmeyi öner\" ve otomatik oturum açmayı kapat. Böylece giriş sayfalarında iki ayrı yönetici aynı anda araya girmez; doldurmayı Open Password yapar."
+        },
+        {
+          "h": "5. Dosyayı ve eski kayıtları sil",
+          "p": "CSV dosyasını sil ve çöp kutusunu boşalt. Girişlerin Open Password'le çalıştığını gördükten sonra istersen Chrome'daki kayıtlı şifreleri de silebilirsin."
         }
       ],
       "faq": [
         [
-          "Chrome kayıtlarım eksiksiz taşınır mı?",
-          "Open Password Chrome'dan içe aktarmayı destekler. İçe aktarmadan sonra birkaç girişi kontrol etmeni öneririz."
+          "Google hesabımla eşitlenen şifreler de gelir mi?",
+          "Evet. Chrome'da o an görünen bütün kayıtlı şifreler, eşitlenenler dahil, dışa aktarılan dosyaya girer."
         ],
         [
-          "Geçişten sonra eski uygulamayı silmeli miyim?",
-          "Kayıtlarının Open Password'e geldiğinden emin olduktan sonra eski uygulamadaki verilerini silebilirsin."
+          "Passkey'lerim taşınır mı?",
+          "Hayır. Chrome passkey'leri dışa aktarmaz. O sitelere bir kez parolayla gir ve Open Password ile yeni bir passkey oluştur."
+        ],
+        [
+          "Chrome'daki notlarım taşınır mı?",
+          "Evet. Chrome'un CSV dosyasındaki not sütunu Open Password'de kaydın notu olur."
+        ],
+        [
+          "Open Password Chrome'da çalışıyor mu?",
+          "Evet. Open Password eklentisi Chrome Web Mağazası'ndan kurulur ve giriş sayfalarında hesabını doldurur."
+        ],
+        [
+          "Geçişten sonra Chrome'daki şifreleri silmeli miyim?",
+          "Şart değil, ama aynı şifrenin iki yerde durmaması daha güvenli. Open Password'ün her şeyi doldurduğunu gördükten sonra silebilirsin."
         ]
       ]
     },
@@ -113,29 +316,102 @@
       "metaTitle": "Edge alternatifi: Edge'den Open Password'e geçiş",
       "metaDescription": "Edge kayıtlı şifrelerini Open Password'e nasıl taşırsın? Dışa aktar, içe aktar ve dışa aktarılan dosyayı sil. Ücretsiz, açık kaynak ve sunucusuz.",
       "h1": "Edge'den Open Password'e geç.",
-      "lead": "Open Password Edge kayıtlarını içe aktarabilir. Geçiş üç adımda biter.",
+      "lead": "Microsoft Edge kayıtlı şifrelerini bir CSV dosyası olarak verir; Open Password o dosyayı doğrudan okur. Microsoft hesabınla eşitlenen şifreler de dosyaya girer.",
       "sections": [
         {
-          "h": "1. Edge'den dışa aktar",
-          "p": "Edge'in dışa aktarma seçeneğini kullanarak kayıtlı şifrelerini bir dosyaya aktar. Bu dosya genellikle şifrelenmemiş olur, bu yüzden güvenli bir yerde tut."
+          "h": "1. Edge'in şifre ayarlarını aç",
+          "p": "Edge'de adres çubuğuna edge://settings/passwords yaz. Edge seni Cüzdan'daki Şifreler sayfasına götürür; oraya Ayarlar → Profiller → Şifreler yoluyla da ulaşırsın."
         },
         {
-          "h": "2. Open Password'e içe aktar",
-          "p": "Open Password'ün içe aktarma bölümünden kaynak olarak Edge'i seç ve dışa aktardığın dosyayı göster. Kayıtların kasana eklenir ve cihazında şifrelenir."
+          "h": "2. Şifreleri dışa aktar",
+          "p": "Şifreler sayfasının ayarlarından ya da \"…\" menüsünden \"Şifreleri dışa aktar\"ı seç ve Windows parolan ya da Windows Hello ile onayla. Edge \"Microsoft Edge Passwords.csv\" adında şifresiz bir dosya indirir."
         },
         {
-          "h": "3. Dışa aktarılan dosyayı sil",
-          "p": "İçe aktarma bittiğinde, şifrelenmemiş dışa aktarma dosyasını bilgisayarından silmeyi unutma."
+          "h": "3. Open Password'e içe aktar",
+          "p": "Open Password eklentisinde Ayarlar → İçe Aktar sekmesinde \"Dosya seç\"e bas ve CSV dosyasını göster. Site adresi, kullanıcı adı, şifre ve notlar kasana geçer ve cihazında şifrelenir."
+        },
+        {
+          "h": "4. Edge'in şifre kaydetmesini kapat",
+          "p": "Edge'in şifre ayarlarında \"Şifreleri kaydetmeyi öner\" ve otomatik oturum açmayı kapat. Böylece giriş sayfalarında yalnızca Open Password devreye girer."
+        },
+        {
+          "h": "5. Dosyayı ve eski kayıtları sil",
+          "p": "CSV dosyasını sil ve çöp kutusunu boşalt. Girişlerin Open Password'le çalıştığını gördükten sonra istersen Edge'deki kayıtlı şifreleri de silebilirsin."
         }
       ],
       "faq": [
         [
-          "Edge kayıtlarım eksiksiz taşınır mı?",
-          "Open Password Edge'den içe aktarmayı destekler. İçe aktarmadan sonra birkaç girişi kontrol etmeni öneririz."
+          "Microsoft hesabımla eşitlenen şifreler de gelir mi?",
+          "Evet. Edge'de o an görünen bütün kayıtlı şifreler, eşitlenenler dahil, dışa aktarılan dosyaya girer."
         ],
         [
-          "Geçişten sonra eski uygulamayı silmeli miyim?",
-          "Kayıtlarının Open Password'e geldiğinden emin olduktan sonra eski uygulamadaki verilerini silebilirsin."
+          "Passkey'lerim taşınır mı?",
+          "Hayır. Edge passkey'leri dışa aktarmaz. O sitelere bir kez parolayla gir ve Open Password ile yeni bir passkey oluştur."
+        ],
+        [
+          "Open Password Edge'de çalışıyor mu?",
+          "Evet. Edge Chromium tabanlıdır; Open Password eklentisini Chrome Web Mağazası'ndan Edge'e kurabilirsin."
+        ],
+        [
+          "Edge'deki kayıtlı kartlarım ne olacak?",
+          "Edge şifre dışa aktarımı yalnızca giriş bilgilerini içerir. Kartlar Edge Cüzdan'da kalır."
+        ],
+        [
+          "Geçişten sonra Edge'deki şifreleri silmeli miyim?",
+          "Şart değil, ama aynı şifrenin iki yerde durmaması daha güvenli. Open Password'ün her şeyi doldurduğunu gördükten sonra silebilirsin."
+        ]
+      ]
+    },
+    {
+      "slug": "firefox",
+      "title": "Firefox'tan geçiş",
+      "short": "Firefox kayıtlarını CSV ile taşı.",
+      "metaTitle": "Firefox şifre yöneticisi alternatifi: Firefox'tan Open Password'e geçiş",
+      "metaDescription": "Firefox'ta kayıtlı şifreleri Open Password'e nasıl taşırsın? CSV olarak dışa aktar, içe aktar, dosyayı sil. Ücretsiz, açık kaynak ve sunucusuz.",
+      "h1": "Firefox'tan Open Password'e geç.",
+      "lead": "Firefox kayıtlı şifrelerini tek bir CSV dosyası olarak verir; Open Password o dosyayı doğrudan okur. Mozilla hesabınla eşitlenen şifreler de dosyaya girer.",
+      "sections": [
+        {
+          "h": "1. Firefox'un şifre sayfasını aç",
+          "p": "Firefox'ta adres çubuğuna about:logins yaz. Aynı sayfaya menüden Şifreler seçeneğiyle de ulaşırsın."
+        },
+        {
+          "h": "2. Şifreleri dışa aktar",
+          "p": "Sayfanın sağ üstündeki \"…\" menüsünden \"Şifreleri dışa aktar\"ı seç ve bilgisayarının parolasıyla onayla. Firefox logins.csv adında şifresiz bir dosya kaydeder."
+        },
+        {
+          "h": "3. Open Password'e içe aktar",
+          "p": "Open Password eklentisinde Ayarlar → İçe Aktar sekmesinde \"Dosya seç\"e bas ve logins.csv dosyasını göster. Adres, kullanıcı adı ve şifreler kasana geçer; Firefox kayıtlara ad vermediği için her kayıt sitenin adresiyle adlandırılır."
+        },
+        {
+          "h": "4. Firefox'un şifre kaydetmesini kapat",
+          "p": "Firefox ayarlarında Gizlilik ve Güvenlik → Şifreler bölümünde \"Site şifrelerini kaydetmeyi sor\"u kapat. Böylece giriş sayfalarında yalnızca Open Password devreye girer."
+        },
+        {
+          "h": "5. Dosyayı ve eski kayıtları sil",
+          "p": "logins.csv dosyasını sil ve çöp kutusunu boşalt. Girişlerin çalıştığını gördükten sonra Firefox'taki kayıtlı şifreleri de silebilirsin."
+        }
+      ],
+      "faq": [
+        [
+          "Open Password Firefox eklentisi var mı?",
+          "Open Password eklentisi şimdilik Chromium tabanlı tarayıcılar içindir. Firefox'tan taşıdığın kayıtları Chrome, Edge ya da Brave'de ve masaüstü uygulamasında kullanabilirsin."
+        ],
+        [
+          "Mozilla hesabımla eşitlenen şifreler de gelir mi?",
+          "Evet. Firefox'ta o an görünen bütün kayıtlı şifreler dosyaya girer."
+        ],
+        [
+          "Kayıtlarımın adı neden sitenin adresi?",
+          "Firefox'un CSV dosyasında kayıt adı sütunu yoktur. Open Password her kaydı adresiyle adlandırır; istediğin zaman yeniden adlandırabilirsin."
+        ],
+        [
+          "Passkey'lerim taşınır mı?",
+          "Hayır. O sitelere bir kez parolayla gir ve Open Password ile yeni bir passkey oluştur."
+        ],
+        [
+          "Geçişten sonra Firefox'taki şifreleri silmeli miyim?",
+          "Şart değil, ama aynı şifrenin iki yerde durmaması daha güvenli. Open Password'ün her şeyi doldurduğunu gördükten sonra silebilirsin."
         ]
       ]
     }

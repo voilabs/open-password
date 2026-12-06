@@ -185,7 +185,7 @@ export default function Home() {
                 {h.closeText}
               </p>
               <div className="flex w-full max-w-[480px] flex-col gap-3 sm:flex-row">
-                <Sq href={lp("/platforms")} solid>{ui.common.download}</Sq>
+                <Sq href={lp("/download")} solid>{ui.common.download}</Sq>
                 <Sq href={REPOSITORY_URL}>{ui.common.sourceCode}</Sq>
               </div>
             </Reveal>

@@ -272,7 +272,7 @@ export function BlogPost({ post, more }: { post: PostMeta & { source: MDXRemoteS
           <div className="mt-20 border-t border-ink/15 pt-16 flex flex-wrap items-end justify-between gap-8">
             <p className="max-w-[18ch] text-[clamp(2rem,4vw,3.5rem)] font-medium leading-[1] tracking-[-0.035em]">{t.cta}</p>
             <div className="w-full max-w-[260px]">
-              <Sq href={lp("/platforms")} solid>
+              <Sq href={lp("/download")} solid>
                 {ui.common.download}
               </Sq>
             </div>

@@ -30,6 +30,7 @@ export type Group = {
   lead: string;
   art: Art;
   items: Item[];
+  labels?: Record<string, string>; // a group\'s own small words, e.g. the migration pages\' "what comes over" table
 };
 
 export const SITE = {

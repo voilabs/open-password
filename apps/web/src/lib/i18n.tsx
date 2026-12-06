@@ -4,17 +4,19 @@
 import { createContext, type ReactNode, useContext } from "react";
 import type TrTools from "../../content/site/tr/tools.json";
 import type TrUi from "../../content/site/tr/ui.json";
+import type TrDownload from "../../content/site/tr/download.json";
 import type { Art } from "@/content/site";
 import { hreflang, SITE_LOCALES } from "@/content/locales";
 
 export type Ui = typeof TrUi;
 export type ToolStrings = typeof TrTools;
+export type DownloadStrings = typeof TrDownload;
 
 /* the slice of every group the menus and the footer need on every page */
 export type NavItem = { slug: string; title: string; short: string };
 export type NavGroup = { slug: string; title: string; menuIntro: string; art: Art; items: NavItem[] };
 
-export type I18n = { locale: string; ui: Ui; nav: NavGroup[]; tools?: ToolStrings };
+export type I18n = { locale: string; ui: Ui; nav: NavGroup[]; tools?: ToolStrings; download?: DownloadStrings };
 
 const Ctx = createContext<I18n | null>(null);
 
@@ -28,6 +30,11 @@ export function useI18n(): I18n {
   return v;
 }
 export const useUi = () => useI18n().ui;
+export function useDownloadStrings(): DownloadStrings {
+  const d = useI18n().download;
+  if (!d) throw new Error("Download strings were not loaded for this page.");
+  return d;
+}
 export function useTools(): ToolStrings {
   const t = useI18n().tools;
   if (!t) throw new Error("Tool strings were not loaded for this page.");

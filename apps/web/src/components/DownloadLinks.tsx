@@ -7,7 +7,7 @@ import { useUi } from "@/lib/i18n";
 type Tone = keyof typeof SQ;
 
 /* the installer that fits the visitor's system; Windows until the browser says otherwise */
-function useDesktopFile(): DesktopFile {
+export function useDesktopFile(): DesktopFile {
   const [file, setFile] = useState<DesktopFile>("windows");
   useEffect(() => {
     const ua = navigator.userAgent;
@@ -18,7 +18,7 @@ function useDesktopFile(): DesktopFile {
   return file;
 }
 
-type Latest = { version: string; urls: Partial<Record<DesktopFile, string>> };
+export type Latest = { version: string; urls: Partial<Record<DesktopFile, string>> };
 const CACHE = "op.latest-release";
 let pending: Promise<Latest | null> | null = null;
 
@@ -43,12 +43,12 @@ function fetchLatest(): Promise<Latest | null> {
   return pending;
 }
 
-function useLatest(): Latest {
+export function useLatest(): Latest {
   const [latest, setLatest] = useState<Latest>({ version: DESKTOP_VERSION, urls: {} });
   useEffect(() => { void fetchLatest().then((l) => { if (l) setLatest(l); }); }, []);
   return latest;
 }
-const urlFor = (l: Latest, k: DesktopFile) => l.urls[k] ?? DESKTOP_FILES[k].url;
+export const urlFor = (l: Latest, k: DesktopFile) => l.urls[k] ?? DESKTOP_FILES[k].url;
 
 const btn = "flex min-h-16 flex-1 items-end justify-between gap-4 p-4 font-medium no-underline transition-colors";
 
