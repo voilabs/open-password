@@ -1,94 +1,13 @@
-/** "GitHub ile giriş yap" ve cihaz bağlama kodu: token'ı her cihazda yeniden üretmeden kurulum. */
+/** Cihaz bağlama kodu: token'ı her cihazda yeniden üretmeden kurulum. */
 
-import { useEffect, useRef, useState, type FormEvent } from 'react';
+import { useState, type FormEvent } from 'react';
 import QRCode from 'qrcode';
 import { readLinkCode, type LinkPayload } from '@core/link';
 import { storageLabel } from '@core/storage';
-import { githubLoginAvailable } from '@core/storage/github-auth';
 import { t } from '../../shared/i18n';
-import { send, type GithubLoginStatus } from '../../shared/messages';
+import { send } from '../../shared/messages';
 import { Button, ErrorText, Field, PasswordInput, Spinner, TextArea } from '../../ui/ui';
 import { requestOriginPermission } from './StorageForm';
-
-export interface GithubLoginResult {
-  readonly login: string;
-  readonly repo: string;
-  readonly branch: string;
-  readonly token: string;
-}
-
-/**
- * Kodu GitHub'a girmek için sekme açılınca popup kapanır; yoklama arka planda sürer ve popup tekrar
- * açıldığında sonuç buradan okunur.
- */
-export function GithubLoginBox({ repo, onDone }: { repo: string; onDone: (r: GithubLoginResult) => void }): JSX.Element | null {
-  const [st, setSt] = useState<GithubLoginStatus>({ state: 'idle' });
-  const [err, setErr] = useState('');
-  const doneRef = useRef(onDone);
-  doneRef.current = onDone;
-
-  useEffect(() => {
-    let alive = true;
-    const tick = (): void => {
-      void send('github:login:status', {}).then((s) => {
-        if (!alive) return;
-        setSt(s);
-        if (s.state === 'done') doneRef.current(s);
-      });
-    };
-    tick();
-    const id = setInterval(tick, 2000);
-    return () => {
-      alive = false;
-      clearInterval(id);
-    };
-  }, []);
-
-  if (!githubLoginAvailable()) return null;
-
-  const start = (): void => {
-    setErr('');
-    const perm = requestOriginPermission('https://github.com'); // tıklamayla aynı anda
-    void perm
-      .then(() => send('github:login:start', { repo }))
-      .then(setSt)
-      .catch((e: Error) => setErr(e.message));
-  };
-
-  const open = (s: Extract<GithubLoginStatus, { state: 'pending' }>): void => {
-    void navigator.clipboard.writeText(s.userCode).finally(() => void chrome.tabs.create({ url: s.verificationUri }));
-  };
-
-  return (
-    <div className="space-y-2 rounded-2xl bg-line/[0.045] p-3">
-      {st.state === 'pending' ? (
-        <>
-          <p className="text-[12px] text-muted">{t('ghLoginCode')}</p>
-          <div className="select-all text-center font-mono text-[22px] font-semibold tracking-[0.2em]">{st.userCode}</div>
-          <Button className="w-full" onClick={() => open(st)}>
-            {t('ghLoginOpen')}
-          </Button>
-          <p className="flex items-center justify-center gap-2 text-[12px] text-muted">
-            <Spinner size={12} /> {t('ghLoginWaiting')}
-          </p>
-          <button type="button" className="w-full text-[12px] text-muted hover:text-fg" onClick={() => void send('github:login:clear', {}).then(() => setSt({ state: 'idle' }))}>
-            {t('cancel')}
-          </button>
-        </>
-      ) : st.state === 'done' ? (
-        <p className="text-[13px]">{t('ghLoginDone', st.login)} · <span className="font-mono">{st.repo}</span></p>
-      ) : (
-        <>
-          <Button className="w-full" onClick={start}>
-            {t('ghLoginButton')}
-          </Button>
-          <p className="text-[12px] leading-snug text-muted">{t('ghLoginHint')}</p>
-        </>
-      )}
-      <ErrorText>{err || (st.state === 'error' ? st.error : '')}</ErrorText>
-    </div>
-  );
-}
 
 /** Kurulum: başka cihazda oluşturulan kodu ana parolayla açıp aynı depoya bağlanır. */
 export function LinkCodeForm({ onDone }: { onDone: () => void }): JSX.Element {

@@ -1153,24 +1153,6 @@
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
   },
-  "ghLoginButton": {
-    "message": "Prijava putem GitHuba"
-  },
-  "ghLoginHint": {
-    "message": "Nema tokena za kopiranje. Ostavi repozitorij prazan da se izradi privatni."
-  },
-  "ghLoginCode": {
-    "message": "Unesi ovaj kod na GitHubu:"
-  },
-  "ghLoginOpen": {
-    "message": "Kopiraj kod i otvori GitHub"
-  },
-  "ghLoginWaiting": {
-    "message": "Čeka se odobrenje na GitHubu…"
-  },
-  "ghLoginDone": {
-    "message": "Prijavljen kao $1"
-  },
   "linkHaveCode": {
     "message": "Imam kod za povezivanje"
   },

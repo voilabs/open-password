@@ -1153,24 +1153,6 @@
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
   },
-  "ghLoginButton": {
-    "message": "Sign in with GitHub"
-  },
-  "ghLoginHint": {
-    "message": "No token to copy. Leave the repository empty to create a private one."
-  },
-  "ghLoginCode": {
-    "message": "Enter this code on GitHub:"
-  },
-  "ghLoginOpen": {
-    "message": "Copy code and open GitHub"
-  },
-  "ghLoginWaiting": {
-    "message": "Waiting for approval on GitHub…"
-  },
-  "ghLoginDone": {
-    "message": "Signed in as $1"
-  },
   "linkHaveCode": {
     "message": "I have a link code"
   },

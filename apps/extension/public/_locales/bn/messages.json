@@ -1153,24 +1153,6 @@
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
   },
-  "ghLoginButton": {
-    "message": "GitHub দিয়ে সাইন ইন করুন"
-  },
-  "ghLoginHint": {
-    "message": "কোনো টোকেন কপি করতে হবে না। ব্যক্তিগত রিপোজিটরি তৈরি করতে রিপোজিটরি ফাঁকা রাখুন।"
-  },
-  "ghLoginCode": {
-    "message": "GitHub-এ এই কোডটি দিন:"
-  },
-  "ghLoginOpen": {
-    "message": "কোড কপি করে GitHub খুলুন"
-  },
-  "ghLoginWaiting": {
-    "message": "GitHub-এ অনুমোদনের অপেক্ষায়…"
-  },
-  "ghLoginDone": {
-    "message": "$1 হিসেবে সাইন ইন করা হয়েছে"
-  },
   "linkHaveCode": {
     "message": "আমার কাছে লিংক কোড আছে"
   },

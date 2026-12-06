@@ -1153,24 +1153,6 @@
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
   },
-  "ghLoginButton": {
-    "message": "GitHub ಮೂಲಕ ಸೈನ್ ಇನ್ ಮಾಡಿ"
-  },
-  "ghLoginHint": {
-    "message": "ಯಾವುದೇ ಟೋಕನ್ ನಕಲಿಸಬೇಕಿಲ್ಲ. ಖಾಸಗಿ ರೆಪೊಸಿಟರಿ ರಚಿಸಲು ರೆಪೊಸಿಟರಿಯನ್ನು ಖಾಲಿ ಬಿಡಿ."
-  },
-  "ghLoginCode": {
-    "message": "ಈ ಕೋಡ್ ಅನ್ನು GitHub ನಲ್ಲಿ ನಮೂದಿಸಿ:"
-  },
-  "ghLoginOpen": {
-    "message": "ಕೋಡ್ ನಕಲಿಸಿ ಮತ್ತು GitHub ತೆರೆಯಿರಿ"
-  },
-  "ghLoginWaiting": {
-    "message": "GitHub ನಲ್ಲಿ ಅನುಮೋದನೆಗಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ…"
-  },
-  "ghLoginDone": {
-    "message": "$1 ಆಗಿ ಸೈನ್ ಇನ್ ಆಗಿದೆ"
-  },
   "linkHaveCode": {
     "message": "ನನ್ನ ಬಳಿ ಲಿಂಕ್ ಕೋಡ್ ಇದೆ"
   },

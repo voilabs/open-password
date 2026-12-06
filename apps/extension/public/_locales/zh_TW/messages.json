@@ -1153,24 +1153,6 @@
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
   },
-  "ghLoginButton": {
-    "message": "使用 GitHub 登入"
-  },
-  "ghLoginHint": {
-    "message": "不需複製權杖。存放庫留空會建立一個私人存放庫。"
-  },
-  "ghLoginCode": {
-    "message": "在 GitHub 上輸入此代碼："
-  },
-  "ghLoginOpen": {
-    "message": "複製代碼並開啟 GitHub"
-  },
-  "ghLoginWaiting": {
-    "message": "正在等待 GitHub 上的核准…"
-  },
-  "ghLoginDone": {
-    "message": "已登入為 $1"
-  },
   "linkHaveCode": {
     "message": "我有連結碼"
   },

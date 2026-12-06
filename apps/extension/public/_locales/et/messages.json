@@ -1153,24 +1153,6 @@
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
   },
-  "ghLoginButton": {
-    "message": "Logi sisse GitHubiga"
-  },
-  "ghLoginHint": {
-    "message": "Tokenit pole vaja kopeerida. Jäta hoidla tühjaks, et luua privaatne."
-  },
-  "ghLoginCode": {
-    "message": "Sisesta see kood GitHubis:"
-  },
-  "ghLoginOpen": {
-    "message": "Kopeeri kood ja ava GitHub"
-  },
-  "ghLoginWaiting": {
-    "message": "Ootan kinnitust GitHubis…"
-  },
-  "ghLoginDone": {
-    "message": "Sisse logitud kui $1"
-  },
   "linkHaveCode": {
     "message": "Mul on sidumiskood"
   },

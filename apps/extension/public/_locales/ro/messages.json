@@ -1153,24 +1153,6 @@
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
   },
-  "ghLoginButton": {
-    "message": "Conectează-te cu GitHub"
-  },
-  "ghLoginHint": {
-    "message": "Fără token de copiat. Lasă depozitul gol pentru a crea unul privat."
-  },
-  "ghLoginCode": {
-    "message": "Introdu acest cod pe GitHub:"
-  },
-  "ghLoginOpen": {
-    "message": "Copiază codul și deschide GitHub"
-  },
-  "ghLoginWaiting": {
-    "message": "Se așteaptă aprobarea pe GitHub…"
-  },
-  "ghLoginDone": {
-    "message": "Conectat ca $1"
-  },
   "linkHaveCode": {
     "message": "Am un cod de asociere"
   },

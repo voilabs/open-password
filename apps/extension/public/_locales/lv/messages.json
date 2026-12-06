@@ -1153,24 +1153,6 @@
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
   },
-  "ghLoginButton": {
-    "message": "Pierakstīties ar GitHub"
-  },
-  "ghLoginHint": {
-    "message": "Nav jākopē marķieris. Atstājiet repozitoriju tukšu, lai izveidotu privātu."
-  },
-  "ghLoginCode": {
-    "message": "Ievadiet šo kodu GitHub:"
-  },
-  "ghLoginOpen": {
-    "message": "Kopēt kodu un atvērt GitHub"
-  },
-  "ghLoginWaiting": {
-    "message": "Gaida apstiprinājumu GitHub…"
-  },
-  "ghLoginDone": {
-    "message": "Pierakstījies kā $1"
-  },
   "linkHaveCode": {
     "message": "Man ir sasaistes kods"
   },

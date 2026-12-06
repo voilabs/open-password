@@ -1153,24 +1153,6 @@
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
   },
-  "ghLoginButton": {
-    "message": "ลงชื่อเข้าใช้ด้วย GitHub"
-  },
-  "ghLoginHint": {
-    "message": "ไม่ต้องคัดลอกโทเค็น เว้นที่เก็บว่างไว้เพื่อสร้างที่เก็บส่วนตัว"
-  },
-  "ghLoginCode": {
-    "message": "ป้อนรหัสนี้บน GitHub:"
-  },
-  "ghLoginOpen": {
-    "message": "คัดลอกรหัสและเปิด GitHub"
-  },
-  "ghLoginWaiting": {
-    "message": "กำลังรอการอนุมัติบน GitHub…"
-  },
-  "ghLoginDone": {
-    "message": "ลงชื่อเข้าใช้เป็น $1"
-  },
   "linkHaveCode": {
     "message": "ฉันมีรหัสเชื่อมโยง"
   },
