@@ -3,7 +3,7 @@ import { EmptyVaultWizard } from '../components/EmptyVaultWizard';
 /** Proton Pass tarzı tam ekran, üstten sekmeli Ayarlar görünümü. */
 
 import { useEffect, useRef, useState, type FormEvent } from 'react';
-import { exportVaultCsv, exportVaultJson, parseImportText } from '@core/transfer';
+import { exportVaultCsv, exportVaultJson, parseImportFile } from '@core/transfer';
 import type { VaultEntry } from '@core/types';
 import { chosenLanguage, getUILanguage, setLanguage, t as tr } from '../../shared/i18n';
 import { send, type ExtensionPrefs, type StateInfo, type ThemePreference } from '../../shared/messages';
@@ -224,8 +224,7 @@ export function SettingsScreen({
     setInfo('');
     setBusy(true);
     try {
-      const text = await file.text();
-      const parsed = parseImportText(text);
+      const parsed = await parseImportFile(new Uint8Array(await file.arrayBuffer()));
       if (parsed.length === 0) throw new Error(tr('settingsImportEmpty'));
       const { added } = await send('importEntries', { entries: parsed });
       setInfo(tr('settingsImportSuccess', added));
@@ -611,7 +610,7 @@ export function SettingsScreen({
                 <input
                   ref={fileRef}
                   type="file"
-                  accept=".csv,.json,text/csv,application/json"
+                  accept=".csv,.json,.xml,.1pux,.zip,.passkey,text/csv,application/json,text/xml,application/zip"
                   className="hidden"
                   onChange={(e) => void handleImportFile(e.target.files?.[0])}
                 />

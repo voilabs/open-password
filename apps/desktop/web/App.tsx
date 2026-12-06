@@ -10,6 +10,7 @@ import { generatePassword, passwordStrength, DEFAULT_PASSWORD_OPTIONS, type Pass
 import { generateTotp, parseTotpInput } from '../../../src/core/totp';
 import { analyzeVaultHealth } from '../../../src/core/health';
 import { emptyEntryInput } from '../../../src/core/vault';
+import { parseImportFile } from '../../../src/core/transfer';
 import type { StorageConfig, VaultEntry, VaultEntryInput } from '../../../src/core/types';
 import {
   LocalStore, autoLockMinutes, autostart, copyText, inTauri, native, nativeFetch, onViewMode, onLockRequested, pickVaultFolder,
@@ -461,6 +462,7 @@ function Workspace({ engine, session, records, onLock, onRecords, onShare, syncR
             onCopy={async (t) => { await copyText(t, 120_000); say('Copied'); }}
             onRemoveVault={async () => { if (confirm(`Remove "${session.record.name}" from this app? Its files in storage stay.`)) { await engine.remove(session.record.id); onLock(); await onRecords(); } }}
             onShare={onShare}
+            onImport={async (items) => { for (const it of items) await v.add(it); bump(); }}
             current={session.record}
             vaults={{ records, onAdd: onLock, onSwitch: onLock }}
           />
@@ -704,7 +706,7 @@ function Health({ entries, onOpen }: { entries: VaultEntry[]; onOpen: (id: strin
 
 type Vaults = { records: VaultRecord[]; onAdd: () => void; onSwitch: (id: string) => void };
 
-function Settings({ onCopy, onRemoveVault, current, vaults, onShare }: { onShare?: () => Promise<void>; onCopy: (t: string) => void; onRemoveVault: () => void; current: VaultRecord; vaults: Vaults }) {
+function Settings({ onCopy, onRemoveVault, current, vaults, onShare, onImport }: { onShare?: () => Promise<void>; onCopy: (t: string) => void; onRemoveVault: () => void; current: VaultRecord; vaults: Vaults; onImport: (items: VaultEntryInput[]) => Promise<void> }) {
   const { t, pref, setPref } = useI18n();
   const [st, setSt] = useState<ServerStatus | null>(null);
   const [auto, setAuto] = useState(false);
@@ -713,6 +715,23 @@ function Settings({ onCopy, onRemoveVault, current, vaults, onShare }: { onShare
   const [serverBusy, setServerBusy] = useState(false);
   const [err, setErr] = useState('');
   const [version, setVersion] = useState('');
+  const [importMsg, setImportMsg] = useState('');
+  const [importing, setImporting] = useState(false);
+  const fileRef = useRef<HTMLInputElement>(null);
+  const importFile = (file: File | undefined) => void run(async () => {
+    if (!file) return;
+    setImportMsg('');
+    setImporting(true);
+    try {
+      const items = await parseImportFile(new Uint8Array(await file.arrayBuffer()));
+      if (!items.length) throw new Error(t('importEmpty'));
+      await onImport(items);
+      setImportMsg(t('importDone', { n: items.length, p: items.filter((i) => i.passkeys?.length).length }));
+    } finally {
+      setImporting(false);
+      if (fileRef.current) fileRef.current.value = '';
+    }
+  });
   useEffect(() => { void serverStatus().then(setSt); void autostart().then(setAuto); void appVersion().then(setVersion); }, []);
   // the folder and the sync server only matter for vaults kept on this computer
   const hasFolder = vaults.records.some((r) => r.kind === 'desktop');
@@ -776,6 +795,14 @@ function Settings({ onCopy, onRemoveVault, current, vaults, onShare }: { onShare
           </SetRow>
         ))}
         <div className="kv"><button className="btn ghost sm" onClick={vaults.onAdd}><IPlus size={15} />{t('addVault')}</button></div>
+      </div>
+
+      <div className="ghead2">{t('importHead')}</div>
+      <div className="group">
+        <SetRow tile={['t-teal', <IFolder />]} title={t('importTitle')} sub={importMsg || t('importSub')}>
+          <input ref={fileRef} type="file" hidden accept=".csv,.json,.xml,.1pux,.zip,.passkey" onChange={(e) => importFile(e.target.files?.[0])} />
+          <button className="btn ghost xs" disabled={importing} onClick={() => fileRef.current?.click()}><IFolder size={14} />{importing ? t('importing') : t('chooseFile')}</button>
+        </SetRow>
       </div>
 
       <div className="ghead2">{t('thisVault')}</div>
@@ -926,7 +953,7 @@ function Mini({ session, vaults, onLock, onShare, onRemoveVault, syncState }: { 
       ))}
       {tab === 'generator' && <Generator onCopy={text => void copy(text, t('password'))}/>}
       {tab === 'security' && <Health entries={all} onOpen={id => { setTab('vault'); openDetail(id); }}/>}
-      {tab === 'settings' && <Settings onShare={onShare} onCopy={(text) => void copy(text, t('value'))} onRemoveVault={() => void onRemoveVault()} current={session.record} vaults={vaults}/>}
+      {tab === 'settings' && <Settings onImport={async (items) => { for (const it of items) await vault.add(it); setRev((r) => r + 1); }} onShare={onShare} onCopy={(text) => void copy(text, t('value'))} onRemoveVault={() => void onRemoveVault()} current={session.record} vaults={vaults}/>}
     </div>
     <nav className="tabbar" aria-label={t('quickNav')}>{tabs.map(([id,label,icon]) => <button key={id} className={'tab ' + (tab === id ? 'on' : '')} aria-current={tab === id ? 'page' : undefined} onClick={() => switchTab(id)}>{icon}<span>{label}</span></button>)}</nav>
     {toast && <div className="toast" role="status">{toast}</div>}

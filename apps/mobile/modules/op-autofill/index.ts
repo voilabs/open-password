@@ -19,6 +19,11 @@ interface NativeAutofill {
   openSettings(): Promise<boolean>;
   /** Android: "biyometri yoksa ekran kilidi" tercihini servisin okuyacağı yere yazar (iOS'ta etkisiz). */
   setLockFallback(on: boolean): Promise<void>;
+  /** iOS 26 Credential Exchange: başka bir uygulamadan gelen aktarım bekliyor mu (Android'de yok). */
+  hasCredentialExchange?(): boolean;
+  /** Bekleyen aktarımı FIDO CXF JSON'u olarak verir; yoksa null. Tek kullanımlık. */
+  takeCredentialExchange?(): Promise<string | null>;
+  addListener?(event: 'onCredentialExchange', cb: () => void): { remove(): void };
 }
 
 /** Expo Go'da (yerel modül yok) null. */

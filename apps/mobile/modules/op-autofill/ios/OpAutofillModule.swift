@@ -4,8 +4,33 @@ import ExpoModulesCore
 /// Uygulama ↔ autofill köprüsü: anahtar üretimi, şifreli anlık görüntü yazımı, durum, ayarlar.
 /// Kasa anahtarı / ana parola buraya hiç gelmez; yalnızca zaten şifrelenmiş JSON.
 public class OpAutofillModule: Module {
+  private var exchangeObserver: NSObjectProtocol?
+
   public func definition() -> ModuleDefinition {
     Name("OpAutofill")
+
+    Events("onCredentialExchange")
+
+    OnStartObserving {
+      self.exchangeObserver = NotificationCenter.default.addObserver(forName: OPCredentialExchange.notification, object: nil, queue: .main) { [weak self] _ in
+        self?.sendEvent("onCredentialExchange", [:])
+      }
+    }
+
+    OnStopObserving {
+      if let o = self.exchangeObserver { NotificationCenter.default.removeObserver(o) }
+      self.exchangeObserver = nil
+    }
+
+    /// iOS 26 Credential Exchange: başka bir uygulamadan gelen veri bekliyor mu?
+    Function("hasCredentialExchange") { () -> Bool in
+      OPCredentialExchange.hasPending
+    }
+
+    /// Bekleyen aktarımı FIDO CXF JSON'u olarak verir (yoksa null). Belirteç tek kullanımlıktır.
+    AsyncFunction("takeCredentialExchange") { () async throws -> String? in
+      try await OPCredentialExchange.fetchJSON()
+    }
 
     Function("isSupported") { () -> Bool in
       OPAutofill.directory != nil

@@ -3,9 +3,9 @@
   "title": "Migration guides",
   "menuIntro": "Move from your old password manager or browser in minutes.",
   "metaTitle": "Guides to switching password managers | Open Password",
-  "metaDescription": "How to switch to Open Password from Bitwarden, 1Password, LastPass, Proton Pass, Google Chrome, Edge and Firefox. Step-by-step migration guides.",
+  "metaDescription": "How to switch to Open Password from Bitwarden, 1Password, LastPass, Proton Pass, KeePassXC, Google Chrome, Edge and Firefox. Step-by-step migration guides, passkeys included.",
   "h1": "Move over from your old password manager.",
-  "lead": "Open Password imports from Bitwarden, 1Password, LastPass, Proton Pass, Google Chrome, Edge and Firefox. Wherever you are coming from, there is a step-by-step guide for it.",
+  "lead": "Open Password imports from Bitwarden, 1Password, LastPass, Proton Pass, KeePassXC, Google Chrome, Edge and Firefox, and reads the FIDO Credential Exchange (CXF) format. Passkeys come over with their keys wherever the old app lets them out. Wherever you are coming from, there is a step-by-step guide for it.",
   "labels": {
     "what": "What comes over",
     "format": "File format",
@@ -51,7 +51,7 @@
         },
         {
           "h": "4. Import it into Open Password",
-          "p": "Open the Open Password extension, go to Settings → Import, click \"Choose file\" and pick the file. It recognises the format on its own, encrypts the entries on your device with AES-256-GCM, adds them to your vault and tells you how many came in."
+          "p": "Open the Open Password extension, desktop app or phone app, go to Settings → Import, click \"Choose file\" and pick the file. It recognises the format on its own, encrypts the entries on your device with AES-256-GCM, adds them to your vault and tells you how many came in."
         },
         {
           "h": "5. Check passkeys and cards",
@@ -92,7 +92,7 @@
       "metaTitle": "1Password alternative: switch from 1Password to Open Password",
       "metaDescription": "How to move your 1Password items to Open Password: export a CSV, import it, delete the file. Free, open source and serverless.",
       "h1": "Switch from 1Password to Open Password.",
-      "lead": "The 1Password desktop app gives you your items as a CSV, and Open Password reads that file directly. Your logins, notes and 2FA codes come over.",
+      "lead": "Open Password reads the 1Password desktop app's 1PUX export directly, and its CSV too. Your logins, notes, 2FA codes, tags, cards and section fields come over.",
       "sections": [
         {
           "h": "1. Open the 1Password desktop app",
@@ -103,26 +103,26 @@
           "p": "From the menu, go to File → Export, pick the account to export if you have more than one, and confirm with your 1Password account password."
         },
         {
-          "h": "3. Choose CSV",
-          "p": "Pick CSV from the format list. Open Password cannot read the 1PUX format yet. 1Password saves the file unencrypted, so keep it out of shared folders and anything that syncs to the cloud."
+          "h": "3. Choose 1PUX",
+          "p": "Pick 1PUX from the format list: it carries cards, identities and every section field, which CSV leaves out. 1Password saves the file unencrypted, so keep it out of shared folders and anything that syncs to the cloud."
         },
         {
           "h": "4. Import it into Open Password",
-          "p": "In the Open Password extension, go to Settings → Import, click \"Choose file\" and pick the CSV. The title, web address, username, password, notes and OTP columns go into your vault, encrypted on your device."
+          "p": "In the Open Password extension, the desktop app or the phone app, go to Settings → Import and pick the .1pux file as it is; there is no need to unzip it. The entries are encrypted on your device and added to your vault."
         },
         {
           "h": "5. Check a few entries",
-          "p": "Open an account with a 2FA code and a few logins you use often. Your 1Password tags become tags in Open Password and favourites are kept; vault layout does not come over. 1Password's CSV has no passkeys, so create them again on those sites with Open Password."
+          "p": "Open an account with a 2FA code and a few logins you use often. Your vault names and 1Password tags become tags, favourites are kept, and card numbers and other concealed fields are stored as hidden fields. 1Password leaves passkeys out of every export file, so create them again on those sites with Open Password."
         },
         {
           "h": "6. Delete the exported file",
-          "p": "Once the import is done, delete the CSV and empty the trash. When your logins work, you can cancel your 1Password subscription."
+          "p": "Once the import is done, delete the file and empty the trash. When your logins work, you can cancel your 1Password subscription."
         }
       ],
       "faq": [
         [
           "Can I use a 1PUX file?",
-          "Not yet. Export a CSV from 1Password; Open Password reads CSV directly."
+          "Yes. Pick the .1pux file in Settings → Import as it is. CSV works too, but it carries fewer details."
         ],
         [
           "Why can't I export from the browser extension?",
@@ -130,15 +130,15 @@
         ],
         [
           "Do my 2FA codes come over?",
-          "Yes. The OTP column in 1Password's CSV comes to Open Password and keeps generating the codes."
+          "Yes. The one-time password field in 1PUX, or the OTP column in CSV, comes to Open Password and keeps generating the codes."
         ],
         [
           "What about my tags and vaults?",
-          "Your 1Password tags come over as tags in Open Password. Vault layout is not in the CSV, so your items go into one list."
+          "With 1PUX, each item is tagged with its vault's name and keeps its 1Password tags. CSV has no vault names, so only the tags come over."
         ],
         [
           "Do my passkeys come over?",
-          "No. Sign in to those sites once with your password and create a new passkey with Open Password."
+          "Not from a file: 1Password leaves passkeys out of 1PUX and CSV on purpose, so their private keys are never written down. Sign in to those sites once with your password and create a new passkey with Open Password. On an iPhone with iOS 26, an app that supports Credential Exchange can hand its passkeys straight to Open Password's iPhone app."
         ]
       ]
     },
@@ -165,7 +165,7 @@
         },
         {
           "h": "4. Import it into Open Password",
-          "p": "In the Open Password extension, go to Settings → Import, click \"Choose file\" and pick the CSV. Your entries are encrypted on your device and added to your vault; LastPass folders come over as tags."
+          "p": "In the Open Password extension, the desktop app or the phone app, go to Settings → Import, click \"Choose file\" and pick the CSV. Your entries are encrypted on your device and added to your vault; LastPass folders come over as tags."
         },
         {
           "h": "5. Check notes, cards and 2FA codes",
@@ -206,7 +206,7 @@
       "metaTitle": "Proton Pass alternative: switch from Proton Pass to Open Password",
       "metaDescription": "How do you move your saved Proton Pass passwords to Open Password? Export, import and delete the exported file. Free, open source and serverless.",
       "h1": "Switch from Proton Pass to Open Password.",
-      "lead": "Open Password reads Proton Pass's unencrypted JSON and CSV exports. Your logins, notes, 2FA codes, cards, identities and extra fields come over, and each Proton vault becomes a tag.",
+      "lead": "Open Password reads Proton Pass's unencrypted export, zipped or not, and its CSV. Your logins, passkeys, notes, 2FA codes, cards, identities and extra fields come over, and each Proton vault becomes a tag.",
       "sections": [
         {
           "h": "1. Open the export in Proton Pass",
@@ -214,19 +214,19 @@
         },
         {
           "h": "2. Choose unencrypted JSON",
-          "p": "Choose JSON so that your cards, identities and extra fields come over too; CSV carries logins only. Leave PGP encryption off; Open Password cannot read an encrypted export and will tell you so."
+          "p": "Choose JSON so that your passkeys, cards, identities and extra fields come over too; CSV carries logins only. Leave PGP encryption off; Open Password cannot read an encrypted export and will tell you so."
         },
         {
-          "h": "3. If you chose JSON, open the zip",
-          "p": "Proton Pass puts its JSON export inside a .zip. Open it; you will point Open Password at the data.json file inside. Skip this step if you chose CSV."
+          "h": "3. Keep the zip as it is",
+          "p": "Proton Pass puts its JSON export inside a .zip. You can give Open Password the .zip itself; it finds the data.json inside. Skip this step if you chose CSV."
         },
         {
           "h": "4. Import it into Open Password",
-          "p": "In the Open Password extension, go to Settings → Import, click \"Choose file\" and pick the .csv or data.json file. The entries are encrypted on your device and added to your vault."
+          "p": "In the Open Password extension, the desktop app or the phone app, go to Settings → Import and pick the .zip, the data.json or the .csv. The entries are encrypted on your device and added to your vault."
         },
         {
-          "h": "5. Check tags, cards and 2FA codes",
-          "p": "Entries from each Proton vault are tagged with that vault's name. Logins, notes, TOTP keys and extra fields come over; cards, identities, Wi-Fi and SSH entries arrive with every detail in its own custom field. Proton's passkeys are not exported in a form another app can use, so they stay behind."
+          "h": "5. Check passkeys, tags and 2FA codes",
+          "p": "Sign out of a site that has a passkey and sign back in with it; Open Password offers the passkey. Entries from each Proton vault are tagged with that vault's name; cards, identities, Wi-Fi and SSH entries arrive with every detail in its own custom field."
         },
         {
           "h": "6. Delete the exported files",
@@ -251,8 +251,69 @@
           "Yes. The TOTP key you added to a login in Proton Pass comes to Open Password and generates the same codes."
         ],
         [
+          "Do my passkeys come over?",
+          "Yes, from the unencrypted JSON export. Proton stores each passkey's key in its own packed form; Open Password unpacks it and adds the passkey to your vault, so you sign in without registering again. CSV has no passkeys."
+        ],
+        [
           "Should I delete Proton Pass after switching?",
           "Once you are sure your entries arrived and your logins work, you can delete your data in Proton Pass."
+        ]
+      ]
+    },
+    {
+      "slug": "keepassxc",
+      "title": "Switch from KeePassXC",
+      "short": "Move your KeePassXC entries, passkeys included.",
+      "metaTitle": "KeePassXC alternative: switch from KeePassXC to Open Password",
+      "metaDescription": "How to move a KeePassXC database to Open Password with its passkeys and 2FA codes: export XML, import it, delete the file. Free, open source and serverless.",
+      "h1": "Switch from KeePassXC to Open Password.",
+      "lead": "Open Password reads KeePassXC's unencrypted XML export and single .passkey files. Your logins, passkeys with their keys, notes, 2FA codes and extra attributes come over, and groups become tags.",
+      "sections": [
+        {
+          "h": "1. Open the database in KeePassXC",
+          "p": "Open KeePassXC and unlock the database you want to move with its master password. KeePassXC 2.7.3 or newer is needed for passkeys to be written to the XML."
+        },
+        {
+          "h": "2. Export it as XML",
+          "p": "From the menu, choose Database → Export → XML File and confirm the warning. Pick XML, not CSV: passkeys, TOTP settings and extra attributes are only in the XML. The file is saved unencrypted, so keep it out of shared folders and anything that syncs to the cloud."
+        },
+        {
+          "h": "3. Import it into Open Password",
+          "p": "In the Open Password extension, the desktop app or the phone app, go to Settings → Import and pick the .xml file. The entries are encrypted on your device and added to your vault; each entry's group comes over as a tag."
+        },
+        {
+          "h": "4. To move a single passkey on its own",
+          "p": "In KeePassXC, select an entry with a passkey and use its passkey export option to save it as a .passkey file. You can pick that file on the same Import screen."
+        },
+        {
+          "h": "5. Check passkeys and 2FA codes",
+          "p": "Sign out of a site that has a passkey and sign back in with it; Open Password offers the passkey. Open an account with a 2FA code and check that it matches KeePassXC."
+        },
+        {
+          "h": "6. Delete the exported files",
+          "p": "Once the import is done, delete the .xml and .passkey files and empty the trash. Your .kdbx database stays as it is; decide what to do with it once you are sure everything came over."
+        }
+      ],
+      "faq": [
+        [
+          "Do my passkeys come over?",
+          "Yes. KeePassXC writes each passkey's private key into the XML export; Open Password reads it and adds the passkey to your vault, so you sign in without registering again. CSV has no passkeys."
+        ],
+        [
+          "Can I pick the .kdbx file directly?",
+          "No. A .kdbx is an encrypted database; export it from KeePassXC as XML and pick that file."
+        ],
+        [
+          "I got a warning about protected fields. What now?",
+          "If the file holds protected (encrypted) values, Open Password tells you. Export again with Database → Export → XML in KeePassXC; that option writes the values in plain text."
+        ],
+        [
+          "Do my 2FA codes come over?",
+          "Yes. KeePassXC's otp attribute, or the older TOTP settings, come to Open Password and generate the same codes."
+        ],
+        [
+          "Does a KeePass 2 or KeePassDX file work?",
+          "KeePass 2's XML export has the same format and is read. Passkeys come from apps that use KeePassXC's passkey attributes."
         ]
       ]
     },
@@ -275,7 +336,7 @@
         },
         {
           "h": "3. Import it into Open Password",
-          "p": "In the Open Password extension, go to Settings → Import, click \"Choose file\" and pick the CSV. The web address, username, password and note columns go into your vault, encrypted on your device."
+          "p": "In the Open Password extension, the desktop app or the phone app, go to Settings → Import, click \"Choose file\" and pick the CSV. The web address, username, password and note columns go into your vault, encrypted on your device."
         },
         {
           "h": "4. Turn off Chrome's password saving",
@@ -328,7 +389,7 @@
         },
         {
           "h": "3. Import it into Open Password",
-          "p": "In the Open Password extension, go to Settings → Import, click \"Choose file\" and pick the CSV. Web addresses, usernames, passwords and notes go into your vault, encrypted on your device."
+          "p": "In the Open Password extension, the desktop app or the phone app, go to Settings → Import, click \"Choose file\" and pick the CSV. Web addresses, usernames, passwords and notes go into your vault, encrypted on your device."
         },
         {
           "h": "4. Turn off Edge's password saving",
@@ -381,7 +442,7 @@
         },
         {
           "h": "3. Import it into Open Password",
-          "p": "In the Open Password extension, go to Settings → Import, click \"Choose file\" and pick logins.csv. Web addresses, usernames and passwords go into your vault; Firefox does not name its entries, so each one is named after its site's address."
+          "p": "In the Open Password extension, the desktop app or the phone app, go to Settings → Import, click \"Choose file\" and pick logins.csv. Web addresses, usernames and passwords go into your vault; Firefox does not name its entries, so each one is named after its site's address."
         },
         {
           "h": "4. Turn off Firefox's password saving",
