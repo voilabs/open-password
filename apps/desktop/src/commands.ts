@@ -16,7 +16,7 @@ import { startDesktopServer } from './server';
 import { generatePairingKey, loadCliSettings, saveCliSettings } from './cli-settings';
 import { runTui } from './tui';
 
-export const VERSION = '0.2.2';
+export const VERSION = '0.2.3';
 
 export async function secret(label: string): Promise<string> {
   if (!process.stdin.isTTY) throw new Error('A terminal (or --password-file) is needed to read the master password.');
@@ -71,7 +71,7 @@ entries (use --vault <name> to pick a vault; the first one is the default)
   trash                           entries in the trash
   health                          weak, reused and 2FA-less passwords
   export --format csv|json [--out file]
-  import <file>                   Bitwarden, Proton Pass, Chrome/Edge CSV or JSON
+  import <file>                   Bitwarden, 1Password, LastPass, Proton Pass or browser CSV/JSON
 
 other
   generate [--length 20]          a strong password

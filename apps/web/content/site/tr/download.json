@@ -1,0 +1,60 @@
+{
+  "metaTitle": "Open Password'ü indir: Windows, Mac, Linux, tarayıcı ve terminal",
+  "metaDescription": "Open Password'ün bütün indirmeleri tek yerde: Chrome eklentisi, Windows, macOS ve Linux uygulaması, komut satırı aracı. Hepsi ücretsiz ve açık kaynak.",
+  "crumb": "İndir",
+  "h1": "Her cihazına Open Password",
+  "lead": "Bütün indirmeler tek yerde. Hepsi ücretsiz, hepsi açık kaynak; kasan hangi cihazda açarsan aç aynı kalır.",
+  "forYou": "Bu cihaz için",
+  "downloadFor": "{os} için indir",
+  "version": "Sürüm {v}",
+  "also": {
+    "extension": "{browser} eklentisi",
+    "extensionMeta": "Bu tarayıcıya ekle",
+    "mobile": "Telefon uygulaması",
+    "mobileMeta": "iPhone ve Android",
+    "desktop": "Masaüstü uygulaması",
+    "desktopMeta": "Windows, macOS ve Linux",
+    "phoneNote": "Şimdilik bilgisayarında masaüstü uygulamasını ya da tarayıcı eklentisini kullanabilirsin."
+  },
+  "jump": {
+    "extension": "Tarayıcı eklentisi",
+    "desktop": "Masaüstü",
+    "mobile": "Mobil",
+    "cli": "Komut satırı"
+  },
+  "extension": {
+    "h": "Tarayıcı eklentisi",
+    "p": "Giriş sayfalarında hesabını doldurur, yeni girişleri kaydetmeyi önerir, kayıt formlarında güçlü şifre üretir.",
+    "opera": "Opera'da önce Opera'nın “Install Chrome Extensions” eklentisini kur."
+  },
+  "desktop": {
+    "h": "Masaüstü uygulaması",
+    "p": "Windows, macOS ve Linux için. Tepside durur, kısayolla açılır, tarayıcı eklentisiyle aynı kasayı kullanır.",
+    "note": "Kurulum dosyaları henüz kod imzalı değil; Windows SmartScreen ve macOS Gatekeeper ilk açılışta uyarı gösterebilir.",
+    "allReleases": "Tüm sürümler ve sürüm notları",
+    "files": {
+      "windows": "Kurulum programı",
+      "msi": "MSI paketi, toplu kurulum için",
+      "macArm": "Apple silicon (M serisi)",
+      "macIntel": "Intel işlemcili Mac",
+      "appImage": "Her dağıtımda kurmadan çalışır",
+      "deb": "Debian, Ubuntu ve türevleri",
+      "rpm": "Fedora, openSUSE ve türevleri"
+    }
+  },
+  "mobile": {
+    "h": "Mobil",
+    "p": "iPhone ve Android uygulamaları yolda. Çıktıklarında burada olacaklar.",
+    "ios": "iPhone ve iPad",
+    "android": "Android"
+  },
+  "cli": {
+    "h": "Komut satırı",
+    "p": "Kasalarını terminalden yönet, betiklerde kullan. Linux, macOS, Windows ve WSL'de çalışır.",
+    "requires": "Node.js 22 veya üstü gerekir.",
+    "npm": "npm sayfası",
+    "copy": "Kopyala",
+    "copied": "Kopyalandı"
+  },
+  "source": "Kaynak kod GitHub'da"
+}

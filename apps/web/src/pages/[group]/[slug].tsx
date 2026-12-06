@@ -4,6 +4,7 @@ import { Lines } from "@/components/Motion";
 import { container, CtaBand, ItemList, layoutFor, PageBody, PageHero, PageLayout } from "@/components/PageParts";
 import { PasswordGenerator } from "@/components/PasswordGenerator";
 import { hasShot, PlatformShot } from "@/components/ProductShots";
+import { MigrateGrid, MigrateHero, MovesTable } from "@/components/Migrate";
 import { Seo } from "@/components/Seo";
 import { TOOLS } from "@/components/tools";
 import { type Group, type Item, pagePath } from "@/content/site";
@@ -38,6 +39,7 @@ export default function ItemPage({ group: g, item: it }: Props) {
   ];
   const others = g.items.filter((x) => x.slug !== it.slug);
   const L = layoutFor(g.slug);
+  const migrate = g.slug === "migrate" && g.labels;
 
   return (
     <PageLayout nav={L.nav} links={siteLangLinks(p)}>
@@ -49,7 +51,14 @@ export default function ItemPage({ group: g, item: it }: Props) {
         crumbs={crumbs}
         faq={it.faq}
       />
-      <PageHero crumbs={crumbs} h1={it.h1} lead={it.lead} art={g.art} variant={L.hero} download={g.slug === "platforms" ? it.slug : undefined} />
+      {migrate ? (
+        <>
+          <MigrateHero slug={it.slug} crumbs={crumbs} h1={it.h1} lead={it.lead} labels={migrate} />
+          <MovesTable slug={it.slug} labels={migrate} />
+        </>
+      ) : (
+        <PageHero crumbs={crumbs} h1={it.h1} lead={it.lead} art={g.art} variant={L.hero} download={g.slug === "platforms" ? it.slug : undefined} />
+      )}
       {/* platform pages show the product itself, overlapping the bottom of the purple hero */}
       {g.slug === "platforms" && hasShot(it.slug) && (
         <section className="relative bg-[linear-gradient(to_bottom,var(--color-accent)_0_30%,transparent_30%)] pb-8">
@@ -71,7 +80,9 @@ export default function ItemPage({ group: g, item: it }: Props) {
           <div className={container}>{(() => { const Tool = TOOLS[it.slug]; return <Tool />; })()}</div>
         </section>
       )}
-      <PageBody sections={it.sections} variant={L.body} />
+      <div id="steps" className="scroll-mt-24">
+        <PageBody sections={it.sections} variant={L.body} />
+      </div>
       <section className="relative py-20 lg:py-28">
         <div className={container}>
           <FaqList
@@ -85,7 +96,11 @@ export default function ItemPage({ group: g, item: it }: Props) {
           />
         </div>
       </section>
-      <ItemList group={g.slug} items={others} title={fmt(ui.common.otherTopics, { group: g.title })} variant={L.list} />
+      {migrate ? (
+        <MigrateGrid items={others} title={fmt(ui.common.otherTopics, { group: g.title })} labels={migrate} />
+      ) : (
+        <ItemList group={g.slug} items={others} title={fmt(ui.common.otherTopics, { group: g.title })} variant={L.list} />
+      )}
       <CtaBand />
     </PageLayout>
   );

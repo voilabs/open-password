@@ -4,19 +4,22 @@ export const REPOSITORY_API = "https://api.github.com/repos/voilabs/open-passwor
 /* The desktop installers. The page asks GitHub for the latest release when it opens, so new
    releases need no change here. Until that answer arrives, or when there is no published release,
    the button opens the latest release's page instead of guessing a file that may not exist. */
-export const DESKTOP_VERSION = "0.2.2";
+export const DESKTOP_VERSION = "0.2.3";
 export const LATEST_RELEASE_API = "https://api.github.com/repos/voilabs/open-password/releases/latest";
 const FALLBACK = `${REPOSITORY_URL}/releases/latest`;
 
 /* each system's installer, and how to recognise it among a release's files */
 export const DESKTOP_FILES = {
-  windows: { name: "Windows", ext: ".exe", match: /-setup\.exe$/, url: FALLBACK },
-  macArm: { name: "Mac, Apple silicon", ext: ".dmg", match: /_aarch64\.dmg$/, url: FALLBACK },
-  macIntel: { name: "Mac, Intel", ext: ".dmg", match: /_x64\.dmg$/, url: FALLBACK },
-  appImage: { name: "Linux", ext: "AppImage", match: /\.AppImage$/, url: FALLBACK },
-  deb: { name: "Linux", ext: "deb", match: /\.deb$/, url: FALLBACK },
+  windows: { os: "windows", name: "Windows", ext: ".exe", match: /-setup\.exe$/, url: FALLBACK },
+  msi: { os: "windows", name: "Windows", ext: ".msi", match: /\.msi$/, url: FALLBACK },
+  macArm: { os: "mac", name: "Mac, Apple silicon", ext: ".dmg", match: /_aarch64\.dmg$/, url: FALLBACK },
+  macIntel: { os: "mac", name: "Mac, Intel", ext: ".dmg", match: /_x64\.dmg$/, url: FALLBACK },
+  appImage: { os: "linux", name: "Linux", ext: "AppImage", match: /\.AppImage$/, url: FALLBACK },
+  deb: { os: "linux", name: "Linux", ext: "deb", match: /\.deb$/, url: FALLBACK },
+  rpm: { os: "linux", name: "Linux", ext: "rpm", match: /\.rpm$/, url: FALLBACK },
 } as const;
 export type DesktopFile = keyof typeof DESKTOP_FILES;
+export type DesktopOs = (typeof DESKTOP_FILES)[DesktopFile]["os"];
 
 // Where each platform is installed from. iOS and Android show "Coming soon" until they are live.
 export const DOWNLOADS = {

@@ -1,11 +1,32 @@
 {
   "slug": "migrate",
   "title": "Migration guides",
-  "menuIntro": "Move over from your old password manager in minutes.",
+  "menuIntro": "Move from your old password manager or browser in minutes.",
   "metaTitle": "Guides to switching password managers | Open Password",
-  "metaDescription": "How do you switch from Bitwarden, Proton Pass, Chrome or Edge to Open Password? Step-by-step migration guides.",
+  "metaDescription": "How to switch to Open Password from Bitwarden, 1Password, LastPass, Proton Pass, Google Chrome, Edge and Firefox. Step-by-step migration guides.",
   "h1": "Move over from your old password manager.",
-  "lead": "Open Password imports from Bitwarden, Proton Pass, Chrome and Edge. A step-by-step guide for each.",
+  "lead": "Open Password imports from Bitwarden, 1Password, LastPass, Proton Pass, Google Chrome, Edge and Firefox. Wherever you are coming from, there is a step-by-step guide for it.",
+  "labels": {
+    "what": "What comes over",
+    "format": "File format",
+    "file": "Downloaded file",
+    "steps": "Go to the steps",
+    "from": "From",
+    "to": "To",
+    "logins": "Logins",
+    "notes": "Notes",
+    "totp": "2FA (TOTP) codes",
+    "folders": "Folders and vaults",
+    "passkeys": "Passkeys",
+    "cards": "Cards and identities",
+    "yes": "Comes over",
+    "no": "Stays behind",
+    "tags": "As tags",
+    "none": "Not in this product",
+    "choose": "Where are you coming from?",
+    "guide": "Open the guide",
+    "fields": "Field by field"
+  },
   "items": [
     {
       "slug": "bitwarden",
@@ -14,29 +35,167 @@
       "metaTitle": "Bitwarden alternative: switch from Bitwarden to Open Password",
       "metaDescription": "How do you move your saved Bitwarden passwords to Open Password? Export, import and delete the exported file. Free, open source and serverless.",
       "h1": "Switch from Bitwarden to Open Password.",
-      "lead": "Open Password can import your Bitwarden entries. The switch takes three steps.",
+      "lead": "Open Password reads everything in Bitwarden's unencrypted JSON export: logins, notes, 2FA codes, passkeys, cards, identities, SSH keys, custom fields and folders.",
       "sections": [
         {
-          "h": "1. Export from Bitwarden",
-          "p": "Use Bitwarden's export option to save your passwords to a file. This file is usually not encrypted, so keep it somewhere safe."
+          "h": "1. Open the export in Bitwarden",
+          "p": "In the web vault, go to Tools → Export vault. In the browser extension or the desktop app, the same option is under Settings, in the Vault section."
         },
         {
-          "h": "2. Import into Open Password",
-          "p": "In Open Password's import section, choose Bitwarden as the source and select the file you exported. Your entries are added to your vault and encrypted on your device."
+          "h": "2. Choose plain .json",
+          "p": "Pick plain .json from the list. Passkeys, cards, identities and custom fields only come over complete in this format; .csv carries logins and notes only. Open Password cannot read the \"encrypted .json\" option."
         },
         {
-          "h": "3. Delete the exported file",
-          "p": "When the import is done, remember to delete the unencrypted export file from your computer."
+          "h": "3. Confirm with your master password and save the file",
+          "p": "Bitwarden asks for your master password before it exports. The file is not encrypted, so keep it out of shared folders and anything that syncs to the cloud."
+        },
+        {
+          "h": "4. Import it into Open Password",
+          "p": "Open the Open Password extension, go to Settings → Import, click \"Choose file\" and pick the file. It recognises the format on its own, encrypts the entries on your device with AES-256-GCM, adds them to your vault and tells you how many came in."
+        },
+        {
+          "h": "5. Check passkeys and cards",
+          "p": "Sign out of a site that has a passkey and sign back in with it; Open Password offers the passkey. Cards and identities arrive with every detail, such as the number and expiry date, in its own custom field; card numbers and security codes are stored as hidden fields. Your folders become tags."
+        },
+        {
+          "h": "6. Delete the exported file",
+          "p": "Once the import is done, delete the file and empty the trash. Use Open Password for a few days before you close your Bitwarden account, to be sure everything is there."
         }
       ],
       "faq": [
         [
-          "Will all my Bitwarden entries be moved?",
-          "Open Password supports importing from Bitwarden. We recommend checking a few entries after the import."
+          "Can I use an encrypted Bitwarden export?",
+          "No. Only Bitwarden can open an encrypted .json file. Export plain .json or .csv, and delete the file right after the import."
         ],
         [
-          "Should I delete the old app after switching?",
-          "Once you are sure your entries have arrived in Open Password, you can delete your data from the old app."
+          "Should I choose JSON or CSV?",
+          "JSON. Bitwarden's CSV has no passkeys, cards, identities or custom fields; JSON carries all of them. Folders become tags in both."
+        ],
+        [
+          "Do my 2FA codes come over?",
+          "Yes. The authenticator key you saved on a Bitwarden login comes to Open Password, and it keeps generating the codes."
+        ],
+        [
+          "Do my passkeys come over?",
+          "Yes. Bitwarden's JSON export includes passkeys with their private keys. Open Password adds them to your vault as passkeys, so you sign in to those sites with a passkey without registering again."
+        ],
+        [
+          "Should I delete Bitwarden after switching?",
+          "Once you see that your entries arrived and your logins work, you can delete your data in Bitwarden and close the account."
+        ]
+      ]
+    },
+    {
+      "slug": "1password",
+      "title": "Switch from 1Password",
+      "short": "Move your 1Password items with a CSV.",
+      "metaTitle": "1Password alternative: switch from 1Password to Open Password",
+      "metaDescription": "How to move your 1Password items to Open Password: export a CSV, import it, delete the file. Free, open source and serverless.",
+      "h1": "Switch from 1Password to Open Password.",
+      "lead": "The 1Password desktop app gives you your items as a CSV, and Open Password reads that file directly. Your logins, notes and 2FA codes come over.",
+      "sections": [
+        {
+          "h": "1. Open the 1Password desktop app",
+          "p": "Exporting is only in 1Password's desktop app, not in the browser extension or on mobile. Unlock the app."
+        },
+        {
+          "h": "2. Choose File → Export",
+          "p": "From the menu, go to File → Export, pick the account to export if you have more than one, and confirm with your 1Password account password."
+        },
+        {
+          "h": "3. Choose CSV",
+          "p": "Pick CSV from the format list. Open Password cannot read the 1PUX format yet. 1Password saves the file unencrypted, so keep it out of shared folders and anything that syncs to the cloud."
+        },
+        {
+          "h": "4. Import it into Open Password",
+          "p": "In the Open Password extension, go to Settings → Import, click \"Choose file\" and pick the CSV. The title, web address, username, password, notes and OTP columns go into your vault, encrypted on your device."
+        },
+        {
+          "h": "5. Check a few entries",
+          "p": "Open an account with a 2FA code and a few logins you use often. Your 1Password tags become tags in Open Password and favourites are kept; vault layout does not come over. 1Password's CSV has no passkeys, so create them again on those sites with Open Password."
+        },
+        {
+          "h": "6. Delete the exported file",
+          "p": "Once the import is done, delete the CSV and empty the trash. When your logins work, you can cancel your 1Password subscription."
+        }
+      ],
+      "faq": [
+        [
+          "Can I use a 1PUX file?",
+          "Not yet. Export a CSV from 1Password; Open Password reads CSV directly."
+        ],
+        [
+          "Why can't I export from the browser extension?",
+          "1Password only offers export in its desktop app. Use the app on Windows, macOS or Linux."
+        ],
+        [
+          "Do my 2FA codes come over?",
+          "Yes. The OTP column in 1Password's CSV comes to Open Password and keeps generating the codes."
+        ],
+        [
+          "What about my tags and vaults?",
+          "Your 1Password tags come over as tags in Open Password. Vault layout is not in the CSV, so your items go into one list."
+        ],
+        [
+          "Do my passkeys come over?",
+          "No. Sign in to those sites once with your password and create a new passkey with Open Password."
+        ]
+      ]
+    },
+    {
+      "slug": "lastpass",
+      "title": "Switch from LastPass",
+      "short": "Move your LastPass vault with a CSV.",
+      "metaTitle": "LastPass alternative: switch from LastPass to Open Password",
+      "metaDescription": "How to move your LastPass vault to Open Password: export a CSV, import it, delete the file. Free, open source and serverless.",
+      "h1": "Switch from LastPass to Open Password.",
+      "lead": "LastPass gives you your vault as a CSV file, and Open Password reads that file directly. Your logins, notes and 2FA keys come over, and your folders become tags.",
+      "sections": [
+        {
+          "h": "1. Open the export in LastPass",
+          "p": "Open the LastPass browser extension and go to Account → Export vault. In the web vault, the same option is called Export, under Advanced options."
+        },
+        {
+          "h": "2. Confirm with your master password",
+          "p": "LastPass asks for your master password before exporting, and sometimes for a confirmation sent to your email. The file downloads once you confirm."
+        },
+        {
+          "h": "3. Save the CSV file",
+          "p": "LastPass gives you an unencrypted CSV. If your browser shows it as text instead of downloading it, save that text as it is in a file ending in .csv."
+        },
+        {
+          "h": "4. Import it into Open Password",
+          "p": "In the Open Password extension, go to Settings → Import, click \"Choose file\" and pick the CSV. Your entries are encrypted on your device and added to your vault; LastPass folders come over as tags."
+        },
+        {
+          "h": "5. Check notes, cards and 2FA codes",
+          "p": "Logins, notes and saved TOTP keys come over, and favourites are kept. Cards and addresses that LastPass stores as notes are split into fields: the card number, expiry date and the rest each arrive in their own custom field. Passkeys do not come over."
+        },
+        {
+          "h": "6. Delete the exported file",
+          "p": "Once the import is done, delete the CSV and empty the trash. When your logins work, you can close your LastPass account."
+        }
+      ],
+      "faq": [
+        [
+          "Are my LastPass folders kept?",
+          "Yes. The folder (grouping) column in the CSV becomes a tag in Open Password."
+        ],
+        [
+          "Do my 2FA codes come over?",
+          "Yes. The TOTP key you saved on a LastPass login comes to Open Password."
+        ],
+        [
+          "What about my secure notes and cards?",
+          "Notes come over as their own entries. Notes such as cards and addresses are split into fields; card numbers and security codes are stored as hidden fields."
+        ],
+        [
+          "The export opened as text in my browser. What now?",
+          "Select all of the text, paste it into a text editor and save it with a .csv ending. Then import that file."
+        ],
+        [
+          "Do my passkeys come over?",
+          "No. Sign in to those sites once with your password and create a new passkey with Open Password."
         ]
       ]
     },
@@ -47,62 +206,106 @@
       "metaTitle": "Proton Pass alternative: switch from Proton Pass to Open Password",
       "metaDescription": "How do you move your saved Proton Pass passwords to Open Password? Export, import and delete the exported file. Free, open source and serverless.",
       "h1": "Switch from Proton Pass to Open Password.",
-      "lead": "Open Password can import your Proton Pass entries. The switch takes three steps.",
+      "lead": "Open Password reads Proton Pass's unencrypted JSON and CSV exports. Your logins, notes, 2FA codes, cards, identities and extra fields come over, and each Proton vault becomes a tag.",
       "sections": [
         {
-          "h": "1. Export from Proton Pass",
-          "p": "Use Proton Pass's export option to save your passwords to a file. This file is usually not encrypted, so keep it somewhere safe."
+          "h": "1. Open the export in Proton Pass",
+          "p": "In Proton Pass, go to Settings and open the Export section. The web app, the browser extension and the desktop app all have it."
         },
         {
-          "h": "2. Import into Open Password",
-          "p": "In Open Password's import section, choose Proton Pass as the source and select the file you exported. Your entries are added to your vault and encrypted on your device."
+          "h": "2. Choose unencrypted JSON",
+          "p": "Choose JSON so that your cards, identities and extra fields come over too; CSV carries logins only. Leave PGP encryption off; Open Password cannot read an encrypted export and will tell you so."
         },
         {
-          "h": "3. Delete the exported file",
-          "p": "When the import is done, remember to delete the unencrypted export file from your computer."
+          "h": "3. If you chose JSON, open the zip",
+          "p": "Proton Pass puts its JSON export inside a .zip. Open it; you will point Open Password at the data.json file inside. Skip this step if you chose CSV."
+        },
+        {
+          "h": "4. Import it into Open Password",
+          "p": "In the Open Password extension, go to Settings → Import, click \"Choose file\" and pick the .csv or data.json file. The entries are encrypted on your device and added to your vault."
+        },
+        {
+          "h": "5. Check tags, cards and 2FA codes",
+          "p": "Entries from each Proton vault are tagged with that vault's name. Logins, notes, TOTP keys and extra fields come over; cards, identities, Wi-Fi and SSH entries arrive with every detail in its own custom field. Proton's passkeys are not exported in a form another app can use, so they stay behind."
+        },
+        {
+          "h": "6. Delete the exported files",
+          "p": "Once the import is done, delete the .csv, the .zip and the extracted data.json, and empty the trash. Only then clear your data in Proton Pass."
         }
       ],
       "faq": [
         [
-          "Will all my Proton Pass entries be moved?",
-          "Open Password supports importing from Proton Pass. We recommend checking a few entries after the import."
+          "Can I use an encrypted Proton Pass export?",
+          "No. Open Password cannot open a PGP-encrypted file. Export unencrypted CSV or JSON, and delete it when you are done."
         ],
         [
-          "Should I delete the old app after switching?",
-          "Once you are sure your entries have arrived in Open Password, you can delete your data from the old app."
+          "I have several Proton vaults. Will they get mixed up?",
+          "No. Each entry is tagged with the name of the Proton vault it came from, and you can filter by tag in Open Password."
+        ],
+        [
+          "What happens to my Proton email aliases?",
+          "The alias itself stays with Proton and keeps working. Open Password only gets the address you used on that login, as the username."
+        ],
+        [
+          "Do my 2FA codes come over?",
+          "Yes. The TOTP key you added to a login in Proton Pass comes to Open Password and generates the same codes."
+        ],
+        [
+          "Should I delete Proton Pass after switching?",
+          "Once you are sure your entries arrived and your logins work, you can delete your data in Proton Pass."
         ]
       ]
     },
     {
       "slug": "chrome",
-      "title": "Switch from Chrome",
-      "short": "Move your Chrome entries to Open Password.",
-      "metaTitle": "Chrome alternative: switch from Chrome to Open Password",
+      "title": "Switch from Google Chrome",
+      "short": "Move your Google Password Manager passwords.",
+      "metaTitle": "Google Password Manager alternative: switch from Chrome to Open Password",
       "metaDescription": "How do you move your saved Chrome passwords to Open Password? Export, import and delete the exported file. Free, open source and serverless.",
-      "h1": "Switch from Chrome to Open Password.",
-      "lead": "Open Password can import your Chrome entries. The switch takes three steps.",
+      "h1": "Switch from Google Chrome to Open Password.",
+      "lead": "Chrome gives you your saved passwords as one CSV file, and Open Password reads that file directly. Passwords synced with your Google account go into the same file.",
       "sections": [
         {
-          "h": "1. Export from Chrome",
-          "p": "Use Chrome's export option to save your passwords to a file. This file is usually not encrypted, so keep it somewhere safe."
+          "h": "1. Open Google Password Manager",
+          "p": "In Chrome, type chrome://password-manager/settings into the address bar. You can also get there through Settings → Autofill and passwords → Google Password Manager."
         },
         {
-          "h": "2. Import into Open Password",
-          "p": "In Open Password's import section, choose Chrome as the source and select the file you exported. Your entries are added to your vault and encrypted on your device."
+          "h": "2. Export your passwords",
+          "p": "Next to \"Export passwords\", click \"Download file\" and confirm with your computer's password. Chrome downloads an unencrypted file called \"Chrome Passwords.csv\"."
         },
         {
-          "h": "3. Delete the exported file",
-          "p": "When the import is done, remember to delete the unencrypted export file from your computer."
+          "h": "3. Import it into Open Password",
+          "p": "In the Open Password extension, go to Settings → Import, click \"Choose file\" and pick the CSV. The web address, username, password and note columns go into your vault, encrypted on your device."
+        },
+        {
+          "h": "4. Turn off Chrome's password saving",
+          "p": "In Google Password Manager's settings, turn off \"Offer to save passwords\" and auto sign-in. That way two managers do not compete on login pages; Open Password does the filling."
+        },
+        {
+          "h": "5. Delete the file and the old passwords",
+          "p": "Delete the CSV and empty the trash. Once you see your logins working with Open Password, you can delete the saved passwords in Chrome too."
         }
       ],
       "faq": [
         [
-          "Will all my Chrome entries be moved?",
-          "Open Password supports importing from Chrome. We recommend checking a few entries after the import."
+          "Do passwords synced with my Google account come over?",
+          "Yes. Every saved password Chrome shows at that moment, synced ones included, goes into the exported file."
         ],
         [
-          "Should I delete the old app after switching?",
-          "Once you are sure your entries have arrived in Open Password, you can delete your data from the old app."
+          "Do my passkeys come over?",
+          "No. Chrome does not export passkeys. Sign in to those sites once with your password and create a new passkey with Open Password."
+        ],
+        [
+          "Do my notes in Chrome come over?",
+          "Yes. The note column in Chrome's CSV becomes the entry's note in Open Password."
+        ],
+        [
+          "Does Open Password work in Chrome?",
+          "Yes. The Open Password extension installs from the Chrome Web Store and fills in your account on login pages."
+        ],
+        [
+          "Should I delete the passwords in Chrome after switching?",
+          "You don't have to, but it is safer not to keep the same password in two places. Delete them once you see Open Password filling everything in."
         ]
       ]
     },
@@ -113,29 +316,102 @@
       "metaTitle": "Edge alternative: switch from Edge to Open Password",
       "metaDescription": "How do you move your saved Edge passwords to Open Password? Export, import and delete the exported file. Free, open source and serverless.",
       "h1": "Switch from Edge to Open Password.",
-      "lead": "Open Password can import your Edge entries. The switch takes three steps.",
+      "lead": "Microsoft Edge gives you your saved passwords as a CSV file, and Open Password reads that file directly. Passwords synced with your Microsoft account go into the file too.",
       "sections": [
         {
-          "h": "1. Export from Edge",
-          "p": "Use Edge's export option to save your passwords to a file. This file is usually not encrypted, so keep it somewhere safe."
+          "h": "1. Open Edge's password settings",
+          "p": "In Edge, type edge://settings/passwords into the address bar. Edge takes you to the Passwords page in Wallet; you can also get there through Settings → Profiles → Passwords."
         },
         {
-          "h": "2. Import into Open Password",
-          "p": "In Open Password's import section, choose Edge as the source and select the file you exported. Your entries are added to your vault and encrypted on your device."
+          "h": "2. Export your passwords",
+          "p": "From the Passwords page's settings or its \"…\" menu, choose \"Export passwords\" and confirm with your Windows password or Windows Hello. Edge downloads an unencrypted file called \"Microsoft Edge Passwords.csv\"."
         },
         {
-          "h": "3. Delete the exported file",
-          "p": "When the import is done, remember to delete the unencrypted export file from your computer."
+          "h": "3. Import it into Open Password",
+          "p": "In the Open Password extension, go to Settings → Import, click \"Choose file\" and pick the CSV. Web addresses, usernames, passwords and notes go into your vault, encrypted on your device."
+        },
+        {
+          "h": "4. Turn off Edge's password saving",
+          "p": "In Edge's password settings, turn off \"Offer to save passwords\" and auto sign-in. That way only Open Password steps in on login pages."
+        },
+        {
+          "h": "5. Delete the file and the old passwords",
+          "p": "Delete the CSV and empty the trash. Once you see your logins working with Open Password, you can delete the saved passwords in Edge too."
         }
       ],
       "faq": [
         [
-          "Will all my Edge entries be moved?",
-          "Open Password supports importing from Edge. We recommend checking a few entries after the import."
+          "Do passwords synced with my Microsoft account come over?",
+          "Yes. Every saved password Edge shows at that moment, synced ones included, goes into the exported file."
         ],
         [
-          "Should I delete the old app after switching?",
-          "Once you are sure your entries have arrived in Open Password, you can delete your data from the old app."
+          "Do my passkeys come over?",
+          "No. Edge does not export passkeys. Sign in to those sites once with your password and create a new passkey with Open Password."
+        ],
+        [
+          "Does Open Password work in Edge?",
+          "Yes. Edge is Chromium-based, so you can install the Open Password extension in Edge from the Chrome Web Store."
+        ],
+        [
+          "What about the cards saved in Edge?",
+          "Edge's password export contains logins only. Cards stay in Edge Wallet."
+        ],
+        [
+          "Should I delete the passwords in Edge after switching?",
+          "You don't have to, but it is safer not to keep the same password in two places. Delete them once you see Open Password filling everything in."
+        ]
+      ]
+    },
+    {
+      "slug": "firefox",
+      "title": "Switch from Firefox",
+      "short": "Move your Firefox passwords with a CSV.",
+      "metaTitle": "Firefox password manager alternative: switch from Firefox to Open Password",
+      "metaDescription": "How to move the passwords saved in Firefox to Open Password: export a CSV, import it, delete the file. Free, open source and serverless.",
+      "h1": "Switch from Firefox to Open Password.",
+      "lead": "Firefox gives you your saved passwords as one CSV file, and Open Password reads that file directly. Passwords synced with your Mozilla account go into the file too.",
+      "sections": [
+        {
+          "h": "1. Open Firefox's passwords page",
+          "p": "In Firefox, type about:logins into the address bar. You can also get there from the menu with Passwords."
+        },
+        {
+          "h": "2. Export your passwords",
+          "p": "From the \"…\" menu at the top right of the page, choose \"Export passwords\" and confirm with your computer's password. Firefox saves an unencrypted file called logins.csv."
+        },
+        {
+          "h": "3. Import it into Open Password",
+          "p": "In the Open Password extension, go to Settings → Import, click \"Choose file\" and pick logins.csv. Web addresses, usernames and passwords go into your vault; Firefox does not name its entries, so each one is named after its site's address."
+        },
+        {
+          "h": "4. Turn off Firefox's password saving",
+          "p": "In Firefox's settings, under Privacy & Security → Passwords, turn off \"Ask to save passwords\". That way only Open Password steps in on login pages."
+        },
+        {
+          "h": "5. Delete the file and the old passwords",
+          "p": "Delete logins.csv and empty the trash. Once your logins work, you can delete the saved passwords in Firefox too."
+        }
+      ],
+      "faq": [
+        [
+          "Is there an Open Password extension for Firefox?",
+          "The Open Password extension is for Chromium-based browsers for now. You can use the entries you move from Firefox in Chrome, Edge or Brave, and in the desktop app."
+        ],
+        [
+          "Do passwords synced with my Mozilla account come over?",
+          "Yes. Every saved password Firefox shows at that moment goes into the file."
+        ],
+        [
+          "Why are my entries named after the web address?",
+          "Firefox's CSV has no name column. Open Password names each entry after its address, and you can rename it any time."
+        ],
+        [
+          "Do my passkeys come over?",
+          "No. Sign in to those sites once with your password and create a new passkey with Open Password."
+        ],
+        [
+          "Should I delete the passwords in Firefox after switching?",
+          "You don't have to, but it is safer not to keep the same password in two places. Delete them once you see Open Password filling everything in."
         ]
       ]
     }

@@ -67,7 +67,7 @@ const enter = (delay: number) => ({
   transition: { duration: 0.7, ease: EASE, delay },
 });
 
-function Crumbs({ crumbs, tone, center = false }: { crumbs: Crumb[]; tone: NavTone; center?: boolean }) {
+export function Crumbs({ crumbs, tone, center = false }: { crumbs: Crumb[]; tone: NavTone; center?: boolean }) {
   const ui = useUi();
   const muted = tone === "dark" ? "text-dot" : tone === "accent" ? "text-accent-muted" : "text-muted";
   const strong = tone === "dark" ? "text-paper" : tone === "accent" ? "text-accent-ink" : "text-ink";
@@ -115,7 +115,7 @@ export function PageHero({ crumbs, h1, lead, art, variant, download }: { crumbs:
         {lead}
       </motion.p>
       <motion.div className={`mt-10 flex max-w-[460px] flex-col gap-3 sm:flex-row ${center ? "mx-auto" : ""}`} {...enter(0.4)}>
-        {download ? <PlatformDownload slug={download} tone={tone} /> : <Sq href={lp("/platforms")} solid tone={tone}>{ui.common.download}</Sq>}
+        {download ? <PlatformDownload slug={download} tone={tone} /> : <Sq href={lp("/download")} solid tone={tone}>{ui.common.download}</Sq>}
         <Sq href={lp("/security")} tone={tone}>{ui.common.howProtected}</Sq>
       </motion.div>
       {download && <motion.div className={center ? "flex justify-center" : ""} {...enter(0.45)}><PlatformDownloadNote slug={download} tone={tone} /></motion.div>}
@@ -474,7 +474,7 @@ export function CtaBand() {
           lines={[ui.common.ctaLine, <span key="s" className="text-accent">{ui.common.ctaYours}</span>]}
         />
         <Reveal className="flex w-full max-w-[480px] flex-col gap-3 sm:flex-row" delay={0.2}>
-          <Sq href={lp("/platforms")} solid>{ui.common.download}</Sq>
+          <Sq href={lp("/download")} solid>{ui.common.download}</Sq>
           <Sq href={lp("/faq")}>{ui.common.faq}</Sq>
         </Reveal>
       </div>

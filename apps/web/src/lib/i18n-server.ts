@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { SITE_LOCALES } from "@/content/locales";
 import { GROUP_ART, GROUP_SLUGS, type Group } from "@/content/site";
-import type { I18n, NavGroup, ToolStrings, Ui } from "@/lib/i18n";
+import type { DownloadStrings, I18n, NavGroup, ToolStrings, Ui } from "@/lib/i18n";
 
 const SITE_ROOT = path.join(process.cwd(), "content", "site");
 
@@ -25,7 +25,6 @@ function readJson<T>(locale: string, rel: string, sig: (v: T) => string = (v) =>
   return source;
 }
 
-const slugSig = (g: Omit<Group, "art">) => g.items.map((i) => i.slug).join();
 
 export const loadUi = (locale: string): Ui => readJson<Ui>(locale, "ui.json");
 
@@ -51,9 +50,44 @@ export function loadTools(locale: string): ToolStrings {
   return out;
 }
 
+/* the download page's strings: Turkish first, then English and the locale over it, key by key,
+   so a language that has not translated this page yet shows it in English */
+export function loadDownload(locale: string): DownloadStrings {
+  let out = parse<DownloadStrings>("tr", "download.json") as DownloadStrings;
+  for (const l of ["en", locale]) {
+    const v = parse<DownloadStrings>(l, "download.json");
+    if (v) out = overlay(out, v);
+  }
+  return out;
+}
+
+/* a group's pages follow the Turkish list. English fills in what a language lacks, page by page and key by key,
+   so adding a page to a group shows it in English there instead of dropping that language's whole group */
+function mergeGroup(locale: string, rel: string): Omit<Group, "art"> {
+  type Raw = Omit<Group, "art">;
+  const tr = parse<Raw>("tr", rel) as Raw;
+  if (locale === "tr") return tr;
+  const en = parse<Raw>("en", rel);
+  const base = en ? fillFrom(tr, en) : tr;
+  const own = parse<Raw>(locale, rel);
+  return own && locale !== "en" ? fillFrom(base, own) : base;
+}
+
+/* `over`'s text on `base`'s shape: base's pages in base's order, each overlaid by the page of the same slug */
+function fillFrom(base: Omit<Group, "art">, over: Omit<Group, "art">): Omit<Group, "art"> {
+  const { items: _, ...head } = over;
+  return {
+    ...overlay({ ...base, items: [] }, { ...head, items: [] }),
+    items: base.items.map((b) => {
+      const o = over.items.find((x) => x.slug === b.slug);
+      return o ? overlay(b, o) : b;
+    }),
+  };
+}
+
 export function loadGroup(locale: string, slug: string): Group | undefined {
   if (!GROUP_SLUGS.includes(slug as (typeof GROUP_SLUGS)[number])) return undefined;
-  const raw = readJson<Omit<Group, "art">>(locale, path.join("groups", `${slug}.json`), slugSig);
+  const raw = mergeGroup(locale, path.join("groups", `${slug}.json`));
   return { ...raw, art: GROUP_ART[slug] };
 }
 
@@ -69,7 +103,7 @@ export const loadNav = (locale: string): NavGroup[] =>
     items: g.items.map(({ slug, title, short }) => ({ slug, title, short })),
   }));
 
-export function loadI18n(locale: string, opts?: { tools?: boolean }): I18n {
+export function loadI18n(locale: string, opts?: { tools?: boolean; download?: boolean }): I18n {
   const out: I18n = {
     locale,
     ui: loadUi(locale),
@@ -78,6 +112,7 @@ export function loadI18n(locale: string, opts?: { tools?: boolean }): I18n {
   if (opts?.tools) {
     out.tools = loadTools(locale);
   }
+  if (opts?.download) out.download = loadDownload(locale);
   return out;
 }
 

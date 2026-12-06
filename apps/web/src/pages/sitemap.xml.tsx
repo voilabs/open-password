@@ -11,6 +11,7 @@ function sitemap() {
   const paths = SITE_LOCALES.flatMap((l) => [
     lp(l.code, "/"),
     lp(l.code, "/faq"),
+    lp(l.code, "/download"),
     ...trGroups.flatMap((g) => [lp(l.code, pagePath(g.slug)), ...g.items.map((it) => lp(l.code, pagePath(g.slug, it.slug)))]),
     blogPath(l.code),
     ...getSlugs(l.code).map((s) => blogPath(l.code, s)),

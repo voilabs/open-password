@@ -46,7 +46,7 @@ export function Hero() {
             <motion.div className="max-w-[420px]" {...enter(0.45)}>
               <p className="text-[1.25rem] leading-[1.55]">{h.heroLead}</p>
               <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-                <Sq href={lp("/platforms")} solid>{ui.common.download}</Sq>
+                <Sq href={lp("/download")} solid>{ui.common.download}</Sq>
                 <Sq href="#security">{ui.common.howProtected}</Sq>
               </div>
             </motion.div>

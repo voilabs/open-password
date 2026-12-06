@@ -1,17 +1,56 @@
-import { REPOSITORY_URL } from '@/content/downloads';
+import { REPOSITORY_URL } from "@/content/downloads";
+import {
+  ArrowLeftRight,
+  AtSign,
+  BadgeCheck,
+  Code,
+  Dices,
+  Download,
+  FileLock,
+  Fingerprint,
+  Gauge,
+  GitBranch,
+  Globe as GlobeIcon,
+  HeartPulse,
+  Import,
+  Layers,
+  Lock,
+  type LucideIcon,
+  Monitor,
+  Newspaper,
+  Puzzle,
+  QrCode,
+  Server,
+  ServerOff,
+  ShieldAlert,
+  Smartphone,
+  SquareTerminal,
+  TabletSmartphone,
+  TextCursorInput,
+  CircleHelp,
+  WholeWord,
+} from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
-import { useEffect, useRef, useState } from "react";
+import { Fragment, useEffect, useRef, useState } from "react";
 import { EYE, Halftone, KEY, PHONE, RACK, SHIELD } from "@/components/Halftone";
 import { Arrow, EASE } from "@/components/Motion";
 import { GitHubStars } from "@/components/GitHubStars";
-import { findLocale, hreflang, localeHome, SITE_LOCALES } from "@/content/locales";
-import { NAV_GROUPS, pagePath } from "@/content/site";
+import {
+  findLocale,
+  hreflang,
+  localeHome,
+  SITE_LOCALES,
+} from "@/content/locales";
+import { type Art, pagePath } from "@/content/site";
 import { fmt, type NavGroup, useI18n, useLp, useUi } from "@/lib/i18n";
 
 export type NavTone = "light" | "dark" | "accent";
 
 // colours while the bar is transparent over a hero; once scrolled or open it is always the light card
-const OVER: Record<NavTone, { text: string; link: string; pill: string; ghost: string; cta: string }> = {
+const OVER: Record<
+  NavTone,
+  { text: string; link: string; pill: string; ghost: string; cta: string }
+> = {
   light: {
     text: "text-ink",
     link: "text-muted hover:text-ink",
@@ -46,8 +85,20 @@ const ART = {
   eye: { dots: EYE, w: 680, h: 400, menu: "right-[-30%] !w-[130%]" },
 } as const;
 
-const GitHub = () => (
-  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+const GitHub = ({
+  size = 18,
+}: {
+  size?: number;
+  strokeWidth?: number;
+  "aria-hidden"?: "true";
+}) => (
+  <svg
+    width={size}
+    height={size}
+    viewBox="0 0 24 24"
+    fill="currentColor"
+    aria-hidden="true"
+  >
     <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" />
   </svg>
 );
@@ -71,23 +122,55 @@ const Chevron = ({ open }: { open: boolean }) => (
 );
 
 const Globe = () => (
-  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+  <svg
+    width="17"
+    height="17"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="1.9"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    aria-hidden="true"
+  >
     <circle cx="12" cy="12" r="9" />
     <path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z" />
   </svg>
 );
 
-export const Flag = ({ code, className = "h-3.5 w-5" }: { code: string; className?: string }) => (
-  <img src={`/flags/${code}.svg`} alt="" width={20} height={14} loading="lazy" className={`shrink-0 rounded-[3px] object-cover shadow-[0_0_0_1px_oklch(15%_0.01_286/0.12)] ${className}`} />
+export const Flag = ({
+  code,
+  className = "h-3.5 w-5",
+}: {
+  code: string;
+  className?: string;
+}) => (
+  <img
+    src={`/flags/${code}.svg`}
+    alt=""
+    width={20}
+    height={14}
+    loading="lazy"
+    className={`shrink-0 rounded-[3px] object-cover shadow-[0_0_0_1px_oklch(15%_0.01_286/0.12)] ${className}`}
+  />
 );
 
 /* where each language's version of the current page lives; a page passes its own map
    (a blog post links to its translation), everything else falls back to that language's home */
 export type LangLinks = Partial<Record<string, string>>;
-const hrefFor = (code: string, links?: LangLinks) => links?.[code] ?? localeHome(code);
+const hrefFor = (code: string, links?: LangLinks) =>
+  links?.[code] ?? localeHome(code);
 
 /* language picker beside Download: every language the extension speaks, with its flag and a filter */
-function LangSwitch({ ghost, locale, links }: { ghost: string; locale: string; links?: LangLinks }) {
+function LangSwitch({
+  ghost,
+  locale,
+  links,
+}: {
+  ghost: string;
+  locale: string;
+  links?: LangLinks;
+}) {
   const ui = useUi();
   const [open, setOpen] = useState(false);
   const [q, setQ] = useState("");
@@ -95,7 +178,8 @@ function LangSwitch({ ghost, locale, links }: { ghost: string; locale: string; l
   const cur = findLocale(locale) ?? SITE_LOCALES[0];
   useEffect(() => {
     if (!open) return;
-    const away = (e: PointerEvent) => ref.current && !ref.current.contains(e.target as Node) && setOpen(false);
+    const away = (e: PointerEvent) =>
+      ref.current && !ref.current.contains(e.target as Node) && setOpen(false);
     const key = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
     document.addEventListener("pointerdown", away);
     window.addEventListener("keydown", key);
@@ -105,7 +189,11 @@ function LangSwitch({ ghost, locale, links }: { ghost: string; locale: string; l
     };
   }, [open]);
   const needle = q.trim().toLowerCase();
-  const list = SITE_LOCALES.filter((l) => !needle || `${l.name} ${l.english} ${l.code}`.toLowerCase().includes(needle));
+  const list = SITE_LOCALES.filter(
+    (l) =>
+      !needle ||
+      `${l.name} ${l.english} ${l.code}`.toLowerCase().includes(needle),
+  );
   return (
     <div ref={ref} className="relative hidden sm:block">
       <motion.button
@@ -136,13 +224,23 @@ function LangSwitch({ ghost, locale, links }: { ghost: string; locale: string; l
                 autoFocus
                 value={q}
                 onChange={(e) => setQ(e.target.value)}
-                placeholder={fmt(ui.common.languages, { n: SITE_LOCALES.length })}
+                placeholder={fmt(ui.common.languages, {
+                  n: SITE_LOCALES.length,
+                })}
                 className="min-h-10 w-full bg-transparent text-sm text-ink outline-none placeholder:text-muted"
               />
             </label>
-            <ul role="listbox" aria-label={ui.common.language} className="m-0 mt-1 max-h-[min(420px,60svh)] list-none overflow-y-auto overscroll-contain p-0">
+            <ul
+              role="listbox"
+              aria-label={ui.common.language}
+              className="m-0 mt-1 max-h-[min(420px,60svh)] list-none overflow-y-auto overscroll-contain p-0"
+            >
               {list.map((l) => (
-                <li key={l.code} role="option" aria-selected={l.code === locale}>
+                <li
+                  key={l.code}
+                  role="option"
+                  aria-selected={l.code === locale}
+                >
                   <a
                     href={hrefFor(l.code, links)}
                     hrefLang={hreflang(l.code)}
@@ -150,11 +248,25 @@ function LangSwitch({ ghost, locale, links }: { ghost: string; locale: string; l
                     className="flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm no-underline transition-colors hover:bg-ink/[0.06]"
                   >
                     <Flag code={l.flag} />
-                    <span className="min-w-0 flex-1 truncate font-medium" dir={l.dir}>
+                    <span
+                      className="min-w-0 flex-1 truncate font-medium"
+                      dir={l.dir}
+                    >
                       {l.name}
                     </span>
                     {l.code === locale ? (
-                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" className="text-accent" aria-hidden="true">
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2.6"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        className="text-accent"
+                        aria-hidden="true"
+                      >
                         <path d="M5 12.5l4.5 4.5L19 7" />
                       </svg>
                     ) : (
@@ -171,63 +283,194 @@ function LangSwitch({ ghost, locale, links }: { ghost: string; locale: string; l
   );
 }
 
-/* the mega menu's body for one group: intro, its pages, and a purple card */
-function MegaPanel({ g, migration }: { g: NavGroup; migration?: NavGroup }) {
+/* one line icon per page, keyed by group and page slug; a page without one gets its group's */
+const ICONS: Record<string, LucideIcon> = {
+  "features/autofill": TextCursorInput,
+  "features/passkeys": Fingerprint,
+  "features/two-factor-authentication": BadgeCheck,
+  "features/password-generator": Dices,
+  "features/password-health": HeartPulse,
+  "features/multiple-vaults": Layers,
+  "features/import-export": ArrowLeftRight,
+  "security/encryption": Lock,
+  "security/serverless": ServerOff,
+  "security/open-source": Code,
+  "storage/browser": GlobeIcon,
+  "storage/github-gitlab": GitBranch,
+  "storage/webdav": Server,
+  "storage/desktop": Monitor,
+  "platforms/browser-extension": Puzzle,
+  "platforms/android": Smartphone,
+  "platforms/ios": TabletSmartphone,
+  "platforms/desktop-app": Monitor,
+  "platforms/cli": SquareTerminal,
+  "tools/passphrase-generator": WholeWord,
+  "tools/breached-password-checker": ShieldAlert,
+  "tools/password-strength-checker": Gauge,
+  "tools/totp-authenticator": QrCode,
+  "tools/aes-encryptor": FileLock,
+  "tools/username-generator": AtSign,
+  migrate: Import,
+};
+
+/* migration guides show the product being left behind */
+const LOGOS: Record<string, string> = {
+  "migrate/bitwarden": "/brands/bitwarden.svg",
+  "migrate/1password": "/brands/1password.svg",
+  "migrate/lastpass": "/brands/lastpass.svg",
+  "migrate/firefox": "/brands/firefox.svg",
+  "migrate/proton-pass": "/brands/proton-pass.svg",
+  "migrate/chrome": "/brands/chrome.svg",
+  "migrate/edge": "/brands/edge.svg",
+};
+
+const LogoTile = ({ src }: { src: string }) => (
+  <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-ink/[0.05] transition-colors group-hover/item:bg-card">
+    <img
+      src={src}
+      alt=""
+      aria-hidden="true"
+      width={18}
+      height={18}
+      className="size-[18px] object-contain"
+    />
+  </span>
+);
+
+/* the icon in its small tile, in the muted text colour */
+const ItemIcon = ({
+  icon: I,
+}: {
+  icon: React.ComponentType<{
+    size?: number;
+    strokeWidth?: number;
+    "aria-hidden"?: "true";
+  }>;
+}) => (
+  <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-ink/[0.05] text-muted transition-colors group-hover/item:bg-accent group-hover/item:text-accent-ink">
+    <I size={16} strokeWidth={1.75} aria-hidden="true" />
+  </span>
+);
+
+/* one entry of the bar: a title and the page groups it opens, side by side */
+type Menu = {
+  id: string;
+  title: string;
+  href: string;
+  sections: NavGroup[];
+  art: Art;
+  more?: boolean;
+};
+
+/* a titled column of the mega menu: the group's name (its overview page), then its pages */
+function MenuColumn({ g, wide }: { g: NavGroup; wide?: boolean }) {
+  const lp = useLp();
+  return (
+    <div className="min-w-0">
+      <a
+        href={lp(pagePath(g.slug))}
+        className="group flex items-center justify-between gap-2 border-b border-ink/10 px-3 pb-3 text-[0.8125rem] font-semibold text-muted no-underline transition-colors hover:text-ink"
+      >
+        {g.title}
+        <span className="opacity-0 transition-opacity group-hover:opacity-100">
+          <Arrow />
+        </span>
+      </a>
+      <ul
+        className={`m-0 mt-2 grid list-none gap-0.5 p-0 ${wide ? "grid-cols-2" : ""}`}
+      >
+        {g.items.map((it, i) => (
+          <motion.li
+            key={it.slug}
+            initial={{ opacity: 0, y: 4 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.22, ease: EASE, delay: 0.015 * i }}
+          >
+            <a
+              href={lp(pagePath(g.slug, it.slug))}
+              className="group/item flex items-center gap-3 rounded-xl px-3 py-2 no-underline transition-colors hover:bg-ink/[0.05]"
+            >
+              {LOGOS[`${g.slug}/${it.slug}`] ? (
+                <LogoTile src={LOGOS[`${g.slug}/${it.slug}`]} />
+              ) : (
+                <ItemIcon
+                  icon={
+                    ICONS[`${g.slug}/${it.slug}`] ?? ICONS[g.slug] ?? Layers
+                  }
+                />
+              )}
+              <span className="min-w-0">
+                <span className="block text-[0.9375rem] font-medium">
+                  {it.title}
+                </span>
+                <span className="mt-0.5 line-clamp-1 text-[0.8125rem] text-muted">
+                  {it.short}
+                </span>
+              </span>
+            </a>
+          </motion.li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+/* the mega menu's body: one titled column per group, a column of plain links where asked, and the purple card */
+function MegaPanel({ m }: { m: Menu }) {
   const ui = useUi();
   const lp = useLp();
-  const a = ART[g.art];
-  const extra = g.slug === "features" ? migration : undefined;
+  const a = ART[m.art];
+  const more = [
+    [lp("/blog"), ui.common.blog, Newspaper],
+    [lp("/faq"), ui.common.faqLong, CircleHelp],
+    [lp("/download"), ui.common.navDownloads, Download],
+    [REPOSITORY_URL, "GitHub", GitHub],
+  ] as const;
+  const single = m.sections.length === 1;
+  const cols = [
+    ...m.sections.map(() => (single ? "minmax(0,2fr)" : "minmax(0,1fr)")),
+    ...(m.more ? ["180px"] : []),
+    "240px",
+  ].join(" ");
   return (
-    <div className="grid gap-3 lg:grid-cols-[240px_minmax(0,1fr)_280px]">
-      <div className="flex flex-col p-4">
-        <p className="font-display text-[1.75rem] font-semibold leading-[1.05] tracking-[-0.03em]">{g.title}</p>
-        <p className="mt-3 text-sm text-muted">{g.menuIntro}</p>
-        <a href={lp(pagePath(g.slug))} className="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-semibold text-accent no-underline">
-          {ui.common.seeAll} <Arrow />
-        </a>
-      </div>
-
-      <div className="py-2">
-        <ul className="m-0 grid list-none gap-1 p-0 sm:grid-cols-2">
-          {g.items.map((it, i) => (
-            <motion.li
-              key={it.slug}
-              initial={{ opacity: 0, y: 6 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.25, ease: EASE, delay: 0.02 * i }}
-            >
-              <a href={lp(pagePath(g.slug, it.slug))} className="block rounded-xl p-3 no-underline transition-colors hover:bg-ink/[0.05]">
-                <span className="block font-semibold">{it.title}</span>
-                <span className="mt-0.5 block text-sm text-muted">{it.short}</span>
-              </a>
-            </motion.li>
-          ))}
-        </ul>
-        {extra && (
-          <div className="mt-2 border-t border-ink/10 px-3 pt-4">
-            <a href={lp(pagePath(extra.slug))} className="text-sm font-semibold no-underline hover:text-accent">{extra.title}</a>
-            <ul className="m-0 mt-2 flex list-none flex-wrap gap-2 p-0">
-              {extra.items.map((it) => (
-                <li key={it.slug}>
-                  <a
-                    href={lp(pagePath(extra.slug, it.slug))}
-                    className="inline-block rounded-lg bg-ink/[0.05] px-3 py-1.5 text-sm no-underline transition-colors hover:bg-accent hover:text-accent-ink"
-                  >
-                    {it.title}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
-      </div>
-
+    <div className="grid gap-6 p-2" style={{ gridTemplateColumns: cols }}>
+      {m.sections.map((g) => (
+        <MenuColumn key={g.slug} g={g} wide={single} />
+      ))}
+      {m.more && (
+        <div>
+          <p className="m-0 border-b border-ink/10 px-3 pb-3 text-[0.8125rem] font-semibold text-muted">
+            {ui.common.navMore}
+          </p>
+          <ul className="m-0 mt-2 list-none p-0">
+            {more.map(([href, label, icon]) => (
+              <li key={label}>
+                <a
+                  href={href}
+                  className="group/item flex items-center gap-3 rounded-xl px-3 py-2 text-[0.9375rem] font-medium no-underline transition-colors hover:bg-ink/[0.05]"
+                >
+                  <ItemIcon icon={icon} />
+                  {label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
       <a
-        href={lp("/platforms")}
-        className="group relative flex min-h-[220px] flex-col justify-between overflow-clip rounded-xl bg-accent p-5 text-accent-ink no-underline"
+        href={lp("/download")}
+        className="group relative flex min-h-[260px] flex-col justify-between self-start overflow-clip rounded-xl bg-accent p-5 text-accent-ink no-underline"
       >
-        <Halftone dots={a.dots} w={a.w} h={a.h} tone="accent" className={`pointer-events-none absolute top-1/2 -translate-y-1/2 opacity-80 ${a.menu}`} />
-        <span className="relative text-sm text-accent-muted">{ui.common.freeOpen}</span>
+        <Halftone
+          dots={a.dots}
+          w={a.w}
+          h={a.h}
+          tone="accent"
+          className={`pointer-events-none absolute top-1/2 -translate-y-1/2 opacity-80 ${a.menu}`}
+        />
+        <span className="relative text-sm text-accent-muted">
+          {ui.common.freeOpen}
+        </span>
         <span className="relative flex items-center justify-between font-display text-[1.375rem] font-semibold">
           {ui.common.download} <Arrow />
         </span>
@@ -238,14 +481,47 @@ function MegaPanel({ g, migration }: { g: NavGroup; migration?: NavGroup }) {
 
 /* one bar for the whole page, on the same container as the hero.
    over the hero it is bare; scrolling, opening a mega menu or the phone menu brings the card in */
-export function SiteNav({ tone = "light", locale: propLocale, links }: { tone?: NavTone; locale?: string; links?: LangLinks }) {
+export function SiteNav({
+  tone = "light",
+  locale: propLocale,
+  links,
+}: {
+  tone?: NavTone;
+  locale?: string;
+  links?: LangLinks;
+}) {
   const { locale: ctxLocale, ui, nav } = useI18n();
   const lp = useLp();
   const locale = propLocale ?? ctxLocale;
-  const menus = NAV_GROUPS.map((s) => nav.find((g) => g.slug === s)).filter((g): g is NavGroup => Boolean(g));
-  const migration = nav.find((g) => g.slug === "migrate");
+  const group = (slug: string) => nav.find((g) => g.slug === slug);
+  const pick = (...slugs: string[]) =>
+    slugs.map(group).filter((g): g is NavGroup => Boolean(g));
+  // three entries instead of one per group: the product, where it runs, and everything around it
+  const menus: Menu[] = [
+    {
+      id: "product",
+      title: ui.common.navProduct,
+      href: lp(pagePath("features")),
+      sections: pick("features", "security", "storage"),
+      art: "key",
+    },
+    {
+      id: "platforms",
+      title: group("platforms")?.title ?? "",
+      href: lp(pagePath("platforms")),
+      sections: pick("platforms"),
+      art: "phone",
+    },
+    {
+      id: "resources",
+      title: ui.common.navResources,
+      href: lp(pagePath("tools")),
+      sections: pick("tools", "migrate"),
+      art: "eye",
+      more: true,
+    },
+  ];
   const home = localeHome(locale);
-  const blog = lp("/blog");
 
   const [scrolled, setScrolled] = useState(false);
   const [hover, setHover] = useState<string | null>(null);
@@ -291,7 +567,32 @@ export function SiteNav({ tone = "light", locale: propLocale, links }: { tone?: 
 
   const solid = scrolled || open || menu !== null;
   const c = solid ? SOLID : OVER[tone];
-  const current = menus.find((g) => g.slug === menu);
+  const current = menus.find((m) => m.id === menu);
+
+  // a plain link, no menu: it sits between the product menus and Resources
+  const downloadsLink = (
+    <a
+      href={lp("/download")}
+      onPointerEnter={() => {
+        setHover("download");
+        closeSoon();
+      }}
+      onFocus={() => {
+        setHover("download");
+        setMenu(null);
+      }}
+      className={`relative rounded-xl px-4 py-2.5 text-sm font-medium no-underline transition-colors ${c.link}`}
+    >
+      {hover === "download" && (
+        <motion.span
+          layoutId="site-nav-hover"
+          className={`absolute inset-0 rounded-xl ${c.pill}`}
+          transition={{ type: "spring", stiffness: 500, damping: 40 }}
+        />
+      )}
+      <span className="relative">{ui.common.navDownloads}</span>
+    </a>
+  );
 
   return (
     <motion.header
@@ -305,7 +606,9 @@ export function SiteNav({ tone = "light", locale: propLocale, links }: { tone?: 
         <div
           className={`pointer-events-auto relative -mx-3 flex items-center justify-between gap-6 px-3 py-2 ${c.text}`}
           onPointerLeave={closeSoon}
-          onPointerEnter={() => closeTimer.current && clearTimeout(closeTimer.current)}
+          onPointerEnter={() =>
+            closeTimer.current && clearTimeout(closeTimer.current)
+          }
         >
           <motion.span
             aria-hidden="true"
@@ -315,58 +618,62 @@ export function SiteNav({ tone = "light", locale: propLocale, links }: { tone?: 
             transition={{ duration: 0.3, ease: EASE }}
           />
 
-          <a href={home} className="relative flex items-center gap-2.5 rounded-xl no-underline">
-            <img src="/logo.png" alt="" width={40} height={40} className="size-10 rounded-[11px]" />
-            <span className="font-display text-[1.125rem] font-semibold tracking-[-0.022em] sm:text-[1.25rem]">Open Password</span>
+          <a
+            href={home}
+            className="relative flex items-center gap-2.5 rounded-xl no-underline"
+          >
+            <img
+              src="/logo.png"
+              alt=""
+              width={40}
+              height={40}
+              className="size-10 rounded-[11px]"
+            />
+            <span className="font-display text-[1.125rem] font-semibold tracking-[-0.022em] sm:text-[1.25rem]">
+              Open Password
+            </span>
           </a>
 
-          <nav className="relative hidden items-center lg:flex" aria-label={ui.common.mainMenu} onPointerLeave={() => setHover(null)}>
-            {menus.map((g) => (
-              <a
-                key={g.slug}
-                href={lp(pagePath(g.slug))}
-                aria-haspopup="true"
-                aria-expanded={menu === g.slug}
-                onPointerEnter={() => {
-                  setHover(g.slug);
-                  openMenu(g.slug);
-                }}
-                onFocus={() => {
-                  setHover(g.slug);
-                  openMenu(g.slug);
-                }}
-                className={`relative flex items-center gap-1.5 rounded-xl px-4 py-2.5 text-sm font-medium no-underline transition-colors ${c.link}`}
-              >
-                {hover === g.slug && (
-                  <motion.span
-                    layoutId="site-nav-hover"
-                    className={`absolute inset-0 rounded-xl ${c.pill}`}
-                    transition={{ type: "spring", stiffness: 500, damping: 40 }}
-                  />
-                )}
-                <span className="relative">{g.title}</span>
-                <span className="relative">
-                  <Chevron open={menu === g.slug} />
-                </span>
-              </a>
+          <nav
+            className="relative hidden items-center lg:flex"
+            aria-label={ui.common.mainMenu}
+            onPointerLeave={() => setHover(null)}
+          >
+            {menus.map((m, i) => (
+              <Fragment key={m.id}>
+                {i === menus.length - 1 && downloadsLink}
+                <a
+                  href={m.href}
+                  aria-haspopup="true"
+                  aria-expanded={menu === m.id}
+                  onPointerEnter={() => {
+                    setHover(m.id);
+                    openMenu(m.id);
+                  }}
+                  onFocus={() => {
+                    setHover(m.id);
+                    openMenu(m.id);
+                  }}
+                  className={`relative flex items-center gap-1.5 rounded-xl px-4 py-2.5 text-sm font-medium no-underline transition-colors ${c.link}`}
+                >
+                  {hover === m.id && (
+                    <motion.span
+                      layoutId="site-nav-hover"
+                      className={`absolute inset-0 rounded-xl ${c.pill}`}
+                      transition={{
+                        type: "spring",
+                        stiffness: 500,
+                        damping: 40,
+                      }}
+                    />
+                  )}
+                  <span className="relative">{m.title}</span>
+                  <span className="relative">
+                    <Chevron open={menu === m.id} />
+                  </span>
+                </a>
+              </Fragment>
             ))}
-            <a
-              href={blog}
-              onPointerEnter={() => {
-                setHover("blog");
-                closeSoon();
-              }}
-              className={`relative rounded-xl px-4 py-2.5 text-sm font-medium no-underline transition-colors ${c.link}`}
-            >
-              {hover === "blog" && (
-                <motion.span
-                  layoutId="site-nav-hover"
-                  className={`absolute inset-0 rounded-xl ${c.pill}`}
-                  transition={{ type: "spring", stiffness: 500, damping: 40 }}
-                />
-              )}
-              <span className="relative">{ui.common.blog}</span>
-            </a>
           </nav>
 
           <div className="relative flex items-center gap-1.5">
@@ -381,7 +688,7 @@ export function SiteNav({ tone = "light", locale: propLocale, links }: { tone?: 
             </motion.a>
             <LangSwitch ghost={c.ghost} locale={locale} links={links} />
             <motion.a
-              href={lp("/platforms")}
+              href={lp("/download")}
               initial="rest"
               animate="rest"
               whileHover="hover"
@@ -403,8 +710,16 @@ export function SiteNav({ tone = "light", locale: propLocale, links }: { tone?: 
               whileTap={{ scale: 0.95 }}
               className={`relative grid size-11 place-items-center rounded-xl transition-colors lg:hidden ${c.ghost}`}
             >
-              <motion.span className="absolute h-[2px] w-5 rounded-full bg-current" animate={open ? { rotate: 45, y: 0 } : { rotate: 0, y: -4 }} transition={{ duration: 0.25, ease: EASE }} />
-              <motion.span className="absolute h-[2px] w-5 rounded-full bg-current" animate={open ? { rotate: -45, y: 0 } : { rotate: 0, y: 4 }} transition={{ duration: 0.25, ease: EASE }} />
+              <motion.span
+                className="absolute h-[2px] w-5 rounded-full bg-current"
+                animate={open ? { rotate: 45, y: 0 } : { rotate: 0, y: -4 }}
+                transition={{ duration: 0.25, ease: EASE }}
+              />
+              <motion.span
+                className="absolute h-[2px] w-5 rounded-full bg-current"
+                animate={open ? { rotate: -45, y: 0 } : { rotate: 0, y: 4 }}
+                transition={{ duration: 0.25, ease: EASE }}
+              />
             </motion.button>
           </div>
 
@@ -422,13 +737,13 @@ export function SiteNav({ tone = "light", locale: propLocale, links }: { tone?: 
                 <div className="rounded-2xl border border-ink/10 bg-card p-3 shadow-[0_24px_60px_-24px_oklch(15%_0.01_286/0.5)]">
                   <AnimatePresence mode="wait" initial={false}>
                     <motion.div
-                      key={current.slug}
+                      key={current.id}
                       initial={{ opacity: 0, x: 8 }}
                       animate={{ opacity: 1, x: 0 }}
                       exit={{ opacity: 0, x: -8 }}
                       transition={{ duration: 0.16, ease: EASE }}
                     >
-                      <MegaPanel g={current} migration={migration} />
+                      <MegaPanel m={current} />
                     </motion.div>
                   </AnimatePresence>
                 </div>
@@ -448,50 +763,68 @@ export function SiteNav({ tone = "light", locale: propLocale, links }: { tone?: 
                 transition={{ duration: 0.22, ease: EASE }}
                 className="absolute inset-x-0 top-full mt-2 max-h-[calc(100svh-7rem)] origin-top overflow-y-auto rounded-2xl border border-ink/10 bg-card p-2 text-ink shadow-[0_16px_40px_-18px_oklch(15%_0.01_286/0.45)] lg:hidden"
               >
-                {[...menus, ...(migration ? [migration] : [])].map((g) => {
-                  const isOpen = mobileGroup === g.slug;
-                  return (
-                    <div key={g.slug}>
-                      <button
-                        type="button"
-                        aria-expanded={isOpen}
-                        onClick={() => setMobileGroup(isOpen ? null : g.slug)}
-                        className="flex w-full items-center justify-between rounded-xl px-4 py-3.5 text-left text-[1.0625rem] font-medium transition-colors hover:bg-ink/[0.06]"
+                {menus
+                  .flatMap((m) => [
+                    menus.length > 1 && m.sections.length > 1 ? (
+                      <p
+                        key={m.id}
+                        className="m-0 px-4 pt-4 pb-1 text-[0.8125rem] font-semibold text-muted"
                       >
-                        {g.title}
-                        <Chevron open={isOpen} />
-                      </button>
-                      <AnimatePresence initial={false}>
-                        {isOpen && (
-                          <motion.ul
-                            initial={{ height: 0, opacity: 0 }}
-                            animate={{ height: "auto", opacity: 1 }}
-                            exit={{ height: 0, opacity: 0 }}
-                            transition={{ duration: 0.28, ease: EASE }}
-                            className="m-0 list-none overflow-hidden p-0 pl-3"
-                          >
-                            <li>
-                              <a href={lp(pagePath(g.slug))} onClick={() => setOpen(false)} className="block rounded-xl px-4 py-2.5 text-sm font-semibold text-accent no-underline">
-                                {ui.common.seeAll}
-                              </a>
-                            </li>
-                            {g.items.map((it) => (
-                              <li key={it.slug}>
+                        {m.title}
+                      </p>
+                    ) : null,
+                    ...m.sections.map((g) => ({ g, key: `${m.id}-${g.slug}` })),
+                  ])
+                  .map((entry) => {
+                    if (!entry || !("g" in entry)) return entry;
+                    const { g } = entry;
+                    const isOpen = mobileGroup === g.slug;
+                    return (
+                      <div key={entry.key}>
+                        <button
+                          type="button"
+                          aria-expanded={isOpen}
+                          onClick={() => setMobileGroup(isOpen ? null : g.slug)}
+                          className="flex w-full items-center justify-between rounded-xl px-4 py-3.5 text-left text-[1.0625rem] font-medium transition-colors hover:bg-ink/[0.06]"
+                        >
+                          {g.title}
+                          <Chevron open={isOpen} />
+                        </button>
+                        <AnimatePresence initial={false}>
+                          {isOpen && (
+                            <motion.ul
+                              initial={{ height: 0, opacity: 0 }}
+                              animate={{ height: "auto", opacity: 1 }}
+                              exit={{ height: 0, opacity: 0 }}
+                              transition={{ duration: 0.28, ease: EASE }}
+                              className="m-0 list-none overflow-hidden p-0 pl-3"
+                            >
+                              <li>
                                 <a
-                                  href={lp(pagePath(g.slug, it.slug))}
+                                  href={lp(pagePath(g.slug))}
                                   onClick={() => setOpen(false)}
-                                  className="block rounded-xl px-4 py-2.5 text-[0.9375rem] text-muted no-underline transition-colors hover:bg-ink/[0.06] hover:text-ink"
+                                  className="block rounded-xl px-4 py-2.5 text-sm font-semibold text-accent no-underline"
                                 >
-                                  {it.title}
+                                  {ui.common.seeAll}
                                 </a>
                               </li>
-                            ))}
-                          </motion.ul>
-                        )}
-                      </AnimatePresence>
-                    </div>
-                  );
-                })}
+                              {g.items.map((it) => (
+                                <li key={it.slug}>
+                                  <a
+                                    href={lp(pagePath(g.slug, it.slug))}
+                                    onClick={() => setOpen(false)}
+                                    className="block rounded-xl px-4 py-2.5 text-[0.9375rem] text-muted no-underline transition-colors hover:bg-ink/[0.06] hover:text-ink"
+                                  >
+                                    {it.title}
+                                  </a>
+                                </li>
+                              ))}
+                            </motion.ul>
+                          )}
+                        </AnimatePresence>
+                      </div>
+                    );
+                  })}
                 <div className="mt-1 border-t border-ink/10 px-2 pt-3 pb-2">
                   <span className="flex items-center gap-2 px-2 text-sm font-medium">
                     <Globe /> {ui.common.language}
@@ -512,6 +845,7 @@ export function SiteNav({ tone = "light", locale: propLocale, links }: { tone?: 
                   </ul>
                 </div>
                 {[
+                  [lp("/download"), ui.common.navDownloads],
                   [lp("/blog"), ui.common.blog],
                   [lp("/faq"), ui.common.faqAbbr],
                   [REPOSITORY_URL, "GitHub"],

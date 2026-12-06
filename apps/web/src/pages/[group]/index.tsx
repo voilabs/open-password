@@ -2,6 +2,7 @@ import type { GetStaticPaths, GetStaticProps } from "next";
 import { FaqList } from "@/components/FaqList";
 import { Lines } from "@/components/Motion";
 import { container, CtaBand, ItemList, layoutFor, PageHero, PageLayout, PlatformShowcase } from "@/components/PageParts";
+import { MigrateGrid } from "@/components/Migrate";
 import { Seo } from "@/components/Seo";
 import { GROUP_SLUGS, type Group, pagePath } from "@/content/site";
 import { type I18n, siteAlternates, siteLangLinks, useLp, useUi } from "@/lib/i18n";
@@ -44,7 +45,13 @@ export default function GroupPage({ group: g }: Props) {
         faq={faq}
       />
       <PageHero crumbs={crumbs} h1={g.h1} lead={g.lead} art={g.art} variant={L.hero} />
-      {g.slug === "platforms" ? <PlatformShowcase items={g.items} /> : <ItemList group={g.slug} items={g.items} variant={L.list} />}
+      {g.slug === "platforms" ? (
+        <PlatformShowcase items={g.items} />
+      ) : g.slug === "migrate" && g.labels ? (
+        <MigrateGrid items={g.items} labels={g.labels} />
+      ) : (
+        <ItemList group={g.slug} items={g.items} variant={L.list} />
+      )}
       <section className="relative py-20 lg:py-28">
         <div className={container}>
           <FaqList
