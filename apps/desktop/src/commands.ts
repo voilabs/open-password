@@ -16,7 +16,7 @@ import { startDesktopServer } from './server';
 import { generatePairingKey, loadCliSettings, saveCliSettings } from './cli-settings';
 import { runTui } from './tui';
 
-export const VERSION = '0.2.3';
+export const VERSION = '0.2.4';
 
 export async function secret(label: string): Promise<string> {
   if (!process.stdin.isTTY) throw new Error('A terminal (or --password-file) is needed to read the master password.');
