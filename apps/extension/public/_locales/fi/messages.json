@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "Kirjaudu GitHubilla"
+  },
+  "ghLoginHint": {
+    "message": "Ei kopioitavaa tunnusta. Jätä tietovarasto tyhjäksi, niin luodaan yksityinen."
+  },
+  "ghLoginCode": {
+    "message": "Syötä tämä koodi GitHubissa:"
+  },
+  "ghLoginOpen": {
+    "message": "Kopioi koodi ja avaa GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "Odotetaan hyväksyntää GitHubissa…"
+  },
+  "ghLoginDone": {
+    "message": "Kirjautunut käyttäjänä $1"
+  },
+  "linkHaveCode": {
+    "message": "Minulla on yhdistämiskoodi"
+  },
+  "linkSetupSub": {
+    "message": "Yhdistä samaan holviin kuin toisella laitteellasi."
+  },
+  "linkCodeLabel": {
+    "message": "Yhdistämiskoodi"
+  },
+  "linkCodeHint": {
+    "message": "Määritetyllä laitteella: Asetukset → Yhdistä uusi laite"
+  },
+  "linkOpen": {
+    "message": "Avaa koodi"
+  },
+  "linkInvalid": {
+    "message": "Tämä ei ole kelvollinen yhdistämiskoodi."
+  },
+  "linkWrongPassword": {
+    "message": "Väärä pääsalasana."
+  },
+  "linkTitle": {
+    "message": "Yhdistä uusi laite"
+  },
+  "linkDesc": {
+    "message": "Määritä toinen laite tällä holvilla luomatta uutta tunnusta. Koodi on salattu pääsalasanallasi."
+  },
+  "linkShow": {
+    "message": "Näytä koodi"
+  },
+  "linkShownHint": {
+    "message": "Skannaa se puhelinsovelluksella tai liitä koodi toiselle laitteelle. Sen haltija tarvitsee silti pääsalasanasi."
+  },
+  "linkHide": {
+    "message": "Piilota"
+  },
+  "linkCopy": {
+    "message": "Kopioi koodi"
+  },
+  "linkLocalVault": {
+    "message": "Tämä holvi on vain tällä laitteella, joten yhdistettävää ei ole."
   }
 }

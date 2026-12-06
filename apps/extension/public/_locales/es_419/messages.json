@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "Iniciar sesión con GitHub"
+  },
+  "ghLoginHint": {
+    "message": "Sin token que copiar. Deja el repositorio vacío para crear uno privado."
+  },
+  "ghLoginCode": {
+    "message": "Introduce este código en GitHub:"
+  },
+  "ghLoginOpen": {
+    "message": "Copiar código y abrir GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "Esperando la aprobación en GitHub…"
+  },
+  "ghLoginDone": {
+    "message": "Sesión iniciada como $1"
+  },
+  "linkHaveCode": {
+    "message": "Tengo un código de vinculación"
+  },
+  "linkSetupSub": {
+    "message": "Conéctate a la misma bóveda que en tu otro dispositivo."
+  },
+  "linkCodeLabel": {
+    "message": "Código de vinculación"
+  },
+  "linkCodeHint": {
+    "message": "En un dispositivo configurado: Ajustes → Vincular un dispositivo nuevo"
+  },
+  "linkOpen": {
+    "message": "Abrir código"
+  },
+  "linkInvalid": {
+    "message": "Este código de vinculación no es válido."
+  },
+  "linkWrongPassword": {
+    "message": "Contraseña maestra incorrecta."
+  },
+  "linkTitle": {
+    "message": "Vincular un dispositivo nuevo"
+  },
+  "linkDesc": {
+    "message": "Configura otro dispositivo con esta bóveda sin crear un token nuevo. El código está cifrado con tu contraseña maestra."
+  },
+  "linkShow": {
+    "message": "Mostrar código"
+  },
+  "linkShownHint": {
+    "message": "Escanéalo con la app del móvil o pega el código en el otro dispositivo. Quien lo tenga seguirá necesitando tu contraseña maestra."
+  },
+  "linkHide": {
+    "message": "Ocultar"
+  },
+  "linkCopy": {
+    "message": "Copiar código"
+  },
+  "linkLocalVault": {
+    "message": "Esta bóveda solo está en este dispositivo, así que no hay nada que vincular."
   }
 }

@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "ورود با GitHub"
+  },
+  "ghLoginHint": {
+    "message": "نیازی به کپی توکن نیست. مخزن را خالی بگذارید تا یک مخزن خصوصی ساخته شود."
+  },
+  "ghLoginCode": {
+    "message": "این کد را در GitHub وارد کنید:"
+  },
+  "ghLoginOpen": {
+    "message": "کپی کد و باز کردن GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "در انتظار تأیید در GitHub…"
+  },
+  "ghLoginDone": {
+    "message": "وارد شده با نام $1"
+  },
+  "linkHaveCode": {
+    "message": "کد اتصال دارم"
+  },
+  "linkSetupSub": {
+    "message": "به همان گاوصندوقی که در دستگاه دیگرتان است وصل شوید."
+  },
+  "linkCodeLabel": {
+    "message": "کد اتصال"
+  },
+  "linkCodeHint": {
+    "message": "در دستگاه راه‌اندازی‌شده: تنظیمات ← اتصال دستگاه جدید"
+  },
+  "linkOpen": {
+    "message": "باز کردن کد"
+  },
+  "linkInvalid": {
+    "message": "این کد اتصال معتبر نیست."
+  },
+  "linkWrongPassword": {
+    "message": "گذرواژهٔ اصلی نادرست است."
+  },
+  "linkTitle": {
+    "message": "اتصال دستگاه جدید"
+  },
+  "linkDesc": {
+    "message": "دستگاه دیگری را بدون ساختن توکن جدید با این گاوصندوق راه‌اندازی کنید. کد با گذرواژهٔ اصلی شما رمزنگاری شده است."
+  },
+  "linkShow": {
+    "message": "نمایش کد"
+  },
+  "linkShownHint": {
+    "message": "آن را با برنامهٔ تلفن اسکن کنید یا کد را در دستگاه دیگر جای‌گذاری کنید. هر کس آن را داشته باشد باز هم به گذرواژهٔ اصلی شما نیاز دارد."
+  },
+  "linkHide": {
+    "message": "پنهان کردن"
+  },
+  "linkCopy": {
+    "message": "کپی کد"
+  },
+  "linkLocalVault": {
+    "message": "این گاوصندوق فقط در این دستگاه است، پس چیزی برای اتصال نیست."
   }
 }

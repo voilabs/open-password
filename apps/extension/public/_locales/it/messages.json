@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "Accedi con GitHub"
+  },
+  "ghLoginHint": {
+    "message": "Nessun token da copiare. Lascia vuoto il repository per crearne uno privato."
+  },
+  "ghLoginCode": {
+    "message": "Inserisci questo codice su GitHub:"
+  },
+  "ghLoginOpen": {
+    "message": "Copia il codice e apri GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "In attesa di approvazione su GitHub…"
+  },
+  "ghLoginDone": {
+    "message": "Accesso eseguito come $1"
+  },
+  "linkHaveCode": {
+    "message": "Ho un codice di collegamento"
+  },
+  "linkSetupSub": {
+    "message": "Collegati alla stessa cassaforte dell'altro dispositivo."
+  },
+  "linkCodeLabel": {
+    "message": "Codice di collegamento"
+  },
+  "linkCodeHint": {
+    "message": "Su un dispositivo configurato: Impostazioni → Collega un nuovo dispositivo"
+  },
+  "linkOpen": {
+    "message": "Apri codice"
+  },
+  "linkInvalid": {
+    "message": "Questo codice di collegamento non è valido."
+  },
+  "linkWrongPassword": {
+    "message": "Password principale errata."
+  },
+  "linkTitle": {
+    "message": "Collega un nuovo dispositivo"
+  },
+  "linkDesc": {
+    "message": "Configura un altro dispositivo con questa cassaforte senza creare un nuovo token. Il codice è cifrato con la tua password principale."
+  },
+  "linkShow": {
+    "message": "Mostra codice"
+  },
+  "linkShownHint": {
+    "message": "Scansionalo con l'app del telefono o incolla il codice sull'altro dispositivo. Chi lo ottiene ha comunque bisogno della tua password principale."
+  },
+  "linkHide": {
+    "message": "Nascondi"
+  },
+  "linkCopy": {
+    "message": "Copia codice"
+  },
+  "linkLocalVault": {
+    "message": "Questa cassaforte è salvata solo su questo dispositivo: non c'è nulla da collegare."
   }
 }

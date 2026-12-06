@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "Logg inn med GitHub"
+  },
+  "ghLoginHint": {
+    "message": "Ingen token å kopiere. La repositoriet stå tomt for å opprette et privat."
+  },
+  "ghLoginCode": {
+    "message": "Skriv inn denne koden på GitHub:"
+  },
+  "ghLoginOpen": {
+    "message": "Kopier kode og åpne GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "Venter på godkjenning på GitHub…"
+  },
+  "ghLoginDone": {
+    "message": "Logget inn som $1"
+  },
+  "linkHaveCode": {
+    "message": "Jeg har en tilkoblingskode"
+  },
+  "linkSetupSub": {
+    "message": "Koble til samme hvelv som på den andre enheten din."
+  },
+  "linkCodeLabel": {
+    "message": "Tilkoblingskode"
+  },
+  "linkCodeHint": {
+    "message": "På en konfigurert enhet: Innstillinger → Koble til en ny enhet"
+  },
+  "linkOpen": {
+    "message": "Åpne kode"
+  },
+  "linkInvalid": {
+    "message": "Dette er ikke en gyldig tilkoblingskode."
+  },
+  "linkWrongPassword": {
+    "message": "Feil hovedpassord."
+  },
+  "linkTitle": {
+    "message": "Koble til en ny enhet"
+  },
+  "linkDesc": {
+    "message": "Sett opp en annen enhet med dette hvelvet uten å lage en ny token. Koden er kryptert med hovedpassordet ditt."
+  },
+  "linkShow": {
+    "message": "Vis kode"
+  },
+  "linkShownHint": {
+    "message": "Skann den med telefonappen eller lim inn koden på den andre enheten. Den som har den, trenger fortsatt hovedpassordet ditt."
+  },
+  "linkHide": {
+    "message": "Skjul"
+  },
+  "linkCopy": {
+    "message": "Kopier kode"
+  },
+  "linkLocalVault": {
+    "message": "Dette hvelvet ligger bare på denne enheten, så det er ingenting å koble til."
   }
 }

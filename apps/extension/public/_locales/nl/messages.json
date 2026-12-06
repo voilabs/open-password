@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "Inloggen met GitHub"
+  },
+  "ghLoginHint": {
+    "message": "Geen token om te kopiëren. Laat de repository leeg om een privé-repository te maken."
+  },
+  "ghLoginCode": {
+    "message": "Voer deze code in op GitHub:"
+  },
+  "ghLoginOpen": {
+    "message": "Code kopiëren en GitHub openen"
+  },
+  "ghLoginWaiting": {
+    "message": "Wachten op goedkeuring op GitHub…"
+  },
+  "ghLoginDone": {
+    "message": "Ingelogd als $1"
+  },
+  "linkHaveCode": {
+    "message": "Ik heb een koppelcode"
+  },
+  "linkSetupSub": {
+    "message": "Verbind met dezelfde kluis als op je andere apparaat."
+  },
+  "linkCodeLabel": {
+    "message": "Koppelcode"
+  },
+  "linkCodeHint": {
+    "message": "Op een ingesteld apparaat: Instellingen → Nieuw apparaat koppelen"
+  },
+  "linkOpen": {
+    "message": "Code openen"
+  },
+  "linkInvalid": {
+    "message": "Dit is geen geldige koppelcode."
+  },
+  "linkWrongPassword": {
+    "message": "Onjuist hoofdwachtwoord."
+  },
+  "linkTitle": {
+    "message": "Nieuw apparaat koppelen"
+  },
+  "linkDesc": {
+    "message": "Stel een ander apparaat in met deze kluis zonder een nieuw token te maken. De code is versleuteld met je hoofdwachtwoord."
+  },
+  "linkShow": {
+    "message": "Code tonen"
+  },
+  "linkShownHint": {
+    "message": "Scan hem met de telefoon-app of plak de code op het andere apparaat. Wie hem heeft, heeft nog steeds je hoofdwachtwoord nodig."
+  },
+  "linkHide": {
+    "message": "Verbergen"
+  },
+  "linkCopy": {
+    "message": "Code kopiëren"
+  },
+  "linkLocalVault": {
+    "message": "Deze kluis staat alleen op dit apparaat, dus er is niets te koppelen."
   }
 }

@@ -75,6 +75,12 @@ export interface StateInfo {
   readonly activeVault: string;
 }
 
+export type GithubLoginStatus =
+  | { readonly state: 'idle' }
+  | { readonly state: 'pending'; readonly userCode: string; readonly verificationUri: string; readonly expiresAt: number }
+  | { readonly state: 'done'; readonly login: string; readonly repo: string; readonly branch: string; readonly token: string }
+  | { readonly state: 'error'; readonly error: string };
+
 export interface SetupParams {
   readonly storage: StorageConfig;
   readonly masterPassword: string;
@@ -94,6 +100,12 @@ export interface MessageMap {
   /** Popup açılışı için TEK istek: durum + tüm kayıtlar + aktif sekme eşleşmeleri. */
   bootstrap: { req: Record<string, never>; res: Bootstrap };
   setup: { req: SetupParams; res: StateInfo };
+  /** Bu kasanın depolama ayarlarını ana parolayla şifreli bir bağlantı koduna çevirir. */
+  'link:create': { req: { masterPassword: string }; res: { code: string } };
+  /** "GitHub ile giriş yap" (device flow): kod alır, arka planda onayı bekler. */
+  'github:login:start': { req: { repo: string }; res: GithubLoginStatus };
+  'github:login:status': { req: Record<string, never>; res: GithubLoginStatus };
+  'github:login:clear': { req: Record<string, never>; res: null };
   unlock: { req: { masterPassword: string }; res: StateInfo };
   lock: { req: Record<string, never>; res: StateInfo };
   activity: { req: Record<string, never>; res: null };

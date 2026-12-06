@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "Logi sisse GitHubiga"
+  },
+  "ghLoginHint": {
+    "message": "Tokenit pole vaja kopeerida. Jäta hoidla tühjaks, et luua privaatne."
+  },
+  "ghLoginCode": {
+    "message": "Sisesta see kood GitHubis:"
+  },
+  "ghLoginOpen": {
+    "message": "Kopeeri kood ja ava GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "Ootan kinnitust GitHubis…"
+  },
+  "ghLoginDone": {
+    "message": "Sisse logitud kui $1"
+  },
+  "linkHaveCode": {
+    "message": "Mul on sidumiskood"
+  },
+  "linkSetupSub": {
+    "message": "Ühenda sama hoidlaga nagu oma teises seadmes."
+  },
+  "linkCodeLabel": {
+    "message": "Sidumiskood"
+  },
+  "linkCodeHint": {
+    "message": "Seadistatud seadmes: Seaded → Seo uus seade"
+  },
+  "linkOpen": {
+    "message": "Ava kood"
+  },
+  "linkInvalid": {
+    "message": "See ei ole kehtiv sidumiskood."
+  },
+  "linkWrongPassword": {
+    "message": "Vale ülemparool."
+  },
+  "linkTitle": {
+    "message": "Seo uus seade"
+  },
+  "linkDesc": {
+    "message": "Seadista teine seade selle hoidlaga ilma uut tokenit loomata. Kood on krüpteeritud sinu ülemparooliga."
+  },
+  "linkShow": {
+    "message": "Näita koodi"
+  },
+  "linkShownHint": {
+    "message": "Skanni see telefonirakendusega või kleebi kood teise seadmesse. Selle omanik vajab ikkagi sinu ülemparooli."
+  },
+  "linkHide": {
+    "message": "Peida"
+  },
+  "linkCopy": {
+    "message": "Kopeeri kood"
+  },
+  "linkLocalVault": {
+    "message": "See hoidla on ainult selles seadmes, seega pole midagi siduda."
   }
 }

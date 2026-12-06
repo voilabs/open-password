@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "使用 GitHub 登入"
+  },
+  "ghLoginHint": {
+    "message": "不需複製權杖。存放庫留空會建立一個私人存放庫。"
+  },
+  "ghLoginCode": {
+    "message": "在 GitHub 上輸入此代碼："
+  },
+  "ghLoginOpen": {
+    "message": "複製代碼並開啟 GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "正在等待 GitHub 上的核准…"
+  },
+  "ghLoginDone": {
+    "message": "已登入為 $1"
+  },
+  "linkHaveCode": {
+    "message": "我有連結碼"
+  },
+  "linkSetupSub": {
+    "message": "連線到與另一台裝置相同的保險庫。"
+  },
+  "linkCodeLabel": {
+    "message": "連結碼"
+  },
+  "linkCodeHint": {
+    "message": "在已設定的裝置上：設定 → 連結新裝置"
+  },
+  "linkOpen": {
+    "message": "開啟代碼"
+  },
+  "linkInvalid": {
+    "message": "這不是有效的連結碼。"
+  },
+  "linkWrongPassword": {
+    "message": "主密碼錯誤。"
+  },
+  "linkTitle": {
+    "message": "連結新裝置"
+  },
+  "linkDesc": {
+    "message": "不需建立新權杖即可用此保險庫設定另一台裝置。代碼已用你的主密碼加密。"
+  },
+  "linkShow": {
+    "message": "顯示代碼"
+  },
+  "linkShownHint": {
+    "message": "用手機 App 掃描，或在另一台裝置上貼上代碼。取得代碼的人仍需要你的主密碼。"
+  },
+  "linkHide": {
+    "message": "隱藏"
+  },
+  "linkCopy": {
+    "message": "複製代碼"
+  },
+  "linkLocalVault": {
+    "message": "此保險庫只存放在這台裝置上，沒有可連結的內容。"
   }
 }

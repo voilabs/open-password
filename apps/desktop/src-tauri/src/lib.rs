@@ -193,6 +193,22 @@ fn hide_window(app: AppHandle) {
     }
 }
 
+/// "GitHub ile giriş yap": kod girme sayfasını varsayılan tarayıcıda açar. Yalnızca bu sabit adres.
+#[tauri::command]
+fn open_github_device() -> Result<(), String> {
+    const URL: &str = "https://github.com/login/device";
+    #[cfg(target_os = "windows")]
+    let r = {
+        use std::os::windows::process::CommandExt;
+        std::process::Command::new("rundll32").args(["url.dll,FileProtocolHandler", URL]).creation_flags(0x0800_0000).spawn()
+    };
+    #[cfg(target_os = "macos")]
+    let r = std::process::Command::new("open").arg(URL).spawn();
+    #[cfg(all(unix, not(target_os = "macos")))]
+    let r = std::process::Command::new("xdg-open").arg(URL).spawn();
+    r.map(|_| ()).map_err(|e| e.to_string())
+}
+
 #[tauri::command]
 fn quit(app: AppHandle) {
     app.exit(0);
@@ -271,7 +287,7 @@ pub fn run() {
                 }
             }
         })
-        .invoke_handler(tauri::generate_handler![capture::capture_screens, capture::begin_qr_capture, capture::show_qr_capture, capture::finish_qr_capture, server_status, set_server_enabled, set_desktop_session, set_vault_dir, set_token, set_close_to_tray, open_quick_save, hide_window, quit, set_tray_labels, update::check_update, update::install_update])
+        .invoke_handler(tauri::generate_handler![capture::capture_screens, capture::begin_qr_capture, capture::show_qr_capture, capture::finish_qr_capture, server_status, set_server_enabled, set_desktop_session, set_vault_dir, set_token, set_close_to_tray, open_quick_save, hide_window, open_github_device, quit, set_tray_labels, update::check_update, update::install_update])
         .run(tauri::generate_context!())
         .expect("error while running Open Password");
 }

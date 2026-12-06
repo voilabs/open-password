@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "התחברות עם GitHub"
+  },
+  "ghLoginHint": {
+    "message": "אין אסימון להעתקה. השאירו את המאגר ריק כדי ליצור מאגר פרטי."
+  },
+  "ghLoginCode": {
+    "message": "הזינו את הקוד הזה ב-GitHub:"
+  },
+  "ghLoginOpen": {
+    "message": "העתקת הקוד ופתיחת GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "ממתין לאישור ב-GitHub…"
+  },
+  "ghLoginDone": {
+    "message": "מחובר בתור $1"
+  },
+  "linkHaveCode": {
+    "message": "יש לי קוד קישור"
+  },
+  "linkSetupSub": {
+    "message": "התחברו לאותה כספת כמו במכשיר האחר שלכם."
+  },
+  "linkCodeLabel": {
+    "message": "קוד קישור"
+  },
+  "linkCodeHint": {
+    "message": "במכשיר מוגדר: הגדרות ← קישור מכשיר חדש"
+  },
+  "linkOpen": {
+    "message": "פתיחת הקוד"
+  },
+  "linkInvalid": {
+    "message": "זה אינו קוד קישור תקין."
+  },
+  "linkWrongPassword": {
+    "message": "סיסמה ראשית שגויה."
+  },
+  "linkTitle": {
+    "message": "קישור מכשיר חדש"
+  },
+  "linkDesc": {
+    "message": "הגדירו מכשיר נוסף עם הכספת הזו בלי ליצור אסימון חדש. הקוד מוצפן בסיסמה הראשית שלכם."
+  },
+  "linkShow": {
+    "message": "הצגת הקוד"
+  },
+  "linkShownHint": {
+    "message": "סרקו אותו באפליקציית הטלפון או הדביקו את הקוד במכשיר השני. מי שמחזיק בו עדיין צריך את הסיסמה הראשית שלכם."
+  },
+  "linkHide": {
+    "message": "הסתרה"
+  },
+  "linkCopy": {
+    "message": "העתקת הקוד"
+  },
+  "linkLocalVault": {
+    "message": "הכספת הזו שמורה רק במכשיר הזה, כך שאין מה לקשר."
   }
 }

@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "በGitHub ይግቡ"
+  },
+  "ghLoginHint": {
+    "message": "የሚገለበጥ ቶከን የለም። የግል ማከማቻ ለመፍጠር ማከማቻውን ባዶ ይተዉት።"
+  },
+  "ghLoginCode": {
+    "message": "ይህን ኮድ በGitHub ላይ ያስገቡ፦"
+  },
+  "ghLoginOpen": {
+    "message": "ኮዱን ገልብጥና GitHubን ክፈት"
+  },
+  "ghLoginWaiting": {
+    "message": "በGitHub ላይ ማጽደቅ በመጠበቅ ላይ…"
+  },
+  "ghLoginDone": {
+    "message": "እንደ $1 ገብተዋል"
+  },
+  "linkHaveCode": {
+    "message": "የማገናኛ ኮድ አለኝ"
+  },
+  "linkSetupSub": {
+    "message": "ከሌላው መሣሪያዎ ጋር ከተመሳሳይ ካዝና ጋር ይገናኙ።"
+  },
+  "linkCodeLabel": {
+    "message": "የማገናኛ ኮድ"
+  },
+  "linkCodeHint": {
+    "message": "በተዘጋጀ መሣሪያ ላይ፦ ቅንብሮች → አዲስ መሣሪያ አገናኝ"
+  },
+  "linkOpen": {
+    "message": "ኮዱን ክፈት"
+  },
+  "linkInvalid": {
+    "message": "ይህ ትክክለኛ የማገናኛ ኮድ አይደለም።"
+  },
+  "linkWrongPassword": {
+    "message": "የተሳሳተ ዋና የይለፍ ቃል።"
+  },
+  "linkTitle": {
+    "message": "አዲስ መሣሪያ አገናኝ"
+  },
+  "linkDesc": {
+    "message": "አዲስ ቶከን ሳይፈጥሩ ሌላ መሣሪያን በዚህ ካዝና ያዘጋጁ። ኮዱ በዋና የይለፍ ቃልዎ የተመሰጠረ ነው።"
+  },
+  "linkShow": {
+    "message": "ኮዱን አሳይ"
+  },
+  "linkShownHint": {
+    "message": "በስልክ መተግበሪያው ይቃኙት ወይም ኮዱን በሌላው መሣሪያ ላይ ይለጥፉ። ያለው ሰው አሁንም ዋና የይለፍ ቃልዎን ይፈልጋል።"
+  },
+  "linkHide": {
+    "message": "ደብቅ"
+  },
+  "linkCopy": {
+    "message": "ኮዱን ገልብጥ"
+  },
+  "linkLocalVault": {
+    "message": "ይህ ካዝና በዚህ መሣሪያ ላይ ብቻ ነው፣ ስለዚህ የሚገናኝ ነገር የለም።"
   }
 }

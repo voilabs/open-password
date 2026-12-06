@@ -149,6 +149,9 @@ export default function Settings() {
           options={[{ value: 15, label: `15 ${t('seconds')}` }, { value: 30, label: `30 ${t('seconds')}` }, { value: 90, label: `90 ${t('seconds')}` }, { value: 0, label: t('never') }]}
         />
         <NavItem Icon={IconKey} tint={P.violet} label={t('changeMaster')} onPress={() => router.push('/master')} />
+        {s.storage.kind !== 'local' ? (
+          <NavItem Icon={IconRefresh} tint={P.teal} label={t('linkTitle')} onPress={() => router.push('/link-device')} />
+        ) : null}
       </Group>
 
       <Label>{t('appearance')}</Label>

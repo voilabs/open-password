@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "Σύνδεση με GitHub"
+  },
+  "ghLoginHint": {
+    "message": "Χωρίς αντιγραφή token. Αφήστε το αποθετήριο κενό για να δημιουργηθεί ιδιωτικό."
+  },
+  "ghLoginCode": {
+    "message": "Εισαγάγετε αυτόν τον κωδικό στο GitHub:"
+  },
+  "ghLoginOpen": {
+    "message": "Αντιγραφή κωδικού και άνοιγμα GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "Αναμονή έγκρισης στο GitHub…"
+  },
+  "ghLoginDone": {
+    "message": "Συνδεθήκατε ως $1"
+  },
+  "linkHaveCode": {
+    "message": "Έχω κωδικό σύνδεσης"
+  },
+  "linkSetupSub": {
+    "message": "Συνδεθείτε στο ίδιο θησαυροφυλάκιο με την άλλη συσκευή σας."
+  },
+  "linkCodeLabel": {
+    "message": "Κωδικός σύνδεσης"
+  },
+  "linkCodeHint": {
+    "message": "Σε ρυθμισμένη συσκευή: Ρυθμίσεις → Σύνδεση νέας συσκευής"
+  },
+  "linkOpen": {
+    "message": "Άνοιγμα κωδικού"
+  },
+  "linkInvalid": {
+    "message": "Αυτός δεν είναι έγκυρος κωδικός σύνδεσης."
+  },
+  "linkWrongPassword": {
+    "message": "Λάθος κύριος κωδικός."
+  },
+  "linkTitle": {
+    "message": "Σύνδεση νέας συσκευής"
+  },
+  "linkDesc": {
+    "message": "Ρυθμίστε άλλη συσκευή με αυτό το θησαυροφυλάκιο χωρίς νέο token. Ο κωδικός κρυπτογραφείται με τον κύριο κωδικό σας."
+  },
+  "linkShow": {
+    "message": "Εμφάνιση κωδικού"
+  },
+  "linkShownHint": {
+    "message": "Σαρώστε τον με την εφαρμογή κινητού ή επικολλήστε τον στην άλλη συσκευή. Όποιος τον έχει χρειάζεται ακόμα τον κύριο κωδικό σας."
+  },
+  "linkHide": {
+    "message": "Απόκρυψη"
+  },
+  "linkCopy": {
+    "message": "Αντιγραφή κωδικού"
+  },
+  "linkLocalVault": {
+    "message": "Αυτό το θησαυροφυλάκιο υπάρχει μόνο σε αυτή τη συσκευή, οπότε δεν υπάρχει κάτι για σύνδεση."
   }
 }

@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "GitHub மூலம் உள்நுழைக"
+  },
+  "ghLoginHint": {
+    "message": "டோக்கனை நகலெடுக்க வேண்டாம். தனிப்பட்ட களஞ்சியத்தை உருவாக்க களஞ்சியத்தை காலியாக விடுங்கள்."
+  },
+  "ghLoginCode": {
+    "message": "இந்தக் குறியீட்டை GitHub-இல் உள்ளிடவும்:"
+  },
+  "ghLoginOpen": {
+    "message": "குறியீட்டை நகலெடுத்து GitHub-ஐத் திற"
+  },
+  "ghLoginWaiting": {
+    "message": "GitHub-இல் ஒப்புதலுக்காகக் காத்திருக்கிறது…"
+  },
+  "ghLoginDone": {
+    "message": "$1 ஆக உள்நுழைந்துள்ளீர்கள்"
+  },
+  "linkHaveCode": {
+    "message": "என்னிடம் இணைப்புக் குறியீடு உள்ளது"
+  },
+  "linkSetupSub": {
+    "message": "உங்கள் மற்ற சாதனத்தில் உள்ள அதே பெட்டகத்துடன் இணைக்கவும்."
+  },
+  "linkCodeLabel": {
+    "message": "இணைப்புக் குறியீடு"
+  },
+  "linkCodeHint": {
+    "message": "அமைக்கப்பட்ட சாதனத்தில்: அமைப்புகள் → புதிய சாதனத்தை இணை"
+  },
+  "linkOpen": {
+    "message": "குறியீட்டைத் திற"
+  },
+  "linkInvalid": {
+    "message": "இது சரியான இணைப்புக் குறியீடு அல்ல."
+  },
+  "linkWrongPassword": {
+    "message": "தவறான முதன்மைக் கடவுச்சொல்."
+  },
+  "linkTitle": {
+    "message": "புதிய சாதனத்தை இணை"
+  },
+  "linkDesc": {
+    "message": "புதிய டோக்கன் உருவாக்காமல் மற்றொரு சாதனத்தை இந்தப் பெட்டகத்துடன் அமைக்கவும். குறியீடு உங்கள் முதன்மைக் கடவுச்சொல்லால் மறையாக்கப்பட்டுள்ளது."
+  },
+  "linkShow": {
+    "message": "குறியீட்டைக் காட்டு"
+  },
+  "linkShownHint": {
+    "message": "தொலைபேசி ஆப்ஸால் ஸ்கேன் செய்யுங்கள் அல்லது மற்ற சாதனத்தில் குறியீட்டை ஒட்டுங்கள். அதை வைத்திருப்பவருக்கும் உங்கள் முதன்மைக் கடவுச்சொல் தேவை."
+  },
+  "linkHide": {
+    "message": "மறை"
+  },
+  "linkCopy": {
+    "message": "குறியீட்டை நகலெடு"
+  },
+  "linkLocalVault": {
+    "message": "இந்தப் பெட்டகம் இந்தச் சாதனத்தில் மட்டுமே உள்ளது, எனவே இணைக்க எதுவும் இல்லை."
   }
 }

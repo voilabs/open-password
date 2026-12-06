@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "GitHub વડે સાઇન ઇન કરો"
+  },
+  "ghLoginHint": {
+    "message": "કોઈ ટોકન કૉપિ કરવાની જરૂર નથી. ખાનગી રિપોઝિટરી બનાવવા રિપોઝિટરી ખાલી રાખો."
+  },
+  "ghLoginCode": {
+    "message": "આ કોડ GitHub પર દાખલ કરો:"
+  },
+  "ghLoginOpen": {
+    "message": "કોડ કૉપિ કરો અને GitHub ખોલો"
+  },
+  "ghLoginWaiting": {
+    "message": "GitHub પર મંજૂરીની રાહ…"
+  },
+  "ghLoginDone": {
+    "message": "$1 તરીકે સાઇન ઇન થયા"
+  },
+  "linkHaveCode": {
+    "message": "મારી પાસે લિંક કોડ છે"
+  },
+  "linkSetupSub": {
+    "message": "તમારા બીજા ઉપકરણ જેવી જ તિજોરી સાથે જોડાઓ."
+  },
+  "linkCodeLabel": {
+    "message": "લિંક કોડ"
+  },
+  "linkCodeHint": {
+    "message": "સેટ અપ કરેલા ઉપકરણ પર: સેટિંગ્સ → નવું ઉપકરણ લિંક કરો"
+  },
+  "linkOpen": {
+    "message": "કોડ ખોલો"
+  },
+  "linkInvalid": {
+    "message": "આ માન્ય લિંક કોડ નથી."
+  },
+  "linkWrongPassword": {
+    "message": "ખોટો માસ્ટર પાસવર્ડ."
+  },
+  "linkTitle": {
+    "message": "નવું ઉપકરણ લિંક કરો"
+  },
+  "linkDesc": {
+    "message": "નવું ટોકન બનાવ્યા વિના બીજા ઉપકરણને આ તિજોરી સાથે સેટ કરો. કોડ તમારા માસ્ટર પાસવર્ડથી એન્ક્રિપ્ટ થયેલો છે."
+  },
+  "linkShow": {
+    "message": "કોડ બતાવો"
+  },
+  "linkShownHint": {
+    "message": "ફોન ઍપથી સ્કેન કરો અથવા બીજા ઉપકરણ પર કોડ પેસ્ટ કરો. જેની પાસે તે હોય તેને પણ તમારો માસ્ટર પાસવર્ડ જોઈએ."
+  },
+  "linkHide": {
+    "message": "છુપાવો"
+  },
+  "linkCopy": {
+    "message": "કોડ કૉપિ કરો"
+  },
+  "linkLocalVault": {
+    "message": "આ તિજોરી ફક્ત આ ઉપકરણ પર છે, તેથી લિંક કરવા માટે કંઈ નથી."
   }
 }

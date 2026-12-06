@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "Prisijungti su GitHub"
+  },
+  "ghLoginHint": {
+    "message": "Nereikia kopijuoti prieigos rakto. Palikite saugyklą tuščią, kad būtų sukurta privati."
+  },
+  "ghLoginCode": {
+    "message": "Įveskite šį kodą GitHub:"
+  },
+  "ghLoginOpen": {
+    "message": "Kopijuoti kodą ir atidaryti GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "Laukiama patvirtinimo GitHub…"
+  },
+  "ghLoginDone": {
+    "message": "Prisijungta kaip $1"
+  },
+  "linkHaveCode": {
+    "message": "Turiu susiejimo kodą"
+  },
+  "linkSetupSub": {
+    "message": "Prisijunkite prie tos pačios saugyklos kaip kitame įrenginyje."
+  },
+  "linkCodeLabel": {
+    "message": "Susiejimo kodas"
+  },
+  "linkCodeHint": {
+    "message": "Nustatytame įrenginyje: Nustatymai → Susieti naują įrenginį"
+  },
+  "linkOpen": {
+    "message": "Atidaryti kodą"
+  },
+  "linkInvalid": {
+    "message": "Tai negaliojantis susiejimo kodas."
+  },
+  "linkWrongPassword": {
+    "message": "Neteisingas pagrindinis slaptažodis."
+  },
+  "linkTitle": {
+    "message": "Susieti naują įrenginį"
+  },
+  "linkDesc": {
+    "message": "Nustatykite kitą įrenginį su šia saugykla nekurdami naujo prieigos rakto. Kodas užšifruotas jūsų pagrindiniu slaptažodžiu."
+  },
+  "linkShow": {
+    "message": "Rodyti kodą"
+  },
+  "linkShownHint": {
+    "message": "Nuskaitykite jį telefono programėle arba įklijuokite kodą kitame įrenginyje. Tam, kas jį turi, vis tiek reikia jūsų pagrindinio slaptažodžio."
+  },
+  "linkHide": {
+    "message": "Slėpti"
+  },
+  "linkCopy": {
+    "message": "Kopijuoti kodą"
+  },
+  "linkLocalVault": {
+    "message": "Ši saugykla yra tik šiame įrenginyje, todėl nėra ką susieti."
   }
 }

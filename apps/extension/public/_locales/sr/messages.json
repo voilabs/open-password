@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "Пријава преко GitHub-а"
+  },
+  "ghLoginHint": {
+    "message": "Нема токена за копирање. Остави репозиторијум празан да се направи приватни."
+  },
+  "ghLoginCode": {
+    "message": "Унеси овај код на GitHub-у:"
+  },
+  "ghLoginOpen": {
+    "message": "Копирај код и отвори GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "Чека се одобрење на GitHub-у…"
+  },
+  "ghLoginDone": {
+    "message": "Пријављен као $1"
+  },
+  "linkHaveCode": {
+    "message": "Имам код за повезивање"
+  },
+  "linkSetupSub": {
+    "message": "Повежи се са истим сефом као на другом уређају."
+  },
+  "linkCodeLabel": {
+    "message": "Код за повезивање"
+  },
+  "linkCodeHint": {
+    "message": "На подешеном уређају: Подешавања → Повежи нови уређај"
+  },
+  "linkOpen": {
+    "message": "Отвори код"
+  },
+  "linkInvalid": {
+    "message": "Ово није важећи код за повезивање."
+  },
+  "linkWrongPassword": {
+    "message": "Погрешна главна лозинка."
+  },
+  "linkTitle": {
+    "message": "Повежи нови уређај"
+  },
+  "linkDesc": {
+    "message": "Подеси други уређај са овим сефом без прављења новог токена. Код је шифрован твојом главном лозинком."
+  },
+  "linkShow": {
+    "message": "Прикажи код"
+  },
+  "linkShownHint": {
+    "message": "Скенирај га мобилном апликацијом или налепи код на другом уређају. Ко га има, и даље му треба твоја главна лозинка."
+  },
+  "linkHide": {
+    "message": "Сакриј"
+  },
+  "linkCopy": {
+    "message": "Копирај код"
+  },
+  "linkLocalVault": {
+    "message": "Овај сеф је сачуван само на овом уређају, па нема шта да се повеже."
   }
 }

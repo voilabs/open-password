@@ -5,6 +5,7 @@ import { DEFAULT_DESKTOP_URL } from '@core/storage/desktop';
 import type { StorageConfig, StorageKind } from '@core/types';
 import { t } from '../../shared/i18n';
 import { Field, Input, PasswordInput } from '../../ui/ui';
+import { GithubLoginBox } from './DeviceLink';
 
 const Svg = ({ children }: { children: React.ReactNode }): JSX.Element => (
   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -130,6 +131,14 @@ export function useStorageForm(initial: StorageKind = 'github'): StorageFormStat
       )}
       {kind === 'github' && (
         <>
+          <GithubLoginBox
+            repo={repo}
+            onDone={(r) => {
+              setRepo(r.repo);
+              setToken(r.token);
+              setBranch(r.branch);
+            }}
+          />
           <Field label={t('storageGithubRepoLabel')}>
             <Input value={repo} onChange={(e) => setRepo(e.target.value)} placeholder={t('storageRepoPlaceholder')} required className="font-mono" />
           </Field>

@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "Inicia la sessió amb GitHub"
+  },
+  "ghLoginHint": {
+    "message": "Cap testimoni per copiar. Deixa el repositori buit per crear-ne un de privat."
+  },
+  "ghLoginCode": {
+    "message": "Introdueix aquest codi a GitHub:"
+  },
+  "ghLoginOpen": {
+    "message": "Copia el codi i obre GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "S'està esperant l'aprovació a GitHub…"
+  },
+  "ghLoginDone": {
+    "message": "Sessió iniciada com a $1"
+  },
+  "linkHaveCode": {
+    "message": "Tinc un codi de vinculació"
+  },
+  "linkSetupSub": {
+    "message": "Connecta't a la mateixa caixa forta que a l'altre dispositiu."
+  },
+  "linkCodeLabel": {
+    "message": "Codi de vinculació"
+  },
+  "linkCodeHint": {
+    "message": "En un dispositiu configurat: Configuració → Vincula un dispositiu nou"
+  },
+  "linkOpen": {
+    "message": "Obre el codi"
+  },
+  "linkInvalid": {
+    "message": "Aquest no és un codi de vinculació vàlid."
+  },
+  "linkWrongPassword": {
+    "message": "Contrasenya mestra incorrecta."
+  },
+  "linkTitle": {
+    "message": "Vincula un dispositiu nou"
+  },
+  "linkDesc": {
+    "message": "Configura un altre dispositiu amb aquesta caixa forta sense crear un testimoni nou. El codi està xifrat amb la teva contrasenya mestra."
+  },
+  "linkShow": {
+    "message": "Mostra el codi"
+  },
+  "linkShownHint": {
+    "message": "Escaneja'l amb l'app del mòbil o enganxa el codi a l'altre dispositiu. Qui el tingui encara necessitarà la teva contrasenya mestra."
+  },
+  "linkHide": {
+    "message": "Amaga"
+  },
+  "linkCopy": {
+    "message": "Copia el codi"
+  },
+  "linkLocalVault": {
+    "message": "Aquesta caixa forta només és en aquest dispositiu, així que no hi ha res a vincular."
   }
 }

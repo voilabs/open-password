@@ -54,6 +54,7 @@ function Themed() {
           <Stack.Screen name="entry/[id]" options={{ title: '' }} />
           <Stack.Screen name="entry/edit" options={{ presentation: 'modal', title: t('editEntry') }} />
           <Stack.Screen name="master" options={{ title: t('changeMaster') }} />
+          <Stack.Screen name="link-device" options={{ title: t('linkTitle') }} />
           <Stack.Screen name="trash" options={{ title: t('trash') }} />
           <Stack.Screen name="scan" options={{ presentation: 'modal', title: t('scanQr') }} />
           <Stack.Screen name="vaults" options={{ title: t('vaultsTitle') }} />
