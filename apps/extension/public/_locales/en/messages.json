@@ -870,7 +870,7 @@
     "message": "Import from another password manager"
   },
   "settingsImportDesc": {
-    "message": "Select your Proton Pass (CSV or unencrypted JSON), Bitwarden, Chrome / Edge, or Open Password export file. TOTP codes and vault tags are imported automatically."
+    "message": "Select an export from Bitwarden (JSON), Proton Pass (JSON or ZIP), KeePassXC (XML or .passkey), 1Password (1PUX or CSV), a Credential Exchange (CXF) JSON file, LastPass, Chrome / Edge, Firefox or Open Password. Passkeys, TOTP codes, cards and folders come over too."
   },
   "settingsChooseFile": {
     "message": "Choose file (.csv / .json)"

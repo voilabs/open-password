@@ -8,7 +8,7 @@ import * as Sharing from 'expo-sharing';
 import { File, Paths } from 'expo-file-system';
 import Constants from 'expo-constants';
 import { storageLabel } from '@core/storage';
-import { exportVaultCsv, exportVaultJson, parseImportText } from '@core/transfer';
+import { exportVaultCsv, exportVaultJson, parseImportFile } from '@core/transfer';
 import { IconChevronDown, IconClock, IconCopy, IconExternal, IconGlobe, IconInbox, IconKey, IconLock, IconNote, IconRefresh, IconSearch, IconSparkles, IconTrash, IconUser } from '../../ui/icons';
 import { NavItem, PickItem, SwitchItem } from '../../ui/SettingsRow';
 import { LargeTitle, Group, Label, Logo, Muted, Screen, VaultDot } from '../../ui/kit';
@@ -68,7 +68,7 @@ export default function Settings() {
     if (res.canceled) return;
     try {
       const f = new File(res.assets[0].uri);
-      const items = parseImportText(await f.text());
+      const items = await parseImportFile(await f.bytes());
       for (const it of items) await s.add(it);
       if (f.exists) f.delete();
       appAlert(t('importExport'), `${items.length} ${t('imported')}`);

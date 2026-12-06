@@ -320,6 +320,7 @@ const LOGOS: Record<string, string> = {
   "migrate/lastpass": "/brands/lastpass.svg",
   "migrate/firefox": "/brands/firefox.svg",
   "migrate/proton-pass": "/brands/proton-pass.svg",
+  "migrate/keepassxc": "/brands/keepassxc.svg",
   "migrate/chrome": "/brands/chrome.svg",
   "migrate/edge": "/brands/edge.svg",
 };

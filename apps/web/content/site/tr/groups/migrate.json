@@ -3,9 +3,9 @@
   "title": "Geçiş rehberleri",
   "menuIntro": "Eski şifre yöneticinden ya da tarayıcından dakikalar içinde taşın.",
   "metaTitle": "Şifre yöneticisi değiştirme rehberleri | Open Password",
-  "metaDescription": "Bitwarden, 1Password, LastPass, Proton Pass, Google Chrome, Edge ve Firefox'tan Open Password'e nasıl geçilir? Adım adım geçiş rehberleri.",
+  "metaDescription": "Bitwarden, 1Password, LastPass, Proton Pass, KeePassXC, Google Chrome, Edge ve Firefox'tan Open Password'e nasıl geçilir? Passkey'ler dahil adım adım geçiş rehberleri.",
   "h1": "Eski şifre yöneticinden taşın.",
-  "lead": "Open Password Bitwarden, 1Password, LastPass, Proton Pass, Google Chrome, Edge ve Firefox'tan içe aktarır. Hangisinden geliyorsan, onun için adım adım bir rehber var.",
+  "lead": "Open Password Bitwarden, 1Password, LastPass, Proton Pass, KeePassXC, Google Chrome, Edge ve Firefox'tan içe aktarır, FIDO Credential Exchange (CXF) biçimini de okur. Eski uygulama izin verdiği sürece passkey'ler anahtarlarıyla gelir. Hangisinden geliyorsan, onun için adım adım bir rehber var.",
   "labels": {
     "what": "Neler taşınır",
     "format": "Dosya biçimi",
@@ -51,7 +51,7 @@
         },
         {
           "h": "4. Open Password'e içe aktar",
-          "p": "Open Password eklentisini aç, Ayarlar → İçe Aktar sekmesinde \"Dosya seç\"e bas ve indirdiğin dosyayı göster. Biçimi kendisi tanır; kayıtlar cihazında AES-256-GCM ile şifrelenip kasana eklenir ve kaç kayıt geldiği ekranda yazar."
+          "p": "Open Password eklentisini, masaüstü uygulamasını ya da telefon uygulamasını aç, Ayarlar → İçe Aktar ekranında \"Dosya seç\"e bas ve indirdiğin dosyayı göster. Biçimi kendisi tanır; kayıtlar cihazında AES-256-GCM ile şifrelenip kasana eklenir ve kaç kayıt geldiği ekranda yazar."
         },
         {
           "h": "5. Passkey'leri ve kartları kontrol et",
@@ -92,7 +92,7 @@
       "metaTitle": "1Password alternatifi: 1Password'den Open Password'e geçiş",
       "metaDescription": "1Password kayıtlarını Open Password'e nasıl taşırsın? CSV olarak dışa aktar, içe aktar, dosyayı sil. Ücretsiz, açık kaynak ve sunucusuz.",
       "h1": "1Password'den Open Password'e geç.",
-      "lead": "1Password masaüstü uygulaması kayıtlarını CSV olarak verir; Open Password o dosyayı doğrudan okur. Girişlerin, notların ve 2FA kodların gelir.",
+      "lead": "Open Password, 1Password masaüstü uygulamasının 1PUX dışa aktarımını doğrudan okur, CSV'yi de. Girişlerin, notların, 2FA kodların, etiketlerin, kartların ve bölüm alanların gelir.",
       "sections": [
         {
           "h": "1. 1Password masaüstü uygulamasını aç",
@@ -103,26 +103,26 @@
           "p": "Menüden Dosya → Dışa aktar'a git, birden fazla hesabın varsa dışa aktaracağın hesabı seç ve 1Password hesap parolanla onayla."
         },
         {
-          "h": "3. Biçim olarak CSV seç",
-          "p": "Biçim listesinden CSV'yi seç. 1PUX biçimini Open Password şimdilik okuyamaz. 1Password dosyayı şifrelemeden kaydeder, onu paylaşılan ya da buluta eşitlenen bir klasöre koyma."
+          "h": "3. Biçim olarak 1PUX seç",
+          "p": "Biçim listesinden 1PUX'u seç: CSV'nin bıraktığı kartları, kimlikleri ve tüm bölüm alanlarını taşır. 1Password dosyayı şifrelemeden kaydeder, onu paylaşılan ya da buluta eşitlenen bir klasöre koyma."
         },
         {
           "h": "4. Open Password'e içe aktar",
-          "p": "Open Password eklentisinde Ayarlar → İçe Aktar sekmesinde \"Dosya seç\"e bas ve CSV dosyasını göster. Başlık, adres, kullanıcı adı, şifre, not ve OTP sütunları kasana geçer ve cihazında şifrelenir."
+          "p": "Open Password eklentisinde, masaüstü uygulamasında ya da telefon uygulamasında Ayarlar → İçe Aktar'a git ve .1pux dosyasını olduğu gibi seç; açmana gerek yok. Kayıtlar cihazında şifrelenip kasana eklenir."
         },
         {
           "h": "5. Birkaç girişi kontrol et",
-          "p": "2FA kodu olan bir hesabı ve sık kullandığın birkaç girişi aç. 1Password etiketlerin Open Password'de etiket olur, favorilerin de korunur; kasa düzeni taşınmaz. 1Password CSV'si passkey içermez, onları sitelerde Open Password ile yeniden oluşturman gerekir."
+          "p": "2FA kodu olan bir hesabı ve sık kullandığın birkaç girişi aç. Kasa adların ve 1Password etiketlerin etiket olur, favorilerin korunur; kart numarası gibi gizli alanlar gizli alan olarak saklanır. 1Password passkey'leri hiçbir dışa aktarma dosyasına koymaz, onları sitelerde Open Password ile yeniden oluşturman gerekir."
         },
         {
           "h": "6. Dışa aktarılan dosyayı sil",
-          "p": "İçe aktarma bitince CSV dosyasını sil ve çöp kutusunu boşalt. Girişlerin çalıştığını gördükten sonra 1Password aboneliğini kapatabilirsin."
+          "p": "İçe aktarma bitince dosyayı sil ve çöp kutusunu boşalt. Girişlerin çalıştığını gördükten sonra 1Password aboneliğini kapatabilirsin."
         }
       ],
       "faq": [
         [
           "1PUX dosyasını kullanabilir miyim?",
-          "Şimdilik hayır. 1Password'den CSV olarak dışa aktar; Open Password CSV'yi doğrudan okur."
+          "Evet. Ayarlar → İçe Aktar'da .1pux dosyasını olduğu gibi seç. CSV de olur ama daha az bilgi taşır."
         ],
         [
           "Neden tarayıcı eklentisinde dışa aktarma yok?",
@@ -130,15 +130,15 @@
         ],
         [
           "2FA kodlarım taşınır mı?",
-          "Evet. 1Password'ün CSV dosyasındaki OTP sütunu Open Password'e gelir ve kodları üretmeye devam eder."
+          "Evet. 1PUX'taki tek kullanımlık parola alanı ya da CSV'deki OTP sütunu Open Password'e gelir ve kodları üretmeye devam eder."
         ],
         [
           "Etiketlerim ve kasalarım ne olacak?",
-          "1Password etiketlerin Open Password'de etiket olarak gelir. Kasa düzeni CSV'de yer almadığı için kayıtlar tek listeye girer."
+          "1PUX ile her kayıt kasasının adıyla etiketlenir ve 1Password etiketlerini korur. CSV'de kasa adı olmadığı için yalnızca etiketler gelir."
         ],
         [
           "Passkey'lerim taşınır mı?",
-          "Hayır. O sitelere bir kez parolayla gir ve Open Password ile yeni bir passkey oluştur."
+          "Dosyayla hayır: 1Password, özel anahtarlar hiçbir yere yazılmasın diye passkey'leri 1PUX'a da CSV'ye de bilerek koymaz. O sitelere bir kez parolayla gir ve Open Password ile yeni bir passkey oluştur. iOS 26'lı bir iPhone'da Credential Exchange destekleyen bir uygulama passkey'lerini doğrudan Open Password'ün iPhone uygulamasına verebilir."
         ]
       ]
     },
@@ -165,7 +165,7 @@
         },
         {
           "h": "4. Open Password'e içe aktar",
-          "p": "Open Password eklentisinde Ayarlar → İçe Aktar sekmesinde \"Dosya seç\"e bas ve CSV dosyasını göster. Kayıtlar cihazında şifrelenerek kasana eklenir; LastPass klasörlerin etiket olarak gelir."
+          "p": "Open Password eklentisinde, masaüstü uygulamasında ya da telefon uygulamasında Ayarlar → İçe Aktar ekranında \"Dosya seç\"e bas ve CSV dosyasını göster. Kayıtlar cihazında şifrelenerek kasana eklenir; LastPass klasörlerin etiket olarak gelir."
         },
         {
           "h": "5. Notları, kartları ve 2FA kodlarını kontrol et",
@@ -206,7 +206,7 @@
       "metaTitle": "Proton Pass alternatifi: Proton Pass'ten Open Password'e geçiş",
       "metaDescription": "Proton Pass kayıtlı şifrelerini Open Password'e nasıl taşırsın? Dışa aktar, içe aktar ve dışa aktarılan dosyayı sil. Ücretsiz, açık kaynak ve sunucusuz.",
       "h1": "Proton Pass'ten Open Password'e geç.",
-      "lead": "Open Password, Proton Pass'in şifresiz JSON ve CSV dışa aktarımlarını okur. Girişlerin, notların, 2FA kodların, kartların, kimliklerin ve ek alanların gelir; her Proton kasası bir etikete dönüşür.",
+      "lead": "Open Password, Proton Pass'in şifresiz dışa aktarımını (zip'li ya da açılmış) ve CSV'sini okur. Girişlerin, passkey'lerin, notların, 2FA kodların, kartların, kimliklerin ve ek alanların gelir; her Proton kasası bir etikete dönüşür.",
       "sections": [
         {
           "h": "1. Proton Pass'te dışa aktarmayı aç",
@@ -214,19 +214,19 @@
         },
         {
           "h": "2. Biçim olarak şifresiz JSON seç",
-          "p": "Kartların, kimliklerin ve ek alanların da gelmesi için JSON'u seç; CSV yalnızca girişleri taşır. PGP ile şifreleme seçeneğini kapalı bırak; şifreli dışa aktarımı Open Password okuyamaz ve bunu sana söyler."
+          "p": "Passkey'lerin, kartların, kimliklerin ve ek alanların da gelmesi için JSON'u seç; CSV yalnızca girişleri taşır. PGP ile şifreleme seçeneğini kapalı bırak; şifreli dışa aktarımı Open Password okuyamaz ve bunu sana söyler."
         },
         {
-          "h": "3. JSON seçtiysen zip dosyasını aç",
-          "p": "Proton Pass JSON dışa aktarımını bir .zip içinde verir. Zip'i aç; Open Password'e içindeki data.json dosyasını göstereceksin. CSV seçtiysen bu adımı atla."
+          "h": "3. Zip dosyasını olduğu gibi bırak",
+          "p": "Proton Pass JSON dışa aktarımını bir .zip içinde verir. Open Password'e .zip'in kendisini verebilirsin; içindeki data.json'ı kendisi bulur. CSV seçtiysen bu adımı atla."
         },
         {
           "h": "4. Open Password'e içe aktar",
-          "p": "Open Password eklentisinde Ayarlar → İçe Aktar sekmesinde \"Dosya seç\"e bas ve .csv ya da data.json dosyasını seç. Kayıtlar cihazında şifrelenerek kasana eklenir."
+          "p": "Open Password eklentisinde, masaüstü uygulamasında ya da telefon uygulamasında Ayarlar → İçe Aktar'a git ve .zip, data.json ya da .csv dosyasını seç. Kayıtlar cihazında şifrelenerek kasana eklenir."
         },
         {
-          "h": "5. Etiketleri, kartları ve 2FA kodlarını kontrol et",
-          "p": "Her Proton kasasındaki kayıtlar o kasanın adıyla etiketlenir. Girişler, notlar, TOTP anahtarları ve ek alanlar taşınır; kartlar, kimlikler, Wi-Fi ve SSH kayıtları her bilgisi ayrı bir özel alanda olacak şekilde gelir. Proton'un passkey'leri başka bir uygulamanın kullanabileceği biçimde dışa aktarılmadığı için taşınmaz."
+          "h": "5. Passkey'leri, etiketleri ve 2FA kodlarını kontrol et",
+          "p": "Passkey'i olan bir sitede çıkış yapıp passkey ile yeniden gir; Open Password passkey'i önerir. Her Proton kasasındaki kayıtlar o kasanın adıyla etiketlenir; kartlar, kimlikler, Wi-Fi ve SSH kayıtları her bilgisi ayrı bir özel alanda olacak şekilde gelir."
         },
         {
           "h": "6. Dışa aktarılan dosyaları sil",
@@ -251,8 +251,69 @@
           "Evet. Proton Pass'te bir girişe eklediğin TOTP anahtarı Open Password'e gelir ve kodlar aynı şekilde üretilir."
         ],
         [
+          "Passkey'lerim taşınır mı?",
+          "Evet, şifresiz JSON dışa aktarımından. Proton her passkey'in anahtarını kendi paketlenmiş biçiminde saklar; Open Password onu açar ve passkey'i kasana ekler, yeniden kayıt olmadan giriş yaparsın. CSV'de passkey yoktur."
+        ],
+        [
           "Geçişten sonra Proton Pass'i silmeli miyim?",
           "Kayıtlarının geldiğinden ve girişlerin çalıştığından emin olduktan sonra Proton Pass'teki verilerini silebilirsin."
+        ]
+      ]
+    },
+    {
+      "slug": "keepassxc",
+      "title": "KeePassXC'den geçiş",
+      "short": "KeePassXC kayıtlarını passkey'leriyle taşı.",
+      "metaTitle": "KeePassXC alternatifi: KeePassXC'den Open Password'e geçiş",
+      "metaDescription": "KeePassXC veritabanını passkey'leri ve 2FA kodlarıyla Open Password'e nasıl taşırsın? XML olarak dışa aktar, içe aktar, dosyayı sil. Ücretsiz, açık kaynak ve sunucusuz.",
+      "h1": "KeePassXC'den Open Password'e geç.",
+      "lead": "Open Password, KeePassXC'nin şifresiz XML dışa aktarımını ve tek tek dışa aktarılan .passkey dosyalarını okur. Girişlerin, passkey'lerin anahtarlarıyla, notların, 2FA kodların ve ek niteliklerin gelir; gruplar etikete dönüşür.",
+      "sections": [
+        {
+          "h": "1. KeePassXC'de veritabanını aç",
+          "p": "KeePassXC'yi aç ve taşımak istediğin veritabanının kilidini ana parolanla aç. Passkey'lerin XML'e yazılması için KeePassXC 2.7.3 ya da daha yeni bir sürüm gerekir."
+        },
+        {
+          "h": "2. XML olarak dışa aktar",
+          "p": "Menüden Veritabanı → Dışa aktar → XML dosyası'nı seç ve uyarıyı onayla. XML'i seç, CSV'yi değil: passkey'ler, TOTP ayarları ve ek nitelikler yalnızca XML'de bulunur. Dosya şifresiz kaydedilir; paylaşılan ya da buluta eşitlenen bir klasöre koyma."
+        },
+        {
+          "h": "3. Open Password'e içe aktar",
+          "p": "Open Password eklentisinde, masaüstü uygulamasında ya da telefon uygulamasında Ayarlar → İçe Aktar'a git ve .xml dosyasını seç. Kayıtlar cihazında şifrelenip kasana eklenir; her kaydın grubu etiket olarak gelir."
+        },
+        {
+          "h": "4. Tek bir passkey'i ayrıca taşımak istersen",
+          "p": "KeePassXC'de passkey'i olan kaydı seçip passkey dışa aktarma seçeneğiyle .passkey dosyası olarak kaydedebilirsin. Bu dosyayı da aynı İçe Aktar ekranından seçebilirsin."
+        },
+        {
+          "h": "5. Passkey'leri ve 2FA kodlarını kontrol et",
+          "p": "Passkey'i olan bir sitede çıkış yapıp passkey ile yeniden gir; Open Password passkey'i önerir. 2FA kodu olan bir hesabı açıp kodun KeePassXC'deki ile aynı olduğuna bak."
+        },
+        {
+          "h": "6. Dışa aktarılan dosyaları sil",
+          "p": "İçe aktarma bitince .xml ve .passkey dosyalarını sil, çöp kutusunu boşalt. .kdbx veritabanın olduğu gibi kalır; her şeyin geldiğinden emin olunca ne yapacağına sen karar verirsin."
+        }
+      ],
+      "faq": [
+        [
+          "Passkey'lerim taşınır mı?",
+          "Evet. KeePassXC passkey'in özel anahtarını XML dışa aktarımına yazar; Open Password onu okuyup passkey'i kasana ekler, sitelere yeniden kayıt olmadan girersin. CSV'de passkey yoktur."
+        ],
+        [
+          ".kdbx dosyasını doğrudan seçebilir miyim?",
+          "Hayır. .kdbx şifreli bir veritabanıdır; KeePassXC'den XML olarak dışa aktar ve o dosyayı seç."
+        ],
+        [
+          "Korumalı alanlar uyarısı aldım, ne yapmalıyım?",
+          "Dosya korumalı (şifreli) değerler içeriyorsa Open Password bunu söyler. KeePassXC'de Veritabanı → Dışa aktar → XML ile yeniden dışa aktar; bu seçenek değerleri açık yazar."
+        ],
+        [
+          "2FA kodlarım taşınır mı?",
+          "Evet. KeePassXC'nin otp niteliği ya da eski TOTP ayarları Open Password'e gelir ve aynı kodları üretir."
+        ],
+        [
+          "KeePass 2 ya da KeePassDX dosyası da olur mu?",
+          "KeePass 2'nin XML dışa aktarımı aynı biçimdedir ve okunur. Passkey'ler KeePassXC'nin passkey niteliklerini kullanan uygulamalardan gelir."
         ]
       ]
     },
@@ -275,7 +336,7 @@
         },
         {
           "h": "3. Open Password'e içe aktar",
-          "p": "Open Password eklentisinde Ayarlar → İçe Aktar sekmesinde \"Dosya seç\"e bas ve CSV dosyasını göster. Site adresi, kullanıcı adı, şifre ve not sütunları kasana geçer ve cihazında şifrelenir."
+          "p": "Open Password eklentisinde, masaüstü uygulamasında ya da telefon uygulamasında Ayarlar → İçe Aktar ekranında \"Dosya seç\"e bas ve CSV dosyasını göster. Site adresi, kullanıcı adı, şifre ve not sütunları kasana geçer ve cihazında şifrelenir."
         },
         {
           "h": "4. Chrome'un şifre kaydetmesini kapat",
@@ -328,7 +389,7 @@
         },
         {
           "h": "3. Open Password'e içe aktar",
-          "p": "Open Password eklentisinde Ayarlar → İçe Aktar sekmesinde \"Dosya seç\"e bas ve CSV dosyasını göster. Site adresi, kullanıcı adı, şifre ve notlar kasana geçer ve cihazında şifrelenir."
+          "p": "Open Password eklentisinde, masaüstü uygulamasında ya da telefon uygulamasında Ayarlar → İçe Aktar ekranında \"Dosya seç\"e bas ve CSV dosyasını göster. Site adresi, kullanıcı adı, şifre ve notlar kasana geçer ve cihazında şifrelenir."
         },
         {
           "h": "4. Edge'in şifre kaydetmesini kapat",
@@ -381,7 +442,7 @@
         },
         {
           "h": "3. Open Password'e içe aktar",
-          "p": "Open Password eklentisinde Ayarlar → İçe Aktar sekmesinde \"Dosya seç\"e bas ve logins.csv dosyasını göster. Adres, kullanıcı adı ve şifreler kasana geçer; Firefox kayıtlara ad vermediği için her kayıt sitenin adresiyle adlandırılır."
+          "p": "Open Password eklentisinde, masaüstü uygulamasında ya da telefon uygulamasında Ayarlar → İçe Aktar ekranında \"Dosya seç\"e bas ve logins.csv dosyasını göster. Adres, kullanıcı adı ve şifreler kasana geçer; Firefox kayıtlara ad vermediği için her kayıt sitenin adresiyle adlandırılır."
         },
         {
           "h": "4. Firefox'un şifre kaydetmesini kapat",

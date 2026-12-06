@@ -10,6 +10,7 @@ import { I18nSync } from '../i18n';
 import { ActionSheetHost } from '../ui/ActionSheet';
 import { AlertHost } from '../ui/AppAlert';
 import { AutofillSync } from '../lib/autofill';
+import { CredentialExchangeImport } from '../lib/autofill/exchange';
 import { AppHeader } from '../ui/AppHeader';
 
 function Themed() {
@@ -29,6 +30,7 @@ function Themed() {
     <ThemeCtx.Provider value={theme}>
       <I18nSync pref={settings.lang} />
       <AutofillSync />
+      <CredentialExchangeImport />
       <StatusBar style={dark ? 'light' : 'dark'} />
       <Stack
         screenOptions={{

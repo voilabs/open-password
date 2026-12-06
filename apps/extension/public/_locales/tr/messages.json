@@ -870,7 +870,7 @@
     "message": "Başka bir şifre yöneticisinden içe aktar"
   },
   "settingsImportDesc": {
-    "message": "Proton Pass (CSV veya şifresiz JSON), Bitwarden, Chrome / Edge veya Open Password dışa aktarma dosyanızı seçin. TOTP kodları ve kasa etiketleri otomatik aktarılır."
+    "message": "Bitwarden (JSON), Proton Pass (JSON veya ZIP), KeePassXC (XML veya .passkey), 1Password (1PUX veya CSV), Credential Exchange (CXF) JSON, LastPass, Chrome / Edge, Firefox ya da Open Password dışa aktarımını seçin. Passkey’ler, TOTP kodları, kartlar ve klasörler de gelir."
   },
   "settingsChooseFile": {
     "message": "Dosya seç (.csv / .json)"

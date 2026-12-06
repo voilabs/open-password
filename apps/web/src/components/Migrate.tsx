@@ -12,9 +12,10 @@ type Source = { name: string; logo: string; formats: string[]; file?: string; mo
 
 export const SOURCES: Record<string, Source> = {
   bitwarden: { name: "Bitwarden", logo: "/brands/bitwarden.svg", formats: ["JSON", "CSV"], moves: { logins: "yes", notes: "yes", totp: "yes", folders: "tags", passkeys: "yes", cards: "fields" } },
-  "1password": { name: "1Password", logo: "/brands/1password.svg", formats: ["CSV"], moves: { logins: "yes", notes: "yes", totp: "yes", folders: "tags", passkeys: "no", cards: "no" } },
+  "1password": { name: "1Password", logo: "/brands/1password.svg", formats: ["1PUX", "CSV"], moves: { logins: "yes", notes: "yes", totp: "yes", folders: "tags", passkeys: "no", cards: "fields" } },
   lastpass: { name: "LastPass", logo: "/brands/lastpass.svg", formats: ["CSV"], moves: { logins: "yes", notes: "yes", totp: "yes", folders: "tags", passkeys: "no", cards: "fields" } },
-  "proton-pass": { name: "Proton Pass", logo: "/brands/proton-pass.svg", formats: ["JSON", "CSV"], moves: { logins: "yes", notes: "yes", totp: "yes", folders: "tags", passkeys: "no", cards: "fields" } },
+  "proton-pass": { name: "Proton Pass", logo: "/brands/proton-pass.svg", formats: ["ZIP", "JSON", "CSV"], moves: { logins: "yes", notes: "yes", totp: "yes", folders: "tags", passkeys: "yes", cards: "fields" } },
+  keepassxc: { name: "KeePassXC", logo: "/brands/keepassxc.svg", formats: ["XML", "PASSKEY"], moves: { logins: "yes", notes: "yes", totp: "yes", folders: "tags", passkeys: "yes", cards: "none" } },
   chrome: { name: "Google Chrome", logo: "/brands/chrome.svg", formats: ["CSV"], file: "Chrome Passwords.csv", moves: { logins: "yes", notes: "yes", totp: "none", folders: "none", passkeys: "no", cards: "no" } },
   edge: { name: "Microsoft Edge", logo: "/brands/edge.svg", formats: ["CSV"], file: "Microsoft Edge Passwords.csv", moves: { logins: "yes", notes: "yes", totp: "none", folders: "none", passkeys: "no", cards: "no" } },
   firefox: { name: "Firefox", logo: "/brands/firefox.svg", formats: ["CSV"], file: "logins.csv", moves: { logins: "yes", notes: "none", totp: "none", folders: "none", passkeys: "no", cards: "none" } },

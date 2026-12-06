@@ -11,7 +11,8 @@
       "bundleIdentifier": "app.openpassword.mobile",
       "infoPlist": {
         "NSFaceIDUsageDescription": "Kasanın kilidini Face ID ile açmak için.",
-        "NSCameraUsageDescription": "2FA QR kodlarını taramak için."
+        "NSCameraUsageDescription": "2FA QR kodlarını taramak için.",
+        "NSUserActivityTypes": ["ASCredentialExchangeActivity", "ASCredentialExchangeActivityType"]
       },
       "entitlements": {
         "com.apple.security.application-groups": [

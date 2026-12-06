@@ -7,7 +7,7 @@ import { createInterface } from 'node:readline/promises';
 import { generatePassword, DEFAULT_PASSWORD_OPTIONS } from '../../../src/core/generator';
 import { generateTotp, parseTotpInput } from '../../../src/core/totp';
 import { analyzeVaultHealth } from '../../../src/core/health';
-import { exportVaultCsv, exportVaultJson, parseImportText } from '../../../src/core/transfer';
+import { exportVaultCsv, exportVaultJson, parseImportFile } from '../../../src/core/transfer';
 import { emptyEntryInput, type Vault } from '../../../src/core/vault';
 import type { StorageConfig, VaultEntry, VaultEntryInput } from '../../../src/core/types';
 import { Engine, type OpenVault } from './engine';
@@ -374,7 +374,7 @@ export async function main(args = process.argv.slice(2), { ui = true }: { ui?: b
       }
       case 'import': {
         if (!q) throw new Error('Name the file to import.');
-        const items = parseImportText(await readFile(q, 'utf8'));
+        const items = await parseImportFile(new Uint8Array(await readFile(q)));
         for (const item of items) await v.add(item);
         await v.sync().catch(() => undefined);
         console.log(`Imported ${items.length} entries into "${record.name}".`);
