@@ -1152,5 +1152,65 @@
   },
   "settingsLanguageAuto": {
     "message": "Otomatik (tarayıcı dili)"
+  },
+  "ghLoginButton": {
+    "message": "GitHub ile giriş yap"
+  },
+  "ghLoginHint": {
+    "message": "Token kopyalamak yok. Repo alanını boş bırakırsan özel bir repo oluşturulur."
+  },
+  "ghLoginCode": {
+    "message": "Bu kodu GitHub'a gir:"
+  },
+  "ghLoginOpen": {
+    "message": "Kodu kopyala ve GitHub'ı aç"
+  },
+  "ghLoginWaiting": {
+    "message": "GitHub'da onay bekleniyor…"
+  },
+  "ghLoginDone": {
+    "message": "$1 olarak giriş yapıldı"
+  },
+  "linkHaveCode": {
+    "message": "Bağlantı kodum var"
+  },
+  "linkSetupSub": {
+    "message": "Diğer cihazındaki kasaya bağlan."
+  },
+  "linkCodeLabel": {
+    "message": "Bağlantı kodu"
+  },
+  "linkCodeHint": {
+    "message": "Kurulu bir cihazda: Ayarlar → Yeni cihaz bağla"
+  },
+  "linkOpen": {
+    "message": "Kodu aç"
+  },
+  "linkInvalid": {
+    "message": "Bu geçerli bir bağlantı kodu değil."
+  },
+  "linkWrongPassword": {
+    "message": "Ana parola hatalı."
+  },
+  "linkTitle": {
+    "message": "Yeni cihaz bağla"
+  },
+  "linkDesc": {
+    "message": "Yeni token oluşturmadan başka bir cihazı bu kasayla kur. Kod ana parolanla şifrelenir."
+  },
+  "linkShow": {
+    "message": "Kodu göster"
+  },
+  "linkShownHint": {
+    "message": "Telefon uygulamasıyla tara ya da kodu diğer cihaza yapıştır. Kodu ele geçiren biri yine de ana parolana ihtiyaç duyar."
+  },
+  "linkHide": {
+    "message": "Gizle"
+  },
+  "linkCopy": {
+    "message": "Kodu kopyala"
+  },
+  "linkLocalVault": {
+    "message": "Bu kasa yalnızca bu cihazda duruyor; bağlanacak bir şey yok."
   }
 }

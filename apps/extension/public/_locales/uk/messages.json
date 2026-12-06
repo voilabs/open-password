@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "Увійти через GitHub"
+  },
+  "ghLoginHint": {
+    "message": "Не потрібно копіювати токен. Залиште репозиторій порожнім, щоб створити приватний."
+  },
+  "ghLoginCode": {
+    "message": "Введіть цей код на GitHub:"
+  },
+  "ghLoginOpen": {
+    "message": "Скопіювати код і відкрити GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "Очікування підтвердження на GitHub…"
+  },
+  "ghLoginDone": {
+    "message": "Ви увійшли як $1"
+  },
+  "linkHaveCode": {
+    "message": "У мене є код прив'язки"
+  },
+  "linkSetupSub": {
+    "message": "Підключіться до того самого сховища, що й на іншому пристрої."
+  },
+  "linkCodeLabel": {
+    "message": "Код прив'язки"
+  },
+  "linkCodeHint": {
+    "message": "На налаштованому пристрої: Налаштування → Прив'язати новий пристрій"
+  },
+  "linkOpen": {
+    "message": "Відкрити код"
+  },
+  "linkInvalid": {
+    "message": "Це недійсний код прив'язки."
+  },
+  "linkWrongPassword": {
+    "message": "Неправильний майстер-пароль."
+  },
+  "linkTitle": {
+    "message": "Прив'язати новий пристрій"
+  },
+  "linkDesc": {
+    "message": "Налаштуйте інший пристрій із цим сховищем без створення нового токена. Код зашифровано вашим майстер-паролем."
+  },
+  "linkShow": {
+    "message": "Показати код"
+  },
+  "linkShownHint": {
+    "message": "Відскануйте його в мобільному застосунку або вставте код на іншому пристрої. Тому, хто його має, все одно потрібен ваш майстер-пароль."
+  },
+  "linkHide": {
+    "message": "Сховати"
+  },
+  "linkCopy": {
+    "message": "Копіювати код"
+  },
+  "linkLocalVault": {
+    "message": "Це сховище є лише на цьому пристрої, тож прив'язувати нічого."
   }
 }

@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "Prijava z GitHubom"
+  },
+  "ghLoginHint": {
+    "message": "Ni žetona za kopiranje. Pusti repozitorij prazen in ustvaril se bo zasebni."
+  },
+  "ghLoginCode": {
+    "message": "Vnesi to kodo na GitHubu:"
+  },
+  "ghLoginOpen": {
+    "message": "Kopiraj kodo in odpri GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "Čakanje na odobritev na GitHubu…"
+  },
+  "ghLoginDone": {
+    "message": "Prijavljen kot $1"
+  },
+  "linkHaveCode": {
+    "message": "Imam povezovalno kodo"
+  },
+  "linkSetupSub": {
+    "message": "Poveži se z istim trezorjem kot na drugi napravi."
+  },
+  "linkCodeLabel": {
+    "message": "Povezovalna koda"
+  },
+  "linkCodeHint": {
+    "message": "Na nastavljeni napravi: Nastavitve → Poveži novo napravo"
+  },
+  "linkOpen": {
+    "message": "Odpri kodo"
+  },
+  "linkInvalid": {
+    "message": "To ni veljavna povezovalna koda."
+  },
+  "linkWrongPassword": {
+    "message": "Napačno glavno geslo."
+  },
+  "linkTitle": {
+    "message": "Poveži novo napravo"
+  },
+  "linkDesc": {
+    "message": "Nastavi drugo napravo s tem trezorjem brez novega žetona. Koda je šifrirana z glavnim geslom."
+  },
+  "linkShow": {
+    "message": "Pokaži kodo"
+  },
+  "linkShownHint": {
+    "message": "Skeniraj jo z aplikacijo na telefonu ali prilepi kodo na drugi napravi. Kdor jo ima, še vedno potrebuje tvoje glavno geslo."
+  },
+  "linkHide": {
+    "message": "Skrij"
+  },
+  "linkCopy": {
+    "message": "Kopiraj kodo"
+  },
+  "linkLocalVault": {
+    "message": "Ta trezor je shranjen samo na tej napravi, zato ni kaj povezati."
   }
 }

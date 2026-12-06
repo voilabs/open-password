@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "GitHub ने साइन इन करा"
+  },
+  "ghLoginHint": {
+    "message": "कोणताही टोकन कॉपी करायचा नाही. खाजगी रिपॉझिटरी तयार करण्यासाठी रिपॉझिटरी रिकामी ठेवा."
+  },
+  "ghLoginCode": {
+    "message": "हा कोड GitHub वर टाका:"
+  },
+  "ghLoginOpen": {
+    "message": "कोड कॉपी करा आणि GitHub उघडा"
+  },
+  "ghLoginWaiting": {
+    "message": "GitHub वर मंजुरीची प्रतीक्षा…"
+  },
+  "ghLoginDone": {
+    "message": "$1 म्हणून साइन इन केले"
+  },
+  "linkHaveCode": {
+    "message": "माझ्याकडे लिंक कोड आहे"
+  },
+  "linkSetupSub": {
+    "message": "तुमच्या दुसऱ्या डिव्हाइसवरील त्याच व्हॉल्टशी कनेक्ट व्हा."
+  },
+  "linkCodeLabel": {
+    "message": "लिंक कोड"
+  },
+  "linkCodeHint": {
+    "message": "सेट अप केलेल्या डिव्हाइसवर: सेटिंग्ज → नवीन डिव्हाइस लिंक करा"
+  },
+  "linkOpen": {
+    "message": "कोड उघडा"
+  },
+  "linkInvalid": {
+    "message": "हा वैध लिंक कोड नाही."
+  },
+  "linkWrongPassword": {
+    "message": "चुकीचा मास्टर पासवर्ड."
+  },
+  "linkTitle": {
+    "message": "नवीन डिव्हाइस लिंक करा"
+  },
+  "linkDesc": {
+    "message": "नवीन टोकन न बनवता दुसरे डिव्हाइस या व्हॉल्टसह सेट करा. कोड तुमच्या मास्टर पासवर्डने एन्क्रिप्ट केलेला आहे."
+  },
+  "linkShow": {
+    "message": "कोड दाखवा"
+  },
+  "linkShownHint": {
+    "message": "फोन अ‍ॅपने स्कॅन करा किंवा दुसऱ्या डिव्हाइसवर कोड पेस्ट करा. ज्याच्याकडे तो आहे त्यालाही तुमचा मास्टर पासवर्ड लागेल."
+  },
+  "linkHide": {
+    "message": "लपवा"
+  },
+  "linkCopy": {
+    "message": "कोड कॉपी करा"
+  },
+  "linkLocalVault": {
+    "message": "हा व्हॉल्ट फक्त या डिव्हाइसवर आहे, त्यामुळे लिंक करण्यासारखे काही नाही."
   }
 }

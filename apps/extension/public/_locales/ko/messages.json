@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "GitHub로 로그인"
+  },
+  "ghLoginHint": {
+    "message": "토큰을 복사할 필요가 없습니다. 저장소를 비워 두면 비공개 저장소가 만들어집니다."
+  },
+  "ghLoginCode": {
+    "message": "GitHub에 이 코드를 입력하세요:"
+  },
+  "ghLoginOpen": {
+    "message": "코드 복사 후 GitHub 열기"
+  },
+  "ghLoginWaiting": {
+    "message": "GitHub에서 승인을 기다리는 중…"
+  },
+  "ghLoginDone": {
+    "message": "$1(으)로 로그인됨"
+  },
+  "linkHaveCode": {
+    "message": "연결 코드가 있어요"
+  },
+  "linkSetupSub": {
+    "message": "다른 기기와 같은 보관함에 연결합니다."
+  },
+  "linkCodeLabel": {
+    "message": "연결 코드"
+  },
+  "linkCodeHint": {
+    "message": "설정된 기기에서: 설정 → 새 기기 연결"
+  },
+  "linkOpen": {
+    "message": "코드 열기"
+  },
+  "linkInvalid": {
+    "message": "올바른 연결 코드가 아닙니다."
+  },
+  "linkWrongPassword": {
+    "message": "마스터 비밀번호가 틀렸습니다."
+  },
+  "linkTitle": {
+    "message": "새 기기 연결"
+  },
+  "linkDesc": {
+    "message": "새 토큰을 만들지 않고 다른 기기를 이 보관함으로 설정합니다. 코드는 마스터 비밀번호로 암호화됩니다."
+  },
+  "linkShow": {
+    "message": "코드 보기"
+  },
+  "linkShownHint": {
+    "message": "휴대폰 앱으로 스캔하거나 다른 기기에 코드를 붙여 넣으세요. 코드를 가진 사람도 마스터 비밀번호가 있어야 합니다."
+  },
+  "linkHide": {
+    "message": "숨기기"
+  },
+  "linkCopy": {
+    "message": "코드 복사"
+  },
+  "linkLocalVault": {
+    "message": "이 보관함은 이 기기에만 있어서 연결할 것이 없습니다."
   }
 }

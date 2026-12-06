@@ -1,6 +1,8 @@
 import { TotpQr } from './TotpQr';
 import { ScreenQrCapture } from './ScreenQrCapture';
 import { QuickSave } from './QuickSave';
+import { GithubLogin, LinkCodeFields, LinkDevice } from './DeviceLink';
+import { createLinkCode } from '../../../src/core/link';
 import { startAutoSync, type SyncState } from '../src/auto-sync';
 import brandLogo from './assets/logo.png';
 import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react';
@@ -214,7 +216,7 @@ const kindsFor = (t: ReturnType<typeof useT>): { kind: StorageConfig['kind']; ti
 
 function AddVault({ engine, canCancel, onCancel, onDone }: { engine: Engine; canCancel: boolean; onCancel: () => void; onDone: (s: OpenVault) => void }) {
   const t = useT();
-  const [mode, setMode] = useState<'create' | 'connect'>('create');
+  const [mode, setMode] = useState<'create' | 'connect' | 'link'>('create');
   const [kind, setKind] = useState<StorageConfig['kind']>(inTauri ? 'desktop' : 'local');
   const [f, setF] = useState<Record<string, string>>({ name: t('defaultVaultName'), branch: 'main', baseUrl: 'https://gitlab.com' });
   const [pw, setPw] = useState('');
@@ -241,6 +243,7 @@ function AddVault({ engine, canCancel, onCancel, onDone }: { engine: Engine; can
   const strength = passwordStrength(pw);
   const submit = async (e: FormEvent) => {
     e.preventDefault();
+    if (mode === 'link') return; // the link code fields have their own button
     setErr('');
     if (mode === 'create' && pw !== pw2) { setErr(t('passwordsDontMatch')); return; }
     setBusy(true);
@@ -273,8 +276,18 @@ function AddVault({ engine, canCancel, onCancel, onDone }: { engine: Engine; can
         <div className="seg">
           <button type="button" className={mode === 'create' ? 'on' : ''} onClick={() => setMode('create')}>{t('newVault')}</button>
           <button type="button" className={mode === 'connect' ? 'on' : ''} onClick={() => setMode('connect')}>{t('existingVault')}</button>
+          <button type="button" className={mode === 'link' ? 'on' : ''} onClick={() => setMode('link')}>{t('linkCode')}</button>
         </div>
       </div>
+      {mode === 'link' ? (
+        <form className="setup-form" onSubmit={(e) => e.preventDefault()}>
+          <LinkCodeFields onReady={async (p, password) => {
+            const taken = new Set((await engine.list()).map((r) => r.name.toLowerCase()));
+            const name = p.name && !taken.has(p.name.toLowerCase()) ? p.name : (f.name ?? '');
+            onDone(await engine.add(name, password, p.storage, 'connect'));
+          }} />
+        </form>
+      ) : (
       <form className="setup-form" onSubmit={(e) => void submit(e)}>
         <label className="lbl">{t('name')}<input className="field" value={f.name} onChange={set('name')} /></label>
         <div className="lbl">{t('whereItLives')}</div>
@@ -296,6 +309,7 @@ function AddVault({ engine, canCancel, onCancel, onDone }: { engine: Engine; can
             <button type="button" className="btn ghost sm" onClick={() => void chooseFolder()}>{t('change')}</button>
           </div>
         )}
+        {kind === 'github' && <GithubLogin repo={f.repo ?? ''} onDone={(r) => setF((x) => ({ ...x, repo: r.repo, token: r.token, branch: r.branch }))} />}
         {kind === 'github' && <><Field label={t('repository')} ph="user/vault" v={f.repo} on={set('repo')} /><Field label={t('accessToken')} ph="github_pat_…" secret v={f.token} on={set('token')} /><Field label={t('branch')} v={f.branch} on={set('branch')} /></>}
         {kind === 'gitlab' && <><Field label={t('server')} v={f.baseUrl} on={set('baseUrl')} /><Field label={t('project')} ph="group/vault" v={f.project} on={set('project')} /><Field label={t('accessToken')} secret v={f.token} on={set('token')} /><Field label={t('branch')} v={f.branch} on={set('branch')} /></>}
         {kind === 'webdav' && <><Field label={t('folderUrl')} ph="https://cloud.example.com/remote.php/dav/files/me/OpenPassword/" v={f.url} on={set('url')} /><Field label={t('username')} v={f.user} on={set('user')} /><Field label={t('password')} secret v={f.pass} on={set('pass')} /></>}
@@ -310,6 +324,7 @@ function AddVault({ engine, canCancel, onCancel, onDone }: { engine: Engine; can
         {err && <p className="err">{err}</p>}
         <button className="btn primary lg" disabled={busy || !pw}>{busy ? t('working') : mode === 'create' ? t('createVault') : t('connect')}</button>
       </form>
+      )}
     </div>
   );
 }
@@ -465,6 +480,12 @@ function Workspace({ engine, session, records, onLock, onRecords, onShare, syncR
             onImport={async (items) => { for (const it of items) await v.add(it); bump(); }}
             current={session.record}
             vaults={{ records, onAdd: onLock, onSwitch: onLock }}
+            {...(session.config.kind !== 'local' ? {
+              linkCode: async (password: string) => {
+                await engine.open(session.record, password, { sync: false }); // checks the master password
+                return createLinkCode(password, { name: session.record.name, storage: session.config as Exclude<StorageConfig, { kind: 'local' }> });
+              },
+            } : {})}
           />
         )}
       </section>
@@ -706,7 +727,7 @@ function Health({ entries, onOpen }: { entries: VaultEntry[]; onOpen: (id: strin
 
 type Vaults = { records: VaultRecord[]; onAdd: () => void; onSwitch: (id: string) => void };
 
-function Settings({ onCopy, onRemoveVault, current, vaults, onShare, onImport }: { onShare?: () => Promise<void>; onCopy: (t: string) => void; onRemoveVault: () => void; current: VaultRecord; vaults: Vaults; onImport: (items: VaultEntryInput[]) => Promise<void> }) {
+function Settings({ onCopy, onRemoveVault, current, vaults, onShare, onImport, linkCode }: { linkCode?: (password: string) => Promise<string>; onShare?: () => Promise<void>; onCopy: (t: string) => void; onRemoveVault: () => void; current: VaultRecord; vaults: Vaults; onImport: (items: VaultEntryInput[]) => Promise<void> }) {
   const { t, pref, setPref } = useI18n();
   const [st, setSt] = useState<ServerStatus | null>(null);
   const [auto, setAuto] = useState(false);
@@ -784,6 +805,13 @@ function Settings({ onCopy, onRemoveVault, current, vaults, onShare, onImport }:
             </SetRow>}
           </div>
           <p className="muted small">{t('extensionHelp')}</p>
+        </>
+      )}
+
+      {linkCode && (
+        <>
+          <div className="ghead2">{t('linkTitle')}</div>
+          <div className="group"><div className="kv" style={{ display: 'grid', gap: 10 }}><p className="muted small">{t('linkDesc')}</p><LinkDevice makeCode={linkCode} /></div></div>
         </>
       )}
 

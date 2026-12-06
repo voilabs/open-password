@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "Ingia kwa GitHub"
+  },
+  "ghLoginHint": {
+    "message": "Hakuna tokeni ya kunakili. Acha hazina wazi ili kuunda ya faragha."
+  },
+  "ghLoginCode": {
+    "message": "Weka msimbo huu kwenye GitHub:"
+  },
+  "ghLoginOpen": {
+    "message": "Nakili msimbo na ufungue GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "Inasubiri idhini kwenye GitHub…"
+  },
+  "ghLoginDone": {
+    "message": "Umeingia kama $1"
+  },
+  "linkHaveCode": {
+    "message": "Nina msimbo wa kuunganisha"
+  },
+  "linkSetupSub": {
+    "message": "Unganisha kwenye hifadhi ile ile kama kwenye kifaa chako kingine."
+  },
+  "linkCodeLabel": {
+    "message": "Msimbo wa kuunganisha"
+  },
+  "linkCodeHint": {
+    "message": "Kwenye kifaa kilichowekwa: Mipangilio → Unganisha kifaa kipya"
+  },
+  "linkOpen": {
+    "message": "Fungua msimbo"
+  },
+  "linkInvalid": {
+    "message": "Huu si msimbo halali wa kuunganisha."
+  },
+  "linkWrongPassword": {
+    "message": "Nenosiri kuu si sahihi."
+  },
+  "linkTitle": {
+    "message": "Unganisha kifaa kipya"
+  },
+  "linkDesc": {
+    "message": "Weka kifaa kingine na hifadhi hii bila kuunda tokeni mpya. Msimbo umesimbwa kwa nenosiri lako kuu."
+  },
+  "linkShow": {
+    "message": "Onyesha msimbo"
+  },
+  "linkShownHint": {
+    "message": "Uchanganue kwa programu ya simu au ubandike msimbo kwenye kifaa kingine. Mwenye msimbo bado anahitaji nenosiri lako kuu."
+  },
+  "linkHide": {
+    "message": "Ficha"
+  },
+  "linkCopy": {
+    "message": "Nakili msimbo"
+  },
+  "linkLocalVault": {
+    "message": "Hifadhi hii iko kwenye kifaa hiki pekee, kwa hivyo hakuna cha kuunganisha."
   }
 }

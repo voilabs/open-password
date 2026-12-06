@@ -132,7 +132,7 @@ textarea.field { height: auto; padding: 12px 14px; resize: vertical; line-height
 .chip.on { background: var(--ink); color: var(--paper); }
 .v0 { --vc: oklch(41% 0.27 286); } .v1 { --vc: oklch(55% 0.14 155); } .v2 { --vc: oklch(68% 0.15 70); } .v3 { --vc: oklch(55% 0.15 240); } .v4 { --vc: oklch(55% 0.2 25); } .v5 { --vc: oklch(60% 0.12 120); }
 .vdot { width: 8px; height: 8px; border-radius: var(--radius-full); display: inline-block; flex: none; background: var(--vc); }
-.seg { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; border-radius: var(--radius-full); background: var(--paper-2); }
+.seg { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; padding: 4px; border-radius: var(--radius-full); background: var(--paper-2); }
 .seg button { height: 36px; border-radius: var(--radius-full); font-size: 13px; font-weight: 500; color: var(--muted); transition: background-color .16s var(--ease), color .16s var(--ease); }
 .seg button.on { background: var(--card); color: var(--ink); box-shadow: 0 1px 3px #0001; }
 .toggle { width: 44px; height: 24px; flex: none; border-radius: var(--radius-full); background: var(--paper-3); position: relative; transition: background-color .2s var(--ease); }
@@ -408,3 +408,11 @@ textarea.field { border-radius: var(--radius-card); }
 .update-banner b { font-weight: 500; }
 .update-banner .btn.primary { background: var(--accent-ink); color: var(--accent); }
 .update-banner .iconbtn { color: var(--accent-ink); }
+
+/* GitHub sign-in and device link codes */
+.ghlogin { display: grid; gap: 8px; padding: 14px; border-radius: var(--radius-card); background: var(--card); }
+.ghcode { font: 600 24px/1.2 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .2em; text-align: center; user-select: all; }
+.linkbox { display: flex; gap: 16px; align-items: flex-start; }
+.linkbox img { border-radius: 12px; background: #fff; flex-shrink: 0; }
+.linkcode { max-height: 72px; overflow-y: auto; word-break: break-all; font: 11px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; padding: 8px; margin: 6px 0 10px; border-radius: 10px; background: var(--card); user-select: all; }
+textarea.field.mono { font: 11px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; resize: vertical; border-radius: 14px; }

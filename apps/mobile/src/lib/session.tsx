@@ -13,6 +13,7 @@ import { EncryptedCache } from '@core/storage/adapter';
 import { createBackend, type RemoteBackend } from '@core/storage';
 import type { Base64, StorageConfig, UUID, VaultEntry, VaultEntryInput, VaultMeta } from '@core/types';
 import { checkVerifier, deriveKeyFromParams, exportRawKey, importRawKey } from '@core/crypto';
+import { createLinkCode as makeLinkCode } from '@core/link';
 import i18n from '../i18n';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { OpAutofill } from '../../modules/op-autofill';
@@ -79,6 +80,8 @@ interface Session {
   removeVault(id: string): Promise<void>;
   /** Kasadaki tüm kayıtları (çöp dahil) kalıcı siler; ad ve ana parola doğrulanır. */
   emptyVault(id: string, confirmName: string, password: string): Promise<void>;
+  /** Etkin kasanın depolama ayarlarını ana parolayla şifreli bir cihaz bağlama koduna çevirir. */
+  createLinkCode(password: string): Promise<string>;
   resetApp(): Promise<void>;
 }
 
@@ -447,6 +450,21 @@ export function SessionProvider({ children }: { children: React.ReactNode }) {
     [refs, bump, syncSlots],
   );
 
+  const createLinkCode = useCallback(
+    async (password: string) => {
+      const s = slots.current.get(activeId);
+      if (!s?.vault) throw new Error(i18n.t('vaultsLocked'));
+      if (s.storage.kind === 'local') throw new Error(i18n.t('linkLocalVault'));
+      const meta = (await s.cache.getMeta()) ?? s.meta;
+      if (!meta) throw new Error('Kasa bulunamadı.');
+      const check = await deriveKeyFromParams(password, meta.kdf);
+      if (!(await checkVerifier(check, meta.verifier))) throw new WrongPasswordError();
+      const name = refs.find((r) => r.id === activeId)?.name;
+      return makeLinkCode(password, name ? { name, storage: s.storage } : { storage: s.storage });
+    },
+    [activeId, refs],
+  );
+
   const resetApp = useCallback(async () => {
     lock();
     await AsyncStorage.removeItem('op-af-pub');
@@ -499,12 +517,12 @@ export function SessionProvider({ children }: { children: React.ReactNode }) {
       removeForever: (id) => mutate(ownerOf(id), (v) => v.remove(id)),
       sync: doSync,
       changeMasterPassword, setBiometric,
-      switchVault, addVault, renameVault, removeVault, emptyVault, resetApp,
+      switchVault, addVault, renameVault, removeVault, emptyVault, createLinkCode, resetApp,
     };
     // rev: slot içerikleri değişince yeniden hesapla
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [rev, loading, activeId, refs, settings, syncing, lastSyncError, updateSettings, setup, unlock, unlockBiometric, lock,
     mutate, slot, ownerOf, visibleSlots, doSync, changeMasterPassword, setBiometric, switchVault, addVault,
-    renameVault, removeVault, emptyVault, resetApp]);
+    renameVault, removeVault, emptyVault, createLinkCode, resetApp]);
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }

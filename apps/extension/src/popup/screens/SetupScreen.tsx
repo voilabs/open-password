@@ -6,11 +6,13 @@ import { Logo } from '../../ui/brand';
 import { IconShield } from '../../ui/icons';
 import { Button, ErrorText, Field, PasswordInput, Spinner, useTransientError } from '../../ui/ui';
 import { getStorageOptions, requestOriginPermission, useStorageForm } from '../components/StorageForm';
+import { LinkCodeForm } from '../components/DeviceLink';
 
 /** İlk kurulum: iki panelli modern düzen (sol: depolama seçimi, sağ: yapılandırma + master password). */
 export function SetupScreen({ state, onDone }: { state: StateInfo; onDone: () => void }): JSX.Element {
   const form = useStorageForm('github');
   const [createNew, setCreateNew] = useState(true);
+  const [linkMode, setLinkMode] = useState(false);
   const [pw, setPw] = useState('');
   const [pw2, setPw2] = useState('');
   const [busy, setBusy] = useState(false);
@@ -22,6 +24,7 @@ export function SetupScreen({ state, onDone }: { state: StateInfo; onDone: () =>
 
   const submit = (e: FormEvent): void => {
     e.preventDefault();
+    if (linkMode) return; // bağlantı kodu formu kendi düğmesiyle çalışır
     setErr('');
     if (isNew && pw !== pw2) return setErr(t('setupPasswordsMismatch'));
     const permission = requestOriginPermission(form.permissionOrigin()); // tıklamayla aynı anda
@@ -66,14 +69,17 @@ export function SetupScreen({ state, onDone }: { state: StateInfo; onDone: () =>
             <div className="px-5 text-[12px] font-medium text-muted">{t('setupStorageLocation')}</div>
             <div role="radiogroup">
               {storageOptions.map((o) => {
-                const active = o.kind === form.kind;
+                const active = o.kind === form.kind && !linkMode;
                 return (
                   <button
                     key={o.kind}
                     type="button"
-                    onClick={() => form.setKind(o.kind)}
+                    onClick={() => {
+                      form.setKind(o.kind);
+                      setLinkMode(false);
+                    }}
                     role="radio"
-                    aria-checked={active}
+                    aria-checked={active && !linkMode}
                     className={`relative flex h-14 w-full items-center gap-3 px-5 text-left outline-none transition-colors focus-visible:bg-line/[0.06] ${
                       active ? 'bg-accent/[0.10]' : 'hover:bg-line/[0.04]'
                     }`}
@@ -97,6 +103,17 @@ export function SetupScreen({ state, onDone }: { state: StateInfo; onDone: () =>
                   </button>
                 );
               })}
+              <button
+                type="button"
+                onClick={() => setLinkMode(true)}
+                aria-pressed={linkMode}
+                className={`relative flex h-11 w-full items-center gap-3 px-5 text-left text-[13px] font-medium outline-none transition-colors focus-visible:bg-line/[0.06] ${
+                  linkMode ? 'bg-accent/[0.10] text-fg' : 'text-muted hover:bg-line/[0.04] hover:text-fg'
+                }`}
+              >
+                <span aria-hidden className={`absolute inset-y-0 left-0 w-[3px] bg-accent transition-opacity ${linkMode ? 'opacity-100' : 'opacity-0'}`} />
+                {t('linkHaveCode')}
+              </button>
             </div>
           </div>
         </div>
@@ -109,6 +126,17 @@ export function SetupScreen({ state, onDone }: { state: StateInfo; onDone: () =>
       </aside>
 
       {/* Sağ sütun: Yapılandırma + Master Password */}
+      {linkMode ? (
+        <main className="panel animate-in flex min-w-0 flex-1 flex-col overflow-hidden">
+          <div className="border-b hairline px-6 py-4">
+            <h2 className="text-[17px] font-semibold tracking-tight">{t('linkHaveCode')}</h2>
+            <p className="text-[12px] text-muted">{t('linkSetupSub')}</p>
+          </div>
+          <div className="scrollbar-thin flex-1 overflow-y-auto px-6 py-5">
+            <LinkCodeForm onDone={onDone} />
+          </div>
+        </main>
+      ) : (
       <main className="panel animate-in flex min-w-0 flex-1 flex-col overflow-hidden">
         <div className="flex items-center justify-between gap-4 border-b hairline px-6 py-4">
           <div>
@@ -171,6 +199,7 @@ export function SetupScreen({ state, onDone }: { state: StateInfo; onDone: () =>
           </Button>
         </div>
       </main>
+      )}
     </form>
   );
 }

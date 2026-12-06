@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "GitHub से साइन इन करें"
+  },
+  "ghLoginHint": {
+    "message": "कोई टोकन कॉपी नहीं करना। निजी रिपॉज़िटरी बनाने के लिए रिपॉज़िटरी खाली छोड़ें।"
+  },
+  "ghLoginCode": {
+    "message": "यह कोड GitHub पर डालें:"
+  },
+  "ghLoginOpen": {
+    "message": "कोड कॉपी करें और GitHub खोलें"
+  },
+  "ghLoginWaiting": {
+    "message": "GitHub पर मंज़ूरी का इंतज़ार…"
+  },
+  "ghLoginDone": {
+    "message": "$1 के रूप में साइन इन किया"
+  },
+  "linkHaveCode": {
+    "message": "मेरे पास लिंक कोड है"
+  },
+  "linkSetupSub": {
+    "message": "अपने दूसरे डिवाइस वाली उसी वॉल्ट से जुड़ें।"
+  },
+  "linkCodeLabel": {
+    "message": "लिंक कोड"
+  },
+  "linkCodeHint": {
+    "message": "सेट अप किए गए डिवाइस पर: सेटिंग्स → नया डिवाइस लिंक करें"
+  },
+  "linkOpen": {
+    "message": "कोड खोलें"
+  },
+  "linkInvalid": {
+    "message": "यह मान्य लिंक कोड नहीं है।"
+  },
+  "linkWrongPassword": {
+    "message": "गलत मास्टर पासवर्ड।"
+  },
+  "linkTitle": {
+    "message": "नया डिवाइस लिंक करें"
+  },
+  "linkDesc": {
+    "message": "नया टोकन बनाए बिना दूसरे डिवाइस को इस वॉल्ट के साथ सेट करें। कोड आपके मास्टर पासवर्ड से एन्क्रिप्ट है।"
+  },
+  "linkShow": {
+    "message": "कोड दिखाएँ"
+  },
+  "linkShownHint": {
+    "message": "इसे फ़ोन ऐप से स्कैन करें या दूसरे डिवाइस पर कोड चिपकाएँ। जिसके पास यह है, उसे भी आपका मास्टर पासवर्ड चाहिए।"
+  },
+  "linkHide": {
+    "message": "छिपाएँ"
+  },
+  "linkCopy": {
+    "message": "कोड कॉपी करें"
+  },
+  "linkLocalVault": {
+    "message": "यह वॉल्ट सिर्फ़ इसी डिवाइस पर है, इसलिए लिंक करने को कुछ नहीं है।"
   }
 }

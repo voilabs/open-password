@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "Mag-sign in gamit ang GitHub"
+  },
+  "ghLoginHint": {
+    "message": "Walang token na kokopyahin. Iwanang blangko ang repository para gumawa ng pribado."
+  },
+  "ghLoginCode": {
+    "message": "Ilagay ang code na ito sa GitHub:"
+  },
+  "ghLoginOpen": {
+    "message": "Kopyahin ang code at buksan ang GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "Hinihintay ang pag-apruba sa GitHub…"
+  },
+  "ghLoginDone": {
+    "message": "Naka-sign in bilang $1"
+  },
+  "linkHaveCode": {
+    "message": "May link code ako"
+  },
+  "linkSetupSub": {
+    "message": "Kumonekta sa parehong vault gaya ng iyong ibang device."
+  },
+  "linkCodeLabel": {
+    "message": "Link code"
+  },
+  "linkCodeHint": {
+    "message": "Sa device na naka-set up: Settings → Mag-link ng bagong device"
+  },
+  "linkOpen": {
+    "message": "Buksan ang code"
+  },
+  "linkInvalid": {
+    "message": "Hindi ito wastong link code."
+  },
+  "linkWrongPassword": {
+    "message": "Maling master password."
+  },
+  "linkTitle": {
+    "message": "Mag-link ng bagong device"
+  },
+  "linkDesc": {
+    "message": "I-set up ang ibang device gamit ang vault na ito nang hindi gumagawa ng bagong token. Naka-encrypt ang code gamit ang iyong master password."
+  },
+  "linkShow": {
+    "message": "Ipakita ang code"
+  },
+  "linkShownHint": {
+    "message": "I-scan ito gamit ang phone app o i-paste ang code sa kabilang device. Kailangan pa rin ng sinumang may hawak nito ang iyong master password."
+  },
+  "linkHide": {
+    "message": "Itago"
+  },
+  "linkCopy": {
+    "message": "Kopyahin ang code"
+  },
+  "linkLocalVault": {
+    "message": "Nasa device na ito lang ang vault na ito, kaya walang ili-link."
   }
 }

@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "Se connecter avec GitHub"
+  },
+  "ghLoginHint": {
+    "message": "Aucun jeton à copier. Laissez le dépôt vide pour en créer un privé."
+  },
+  "ghLoginCode": {
+    "message": "Saisissez ce code sur GitHub :"
+  },
+  "ghLoginOpen": {
+    "message": "Copier le code et ouvrir GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "En attente de validation sur GitHub…"
+  },
+  "ghLoginDone": {
+    "message": "Connecté en tant que $1"
+  },
+  "linkHaveCode": {
+    "message": "J'ai un code d'association"
+  },
+  "linkSetupSub": {
+    "message": "Connectez-vous au même coffre que sur votre autre appareil."
+  },
+  "linkCodeLabel": {
+    "message": "Code d'association"
+  },
+  "linkCodeHint": {
+    "message": "Sur un appareil configuré : Paramètres → Associer un nouvel appareil"
+  },
+  "linkOpen": {
+    "message": "Ouvrir le code"
+  },
+  "linkInvalid": {
+    "message": "Ce code d'association n'est pas valide."
+  },
+  "linkWrongPassword": {
+    "message": "Mot de passe maître incorrect."
+  },
+  "linkTitle": {
+    "message": "Associer un nouvel appareil"
+  },
+  "linkDesc": {
+    "message": "Configurez un autre appareil avec ce coffre sans créer de nouveau jeton. Le code est chiffré avec votre mot de passe maître."
+  },
+  "linkShow": {
+    "message": "Afficher le code"
+  },
+  "linkShownHint": {
+    "message": "Scannez-le avec l'application mobile ou collez le code sur l'autre appareil. Quiconque l'obtient a quand même besoin de votre mot de passe maître."
+  },
+  "linkHide": {
+    "message": "Masquer"
+  },
+  "linkCopy": {
+    "message": "Copier le code"
+  },
+  "linkLocalVault": {
+    "message": "Ce coffre n'est stocké que sur cet appareil : il n'y a rien à associer."
   }
 }

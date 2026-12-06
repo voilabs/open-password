@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "Přihlásit se přes GitHub"
+  },
+  "ghLoginHint": {
+    "message": "Žádný token ke kopírování. Nech repozitář prázdný a vytvoří se soukromý."
+  },
+  "ghLoginCode": {
+    "message": "Zadej tento kód na GitHubu:"
+  },
+  "ghLoginOpen": {
+    "message": "Zkopírovat kód a otevřít GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "Čeká se na schválení na GitHubu…"
+  },
+  "ghLoginDone": {
+    "message": "Přihlášen jako $1"
+  },
+  "linkHaveCode": {
+    "message": "Mám propojovací kód"
+  },
+  "linkSetupSub": {
+    "message": "Připoj se ke stejnému trezoru jako na druhém zařízení."
+  },
+  "linkCodeLabel": {
+    "message": "Propojovací kód"
+  },
+  "linkCodeHint": {
+    "message": "Na nastaveném zařízení: Nastavení → Propojit nové zařízení"
+  },
+  "linkOpen": {
+    "message": "Otevřít kód"
+  },
+  "linkInvalid": {
+    "message": "Toto není platný propojovací kód."
+  },
+  "linkWrongPassword": {
+    "message": "Nesprávné hlavní heslo."
+  },
+  "linkTitle": {
+    "message": "Propojit nové zařízení"
+  },
+  "linkDesc": {
+    "message": "Nastav další zařízení s tímto trezorem bez vytváření nového tokenu. Kód je zašifrován tvým hlavním heslem."
+  },
+  "linkShow": {
+    "message": "Zobrazit kód"
+  },
+  "linkShownHint": {
+    "message": "Naskenuj ho mobilní aplikací nebo vlož kód na druhém zařízení. Kdo ho má, stále potřebuje tvé hlavní heslo."
+  },
+  "linkHide": {
+    "message": "Skrýt"
+  },
+  "linkCopy": {
+    "message": "Kopírovat kód"
+  },
+  "linkLocalVault": {
+    "message": "Tento trezor je uložen jen v tomto zařízení, není co propojit."
   }
 }

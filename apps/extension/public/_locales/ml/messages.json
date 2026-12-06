@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "GitHub ഉപയോഗിച്ച് സൈൻ ഇൻ ചെയ്യുക"
+  },
+  "ghLoginHint": {
+    "message": "ടോക്കൺ പകർത്തേണ്ടതില്ല. സ്വകാര്യ റിപ്പോസിറ്ററി സൃഷ്ടിക്കാൻ റിപ്പോസിറ്ററി ശൂന്യമായി വിടുക."
+  },
+  "ghLoginCode": {
+    "message": "ഈ കോഡ് GitHub-ൽ നൽകുക:"
+  },
+  "ghLoginOpen": {
+    "message": "കോഡ് പകർത്തി GitHub തുറക്കുക"
+  },
+  "ghLoginWaiting": {
+    "message": "GitHub-ൽ അനുമതിക്കായി കാത്തിരിക്കുന്നു…"
+  },
+  "ghLoginDone": {
+    "message": "$1 ആയി സൈൻ ഇൻ ചെയ്തു"
+  },
+  "linkHaveCode": {
+    "message": "എന്റെ കൈവശം ലിങ്ക് കോഡ് ഉണ്ട്"
+  },
+  "linkSetupSub": {
+    "message": "നിങ്ങളുടെ മറ്റേ ഉപകരണത്തിലെ അതേ വോൾട്ടിലേക്ക് കണക്റ്റ് ചെയ്യുക."
+  },
+  "linkCodeLabel": {
+    "message": "ലിങ്ക് കോഡ്"
+  },
+  "linkCodeHint": {
+    "message": "സജ്ജീകരിച്ച ഉപകരണത്തിൽ: ക്രമീകരണങ്ങൾ → പുതിയ ഉപകരണം ലിങ്ക് ചെയ്യുക"
+  },
+  "linkOpen": {
+    "message": "കോഡ് തുറക്കുക"
+  },
+  "linkInvalid": {
+    "message": "ഇത് സാധുവായ ലിങ്ക് കോഡ് അല്ല."
+  },
+  "linkWrongPassword": {
+    "message": "തെറ്റായ മാസ്റ്റർ പാസ്‌വേഡ്."
+  },
+  "linkTitle": {
+    "message": "പുതിയ ഉപകരണം ലിങ്ക് ചെയ്യുക"
+  },
+  "linkDesc": {
+    "message": "പുതിയ ടോക്കൺ സൃഷ്ടിക്കാതെ മറ്റൊരു ഉപകരണം ഈ വോൾട്ട് ഉപയോഗിച്ച് സജ്ജമാക്കുക. കോഡ് നിങ്ങളുടെ മാസ്റ്റർ പാസ്‌വേഡ് ഉപയോഗിച്ച് എൻക്രിപ്റ്റ് ചെയ്തതാണ്."
+  },
+  "linkShow": {
+    "message": "കോഡ് കാണിക്കുക"
+  },
+  "linkShownHint": {
+    "message": "ഫോൺ ആപ്പ് ഉപയോഗിച്ച് സ്കാൻ ചെയ്യുക അല്ലെങ്കിൽ മറ്റേ ഉപകരണത്തിൽ കോഡ് ഒട്ടിക്കുക. അത് കൈവശമുള്ളവർക്കും നിങ്ങളുടെ മാസ്റ്റർ പാസ്‌വേഡ് വേണം."
+  },
+  "linkHide": {
+    "message": "മറയ്ക്കുക"
+  },
+  "linkCopy": {
+    "message": "കോഡ് പകർത്തുക"
+  },
+  "linkLocalVault": {
+    "message": "ഈ വോൾട്ട് ഈ ഉപകരണത്തിൽ മാത്രമാണ്, അതിനാൽ ലിങ്ക് ചെയ്യാൻ ഒന്നുമില്ല."
   }
 }

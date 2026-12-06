@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "Logga in med GitHub"
+  },
+  "ghLoginHint": {
+    "message": "Ingen token att kopiera. Lämna repot tomt för att skapa ett privat."
+  },
+  "ghLoginCode": {
+    "message": "Ange den här koden på GitHub:"
+  },
+  "ghLoginOpen": {
+    "message": "Kopiera koden och öppna GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "Väntar på godkännande på GitHub…"
+  },
+  "ghLoginDone": {
+    "message": "Inloggad som $1"
+  },
+  "linkHaveCode": {
+    "message": "Jag har en länkkod"
+  },
+  "linkSetupSub": {
+    "message": "Anslut till samma valv som på din andra enhet."
+  },
+  "linkCodeLabel": {
+    "message": "Länkkod"
+  },
+  "linkCodeHint": {
+    "message": "På en konfigurerad enhet: Inställningar → Länka en ny enhet"
+  },
+  "linkOpen": {
+    "message": "Öppna kod"
+  },
+  "linkInvalid": {
+    "message": "Det här är inte en giltig länkkod."
+  },
+  "linkWrongPassword": {
+    "message": "Fel huvudlösenord."
+  },
+  "linkTitle": {
+    "message": "Länka en ny enhet"
+  },
+  "linkDesc": {
+    "message": "Konfigurera en annan enhet med det här valvet utan att skapa en ny token. Koden är krypterad med ditt huvudlösenord."
+  },
+  "linkShow": {
+    "message": "Visa kod"
+  },
+  "linkShownHint": {
+    "message": "Skanna den med mobilappen eller klistra in koden på den andra enheten. Den som har den behöver fortfarande ditt huvudlösenord."
+  },
+  "linkHide": {
+    "message": "Dölj"
+  },
+  "linkCopy": {
+    "message": "Kopiera kod"
+  },
+  "linkLocalVault": {
+    "message": "Det här valvet finns bara på den här enheten, så det finns inget att länka."
   }
 }

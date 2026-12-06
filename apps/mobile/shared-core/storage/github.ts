@@ -41,7 +41,7 @@ const b64ToUtf8 = (b64: string): string => dec.decode(base64ToBytes(b64.replace(
 
 export function validateGitHubConfig(cfg: GitHubConfig): void {
   if (!REPO_RE.test(cfg.repo)) throw new StorageError('Repo "kullanici/repo" formatında olmalı.', 'INVALID_CONFIG');
-  if (!/^(github_pat_|ghp_)[A-Za-z0-9_]{20,}$/.test(cfg.token)) {
+  if (!/^(github_pat_|ghp_|gho_|ghu_)[A-Za-z0-9_]{20,}$/.test(cfg.token)) {
     throw new StorageError('Geçersiz GitHub token formatı.', 'INVALID_CONFIG');
   }
   if (!/^[A-Za-z0-9._/-]{1,255}$/.test(cfg.branch)) throw new StorageError('Geçersiz branch adı.', 'INVALID_CONFIG');

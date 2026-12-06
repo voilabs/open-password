@@ -1,3 +1,4 @@
+import { LinkDeviceCard } from '../components/DeviceLink';
 import { VaultsPanel } from '../components/VaultsPanel';
 import { EmptyVaultWizard } from '../components/EmptyVaultWizard';
 /** Proton Pass tarzı tam ekran, üstten sekmeli Ayarlar görünümü. */
@@ -577,6 +578,12 @@ export function SettingsScreen({
                   />
                 </div>
               </Card>
+
+              {state.storageKind && state.storageKind !== 'local' && (
+                <Card title={tr('linkTitle')} subtitle={tr('linkDesc')}>
+                  <LinkDeviceCard />
+                </Card>
+              )}
 
               <Card title={tr('settingsChangeMasterPw')}>
                 <form onSubmit={(e) => void handleRekey(e)} className="space-y-3">

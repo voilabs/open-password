@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "Masuk dengan GitHub"
+  },
+  "ghLoginHint": {
+    "message": "Tidak perlu menyalin token. Kosongkan repositori untuk membuat repositori privat."
+  },
+  "ghLoginCode": {
+    "message": "Masukkan kode ini di GitHub:"
+  },
+  "ghLoginOpen": {
+    "message": "Salin kode dan buka GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "Menunggu persetujuan di GitHub…"
+  },
+  "ghLoginDone": {
+    "message": "Masuk sebagai $1"
+  },
+  "linkHaveCode": {
+    "message": "Saya punya kode tautan"
+  },
+  "linkSetupSub": {
+    "message": "Hubungkan ke brankas yang sama seperti di perangkat lain Anda."
+  },
+  "linkCodeLabel": {
+    "message": "Kode tautan"
+  },
+  "linkCodeHint": {
+    "message": "Di perangkat yang sudah disiapkan: Setelan → Tautkan perangkat baru"
+  },
+  "linkOpen": {
+    "message": "Buka kode"
+  },
+  "linkInvalid": {
+    "message": "Ini bukan kode tautan yang valid."
+  },
+  "linkWrongPassword": {
+    "message": "Kata sandi utama salah."
+  },
+  "linkTitle": {
+    "message": "Tautkan perangkat baru"
+  },
+  "linkDesc": {
+    "message": "Siapkan perangkat lain dengan brankas ini tanpa membuat token baru. Kode dienkripsi dengan kata sandi utama Anda."
+  },
+  "linkShow": {
+    "message": "Tampilkan kode"
+  },
+  "linkShownHint": {
+    "message": "Pindai dengan aplikasi ponsel atau tempel kode di perangkat lain. Siapa pun yang memilikinya tetap memerlukan kata sandi utama Anda."
+  },
+  "linkHide": {
+    "message": "Sembunyikan"
+  },
+  "linkCopy": {
+    "message": "Salin kode"
+  },
+  "linkLocalVault": {
+    "message": "Brankas ini hanya tersimpan di perangkat ini, jadi tidak ada yang perlu ditautkan."
   }
 }

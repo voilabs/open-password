@@ -5,6 +5,7 @@ import { DEFAULT_DESKTOP_URL } from '@core/storage/desktop';
 import { Field, Metal, Muted } from './kit';
 import { IconCheck, IconGlobe, IconKey, IconLock, IconRefresh } from './icons';
 import { useT, type TKey } from '../lib/i18n';
+import { GithubLogin } from './DeviceLink';
 import { useTheme } from '../lib/theme';
 
 type Draft = Record<string, string>;
@@ -77,7 +78,10 @@ export function useStorageFields(kind: StorageKind, cfg?: StorageConfig) {
   const fields =
     kind === 'local' ? null : (
       <View style={{ gap: 12 }}>
-        {kind === 'github' && [f('repo', t('repo')), f('token', t('token'), true), f('branch', t('branch'))]}
+        {kind === 'github' && [
+          <GithubLogin key="gh" repo={d.repo ?? ''} onDone={(r) => setD((p) => ({ ...p, repo: r.repo, token: r.token, branch: r.branch }))} />,
+          f('repo', t('repo')), f('token', t('token'), true), f('branch', t('branch')),
+        ]}
         {kind === 'gitlab' && [f('baseUrl', t('baseUrl')), f('project', t('project')), f('token', t('token'), true), f('branch', t('branch'))]}
         {kind === 'webdav' && [f('url', t('url')), f('username', t('username')), f('password', t('password'), true)]}
         {kind === 'desktop' && [<Muted key="h">{t('desktopHint')}</Muted>, f('desktopUrl', t('url')), f('token', t('pairingKey'), true)]}

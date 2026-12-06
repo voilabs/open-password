@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "Đăng nhập bằng GitHub"
+  },
+  "ghLoginHint": {
+    "message": "Không cần sao chép token. Để trống kho lưu trữ để tạo một kho riêng tư."
+  },
+  "ghLoginCode": {
+    "message": "Nhập mã này trên GitHub:"
+  },
+  "ghLoginOpen": {
+    "message": "Sao chép mã và mở GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "Đang chờ phê duyệt trên GitHub…"
+  },
+  "ghLoginDone": {
+    "message": "Đã đăng nhập với tên $1"
+  },
+  "linkHaveCode": {
+    "message": "Tôi có mã liên kết"
+  },
+  "linkSetupSub": {
+    "message": "Kết nối với cùng kho như trên thiết bị khác của bạn."
+  },
+  "linkCodeLabel": {
+    "message": "Mã liên kết"
+  },
+  "linkCodeHint": {
+    "message": "Trên thiết bị đã thiết lập: Cài đặt → Liên kết thiết bị mới"
+  },
+  "linkOpen": {
+    "message": "Mở mã"
+  },
+  "linkInvalid": {
+    "message": "Đây không phải là mã liên kết hợp lệ."
+  },
+  "linkWrongPassword": {
+    "message": "Mật khẩu chính không đúng."
+  },
+  "linkTitle": {
+    "message": "Liên kết thiết bị mới"
+  },
+  "linkDesc": {
+    "message": "Thiết lập thiết bị khác với kho này mà không cần tạo token mới. Mã được mã hóa bằng mật khẩu chính của bạn."
+  },
+  "linkShow": {
+    "message": "Hiện mã"
+  },
+  "linkShownHint": {
+    "message": "Quét bằng ứng dụng điện thoại hoặc dán mã trên thiết bị kia. Người có mã vẫn cần mật khẩu chính của bạn."
+  },
+  "linkHide": {
+    "message": "Ẩn"
+  },
+  "linkCopy": {
+    "message": "Sao chép mã"
+  },
+  "linkLocalVault": {
+    "message": "Kho này chỉ được lưu trên thiết bị này nên không có gì để liên kết."
   }
 }

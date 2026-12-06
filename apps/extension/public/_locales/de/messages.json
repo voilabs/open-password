@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "Mit GitHub anmelden"
+  },
+  "ghLoginHint": {
+    "message": "Kein Token zum Kopieren. Lass das Repository leer, um ein privates zu erstellen."
+  },
+  "ghLoginCode": {
+    "message": "Gib diesen Code bei GitHub ein:"
+  },
+  "ghLoginOpen": {
+    "message": "Code kopieren und GitHub öffnen"
+  },
+  "ghLoginWaiting": {
+    "message": "Warte auf Bestätigung bei GitHub…"
+  },
+  "ghLoginDone": {
+    "message": "Angemeldet als $1"
+  },
+  "linkHaveCode": {
+    "message": "Ich habe einen Verknüpfungscode"
+  },
+  "linkSetupSub": {
+    "message": "Mit demselben Tresor wie auf deinem anderen Gerät verbinden."
+  },
+  "linkCodeLabel": {
+    "message": "Verknüpfungscode"
+  },
+  "linkCodeHint": {
+    "message": "Auf einem eingerichteten Gerät: Einstellungen → Neues Gerät verknüpfen"
+  },
+  "linkOpen": {
+    "message": "Code öffnen"
+  },
+  "linkInvalid": {
+    "message": "Das ist kein gültiger Verknüpfungscode."
+  },
+  "linkWrongPassword": {
+    "message": "Falsches Master-Passwort."
+  },
+  "linkTitle": {
+    "message": "Neues Gerät verknüpfen"
+  },
+  "linkDesc": {
+    "message": "Richte ein weiteres Gerät mit diesem Tresor ein, ohne ein neues Token zu erstellen. Der Code ist mit deinem Master-Passwort verschlüsselt."
+  },
+  "linkShow": {
+    "message": "Code anzeigen"
+  },
+  "linkShownHint": {
+    "message": "Scanne ihn mit der Handy-App oder füge den Code auf dem anderen Gerät ein. Wer ihn hat, braucht trotzdem dein Master-Passwort."
+  },
+  "linkHide": {
+    "message": "Ausblenden"
+  },
+  "linkCopy": {
+    "message": "Code kopieren"
+  },
+  "linkLocalVault": {
+    "message": "Dieser Tresor liegt nur auf diesem Gerät, es gibt nichts zu verknüpfen."
   }
 }

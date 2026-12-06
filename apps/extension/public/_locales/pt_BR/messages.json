@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "Entrar com o GitHub"
+  },
+  "ghLoginHint": {
+    "message": "Nenhum token para copiar. Deixe o repositório vazio para criar um privado."
+  },
+  "ghLoginCode": {
+    "message": "Digite este código no GitHub:"
+  },
+  "ghLoginOpen": {
+    "message": "Copiar código e abrir o GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "Aguardando aprovação no GitHub…"
+  },
+  "ghLoginDone": {
+    "message": "Conectado como $1"
+  },
+  "linkHaveCode": {
+    "message": "Tenho um código de vinculação"
+  },
+  "linkSetupSub": {
+    "message": "Conecte-se ao mesmo cofre do seu outro dispositivo."
+  },
+  "linkCodeLabel": {
+    "message": "Código de vinculação"
+  },
+  "linkCodeHint": {
+    "message": "Em um dispositivo configurado: Configurações → Vincular novo dispositivo"
+  },
+  "linkOpen": {
+    "message": "Abrir código"
+  },
+  "linkInvalid": {
+    "message": "Este não é um código de vinculação válido."
+  },
+  "linkWrongPassword": {
+    "message": "Senha mestra incorreta."
+  },
+  "linkTitle": {
+    "message": "Vincular novo dispositivo"
+  },
+  "linkDesc": {
+    "message": "Configure outro dispositivo com este cofre sem criar um novo token. O código é criptografado com sua senha mestra."
+  },
+  "linkShow": {
+    "message": "Mostrar código"
+  },
+  "linkShownHint": {
+    "message": "Escaneie com o app do celular ou cole o código no outro dispositivo. Quem tiver o código ainda precisa da sua senha mestra."
+  },
+  "linkHide": {
+    "message": "Ocultar"
+  },
+  "linkCopy": {
+    "message": "Copiar código"
+  },
+  "linkLocalVault": {
+    "message": "Este cofre fica apenas neste dispositivo, então não há nada para vincular."
   }
 }

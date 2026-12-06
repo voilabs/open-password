@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "Conectează-te cu GitHub"
+  },
+  "ghLoginHint": {
+    "message": "Fără token de copiat. Lasă depozitul gol pentru a crea unul privat."
+  },
+  "ghLoginCode": {
+    "message": "Introdu acest cod pe GitHub:"
+  },
+  "ghLoginOpen": {
+    "message": "Copiază codul și deschide GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "Se așteaptă aprobarea pe GitHub…"
+  },
+  "ghLoginDone": {
+    "message": "Conectat ca $1"
+  },
+  "linkHaveCode": {
+    "message": "Am un cod de asociere"
+  },
+  "linkSetupSub": {
+    "message": "Conectează-te la același seif ca pe celălalt dispozitiv."
+  },
+  "linkCodeLabel": {
+    "message": "Cod de asociere"
+  },
+  "linkCodeHint": {
+    "message": "Pe un dispozitiv configurat: Setări → Asociază un dispozitiv nou"
+  },
+  "linkOpen": {
+    "message": "Deschide codul"
+  },
+  "linkInvalid": {
+    "message": "Acesta nu este un cod de asociere valid."
+  },
+  "linkWrongPassword": {
+    "message": "Parolă principală greșită."
+  },
+  "linkTitle": {
+    "message": "Asociază un dispozitiv nou"
+  },
+  "linkDesc": {
+    "message": "Configurează alt dispozitiv cu acest seif fără a crea un token nou. Codul este criptat cu parola ta principală."
+  },
+  "linkShow": {
+    "message": "Afișează codul"
+  },
+  "linkShownHint": {
+    "message": "Scanează-l cu aplicația de telefon sau lipește codul pe celălalt dispozitiv. Cine îl are tot are nevoie de parola ta principală."
+  },
+  "linkHide": {
+    "message": "Ascunde"
+  },
+  "linkCopy": {
+    "message": "Copiază codul"
+  },
+  "linkLocalVault": {
+    "message": "Acest seif este stocat doar pe acest dispozitiv, deci nu ai ce asocia."
   }
 }

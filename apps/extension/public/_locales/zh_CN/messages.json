@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "使用 GitHub 登录"
+  },
+  "ghLoginHint": {
+    "message": "无需复制令牌。仓库留空将创建一个私有仓库。"
+  },
+  "ghLoginCode": {
+    "message": "在 GitHub 上输入此代码："
+  },
+  "ghLoginOpen": {
+    "message": "复制代码并打开 GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "正在等待 GitHub 上的授权…"
+  },
+  "ghLoginDone": {
+    "message": "已登录为 $1"
+  },
+  "linkHaveCode": {
+    "message": "我有关联码"
+  },
+  "linkSetupSub": {
+    "message": "连接到与另一台设备相同的保险库。"
+  },
+  "linkCodeLabel": {
+    "message": "关联码"
+  },
+  "linkCodeHint": {
+    "message": "在已设置的设备上：设置 → 关联新设备"
+  },
+  "linkOpen": {
+    "message": "打开代码"
+  },
+  "linkInvalid": {
+    "message": "这不是有效的关联码。"
+  },
+  "linkWrongPassword": {
+    "message": "主密码错误。"
+  },
+  "linkTitle": {
+    "message": "关联新设备"
+  },
+  "linkDesc": {
+    "message": "无需创建新令牌即可用此保险库设置另一台设备。代码已用你的主密码加密。"
+  },
+  "linkShow": {
+    "message": "显示代码"
+  },
+  "linkShownHint": {
+    "message": "用手机应用扫描，或在另一台设备上粘贴代码。拿到代码的人仍需要你的主密码。"
+  },
+  "linkHide": {
+    "message": "隐藏"
+  },
+  "linkCopy": {
+    "message": "复制代码"
+  },
+  "linkLocalVault": {
+    "message": "此保险库仅存储在本设备上，没有可关联的内容。"
   }
 }

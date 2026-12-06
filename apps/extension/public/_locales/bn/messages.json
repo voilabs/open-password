@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "GitHub দিয়ে সাইন ইন করুন"
+  },
+  "ghLoginHint": {
+    "message": "কোনো টোকেন কপি করতে হবে না। ব্যক্তিগত রিপোজিটরি তৈরি করতে রিপোজিটরি ফাঁকা রাখুন।"
+  },
+  "ghLoginCode": {
+    "message": "GitHub-এ এই কোডটি দিন:"
+  },
+  "ghLoginOpen": {
+    "message": "কোড কপি করে GitHub খুলুন"
+  },
+  "ghLoginWaiting": {
+    "message": "GitHub-এ অনুমোদনের অপেক্ষায়…"
+  },
+  "ghLoginDone": {
+    "message": "$1 হিসেবে সাইন ইন করা হয়েছে"
+  },
+  "linkHaveCode": {
+    "message": "আমার কাছে লিংক কোড আছে"
+  },
+  "linkSetupSub": {
+    "message": "আপনার অন্য ডিভাইসের একই ভল্টে সংযুক্ত হন।"
+  },
+  "linkCodeLabel": {
+    "message": "লিংক কোড"
+  },
+  "linkCodeHint": {
+    "message": "সেট আপ করা ডিভাইসে: সেটিংস → নতুন ডিভাইস লিংক করুন"
+  },
+  "linkOpen": {
+    "message": "কোড খুলুন"
+  },
+  "linkInvalid": {
+    "message": "এটি বৈধ লিংক কোড নয়।"
+  },
+  "linkWrongPassword": {
+    "message": "ভুল মাস্টার পাসওয়ার্ড।"
+  },
+  "linkTitle": {
+    "message": "নতুন ডিভাইস লিংক করুন"
+  },
+  "linkDesc": {
+    "message": "নতুন টোকেন না বানিয়ে অন্য ডিভাইসকে এই ভল্ট দিয়ে সেট আপ করুন। কোডটি আপনার মাস্টার পাসওয়ার্ড দিয়ে এনক্রিপ্ট করা।"
+  },
+  "linkShow": {
+    "message": "কোড দেখান"
+  },
+  "linkShownHint": {
+    "message": "ফোন অ্যাপ দিয়ে স্ক্যান করুন বা অন্য ডিভাইসে কোডটি পেস্ট করুন। যার কাছে এটি আছে তারও আপনার মাস্টার পাসওয়ার্ড লাগবে।"
+  },
+  "linkHide": {
+    "message": "লুকান"
+  },
+  "linkCopy": {
+    "message": "কোড কপি করুন"
+  },
+  "linkLocalVault": {
+    "message": "এই ভল্ট কেবল এই ডিভাইসে আছে, তাই লিংক করার কিছু নেই।"
   }
 }

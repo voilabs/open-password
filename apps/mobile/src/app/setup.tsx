@@ -5,6 +5,7 @@ import { passwordStrength } from '@core/generator';
 import { Button, Card, ErrorText, Field, H, Label, Logo, Muted, Screen, StrengthBar } from '../ui/kit';
 import { IconArrowLeft } from '../ui/icons';
 import { KINDS, KindPicker, useStorageFields } from '../ui/StorageForm';
+import { LinkSetup } from '../ui/DeviceLink';
 import { useSession } from '../lib/session';
 import { DEFAULT_VAULT_ID } from '../lib/settings';
 import { useT } from '../lib/i18n';
@@ -76,11 +77,14 @@ export default function Setup() {
   const t = useT();
   const s = useSession();
   const [kind, setKind] = useState<StorageKind | null>(null);
+  const [linking, setLinking] = useState(false);
   const back = s.vaults.find((v) => v.id !== s.activeVaultId && v.initialized);
   const current = s.vaults.find((v) => v.id === s.activeVaultId);
   return (
     <Screen edges={['top', 'bottom']}>
-      {kind === null ? (
+      {linking ? (
+        <LinkSetup onBack={() => setLinking(false)} />
+      ) : kind === null ? (
         <>
           <View style={{ alignItems: 'center', gap: 8, marginTop: 28, marginBottom: 12 }}>
             <Logo size={68} />
@@ -90,6 +94,7 @@ export default function Setup() {
           {back && current ? <H size={18}>{current.name}</H> : null}
           <Label>{t('whereStore')}</Label>
           <KindPicker onPick={setKind} />
+          <Button variant="secondary" title={t('linkHaveCode')} onPress={() => setLinking(true)} />
           {back ? (
             <Button
               variant="ghost"

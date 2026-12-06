@@ -1152,5 +1152,65 @@
   },
   "settingsLanguageAuto": {
     "message": "Automatic (browser language)"
+  },
+  "ghLoginButton": {
+    "message": "Sign in with GitHub"
+  },
+  "ghLoginHint": {
+    "message": "No token to copy. Leave the repository empty to create a private one."
+  },
+  "ghLoginCode": {
+    "message": "Enter this code on GitHub:"
+  },
+  "ghLoginOpen": {
+    "message": "Copy code and open GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "Waiting for approval on GitHub…"
+  },
+  "ghLoginDone": {
+    "message": "Signed in as $1"
+  },
+  "linkHaveCode": {
+    "message": "I have a link code"
+  },
+  "linkSetupSub": {
+    "message": "Connect to the same vault as your other device."
+  },
+  "linkCodeLabel": {
+    "message": "Link code"
+  },
+  "linkCodeHint": {
+    "message": "On a device that is set up: Settings → Link a new device"
+  },
+  "linkOpen": {
+    "message": "Open code"
+  },
+  "linkInvalid": {
+    "message": "This is not a valid link code."
+  },
+  "linkWrongPassword": {
+    "message": "Wrong master password."
+  },
+  "linkTitle": {
+    "message": "Link a new device"
+  },
+  "linkDesc": {
+    "message": "Set up another device with this vault without creating a new token. The code is encrypted with your master password."
+  },
+  "linkShow": {
+    "message": "Show code"
+  },
+  "linkShownHint": {
+    "message": "Scan this with the phone app or paste the code on the other device. Anyone who has it still needs your master password."
+  },
+  "linkHide": {
+    "message": "Hide"
+  },
+  "linkCopy": {
+    "message": "Copy code"
+  },
+  "linkLocalVault": {
+    "message": "This vault is stored only on this device, so there is nothing to link."
   }
 }

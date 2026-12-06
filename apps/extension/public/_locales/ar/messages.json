@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "تسجيل الدخول باستخدام GitHub"
+  },
+  "ghLoginHint": {
+    "message": "لا حاجة لنسخ رمز. اترك المستودع فارغًا لإنشاء مستودع خاص."
+  },
+  "ghLoginCode": {
+    "message": "أدخل هذا الرمز على GitHub:"
+  },
+  "ghLoginOpen": {
+    "message": "انسخ الرمز وافتح GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "في انتظار الموافقة على GitHub…"
+  },
+  "ghLoginDone": {
+    "message": "تم تسجيل الدخول باسم $1"
+  },
+  "linkHaveCode": {
+    "message": "لدي رمز ربط"
+  },
+  "linkSetupSub": {
+    "message": "اتصل بالخزنة نفسها الموجودة على جهازك الآخر."
+  },
+  "linkCodeLabel": {
+    "message": "رمز الربط"
+  },
+  "linkCodeHint": {
+    "message": "على جهاز مُعد: الإعدادات ← ربط جهاز جديد"
+  },
+  "linkOpen": {
+    "message": "فتح الرمز"
+  },
+  "linkInvalid": {
+    "message": "هذا ليس رمز ربط صالحًا."
+  },
+  "linkWrongPassword": {
+    "message": "كلمة المرور الرئيسية غير صحيحة."
+  },
+  "linkTitle": {
+    "message": "ربط جهاز جديد"
+  },
+  "linkDesc": {
+    "message": "اضبط جهازًا آخر بهذه الخزنة دون إنشاء رمز وصول جديد. الرمز مشفّر بكلمة مرورك الرئيسية."
+  },
+  "linkShow": {
+    "message": "إظهار الرمز"
+  },
+  "linkShownHint": {
+    "message": "امسحه بتطبيق الهاتف أو الصق الرمز على الجهاز الآخر. من يحصل عليه سيظل بحاجة إلى كلمة مرورك الرئيسية."
+  },
+  "linkHide": {
+    "message": "إخفاء"
+  },
+  "linkCopy": {
+    "message": "نسخ الرمز"
+  },
+  "linkLocalVault": {
+    "message": "هذه الخزنة مخزنة على هذا الجهاز فقط، فلا يوجد ما يُربط."
   }
 }

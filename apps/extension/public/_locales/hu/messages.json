@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "Bejelentkezés GitHubbal"
+  },
+  "ghLoginHint": {
+    "message": "Nem kell tokent másolni. Hagyd üresen a tárolót, és létrejön egy privát."
+  },
+  "ghLoginCode": {
+    "message": "Írd be ezt a kódot a GitHubon:"
+  },
+  "ghLoginOpen": {
+    "message": "Kód másolása és GitHub megnyitása"
+  },
+  "ghLoginWaiting": {
+    "message": "Várakozás a GitHub-jóváhagyásra…"
+  },
+  "ghLoginDone": {
+    "message": "Bejelentkezve: $1"
+  },
+  "linkHaveCode": {
+    "message": "Van összekapcsolási kódom"
+  },
+  "linkSetupSub": {
+    "message": "Csatlakozz ugyanahhoz a széfhez, mint a másik eszközödön."
+  },
+  "linkCodeLabel": {
+    "message": "Összekapcsolási kód"
+  },
+  "linkCodeHint": {
+    "message": "Egy beállított eszközön: Beállítások → Új eszköz összekapcsolása"
+  },
+  "linkOpen": {
+    "message": "Kód megnyitása"
+  },
+  "linkInvalid": {
+    "message": "Ez nem érvényes összekapcsolási kód."
+  },
+  "linkWrongPassword": {
+    "message": "Hibás mesterjelszó."
+  },
+  "linkTitle": {
+    "message": "Új eszköz összekapcsolása"
+  },
+  "linkDesc": {
+    "message": "Állíts be egy másik eszközt ezzel a széffel új token nélkül. A kód a mesterjelszavaddal van titkosítva."
+  },
+  "linkShow": {
+    "message": "Kód megjelenítése"
+  },
+  "linkShownHint": {
+    "message": "Olvasd be a telefonos alkalmazással, vagy illeszd be a kódot a másik eszközön. Akinél ott van, annak is kell a mesterjelszavad."
+  },
+  "linkHide": {
+    "message": "Elrejtés"
+  },
+  "linkCopy": {
+    "message": "Kód másolása"
+  },
+  "linkLocalVault": {
+    "message": "Ez a széf csak ezen az eszközön van, így nincs mit összekapcsolni."
   }
 }

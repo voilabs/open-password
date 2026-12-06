@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "Pierakstīties ar GitHub"
+  },
+  "ghLoginHint": {
+    "message": "Nav jākopē marķieris. Atstājiet repozitoriju tukšu, lai izveidotu privātu."
+  },
+  "ghLoginCode": {
+    "message": "Ievadiet šo kodu GitHub:"
+  },
+  "ghLoginOpen": {
+    "message": "Kopēt kodu un atvērt GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "Gaida apstiprinājumu GitHub…"
+  },
+  "ghLoginDone": {
+    "message": "Pierakstījies kā $1"
+  },
+  "linkHaveCode": {
+    "message": "Man ir sasaistes kods"
+  },
+  "linkSetupSub": {
+    "message": "Pievienojieties tai pašai glabātavai kā otrā ierīcē."
+  },
+  "linkCodeLabel": {
+    "message": "Sasaistes kods"
+  },
+  "linkCodeHint": {
+    "message": "Iestatītā ierīcē: Iestatījumi → Sasaistīt jaunu ierīci"
+  },
+  "linkOpen": {
+    "message": "Atvērt kodu"
+  },
+  "linkInvalid": {
+    "message": "Šis nav derīgs sasaistes kods."
+  },
+  "linkWrongPassword": {
+    "message": "Nepareiza galvenā parole."
+  },
+  "linkTitle": {
+    "message": "Sasaistīt jaunu ierīci"
+  },
+  "linkDesc": {
+    "message": "Iestatiet citu ierīci ar šo glabātavu, neveidojot jaunu marķieri. Kods ir šifrēts ar jūsu galveno paroli."
+  },
+  "linkShow": {
+    "message": "Rādīt kodu"
+  },
+  "linkShownHint": {
+    "message": "Noskenējiet to ar tālruņa lietotni vai ielīmējiet kodu otrā ierīcē. Tam, kam tas ir, joprojām vajag jūsu galveno paroli."
+  },
+  "linkHide": {
+    "message": "Paslēpt"
+  },
+  "linkCopy": {
+    "message": "Kopēt kodu"
+  },
+  "linkLocalVault": {
+    "message": "Šī glabātava ir tikai šajā ierīcē, tāpēc nav ko sasaistīt."
   }
 }

@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "GitHub ಮೂಲಕ ಸೈನ್ ಇನ್ ಮಾಡಿ"
+  },
+  "ghLoginHint": {
+    "message": "ಯಾವುದೇ ಟೋಕನ್ ನಕಲಿಸಬೇಕಿಲ್ಲ. ಖಾಸಗಿ ರೆಪೊಸಿಟರಿ ರಚಿಸಲು ರೆಪೊಸಿಟರಿಯನ್ನು ಖಾಲಿ ಬಿಡಿ."
+  },
+  "ghLoginCode": {
+    "message": "ಈ ಕೋಡ್ ಅನ್ನು GitHub ನಲ್ಲಿ ನಮೂದಿಸಿ:"
+  },
+  "ghLoginOpen": {
+    "message": "ಕೋಡ್ ನಕಲಿಸಿ ಮತ್ತು GitHub ತೆರೆಯಿರಿ"
+  },
+  "ghLoginWaiting": {
+    "message": "GitHub ನಲ್ಲಿ ಅನುಮೋದನೆಗಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ…"
+  },
+  "ghLoginDone": {
+    "message": "$1 ಆಗಿ ಸೈನ್ ಇನ್ ಆಗಿದೆ"
+  },
+  "linkHaveCode": {
+    "message": "ನನ್ನ ಬಳಿ ಲಿಂಕ್ ಕೋಡ್ ಇದೆ"
+  },
+  "linkSetupSub": {
+    "message": "ನಿಮ್ಮ ಇನ್ನೊಂದು ಸಾಧನದಲ್ಲಿರುವ ಅದೇ ವಾಲ್ಟ್‌ಗೆ ಸಂಪರ್ಕಿಸಿ."
+  },
+  "linkCodeLabel": {
+    "message": "ಲಿಂಕ್ ಕೋಡ್"
+  },
+  "linkCodeHint": {
+    "message": "ಹೊಂದಿಸಿದ ಸಾಧನದಲ್ಲಿ: ಸೆಟ್ಟಿಂಗ್‌ಗಳು → ಹೊಸ ಸಾಧನವನ್ನು ಲಿಂಕ್ ಮಾಡಿ"
+  },
+  "linkOpen": {
+    "message": "ಕೋಡ್ ತೆರೆಯಿರಿ"
+  },
+  "linkInvalid": {
+    "message": "ಇದು ಮಾನ್ಯ ಲಿಂಕ್ ಕೋಡ್ ಅಲ್ಲ."
+  },
+  "linkWrongPassword": {
+    "message": "ತಪ್ಪು ಮಾಸ್ಟರ್ ಪಾಸ್‌ವರ್ಡ್."
+  },
+  "linkTitle": {
+    "message": "ಹೊಸ ಸಾಧನವನ್ನು ಲಿಂಕ್ ಮಾಡಿ"
+  },
+  "linkDesc": {
+    "message": "ಹೊಸ ಟೋಕನ್ ರಚಿಸದೆ ಇನ್ನೊಂದು ಸಾಧನವನ್ನು ಈ ವಾಲ್ಟ್‌ನೊಂದಿಗೆ ಹೊಂದಿಸಿ. ಕೋಡ್ ನಿಮ್ಮ ಮಾಸ್ಟರ್ ಪಾಸ್‌ವರ್ಡ್‌ನಿಂದ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಆಗಿದೆ."
+  },
+  "linkShow": {
+    "message": "ಕೋಡ್ ತೋರಿಸಿ"
+  },
+  "linkShownHint": {
+    "message": "ಫೋನ್ ಆ್ಯಪ್‌ನಿಂದ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ ಅಥವಾ ಇನ್ನೊಂದು ಸಾಧನದಲ್ಲಿ ಕೋಡ್ ಅಂಟಿಸಿ. ಅದನ್ನು ಹೊಂದಿರುವವರಿಗೂ ನಿಮ್ಮ ಮಾಸ್ಟರ್ ಪಾಸ್‌ವರ್ಡ್ ಬೇಕು."
+  },
+  "linkHide": {
+    "message": "ಮರೆಮಾಡಿ"
+  },
+  "linkCopy": {
+    "message": "ಕೋಡ್ ನಕಲಿಸಿ"
+  },
+  "linkLocalVault": {
+    "message": "ಈ ವಾಲ್ಟ್ ಈ ಸಾಧನದಲ್ಲಿ ಮಾತ್ರ ಇದೆ, ಆದ್ದರಿಂದ ಲಿಂಕ್ ಮಾಡಲು ಏನೂ ಇಲ್ಲ."
   }
 }

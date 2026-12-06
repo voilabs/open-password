@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "GitHub తో సైన్ ఇన్ చేయండి"
+  },
+  "ghLoginHint": {
+    "message": "టోకెన్ కాపీ చేయాల్సిన అవసరం లేదు. ప్రైవేట్ రిపోజిటరీ సృష్టించడానికి రిపోజిటరీని ఖాళీగా వదిలేయండి."
+  },
+  "ghLoginCode": {
+    "message": "ఈ కోడ్‌ను GitHub లో నమోదు చేయండి:"
+  },
+  "ghLoginOpen": {
+    "message": "కోడ్ కాపీ చేసి GitHub తెరవండి"
+  },
+  "ghLoginWaiting": {
+    "message": "GitHub లో ఆమోదం కోసం వేచి ఉంది…"
+  },
+  "ghLoginDone": {
+    "message": "$1 గా సైన్ ఇన్ అయ్యారు"
+  },
+  "linkHaveCode": {
+    "message": "నా దగ్గర లింక్ కోడ్ ఉంది"
+  },
+  "linkSetupSub": {
+    "message": "మీ ఇతర పరికరంలోని అదే వాల్ట్‌కు కనెక్ట్ అవ్వండి."
+  },
+  "linkCodeLabel": {
+    "message": "లింక్ కోడ్"
+  },
+  "linkCodeHint": {
+    "message": "సెటప్ చేసిన పరికరంలో: సెట్టింగ్‌లు → కొత్త పరికరాన్ని లింక్ చేయండి"
+  },
+  "linkOpen": {
+    "message": "కోడ్ తెరవండి"
+  },
+  "linkInvalid": {
+    "message": "ఇది చెల్లుబాటు అయ్యే లింక్ కోడ్ కాదు."
+  },
+  "linkWrongPassword": {
+    "message": "తప్పు మాస్టర్ పాస్‌వర్డ్."
+  },
+  "linkTitle": {
+    "message": "కొత్త పరికరాన్ని లింక్ చేయండి"
+  },
+  "linkDesc": {
+    "message": "కొత్త టోకెన్ సృష్టించకుండా మరో పరికరాన్ని ఈ వాల్ట్‌తో సెటప్ చేయండి. కోడ్ మీ మాస్టర్ పాస్‌వర్డ్‌తో ఎన్‌క్రిప్ట్ చేయబడింది."
+  },
+  "linkShow": {
+    "message": "కోడ్ చూపించు"
+  },
+  "linkShownHint": {
+    "message": "ఫోన్ యాప్‌తో స్కాన్ చేయండి లేదా ఇతర పరికరంలో కోడ్ అతికించండి. అది ఉన్నవారికీ మీ మాస్టర్ పాస్‌వర్డ్ కావాలి."
+  },
+  "linkHide": {
+    "message": "దాచు"
+  },
+  "linkCopy": {
+    "message": "కోడ్ కాపీ చేయండి"
+  },
+  "linkLocalVault": {
+    "message": "ఈ వాల్ట్ ఈ పరికరంలో మాత్రమే ఉంది, కాబట్టి లింక్ చేయడానికి ఏమీ లేదు."
   }
 }

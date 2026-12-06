@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "Prihlásiť sa cez GitHub"
+  },
+  "ghLoginHint": {
+    "message": "Žiadny token na kopírovanie. Nechaj repozitár prázdny a vytvorí sa súkromný."
+  },
+  "ghLoginCode": {
+    "message": "Zadaj tento kód na GitHube:"
+  },
+  "ghLoginOpen": {
+    "message": "Skopírovať kód a otvoriť GitHub"
+  },
+  "ghLoginWaiting": {
+    "message": "Čaká sa na schválenie na GitHube…"
+  },
+  "ghLoginDone": {
+    "message": "Prihlásený ako $1"
+  },
+  "linkHaveCode": {
+    "message": "Mám prepojovací kód"
+  },
+  "linkSetupSub": {
+    "message": "Pripoj sa k rovnakému trezoru ako na druhom zariadení."
+  },
+  "linkCodeLabel": {
+    "message": "Prepojovací kód"
+  },
+  "linkCodeHint": {
+    "message": "Na nastavenom zariadení: Nastavenia → Prepojiť nové zariadenie"
+  },
+  "linkOpen": {
+    "message": "Otvoriť kód"
+  },
+  "linkInvalid": {
+    "message": "Toto nie je platný prepojovací kód."
+  },
+  "linkWrongPassword": {
+    "message": "Nesprávne hlavné heslo."
+  },
+  "linkTitle": {
+    "message": "Prepojiť nové zariadenie"
+  },
+  "linkDesc": {
+    "message": "Nastav ďalšie zariadenie s týmto trezorom bez vytvárania nového tokenu. Kód je zašifrovaný tvojím hlavným heslom."
+  },
+  "linkShow": {
+    "message": "Zobraziť kód"
+  },
+  "linkShownHint": {
+    "message": "Naskenuj ho mobilnou aplikáciou alebo vlož kód na druhom zariadení. Kto ho má, stále potrebuje tvoje hlavné heslo."
+  },
+  "linkHide": {
+    "message": "Skryť"
+  },
+  "linkCopy": {
+    "message": "Kopírovať kód"
+  },
+  "linkLocalVault": {
+    "message": "Tento trezor je uložený len v tomto zariadení, nie je čo prepojiť."
   }
 }

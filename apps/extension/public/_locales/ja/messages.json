@@ -1152,5 +1152,65 @@
   },
   "errNoVaultHere": {
     "message": "There is no vault in this storage yet. Choose \"Create a new vault\", or create it in the Open Password desktop app with the \"A folder\" option."
+  },
+  "ghLoginButton": {
+    "message": "GitHub でサインイン"
+  },
+  "ghLoginHint": {
+    "message": "トークンのコピーは不要です。リポジトリを空欄にするとプライベートリポジトリが作成されます。"
+  },
+  "ghLoginCode": {
+    "message": "このコードを GitHub に入力してください："
+  },
+  "ghLoginOpen": {
+    "message": "コードをコピーして GitHub を開く"
+  },
+  "ghLoginWaiting": {
+    "message": "GitHub での承認を待っています…"
+  },
+  "ghLoginDone": {
+    "message": "$1 としてサインインしました"
+  },
+  "linkHaveCode": {
+    "message": "リンクコードを持っています"
+  },
+  "linkSetupSub": {
+    "message": "別のデバイスと同じ保管庫に接続します。"
+  },
+  "linkCodeLabel": {
+    "message": "リンクコード"
+  },
+  "linkCodeHint": {
+    "message": "設定済みのデバイスで：設定 → 新しいデバイスをリンク"
+  },
+  "linkOpen": {
+    "message": "コードを開く"
+  },
+  "linkInvalid": {
+    "message": "有効なリンクコードではありません。"
+  },
+  "linkWrongPassword": {
+    "message": "マスターパスワードが違います。"
+  },
+  "linkTitle": {
+    "message": "新しいデバイスをリンク"
+  },
+  "linkDesc": {
+    "message": "新しいトークンを作らずに、別のデバイスをこの保管庫で設定します。コードはマスターパスワードで暗号化されます。"
+  },
+  "linkShow": {
+    "message": "コードを表示"
+  },
+  "linkShownHint": {
+    "message": "スマホアプリでスキャンするか、別のデバイスにコードを貼り付けてください。コードを手に入れた人もマスターパスワードが必要です。"
+  },
+  "linkHide": {
+    "message": "隠す"
+  },
+  "linkCopy": {
+    "message": "コードをコピー"
+  },
+  "linkLocalVault": {
+    "message": "この保管庫はこのデバイスにしかないため、リンクするものがありません。"
   }
 }
