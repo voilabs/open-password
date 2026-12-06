@@ -20,12 +20,18 @@ export function useDesktopFile(): DesktopFile {
 
 export type Latest = { version: string; urls: Partial<Record<DesktopFile, string>> };
 const CACHE = "op.latest-release";
+const CACHE_TTL = 5 * 60 * 1000;
 let pending: Promise<Latest | null> | null = null;
 
 /* the latest GitHub release, asked once per visit (GitHub allows 60 unsigned requests an hour) */
 function fetchLatest(): Promise<Latest | null> {
   const cached = sessionStorage.getItem(CACHE);
-  if (cached) return Promise.resolve(JSON.parse(cached) as Latest);
+  if (cached) {
+    try {
+      const record = JSON.parse(cached) as { at: number; latest: Latest };
+      if (Date.now() - record.at < CACHE_TTL && record.latest?.version) return Promise.resolve(record.latest);
+    } catch { /* refetch an outdated cache entry */ }
+  }
   pending ??= fetch(LATEST_RELEASE_API, { headers: { Accept: "application/vnd.github+json" } })
     .then((r) => (r.ok ? r.json() : null))
     .then((r: { tag_name?: string; assets?: { name: string; browser_download_url: string }[] } | null) => {
@@ -36,10 +42,11 @@ function fetchLatest(): Promise<Latest | null> {
         if (a) urls[k] = a.browser_download_url;
       }
       const latest = { version: r.tag_name.replace(/^v/, ""), urls };
-      sessionStorage.setItem(CACHE, JSON.stringify(latest));
+      sessionStorage.setItem(CACHE, JSON.stringify({ at: Date.now(), latest }));
       return latest;
     })
-    .catch(() => null);
+    .catch(() => null)
+    .finally(() => { pending = null; });
   return pending;
 }
 

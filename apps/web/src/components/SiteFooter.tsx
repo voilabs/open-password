@@ -45,6 +45,7 @@ export function SiteFooter() {
           <span className="flex gap-6">
             <a href="/privacy" className="no-underline hover:text-ink">Privacy</a>
             <a href={lp("/blog")} className="no-underline hover:text-ink">{ui.common.blog}</a>
+            <a href={lp("/updates")} className="no-underline hover:text-ink">{locale === "tr" ? "Güncellemeler" : "Updates"}</a>
             <a href={lp("/faq")} className="no-underline hover:text-ink">{ui.common.faqLong}</a>
           </span>
         </div>
