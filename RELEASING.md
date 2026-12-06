@@ -6,7 +6,7 @@ The initial repository and release are **private previews**. Do not change repos
 
 ## Version lines
 
-Desktop, extension and CLI use `0.2.4`. Mobile uses `1.0.0` with independently incremented Android version codes. Keep each app's package metadata and native/extension manifest consistent when changing versions.
+Desktop, extension and CLI use `0.2.5`. Mobile uses `1.0.0` with independently incremented Android version codes. Keep each app's package metadata and native/extension manifest consistent when changing versions.
 
 ## Local checks and artifacts
 
@@ -34,7 +34,7 @@ Write the user-facing changes in `docs/releases/vX.Y.Z.md` before tagging a rele
 The **Release** workflow (`.github/workflows/release.yml`) runs when a `v*` tag is pushed, or by hand for an existing tag:
 
 1. Set the same version in `package.json`, `apps/extension/package.json`, `apps/extension/src/manifest.json`, `apps/desktop/package.json`, `apps/desktop/src-tauri/tauri.conf.json`, `apps/cli/package.json` and `VERSION` in `apps/desktop/src/commands.ts`. The workflow stops if the tag and these differ.
-2. Commit, then `git tag v0.2.4 && git push origin v0.2.4`.
+2. Commit, then `git tag v0.2.5 && git push origin v0.2.5`.
 3. The workflow runs the tests, keeps the release as a draft and attaches only the desktop installers: the Windows (`.exe`, `.msi`), Linux (`.AppImage`, `.deb`, `.rpm`) and macOS (Apple silicon and Intel `.dmg`) installers.
 4. When every installer is attached, the release is published as the latest. If a build fails it stays a draft. Re-running a tag that already has a release empties it first. Tags with a hyphen (`v0.3.0-beta.1`) are marked as pre-releases.
 5. The CLI is published to npm as `@voilabs/open-password` when the repository has an `NPM_TOKEN` secret (an npm automation token with publish rights to the `@voilabs` scope). Pre-release tags go to the `next` dist-tag. Without the secret the step is skipped.

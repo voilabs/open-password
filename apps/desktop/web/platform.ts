@@ -136,7 +136,7 @@ export async function native<R = void>(cmd: string, args?: Record<string, unknow
 
 /* the running app's version (package version outside Tauri, for the browser preview) */
 export async function appVersion(): Promise<string> {
-  if (!inTauri) return '0.2.4';
+  if (!inTauri) return '0.2.5';
   const { getVersion } = await import('@tauri-apps/api/app');
   return getVersion();
 }

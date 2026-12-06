@@ -203,7 +203,7 @@ fn handle(req: Request, root: &Path, token: &str, session_key: Option<&str>) {
 
     if method == Method::Get && path == "/health" {
         let body = format!(
-            "{{\"ok\":true,\"service\":\"open-password-desktop\",\"version\":\"0.2.4\",\"authRequired\":{},\"dir\":{}}}",
+            "{{\"ok\":true,\"service\":\"open-password-desktop\",\"version\":\"0.2.5\",\"authRequired\":{},\"dir\":{}}}",
             !token.is_empty(),
             serde_json::to_string(&root.to_string_lossy()).unwrap()
         );
