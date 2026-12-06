@@ -16,7 +16,7 @@ export default function Trash() {
         {trash.length === 0 ? <Muted>{t('empty')}</Muted> : null}
         {trash.map((e) => (
           <Pressable key={e.id} onPress={() => router.push({ pathname: '/entry/[id]', params: { id: e.id } })} style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-            <Avatar title={e.title} size={32} />
+            <Avatar title={e.title} url={e.urls[0]} icon={e.icon} size={32} />
             <View style={{ flex: 1 }}>
               <Text style={{ color: c.fg, fontWeight: '600' }}>{e.title}</Text>
               <Muted>{e.deletedAt ? new Date(e.deletedAt).toLocaleString() : ''}</Muted>

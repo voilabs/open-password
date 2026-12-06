@@ -28,6 +28,7 @@ import {
   type VaultMeta,
 } from './types';
 import { matchUrl, type MatchQuality } from './url';
+import { isEntryIcon, siteHost } from './site-icon';
 
 export class WrongPasswordError extends Error {
   constructor() {
@@ -66,6 +67,12 @@ function sanitizeInput(input: VaultEntryInput): VaultEntryInput {
     urls: input.urls.map((u) => u.trim()).filter(Boolean),
     tags: [...new Set(input.tags.map((t) => t.trim()).filter(Boolean))],
   };
+}
+
+/** The site's icon follows the entry until its main address moves to another site. */
+function keepIcon(prev: VaultEntry, next: VaultEntryInput): VaultEntryInput {
+  if (next.icon !== undefined || !prev.icon || siteHost(prev.urls[0]) !== siteHost(next.urls[0])) return next;
+  return { ...next, icon: prev.icon };
 }
 
 export class Vault {
@@ -235,7 +242,7 @@ export class Vault {
     const prev = this.#entries.get(id);
     if (!prev) throw new Error('Kayıt bulunamadı.');
     const ts = nowIso();
-    const clean = sanitizeInput(input);
+    const clean = keepIcon(prev, sanitizeInput(input));
     let passwordHistory = prev.passwordHistory;
     if (prev.password && prev.password !== clean.password) {
       passwordHistory = [{ password: prev.password, changedAt: ts }, ...(prev.passwordHistory ?? [])].slice(0, 10);
@@ -250,6 +257,20 @@ export class Vault {
     };
     await this.#persist(entry);
     return entry;
+  }
+
+  /**
+   * Saves (or clears) an entry's site icon. It is not an edit by the user, so `updatedAt` stays:
+   * lists sorted by change date do not move.
+   */
+  async setIcon(id: UUID, icon: string | null): Promise<void> {
+    this.#assertOpen();
+    const prev = this.#entries.get(id);
+    if (!prev) throw new Error('Kayıt bulunamadı.');
+    if (icon !== null && !isEntryIcon(icon)) throw new TypeError('Invalid icon.');
+    if ((prev.icon ?? null) === icon) return;
+    const { icon: _old, ...rest } = prev;
+    await this.#persist(icon === null ? rest : { ...rest, icon });
   }
 
   async trash(id: UUID): Promise<VaultEntry> {

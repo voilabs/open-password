@@ -15,6 +15,8 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useTheme } from '../lib/theme';
 import * as Haptics from 'expo-haptics';
 import { IconEye, IconEyeOff } from './icons';
+import Svg, { Path } from 'react-native-svg';
+import { brandIcon, inkOn, isEntryIcon } from '@core/site-icon';
 
 export const tap = () => { if (Platform.OS === 'ios') Haptics.selectionAsync().catch(() => {}); };
 
@@ -250,8 +252,27 @@ export function ToggleRow({ label, value, onChange, hint }: { label: string; val
 }
 
 /** brand.tsx Avatar: metal daire + baş harf. */
-export function Avatar({ title, size = 40 }: { title: string; size?: number }) {
+/** The icon the browser extension saved, else a bundled brand logo, else the first letter.
+    Nothing is fetched from the site. */
+export function Avatar({ title, url, icon, size = 40 }: { title: string; url?: string | undefined; icon?: string | undefined; size?: number }) {
   const { c } = useTheme();
+  const [broken, setBroken] = useState(false);
+  const radius = size * 0.28;
+  if (icon && !broken && isEntryIcon(icon)) {
+    return (
+      <View style={{ width: size, height: size, borderRadius: radius, backgroundColor: '#fff', borderWidth: StyleSheet.hairlineWidth, borderColor: c.line, alignItems: 'center', justifyContent: 'center' }}>
+        <Image source={{ uri: icon }} style={{ width: size * 0.58, height: size * 0.58 }} contentFit="contain" onError={() => setBroken(true)} />
+      </View>
+    );
+  }
+  const brand = brandIcon(url);
+  if (brand) {
+    return (
+      <View style={{ width: size, height: size, borderRadius: radius, backgroundColor: brand.color, alignItems: 'center', justifyContent: 'center' }}>
+        <Svg width={size * 0.56} height={size * 0.56} viewBox="0 0 24 24"><Path d={brand.path} fill={inkOn(brand.color)} /></Svg>
+      </View>
+    );
+  }
   const label = title.trim().replace(/^www\./, '');
   return (
     <View style={{ width: size, height: size, borderRadius: size * 0.28, backgroundColor: c.accentSoft, alignItems: 'center', justifyContent: 'center' }}>

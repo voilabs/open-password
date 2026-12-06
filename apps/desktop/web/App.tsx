@@ -2,6 +2,7 @@ import { TotpQr } from './TotpQr';
 import { ScreenQrCapture } from './ScreenQrCapture';
 import { QuickSave } from './QuickSave';
 import { LinkCodeFields, LinkDevice } from './DeviceLink';
+import { brandIcon, inkOn, isEntryIcon, siteHost } from '../../../src/core/site-icon';
 import { createLinkCode } from '../../../src/core/link';
 import { startAutoSync, type SyncState } from '../src/auto-sync';
 import brandLogo from './assets/logo.png';
@@ -435,7 +436,7 @@ function Workspace({ engine, session, records, onLock, onRecords, onShare, syncR
           {entries.length === 0 && <p className="muted center-text">{filter === 'trash' ? 'The trash is empty.' : q ? 'Nothing matches.' : 'No items yet. Press Ctrl+N.'}</p>}
           {entries.map((e) => (
             <button key={e.id} className={`item ${currentId === e.id ? 'on' : ''}`} onClick={() => setPane({ kind: 'view', id: e.id })}>
-              <Avatar title={e.title} />
+              <Avatar title={e.title} url={e.urls[0]} icon={e.icon} />
               <span className="item-text"><b>{e.title}</b><small>{e.username || e.email || e.urls[0] || 'No username'}</small></span>
               {e.totp && filter !== 'trash' && <TotpChip entry={e} onCopy={(c) => void copyText(c).then(() => say('2FA code copied'), (x) => say(errText(x)))} />}
               {e.favorite && <span className="star"><IStar size={14} filled /></span>}
@@ -518,7 +519,7 @@ function Detail({ entry, trashed, onEdit, onCopy, onFav, onTrash, onRestore, onP
     <div className={`pane ${compact ? 'compact' : ''}`}>
       {!compact && (
         <div className="hero">
-          <Avatar title={entry.title} big />
+          <Avatar title={entry.title} url={entry.urls[0]} icon={entry.icon} big />
           <div className="grow">
             <h2>{entry.title}</h2>
             <p className="muted small">{entry.urls[0] ? hostOf(entry.urls[0]) : t('noWebsite')}</p>
@@ -638,10 +639,11 @@ function Editor({ entry, onCancel, onSave }: { entry?: VaultEntry; onCancel: () 
       await onSave({ ...rest, title: title.trim() || t('untitled'), username, email, password, urls: urls.split('\n').map((u) => u.trim()).filter(Boolean), notes, tags: tags.split(',').map((x) => x.trim()).filter(Boolean), ...(code ? { totp: code } : {}) });
     } catch (x) { setErr(errText(x)); setBusy(false); }
   };
+  const firstUrl = urls.split(/\r?\n/)[0]?.trim();
   return (
     <form className="pane" onSubmit={(e) => void submit(e)}>
       <div className="hero">
-        <Avatar title={title || '?'} big />
+        <Avatar title={title || '?'} url={firstUrl} icon={entry && siteHost(entry.urls[0]) === siteHost(firstUrl) ? entry.icon : undefined} big />
         <input className="titleinput grow" autoFocus placeholder={t('title')} value={title} onChange={(e) => setTitle(e.target.value)} />
         <button type="button" className="btn ghost sm" onClick={onCancel}>{t('cancel')}</button>
         <button className="btn primary sm" disabled={busy}>{busy ? t('saving') : t('save')}</button>
@@ -712,7 +714,7 @@ function Health({ entries, onOpen }: { entries: VaultEntry[]; onOpen: (id: strin
   const t = useT();
   const list = (title: string, items: VaultEntry[]) => items.length > 0 && (
     <div className="group"><div className="ghead">{title} <em>{items.length}</em></div>
-      {items.map((e) => <button key={e.id} className="item flat" onClick={() => onOpen(e.id)}><Avatar title={e.title} /><span className="item-text"><b>{e.title}</b><small>{e.username || e.email}</small></span></button>)}
+      {items.map((e) => <button key={e.id} className="item flat" onClick={() => onOpen(e.id)}><Avatar title={e.title} url={e.urls[0]} icon={e.icon} /><span className="item-text"><b>{e.title}</b><small>{e.username || e.email}</small></span></button>)}
     </div>
   );
   return (
@@ -989,7 +991,7 @@ function Mini({ session, vaults, onLock, onShare, onRemoveVault, syncState, link
       ) : detailEntry ? (
         <>
           <button className="mobile-back" onClick={goBack}><IBack size={16}/>{t('allItems')}</button>
-          <div className="entryhead"><Avatar title={detailEntry.title} big/><b>{detailEntry.title}</b></div>
+          <div className="entryhead"><Avatar title={detailEntry.title} url={detailEntry.urls[0]} icon={detailEntry.icon} big/><b>{detailEntry.title}</b></div>
           <Detail entry={detailEntry} trashed={filter === 'trash'} compact onCopy={(text,label) => void copy(text,label)}/>
           <div className="mini-actions">
             {filter === 'trash' ? (
@@ -1006,7 +1008,7 @@ function Mini({ session, vaults, onLock, onShare, onRemoveVault, syncState, link
           </div>
         </>
       ) : (
-        <div className="rows" data-rev={rev}>{entries.map(e => <div className="quick-item" key={e.id}><button className="quick-item-open" onClick={() => openDetail(e.id)}><Avatar title={e.title}/><span><b>{e.title}</b><small>{e.username || e.email || e.urls[0] || t('login')}</small></span></button>{e.totp && filter !== 'trash' && <TotpChip entry={e} onCopy={(c) => void copy(c, t('twoFaCode'))} />}{e.password && filter !== 'trash' && !(filter === 'totp' && e.totp) && <button className="iconbtn" aria-label={t('copyPasswordFor', { title: e.title })} onClick={() => void copy(e.password, t('password'))}><ICopy size={17}/></button>}</div>)}{!entries.length && <p className="center-text muted">{query ? t('noMatches') : filter === 'trash' ? t('trashEmpty') : t('noItems')}</p>}</div>
+        <div className="rows" data-rev={rev}>{entries.map(e => <div className="quick-item" key={e.id}><button className="quick-item-open" onClick={() => openDetail(e.id)}><Avatar title={e.title} url={e.urls[0]} icon={e.icon}/><span><b>{e.title}</b><small>{e.username || e.email || e.urls[0] || t('login')}</small></span></button>{e.totp && filter !== 'trash' && <TotpChip entry={e} onCopy={(c) => void copy(c, t('twoFaCode'))} />}{e.password && filter !== 'trash' && !(filter === 'totp' && e.totp) && <button className="iconbtn" aria-label={t('copyPasswordFor', { title: e.title })} onClick={() => void copy(e.password, t('password'))}><ICopy size={17}/></button>}</div>)}{!entries.length && <p className="center-text muted">{query ? t('noMatches') : filter === 'trash' ? t('trashEmpty') : t('noItems')}</p>}</div>
       ))}
       {tab === 'generator' && <Generator onCopy={text => void copy(text, t('password'))}/>}
       {tab === 'security' && <Health entries={all} onOpen={id => { setTab('vault'); openDetail(id); }}/>}
@@ -1028,11 +1030,18 @@ function Toggle({ on, onChange, disabled }: { on: boolean; onChange: (v: boolean
   return <button type="button" role="switch" aria-checked={on} disabled={disabled} className={`toggle ${on ? 'on' : ''}`} onClick={() => onChange(!on)}><i /></button>;
 }
 
-function Avatar({ title, big }: { title: string; big?: boolean }) {
+/* the icon the extension saved, else a bundled brand logo, else the first letter; never a request to the site */
+function Avatar({ title, url, icon, big }: { title: string; url?: string | undefined; icon?: string | undefined; big?: boolean }) {
+  const [broken, setBroken] = useState(false);
+  if (icon && !broken && isEntryIcon(icon)) {
+    return <span className={`avatar site ${big ? 'big' : ''}`}><img src={icon} alt="" draggable={false} onError={() => setBroken(true)} /></span>;
+  }
+  const brand = brandIcon(url);
+  if (brand) {
+    return <span className={`avatar brand ${big ? 'big' : ''}`} style={{ background: brand.color, color: inkOn(brand.color) }}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={brand.path} fill="currentColor" /></svg></span>;
+  }
   const ch = (title.trim()[0] ?? '?').toUpperCase();
-  let h = 0;
-  for (const c of title) h = (h * 31 + c.charCodeAt(0)) % 360;
-  return <span className={`avatar ${big ? 'big' : ''}`} style={{ ['--h' as string]: h }}>{ch}</span>;
+  return <span className={`avatar ${big ? 'big' : ''}`}>{ch}</span>;
 }
 
 // Canonical brand artwork, copied from apps/web/public/logo.png for offline packaging.

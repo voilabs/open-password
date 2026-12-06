@@ -54,6 +54,7 @@ import {
   type VaultRef,
 } from '../shared/messages';
 import { createLinkCode } from '@core/link';
+import { captureSiteIcons } from './site-icons';
 import contentScriptPath from '../content/content.ts?script';
 import qrPickerPath from '../content/qr-picker.ts?script';
 import { bitmapFromDataUrl, decodeQr } from '../shared/qr';
@@ -584,10 +585,12 @@ async function touch(): Promise<void> {
 }
 
 async function backgroundSync(): Promise<void> {
-  for (const o of others.values()) void o.sync().catch(() => undefined);
+  const icons = (await getPrefs()).showFavicons;
+  for (const o of others.values()) void (icons ? captureSiteIcons(o) : Promise.resolve()).then(() => o.sync()).catch(() => undefined);
   const v = await getVault();
   if (!v) return;
   try {
+    if (icons) await captureSiteIcons(v); // goes up with this sync
     await v.sync();
     void refreshPasskeyIndex(v); // başka cihazdan gelen kayıtlar
     await vlocal.set(K.lastSync, new Date().toISOString());

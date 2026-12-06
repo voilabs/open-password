@@ -74,6 +74,8 @@ export interface VaultEntry {
   readonly tags: readonly string[];
   readonly customFields: readonly CustomField[];
   readonly favorite: boolean;
+  /** Site icon as a small image data URL, saved by the browser extension from Chrome's favicon cache. */
+  readonly icon?: string;
   readonly passwordHistory?: readonly PasswordHistoryItem[];
   readonly deletedAt?: ISODateString;
   readonly createdAt: ISODateString;
