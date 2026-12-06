@@ -106,7 +106,7 @@ export default function VaultList() {
               borderBottomLeftRadius: index === list.length - 1 ? 26 : 6, borderBottomRightRadius: index === list.length - 1 ? 26 : 6,
             })}
           >
-            <Avatar title={item.title} />
+            <Avatar title={item.title} url={item.urls[0]} icon={item.icon} />
             <View style={{ flex: 1 }}>
               <Text numberOfLines={1} style={{ color: c.fg, fontWeight: '600', fontSize: 17 }}>
                 {item.title}

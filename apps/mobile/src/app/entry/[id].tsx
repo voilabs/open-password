@@ -61,7 +61,7 @@ export default function EntryDetail() {
   return (
     <Screen>
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-        <Avatar title={e.title} size={52} />
+        <Avatar title={e.title} url={e.urls[0]} icon={e.icon} size={52} />
         <View style={{ flex: 1, gap: 2 }}>
           <H>{e.title}</H>
           {vaults.length > 1 && vault ? (

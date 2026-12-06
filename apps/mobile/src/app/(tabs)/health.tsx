@@ -13,7 +13,7 @@ function EntryLine({ e, note }: { e: VaultEntry; note?: string }) {
   const { c } = useTheme();
   return (
     <Pressable onPress={() => router.push({ pathname: '/entry/[id]', params: { id: e.id } })} style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-      <Avatar title={e.title} size={32} />
+      <Avatar title={e.title} url={e.urls[0]} icon={e.icon} size={32} />
       <View style={{ flex: 1 }}>
         <Text style={{ color: c.fg, fontWeight: '600' }}>{e.title}</Text>
         {note ? <Muted>{note}</Muted> : null}
