@@ -2,18 +2,19 @@ export const REPOSITORY_URL = "https://github.com/voilabs/open-password";
 export const REPOSITORY_API = "https://api.github.com/repos/voilabs/open-password";
 
 /* The desktop installers. The page asks GitHub for the latest release when it opens, so new
-   releases need no change here; these values are only the fallback until that answer arrives. */
-export const DESKTOP_VERSION = "0.2.1";
+   releases need no change here. Until that answer arrives, or when there is no published release,
+   the button opens the latest release's page instead of guessing a file that may not exist. */
+export const DESKTOP_VERSION = "0.2.2";
 export const LATEST_RELEASE_API = "https://api.github.com/repos/voilabs/open-password/releases/latest";
-const asset = (file: string) => `${REPOSITORY_URL}/releases/download/v${DESKTOP_VERSION}/${file}`;
+const FALLBACK = `${REPOSITORY_URL}/releases/latest`;
 
 /* each system's installer, and how to recognise it among a release's files */
 export const DESKTOP_FILES = {
-  windows: { name: "Windows", ext: ".exe", match: /-setup\.exe$/, url: asset(`Open.Password_${DESKTOP_VERSION}_x64-setup.exe`) },
-  macArm: { name: "Mac, Apple silicon", ext: ".dmg", match: /_aarch64\.dmg$/, url: asset(`Open.Password_${DESKTOP_VERSION}_aarch64.dmg`) },
-  macIntel: { name: "Mac, Intel", ext: ".dmg", match: /_x64\.dmg$/, url: asset(`Open.Password_${DESKTOP_VERSION}_x64.dmg`) },
-  appImage: { name: "Linux", ext: "AppImage", match: /\.AppImage$/, url: asset(`Open.Password_${DESKTOP_VERSION}_amd64.AppImage`) },
-  deb: { name: "Linux", ext: "deb", match: /\.deb$/, url: asset(`Open.Password_${DESKTOP_VERSION}_amd64.deb`) },
+  windows: { name: "Windows", ext: ".exe", match: /-setup\.exe$/, url: FALLBACK },
+  macArm: { name: "Mac, Apple silicon", ext: ".dmg", match: /_aarch64\.dmg$/, url: FALLBACK },
+  macIntel: { name: "Mac, Intel", ext: ".dmg", match: /_x64\.dmg$/, url: FALLBACK },
+  appImage: { name: "Linux", ext: "AppImage", match: /\.AppImage$/, url: FALLBACK },
+  deb: { name: "Linux", ext: "deb", match: /\.deb$/, url: FALLBACK },
 } as const;
 export type DesktopFile = keyof typeof DESKTOP_FILES;
 
