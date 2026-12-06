@@ -1,6 +1,6 @@
 {
   "name": "@open-password/extension",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "private": true,
   "description": "Open Password browser extension for Chrome, Edge and Brave.",
   "license": "MIT",

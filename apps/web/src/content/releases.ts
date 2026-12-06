@@ -8,7 +8,7 @@ export type Release = {
 export const RELEASES: Release[] = [
   {
     version: "0.2.4",
-    status: "upcoming",
+    status: "published",
     en: {
       title: "More ways to bring your passkeys",
       summary: "Passkey migration is expanding across Open Password apps. Availability may differ by platform.",
