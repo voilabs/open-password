@@ -7,6 +7,28 @@ export type Release = {
 
 export const RELEASES: Release[] = [
   {
+    version: "0.2.7",
+    status: "published",
+    en: {
+      title: "Icons, privately",
+      summary: "Site icons everywhere, and desktop updates that install themselves.",
+      changes: [
+        "Desktop and phone show site icons without contacting the site: the icon the extension saves from Chrome's favicon cache, or a built-in logo for popular sites.",
+        "On Windows, updates install in place: a ring shows the download, then the app restarts on the new version.",
+        "The update banner can start the update itself.",
+      ],
+    },
+    tr: {
+      title: "İkonlar, gizlilikle",
+      summary: "Her yerde site ikonları ve kendi kendine kurulan masaüstü güncellemeleri.",
+      changes: [
+        "Masaüstü ve telefon, siteye istek atmadan site ikonlarını gösterir: eklentinin Chrome'un favicon önbelleğinden kaydettiği ikon ya da popüler siteler için yerleşik logo.",
+        "Windows'ta güncellemeler yerinde kurulur: indirme bir halkayla görünür, sonra uygulama yeni sürümle yeniden açılır.",
+        "Güncelleme banner'ı güncellemeyi doğrudan başlatabilir.",
+      ],
+    },
+  },
+  {
     version: "0.2.6",
     status: "published",
     en: {
