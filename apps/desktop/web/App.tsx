@@ -19,7 +19,7 @@ import {
   appVersion, serverStatus, setServerEnabled, setAutoLockMinutes, setDesktopSession, windowAction, type ServerStatus, type ViewMode,
 } from './platform';
 import { useT, useI18n, tNow, LANGS, I18nProvider, type Lang, type LangPref, type T } from './i18n';
-import { checkForUpdate, dismiss, installUpdate, isDismissed, startUpdateChecks, useUpdate } from './update';
+import { checkForUpdate, dismiss, installUpdate, isDismissed, startUpdateChecks, useUpdate, type Install } from './update';
 import { IBack, IClock, ICopy, IEdit, IEye, IFolder, IGear, IGlobe, IKey, ILock, IPlus, IPower, ISearch, IShield, IStar, ISync, ITrash, IWand } from './icons';
 
 type Filter = 'all' | 'favorites' | 'totp' | 'trash';
@@ -851,27 +851,44 @@ function Settings({ onCopy, onRemoveVault, current, vaults, onShare, onImport, l
   );
 }
 
+/* a ring that fills with the download, then spins while the update installs */
+function ProgressRing({ install, size = 18 }: { install: NonNullable<Install>; size?: number }) {
+  const r = 7, c = 2 * Math.PI * r;
+  const p = install.phase === 'download' && install.progress !== null ? install.progress : null;
+  return (
+    <svg className={'pring' + (p === null ? ' spin' : '')} width={size} height={size} viewBox="0 0 18 18" aria-hidden="true">
+      <circle cx="9" cy="9" r={r} className="pring-track" />
+      <circle cx="9" cy="9" r={r} className="pring-fill" strokeDasharray={c} strokeDashoffset={p === null ? c * 0.7 : c * (1 - p)} />
+    </svg>
+  );
+}
+
+function installLabel(t: ReturnType<typeof useT>, install: NonNullable<Install>): string {
+  if (install.phase === 'install') return t('updating');
+  return install.progress === null ? t('installing') : t('downloadingPct', { p: Math.round(install.progress * 100) });
+}
+
 /* the version, a check button, and the update when there is one; installs only on click */
 function UpdateCard({ version }: { version: string }) {
   const t = useT();
   const u = useUpdate();
-  const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState('');
   const [err, setErr] = useState('');
   const install = async (url: string) => {
-    setBusy(true); setErr(''); setMsg('');
-    try { const r = await installUpdate(url); setMsg(r === 'restart' ? '' : t('installStarted')); }
+    setErr(''); setMsg('');
+    try { const r = await installUpdate(url); if (r === 'opened') setMsg(t('installStarted')); }
     catch (x) { setErr(errText(x)); }
-    finally { setBusy(false); }
   };
   return (
     <>
       <div className="ghead2">{t('updates')}</div>
       <div className="group">
         <SetRow tile={['t-violet', <ISync />]} title={t('version', { v: version })}
-          sub={u.info ? t('updateAvailable', { v: u.info.version }) : u.checked ? t('upToDate') : ''}>
-          {u.info?.url
-            ? <button className="btn primary xs" disabled={busy} onClick={() => void install(u.info!.url!)}>{busy ? t('installing') : t('installUpdate')}</button>
+          sub={u.install ? installLabel(t, u.install) : u.info ? t('updateAvailable', { v: u.info.version }) : u.checked ? t('upToDate') : ''}>
+          {u.install
+            ? <ProgressRing install={u.install} size={22} />
+            : u.info?.url
+            ? <button className="btn primary xs" onClick={() => void install(u.info!.url!)}>{t('installUpdate')}</button>
             : <button className="btn ghost xs" disabled={u.checking || !inTauri} onClick={() => void checkForUpdate()}>{u.checking ? t('checking') : t('checkForUpdates')}</button>}
         </SetRow>
         {u.info && !u.info.url && <div className="kv"><span className="muted small">{t('noInstaller')}</span></div>}
@@ -881,18 +898,27 @@ function UpdateCard({ version }: { version: string }) {
   );
 }
 
-/* shown above the tray panel when a newer version is out; it only points to Settings */
+/* shown above the tray panel when a newer version is out; installs right there when it can */
 function UpdateBanner({ onOpen }: { onOpen: () => void }) {
   const t = useT();
   const u = useUpdate();
   const [, force] = useState(0);
+  if (u.install) {
+    return (
+      <div className="update-banner" role="status">
+        <ProgressRing install={u.install} />
+        <span className="grow"><b>{installLabel(t, u.install)}</b></span>
+      </div>
+    );
+  }
   if (!u.info || isDismissed(u.info.version)) return null;
   const v = u.info.version;
+  const url = u.info.url;
   return (
     <div className="update-banner" role="status">
       <ISync size={16} />
       <span className="grow"><b>{t('updateBanner', { v })}</b></span>
-      <button className="btn primary xs" onClick={onOpen}>{t('updateBannerAction')}</button>
+      <button className="btn primary xs" onClick={url ? () => void installUpdate(url).catch(onOpen) : onOpen}>{url ? t('updateNow') : t('updateBannerAction')}</button>
       <button className="iconbtn sm" aria-label={t('dismiss')} title={t('dismiss')} onClick={() => { dismiss(v); force((n) => n + 1); }}>×</button>
     </div>
   );
