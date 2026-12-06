@@ -1,10 +1,11 @@
 import { motion } from "motion/react";
 import type { ReactNode } from "react";
 import { EYE, Halftone } from "@/components/Halftone";
+import { useLatest } from "@/components/DownloadLinks";
 import { CountUp, EASE, Lines, Rule, Sq } from "@/components/Motion";
 import { SiteNav } from "@/components/SiteNav";
 import { SITE_LOCALES } from "@/content/locales";
-import { useLp, useUi } from "@/lib/i18n";
+import { useI18n, useLp, useUi } from "@/lib/i18n";
 
 const container = "mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-16";
 
@@ -19,6 +20,9 @@ const enter = (delay: number) => ({
 export function Hero() {
   const ui = useUi();
   const lp = useLp();
+  const { locale } = useI18n();
+  const latest = useLatest();
+  const updateAvailable = latest.version === "0.2.4";
   const h = ui.home;
   const facts: [ReactNode, string][] = [
     [<span key="a">AES-256</span>, h.facts[0]],
@@ -33,11 +37,20 @@ export function Hero() {
         <div className={`${container} relative flex min-h-[inherit] flex-col pb-16`}>
           {/* room for the fixed navbar */}
           <div aria-hidden="true" className="h-24 w-full flex-none" />
+          <motion.a
+            href={`${lp("/updates")}#v0.2.4`}
+            className="mt-8 inline-flex w-fit items-center gap-3 border border-ink/20 px-3 py-2 font-mono text-xs no-underline transition-colors hover:border-accent hover:text-accent"
+            {...enter(0.05)}
+          >
+            <span className="size-2 rounded-full bg-accent" aria-hidden="true" />
+            <span>v0.2.4 {updateAvailable ? (locale === "tr" ? "yayında" : "available") : (locale === "tr" ? "hazırlanıyor" : "in progress")}</span>
+            <span aria-hidden="true">↗</span>
+          </motion.a>
           <Lines
             as="h1"
             onLoad
             delay={0.1}
-            className="mt-10 text-[clamp(3.5rem,11.6vw,12.5rem)] font-medium leading-[0.86] tracking-[-0.055em]"
+            className="mt-8 text-[clamp(3.5rem,11.6vw,12.5rem)] font-medium leading-[0.86] tracking-[-0.055em]"
             lines={[h.heroLines[0], <span key="b" className="block text-right">{h.heroLines[1]}</span>]}
           />
           <Halftone dots={EYE} w={680} h={400} className="pointer-events-none mx-auto mt-10 max-w-[420px] lg:hidden" />

@@ -29,6 +29,8 @@ The manual **Desktop artifacts** workflow prepares cross-platform build artifact
 
 ## GitHub releases
 
+Write the user-facing changes in `docs/releases/vX.Y.Z.md` before tagging a release. The release workflow puts that note above the installer table. The website's `/updates` page is maintained in `apps/web/src/content/releases.ts`; keep its release status and summary in sync with the published tag.
+
 The **Release** workflow (`.github/workflows/release.yml`) runs when a `v*` tag is pushed, or by hand for an existing tag:
 
 1. Set the same version in `package.json`, `apps/extension/package.json`, `apps/extension/src/manifest.json`, `apps/desktop/package.json`, `apps/desktop/src-tauri/tauri.conf.json`, `apps/cli/package.json` and `VERSION` in `apps/desktop/src/commands.ts`. The workflow stops if the tag and these differ.

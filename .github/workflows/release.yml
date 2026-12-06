@@ -47,7 +47,13 @@ jobs:
       - name: Release notes
         run: |
           v="${TAG#v}"
-          cat > notes.md <<EOF
+          if [ -f "docs/releases/${TAG}.md" ]; then
+            cat "docs/releases/${TAG}.md" > notes.md
+            printf '\n---\n\n' >> notes.md
+          else
+            : > notes.md
+          fi
+          cat >> notes.md <<EOF
           Open Password ${v} for the desktop. Download the installer for your system below.
 
           | System | File |

@@ -1,0 +1,81 @@
+export type Release = {
+  version: string;
+  status: "published" | "upcoming";
+  en: { title: string; summary: string; changes: string[] };
+  tr: { title: string; summary: string; changes: string[] };
+};
+
+export const RELEASES: Release[] = [
+  {
+    version: "0.2.4",
+    status: "upcoming",
+    en: {
+      title: "More ways to bring your passkeys",
+      summary: "Passkey migration is expanding across Open Password apps. Availability may differ by platform.",
+      changes: [
+        "Import passkeys from Bitwarden, Proton Pass, KeePassXC and CXF exports.",
+        "The import flow also brings passwords, cards and identities into the same vault.",
+        "New migration guidance explains the supported passkey export formats.",
+      ],
+    },
+    tr: {
+      title: "Passkey'lerini taşımanın yeni yolları",
+      summary: "Passkey taşıma seçenekleri Open Password uygulamalarında genişliyor. Erişim durumu platforma göre değişebilir.",
+      changes: [
+        "Bitwarden, Proton Pass, KeePassXC ve CXF dışa aktarımlarından passkey içe aktarımı.",
+        "Aynı akışla şifre, kart ve kimlik bilgilerini kasaya taşıma.",
+        "Desteklenen passkey aktarım biçimleri için yeni geçiş rehberi.",
+      ],
+    },
+  },
+  {
+    version: "0.2.3",
+    status: "published",
+    en: {
+      title: "A clearer path into Open Password",
+      summary: "Import more of your data and find the right app for each device.",
+      changes: [
+        "Import passwords, passkeys, payment cards and identities from supported exports.",
+        "A new downloads page brings desktop installers, the browser extension and CLI together.",
+        "Migration guides and navigation make it easier to find setup instructions.",
+      ],
+    },
+    tr: {
+      title: "Open Password'a geçiş kolaylaştı",
+      summary: "Daha fazla verini taşı, cihazına uygun uygulamayı bul.",
+      changes: [
+        "Desteklenen dışa aktarımlardan şifre, passkey, ödeme kartı ve kimlik içe aktarımı.",
+        "Masaüstü yükleyicilerini, tarayıcı eklentisini ve CLI'ı birleştiren yeni indirme sayfası.",
+        "Kurulum adımlarını bulmayı kolaylaştıran geçiş rehberleri ve yenilenen gezinme.",
+      ],
+    },
+  },
+  {
+    version: "0.2.2",
+    status: "published",
+    en: {
+      title: "Desktop downloads restored",
+      summary: "A release packaging fix restores installer files in GitHub Releases.",
+      changes: ["Windows, macOS and Linux installers are attached to the release again.", "Desktop update checks now point to the working release files."],
+    },
+    tr: {
+      title: "Masaüstü indirmeleri geri geldi",
+      summary: "Paketleme düzeltmesi GitHub Releases'deki yükleyici dosyalarını geri getirdi.",
+      changes: ["Windows, macOS ve Linux yükleyicileri yeniden sürüme eklendi.", "Masaüstü güncelleme denetimi çalışan sürüm dosyalarına yönleniyor."],
+    },
+  },
+  {
+    version: "0.2.1",
+    status: "published",
+    en: {
+      title: "A simpler desktop vault",
+      summary: "Vault switching and settings are easier to use.",
+      changes: ["Switch between desktop vaults with fewer steps.", "Desktop settings were simplified.", "The website now shows the project's GitHub stars."],
+    },
+    tr: {
+      title: "Daha sade masaüstü kasası",
+      summary: "Kasa değiştirme ve ayarlar kolaylaştı.",
+      changes: ["Masaüstünde kasalar arasında daha az adımla geçiş.", "Masaüstü ayarlarının sadeleştirilmesi.", "Web sitesinde projenin GitHub yıldızlarının gösterilmesi."],
+    },
+  },
+];
