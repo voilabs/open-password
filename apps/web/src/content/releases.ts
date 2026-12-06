@@ -7,6 +7,28 @@ export type Release = {
 
 export const RELEASES: Release[] = [
   {
+    version: "0.2.5",
+    status: "published",
+    en: {
+      title: "One token, every device",
+      summary: "Set up another device with your synced vault without creating a new access token.",
+      changes: [
+        "Settings → Link a new device shows a code (and a QR code) for your other device.",
+        "The code is encrypted with your master password, so it is useless without it.",
+        "GitHub OAuth tokens are accepted as well as personal access tokens.",
+      ],
+    },
+    tr: {
+      title: "Tek token, tüm cihazlar",
+      summary: "Yeni erişim token'ı oluşturmadan başka bir cihazı eşitlenen kasana bağla.",
+      changes: [
+        "Ayarlar → Yeni cihaz bağla, diğer cihazın için bir kod (ve QR kodu) gösterir.",
+        "Kod ana parolanla şifrelenir; parola olmadan işe yaramaz.",
+        "Kişisel erişim token'larının yanında GitHub OAuth token'ları da kabul edilir.",
+      ],
+    },
+  },
+  {
     version: "0.2.4",
     status: "published",
     en: {
