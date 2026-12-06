@@ -5,6 +5,7 @@ import android.net.Uri
 import android.provider.Settings
 import android.view.autofill.AutofillManager
 import expo.modules.kotlin.exception.Exceptions
+import expo.modules.kotlin.functions.Coroutine
 import expo.modules.kotlin.modules.Module
 import expo.modules.kotlin.modules.ModuleDefinition
 
@@ -43,6 +44,12 @@ class OpAutofillModule : Module() {
       val intent = Intent(Settings.ACTION_REQUEST_SET_AUTOFILL_SERVICE, Uri.parse("package:${ctx.packageName}"))
         .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
       runCatching { ctx.startActivity(intent) }.isSuccess
+    }
+
+    // Credential transfer: Google Password Manager gibi bir sağlayıcıdan CXF JSON'u (vazgeçilirse null)
+    AsyncFunction("importCredentials") Coroutine { ->
+      val activity = appContext.currentActivity ?: throw Exceptions.MissingActivity()
+      OpCredentialTransfer.import(activity)
     }
   }
 }
