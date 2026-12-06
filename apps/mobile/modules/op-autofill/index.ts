@@ -24,6 +24,11 @@ interface NativeAutofill {
   /** Bekleyen aktarımı FIDO CXF JSON'u olarak verir; yoksa null. Tek kullanımlık. */
   takeCredentialExchange?(): Promise<string | null>;
   addListener?(event: 'onCredentialExchange', cb: () => void): { remove(): void };
+  /**
+   * Android credential transfer: sistem seçicisini açar, seçilen sağlayıcının (ör. Google Password Manager)
+   * verilerini FIDO CXF JSON'u olarak verir; vazgeçilirse null. Hata kodları: ERR_NO_EXPORTER, ERR_CREDENTIAL_TRANSFER.
+   */
+  importCredentials?(): Promise<string | null>;
 }
 
 /** Expo Go'da (yerel modül yok) null. */

@@ -8,7 +8,9 @@ import * as Sharing from 'expo-sharing';
 import { File, Paths } from 'expo-file-system';
 import Constants from 'expo-constants';
 import { storageLabel } from '@core/storage';
-import { exportVaultCsv, exportVaultJson, parseImportFile } from '@core/transfer';
+import { exportVaultCsv, exportVaultJson, parseImportFile, parseImportText } from '@core/transfer';
+import type { VaultEntryInput } from '@core/types';
+import { OpAutofill } from '../../../modules/op-autofill';
 import { IconChevronDown, IconClock, IconCopy, IconExternal, IconGlobe, IconInbox, IconKey, IconLock, IconNote, IconRefresh, IconSearch, IconSparkles, IconTrash, IconUser } from '../../ui/icons';
 import { NavItem, PickItem, SwitchItem } from '../../ui/SettingsRow';
 import { LargeTitle, Group, Label, Logo, Muted, Screen, VaultDot } from '../../ui/kit';
@@ -69,12 +71,31 @@ export default function Settings() {
     try {
       const f = new File(res.assets[0].uri);
       const items = await parseImportFile(await f.bytes());
-      for (const it of items) await s.add(it);
       if (f.exists) f.delete();
-      appAlert(t('importExport'), `${items.length} ${t('imported')}`);
+      await addImported(items);
     } catch (e) {
       if ((e as Error).name === 'BioCancelledError') return; // kullanıcı vazgeçti
       appAlert(t('error'), (e as Error).message);
+    }
+  };
+
+  const addImported = async (items: VaultEntryInput[]) => {
+    for (const it of items) await s.add(it);
+    const passkeys = items.reduce((n, i) => n + (i.passkeys?.length ?? 0), 0);
+    appAlert(t('importExport'), `${items.length} ${t('imported')}${passkeys ? ` · ${passkeys} passkey` : ''}`);
+  };
+
+  // Android credential transfer: Google Password Manager vb. passkey'leri yalnızca bu yolla verir
+  const canTransfer = Platform.OS === 'android' && !!OpAutofill?.importCredentials;
+  const doTransfer = async () => {
+    try {
+      const json = await OpAutofill?.importCredentials?.();
+      if (!json) return; // kullanıcı vazgeçti
+      await addImported(parseImportText(json));
+    } catch (e) {
+      if ((e as Error).name === 'BioCancelledError') return;
+      const code = (e as { code?: string }).code;
+      appAlert(t('error'), code === 'ERR_NO_EXPORTER' ? t('importNoExporter') : (e as Error).message);
     }
   };
 
@@ -143,6 +164,9 @@ export default function Settings() {
       <Label>{t('importExport')}</Label>
       <Group>
         <NavItem Icon={IconInbox} tint={P.green} label={t('importFile')} onPress={doImport} />
+        {canTransfer ? (
+          <NavItem Icon={IconKey} tint={P.violet} label={t('importFromApp')} hint={t('importFromAppDesc')} onPress={() => void doTransfer()} />
+        ) : null}
         <NavItem Icon={IconExternal} tint={P.blue} label={t('exportCsv')} onPress={() => doExport('csv')} />
         <NavItem Icon={IconNote} tint={P.teal} label={t('exportJson')} onPress={() => doExport('json')} />
         <NavItem Icon={IconTrash} tint={P.gray} label={t('trash')} value={String(s.trash.length)} onPress={() => router.push('/trash')} />

@@ -19,4 +19,7 @@ dependencies {
   implementation "androidx.appcompat:appcompat:1.7.1"
   implementation "androidx.fragment:fragment-ktx:1.8.9"
   implementation "androidx.biometric:biometric:1.1.0"
+  // Credential transfer (CXP): başka sağlayıcıdan passkey/şifre alma. Henüz beta.
+  implementation "androidx.credentials.providerevents:providerevents:1.0.0-beta01"
+  implementation "androidx.credentials.providerevents:providerevents-play-services:1.0.0-beta01"
 }
