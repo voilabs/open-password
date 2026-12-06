@@ -83,7 +83,7 @@ tests/           Shared core and desktop integration tests
 
 ## Build and release
 
-See [RELEASING.md](RELEASING.md) for reproducible packaging, signing, store submissions and release checks. The versioned desktop/CLI/extension release is currently `0.2.6`; mobile has its own `1.0.0` version line.
+See [RELEASING.md](RELEASING.md) for reproducible packaging, signing, store submissions and release checks. The versioned desktop/CLI/extension release is currently `0.2.7`; mobile has its own `1.0.0` version line.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and the [privacy policy](https://www.open-password.com/privacy) before contributing or reporting an issue. Do not include passwords, vault contents, access tokens or signing keys in issues.
 
