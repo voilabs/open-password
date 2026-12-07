@@ -7,6 +7,28 @@ export type Release = {
 
 export const RELEASES: Release[] = [
   {
+    version: "0.2.8",
+    status: "published",
+    en: {
+      title: "Every icon, still private",
+      summary: "Each saved site now gets its real icon, fetched once and kept encrypted.",
+      changes: [
+        "The desktop app downloads a missing icon once, straight from the site: HTTPS only, no cookies, no referrer, never local addresses.",
+        "Icons are kept encrypted in the vault, so your other devices never ask the site again.",
+        "The extension shows saved icons instead of a grey globe. Turn downloads off in Settings.",
+      ],
+    },
+    tr: {
+      title: "Her ikon, yine gizli",
+      summary: "Kayıtlı her site artık gerçek ikonunu alıyor; bir kez indirilip şifreli saklanıyor.",
+      changes: [
+        "Masaüstü uygulaması eksik ikonu doğrudan siteden bir kez indirir: yalnızca HTTPS, çerez yok, referrer yok, yerel adreslere asla.",
+        "İkonlar kasada şifreli durur; diğer cihazların siteye bir daha sorması gerekmez.",
+        "Eklenti gri küre yerine kayıtlı ikonları gösterir. İndirmeyi Ayarlar'dan kapatabilirsin.",
+      ],
+    },
+  },
+  {
     version: "0.2.7",
     status: "published",
     en: {
