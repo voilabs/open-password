@@ -6,7 +6,7 @@ The initial repository and release are **private previews**. Do not change repos
 
 ## Version lines
 
-Desktop, extension and CLI use `0.2.8`. Mobile uses `1.0.0` with independently incremented Android version codes. Keep each app's package metadata and native/extension manifest consistent when changing versions.
+Desktop, extension and CLI use `0.2.8`. Mobile uses `1.1.0` with independently incremented Android version codes. Keep each app's package metadata and native/extension manifest consistent when changing versions.
 
 ## Local checks and artifacts
 
