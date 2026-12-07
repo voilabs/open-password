@@ -287,7 +287,7 @@ function ListItem({
         }`}
       />
       <span className="transition-transform duration-200 ease-spring">
-        <Avatar name={entry.title} url={entry.urls[0]} size={32} />
+        <Avatar name={entry.title} url={entry.urls[0]} icon={entry.icon} size={32} />
       </span>
       <div className="min-w-0 flex-1">
         {grouped ? (
@@ -392,7 +392,7 @@ function Detail({
   return (
     <div className="flex h-full flex-col">
       <div className="flex items-center gap-3 border-b hairline px-5 py-4">
-        <Avatar name={entry.title} url={entry.urls[0]} size={46} />
+        <Avatar name={entry.title} url={entry.urls[0]} icon={entry.icon} size={46} />
         <h2 className="min-w-0 flex-1 truncate text-[18px] font-semibold tracking-tight">{entry.title}</h2>
         {entry.deletedAt ? (
           <div className="flex items-center gap-2">
@@ -879,7 +879,7 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
                 selectedId === f.id ? 'border-accent/30 bg-accent/[0.12] text-fg' : 'hairline bg-transparent text-muted hover:bg-line/[0.05] hover:text-fg'
               }`}
             >
-              <Avatar name={f.title} url={f.urls[0]} size={20} />
+              <Avatar name={f.title} url={f.urls[0]} icon={f.icon} size={20} />
               {f.title}
             </button>
           ))}

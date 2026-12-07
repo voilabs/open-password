@@ -3,6 +3,7 @@ import { ScreenQrCapture } from './ScreenQrCapture';
 import { QuickSave } from './QuickSave';
 import { LinkCodeFields, LinkDevice } from './DeviceLink';
 import { brandIcon, inkOn, isEntryIcon, siteHost } from '../../../src/core/site-icon';
+import { fillSiteIcons, forgetIconMisses, setSiteIconsEnabled, siteIconsEnabled } from './site-icons';
 import { createLinkCode } from '../../../src/core/link';
 import { startAutoSync, type SyncState } from '../src/auto-sync';
 import brandLogo from './assets/logo.png';
@@ -95,6 +96,15 @@ function Screens({ mode }: { mode: ViewMode }) {
   const [session, setSession] = useState<OpenVault | null>(null);
   const [syncRevision, setSyncRevision] = useState(0);
   const [syncState, setSyncState] = useState<SyncState>('synced');
+  // site icons: fill in what is missing after unlock, after a sync and after edits
+  useEffect(() => {
+    if (!session) return;
+    let timer = 0;
+    const later = (ms: number) => { window.clearTimeout(timer); timer = window.setTimeout(() => void fillSiteIcons(session.vault).then((n) => { if (n) setSyncRevision((r) => r + 1); }), ms); };
+    later(2_000);
+    const off = session.vault.onChange(() => later(4_000));
+    return () => { window.clearTimeout(timer); off(); };
+  }, [session, syncRevision]);
   useEffect(() => {
     if (!session || session.config.kind === 'local') return;
     const task = startAutoSync(session.vault, setSyncState, () => setSyncRevision(n => n + 1));
@@ -737,6 +747,7 @@ function Settings({ onCopy, onRemoveVault, current, vaults, onShare, onImport, l
   const [st, setSt] = useState<ServerStatus | null>(null);
   const [auto, setAuto] = useState(false);
   const [lockMin, setLockMin] = useState(autoLockMinutes());
+  const [icons, setIcons] = useState(siteIconsEnabled());
   const [sharing, setSharing] = useState(false);
   const [serverBusy, setServerBusy] = useState(false);
   const [err, setErr] = useState('');
@@ -794,6 +805,9 @@ function Settings({ onCopy, onRemoveVault, current, vaults, onShare, onImport, l
               </select>
             )}
           </div>
+        </SetRow>
+        <SetRow tile={['t-violet', <IGlobe />]} title={t('siteIcons')} sub={t('siteIconsSub')}>
+          <Toggle on={icons} onChange={(on) => { setIcons(on); setSiteIconsEnabled(on); if (on) forgetIconMisses(); }} />
         </SetRow>
       </div>
 

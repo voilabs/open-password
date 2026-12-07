@@ -204,5 +204,7 @@
   "autofillSecurity": "Parolalar bu cihazda şifreli kalır. Her doldurmada Face ID veya parmak izi istenir (cihaz kodu değil) ve yalnızca seçilen kayıt çözülür.",
   "autofillUnavailable": "Bu derlemede yok. Uygulamayı mağazadan ya da geliştirme derlemesinden kur.",
   "autofillNeedsAndroid12": "Android 12 veya üstü gerekir.",
-  "privacyPolicy": "Gizlilik politikası"
+  "privacyPolicy": "Gizlilik politikası",
+  "siteIcons": "Site ikonlarını indir",
+  "siteIconsDesc": "Her site için bir kez, doğrudan siteden, çerez olmadan. Kasada şifreli durur."
 }

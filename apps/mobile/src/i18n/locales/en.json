@@ -204,5 +204,7 @@
   "autofillSecurity": "Passwords stay encrypted on this device. Each fill asks for Face ID or fingerprint, and only the chosen login is decrypted.",
   "autofillUnavailable": "Not available in this build. Install the app from the store or a development build.",
   "autofillNeedsAndroid12": "Requires Android 12 or later.",
-  "privacyPolicy": "Privacy policy"
+  "privacyPolicy": "Privacy policy",
+  "siteIcons": "Download site icons",
+  "siteIconsDesc": "Once per site, straight from the site, without cookies. Kept encrypted in the vault."
 }

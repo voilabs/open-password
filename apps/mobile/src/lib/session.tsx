@@ -10,6 +10,8 @@ import React, { createContext, useCallback, useContext, useEffect, useMemo, useR
 import { AppState } from 'react-native';
 import { Vault, WrongPasswordError } from '@core/vault';
 import { EncryptedCache } from '@core/storage/adapter';
+import { fillMissingIcons, type IconMisses } from '@core/site-icon-fetch';
+import { shrinkSiteIcon } from './siteIconShrink';
 import { createBackend, type RemoteBackend } from '@core/storage';
 import type { Base64, StorageConfig, UUID, VaultEntry, VaultEntryInput, VaultMeta } from '@core/types';
 import { checkVerifier, deriveKeyFromParams, exportRawKey, importRawKey } from '@core/crypto';
@@ -95,6 +97,11 @@ export const useSession = (): Session => {
 const LOCAL: StorageConfig = { kind: 'local' };
 const root = new AsyncKvStore();
 const VAULTS_KEY = 'vaults:list';
+const ICON_MISSES_KEY = 'siteIcons:misses';
+const iconMisses: IconMisses = {
+  get: async (host) => (await root.get<Record<string, number>>(ICON_MISSES_KEY))?.[host],
+  set: async (host, at) => { await root.set(ICON_MISSES_KEY, { ...((await root.get<Record<string, number>>(ICON_MISSES_KEY)) ?? {}), [host]: at }); },
+};
 const ACTIVE_VAULT_KEY = 'vaults:active';
 
 interface Slot {
@@ -175,6 +182,19 @@ export function SessionProvider({ children }: { children: React.ReactNode }) {
     [slot],
   );
 
+  const iconsRef = useRef(settings.siteIcons);
+  iconsRef.current = settings.siteIcons;
+  /** Missing site icons, straight from the sites (see src/core/site-icon-fetch.ts). */
+  const fillIcons = useCallback(
+    async (list: Slot[]) => {
+      if (!iconsRef.current) return;
+      let added = 0;
+      for (const s of list) if (s.vault) added += await fillMissingIcons(s.vault, fetch, { misses: iconMisses, shrink: shrinkSiteIcon }).catch(() => 0);
+      if (added) bump();
+    },
+    [bump],
+  );
+
   const syncSlots = useCallback(
     async (list: Slot[]) => {
       const targets = list.filter((s) => s.vault && s.client);
@@ -192,8 +212,9 @@ export function SessionProvider({ children }: { children: React.ReactNode }) {
       setLastSyncError(errs.length ? errs.join('\n') : null);
       setSyncing(false);
       bump();
+      void fillIcons(targets);
     },
-    [bump],
+    [bump, fillIcons],
   );
 
   const doSync = useCallback(() => syncSlots(visibleSlots()), [syncSlots, visibleSlots]);
@@ -205,11 +226,12 @@ export function SessionProvider({ children }: { children: React.ReactNode }) {
     (s: Slot, v: Vault) => {
       s.vault = v;
       bump();
-      void syncSlots([s]);
+      if (s.client) void syncSlots([s]);
+      else void fillIcons([s]);
       // Biyometri açıksa bu kasanın anahtarını da sar: sonraki Face ID tüm kasaları açar.
       if (bioRef.current) void exportRawKey(v.key).then((raw) => wrapVaultKey(s.id, raw)).catch(() => undefined);
     },
-    [bump, syncSlots],
+    [bump, syncSlots, fillIcons],
   );
 
   const lock = useCallback(() => {
