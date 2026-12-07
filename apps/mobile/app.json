@@ -2,7 +2,7 @@
   "expo": {
     "name": "Open Password",
     "slug": "open-password",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
@@ -12,7 +12,10 @@
       "infoPlist": {
         "NSFaceIDUsageDescription": "Kasanın kilidini Face ID ile açmak için.",
         "NSCameraUsageDescription": "2FA QR kodlarını taramak için.",
-        "NSUserActivityTypes": ["ASCredentialExchangeActivity", "ASCredentialExchangeActivityType"]
+        "NSUserActivityTypes": [
+          "ASCredentialExchangeActivity",
+          "ASCredentialExchangeActivityType"
+        ]
       },
       "entitlements": {
         "com.apple.security.application-groups": [
@@ -69,7 +72,8 @@
         }
       ],
       "expo-image",
-      "@bacons/apple-targets"
+      "@bacons/apple-targets",
+      "expo-font"
     ],
     "scheme": "openpassword",
     "newArchEnabled": true,
