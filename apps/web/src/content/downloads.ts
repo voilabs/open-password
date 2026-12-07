@@ -4,7 +4,7 @@ export const REPOSITORY_API = "https://api.github.com/repos/voilabs/open-passwor
 /* The desktop installers. The page asks GitHub for the latest release when it opens, so new
    releases need no change here. Until that answer arrives, or when there is no published release,
    the button opens the latest release's page instead of guessing a file that may not exist. */
-export const DESKTOP_VERSION = "0.2.7";
+export const DESKTOP_VERSION = "0.2.8";
 export const LATEST_RELEASE_API = "https://api.github.com/repos/voilabs/open-password/releases/latest";
 const FALLBACK = `${REPOSITORY_URL}/releases/latest`;
 

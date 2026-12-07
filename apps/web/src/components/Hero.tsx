@@ -22,7 +22,7 @@ export function Hero() {
   const lp = useLp();
   const { locale } = useI18n();
   const latest = useLatest();
-  const updateAvailable = latest.version === "0.2.7";
+  const updateAvailable = latest.version === "0.2.8";
   const h = ui.home;
   const facts: [ReactNode, string][] = [
     [<span key="a">AES-256</span>, h.facts[0]],
@@ -38,12 +38,12 @@ export function Hero() {
           {/* room for the fixed navbar */}
           <div aria-hidden="true" className="h-24 w-full flex-none" />
           <motion.a
-            href={`${lp("/updates")}#v0.2.7`}
+            href={`${lp("/updates")}#v0.2.8`}
             className="mt-8 inline-flex w-fit items-center gap-3 border border-ink/20 px-3 py-2 font-mono text-xs no-underline transition-colors hover:border-accent hover:text-accent"
             {...enter(0.05)}
           >
             <span className="size-2 rounded-full bg-accent" aria-hidden="true" />
-            <span>v0.2.7 {updateAvailable ? (locale === "tr" ? "yayında" : "available") : (locale === "tr" ? "hazırlanıyor" : "in progress")}</span>
+            <span>v0.2.8 {updateAvailable ? (locale === "tr" ? "yayında" : "available") : (locale === "tr" ? "hazırlanıyor" : "in progress")}</span>
             <span aria-hidden="true">↗</span>
           </motion.a>
           <Lines
