@@ -48,7 +48,7 @@ export function HealthScreen({
                   onClick={() => onSelect(entry.id)}
                   className="flex w-full items-center gap-3 rounded-xl px-3 py-2 text-left transition hover:bg-line/[0.05]"
                 >
-                  <Avatar name={entry.title} url={entry.urls[0]} size={28} />
+                  <Avatar name={entry.title} url={entry.urls[0]} icon={entry.icon} size={28} />
                   <div className="min-w-0 flex-1">
                     <div className="truncate text-[14px] font-medium">{entry.title}</div>
                     <div className="truncate text-[12px] text-muted">{entry.username || '—'}</div>
@@ -76,7 +76,7 @@ export function HealthScreen({
                       onClick={() => onSelect(entry.id)}
                       className="flex w-full items-center gap-3 rounded-lg px-2 py-1.5 text-left transition hover:bg-line/[0.05]"
                     >
-                      <Avatar name={entry.title} url={entry.urls[0]} size={24} />
+                      <Avatar name={entry.title} url={entry.urls[0]} icon={entry.icon} size={24} />
                       <div className="min-w-0 flex-1 truncate text-[13px] font-medium">{entry.title}</div>
                       <div className="truncate text-[12px] text-muted">{entry.username}</div>
                     </button>
@@ -100,7 +100,7 @@ export function HealthScreen({
                   onClick={() => onSelect(entry.id)}
                   className="flex w-full items-center gap-3 rounded-xl px-3 py-2 text-left transition hover:bg-line/[0.05]"
                 >
-                  <Avatar name={entry.title} url={entry.urls[0]} size={28} />
+                  <Avatar name={entry.title} url={entry.urls[0]} icon={entry.icon} size={28} />
                   <div className="min-w-0 flex-1">
                     <div className="truncate text-[14px] font-medium">{entry.title}</div>
                     <div className="truncate text-[12px] text-muted">{entry.username || '—'}</div>

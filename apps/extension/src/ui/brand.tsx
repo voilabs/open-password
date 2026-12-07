@@ -1,5 +1,6 @@
 import logoUrl from './logo.png';
 import { useEffect, useState } from 'react';
+import { isEntryIcon } from '@core/site-icon';
 
 /** Open Password logosu ve kayıt avatarları. */
 
@@ -58,11 +59,14 @@ try {
 export function Avatar({
   name,
   url,
+  icon,
   size = 36,
   circle = false,
 }: {
   name: string;
   url?: string | undefined;
+  /** icon saved in the entry (by this extension or the desktop / phone app); used before Chrome's cache */
+  icon?: string | undefined;
   size?: number;
   circle?: boolean;
 }): JSX.Element {
@@ -94,7 +98,7 @@ export function Avatar({
     }
   }, []);
 
-  const src = showFavicon && url && !failed ? faviconUrl(url, size > 32 ? 64 : 32) : null;
+  const src = showFavicon && !failed ? (isEntryIcon(icon) ? icon : url ? faviconUrl(url, size > 32 ? 64 : 32) : null) : null;
   void rev; // sayaç değişince yeniden çiz
   if (src) {
     return (

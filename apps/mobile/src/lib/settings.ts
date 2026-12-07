@@ -19,6 +19,8 @@ export interface AppSettings {
   keepVaultsUnlocked: boolean;
   /** Sistem autofill'i (iOS AutoFill / Android otomatik doldurma) için şifreli anlık görüntü yazılsın mı. */
   autofill: boolean;
+  /** Download missing site icons from the sites themselves (once per site, no cookies). */
+  siteIcons: boolean;
 }
 
 export const DEFAULT_SETTINGS: AppSettings = {
@@ -30,6 +32,7 @@ export const DEFAULT_SETTINGS: AppSettings = {
   generator: DEFAULT_PASSWORD_OPTIONS,
   keepVaultsUnlocked: true,
   autofill: false,
+  siteIcons: true,
 };
 
 const SETTINGS_KEY = 'op-settings';

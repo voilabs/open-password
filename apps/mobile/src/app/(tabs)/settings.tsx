@@ -126,6 +126,7 @@ export default function Settings() {
 
       <Group>
         <SwitchItem Icon={IconSearch} tint={P.indigo} label={t('settingsKeepVaultsTitle')} hint={t('settingsKeepVaultsDesc')} value={settings.keepVaultsUnlocked} onChange={(v) => updateSettings({ keepVaultsUnlocked: v })} />
+        <SwitchItem Icon={IconGlobe} tint={P.blue} label={t('siteIcons')} hint={t('siteIconsDesc')} value={settings.siteIcons} onChange={(v) => updateSettings({ siteIcons: v })} />
         {s.storage.kind !== 'local' ? (
           <NavItem Icon={IconRefresh} tint={P.blue} label={s.syncing ? t('syncing') : t('sync')} hint={s.lastSyncError ? `${t('syncError')}: ${s.lastSyncError}` : undefined} chevron={false} onPress={s.sync} />
         ) : null}
