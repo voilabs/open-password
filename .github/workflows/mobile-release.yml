@@ -1,0 +1,244 @@
+name: Mobile release
+# Push a tag like mobile-v1.1.0 (it must match apps/mobile/app.json and package.json). The mobile
+# app has its own version line, so it does not use the v* tags of desktop/extension/CLI.
+# Android: EAS builds and signs the AAB, `eas submit` uploads it to Google Play (internal track,
+# draft by default). iOS: EAS builds and signs the IPA, `eas submit` uploads it to App Store
+# Connect / TestFlight. Each platform is skipped with a warning until its secrets exist.
+# Store review, rollout to production and App Store release stay manual in the consoles.
+on:
+  push:
+    tags: ['mobile-v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing tag to build, for example mobile-v1.1.0
+        required: true
+      platforms:
+        description: Platforms to build
+        type: choice
+        options: [all, android, ios]
+        default: all
+      builder:
+        description: eas = EAS cloud build; runner = build on the GitHub runner with `eas build --local` (macOS for iOS)
+        type: choice
+        options: [eas, runner]
+        default: eas
+      track:
+        description: Google Play track
+        type: choice
+        options: [internal, alpha, beta, production]
+        default: internal
+      submit:
+        description: Upload to the stores after building (off = build only)
+        type: boolean
+        default: true
+permissions:
+  contents: read
+concurrency:
+  group: mobile-release-${{ inputs.tag || github.ref_name }}
+env:
+  TAG: ${{ inputs.tag || github.ref_name }}
+  BUILDER: ${{ inputs.builder || 'eas' }}
+  SUBMIT: ${{ github.event_name == 'push' || inputs.submit }}
+  EXPO_NO_TELEMETRY: '1'
+defaults:
+  run:
+    working-directory: apps/mobile
+
+jobs:
+  # checks the version and the tests, and decides which platforms have their secrets
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      android: ${{ steps.secrets.outputs.android }}
+      ios: ${{ steps.secrets.outputs.ios }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ env.TAG }}
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: apps/mobile/package-lock.json
+      - name: Tag matches the app version
+        run: |
+          want="${TAG#mobile-v}"
+          a=$(node -p "require('./app.json').expo.version")
+          p=$(node -p "require('./package.json').version")
+          [ "$a" = "$want" ] || { echo "::error file=apps/mobile/app.json::version $a does not match tag $TAG"; exit 1; }
+          [ "$p" = "$want" ] || { echo "::error file=apps/mobile/package.json::version $p does not match tag $TAG"; exit 1; }
+      - run: npm ci
+      - run: npm run sync-core
+      - run: npm run typecheck
+      - run: npm run test:autofill
+      - run: npm run i18n:check
+      - id: secrets
+        name: Platforms with secrets
+        env:
+          PLATFORMS: ${{ inputs.platforms || 'all' }}
+          EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+          PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          ASC_API_KEY_P8: ${{ secrets.ASC_API_KEY_P8 }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_APP_ID: ${{ secrets.ASC_APP_ID }}
+        run: |
+          missing() { for n in "$@"; do [ -n "${!n}" ] || { echo "$n"; return; }; done; }
+          for platform in android ios; do
+            ok=false
+            if [ "$PLATFORMS" = all ] || [ "$PLATFORMS" = "$platform" ]; then
+              need=(EXPO_TOKEN)
+              if [ "$SUBMIT" = true ]; then
+                if [ "$platform" = android ]; then need+=(PLAY_SERVICE_ACCOUNT_JSON); else need+=(ASC_API_KEY_P8 ASC_KEY_ID ASC_ISSUER_ID ASC_APP_ID); fi
+              fi
+              m=$(missing "${need[@]}")
+              if [ -n "$m" ]; then echo "::warning::$m is not set; skipping $platform"; else ok=true; fi
+            fi
+            echo "$platform=$ok" >> "$GITHUB_OUTPUT"
+          done
+
+  android:
+    needs: check
+    if: needs.check.outputs.android == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ env.TAG }}
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: apps/mobile/package-lock.json
+      - name: Java for the local Gradle build
+        if: env.BUILDER == 'runner'
+        uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: expo/expo-github-action@v8
+        with:
+          eas-version: latest
+          token: ${{ secrets.EXPO_TOKEN }}
+      - run: npm ci
+      # EAS uploads only apps/mobile; the shared core is copied in first
+      - run: npm run sync-core
+      # signed with the upload keystore EAS keeps for app.openpassword.mobile; the version code
+      # is incremented remotely (appVersionSource: remote, autoIncrement)
+      - name: Build the AAB
+        id: build
+        run: |
+          if [ "$BUILDER" = runner ]; then
+            out="$RUNNER_TEMP/open-password-${TAG#mobile-v}.aab"
+            eas build --platform android --profile production --local --non-interactive --output "$out"
+            echo "path=$out" >> "$GITHUB_OUTPUT"
+          else
+            eas build --platform android --profile production --non-interactive --wait --json > "$RUNNER_TEMP/build.json"
+            id=$(node -p "require(process.argv[1])[0].id" "$RUNNER_TEMP/build.json")
+            node -p "'AAB: ' + require(process.argv[1])[0].artifacts.buildUrl" "$RUNNER_TEMP/build.json"
+            echo "id=$id" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.build.outputs.path
+        uses: actions/upload-artifact@v7
+        with:
+          name: android-${{ env.TAG }}
+          path: ${{ steps.build.outputs.path }}
+          if-no-files-found: error
+          retention-days: 14
+      - name: Upload to Google Play
+        if: env.SUBMIT == 'true'
+        env:
+          PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          PLAY_TRACK: ${{ inputs.track || 'internal' }}
+          BUILD_ID: ${{ steps.build.outputs.id }}
+          BUILD_PATH: ${{ steps.build.outputs.path }}
+        run: |
+          export PLAY_KEY_PATH="$RUNNER_TEMP/play-service-account.json"
+          (umask 077; printf '%s' "$PLAY_SERVICE_ACCOUNT_JSON" > "$PLAY_KEY_PATH")
+          node -e "const k=require(process.argv[1]); if (k.type !== 'service_account' || !k.client_email) process.exit(1)" "$PLAY_KEY_PATH" \
+            || { echo "::error::PLAY_SERVICE_ACCOUNT_JSON is not a service-account JSON key"; exit 1; }
+          node scripts/ci-submit-profile.cjs android
+          if [ -n "$BUILD_PATH" ]; then src=(--path "$BUILD_PATH"); else src=(--id "$BUILD_ID"); fi
+          eas submit --platform android --profile production "${src[@]}" --non-interactive --wait
+      - name: Remove the key file
+        if: always()
+        run: rm -f "$RUNNER_TEMP/play-service-account.json"
+
+  ios:
+    needs: check
+    if: needs.check.outputs.ios == 'true'
+    # an EAS cloud build needs no Mac here; a local build does
+    runs-on: ${{ inputs.builder == 'runner' && 'macos-latest' || 'ubuntu-latest' }}
+    env:
+      ASC_KEY_PATH: ${{ github.workspace }}/../AuthKey_ci.p8
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_APP_ID: ${{ secrets.ASC_APP_ID }}
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ env.TAG }}
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: apps/mobile/package-lock.json
+      - uses: expo/expo-github-action@v8
+        with:
+          eas-version: latest
+          token: ${{ secrets.EXPO_TOKEN }}
+      - run: npm ci
+      - run: npm run sync-core
+      # the key file sits outside the checkout so it is never part of the uploaded project
+      - name: App Store Connect API key
+        env:
+          ASC_API_KEY_P8: ${{ secrets.ASC_API_KEY_P8 }}
+        run: |
+          [ -n "$ASC_API_KEY_P8" ] || exit 0
+          (umask 077; printf '%s\n' "$ASC_API_KEY_P8" > "$ASC_KEY_PATH")
+          grep -q 'BEGIN PRIVATE KEY' "$ASC_KEY_PATH" || { echo "::error::ASC_API_KEY_P8 is not the contents of an AuthKey_*.p8 file"; exit 1; }
+      # signed with the distribution certificate and provisioning profiles EAS keeps for the app and
+      # its autofill extension; the build number is incremented remotely
+      - name: Build the IPA
+        id: build
+        env:
+          # lets EAS check and repair the certificates/profiles in non-interactive mode
+          EXPO_ASC_API_KEY_PATH: ${{ env.ASC_KEY_PATH }}
+          EXPO_ASC_KEY_ID: ${{ env.ASC_KEY_ID }}
+          EXPO_ASC_ISSUER_ID: ${{ env.ASC_ISSUER_ID }}
+          EXPO_APPLE_TEAM_ID: ${{ env.APPLE_TEAM_ID }}
+        run: |
+          if [ ! -s "$ASC_KEY_PATH" ]; then unset EXPO_ASC_API_KEY_PATH EXPO_ASC_KEY_ID EXPO_ASC_ISSUER_ID; fi
+          if [ -z "$EXPO_APPLE_TEAM_ID" ]; then unset EXPO_APPLE_TEAM_ID; fi
+          if [ "$BUILDER" = runner ]; then
+            out="$RUNNER_TEMP/open-password-${TAG#mobile-v}.ipa"
+            eas build --platform ios --profile production --local --non-interactive --output "$out"
+            echo "path=$out" >> "$GITHUB_OUTPUT"
+          else
+            eas build --platform ios --profile production --non-interactive --wait --json > "$RUNNER_TEMP/build.json"
+            id=$(node -p "require(process.argv[1])[0].id" "$RUNNER_TEMP/build.json")
+            node -p "'IPA: ' + require(process.argv[1])[0].artifacts.buildUrl" "$RUNNER_TEMP/build.json"
+            echo "id=$id" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.build.outputs.path
+        uses: actions/upload-artifact@v7
+        with:
+          name: ios-${{ env.TAG }}
+          path: ${{ steps.build.outputs.path }}
+          if-no-files-found: error
+          retention-days: 14
+      # lands in TestFlight; submitting it for App Store review stays a manual step
+      - name: Upload to App Store Connect
+        if: env.SUBMIT == 'true'
+        env:
+          BUILD_ID: ${{ steps.build.outputs.id }}
+          BUILD_PATH: ${{ steps.build.outputs.path }}
+        run: |
+          node scripts/ci-submit-profile.cjs ios
+          if [ -n "$BUILD_PATH" ]; then src=(--path "$BUILD_PATH"); else src=(--id "$BUILD_ID"); fi
+          eas submit --platform ios --profile production "${src[@]}" --non-interactive --wait
+      - name: Remove the key file
+        if: always()
+        run: rm -f "$ASC_KEY_PATH"
