@@ -1,0 +1,11 @@
+node_modules
+.next
+.git
+graphify-out
+tsconfig.tsbuildinfo
+npm-debug.log*
+.env*
+Dockerfile
+.dockerignore
+.claude
+.agents
