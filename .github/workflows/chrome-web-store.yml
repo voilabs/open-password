@@ -1,0 +1,80 @@
+name: Chrome Web Store
+# Runs on the same v* tags as release.yml (see docs/releasing.md). Builds the extension, attaches
+# the ZIP to the run, uploads it to the existing store item and submits it for review.
+# Pre-release tags (with a hyphen) are skipped: a Chrome version cannot carry one.
+# Without the CWS_* secrets the upload is skipped with a warning and the ZIP is still built.
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing tag to build, for example v0.2.9
+        required: true
+      publish:
+        description: Submit for review after the upload (off = leave it as a draft in the dashboard)
+        type: boolean
+        default: true
+permissions:
+  contents: read
+concurrency:
+  group: chrome-web-store-${{ inputs.tag || github.ref_name }}
+env:
+  TAG: ${{ inputs.tag || github.ref_name }}
+
+jobs:
+  chrome-web-store:
+    if: ${{ !contains(inputs.tag || github.ref_name, '-') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ env.TAG }}
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - name: Tag matches the extension version
+        run: |
+          want="${TAG#v}"
+          for f in apps/extension/src/manifest.json apps/extension/package.json; do
+            got=$(node -p "require('./$f').version")
+            if [ "$got" != "$want" ]; then echo "::error file=$f::version $got does not match tag $TAG"; exit 1; fi
+          done
+      - run: npm ci
+      - run: npm test
+      # typechecks, then vite build into apps/extension/dist
+      - run: npm run build
+      - name: Zip with manifest.json at the root
+        id: zip
+        run: |
+          v="${TAG#v}"
+          got=$(node -p "require('./apps/extension/dist/manifest.json').version")
+          [ "$got" = "$v" ] || { echo "::error::built manifest has version $got, expected $v"; exit 1; }
+          zip="$RUNNER_TEMP/open-password-extension-$v.zip"
+          (cd apps/extension/dist && zip -q -r -X "$zip" .)
+          grep -q ' manifest.json$' <<< "$(unzip -l "$zip")" || { echo "::error::manifest.json is not at the root of the ZIP"; exit 1; }
+          sha256sum "$zip"
+          echo "path=$zip" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: chrome-web-store-${{ env.TAG }}
+          path: ${{ steps.zip.outputs.path }}
+          if-no-files-found: error
+          retention-days: 30
+      - name: Upload to the Chrome Web Store
+        env:
+          CWS_EXTENSION_ID: ${{ secrets.CWS_EXTENSION_ID }}
+          CWS_PUBLISHER_ID: ${{ secrets.CWS_PUBLISHER_ID }}
+          CWS_CLIENT_ID: ${{ secrets.CWS_CLIENT_ID }}
+          CWS_CLIENT_SECRET: ${{ secrets.CWS_CLIENT_SECRET }}
+          CWS_REFRESH_TOKEN: ${{ secrets.CWS_REFRESH_TOKEN }}
+          # tag pushes always submit; a manual run follows its checkbox
+          PUBLISH: ${{ github.event_name == 'push' || inputs.publish }}
+          ZIP: ${{ steps.zip.outputs.path }}
+        run: |
+          for name in CWS_EXTENSION_ID CWS_PUBLISHER_ID CWS_CLIENT_ID CWS_CLIENT_SECRET CWS_REFRESH_TOKEN; do
+            if [ -z "${!name}" ]; then echo "::warning::$name is not set; the ZIP was built but not uploaded to the Chrome Web Store"; exit 0; fi
+          done
+          flag=""; [ "$PUBLISH" = "true" ] || flag="--no-publish"
+          node scripts/publish-chrome-web-store.mjs "$ZIP" ${flag:+"$flag"}

@@ -40,6 +40,8 @@ The **Release** workflow (`.github/workflows/release.yml`) runs when a `v*` tag 
 5. When every installer is attached and signed, the release is published as the latest. If a build fails it stays a draft. Re-running a tag that already has a release empties it first. Tags with a hyphen (`v0.3.0-beta.1`) are marked as pre-releases.
 6. The CLI is published to npm as `@voilabs/open-password` when the repository has an `NPM_TOKEN` secret (an npm automation token with publish rights to the `@voilabs` scope). Pre-release tags go to the `next` dist-tag. Without the secret the step is skipped.
 
+The same `v*` tag also starts **Chrome Web Store** (`.github/workflows/chrome-web-store.yml`), and `mobile-v*` tags start **Mobile release** (Google Play and App Store Connect through EAS). Their secrets and one-time store setup are in [docs/releasing.md](docs/releasing.md).
+
 Windows installers include the WebView2 bootstrapper (`webviewInstallMode: embedBootstrapper`): on a machine without WebView2 or Edge the installer installs the runtime first, which needs an internet connection. For offline machines switch to `offlineInstaller`, which adds about 180 MB to each installer. macOS uses the system WebKit; Linux packages depend on `webkit2gtk`, and the AppImage bundles it.
 
 ## npm (CLI)
