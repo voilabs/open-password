@@ -21,8 +21,9 @@ export async function checkForUpdate(): Promise<void> {
   finally { emit({ checking: false }); }
 }
 
-/* "restart": the app quits and comes back updated; "opened": the installer is open beside the app */
-export async function installUpdate(url: string): Promise<string> {
+/* "restart": the app quits and comes back updated; "opened": the installer is open beside the app.
+   Rust installs only the release its own last check found, after verifying its signature. */
+export async function installUpdate(): Promise<string> {
   if (state.install) return 'busy';
   emit({ install: { phase: 'download', progress: 0 }, error: '' });
   const { listen } = await import('@tauri-apps/api/event');
@@ -31,7 +32,7 @@ export async function installUpdate(url: string): Promise<string> {
     emit({ install: { phase: progress === 1 ? 'install' : 'download', progress } });
   });
   try {
-    const r = await native<string>('install_update', { url });
+    const r = await native<string>('install_update');
     emit({ install: r === 'restart' ? { phase: 'install', progress: 1 } : null });
     return r;
   } catch (e) {

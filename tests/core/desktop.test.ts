@@ -29,7 +29,7 @@ function serverFetch(server: Server, state: { online: boolean }): FetchLike {
     const req = Readable.from(bodyText ? [Buffer.from(bodyText, 'utf8')] : []) as unknown as IncomingMessage;
     req.method = init?.method ?? 'GET';
     req.url = `${parsed.pathname}${parsed.search}`;
-    const rawHeaders: Record<string, string> = {};
+    const rawHeaders: Record<string, string> = { host: parsed.host };
     if (init?.headers) {
       for (const [k, v] of Object.entries(init.headers as Record<string, string>)) {
         rawHeaders[k.toLowerCase()] = v;
@@ -112,5 +112,36 @@ describe('Desktop yerel senkronizasyon sunucusu & DesktopBackend', () => {
     net.online = false;
     await expect(backend1.checkAccess()).rejects.toBeInstanceOf(StorageError);
     await expect(backend1.checkAccess()).rejects.toMatchObject({ code: 'NETWORK' });
+  });
+
+  it('token olmadan, yabancı kökenden veya yanlış Host ile gelen istekleri reddeder', async () => {
+    const dir = await mkdtemp(join(tmpdir(), 'openpw-desktop-'));
+    cleanups.push(async () => {
+      await rm(dir, { recursive: true, force: true });
+    });
+    const net = { online: true };
+    const call = (server: Server, url: string, headers: Record<string, string>) => serverFetch(server, net)(url, { headers });
+    const server = createDesktopServer({ dataDir: dir, token: 'gizli-anahtar' });
+    const ok = { Authorization: 'Bearer gizli-anahtar' };
+
+    expect((await call(server, 'http://127.0.0.1:43110/vault/entries', {})).status).toBe(401);
+    expect((await call(server, 'http://127.0.0.1:43110/vault/entries', ok)).status).toBe(200);
+
+    const page = await call(server, 'http://127.0.0.1:43110/vault/entries', { ...ok, Origin: 'https://evil.example' });
+    expect(page.status).toBe(403);
+    expect(page.headers.get('access-control-allow-origin')).toBeNull();
+
+    const ext = await call(server, 'http://127.0.0.1:43110/vault/entries', { ...ok, Origin: 'chrome-extension://abcdef' });
+    expect(ext.status).toBe(200);
+    expect(ext.headers.get('access-control-allow-origin')).toBe('chrome-extension://abcdef');
+
+    expect((await call(server, 'http://evil.example:43110/vault/entries', ok)).status).toBe(421);
+
+    const health = await call(server, 'http://127.0.0.1:43110/health', {});
+    expect(await health.json()).toMatchObject({ ok: true, authRequired: true });
+
+    const open = createDesktopServer({ dataDir: dir, token: '' });
+    expect((await call(open, 'http://127.0.0.1:43110/vault/entries', {})).status).toBe(401);
+    expect((await call(open, 'http://127.0.0.1:43110/vault/entries', { Authorization: 'Bearer ' })).status).toBe(401);
   });
 });

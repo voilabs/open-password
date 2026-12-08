@@ -7,6 +7,28 @@ export type Release = {
 
 export const RELEASES: Release[] = [
   {
+    version: "0.2.9",
+    status: "published",
+    en: {
+      title: "Security release",
+      summary: "Fixes from an end-to-end security review: a locked-down sync server, signed updates and stricter site matching.",
+      changes: [
+        "The desktop sync server always requires a pairing key and answers only the extension and the app. If your extension syncs with the desktop app, enter the pairing key from Settings or reconnect with a link code.",
+        "Desktop updates are installed only when the release signature and the installer's checksum match.",
+        "Autofill uses the full Public Suffix List, so different sites under suffixes like com.sg or shared hosts like web.app are never mixed up.",
+      ],
+    },
+    tr: {
+      title: "Güvenlik sürümü",
+      summary: "Uçtan uca güvenlik incelemesinden düzeltmeler: kilitli eşitleme sunucusu, imzalı güncellemeler ve daha sıkı site eşleştirme.",
+      changes: [
+        "Masaüstü eşitleme sunucusu artık her zaman eşleştirme anahtarı ister ve yalnızca eklentiye ve uygulamaya cevap verir. Eklentin masaüstüyle eşitleniyorsa Ayarlar'daki anahtarı gir ya da bağlantı koduyla yeniden bağlan.",
+        "Masaüstü güncellemeleri yalnızca sürüm imzası ve kurulum dosyasının özeti tuttuğunda kurulur.",
+        "Otomatik doldurma tam Public Suffix List'i kullanır; com.sg gibi uzantılar ya da web.app gibi paylaşımlı barındırmalar altındaki farklı siteler artık karışmaz.",
+      ],
+    },
+  },
+  {
     version: "0.2.8",
     status: "published",
     en: {

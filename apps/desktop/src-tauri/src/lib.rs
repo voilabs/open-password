@@ -51,7 +51,13 @@ fn save_settings(app: &AppHandle, s: &Settings) {
     if let Some(p) = cfg.parent() {
         let _ = fs::create_dir_all(p);
     }
-    let _ = fs::write(cfg, serde_json::to_string(s).unwrap());
+    let _ = fs::write(&cfg, serde_json::to_string(s).unwrap());
+    // the file holds the pairing token: readable by this user only
+    #[cfg(unix)]
+    {
+        use std::os::unix::fs::PermissionsExt;
+        let _ = fs::set_permissions(&cfg, fs::Permissions::from_mode(0o600));
+    }
 }
 
 fn default_dir(app: &AppHandle) -> PathBuf {
@@ -101,12 +107,13 @@ fn set_vault_dir(app: AppHandle, srv: State<server::SyncServer>, dir: String) ->
     Ok(server_status(app, srv))
 }
 
-/// Sets the pairing token the extension must send (empty turns auth off). The page generates it
-/// with crypto.getRandomValues; it is stored in the app's config folder.
+/// Replaces the pairing token the extension must send. An empty token asks for a new random one;
+/// the server never runs without a token. It is stored in the app's config folder.
 #[tauri::command]
 fn set_token(app: AppHandle, srv: State<server::SyncServer>, token: String) -> Result<ServerStatus, String> {
     let token = token.trim().to_string();
-    if !token.is_empty() && (token.len() < 24 || !token.chars().all(|c| c.is_ascii_alphanumeric() || c == '-' || c == '_')) {
+    let token = if token.is_empty() { server::new_token() } else { token };
+    if token.len() < 24 || !token.chars().all(|c| c.is_ascii_alphanumeric() || c == '-' || c == '_') {
         return Err("The token must be at least 24 letters, digits, - or _.".into());
     }
     *srv.token.write().unwrap() = token.clone();
@@ -207,13 +214,19 @@ pub fn run() {
         .plugin(tauri_plugin_autostart::init(tauri_plugin_autostart::MacosLauncher::LaunchAgent, Some(vec!["--autostart"])))
         .setup(|app| {
             app.manage(capture::CaptureState(std::sync::Mutex::new(None)));
+            app.manage(update::PendingUpdate::default());
             let shortcut = app.global_shortcut().on_shortcut("CommandOrControl+Shift+S", |app, _, event| {
                 if event.state() == ShortcutState::Pressed { open_quick_save(app.clone()); }
             });
             app.manage(QuickSaveShortcut(shortcut.is_ok()));
             if let Err(error) = shortcut { eprintln!("Quick save shortcut unavailable: {error}"); }
             let handle = app.handle();
-            let settings = load_settings(handle);
+            let mut settings = load_settings(handle);
+            // Older versions ran the server without a token; every install now gets one.
+            if settings.token.trim().len() < 24 {
+                settings.token = server::new_token();
+                save_settings(handle, &settings);
+            }
             let dir = settings.vault_dir.map(PathBuf::from).unwrap_or_else(|| default_dir(handle));
             let _ = fs::create_dir_all(dir.join("vault"));
             let srv = server::SyncServer::new(dir, settings.token, server::DEFAULT_PORT);

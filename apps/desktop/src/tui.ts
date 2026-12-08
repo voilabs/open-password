@@ -389,6 +389,11 @@ async function toggleServer(deps: TuiDeps, state: TuiState): Promise<void> {
     state.notice = { text: 'Sync server stopped.', tone: 'info' };
     return;
   }
+  if (!state.settings.token) {
+    // the server never runs without a pairing key; make one the first time
+    state.settings = { ...state.settings, token: generatePairingKey() };
+    await saveCliSettings(deps.dataDir, state.settings);
+  }
   const started = await startDesktopServer({ dataDir: deps.dataDir, port: state.settings.port, token: state.settings.token });
   state.server = started.server;
   state.serverUrl = started.url;

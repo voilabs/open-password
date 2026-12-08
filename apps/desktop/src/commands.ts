@@ -16,7 +16,7 @@ import { startDesktopServer } from './server';
 import { generatePairingKey, loadCliSettings, saveCliSettings } from './cli-settings';
 import { runTui } from './tui';
 
-export const VERSION = '0.2.8';
+export const VERSION = '0.2.9';
 
 export async function secret(label: string): Promise<string> {
   if (!process.stdin.isTTY) throw new Error('A terminal (or --password-file) is needed to read the master password.');
@@ -228,7 +228,13 @@ export async function main(args = process.argv.slice(2), { ui = true }: { ui?: b
     const s = await loadCliSettings(dataDir);
     const port = Number(values.port ?? process.env.OPEN_PW_PORT ?? s.port);
     if (!Number.isInteger(port) || port < 1 || port > 65535) throw new Error('Invalid port.');
-    const token = values.token ?? process.env.OPEN_PW_TOKEN ?? s.token;
+    let token = values.token ?? process.env.OPEN_PW_TOKEN ?? s.token;
+    if (!token) {
+      // the server never runs without a pairing key; make one the first time
+      token = generatePairingKey();
+      await saveCliSettings(dataDir, { ...s, token });
+      console.log(`Created a pairing key. Enter it in the extension's Desktop app storage:\n${token}`);
+    }
     const { server, url } = await startDesktopServer({ dataDir, port, token });
     console.log(`Sync server: ${url}\nVault folder: ${dataDir}`);
     for (const signal of ['SIGINT', 'SIGTERM'] as const) process.once(signal, () => server.close());

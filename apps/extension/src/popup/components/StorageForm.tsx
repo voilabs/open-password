@@ -190,8 +190,8 @@ export function useStorageForm(initial: StorageKind = 'github'): StorageFormStat
               className="font-mono text-xs"
             />
           </Field>
-          <Field label={t('storageDesktopTokenLabel')} hint={t('storageOptionalHint')}>
-            <PasswordInput value={desktopToken} onChange={(e) => setDesktopToken(e.target.value)} placeholder="OPEN_PW_TOKEN" />
+          <Field label={t('storageDesktopTokenLabel')}>
+            <PasswordInput value={desktopToken} onChange={(e) => setDesktopToken(e.target.value)} placeholder="OPEN_PW_TOKEN" required minLength={24} />
           </Field>
         </>
       )}

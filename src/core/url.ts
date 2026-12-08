@@ -2,14 +2,29 @@
  * URL / alan adı eşleştirme yardımcıları (DOM bağımsız; yalnızca WHATWG URL).
  */
 
-/** Sık kullanılan çok parçalı genel uzantılar (tam PSL yerine hafif liste). */
-const MULTI_PART_SUFFIXES = new Set([
-  'co.uk', 'org.uk', 'ac.uk', 'gov.uk',
-  'com.tr', 'net.tr', 'org.tr', 'edu.tr', 'gov.tr', 'gen.tr', 'web.tr',
-  'com.au', 'net.au', 'org.au', 'co.nz', 'co.jp', 'ne.jp', 'or.jp',
-  'com.br', 'com.mx', 'com.ar', 'co.in', 'co.kr', 'com.cn', 'com.hk', 'co.za',
-  'github.io', 'herokuapp.com', 'vercel.app', 'netlify.app', 'pages.dev',
-]);
+import { PSL_RULES } from './psl.generated';
+
+let rules: Set<string> | null = null;
+const ruleSet = (): Set<string> => (rules ??= new Set(PSL_RULES.split('\n')));
+
+/**
+ * The host's public suffix by the Public Suffix List algorithm (ICANN and private sections):
+ * an exception rule wins, otherwise the longest matching rule, otherwise the last label.
+ * "a.b.example.co.uk" → "co.uk", "site.web.app" → "web.app".
+ */
+export function publicSuffix(host: string): string {
+  const labels = host.split('.');
+  const set = ruleSet();
+  for (let i = 0; i < labels.length - 1; i++) {
+    if (set.has(`!${labels.slice(i).join('.')}`)) return labels.slice(i + 1).join('.');
+  }
+  for (let i = 0; i < labels.length; i++) {
+    const candidate = labels.slice(i).join('.');
+    if (set.has(candidate)) return candidate;
+    if (i + 1 < labels.length && set.has(`*.${labels.slice(i + 1).join('.')}`)) return candidate;
+  }
+  return labels[labels.length - 1]!;
+}
 
 export function parseHost(input: string): string | null {
   const s = input.trim();
@@ -27,14 +42,13 @@ function isIp(host: string): boolean {
   return /^\d{1,3}(\.\d{1,3}){3}$/.test(host) || host.includes(':');
 }
 
-/** "login.mail.example.com.tr" → "example.com.tr" */
+/** "login.mail.example.com.tr" → "example.com.tr". A host that is itself a public suffix stays as it is. */
 export function registrableDomain(host: string): string {
   if (isIp(host) || host === 'localhost') return host;
-  const parts = host.split('.');
-  if (parts.length <= 2) return host;
-  const last2 = parts.slice(-2).join('.');
-  if (MULTI_PART_SUFFIXES.has(last2)) return parts.slice(-3).join('.');
-  return last2;
+  const suffix = publicSuffix(host);
+  if (suffix === host) return host;
+  const rest = host.slice(0, host.length - suffix.length - 1);
+  return `${rest.slice(rest.lastIndexOf('.') + 1)}.${suffix}`;
 }
 
 export type MatchQuality = 'exact' | 'domain' | 'none';
