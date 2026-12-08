@@ -14,8 +14,8 @@ import { join } from 'node:path';
 export interface DesktopServerOptions {
   /** Şifreli kasa dosyalarının saklanacağı klasör. */
   readonly dataDir: string;
-  /** İsteğe bağlı Bearer token. Boş ise kimlik doğrulama istenmez (yalnızca loopback). */
-  readonly token?: string;
+  /** Zorunlu Bearer token. Boş ise sunucu her isteği 401 ile reddeder. */
+  readonly token: string;
   readonly host?: string;
   readonly port?: number;
 }
@@ -44,9 +44,23 @@ function sendJson(res: ServerResponse, status: number, body: unknown, extraHeade
   res.end(payload);
 }
 
+/** Yalnızca tarayıcı eklentileri ve masaüstü uygulamasının kendi webview'i; web sayfaları reddedilir. */
+export function originAllowed(origin: string): boolean {
+  const o = origin.toLowerCase();
+  if (/^(chrome-extension|moz-extension|safari-web-extension):\/\/[^/]+$/.test(o)) return true;
+  return o === 'tauri://localhost' || o === 'http://tauri.localhost' || o === 'https://tauri.localhost';
+}
+
+/** DNS rebinding'e karşı: Host başlığı dinlenen loopback adresi olmalı. */
+export function hostAllowed(host: string | undefined, port: number): boolean {
+  if (!host) return false;
+  const h = host.toLowerCase();
+  return h === `127.0.0.1:${port}` || h === `localhost:${port}` || h === `[::1]:${port}`;
+}
+
 function setCors(req: IncomingMessage, res: ServerResponse): void {
   const origin = req.headers.origin;
-  if (origin) {
+  if (origin && originAllowed(origin)) {
     res.setHeader('Access-Control-Allow-Origin', origin);
     res.setHeader('Vary', 'Origin');
   }
@@ -86,10 +100,11 @@ async function atomicWrite(path: string, content: string): Promise<string> {
 
 export function createDesktopServer(opts: DesktopServerOptions): Server {
   const token = (opts.token ?? '').trim();
+  const port = opts.port ?? 43110;
   const vaultDir = join(opts.dataDir, 'vault');
 
   const checkAuth = (req: IncomingMessage): boolean => {
-    if (!token) return true;
+    if (!token) return false;
     const auth = req.headers.authorization ?? '';
     if (!auth.startsWith('Bearer ')) return false;
     return safeEqualStr(auth.slice(7).trim(), token);
@@ -127,6 +142,14 @@ export function createDesktopServer(opts: DesktopServerOptions): Server {
   return createServer((req, res) => {
     void (async () => {
       setCors(req, res);
+      if (!hostAllowed(req.headers.host, req.socket?.localPort ?? port)) {
+        sendJson(res, 421, { error: 'Yanlış Host' });
+        return;
+      }
+      if (req.headers.origin !== undefined && !originAllowed(req.headers.origin)) {
+        sendJson(res, 403, { error: 'Bu kaynağa izin verilmiyor' });
+        return;
+      }
       if (req.method === 'OPTIONS') {
         res.writeHead(204);
         res.end();
@@ -137,7 +160,7 @@ export function createDesktopServer(opts: DesktopServerOptions): Server {
       const path = url.pathname;
 
       if (req.method === 'GET' && path === '/health') {
-        sendJson(res, 200, { ok: true, service: 'open-password-desktop', version: '0.1.0', authRequired: token.length > 0 });
+        sendJson(res, 200, { ok: true, service: 'open-password-desktop', version: '0.2.9', authRequired: true });
         return;
       }
 
@@ -243,7 +266,8 @@ export function createDesktopServer(opts: DesktopServerOptions): Server {
 export async function startDesktopServer(opts: DesktopServerOptions): Promise<{ server: Server; url: string }> {
   const host = opts.host ?? '127.0.0.1';
   const port = opts.port ?? 43110;
-  const server = createDesktopServer(opts);
+  if (!opts.token.trim()) throw new Error('A pairing key is required. Create one with: opw key generate');
+  const server = createDesktopServer({ ...opts, port });
   await new Promise<void>((resolve, reject) => {
     server.once('error', reject);
     server.listen(port, host, () => resolve());

@@ -154,12 +154,27 @@ enum OPMatch {
     h.contains(":") || h.range(of: #"^\d{1,3}(\.\d{1,3}){3}$"#, options: .regularExpression) != nil
   }
 
+  /// Public Suffix List: an exception rule wins, otherwise the longest rule, otherwise the last label.
+  static func publicSuffix(_ host: String) -> String {
+    let p = host.split(separator: ".", omittingEmptySubsequences: false).map(String.init)
+    for i in 0..<max(p.count - 1, 0) {
+      if PSL_RULES.contains("!" + p[i...].joined(separator: ".")) { return p[(i + 1)...].joined(separator: ".") }
+    }
+    for i in 0..<p.count {
+      let candidate = p[i...].joined(separator: ".")
+      if PSL_RULES.contains(candidate) { return candidate }
+      if i + 1 < p.count && PSL_RULES.contains("*." + p[(i + 1)...].joined(separator: ".")) { return candidate }
+    }
+    return p.last ?? host
+  }
+
   static func registrable(_ host: String) -> String {
     if isIp(host) || host == "localhost" { return host }
-    let p = host.split(separator: ".").map(String.init)
-    if p.count <= 2 { return host }
-    let last2 = p.suffix(2).joined(separator: ".")
-    return MULTI_PART_SUFFIXES.contains(last2) ? p.suffix(3).joined(separator: ".") : last2
+    let suffix = publicSuffix(host)
+    if suffix == host { return host }
+    let rest = host.dropLast(suffix.count + 1)
+    let label = rest.split(separator: ".", omittingEmptySubsequences: false).last.map(String.init) ?? String(rest)
+    return label + "." + suffix
   }
 
   /// Sistemin verdiği hizmet kimliğinden ana bilgisayar; yalnızca HTTPS (veya şemasız alan adı).

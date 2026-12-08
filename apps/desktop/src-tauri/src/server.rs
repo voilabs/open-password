@@ -15,6 +15,26 @@ use std::thread;
 use tiny_http::{Header, Method, Request, Response, Server};
 
 pub const DEFAULT_PORT: u16 = 43110;
+
+/// A fresh random pairing token (two v4 UUIDs, 244 random bits, hex only).
+pub fn new_token() -> String {
+    format!("{}{}", uuid::Uuid::new_v4().simple(), uuid::Uuid::new_v4().simple())
+}
+
+/// Browsers send an Origin on cross-origin requests. Only the browser extension and this app's own
+/// webview may talk to the server; any web page is refused before it reaches a route.
+fn origin_allowed(origin: &str) -> bool {
+    let o = origin.to_ascii_lowercase();
+    ["chrome-extension://", "moz-extension://", "safari-web-extension://"].iter().any(|p| o.starts_with(p) && o.len() > p.len())
+        || matches!(o.as_str(), "tauri://localhost" | "http://tauri.localhost" | "https://tauri.localhost")
+        || (cfg!(debug_assertions) && o == "http://localhost:1420")
+}
+
+/// Refuses DNS-rebinding requests: the Host must name the loopback address the server listens on.
+fn host_allowed(host: &str, port: u16) -> bool {
+    let h = host.to_ascii_lowercase();
+    [format!("127.0.0.1:{port}"), format!("localhost:{port}"), format!("[::1]:{port}")].iter().any(|ok| *ok == h)
+}
 const MAX_BODY: usize = 2 * 1024 * 1024;
 
 pub struct SyncServer {
@@ -51,6 +71,7 @@ impl SyncServer {
         let token = self.token.clone();
         let running = self.running.clone();
         let session = self.session.clone();
+        let port = self.port;
         *running.write().unwrap() = Some(format!("http://127.0.0.1:{}", self.port));
         let handle = thread::spawn(move || {
             while !thread_stop.load(Ordering::Acquire) {
@@ -59,7 +80,7 @@ impl SyncServer {
                         let root = dir.read().unwrap().clone();
                         let tok = token.read().unwrap().clone();
                         let sess = session.read().unwrap().clone();
-                        handle(req, &root, &tok, sess.as_deref());
+                        handle(req, &root, &tok, sess.as_deref(), port);
                     }
                     Ok(None) => {},
                     Err(_) => break,
@@ -81,8 +102,12 @@ mod tests {
     use super::*;
     use std::net::TcpListener;
 
+    /// Tests that probe for a free port then bind it must not run at the same time.
+    static PORTS: Mutex<()> = Mutex::new(());
+
     #[test]
     fn enable_disable_releases_port_and_can_restart() {
+        let _ports = PORTS.lock().unwrap_or_else(|e| e.into_inner());
         let probe = TcpListener::bind(("127.0.0.1", 0)).unwrap();
         let port = probe.local_addr().unwrap().port();
         drop(probe);
@@ -102,7 +127,76 @@ mod tests {
     }
 
     #[test]
+    fn only_extensions_and_the_app_webview_are_allowed_origins() {
+        for ok in ["chrome-extension://abcdefghijklmnop", "moz-extension://1234-5678", "safari-web-extension://x", "tauri://localhost", "http://tauri.localhost", "https://tauri.localhost"] {
+            assert!(origin_allowed(ok), "{ok}");
+        }
+        for bad in ["https://evil.example", "http://127.0.0.1:43110", "null", "chrome-extension://", "http://tauri.localhost.evil.example", "file://"] {
+            assert!(!origin_allowed(bad), "{bad}");
+        }
+    }
+
+    #[test]
+    fn host_must_be_the_loopback_listener() {
+        assert!(host_allowed("127.0.0.1:43110", 43110));
+        assert!(host_allowed("LOCALHOST:43110", 43110));
+        assert!(host_allowed("[::1]:43110", 43110));
+        assert!(!host_allowed("evil.example:43110", 43110));
+        assert!(!host_allowed("127.0.0.1:80", 43110));
+        assert!(!host_allowed("127.0.0.1", 43110));
+    }
+
+    fn status_of(port: u16, raw: &str) -> String {
+        use std::io::Write;
+        let mut s = std::net::TcpStream::connect(("127.0.0.1", port)).unwrap();
+        s.write_all(raw.as_bytes()).unwrap();
+        let mut out = String::new();
+        let _ = s.read_to_string(&mut out);
+        out
+    }
+
+    #[test]
+    fn requests_need_the_token_a_loopback_host_and_an_allowed_origin() {
+        let _ports = PORTS.lock().unwrap_or_else(|e| e.into_inner());
+        let probe = TcpListener::bind(("127.0.0.1", 0)).unwrap();
+        let port = probe.local_addr().unwrap().port();
+        drop(probe);
+        let dir = std::env::temp_dir().join(format!("op-srv-test-{}", new_token()));
+        let tok = new_token();
+        let srv = SyncServer::new(dir.clone(), tok.clone(), port);
+        srv.set_enabled(true).unwrap();
+        let get = |path: &str, extra: &str| status_of(port, &format!("GET {path} HTTP/1.1\r\nHost: 127.0.0.1:{port}\r\n{extra}Connection: close\r\n\r\n"));
+        assert!(get("/vault/entries", "").starts_with("HTTP/1.1 401"));
+        assert!(get("/vault/entries", "Authorization: Bearer wrong-token-wrong-token-xx\r\n").starts_with("HTTP/1.1 401"));
+        assert!(get("/vault/entries", &format!("Authorization: Bearer {tok}\r\n")).starts_with("HTTP/1.1 200"));
+        let page = get("/vault/entries", &format!("Authorization: Bearer {tok}\r\nOrigin: https://evil.example\r\n"));
+        assert!(page.starts_with("HTTP/1.1 403"));
+        assert!(!page.to_ascii_lowercase().contains("access-control-allow-origin"));
+        let ext = get("/vault/entries", &format!("Authorization: Bearer {tok}\r\nOrigin: chrome-extension://abc\r\n"));
+        assert!(ext.starts_with("HTTP/1.1 200") && ext.contains("chrome-extension://abc"));
+        let rebound = status_of(port, &format!("GET /vault/entries HTTP/1.1\r\nHost: evil.example:{port}\r\nAuthorization: Bearer {tok}\r\nConnection: close\r\n\r\n"));
+        assert!(rebound.starts_with("HTTP/1.1 421"));
+        let health = get("/health", "");
+        assert!(health.starts_with("HTTP/1.1 200") && !health.contains("op-srv-test"));
+        let empty = SyncServer::new(dir.clone(), String::new(), port);
+        srv.set_enabled(false).unwrap();
+        empty.set_enabled(true).unwrap();
+        assert!(get("/vault/session", "Authorization: Bearer \r\n").starts_with("HTTP/1.1 401"));
+        empty.set_enabled(false).unwrap();
+        let _ = fs::remove_dir_all(dir);
+    }
+
+    #[test]
+    fn new_tokens_are_long_random_and_url_safe() {
+        let a = new_token();
+        assert_eq!(a.len(), 64);
+        assert!(a.chars().all(|c| c.is_ascii_hexdigit()));
+        assert_ne!(a, new_token());
+    }
+
+    #[test]
     fn occupied_port_is_reported_without_marking_server_running() {
+        let _ports = PORTS.lock().unwrap_or_else(|e| e.into_inner());
         let busy = TcpListener::bind(("127.0.0.1", 0)).unwrap();
         let srv = SyncServer::new(PathBuf::from("unused-test-folder"), String::new(), busy.local_addr().unwrap().port());
         assert!(srv.set_enabled(true).is_err());
@@ -134,7 +228,7 @@ fn respond(req: Request, status: u16, body: String, etag: Option<&str>) {
         .with_header(header("Access-Control-Allow-Methods", "GET, PUT, DELETE, OPTIONS"))
         .with_header(header("Access-Control-Allow-Headers", "Authorization, Content-Type, If-Match, If-None-Match"))
         .with_header(header("Access-Control-Expose-Headers", "ETag"));
-    if let Some(o) = origin {
+    if let Some(o) = origin.filter(|o| origin_allowed(o)) {
         res = res.with_header(header("Access-Control-Allow-Origin", &o)).with_header(header("Vary", "Origin"));
     }
     if let Some(t) = etag {
@@ -193,8 +287,16 @@ fn same(a: &str, b: &str) -> bool {
     a.len() == b.len() && a.bytes().zip(b.bytes()).fold(0u8, |acc, (x, y)| acc | (x ^ y)) == 0
 }
 
-fn handle(req: Request, root: &Path, token: &str, session_key: Option<&str>) {
+fn handle(req: Request, root: &Path, token: &str, session_key: Option<&str>, port: u16) {
     let vault = root.join("vault");
+    if !req_header(&req, "Host").map(|h| host_allowed(&h, port)).unwrap_or(false) {
+        return err(req, 421, "wrong host");
+    }
+    if let Some(o) = req_header(&req, "Origin") {
+        if !origin_allowed(&o) {
+            return err(req, 403, "origin not allowed");
+        }
+    }
     if *req.method() == Method::Options {
         return respond(req, 204, String::new(), None);
     }
@@ -202,24 +304,16 @@ fn handle(req: Request, root: &Path, token: &str, session_key: Option<&str>) {
     let method = req.method().clone();
 
     if method == Method::Get && path == "/health" {
-        let body = format!(
-            "{{\"ok\":true,\"service\":\"open-password-desktop\",\"version\":\"0.2.8\",\"authRequired\":{},\"dir\":{}}}",
-            !token.is_empty(),
-            serde_json::to_string(&root.to_string_lossy()).unwrap()
-        );
+        let body = "{\"ok\":true,\"service\":\"open-password-desktop\",\"version\":\"0.2.9\",\"authRequired\":true}".to_string();
         return respond(req, 200, body, None);
     }
-    if !token.is_empty() {
-        let given = req_header(&req, "Authorization").unwrap_or_default();
-        let ok = given.strip_prefix("Bearer ").map(|g| same(g.trim(), token)).unwrap_or(false);
-        if !ok {
-            return err(req, 401, "unauthorized");
-        }
+    // A server without a token refuses everything: the app always generates one at start-up.
+    let given = req_header(&req, "Authorization").unwrap_or_default();
+    let ok = !token.is_empty() && given.strip_prefix("Bearer ").map(|g| same(g.trim(), token)).unwrap_or(false);
+    if !ok {
+        return err(req, 401, "unauthorized");
     }
     if method == Method::Get && path == "/vault/session" {
-        if token.is_empty() {
-            return respond(req, 200, "{\"unlocked\":false}".to_string(), None);
-        }
         return match session_key {
             Some(k) if !k.is_empty() => respond(req, 200, serde_json::json!({ "unlocked": true, "key": k }).to_string(), None),
             _ => respond(req, 200, "{\"unlocked\":false}".to_string(), None),

@@ -10,8 +10,9 @@ on:
       tag:
         description: Existing tag to build, for example v0.2.0
         required: true
+# read-only by default; only the jobs that create, fill and publish the release may write
 permissions:
-  contents: write
+  contents: read
 concurrency:
   group: release-${{ github.event.inputs.tag || github.ref_name }}
 env:
@@ -23,6 +24,8 @@ jobs:
   # checks the versions and tests, then prepares an empty draft release the desktop jobs fill
   prepare:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     outputs:
       release_id: ${{ steps.release.outputs.id }}
     steps:
@@ -91,6 +94,8 @@ jobs:
 
   desktop:
     needs: prepare
+    permissions:
+      contents: write
     strategy:
       fail-fast: false
       matrix:
@@ -123,7 +128,8 @@ jobs:
         run: test -n "${{ needs.prepare.outputs.release_id }}" || { echo "::error::No release id from prepare"; exit 1; }
       - run: npm ci
       - run: npm --prefix apps/desktop ci
-      - uses: tauri-apps/tauri-action@v0
+      # pinned to a commit (v0.6.2): a moved tag cannot change what builds the installers
+      - uses: tauri-apps/tauri-action@84b9d35b5fc46c1e45415bdb6144030364f7ebc5
         env:
           GITHUB_TOKEN: ${{ github.token }}
           # linuxdeploy's bundled strip cannot read Ubuntu 24.04 libraries
@@ -139,7 +145,36 @@ jobs:
   publish:
     needs: [prepare, desktop]
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
+      # The desktop app installs an update only when SHA256SUMS carries a valid signature from this
+      # key (its public half is in apps/desktop/src-tauri/src/update.rs) and names this release.
+      - name: Sign the installers
+        env:
+          UPDATE_SIGNING_KEY: ${{ secrets.UPDATE_SIGNING_KEY }}
+        run: |
+          [ -n "$UPDATE_SIGNING_KEY" ] || { echo "::error::UPDATE_SIGNING_KEY is not set; the desktop app would refuse this release"; exit 1; }
+          id="${{ needs.prepare.outputs.release_id }}"
+          [ -n "$id" ] || { echo "::error::No release id from prepare"; exit 1; }
+          work=$(mktemp -d); cd "$work"
+          # an earlier run of this job may have left a manifest behind
+          for a in $(gh api "repos/$GH_REPO/releases/$id/assets" --jq '.[] | select(.name | startswith("SHA256SUMS")) | .id'); do gh api -X DELETE "repos/$GH_REPO/releases/assets/$a"; done
+          echo "open-password-release $TAG" > SHA256SUMS
+          gh api "repos/$GH_REPO/releases/$id/assets" --paginate --jq '.[] | "\(.id) \(.name)"' | sort -k2 | while read -r aid name; do
+            gh api -H "Accept: application/octet-stream" "repos/$GH_REPO/releases/assets/$aid" > "asset.bin"
+            echo "$(sha256sum asset.bin | cut -d' ' -f1)  $name" >> SHA256SUMS
+          done
+          rm -f asset.bin
+          cat SHA256SUMS
+          (umask 077; printf '%s\n' "$UPDATE_SIGNING_KEY" > key.pem)
+          openssl pkeyutl -sign -inkey key.pem -rawin -in SHA256SUMS -out SHA256SUMS.sig
+          openssl pkey -in key.pem -pubout -out pub.pem
+          openssl pkeyutl -verify -pubin -inkey pub.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig
+          rm -f key.pem
+          for f in SHA256SUMS SHA256SUMS.sig; do
+            curl -fsS -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Content-Type: application/octet-stream" --data-binary "@$f" "https://uploads.github.com/repos/$GH_REPO/releases/$id/assets?name=$f" > /dev/null
+          done
       # by id: a draft cannot be looked up by its tag
       - run: |
           id="${{ needs.prepare.outputs.release_id }}"

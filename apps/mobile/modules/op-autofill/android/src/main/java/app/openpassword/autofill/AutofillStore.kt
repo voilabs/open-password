@@ -200,12 +200,26 @@ object AutofillStore {
 
   private fun isIp(h: String) = h.contains(':') || Regex("""^\d{1,3}(\.\d{1,3}){3}$""").matches(h)
 
+  /** Public Suffix List: an exception rule wins, otherwise the longest rule, otherwise the last label. */
+  fun publicSuffix(host: String): String {
+    val p = host.split('.')
+    for (i in 0 until p.size - 1) {
+      if ("!" + p.drop(i).joinToString(".") in PSL_RULES) return p.drop(i + 1).joinToString(".")
+    }
+    for (i in p.indices) {
+      val candidate = p.drop(i).joinToString(".")
+      if (candidate in PSL_RULES) return candidate
+      if (i + 1 < p.size && "*." + p.drop(i + 1).joinToString(".") in PSL_RULES) return candidate
+    }
+    return p.last()
+  }
+
   fun registrable(host: String): String {
     if (isIp(host) || host == "localhost") return host
-    val p = host.split('.')
-    if (p.size <= 2) return host
-    val last2 = p.takeLast(2).joinToString(".")
-    return if (last2 in MULTI_PART_SUFFIXES) p.takeLast(3).joinToString(".") else last2
+    val suffix = publicSuffix(host)
+    if (suffix == host) return host
+    val rest = host.substring(0, host.length - suffix.length - 1)
+    return rest.substringAfterLast('.') + "." + suffix
   }
 
   /** 2 = tam ana bilgisayar, 1 = aynı alan adı, 0 = yok. */

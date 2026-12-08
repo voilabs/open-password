@@ -18,11 +18,19 @@ import { parseImportFile } from '../../../src/core/transfer';
 import type { StorageConfig, VaultEntry, VaultEntryInput } from '../../../src/core/types';
 import {
   LocalStore, autoLockMinutes, autostart, copyText, inTauri, native, nativeFetch, onViewMode, onLockRequested, pickVaultFolder,
-  appVersion, serverStatus, setServerEnabled, setAutoLockMinutes, setDesktopSession, windowAction, type ServerStatus, type ViewMode,
+  appVersion, serverStatus, setServerEnabled, setServerToken, setAutoLockMinutes, setDesktopSession, windowAction, type ServerStatus, type ViewMode,
 } from './platform';
 import { useT, useI18n, tNow, LANGS, I18nProvider, type Lang, type LangPref, type T } from './i18n';
 import { checkForUpdate, dismiss, installUpdate, isDismissed, startUpdateChecks, useUpdate, type Install } from './update';
 import { IBack, IClock, ICopy, IEdit, IEye, IFolder, IGear, IGlobe, IKey, ILock, IPlus, IPower, ISearch, IShield, IStar, ISync, ITrash, IWand } from './icons';
+
+/** A link code for a folder vault carries this app's current pairing key, not the one saved when the vault was added. */
+async function linkStorage(config: StorageConfig): Promise<Exclude<StorageConfig, { kind: 'local' }>> {
+  if (config.kind === 'local') throw new Error('A vault kept only in this app has no link code.');
+  if (config.kind !== 'desktop') return config;
+  const status = await serverStatus();
+  return { ...config, token: status?.token || config.token };
+}
 
 type Filter = 'all' | 'favorites' | 'totp' | 'trash';
 
@@ -174,7 +182,7 @@ function Screens({ mode }: { mode: ViewMode }) {
   const vaults = { records, onAdd: () => { lock(); setAdding(true); }, onSwitch: (id: string) => { setPick(id); lock(); } };
   const linkCode = session.config.kind !== 'local' ? async (password: string) => {
     await engine.open(session.record, password, { sync: false }); // checks the master password
-    return createLinkCode(password, { name: session.record.name, storage: session.config as Exclude<StorageConfig, { kind: 'local' }> });
+    return createLinkCode(password, { name: session.record.name, storage: await linkStorage(session.config) });
   } : undefined;
   return <Mini syncState={session.config.kind === 'local' ? undefined : syncState} session={session} vaults={vaults} onLock={lock} onShare={onShare} onRemoveVault={onRemoveVault} {...(linkCode ? { linkCode } : {})} />;
 }
@@ -497,7 +505,7 @@ function Workspace({ engine, session, records, onLock, onRecords, onShare, syncR
             {...(session.config.kind !== 'local' ? {
               linkCode: async (password: string) => {
                 await engine.open(session.record, password, { sync: false }); // checks the master password
-                return createLinkCode(password, { name: session.record.name, storage: session.config as Exclude<StorageConfig, { kind: 'local' }> });
+                return createLinkCode(password, { name: session.record.name, storage: await linkStorage(session.config) });
               },
             } : {})}
           />
@@ -745,6 +753,7 @@ type Vaults = { records: VaultRecord[]; onAdd: () => void; onSwitch: (id: string
 function Settings({ onCopy, onRemoveVault, current, vaults, onShare, onImport, linkCode }: { linkCode?: (password: string) => Promise<string>; onShare?: () => Promise<void>; onCopy: (t: string) => void; onRemoveVault: () => void; current: VaultRecord; vaults: Vaults; onImport: (items: VaultEntryInput[]) => Promise<void> }) {
   const { t, pref, setPref } = useI18n();
   const [st, setSt] = useState<ServerStatus | null>(null);
+  const [showKey, setShowKey] = useState(false);
   const [auto, setAuto] = useState(false);
   const [lockMin, setLockMin] = useState(autoLockMinutes());
   const [icons, setIcons] = useState(siteIconsEnabled());
@@ -819,6 +828,13 @@ function Settings({ onCopy, onRemoveVault, current, vaults, onShare, onImport, l
               <Toggle on={!!st.url} disabled={serverBusy || sharing} onChange={on => void run(async () => { setServerBusy(true); try { setSt(await setServerEnabled(on)); } finally { setServerBusy(false); } })} />
             </SetRow>
             {st.url && <SetRow title={t('serverAddress')} sub={st.url}><button className="btn ghost xs" onClick={() => onCopy(st.url!)}><ICopy size={14} />{t('copy')}</button></SetRow>}
+            {st.token && <SetRow title={t('pairingKey')} sub={showKey ? st.token : `${st.token.slice(0, 6)}…`}>
+              <div className="row gap">
+                <button className="btn ghost xs" onClick={() => setShowKey((v) => !v)}><IEye size={14} /></button>
+                <button className="btn ghost xs" onClick={() => onCopy(st.token)}><ICopy size={14} />{t('copy')}</button>
+                <button className="btn ghost xs" onClick={() => void run(async () => { if (window.confirm(t('newPairingKeyConfirm'))) setSt(await setServerToken('')); })}>{t('newPairingKey')}</button>
+              </div>
+            </SetRow>}
             {hasFolder && <SetRow tile={['t-teal', <IFolder />]} title={t('vaultFolder')} sub={st.dir}>
               <button className="btn ghost xs" onClick={() => void run(async () => { const n = await pickVaultFolder(); if (n) setSt(n); })}><IFolder size={14} />{t('change')}</button>
             </SetRow>}
@@ -890,9 +906,9 @@ function UpdateCard({ version }: { version: string }) {
   const u = useUpdate();
   const [msg, setMsg] = useState('');
   const [err, setErr] = useState('');
-  const install = async (url: string) => {
+  const install = async () => {
     setErr(''); setMsg('');
-    try { const r = await installUpdate(url); if (r === 'opened') setMsg(t('installStarted')); }
+    try { const r = await installUpdate(); if (r === 'opened') setMsg(t('installStarted')); }
     catch (x) { setErr(errText(x)); }
   };
   return (
@@ -904,7 +920,7 @@ function UpdateCard({ version }: { version: string }) {
           {u.install
             ? <ProgressRing install={u.install} size={22} />
             : u.info?.url
-            ? <button className="btn primary xs" onClick={() => void install(u.info!.url!)}>{t('installUpdate')}</button>
+            ? <button className="btn primary xs" onClick={() => void install()}>{t('installUpdate')}</button>
             : <button className="btn ghost xs" disabled={u.checking || !inTauri} onClick={() => void checkForUpdate()}>{u.checking ? t('checking') : t('checkForUpdates')}</button>}
         </SetRow>
         {u.info && !u.info.url && <div className="kv"><span className="muted small">{t('noInstaller')}</span></div>}
@@ -934,7 +950,7 @@ function UpdateBanner({ onOpen }: { onOpen: () => void }) {
     <div className="update-banner" role="status">
       <ISync size={16} />
       <span className="grow"><b>{t('updateBanner', { v })}</b></span>
-      <button className="btn primary xs" onClick={url ? () => void installUpdate(url).catch(onOpen) : onOpen}>{url ? t('updateNow') : t('updateBannerAction')}</button>
+      <button className="btn primary xs" onClick={url ? () => void installUpdate().catch(onOpen) : onOpen}>{url ? t('updateNow') : t('updateBannerAction')}</button>
       <button className="iconbtn sm" aria-label={t('dismiss')} title={t('dismiss')} onClick={() => { dismiss(v); force((n) => n + 1); }}>×</button>
     </div>
   );
