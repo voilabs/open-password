@@ -367,7 +367,7 @@
     "message": "○ Desktop offline (local cache)"
   },
   "derivingKey": {
-    "message": "Deriving key (600,000 PBKDF2 rounds)…"
+    "message": "Deriving key…"
   },
   "resetThisDevice": {
     "message": "Reset this device"

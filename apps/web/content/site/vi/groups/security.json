@@ -3,42 +3,14 @@
   "title": "Bảo mật",
   "menuIntro": "Mật khẩu chính của bạn không bao giờ rời khỏi thiết bị.",
   "metaTitle": "Bảo mật và mã hóa | Open Password",
-  "metaDescription": "Open Password mã hóa kho của bạn bằng AES-256-GCM và tạo khóa bằng PBKDF2 qua 600.000 vòng. Không máy chủ, không tài khoản. Ngoài bạn ra không ai mở được.",
   "h1": "Bạn giữ chìa khóa, kho luôn được khóa.",
   "lead": "Kho của bạn được mã hóa trên thiết bị bằng khóa tạo ra từ mật khẩu chính. Chỉ sau đó dữ liệu mới được lưu ở bất kỳ đâu.",
   "items": [
     {
       "slug": "encryption",
       "title": "Mã hóa",
-      "short": "AES-256-GCM và PBKDF2 với 600.000 vòng.",
-      "metaTitle": "Mã hóa AES-256-GCM và PBKDF2 | Open Password",
-      "metaDescription": "Open Password mã hóa kho của bạn bằng AES-256-GCM. Khóa được tạo từ mật khẩu chính bằng PBKDF2 qua 600.000 vòng ngay trên thiết bị trước khi lưu.",
       "h1": "Mã hóa trước, lưu sau.",
-      "lead": "Kho của bạn được mã hóa trên thiết bị bằng khóa tạo ra từ mật khẩu chính. Chỉ sau đó dữ liệu mới được lưu ở bất kỳ đâu.",
-      "sections": [
-        {
-          "h": "Khóa: PBKDF2, 600.000 vòng",
-          "p": "Mật khẩu chính của bạn không được dùng trực tiếp làm khóa. Một khóa được tạo ra từ đó bằng PBKDF2 qua 600.000 vòng. Số vòng này khiến mỗi lần đoán thử trở nên chậm chạp và tốn kém đối với bất kỳ ai cố tìm ra mật khẩu chính của bạn."
-        },
-        {
-          "h": "Kho: AES-256-GCM",
-          "p": "Kho được mã hóa bằng khóa này theo thuật toán AES-256-GCM. Chế độ GCM còn kiểm tra xem dữ liệu đã mã hóa có bị thay đổi hay không, nên kho bị can thiệp sẽ bị phát hiện."
-        },
-        {
-          "h": "Việc mã hóa diễn ra trên thiết bị của bạn",
-          "p": "Tất cả những bước này đều diễn ra trên thiết bị của bạn. Chỉ các tệp đã mã hóa mới đi tới nơi lưu trữ, dù đó là trình duyệt hay máy chủ của riêng bạn."
-        }
-      ],
-      "faq": [
-        [
-          "Mật khẩu chính của tôi có được lưu ở đâu không?",
-          "Không. Mật khẩu chính không bao giờ rời khỏi thiết bị của bạn và không được lưu ở bất cứ đâu."
-        ],
-        [
-          "600.000 vòng PBKDF2 dùng để làm gì?",
-          "Chúng chủ đích làm chậm quá trình tạo khóa, khiến việc tìm mật khẩu chính bằng cách thử và sai trở nên khó khăn hơn nhiều."
-        ]
-      ]
+      "lead": "Kho của bạn được mã hóa trên thiết bị bằng khóa tạo ra từ mật khẩu chính. Chỉ sau đó dữ liệu mới được lưu ở bất kỳ đâu."
     },
     {
       "slug": "serverless",

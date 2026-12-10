@@ -367,7 +367,7 @@
     "message": "○ Työpöytä offline (paikallinen välimuisti)"
   },
   "derivingKey": {
-    "message": "Luodaan avainta (600 000 PBKDF2-kierrosta)…"
+    "message": "Luodaan avainta…"
   },
   "resetThisDevice": {
     "message": "Nollaa tämä laite"

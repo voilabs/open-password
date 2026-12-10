@@ -4,7 +4,7 @@ Valige oma salvestusruum: see brauser, teie privaatne GitHubi hoidla, GitLabi pr
 
 Täida sisselogimisandmed; salvestada ja uuendada kontosid; luua tugevaid paroole; kasutada parooli; jäädvustage ekraanilt 2FA QR-koodi; otsida mitut varahoidlat; parooli tervise ülevaatamine; importida, eksportida ja sünkroonida krüptitud andmeid.
 
-Teie varahoidla on teie seadmes krüptitud AES-256-GCM-iga ja võtmega, mis on tuletatud teie peaparoolist, kasutades PBKDF2-SHA256. Salvestusruumi pakkujad saavad ainult krüptitud hoidlafaile. Arendaja ei saa teie peaparooli taastada. Lihtteksti ekspordid sisaldavad tundlikku teavet.
+Teie varahoidla on teie seadmes krüptitud AES-256-GCM-iga ja võtmega, mis on tuletatud teie peaparoolist, kasutades Argon2id. Salvestusruumi pakkujad saavad ainult krüptitud hoidlafaile. Arendaja ei saa teie peaparooli taastada. Lihtteksti ekspordid sisaldavad tundlikku teavet.
 
 Laiendus kasutab automaatseks täitmiseks ja soovituste salvestamiseks juurdepääsu saidile. Käivite QR-hõive, mida töödeldakse kohapeal. Puudub arendaja juhitav varahoidla andmebaas ega analüüs. Töölaua jagamine töötab samas arvutis; kasutage seadmetevaheliseks sünkroonimiseks oma salvestusruumi pakkujat.
 

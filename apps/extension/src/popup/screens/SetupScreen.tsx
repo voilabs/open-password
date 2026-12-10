@@ -271,7 +271,7 @@ export function SetupScreen({ state, onDone }: { state: StateInfo; onDone: () =>
       </div>
 
       <footer className="shrink-0 pb-4 text-center text-[11px] text-muted">
-        <span className="font-mono">AES-256-GCM · PBKDF2</span> · {t('setupCryptoNote')}
+        <span className="font-mono">AES-256-GCM · Argon2id</span> · {t('setupCryptoNote')}
       </footer>
     </form>
   );

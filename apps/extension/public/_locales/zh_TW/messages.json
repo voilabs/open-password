@@ -367,7 +367,7 @@
     "message": "○ 桌面版離線（本機快取）"
   },
   "derivingKey": {
-    "message": "正在派生密钥 (600,000 次 PBKDF2 迭代)…"
+    "message": "正在派生密钥…"
   },
   "resetThisDevice": {
     "message": "重置此设备"

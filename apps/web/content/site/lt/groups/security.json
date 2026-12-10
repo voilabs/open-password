@@ -3,42 +3,14 @@
   "title": "Saugumas",
   "menuIntro": "Jūsų pagrindinis slaptažodis niekada nepalieka jūsų įrenginio.",
   "metaTitle": "Saugumas ir šifravimas | Open Password",
-  "metaDescription": "Open Password užšifruoja jūsų saugyklą naudojant AES-256-GCM ir išveda raktą su PBKDF2 per 600 000 ciklų. Be serverio, be paskyros. Niekas, išskyrus jus, negali jos atrakinti.",
   "h1": "Raktas pas jus, saugykla lieka užrakinta.",
   "lead": "Jūsų saugykla užšifruojama jūsų įrenginyje raktu, išvestu iš jūsų pagrindinio slaptažodžio. Tik po to ji kur nors išsaugoma.",
   "items": [
     {
       "slug": "encryption",
       "title": "Šifravimas",
-      "short": "AES-256-GCM ir PBKDF2 su 600 000 ciklų.",
-      "metaTitle": "AES-256-GCM šifravimas ir PBKDF2 | Open Password",
-      "metaDescription": "Open Password užšifruoja jūsų saugyklą naudojant AES-256-GCM. Raktas išvedamas iš jūsų pagrindinio slaptažodžio su PBKDF2 per 600 000 ciklų jūsų įrenginyje prieš išsaugant.",
       "h1": "Pirma užšifruoti, tada išsaugoti.",
-      "lead": "Jūsų saugykla užšifruojama jūsų įrenginyje raktu, išvestu iš jūsų pagrindinio slaptažodžio. Tik po to ji kur nors išsaugoma.",
-      "sections": [
-        {
-          "h": "Raktas: PBKDF2, 600 000 ciklų",
-          "p": "Jūsų pagrindinis slaptažodis nenaudojamas tiesiogiai kaip raktas. Iš jo išvedamas raktas su PBKDF2 per 600 000 ciklų. Šie ciklai kiekvieną spėjimą paverčia lėtu ir brangiu bet kam, bandančiam atspėti jūsų pagrindinį slaptažodį."
-        },
-        {
-          "h": "Saugykla: AES-256-GCM",
-          "p": "Saugykla užšifruojama šiuo raktu naudojant AES-256-GCM. GCM režimas taip pat tikrina, ar užšifruoti duomenys nebuvo pakeisti, todėl suklastota saugykla būtų iškart pastebėta."
-        },
-        {
-          "h": "Šifravimas vyksta jūsų įrenginyje",
-          "p": "Visa tai vyksta jūsų įrenginyje. Į saugojimo vietą, ar tai būtų naršyklė, ar jūsų pačių serveris, keliauja tik užšifruoti failai."
-        }
-      ],
-      "faq": [
-        [
-          "Ar mano pagrindinis slaptažodis kur nors saugomas?",
-          "Ne. Jūsų pagrindinis slaptažodis niekada nepalieka jūsų įrenginio ir niekur nesaugomas."
-        ],
-        [
-          "Kam skirti 600 000 PBKDF2 ciklų?",
-          "Jie tyčia sulėtina rakto išvedimą, todėl pagrindinio slaptažodžio paieška bandymų ir klaidų būdu tampa daug sunkesnė."
-        ]
-      ]
+      "lead": "Jūsų saugykla užšifruojama jūsų įrenginyje raktu, išvestu iš jūsų pagrindinio slaptažodžio. Tik po to ji kur nors išsaugoma."
     },
     {
       "slug": "serverless",

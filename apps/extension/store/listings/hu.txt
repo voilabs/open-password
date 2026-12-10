@@ -4,7 +4,7 @@ Válassza ki a tárhelyet: ezt a böngészőt, a privát GitHub-tárolót, a Git
 
 Töltse ki a bejelentkezési adatokat; fiókok mentése és frissítése; erős jelszavakat generál; használjon jelszót; rögzítse a 2FA QR-kódot a képernyőről; keresés több tárolóban; a jelszó állapotának áttekintése; titkosított adatok importálása, exportálása és szinkronizálása.
 
-A tároló az AES-256-GCM-mel és a fő jelszavából a PBKDF2-SHA256 használatával származó kulccsal van titkosítva az eszközön. A tárolószolgáltatók csak titkosított tárolófájlokat kapnak. A fejlesztő nem tudja visszaállítani a fő jelszavát. Az egyszerű szöveges exportálás érzékeny információkat tartalmaz.
+A tároló az AES-256-GCM-mel és a fő jelszavából a Argon2id használatával származó kulccsal van titkosítva az eszközön. A tárolószolgáltatók csak titkosított tárolófájlokat kapnak. A fejlesztő nem tudja visszaállítani a fő jelszavát. Az egyszerű szöveges exportálás érzékeny információkat tartalmaz.
 
 A bővítmény a webhely-hozzáférést használja az automatikus kitöltéshez és a javaslatok mentéséhez. Ön aktiválja a QR-rögzítést, amely helyileg kerül feldolgozásra. Nincs fejlesztő által működtetett tároló adatbázis vagy elemzés. Az asztali megosztás ugyanazon a számítógépen működik; használja a tárhelyszolgáltatóját az eszközök közötti szinkronizáláshoz.
 

@@ -367,7 +367,7 @@
     "message": "○ Desktop luar talian (cache setempat)"
   },
   "derivingKey": {
-    "message": "Menjana kunci (600,000 pusingan PBKDF2)…"
+    "message": "Menjana kunci…"
   },
   "resetThisDevice": {
     "message": "Tetapkan semula peranti ini"

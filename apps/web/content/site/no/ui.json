@@ -41,7 +41,7 @@
     "metaDescription": "Oppbevar passord, tilgangsnøkler og 2FA-koder i ett hvelv. Det krypteres på enheten din med AES-256-GCM. Ingen server, ingen konto, ingen annonser.",
     "heroLines": ["Du holder", "nøkkelen."],
     "heroLead": "Passord, tilgangsnøkler og 2FA-koder i ett hvelv, kryptert på enheten din. Ingen server, ingen konto, gratis og åpen kildekode.",
-    "facts": ["GCM-kryptering", "PBKDF2-runder", "tilgjengelige språk"],
+    "facts": ["GCM-kryptering", "Argon2id-minne", "tilgjengelige språk"],
     "featuresLines": ["Alt", "i ett hvelv."],
     "featuresLead": "Passord, tilgangsnøkler og 2FA-koder. Alt på ett sted, med samme kryptering.",
     "features": [
@@ -56,7 +56,7 @@
     "securityLead": "Derfor kan ingen andre enn du åpne hvelvet ditt, heller ikke utvikleren. Det har også en pris: hvis du glemmer hovedpassordet, finnes det ingen måte å gjenopprette det på.",
     "steps": [
       ["Hovedpassord", "Blir på enheten din og lagres ingen steder."],
-      ["PBKDF2", "En nøkkel utledes i 600 000 runder."],
+      ["Argon2id", "Nøkkelen utledes med 64 MB minne."],
       ["Nøkkel", "Lever kun i minnet, bare for denne økten."],
       ["AES-256-GCM", "Hvelvet krypteres med denne nøkkelen."],
       ["Kryptert fil", "Først da lagres den."]

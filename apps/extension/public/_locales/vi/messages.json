@@ -367,7 +367,7 @@
     "message": "○ Máy tính ngoại tuyến (bộ nhớ đệm cục bộ)"
   },
   "derivingKey": {
-    "message": "Đang tạo khóa (600.000 vòng PBKDF2)…"
+    "message": "Đang tạo khóa…"
   },
   "resetThisDevice": {
     "message": "Đặt lại thiết bị này"

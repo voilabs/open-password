@@ -4,7 +4,7 @@ Välj din lagring: den här webbläsaren, ditt privata GitHub-förråd, ditt Git
 
 Fyll inloggningar; spara och uppdatera konton; generera starka lösenord; använd lösenord; fånga 2FA QR-koder från skärmen; söka i flera valv; granska lösenordshälsan; importera, exportera och synkronisera krypterad data.
 
-Ditt valv är krypterat på din enhet med AES-256-GCM och en nyckel härledd från ditt huvudlösenord med PBKDF2-SHA256. Lagringsleverantörer tar endast emot krypterade valvfiler. Utvecklaren kan inte återställa ditt huvudlösenord. Klartextexporter innehåller känslig information.
+Ditt valv är krypterat på din enhet med AES-256-GCM och en nyckel härledd från ditt huvudlösenord med Argon2id. Lagringsleverantörer tar endast emot krypterade valvfiler. Utvecklaren kan inte återställa ditt huvudlösenord. Klartextexporter innehåller känslig information.
 
 Tillägget använder webbplatsåtkomst för autofyll och spara förslag. Du utlöser QR-insamling, som bearbetas lokalt. Det finns ingen utvecklarstyrd valvdatabas eller analys. Skrivbordsdelning fungerar på samma dator; använd din lagringsleverantör för synkronisering över flera enheter.
 

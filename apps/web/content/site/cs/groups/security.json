@@ -3,42 +3,14 @@
   "title": "Zabezpečení",
   "menuIntro": "Vaše hlavní heslo nikdy neopustí vaše zařízení.",
   "metaTitle": "Zabezpečení a šifrování | Open Password",
-  "metaDescription": "Open Password šifruje trezor pomocí AES-256-GCM a klíč odvozuje pomocí PBKDF2 v 600 000 kolech. Bez serveru, bez účtu. Nikdo kromě vás jej neotevře.",
   "h1": "Klíč držíte vy, trezor zůstává zamčený.",
   "lead": "Váš trezor je šifrován na vašem zařízení klíčem odvozeným z vašeho hlavního hesla. Teprve potom se kamkoli ukládá.",
   "items": [
     {
       "slug": "encryption",
       "title": "Šifrování",
-      "short": "AES-256-GCM a PBKDF2 s 600 000 koly.",
-      "metaTitle": "Šifrování AES-256-GCM a PBKDF2 | Open Password",
-      "metaDescription": "Open Password šifruje váš trezor pomocí AES-256-GCM. Klíč se odvozuje z vašeho hlavního hesla pomocí PBKDF2 v 600 000 kolech přímo na vašem zařízení před uložením.",
       "h1": "Nejprve zašifrovat, pak uložit.",
-      "lead": "Váš trezor je šifrován na vašem zařízení klíčem odvozeným z vašeho hlavního hesla. Teprve potom se kamkoli ukládá.",
-      "sections": [
-        {
-          "h": "Klíč: PBKDF2, 600 000 kol",
-          "p": "Vaše hlavní heslo se nepoužívá přímo jako klíč. Klíč se z něj odvozuje pomocí PBKDF2 v 600 000 kolech. Tolik kol zpomalí a prodraží každý pokus pro každého, kdo by se snažil vaše hlavní heslo uhodnout."
-        },
-        {
-          "h": "Trezor: AES-256-GCM",
-          "p": "Tímto klíčem je trezor zašifrován pomocí AES-256-GCM. Režim GCM zároveň kontroluje, zda nebyla šifrovaná data změněna, takže případný zásah do trezoru se odhalí."
-        },
-        {
-          "h": "Šifrování probíhá na vašem zařízení",
-          "p": "To vše se děje na vašem zařízení. Do úložiště jdou pouze šifrované soubory, ať je to prohlížeč nebo váš vlastní server."
-        }
-      ],
-      "faq": [
-        [
-          "Ukládá se někam moje hlavní heslo?",
-          "Ne. Vaše hlavní heslo nikdy neopustí vaše zařízení a nikam se neukládá."
-        ],
-        [
-          "K čemu slouží 600 000 kol PBKDF2?",
-          "Záměrně zpomalují odvozování klíče, což výrazně ztěžuje hledání hlavního hesla metodou pokus–omyl."
-        ]
-      ]
+      "lead": "Váš trezor je šifrován na vašem zařízení klíčem odvozeným z vašeho hlavního hesla. Teprve potom se kamkoli ukládá."
     },
     {
       "slug": "serverless",

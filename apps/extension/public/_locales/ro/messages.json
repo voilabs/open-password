@@ -367,7 +367,7 @@
     "message": "○ Desktop offline (cache local)"
   },
   "derivingKey": {
-    "message": "Se generează cheia (600.000 runde PBKDF2)…"
+    "message": "Se generează cheia…"
   },
   "resetThisDevice": {
     "message": "Resetează acest dispozitiv"

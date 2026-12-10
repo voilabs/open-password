@@ -3,42 +3,14 @@
   "title": "Biztonság",
   "menuIntro": "A mesterjelszó soha nem hagyja el az eszközét.",
   "metaTitle": "Biztonság és titkosítás | Open Password",
-  "metaDescription": "Az Open Password AES-256-GCM-mel titkosítja a széfjét, és a kulcsot PBKDF2-vel 600 000 körben állítja elő. Nincs szerver, nincs fiók. Önön kívül senki nem nyithatja ki.",
   "h1": "Ön tartja a kulcsot, a széf zárva marad.",
   "lead": "A széfje az Ön eszközén titkosítódik a mesterjelszavából előállított kulccsal. Csak ezután kerül mentésre bárhová is.",
   "items": [
     {
       "slug": "encryption",
       "title": "Titkosítás",
-      "short": "AES-256-GCM és PBKDF2 600 000 körrel.",
-      "metaTitle": "AES-256-GCM titkosítás és PBKDF2 | Open Password",
-      "metaDescription": "Az Open Password AES-256-GCM-mel titkosítja a széfjét. A kulcsot PBKDF2-vel 600 000 körben állítja elő a mesterjelszavából, az eszközén, még a mentés előtt.",
       "h1": "Előbb titkosítás, aztán mentés.",
-      "lead": "A széfje az Ön eszközén titkosítódik a mesterjelszavából előállított kulccsal. Csak ezután kerül mentésre bárhová is.",
-      "sections": [
-        {
-          "h": "A kulcs: PBKDF2, 600 000 kör",
-          "p": "A mesterjelszavát nem használja közvetlenül kulcsként. A kulcsot PBKDF2 segítségével 600 000 körben állítja elő belőle. Ezek a körök minden találgatást lassúvá és költségessé tesznek bárki számára, aki megpróbálja kitalálni a mesterjelszavát."
-        },
-        {
-          "h": "A széf: AES-256-GCM",
-          "p": "A széf ezzel a kulccsal AES-256-GCM használatával titkosított. A GCM mód azt is ellenőrzi, hogy a titkosított adatok módosultak-e, így a megváltoztatott széf észrevehető."
-        },
-        {
-          "h": "A titkosítás az Ön eszközén történik",
-          "p": "Mindez az Ön eszközén zajlik. A tárhelyre csak titkosított fájlok kerülnek, legyen az böngésző vagy saját szerver."
-        }
-      ],
-      "faq": [
-        [
-          "Eltárolódik bárhol a mesterjelszavam?",
-          "Nem. A mesterjelszava soha nem hagyja el az eszközét, és sehol sincs eltárolva."
-        ],
-        [
-          "Mire való a 600 000 PBKDF2-kör?",
-          "Szándékosan lassítja a kulcs előállítását, ami sokkal nehezebbé teszi a mesterjelszó próbálgatással történő kitalálását."
-        ]
-      ]
+      "lead": "A széfje az Ön eszközén titkosítódik a mesterjelszavából előállított kulccsal. Csak ezután kerül mentésre bárhová is."
     },
     {
       "slug": "serverless",

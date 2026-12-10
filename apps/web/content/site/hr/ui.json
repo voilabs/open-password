@@ -41,7 +41,7 @@
     "metaDescription": "Lozinke, pristupne ključeve i 2FA kodove čuvajte u jednom trezoru. Šifriran je na vašem uređaju s AES-256-GCM; bez poslužitelja, računa i reklama.",
     "heroLines": ["Trezor", "otvarate vi."],
     "heroLead": "Lozinke, pristupni ključevi i 2FA kodovi u jednom trezoru, šifrirani na vašem uređaju. Bez poslužitelja i računa, besplatno i otvorenog koda.",
-    "facts": ["GCM šifriranje", "krugova PBKDF2", "jezika sučelja"],
+    "facts": ["GCM šifriranje", "memorije za Argon2id", "jezika sučelja"],
     "featuresLines": ["Sve u", "jednom trezoru."],
     "featuresLead": "Lozinke, pristupni ključevi i 2FA kodovi. Sve na istom mjestu, s istim šifriranjem.",
     "features": [
@@ -56,7 +56,7 @@
     "securityLead": "Zato trezor ne može otvoriti nitko osim vas, pa ni razvojni programer. To ima cijenu: ako zaboravite glavnu lozinku, nema načina da se trezor spasi.",
     "steps": [
       ["Glavna lozinka", "Ostaje na vašem uređaju i ne sprema se nigdje."],
-      ["PBKDF2", "Ključ se stvara u 600.000 krugova."],
+      ["Argon2id", "Ključ se izvodi uz 64 MB memorije."],
       ["Ključ", "Živi samo u memoriji, samo tijekom ove sesije."],
       ["AES-256-GCM", "Trezor se šifrira ovim ključem."],
       ["Šifrirana datoteka", "Tek se tada sprema."]

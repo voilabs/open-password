@@ -367,7 +367,7 @@
     "message": "○ Masaüstü çevrimdışı (yerel önbellek)"
   },
   "derivingKey": {
-    "message": "Anahtar türetiliyor (600.000 PBKDF2 turu)…"
+    "message": "Anahtar türetiliyor…"
   },
   "resetThisDevice": {
     "message": "Bu cihazı sıfırla"

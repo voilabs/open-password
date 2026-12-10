@@ -41,7 +41,7 @@
     "metaDescription": "Tieni password, passkey e codici 2FA in una sola cassaforte, cifrata sul tuo dispositivo con AES-256-GCM. Niente server, niente account, niente pubblicità.",
     "heroLines": ["La cassaforte", "la apri tu."],
     "heroLead": "Password, passkey e codici 2FA in una sola cassaforte, cifrata sul tuo dispositivo. Niente server, niente account, gratis e open source.",
-    "facts": ["cifratura GCM", "iterazioni PBKDF2", "lingue disponibili"],
+    "facts": ["cifratura GCM", "di memoria Argon2id", "lingue disponibili"],
     "featuresLines": ["Tutto in una", "cassaforte."],
     "featuresLead": "Password, passkey e codici 2FA. Tutto nello stesso posto, con la stessa cifratura.",
     "features": [
@@ -56,7 +56,7 @@
     "securityLead": "Per questo nessuno, sviluppatore compreso, può aprire la tua cassaforte. Ha un prezzo: se dimentichi la password principale, non c'è modo di recuperarla.",
     "steps": [
       ["Password principale", "Resta sul tuo dispositivo, non viene salvata da nessuna parte."],
-      ["PBKDF2", "La chiave viene derivata in 600.000 iterazioni."],
+      ["Argon2id", "La chiave viene derivata usando 64 MB di memoria."],
       ["Chiave", "Vive solo in memoria, per la durata della sessione."],
       ["AES-256-GCM", "La cassaforte viene cifrata con questa chiave."],
       ["File cifrato", "Solo a questo punto viene salvato."]

@@ -41,7 +41,7 @@
     "metaDescription": "Slaptažodžiai, prieigos raktai ir 2FA kodai vienoje saugykloje. Ji užšifruojama įrenginyje AES-256-GCM. Be serverio, be paskyros, be reklamos.",
     "heroLines": ["Saugyklą", "atrakinate jūs."],
     "heroLead": "Slaptažodžiai, prieigos raktai ir 2FA kodai vienoje saugykloje, užšifruoti jūsų įrenginyje. Be serverio, be paskyros, nemokama ir atviro kodo.",
-    "facts": ["GCM šifravimas", "PBKDF2 ciklų", "kalbos"],
+    "facts": ["GCM šifravimas", "Argon2id atminties", "kalbos"],
     "featuresLines": ["Viskas", "vienoje saugykloje."],
     "featuresLead": "Slaptažodžiai, prieigos raktai ir 2FA kodai. Viskas vienoje vietoje, su tuo pačiu šifravimu.",
     "features": [
@@ -56,7 +56,7 @@
     "securityLead": "Todėl saugyklos negali atrakinti niekas, išskyrus jus, įskaitant kūrėją. Yra ir kaina: jei pamiršite pagrindinį slaptažodį, atkurti nieko nebus galima.",
     "steps": [
       ["Pagrindinis slaptažodis", "Lieka jūsų įrenginyje ir niekur nesaugomas."],
-      ["PBKDF2", "Raktas išvedamas per 600 000 ciklų."],
+      ["Argon2id", "Raktas išvedamas naudojant 64 MB atminties."],
       ["Raktas", "Gyvuoja tik šioje sesijoje, atmintyje."],
       ["AES-256-GCM", "Saugykla šifruojama šiuo raktu."],
       ["Užšifruotas failas", "Tik po to jis išsaugomas."]

@@ -4,7 +4,7 @@ Vyberte si úložisko: tento prehliadač, svoje súkromné ​​úložisko GitH
 
 Vyplňte prihlasovacie údaje; ukladať a aktualizovať účty; vytvárať silné heslá; používať prístupové kľúče; zachytiť 2FA QR kódy z obrazovky; prehľadávať viacero trezorov; skontrolujte stav hesla; importovať, exportovať a synchronizovať zašifrované dáta.
 
-Váš trezor je na vašom zariadení zašifrovaný pomocou AES-256-GCM a kľúča odvodeného z vášho hlavného hesla pomocou PBKDF2-SHA256. Poskytovatelia úložiska dostávajú iba zašifrované súbory trezorov. Vývojár nemôže obnoviť vaše hlavné heslo. Exporty v otvorenom texte obsahujú citlivé informácie.
+Váš trezor je na vašom zariadení zašifrovaný pomocou AES-256-GCM a kľúča odvodeného z vášho hlavného hesla pomocou Argon2id. Poskytovatelia úložiska dostávajú iba zašifrované súbory trezorov. Vývojár nemôže obnoviť vaše hlavné heslo. Exporty v otvorenom texte obsahujú citlivé informácie.
 
 Rozšírenie používa prístup na web na automatické dopĺňanie a ukladanie návrhov. Spustíte zachytenie QR kódu, ktorý sa spracuje lokálne. Neexistuje žiadna vývojárom prevádzkovaná databáza trezora ani analytika. Zdieľanie pracovnej plochy funguje na rovnakom počítači; použite svojho poskytovateľa úložiska na synchronizáciu medzi zariadeniami.
 

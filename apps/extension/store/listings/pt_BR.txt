@@ -4,7 +4,7 @@ Escolha seu armazenamento: este navegador, seu repositório GitHub privado, seu 
 
 Preencha logins; salvar e atualizar contas; gerar senhas fortes; usar chaves de acesso; capturar códigos QR 2FA da tela; pesquise vários cofres; revisar a integridade da senha; importar, exportar e sincronizar dados criptografados.
 
-Seu cofre é criptografado em seu dispositivo com AES-256-GCM e uma chave derivada de sua senha mestra usando PBKDF2-SHA256. Os provedores de armazenamento recebem apenas arquivos criptografados do vault. O desenvolvedor não pode recuperar sua senha mestra. As exportações de texto simples contêm informações confidenciais.
+Seu cofre é criptografado em seu dispositivo com AES-256-GCM e uma chave derivada de sua senha mestra usando Argon2id. Os provedores de armazenamento recebem apenas arquivos criptografados do vault. O desenvolvedor não pode recuperar sua senha mestra. As exportações de texto simples contêm informações confidenciais.
 
 A extensão usa acesso ao site para preencher automaticamente e salvar sugestões. Você aciona a captura QR, que é processada localmente. Não há nenhum banco de dados ou análise de cofre operado pelo desenvolvedor. O compartilhamento da área de trabalho funciona no mesmo computador; use seu provedor de armazenamento para sincronização entre dispositivos.
 

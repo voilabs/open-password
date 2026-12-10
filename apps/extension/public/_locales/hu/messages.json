@@ -367,7 +367,7 @@
     "message": "○ Asztali offline (helyi gyorsítótár)"
   },
   "derivingKey": {
-    "message": "Kulcs előállítása (600 000 PBKDF2-kör)…"
+    "message": "Kulcs előállítása…"
   },
   "resetThisDevice": {
     "message": "Eszköz visszaállítása"

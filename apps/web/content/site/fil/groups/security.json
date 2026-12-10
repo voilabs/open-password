@@ -3,42 +3,14 @@
   "title": "Seguridad",
   "menuIntro": "Hindi kailanman umaalis sa iyong device ang master password mo.",
   "metaTitle": "Seguridad at encryption | Open Password",
-  "metaDescription": "Ine-encrypt ng Open Password ang vault mo gamit ang AES-256-GCM at ginagawa ang key gamit ang PBKDF2 sa 600,000 round. Walang server, walang account. Ikaw lang ang makakabukas nito.",
   "h1": "Ikaw ang may hawak ng susi, nananatiling nakakandado ang vault.",
   "lead": "Ine-encrypt ang iyong vault sa iyong device gamit ang key na ginawa mula sa iyong master password. Saka lang ito sine-save kahit saan.",
   "items": [
     {
       "slug": "encryption",
       "title": "Encryption",
-      "short": "AES-256-GCM at PBKDF2 na may 600,000 round.",
-      "metaTitle": "AES-256-GCM encryption at PBKDF2 | Open Password",
-      "metaDescription": "Ine-encrypt ng Open Password ang vault mo gamit ang AES-256-GCM. Ginagawa ang key mula sa iyong master password gamit ang PBKDF2 sa 600,000 round, sa iyong device bago i-save.",
       "h1": "I-encrypt muna, bago i-save.",
-      "lead": "Ine-encrypt ang iyong vault sa iyong device gamit ang key na ginawa mula sa iyong master password. Saka lang ito sine-save kahit saan.",
-      "sections": [
-        {
-          "h": "Ang key: PBKDF2, 600,000 round",
-          "p": "Hindi direktang ginagamit ang master password mo bilang key. Ginagawa ang key mula rito gamit ang PBKDF2 sa 600,000 round. Pinapabagal at pinapamahal ng mga round na ito ang bawat hula para sa sinumang sumusubok alamin ang master password mo."
-        },
-        {
-          "h": "Ang vault: AES-256-GCM",
-          "p": "Ine-encrypt ang vault gamit ang key na ito sa pamamagitan ng AES-256-GCM. Sinusuri rin ng GCM mode kung nabago ang naka-encrypt na data, kaya napapansin kung pinakialaman ang vault."
-        },
-        {
-          "h": "Sa iyong device nangyayari ang encryption",
-          "p": "Sa iyong device nangyayari ang lahat ng ito. Mga naka-encrypt na file lang ang napupunta sa storage, ito man ay browser o sarili mong server."
-        }
-      ],
-      "faq": [
-        [
-          "Sine-save ba kahit saan ang master password ko?",
-          "Hindi. Hindi kailanman umaalis sa iyong device ang master password mo at hindi ito sine-save kahit saan."
-        ],
-        [
-          "Para saan ang 600,000 PBKDF2 round?",
-          "Sinadya nitong pabagalin ang paggawa ng key, kaya mas nagiging mahirap ang paghahanap sa master password sa pamamagitan ng pagsubok nang pagsubok."
-        ]
-      ]
+      "lead": "Ine-encrypt ang iyong vault sa iyong device gamit ang key na ginawa mula sa iyong master password. Saka lang ito sine-save kahit saan."
     },
     {
       "slug": "serverless",

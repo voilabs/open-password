@@ -367,7 +367,7 @@
     "message": "○ Namizje ni povezano (lokalni predpomnilnik)"
   },
   "derivingKey": {
-    "message": "Ustvarjanje ključa (600.000 krogov PBKDF2) …"
+    "message": "Ustvarjanje ključa …"
   },
   "resetThisDevice": {
     "message": "Ponastavi to napravo"

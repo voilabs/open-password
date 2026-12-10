@@ -41,7 +41,7 @@
     "metaDescription": "Itago ang mga password, passkey, at 2FA code sa iisang vault. Naka-encrypt sa device mo gamit ang AES-256-GCM. Walang server, account, o ads.",
     "heroLines": ["Ikaw lang ang", "makakabukas."],
     "heroLead": "Password, passkey, at 2FA code sa iisang vault, naka-encrypt sa iyong device. Walang server, walang account, libre at open-source.",
-    "facts": ["GCM encryption", "PBKDF2 round", "wikang magagamit"],
+    "facts": ["GCM encryption", "memory ng Argon2id", "wikang magagamit"],
     "featuresLines": ["Lahat sa", "isang vault."],
     "featuresLead": "Password, passkey, at 2FA code. Lahat sa iisang lugar, may iisang encryption.",
     "features": [
@@ -56,7 +56,7 @@
     "securityLead": "Kaya walang ibang makakabukas ng vault bukod sa iyo, pati ang developer. May kapalit ito: kapag nakalimutan mo ang master password, walang paraan para mabawi ito.",
     "steps": [
       ["Master password", "Nananatili sa device mo at hindi sine-save kahit saan."],
-      ["PBKDF2", "Ginagawa ang key sa 600,000 round."],
+      ["Argon2id", "Ginagawa ang key gamit ang 64 MB na memory."],
       ["Key", "Nasa memory lang at sa session na ito lang."],
       ["AES-256-GCM", "Ine-encrypt ang vault gamit ang key na ito."],
       ["Naka-encrypt na file", "Saka lang ito sine-save."]

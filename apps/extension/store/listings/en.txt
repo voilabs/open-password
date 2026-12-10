@@ -4,7 +4,7 @@ Choose your storage: this browser, your private GitHub repository, your GitLab p
 
 Fill logins; save and update accounts; generate strong passwords; use passkeys; capture 2FA QR codes from the screen; search multiple vaults; review password health; import, export and synchronize encrypted data.
 
-Your vault is encrypted on your device with AES-256-GCM and a key derived from your master password using PBKDF2-SHA256. Storage providers receive only encrypted vault files. The developer cannot recover your master password. Plaintext exports contain sensitive information.
+Your vault is encrypted on your device with AES-256-GCM and a key derived from your master password using Argon2id. Storage providers receive only encrypted vault files. The developer cannot recover your master password. Plaintext exports contain sensitive information.
 
 The extension uses site access for autofill and save suggestions. You trigger QR capture, which is processed locally. There is no developer-operated vault database or analytics. Desktop sharing works on the same computer; use your storage provider for cross-device synchronization.
 

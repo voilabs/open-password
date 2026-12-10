@@ -41,7 +41,7 @@
     "metaDescription": "Weka manenosiri yako, funguo za siri na misimbo ya 2FA katika hazina moja. Husimbwa kwa njia fiche kwenye kifaa chako kwa AES-256-GCM. Bila seva, bila akaunti, bila matangazo.",
     "heroLines": ["Unashikilia", "ufunguo."],
     "heroLead": "Manenosiri, funguo za siri na misimbo ya 2FA katika hazina moja, yaliyosimbwa kwa njia fiche kwenye kifaa chako. Bila seva, bila akaunti, bure na chanzo huria.",
-    "facts": ["Usimbaji fiche wa GCM", "Mizunguko ya PBKDF2", "lugha zinazopatikana"],
+    "facts": ["Usimbaji fiche wa GCM", "kumbukumbu ya Argon2id", "lugha zinazopatikana"],
     "featuresLines": ["Kila kitu", "katika hazina moja."],
     "featuresLead": "Manenosiri, funguo za siri na misimbo ya 2FA. Yote mahali pamoja, kwa usimbaji fiche uleule.",
     "features": [
@@ -56,7 +56,7 @@
     "securityLead": "Ndiyo maana hakuna mtu mwingine isipokuwa wewe anayeweza kufungua hazina yako, akiwemo msanidi programu. Kuna gharama pia: ukisahau nenosiri lako kuu, hakuna njia ya kulirejesha.",
     "steps": [
       ["Nenosiri kuu", "Hukaa kwenye kifaa chako na halihifadhiwi popote."],
-      ["PBKDF2", "Ufunguo huundwa kwa mizunguko 600,000."],
+      ["Argon2id", "Ufunguo hutolewa kwa kutumia kumbukumbu ya MB 64."],
       ["Ufunguo", "Hukaa kwenye kumbukumbu, kwa kipindi hiki pekee."],
       ["AES-256-GCM", "Hazina husimbwa kwa njia fiche kwa ufunguo huu."],
       ["Faili iliyosimbwa", "Baada ya hapo tu ndipo huhifadhiwa."]

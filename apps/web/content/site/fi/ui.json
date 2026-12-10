@@ -41,7 +41,7 @@
     "metaDescription": "Säilytä salasanat, pääsyavaimet ja 2FA-koodit yhdessä holvissa. Holvi salataan laitteellasi AES-256-GCM:llä. Ei palvelinta, tiliä eikä mainoksia.",
     "heroLines": ["Sinä avaat", "holvisi."],
     "heroLead": "Salasanat, pääsyavaimet ja 2FA-koodit yhdessä holvissa, salattuina laitteellasi. Ei palvelinta, ei tiliä, ilmainen ja avoimen lähdekoodin.",
-    "facts": ["GCM-salaus", "PBKDF2-kierrosta", "kielellä käytettävissä"],
+    "facts": ["GCM-salaus", "Argon2id-muistia", "kielellä käytettävissä"],
     "featuresLines": ["Kaikki", "yhdessä holvissa."],
     "featuresLead": "Salasanat, pääsyavaimet ja 2FA-koodit. Kaikki samassa paikassa ja saman salauksen takana.",
     "features": [
@@ -56,7 +56,7 @@
     "securityLead": "Siksi kukaan muu kuin sinä ei voi avata holvia, ei edes kehittäjä. Tälle on hintansa: jos unohdat pääsalasanasi, holvia ei voi palauttaa.",
     "steps": [
       ["Pääsalasana", "Pysyy laitteellasi, eikä sitä tallenneta minnekään."],
-      ["PBKDF2", "Avain johdetaan 600 000 kierroksella."],
+      ["Argon2id", "Avain johdetaan 64 Mt:n muistilla."],
       ["Avain", "Elää vain tämän istunnon ajan, muistissa."],
       ["AES-256-GCM", "Holvi salataan tällä avaimella."],
       ["Salattu tiedosto", "Vasta sen jälkeen se tallennetaan."]

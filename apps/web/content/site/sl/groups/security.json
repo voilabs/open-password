@@ -3,42 +3,14 @@
   "title": "Varnost",
   "menuIntro": "Vaše glavno geslo nikoli ne zapusti vaše naprave.",
   "metaTitle": "Varnost in šifriranje | Open Password",
-  "metaDescription": "Open Password šifrira vaš trezor z AES-256-GCM in izpelje ključ s PBKDF2 v 600.000 krogih. Brez strežnika, brez računa. Nihče razen vas ga ne more odpreti.",
   "h1": "Vi držite ključ, trezor ostane zaklenjen.",
   "lead": "Vaš trezor je šifriran v vaši napravi s ključem, izpeljanim iz vašega glavnega gesla. Šele nato se kamorkoli shrani.",
   "items": [
     {
       "slug": "encryption",
       "title": "Šifriranje",
-      "short": "AES-256-GCM in PBKDF2 s 600.000 krogi.",
-      "metaTitle": "Šifriranje AES-256-GCM in PBKDF2 | Open Password",
-      "metaDescription": "Open Password šifrira vaš trezor z AES-256-GCM. Ključ se izpelje iz vašega glavnega gesla s PBKDF2 v 600.000 krogih v vaši napravi pred shranjevanjem.",
       "h1": "Najprej šifriraj, nato shrani.",
-      "lead": "Vaš trezor je šifriran v vaši napravi s ključem, izpeljanim iz vašega glavnega gesla. Šele nato se kamorkoli shrani.",
-      "sections": [
-        {
-          "h": "Ključ: PBKDF2, 600.000 krogov",
-          "p": "Vaše glavno geslo se ne uporabi neposredno kot ključ. Ključ se iz njega izpelje s PBKDF2 v 600.000 krogih. Ti krogi naredijo vsako ugibanje počasno in drago za vsakogar, ki poskuša ugotoviti vaše glavno geslo."
-        },
-        {
-          "h": "Trezor: AES-256-GCM",
-          "p": "Trezor je šifriran s tem ključem z uporabo AES-256-GCM. Način GCM preveri tudi, ali so bili šifrirani podatki spremenjeni, zato se poseg v trezor takoj opazi."
-        },
-        {
-          "h": "Šifriranje poteka v vaši napravi",
-          "p": "Vse to se zgodi v vaši napravi. V shrambo gredo samo šifrirane datoteke, ne glede na to, ali gre za brskalnik ali vaš lasten strežnik."
-        }
-      ],
-      "faq": [
-        [
-          "Ali je moje glavno geslo kje shranjeno?",
-          "Ne. Vaše glavno geslo nikoli ne zapusti vaše naprave in ni shranjeno nikjer."
-        ],
-        [
-          "Čemu služi 600.000 krogov PBKDF2?",
-          "Nalašč upočasnijo izpeljavo ključa, kar močno oteži iskanje glavnega gesla s poskušanjem."
-        ]
-      ]
+      "lead": "Vaš trezor je šifriran v vaši napravi s ključem, izpeljanim iz vašega glavnega gesla. Šele nato se kamorkoli shrani."
     },
     {
       "slug": "serverless",

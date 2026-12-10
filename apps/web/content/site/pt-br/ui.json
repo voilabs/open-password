@@ -41,7 +41,7 @@
     "metaDescription": "Guarde senhas, chaves de acesso e códigos 2FA em um só cofre. Ele é criptografado com AES-256-GCM no seu dispositivo. Sem servidor, conta ou anúncios.",
     "heroLines": ["Só você", "abre o cofre."],
     "heroLead": "Senhas, chaves de acesso e códigos 2FA em um só cofre, criptografado no seu dispositivo. Sem servidor, sem conta, gratuito e de código aberto.",
-    "facts": ["de criptografia GCM", "rodadas de PBKDF2", "idiomas disponíveis"],
+    "facts": ["de criptografia GCM", "de memória Argon2id", "idiomas disponíveis"],
     "featuresLines": ["Tudo em", "um só cofre."],
     "featuresLead": "Senhas, chaves de acesso e códigos 2FA. Tudo no mesmo lugar, com a mesma criptografia.",
     "features": [
@@ -56,7 +56,7 @@
     "securityLead": "Por isso ninguém além de você consegue abrir o cofre, nem mesmo o desenvolvedor. Há um custo: se você esquecer a senha mestra, não existe como recuperá-la.",
     "steps": [
       ["Senha mestra", "Fica no seu dispositivo e não é guardada em lugar nenhum."],
-      ["PBKDF2", "A chave é derivada em 600.000 rodadas."],
+      ["Argon2id", "A chave é derivada usando 64 MB de memória."],
       ["Chave", "Existe só nesta sessão, na memória."],
       ["AES-256-GCM", "O cofre é criptografado com essa chave."],
       ["Arquivo criptografado", "Só depois disso ele é salvo."]

@@ -41,7 +41,7 @@
     "metaDescription": "Glabājiet paroles, piekļuves atslēgas un 2FA kodus vienā glabātavā. Tā tiek šifrēta ierīcē ar AES-256-GCM; bez servera, konta un reklāmām.",
     "heroLines": ["Glabātavu", "atverat jūs."],
     "heroLead": "Paroles, piekļuves atslēgas un 2FA kodi vienā glabātavā, šifrēti jūsu ierīcē. Bez servera, bez konta, bezmaksas un ar atvērtu kodu.",
-    "facts": ["GCM šifrēšana", "PBKDF2 kārtas", "valodās pieejams"],
+    "facts": ["GCM šifrēšana", "Argon2id atmiņa", "valodās pieejams"],
     "featuresLines": ["Viss vienā", "glabātavā."],
     "featuresLead": "Paroles, piekļuves atslēgas un 2FA kodi. Viss vienuviet, ar vienu un to pašu šifrēšanu.",
     "features": [
@@ -56,7 +56,7 @@
     "securityLead": "Tāpēc glabātavu nevar atvērt neviens cits, arī izstrādātājs ne. Tam ir sava cena: ja aizmirsīsiet galveno paroli, to atgūt nevarēs.",
     "steps": [
       ["Galvenā parole", "Paliek jūsu ierīcē un netiek nekur glabāta."],
-      ["PBKDF2", "Atslēgu atvasina 600 000 kārtās."],
+      ["Argon2id", "Atslēga tiek atvasināta, izmantojot 64 MB atmiņas."],
       ["Atslēga", "Dzīvo tikai šajā sesijā, atmiņā."],
       ["AES-256-GCM", "Glabātava tiek šifrēta ar šo atslēgu."],
       ["Šifrēts fails", "Tikai pēc tam tas tiek saglabāts."]

@@ -41,7 +41,7 @@
     "metaDescription": "Hoidke paroolid, pääsuvõtmed ja 2FA koodid ühes hoidlas. Hoidla krüpteeritakse teie seadmes AES-256-GCM-iga. Serverit, kontot ja reklaame pole.",
     "heroLines": ["Hoidla avate", "ainult teie."],
     "heroLead": "Paroolid, pääsuvõtmed ja 2FA koodid ühes hoidlas, krüpteeritult teie seadmes. Serverit ega kontot pole, tasuta ja avatud lähtekoodiga.",
-    "facts": ["krüpteerimine GCM-režiimis", "PBKDF2 vooru", "keeles saadaval"],
+    "facts": ["krüpteerimine GCM-režiimis", "Argon2id mälu", "keeles saadaval"],
     "featuresLines": ["Kõik", "ühes hoidlas."],
     "featuresLead": "Paroolid, pääsuvõtmed ja 2FA koodid. Kõik ühes kohas, sama krüpteeringuga.",
     "features": [
@@ -56,7 +56,7 @@
     "securityLead": "Seetõttu ei saa hoidlat avada keegi peale teie, ka arendaja mitte. Sellel on hind: kui unustate ülemparooli, pole seda võimalik taastada.",
     "steps": [
       ["Ülemparool", "Jääb teie seadmesse, seda ei salvestata kuhugi."],
-      ["PBKDF2", "Võti luuakse 600 000 voorus."],
+      ["Argon2id", "Võti tuletatakse 64 MB mälu abil."],
       ["Võti", "Eksisteerib ainult selle seansi ajal, mälus."],
       ["AES-256-GCM", "Hoidla krüpteeritakse selle võtmega."],
       ["Krüpteeritud fail", "Alles seejärel see salvestatakse."]

@@ -367,7 +367,7 @@
     "message": "○ ডেস্কটপ অফলাইন (লোকাল ক্যাশ)"
   },
   "derivingKey": {
-    "message": "কী তৈরি হচ্ছে (600,000 PBKDF2 রাউন্ড)…"
+    "message": "কী তৈরি হচ্ছে…"
   },
   "resetThisDevice": {
     "message": "এই ডিভাইস রিসেট করুন"

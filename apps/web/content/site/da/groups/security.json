@@ -3,42 +3,14 @@
   "title": "Sikkerhed",
   "menuIntro": "Din hovedadgangskode forlader aldrig din enhed.",
   "metaTitle": "Sikkerhed og kryptering | Open Password",
-  "metaDescription": "Open Password krypterer din boks med AES-256-GCM og udleder nøglen med PBKDF2 i 600.000 runder. Ingen server, ingen konto. Ingen andre end dig kan åbne den.",
   "h1": "Du har nøglen, boksen forbliver låst.",
   "lead": "Din boks krypteres på din enhed med en nøgle udledt af din hovedadgangskode. Først derefter gemmes den nogen steder.",
   "items": [
     {
       "slug": "encryption",
       "title": "Kryptering",
-      "short": "AES-256-GCM og PBKDF2 med 600.000 runder.",
-      "metaTitle": "AES-256-GCM-kryptering og PBKDF2 | Open Password",
-      "metaDescription": "Open Password krypterer din boks med AES-256-GCM. Nøglen udledes af din hovedadgangskode med PBKDF2 i 600.000 runder på din enhed, før den gemmes.",
       "h1": "Kryptér først, gem derefter.",
-      "lead": "Din boks krypteres på din enhed med en nøgle udledt af din hovedadgangskode. Først derefter gemmes den nogen steder.",
-      "sections": [
-        {
-          "h": "Nøglen: PBKDF2, 600.000 runder",
-          "p": "Din hovedadgangskode bruges ikke direkte som nøgle. Der udledes en nøgle fra den med PBKDF2 i 600.000 runder. Disse runder gør hvert gæt langsomt og dyrt for enhver, der forsøger at finde din hovedadgangskode."
-        },
-        {
-          "h": "Boksen: AES-256-GCM",
-          "p": "Boksen krypteres med denne nøgle ved hjælp af AES-256-GCM. GCM-tilstanden tjekker også, om de krypterede data er blevet ændret, så en manipuleret boks opdages."
-        },
-        {
-          "h": "Kryptering sker på din enhed",
-          "p": "Alt dette sker på din enhed. Der sendes kun krypterede filer til lageret, uanset om det er en browser eller din egen server."
-        }
-      ],
-      "faq": [
-        [
-          "Bliver min hovedadgangskode gemt nogen steder?",
-          "Nej. Din hovedadgangskode forlader aldrig din enhed og gemmes ingen steder."
-        ],
-        [
-          "Hvad er de 600.000 PBKDF2-runder til for?",
-          "De gør med vilje nøgleudledningen langsom, hvilket gør det langt sværere at finde hovedadgangskoden ved gæt og forsøg."
-        ]
-      ]
+      "lead": "Din boks krypteres på din enhed med en nøgle udledt af din hovedadgangskode. Først derefter gemmes den nogen steder."
     },
     {
       "slug": "serverless",

@@ -4,7 +4,7 @@ Pilih penyimpanan Anda: browser ini, repositori GitHub pribadi Anda, proyek GitL
 
 Isi login; menyimpan dan memperbarui akun; menghasilkan kata sandi yang kuat; gunakan kunci sandi; menangkap kode QR 2FA dari layar; cari beberapa brankas; meninjau kesehatan kata sandi; mengimpor, mengekspor, dan menyinkronkan data terenkripsi.
 
-Gudang Anda dienkripsi di perangkat Anda dengan AES-256-GCM dan kunci yang berasal dari kata sandi utama Anda menggunakan PBKDF2-SHA256. Penyedia penyimpanan hanya menerima file brankas terenkripsi. Pengembang tidak dapat memulihkan kata sandi utama Anda. Ekspor teks biasa berisi informasi sensitif.
+Gudang Anda dienkripsi di perangkat Anda dengan AES-256-GCM dan kunci yang berasal dari kata sandi utama Anda menggunakan Argon2id. Penyedia penyimpanan hanya menerima file brankas terenkripsi. Pengembang tidak dapat memulihkan kata sandi utama Anda. Ekspor teks biasa berisi informasi sensitif.
 
 Ekstensi ini menggunakan akses situs untuk isi otomatis dan simpan saran. Anda memicu penangkapan QR, yang diproses secara lokal. Tidak ada database atau analitik vault yang dioperasikan pengembang. Berbagi desktop berfungsi di komputer yang sama; gunakan penyedia penyimpanan Anda untuk sinkronisasi lintas perangkat.
 

@@ -3,42 +3,14 @@
   "title": "Bezpečnosť",
   "menuIntro": "Vaše hlavné heslo nikdy neopustí vaše zariadenie.",
   "metaTitle": "Bezpečnosť a šifrovanie | Open Password",
-  "metaDescription": "Open Password šifruje váš trezor pomocou AES-256-GCM a odvodzuje kľúč pomocou PBKDF2 v 600 000 kolách. Bez servera, bez účtu. Okrem vás ho nikto neotvorí.",
   "h1": "Kľúč držíte vy, trezor zostáva zamknutý.",
   "lead": "Váš trezor sa zašifruje na vašom zariadení kľúčom odvodeným z vášho hlavného hesla. Až potom sa niekam uloží.",
   "items": [
     {
       "slug": "encryption",
       "title": "Šifrovanie",
-      "short": "AES-256-GCM a PBKDF2 so 600 000 kolami.",
-      "metaTitle": "Šifrovanie AES-256-GCM a PBKDF2 | Open Password",
-      "metaDescription": "Open Password šifruje váš trezor pomocou AES-256-GCM. Kľúč sa odvodzuje z vášho hlavného hesla pomocou PBKDF2 v 600 000 kolách priamo na vašom zariadení pred uložením.",
       "h1": "Najprv zašifrovať, potom uložiť.",
-      "lead": "Váš trezor sa zašifruje na vašom zariadení kľúčom odvodeným z vášho hlavného hesla. Až potom sa niekam uloží.",
-      "sections": [
-        {
-          "h": "Kľúč: PBKDF2, 600 000 kôl",
-          "p": "Vaše hlavné heslo sa nepoužíva priamo ako kľúč. Kľúč sa z neho odvodí pomocou PBKDF2 v 600 000 kolách. Tieto kolá robia každý pokus pomalým a nákladným pre kohokoľvek, kto sa snaží vaše hlavné heslo uhádnuť."
-        },
-        {
-          "h": "Trezor: AES-256-GCM",
-          "p": "Trezor sa týmto kľúčom zašifruje pomocou AES-256-GCM. Režim GCM zároveň kontroluje, či zašifrované údaje neboli zmenené, takže neoprávnený zásah do trezoru sa hneď odhalí."
-        },
-        {
-          "h": "Šifrovanie prebieha na vašom zariadení",
-          "p": "Všetko sa deje na vašom zariadení. Do úložiska odchádzajú iba šifrované súbory, či už ide o prehliadač alebo váš vlastný server."
-        }
-      ],
-      "faq": [
-        [
-          "Je moje hlavné heslo niekde uložené?",
-          "Nie. Vaše hlavné heslo nikdy neopustí vaše zariadenie a nikde sa neukladá."
-        ],
-        [
-          "Na čo slúži 600 000 kôl PBKDF2?",
-          "Úmyselne spomaľujú odvodzovanie kľúča, čím výrazne sťažujú hľadanie hlavného hesla metódou pokusu a omylu."
-        ]
-      ]
+      "lead": "Váš trezor sa zašifruje na vašom zariadení kľúčom odvodeným z vášho hlavného hesla. Až potom sa niekam uloží."
     },
     {
       "slug": "serverless",

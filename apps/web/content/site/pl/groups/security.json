@@ -3,42 +3,14 @@
   "title": "Bezpieczeństwo",
   "menuIntro": "Twoje hasło główne nigdy nie opuszcza urządzenia.",
   "metaTitle": "Bezpieczeństwo i szyfrowanie | Open Password",
-  "metaDescription": "Open Password szyfruje sejf AES-256-GCM, a klucz wyprowadza przez PBKDF2 w 600 000 rund. Bez serwera i konta: sejf otworzysz tylko Ty.",
   "h1": "Klucz masz Ty, sejf jest zamknięty.",
   "lead": "Sejf jest szyfrowany na Twoim urządzeniu kluczem wyprowadzonym z hasła głównego. Dopiero potem jest gdziekolwiek zapisywany.",
   "items": [
     {
       "slug": "encryption",
       "title": "Szyfrowanie",
-      "short": "AES-256-GCM i PBKDF2 w 600 000 rund.",
-      "metaTitle": "Szyfrowanie AES-256-GCM i PBKDF2 | Open Password",
-      "metaDescription": "Open Password szyfruje sejf AES-256-GCM, a klucz z hasła głównego wyprowadza przez PBKDF2 w 600 000 rund. Szyfrowanie odbywa się na urządzeniu.",
       "h1": "Najpierw szyfruj, potem zapisuj.",
-      "lead": "Sejf jest szyfrowany na Twoim urządzeniu kluczem wyprowadzonym z hasła głównego. Dopiero potem jest gdziekolwiek zapisywany.",
-      "sections": [
-        {
-          "h": "Klucz: PBKDF2, 600 000 rund",
-          "p": "Twoje hasło główne nie jest używane bezpośrednio jako klucz. PBKDF2 wyprowadza z niego klucz w 600 000 rundach. Te rundy sprawiają, że każda próba odgadnięcia hasła głównego jest droga i wolna."
-        },
-        {
-          "h": "Sejf: AES-256-GCM",
-          "p": "Sejf jest szyfrowany tym kluczem algorytmem AES-256-GCM. Tryb GCM sprawdza też, czy zaszyfrowane dane nie zostały zmienione, więc naruszony sejf zostanie wykryty."
-        },
-        {
-          "h": "Szyfrowanie odbywa się na urządzeniu",
-          "p": "Cały ten proces dzieje się na Twoim urządzeniu. Do miejsca przechowywania, czy to przeglądarki, czy własnego serwera, trafiają wyłącznie zaszyfrowane pliki."
-        }
-      ],
-      "faq": [
-        [
-          "Czy moje hasło główne jest gdzieś przechowywane?",
-          "Nie. Twoje hasło główne nigdy nie opuszcza urządzenia i nie jest nigdzie zapisywane."
-        ],
-        [
-          "Do czego służy 600 000 rund w PBKDF2?",
-          "Celowo spowalnia wyprowadzanie klucza, co bardzo utrudnia odgadywanie hasła głównego metodą prób i błędów."
-        ]
-      ]
+      "lead": "Sejf jest szyfrowany na Twoim urządzeniu kluczem wyprowadzonym z hasła głównego. Dopiero potem jest gdziekolwiek zapisywany."
     },
     {
       "slug": "serverless",

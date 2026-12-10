@@ -41,7 +41,7 @@
     "metaDescription": "Bewaar je wachtwoorden, passkeys en 2FA-codes in één kluis. Je kluis wordt op je apparaat versleuteld met AES-256-GCM. Geen server, geen account, geen advertenties.",
     "heroLines": ["Alleen jij", "opent je kluis."],
     "heroLead": "Wachtwoorden, passkeys en 2FA-codes in één kluis, versleuteld op je apparaat. Geen server, geen account, gratis en open source.",
-    "facts": ["-versleuteling met GCM", "PBKDF2-ronden", "talen beschikbaar"],
+    "facts": ["-versleuteling met GCM", "Argon2id-geheugen", "talen beschikbaar"],
     "featuresLines": ["Alles in", "één kluis."],
     "featuresLead": "Wachtwoorden, passkeys en 2FA-codes. Alles op één plek, met dezelfde versleuteling.",
     "features": [
@@ -56,7 +56,7 @@
     "securityLead": "Daarom kan niemand je kluis openen behalve jij, ook de ontwikkelaar niet. Dat heeft een prijs: als je je hoofdwachtwoord vergeet, is er geen manier om je kluis te herstellen.",
     "steps": [
       ["Hoofdwachtwoord", "Blijft op je apparaat en wordt nergens opgeslagen."],
-      ["PBKDF2", "Er wordt een sleutel afgeleid in 600.000 ronden."],
+      ["Argon2id", "De sleutel wordt afgeleid met 64 MB geheugen."],
       ["Sleutel", "Bestaat alleen tijdens deze sessie, in het geheugen."],
       ["AES-256-GCM", "De kluis wordt met deze sleutel versleuteld."],
       ["Versleuteld bestand", "Pas daarna wordt het opgeslagen."]

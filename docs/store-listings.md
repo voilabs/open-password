@@ -18,7 +18,7 @@ Choose where to store your vault: on your device, in your own GitHub or GitLab r
 
 Features include password generation, search, favorites, password history, vault health checks, TOTP codes, 2FA QR scanning, encrypted offline storage and optional biometric unlocking. Native builds can integrate with Android autofill after you enable Open Password as a password provider.
 
-Vault data is encrypted using AES-256-GCM with a key derived from your master password using PBKDF2-SHA256. Keep that password safe: the developer cannot recover it. Plaintext exports contain sensitive data and should be stored securely.
+Vault data is encrypted using AES-256-GCM with a key derived from your master password using Argon2id. Keep that password safe: the developer cannot recover it. Plaintext exports contain sensitive data and should be stored securely.
 
 Camera access is used only when you scan a QR code. There are no ads or analytics in the application code. Storage providers operate under their own privacy policies.
 
@@ -48,7 +48,7 @@ Open Password keeps passwords, passkeys and two-factor codes in a vault encrypte
 
 Choose local browser storage, your own private GitHub repository, GitLab project, WebDAV server or the desktop app's local server. Use autofill, save/update suggestions, password generation, passkeys, TOTP, screen QR capture, multiple vaults, import/export, password history and trash.
 
-The extension uses AES-256-GCM and PBKDF2-SHA256. Storage services receive encrypted vault files. The extension handles page addresses and login fields locally to offer autofill and save suggestions. No developer-operated vault database, analytics or tracking is included in the project.
+The extension uses AES-256-GCM and Argon2id. Storage services receive encrypted vault files. The extension handles page addresses and login fields locally to offer autofill and save suggestions. No developer-operated vault database, analytics or tracking is included in the project.
 
 Keep your master password safe; the developer cannot recover it. Plaintext exports contain sensitive information. Desktop sharing is local to the same computer. The project has not been independently security audited.
 

@@ -367,7 +367,7 @@
     "message": "○ Skrivebordet er frakoblet (lokal hurtigbuffer)"
   },
   "derivingKey": {
-    "message": "Lager nøkkel (600 000 PBKDF2-runder) …"
+    "message": "Lager nøkkel …"
   },
   "resetThisDevice": {
     "message": "Tilbakestill denne enheten"

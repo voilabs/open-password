@@ -41,7 +41,7 @@
     "metaDescription": "Hesla, přístupové klíče a kódy 2FA v jednom trezoru. Trezor se šifruje na vašem zařízení pomocí AES-256-GCM. Bez serveru, bez účtu, bez reklam.",
     "heroLines": ["Trezor", "otevíráte vy."],
     "heroLead": "Hesla, přístupové klíče a kódy 2FA v jednom trezoru, šifrované na vašem zařízení. Bez serveru, bez účtu, zdarma a open source.",
-    "facts": ["šifrování s GCM", "kol PBKDF2", "dostupných jazyků"],
+    "facts": ["šifrování s GCM", "paměti Argon2id", "dostupných jazyků"],
     "featuresLines": ["Vše v jednom", "trezoru."],
     "featuresLead": "Hesla, přístupové klíče a kódy 2FA. Všechno na jednom místě a stejně šifrované.",
     "features": [
@@ -56,7 +56,7 @@
     "securityLead": "Proto trezor nikdo kromě vás neotevře, ani vývojář. Má to ale svou cenu: když hlavní heslo zapomenete, nelze trezor nijak obnovit.",
     "steps": [
       ["Hlavní heslo", "Zůstává na vašem zařízení a nikam se neukládá."],
-      ["PBKDF2", "Klíč se odvozuje v 600 000 kolech."],
+      ["Argon2id", "Klíč se odvozuje s 64 MB paměti."],
       ["Klíč", "Existuje jen v paměti a jen během této relace."],
       ["AES-256-GCM", "Tímto klíčem se trezor šifruje."],
       ["Šifrovaný soubor", "Teprve potom se uloží."]

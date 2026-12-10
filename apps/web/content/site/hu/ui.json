@@ -41,7 +41,7 @@
     "metaDescription": "Jelszavak, hozzáférési kulcsok és 2FA-kódok egy széfben. A széf az eszközén AES-256-GCM-mel titkosított; nincs szerver, fiók és reklám.",
     "heroLines": ["A széfet", "Ön nyitja."],
     "heroLead": "Jelszavak, hozzáférési kulcsok és 2FA-kódok egyetlen széfben, az eszközén titkosítva. Nincs szerver, nincs fiók, ingyenes és nyílt forráskódú.",
-    "facts": ["GCM-titkosítás", "PBKDF2-kör", "nyelven érhető el"],
+    "facts": ["GCM-titkosítás", "Argon2id-memória", "nyelven érhető el"],
     "featuresLines": ["Egy széf,", "minden benne."],
     "featuresLead": "Jelszavak, hozzáférési kulcsok és 2FA-kódok. Mind egy helyen, ugyanazzal a titkosítással.",
     "features": [
@@ -56,7 +56,7 @@
     "securityLead": "Ezért a széfet Önön kívül senki sem nyithatja ki, a fejlesztő sem. Ennek ára van: ha elfelejti a mesterjelszót, nincs mód a helyreállításra.",
     "steps": [
       ["Mesterjelszó", "Az eszközén marad, sehol sincs eltárolva."],
-      ["PBKDF2", "A kulcs 600 000 körben jön létre."],
+      ["Argon2id", "A kulcs 64 MB memóriával készül."],
       ["Kulcs", "Csak az adott munkamenetben, a memóriában él."],
       ["AES-256-GCM", "A széf ezzel a kulccsal titkosított."],
       ["Titkosított fájl", "Csak ezután kerül mentésre."]

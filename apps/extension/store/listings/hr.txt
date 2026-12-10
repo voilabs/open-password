@@ -4,7 +4,7 @@ Odaberite svoju pohranu: ovaj preglednik, vaš privatni GitHub repozitorij, vaš
 
 Ispunite prijave; spremanje i ažuriranje računa; generirati jake lozinke; koristiti zaporke; snimanje 2FA QR kodova sa zaslona; pretraživanje više trezora; pregled stanja lozinke; uvoz, izvoz i sinkronizacija šifriranih podataka.
 
-Vaš trezor je šifriran na vašem uređaju s AES-256-GCM i ključem izvedenim iz vaše glavne lozinke pomoću PBKDF2-SHA256. Pružatelji usluga pohrane primaju samo šifrirane datoteke trezora. Programer ne može oporaviti vašu glavnu lozinku. Izvoz otvorenog teksta sadrži osjetljive informacije.
+Vaš trezor je šifriran na vašem uređaju s AES-256-GCM i ključem izvedenim iz vaše glavne lozinke pomoću Argon2id. Pružatelji usluga pohrane primaju samo šifrirane datoteke trezora. Programer ne može oporaviti vašu glavnu lozinku. Izvoz otvorenog teksta sadrži osjetljive informacije.
 
 Proširenje koristi pristup web mjestu za automatsko popunjavanje i spremanje prijedloga. Pokrećete QR snimanje, koje se obrađuje lokalno. Ne postoji baza podataka ili analitika trezora kojom upravlja programer. Dijeljenje radne površine radi na istom računalu; koristite svog davatelja pohrane za sinkronizaciju između uređaja.
 

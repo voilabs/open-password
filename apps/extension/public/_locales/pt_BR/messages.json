@@ -367,7 +367,7 @@
     "message": "○ Desktop offline (cache local)"
   },
   "derivingKey": {
-    "message": "Derivando chave (600.000 rodadas PBKDF2)…"
+    "message": "Derivando chave…"
   },
   "resetThisDevice": {
     "message": "Redefinir este dispositivo"

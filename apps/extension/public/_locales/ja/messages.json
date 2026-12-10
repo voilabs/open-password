@@ -367,7 +367,7 @@
     "message": "○ デスクトップはオフライン（ローカルキャッシュ）"
   },
   "derivingKey": {
-    "message": "鍵を導出中 (600,000 PBKDF2 ラウンド)…"
+    "message": "鍵を導出中…"
   },
   "resetThisDevice": {
     "message": "このデバイスをリセット"

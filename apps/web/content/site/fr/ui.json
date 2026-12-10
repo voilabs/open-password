@@ -41,7 +41,7 @@
     "metaDescription": "Gardez mots de passe, passkeys et codes 2FA dans un seul coffre, chiffré sur votre appareil en AES-256-GCM. Sans serveur, sans compte, sans publicité.",
     "heroLines": ["Vous seul", "ouvrez le coffre."],
     "heroLead": "Mots de passe, passkeys et codes 2FA dans un seul coffre, chiffré sur votre appareil. Sans serveur, sans compte, gratuit et open source.",
-    "facts": ["chiffrement GCM", "tours PBKDF2", "langues disponibles"],
+    "facts": ["chiffrement GCM", "de mémoire Argon2id", "langues disponibles"],
     "featuresLines": ["Tout dans", "un seul coffre."],
     "featuresLead": "Mots de passe, passkeys et codes 2FA. Tout au même endroit, avec le même chiffrement.",
     "features": [
@@ -56,7 +56,7 @@
     "securityLead": "C'est pourquoi personne d'autre que vous ne peut ouvrir le coffre, pas même le développeur. Cela a un prix : si vous oubliez votre mot de passe principal, rien ne permet de récupérer le coffre.",
     "steps": [
       ["Mot de passe principal", "Il reste sur votre appareil et n'est stocké nulle part."],
-      ["PBKDF2", "La clé est dérivée en 600 000 tours."],
+      ["Argon2id", "La clé est dérivée avec 64 Mo de mémoire."],
       ["Clé", "Elle ne vit qu'en mémoire, le temps de la session."],
       ["AES-256-GCM", "Le coffre est chiffré avec cette clé."],
       ["Fichier chiffré", "Il n'est enregistré qu'à ce moment-là."]

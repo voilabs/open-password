@@ -367,7 +367,7 @@
     "message": "○ Desktop offline (cache lokal)"
   },
   "derivingKey": {
-    "message": "Membuat kunci (600.000 putaran PBKDF2)…"
+    "message": "Membuat kunci…"
   },
   "resetThisDevice": {
     "message": "Setel ulang perangkat ini"

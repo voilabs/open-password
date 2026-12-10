@@ -49,7 +49,7 @@
     "heroLead": "Şifre, passkey ve 2FA kodu tek kasada, cihazında şifreli. Sunucu yok, hesap yok, ücretsiz ve açık kaynak.",
     "facts": [
       "GCM ile şifreleme",
-      "PBKDF2 turu",
+      "Argon2id belleği",
       "dilde kullanılabilir"
     ],
     "featuresLines": [
@@ -95,8 +95,8 @@
         "Cihazında kalır, hiçbir yerde saklanmaz."
       ],
       [
-        "PBKDF2",
-        "600.000 turda anahtar türetilir."
+        "Argon2id",
+        "Anahtar 64 MB bellekle türetilir."
       ],
       [
         "Anahtar",

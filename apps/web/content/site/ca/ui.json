@@ -41,7 +41,7 @@
     "metaDescription": "Desa contrasenyes, claus d'accés i codis 2FA en una sola caixa forta. Es xifra al teu dispositiu amb AES-256-GCM; sense servidor, compte ni anuncis.",
     "heroLines": ["La caixa forta", "l'obres tu."],
     "heroLead": "Contrasenyes, claus d'accés i codis 2FA en una sola caixa forta, xifrada al teu dispositiu. Sense servidor ni compte, gratuït i de codi obert.",
-    "facts": ["xifrat GCM", "rondes de PBKDF2", "idiomes disponibles"],
+    "facts": ["xifrat GCM", "de memòria Argon2id", "idiomes disponibles"],
     "featuresLines": ["Tot en una", "sola caixa."],
     "featuresLead": "Contrasenyes, claus d'accés i codis 2FA. Tot al mateix lloc, amb el mateix xifrat.",
     "features": [
@@ -56,7 +56,7 @@
     "securityLead": "Per això ningú més que tu pot obrir la caixa forta, ni tan sols el desenvolupador. Té un preu: si oblides la contrasenya mestra, no hi ha manera de recuperar-la.",
     "steps": [
       ["Contrasenya mestra", "Es queda al dispositiu i no es desa enlloc."],
-      ["PBKDF2", "La clau es genera amb 600.000 rondes."],
+      ["Argon2id", "La clau es deriva amb 64 MB de memòria."],
       ["Clau", "Viu només durant aquesta sessió, a la memòria."],
       ["AES-256-GCM", "La caixa forta es xifra amb aquesta clau."],
       ["Fitxer xifrat", "Només després es desa."]

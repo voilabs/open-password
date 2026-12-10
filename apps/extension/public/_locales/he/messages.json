@@ -367,7 +367,7 @@
     "message": "○ שולחן העבודה לא מקוון (מטמון מקומי)"
   },
   "derivingKey": {
-    "message": "יוצר מפתח (600,000 סבבי PBKDF2)…"
+    "message": "יוצר מפתח…"
   },
   "resetThisDevice": {
     "message": "איפוס המכשיר הזה"

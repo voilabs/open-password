@@ -3,42 +3,14 @@
   "title": "Sikkerhet",
   "menuIntro": "Hovedpassordet ditt forlater aldri enheten din.",
   "metaTitle": "Sikkerhet og kryptering | Open Password",
-  "metaDescription": "Open Password krypterer hvelvet ditt med AES-256-GCM og utleder nøkkelen med PBKDF2 i 600 000 runder. Ingen server, ingen konto. Ingen andre enn du kan åpne det.",
   "h1": "Du holder nøkkelen, hvelvet forblir låst.",
   "lead": "Hvelvet ditt krypteres på enheten din med en nøkkel utledet fra hovedpassordet ditt. Først etterpå lagres det noe sted.",
   "items": [
     {
       "slug": "encryption",
       "title": "Kryptering",
-      "short": "AES-256-GCM og PBKDF2 med 600 000 runder.",
-      "metaTitle": "AES-256-GCM-kryptering og PBKDF2 | Open Password",
-      "metaDescription": "Open Password krypterer hvelvet ditt med AES-256-GCM. Nøkkelen utledes fra hovedpassordet ditt med PBKDF2 i 600 000 runder, på enheten din før lagring.",
       "h1": "Krypter først, lagre deretter.",
-      "lead": "Hvelvet ditt krypteres på enheten din med en nøkkel utledet fra hovedpassordet ditt. Først etterpå lagres det noe sted.",
-      "sections": [
-        {
-          "h": "Nøkkelen: PBKDF2, 600 000 runder",
-          "p": "Hovedpassordet ditt brukes ikke direkte som nøkkel. En nøkkel utledes fra det med PBKDF2 i 600 000 runder. Disse rundene gjør hver gjetning treg og kostbar for alle som prøver å finne ut hovedpassordet ditt."
-        },
-        {
-          "h": "Hvelvet: AES-256-GCM",
-          "p": "Hvelvet krypteres med denne nøkkelen ved hjelp av AES-256-GCM. GCM-modus kontrollerer også om de krypterte dataene har blitt endret, slik at et manipulert hvelv blir oppdaget."
-        },
-        {
-          "h": "Kryptering skjer på enheten din",
-          "p": "Alt dette skjer på enheten din. Bare krypterte filer sendes til lagring, enten det er en nettleser eller din egen server."
-        }
-      ],
-      "faq": [
-        [
-          "Lagres hovedpassordet mitt noe sted?",
-          "Nei. Hovedpassordet ditt forlater aldri enheten din og lagres ingen steder."
-        ],
-        [
-          "Hva er de 600 000 PBKDF2-rundene til?",
-          "De gjør nøkkelutledningen tregere med vilje, noe som gjør det mye vanskeligere å finne hovedpassordet ved prøving og feiling."
-        ]
-      ]
+      "lead": "Hvelvet ditt krypteres på enheten din med en nøkkel utledet fra hovedpassordet ditt. Først etterpå lagres det noe sted."
     },
     {
       "slug": "serverless",

@@ -11,7 +11,7 @@
  *  - chrome.storage.local   → şifreli kayıtlar (.enc), meta, ŞİFRELİ GitHub config
  *  - chrome.storage.session → yalnızca oturum anahtarı (RAM; tarayıcı kapanınca silinir)
  *  - SW belleği             → çözülmüş Vault nesnesi (SW uykuya geçince kaybolur,
- *                              oturum anahtarıyla PBKDF2 tekrarlanmadan geri yüklenir)
+ *                              oturum anahtarıyla KDF tekrarlanmadan geri yüklenir)
  */
 
 import { checkVerifier, decryptJson, deriveKeyFromParams, encryptJson, exportRawKey, importRawKey, CryptoError } from '@core/crypto';
