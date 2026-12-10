@@ -1,10 +1,12 @@
 name: Mobile release
 # Push a tag like mobile-v1.1.0 (it must match apps/mobile/app.json and package.json). The mobile
 # app has its own version line, so it does not use the v* tags of desktop/extension/CLI.
-# Android: EAS builds and signs the AAB, `eas submit` uploads it to Google Play (internal track,
-# draft by default). iOS: EAS builds and signs the IPA, `eas submit` uploads it to App Store
-# Connect / TestFlight. Each platform is skipped with a warning until its secrets exist.
-# Store review, rollout to production and App Store release stay manual in the consoles.
+# Android: EAS builds and signs the AAB, `eas submit` uploads it to Google Play and rolls it out
+# on the track right away (repository variables PLAY_TRACK, default internal, and
+# PLAY_RELEASE_STATUS, default completed). A Play app that has never been published only accepts
+# drafts; the upload then falls back to a draft with a warning. iOS: EAS builds and signs the IPA,
+# `eas submit` uploads it to App Store Connect / TestFlight. Each platform is skipped with a
+# warning until its secrets exist. Submitting an iOS build for App Store review stays manual.
 on:
   push:
     tags: ['mobile-v*']
@@ -150,7 +152,8 @@ jobs:
         if: env.SUBMIT == 'true'
         env:
           PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
-          PLAY_TRACK: ${{ inputs.track || 'internal' }}
+          PLAY_TRACK: ${{ inputs.track || vars.PLAY_TRACK || 'internal' }}
+          PLAY_RELEASE_STATUS: ${{ vars.PLAY_RELEASE_STATUS || 'completed' }}
           BUILD_ID: ${{ steps.build.outputs.id }}
           BUILD_PATH: ${{ steps.build.outputs.path }}
         run: |
@@ -160,7 +163,20 @@ jobs:
             || { echo "::error::PLAY_SERVICE_ACCOUNT_JSON is not a service-account JSON key"; exit 1; }
           node scripts/ci-submit-profile.cjs android
           if [ -n "$BUILD_PATH" ]; then src=(--path "$BUILD_PATH"); else src=(--id "$BUILD_ID"); fi
-          eas submit --platform android --profile production "${src[@]}" --non-interactive --wait
+          log="$RUNNER_TEMP/play-submit.log"
+          set +e
+          eas submit --platform android --profile production "${src[@]}" --non-interactive --wait 2>&1 | tee "$log"
+          rc=${PIPESTATUS[0]}
+          set -e
+          [ "$rc" -eq 0 ] && exit 0
+          # Google Play accepts only drafts until the app has been published once
+          if [ "$PLAY_RELEASE_STATUS" != draft ] && grep -qi 'draft app' "$log"; then
+            echo "::warning::Google Play accepts only draft releases for this app until it is published once; uploading as a draft"
+            PLAY_RELEASE_STATUS=draft node scripts/ci-submit-profile.cjs android
+            eas submit --platform android --profile production "${src[@]}" --non-interactive --wait
+          else
+            exit 1
+          fi
       - name: Remove the key file
         if: always()
         run: rm -f "$RUNNER_TEMP/play-service-account.json"

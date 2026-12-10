@@ -6,11 +6,13 @@ Three workflows build and publish Open Password. [RELEASING.md](../RELEASING.md)
 | --- | --- | --- |
 | `release.yml` (existing) | tag `v*` | Desktop installers, `SHA256SUMS` signed with `UPDATE_SIGNING_KEY`, GitHub release, CLI on npm |
 | `chrome-web-store.yml` | tag `v*` (same tag) | Builds `apps/extension`, attaches the ZIP to the run, uploads it to the Chrome Web Store item and submits it for review |
-| `mobile-release.yml` | tag `mobile-v*` | Builds and signs the Android AAB and the iOS IPA with EAS, then uploads them to Google Play (internal track, draft) and App Store Connect (TestFlight) |
+| `mobile-release.yml` | tag `mobile-v*` | Builds and signs the Android AAB and the iOS IPA with EAS, then uploads them to Google Play (rolled out on the internal track by default) and App Store Connect (TestFlight) |
 
 Each store step checks its secrets first. If one is missing, the step is skipped with a warning and the rest of the run continues. Until the App Store secrets exist, iOS is simply skipped.
 
-What stays manual: Chrome Web Store review, promoting a Play release from internal to production, and submitting a TestFlight build for App Store review.
+Google Play releases are rolled out automatically. The repository variables (Settings, Secrets and variables, Actions, Variables) choose where: `PLAY_TRACK` (`internal` by default; `alpha`, `beta` or `production`) and `PLAY_RELEASE_STATUS` (`completed` by default; `draft` keeps the release waiting in Play Console). Until the app has been published once, Google Play accepts only drafts, so the upload falls back to a draft with a warning. Production needs Play Console's production access first.
+
+What stays manual: Chrome Web Store review and submitting a TestFlight build for App Store review.
 
 ## Releasing
 
@@ -37,7 +39,7 @@ Use Actions, pick the workflow, then **Run workflow** for an existing tag.
 - **Chrome Web Store:** `publish` off uploads the ZIP as a draft without submitting it for review.
 - **Mobile release:**
   - `platforms`: `all`, `android` or `ios`.
-  - `track`: the Play track. The default is `internal`.
+  - `track`: the Play track. The default is the `PLAY_TRACK` variable, or `internal`.
   - `submit` off: build only.
   - `builder`: `eas` builds on Expo's servers (the default). `runner` builds on the GitHub runner with `eas build --local`, on `macos-latest` for iOS. It uses no EAS build credits, but macOS minutes cost 10× in private repositories.
 
