@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Підключитися до сховища"
   },
+  "setupStepCount": {
+    "message": "Крок $1 з $2"
+  },
+  "setupNext": {
+    "message": "Далі"
+  },
+  "setupBack": {
+    "message": "Назад"
+  },
+  "setupStorageHeading": {
+    "message": "Де зберігати ваше сховище?"
+  },
+  "setupStorageLead": {
+    "message": "Усе спершу шифрується на цьому пристрої. Виберіть, де зберігати зашифроване сховище."
+  },
+  "setupConnectLead": {
+    "message": "Створіть нове сховище або під’єднайтеся до наявного."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Придумайте майстер-пароль"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Введіть майстер-пароль"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Він відкриває сховище на всіх пристроях. Ніхто не зможе відновити його за вас."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Майстер-пароль, з яким було створено це сховище."
+  },
+  "setupLinkSub": {
+    "message": "Перенести з іншого пристрою"
+  },
   "healthTitle": {
     "message": "Безпека паролів"
   },

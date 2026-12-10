@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "பெட்டகத்துடன் இணை"
   },
+  "setupStepCount": {
+    "message": "படி $1/$2"
+  },
+  "setupNext": {
+    "message": "தொடரவும்"
+  },
+  "setupBack": {
+    "message": "பின்"
+  },
+  "setupStorageHeading": {
+    "message": "உங்கள் பெட்டகம் எங்கே இருக்க வேண்டும்?"
+  },
+  "setupStorageLead": {
+    "message": "எல்லாமே முதலில் இந்தச் சாதனத்தில் மறையாக்கப்படும். மறையாக்கப்பட்ட பெட்டகம் எங்கே வைக்கப்பட வேண்டும் எனத் தேர்ந்தெடுக்கவும்."
+  },
+  "setupConnectLead": {
+    "message": "புதிய பெட்டகத்தை உருவாக்கவும் அல்லது ஏற்கெனவே உள்ளதுடன் இணைக்கவும்."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "முதன்மை கடவுச்சொல்லைத் தேர்ந்தெடுக்கவும்"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "முதன்மை கடவுச்சொல்லை உள்ளிடவும்"
+  },
+  "setupPasswordLeadNew": {
+    "message": "இது ஒவ்வொரு சாதனத்திலும் பெட்டகத்தைத் திறக்கும். இதை யாராலும் உங்களுக்காக மீட்க முடியாது."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "இந்தப் பெட்டகம் உருவாக்கப்பட்ட முதன்மை கடவுச்சொல்."
+  },
+  "setupLinkSub": {
+    "message": "வேறு சாதனத்திலிருந்து நகலெடுக்கவும்"
+  },
   "healthTitle": {
     "message": "கடவுச்சொல் பாதுகாப்பு"
   },

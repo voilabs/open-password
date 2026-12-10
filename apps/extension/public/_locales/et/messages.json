@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Ühenda hoidlaga"
   },
+  "setupStepCount": {
+    "message": "Samm $1/$2"
+  },
+  "setupNext": {
+    "message": "Jätka"
+  },
+  "setupBack": {
+    "message": "Tagasi"
+  },
+  "setupStorageHeading": {
+    "message": "Kus su hoidla asub?"
+  },
+  "setupStorageLead": {
+    "message": "Kõik krüptitakse kõigepealt selles seadmes. Vali, kus krüptitud hoidlat hoitakse."
+  },
+  "setupConnectLead": {
+    "message": "Loo uus hoidla või ühenda olemasolevaga."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Vali peaparool"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Sisesta peaparool"
+  },
+  "setupPasswordLeadNew": {
+    "message": "See avab su hoidla igas seadmes. Keegi ei saa seda sinu eest taastada."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Peaparool, millega see hoidla loodi."
+  },
+  "setupLinkSub": {
+    "message": "Kopeeri teisest seadmest"
+  },
   "healthTitle": {
     "message": "Paroolide tervis"
   },

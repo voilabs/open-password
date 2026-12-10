@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "ভল্টে যুক্ত হন"
   },
+  "setupStepCount": {
+    "message": "ধাপ $1/$2"
+  },
+  "setupNext": {
+    "message": "চালিয়ে যান"
+  },
+  "setupBack": {
+    "message": "পেছনে"
+  },
+  "setupStorageHeading": {
+    "message": "আপনার ভল্ট কোথায় থাকবে?"
+  },
+  "setupStorageLead": {
+    "message": "সবকিছু প্রথমে এই ডিভাইসেই এনক্রিপ্ট হয়। এনক্রিপ্ট করা ভল্ট কোথায় রাখা হবে তা বেছে নিন।"
+  },
+  "setupConnectLead": {
+    "message": "নতুন ভল্ট তৈরি করুন বা আগের ভল্টে যুক্ত হন।"
+  },
+  "setupPasswordHeadingNew": {
+    "message": "মাস্টার পাসওয়ার্ড বেছে নিন"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "মাস্টার পাসওয়ার্ড লিখুন"
+  },
+  "setupPasswordLeadNew": {
+    "message": "এটি প্রতিটি ডিভাইসে আপনার ভল্ট খোলে। কেউ এটি আপনার হয়ে পুনরুদ্ধার করতে পারে না।"
+  },
+  "setupPasswordLeadExisting": {
+    "message": "যে মাস্টার পাসওয়ার্ড দিয়ে এই ভল্ট তৈরি হয়েছিল।"
+  },
+  "setupLinkSub": {
+    "message": "অন্য ডিভাইস থেকে কপি করুন"
+  },
   "healthTitle": {
     "message": "পাসওয়ার্ডের স্বাস্থ্য"
   },

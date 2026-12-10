@@ -27,7 +27,7 @@ applyDocumentLocale();
 document.title = t('extName');
 loadSavedTheme();
 
-import { CloseButton, DoneRow, MasterField, Shell, VaultPicker, btnPrimary, close, surface, useEscape } from './common';
+import { CloseButton, Collapse, MasterField, SABER_MS, Saber, Shell, TopCard, VaultPicker, btnPrimary, close, footBtn, surface, useEscape } from './common';
 import { GenerateCard } from './GenerateCard';
 import { OtpCard } from './OtpCard';
 import { PasskeyCard } from './PasskeyCard';
@@ -39,7 +39,7 @@ const MODE = RAW_MODE === 'save' || RAW_MODE === 'passkey' || RAW_MODE === 'otp'
 // Doldurma: üstte ortada tam yuvarlak hap
 // ---------------------------------------------------------------------------
 
-type FillPhase = { kind: 'loading' } | { kind: 'ready'; state: InlineState } | { kind: 'done'; totp: boolean } | { kind: 'error'; message: string };
+type FillPhase = { kind: 'loading' } | { kind: 'ready'; state: InlineState } | { kind: 'error'; message: string };
 
 function FillCard(): JSX.Element {
   const [phase, setPhase] = useState<FillPhase>({ kind: 'loading' });
@@ -48,6 +48,8 @@ function FillCard(): JSX.Element {
   const [chosen, setChosen] = useState<string | null>(null);
   const [pw, setPw] = useState('');
   const [busy, setBusy] = useState(false);
+  // Doldurma bitti: kart yerinde kalır, kenarında onay ışığı döner (totp = 2FA kodu panoya kopyalandı)
+  const [done, setDone] = useState<{ totp: boolean } | null>(null);
   const [err, setErr] = useTransientError();
   useEscape(() => close());
 
@@ -65,8 +67,10 @@ function FillCard(): JSX.Element {
       const r = await send('inline:fill', { entryId: item.id });
       if (!r.filled) throw new Error(t('inlineNoFields'));
       if (r.totp) await navigator.clipboard.writeText(r.totp).catch(() => undefined);
-      setPhase({ kind: 'done', totp: r.totp !== null });
-      setTimeout(() => close(false, true), r.totp ? 1800 : 900);
+      setExpanded(false);
+      setDone({ totp: r.totp !== null });
+      // Kod kopyalandıysa alt satırdaki bilgiyi okumaya zaman kalsın
+      setTimeout(() => close(false, true), r.totp ? SABER_MS + 600 : SABER_MS);
     } catch (e) {
       setErr((e as Error).message);
     } finally {
@@ -92,11 +96,10 @@ function FillCard(): JSX.Element {
   };
 
   const pill = (content: React.ReactNode): JSX.Element => (
-    <div className={`animate-in flex w-full items-center gap-3 rounded-full py-2 pl-2 pr-2.5 ${surface}`}>{content}</div>
+    <div className={`animate-in relative flex w-full items-center gap-3 rounded-full py-2 pl-2 pr-2.5 ${surface}`}>{content}</div>
   );
 
   let body: JSX.Element;
-  let extra: React.ReactNode = null;
 
   if (phase.kind === 'loading') {
     body = pill(
@@ -111,12 +114,6 @@ function FillCard(): JSX.Element {
         <Logo size={40} />
         <p className="flex-1 text-xs text-muted">{phase.message}</p>
         <CloseButton onClick={() => close()} />
-      </>,
-    );
-  } else if (phase.kind === 'done') {
-    body = pill(
-      <>
-        <DoneRow text={t('inlineFilled')} {...(phase.totp ? { sub: t('inlineTotpCopied') } : {})} />
       </>,
     );
   } else if (phase.state.status === 'locked') {
@@ -134,107 +131,111 @@ function FillCard(): JSX.Element {
     const vaultTabs = [...new Map(state.items.filter((i) => i.vault).map((i) => [i.vault!.id, i.vault!])).values()].sort((a, b) => a.index - b.index);
     const shown = vf ? state.items.filter((i) => i.vault?.id === vf) : state.items;
     if (!first) return <Shell>{null}</Shell>;
-    body = pill(
-      <>
-        <Avatar name={state.host} url={`https://${state.host}`} size={36} circle />
-        <div className="min-w-0 flex-1">
-          <div className="truncate text-[14px] font-medium text-fg">{state.host.replace(/^www\./, '')}</div>
-          <div className="truncate text-[12px] text-muted">{first.username || first.title}</div>
-        </div>
-        <button
-          type="button"
-          onClick={() => void fill(first)}
-          disabled={busy}
-          className={btnPrimary}
-        >
-          {busy ? <Spinner /> : <IconLogin size={15} />}
-          {t('signIn')}
-        </button>
-        <CloseButton onClick={() => close()} />
-      </>,
-    );
-    if (rest.length > 0) {
-      extra = expanded ? (
-        <div className={`animate-in w-full space-y-0.5 rounded-[28px] p-2.5 ${surface}`}>
-          <div className="px-3 pb-1 pt-1.5 text-[11px] font-medium text-muted">{t('inlineAccountsCount', shown.length)}</div>
-          {vaultTabs.length > 1 && (
-            <div className="flex flex-wrap gap-1 px-1.5 pb-1.5" role="tablist">
-              {[{ id: '', name: t('vaultsAll'), index: -1 }, ...vaultTabs].map((v) => {
-                const sel = vf === v.id;
+    const host = state.host.replace(/^www\./, '');
+    // Diğer hesaplar ana kartın altında, aynı yüzeyde açılır (ayrı bir kutu yerine)
+    const footer =
+      rest.length > 0 ? (
+        <>
+          <button type="button" onClick={() => setExpanded((x) => !x)} aria-expanded={expanded} disabled={done !== null} className={footBtn}>
+            {t('inlineOtherAccounts', rest.length)}
+            <IconChevronDown size={12} className={`transition-transform ${expanded ? 'rotate-180' : ''}`} />
+          </button>
+          <Collapse open={expanded}>
+            <div className="space-y-0.5 pt-0.5">
+              {vaultTabs.length > 1 && (
+                <div className="flex flex-wrap gap-1 px-1.5 pb-1.5" role="tablist">
+                  {[{ id: '', name: t('vaultsAll'), index: -1 }, ...vaultTabs].map((v) => {
+                    const sel = vf === v.id;
+                    return (
+                      <button
+                        key={v.id || 'all'}
+                        type="button"
+                        role="tab"
+                        aria-selected={sel}
+                        onClick={() => setVf(v.id)}
+                        className={`flex h-7 items-center gap-1.5 px-3 text-[12px] font-medium transition-colors ${
+                          sel ? 'bg-fg text-bg' : 'bg-line/[0.06] text-fg hover:bg-line/[0.1]'
+                        }`}
+                      >
+                        {v.index >= 0 && <span className={`h-2 w-2 rounded-full ${vaultDot(v.index)}`} aria-hidden />}
+                        {v.name}
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
+              {shown.map((it) => {
+                const active = it.id === first.id;
                 return (
                   <button
-                    key={v.id || 'all'}
+                    key={it.id}
                     type="button"
-                    role="tab"
-                    aria-selected={sel}
-                    onClick={() => setVf(v.id)}
-                    className={`flex h-7 items-center gap-1.5 px-3 text-[12px] font-medium transition-colors ${
-                      sel ? 'bg-fg text-bg' : 'bg-line/[0.06] text-fg hover:bg-line/[0.1]'
-                    }`}
+                    onClick={() => {
+                      setChosen(it.id);
+                      void fill(it);
+                    }}
+                    className={`flex w-full items-center gap-3 rounded-full py-1.5 pl-1.5 pr-3 text-left transition hover:bg-line/[0.06] ${active ? 'bg-line/[0.05]' : ''}`}
                   >
-                    {v.index >= 0 && <span className={`h-2 w-2 rounded-full ${vaultDot(v.index)}`} aria-hidden />}
-                    {v.name}
+                    {/* Aynı sitede favicon hep aynı; hesapları ayırt etmek için e-postanın harf avatarı */}
+                    <Avatar name={it.username || it.title} size={30} circle />
+                    <div className="min-w-0 flex-1">
+                      <div className="truncate text-[13px] font-medium text-fg">{it.username || t('inlineNoUsername')}</div>
+                      <div className="flex items-center gap-1.5 truncate text-xs text-muted">
+                        <span className="truncate">{it.title}</span>
+                        {it.vault && (
+                          <>
+                            <span aria-hidden>·</span>
+                            <span className={`h-1.5 w-1.5 shrink-0 rounded-full ${vaultDot(it.vault.index)}`} aria-hidden />
+                            <span className="truncate">{it.vault.name}</span>
+                          </>
+                        )}
+                      </div>
+                    </div>
+                    {active && <IconCheck size={15} className="shrink-0 text-accent" />}
                   </button>
                 );
               })}
-            </div>
-          )}
-          {shown.map((it) => {
-            const active = it.id === first.id;
-            return (
-              <button
-                key={it.id}
-                type="button"
-                onClick={() => {
-                  setChosen(it.id);
-                  void fill(it);
-                }}
-                className={`flex w-full items-center gap-3 rounded-full py-1.5 pl-1.5 pr-3 text-left transition hover:bg-line/[0.06] ${active ? 'bg-line/[0.05]' : ''}`}
-              >
-                {/* Aynı sitede favicon hep aynı; hesapları ayırt etmek için e-postanın harf avatarı */}
-                <Avatar name={it.username || it.title} size={30} circle />
-                <div className="min-w-0 flex-1">
-                  <div className="truncate text-[13px] font-medium text-fg">{it.username || t('inlineNoUsername')}</div>
-                  <div className="flex items-center gap-1.5 truncate text-xs text-muted">
-                    <span className="truncate">{it.title}</span>
-                    {it.vault && (
-                      <>
-                        <span aria-hidden>·</span>
-                        <span className={`h-1.5 w-1.5 shrink-0 rounded-full ${vaultDot(it.vault.index)}`} aria-hidden />
-                        <span className="truncate">{it.vault.name}</span>
-                      </>
-                    )}
-                  </div>
-                </div>
-                {active && <IconCheck size={15} className="shrink-0 text-accent" />}
+              <button type="button" onClick={() => close(true)} className={`${footBtn} w-full`}>
+                {t('inlineHideForSession', host)}
               </button>
-            );
-          })}
-          <button
-            type="button"
-            onClick={() => close(true)}
-            className="flex h-9 w-full items-center rounded-full px-3 text-left text-[12px] text-muted transition hover:bg-line/[0.05] hover:text-fg"
-          >
-            {t('inlineHideForSession', state.host.replace(/^www\./, ''))}
-          </button>
-        </div>
-      ) : (
-        <button
-          type="button"
-          onClick={() => setExpanded(true)}
-          className={`animate-in flex items-center gap-1 rounded-full px-3.5 py-1 text-[12px] font-medium text-muted transition hover:text-fg ${surface}`}
-        >
-          {t('inlineOtherAccounts', rest.length)} <IconChevronDown size={12} />
-        </button>
-      );
-    }
+            </div>
+          </Collapse>
+        </>
+      ) : undefined;
+    body = (
+      <TopCard
+        footer={footer}
+        row={
+          <>
+            <Avatar name={state.host} url={`https://${state.host}`} size={36} circle />
+            <div className="min-w-0 flex-1">
+              <div className="truncate font-display text-[16px] leading-tight text-fg">{host}</div>
+              <div className="truncate text-[12px] text-muted">{done?.totp ? t('inlineTotpCopied') : first.username || first.title}</div>
+            </div>
+            <button
+              type="button"
+              onClick={() => void fill(first)}
+              disabled={busy || done !== null}
+              className={`${btnPrimary} ${done ? 'disabled:!opacity-100' : ''}`}
+            >
+              {done ? <IconCheck size={15} /> : busy ? <Spinner /> : <IconLogin size={15} />}
+              {t('signIn')}
+            </button>
+            <CloseButton onClick={() => close()} />
+            {done && <Saber />}
+            <span className="sr-only" role="status">
+              {done ? t('inlineFilled') : ''}
+            </span>
+          </>
+        }
+      />
+    );
   }
 
   return (
     <Shell>
       {body}
       {err && <p className={`animate-in rounded-full px-4 py-1.5 text-xs text-danger ${surface}`}>{err}</p>}
-      {extra}
     </Shell>
   );
 }
@@ -266,7 +267,7 @@ function SaveCard(): JSX.Element {
       });
       if (r.saved) {
         setDone(true);
-        setTimeout(() => close(), 1100);
+        setTimeout(() => close(), SABER_MS);
       } else close();
     } catch (e) {
       setErr((e as Error).message);
@@ -304,14 +305,15 @@ function SaveCard(): JSX.Element {
   return (
     <Shell>
       <div className={`animate-in relative w-full rounded-[24px] p-3 ${surface}`}>
-        {done ? (
-          <DoneRow text={info.update ? t('inlinePasswordUpdated') : t('inlineSavedToVault')} />
-        ) : (
+        {done && <Saber />}
+        <span className="sr-only" role="status">
+          {done ? (info.update ? t('inlinePasswordUpdated') : t('inlineSavedToVault')) : ''}
+        </span>
           <>
             {/* Başlık: marka · başlık · ⋮ · × */}
             <div className="flex items-center gap-2.5 px-1 pb-3">
               <Logo size={20} />
-              <div className="min-w-0 flex-1 truncate text-[15px] font-semibold text-fg">
+              <div className="min-w-0 flex-1 truncate font-display text-[18px] leading-tight text-fg">
                 {info.update ? t('inlineUpdateLogin') : t('inlineSaveLogin')}
               </div>
               <div className="relative">
@@ -347,7 +349,7 @@ function SaveCard(): JSX.Element {
                     onKeyDown={enter}
                     spellCheck={false}
                     autoComplete="off"
-                    className={`${field} text-[16px] font-semibold`}
+                    className={`${field} font-display text-[17px]`}
                   />
                 </span>
               </label>
@@ -392,16 +394,15 @@ function SaveCard(): JSX.Element {
                 type="button"
                 onClick={() => void act('dismiss')}
                 disabled={busy}
-                className="inline-flex h-10 shrink-0 items-center border border-line/20 px-4 text-[13px] font-medium text-fg transition-colors hover:bg-line/[0.06]"
+                className="inline-flex h-10 shrink-0 items-center bg-line/[0.07] px-4 text-[13px] font-medium text-fg transition-colors hover:bg-line/[0.12]"
               >
                 {t('inlineNotNow')}
               </button>
-              <button type="button" onClick={() => void act('save')} disabled={busy || (locked && !pw)} className={`${btnPrimary} h-10 flex-1`}>
-                {busy ? <Spinner /> : info.update ? t('update') : t('save')}
+              <button type="button" onClick={() => void act('save')} disabled={busy || (locked && !pw)} className={`${btnPrimary} h-10 flex-1 ${done ? 'disabled:!opacity-100' : ''}`}>
+                {done ? <IconCheck size={16} /> : busy ? <Spinner /> : info.update ? t('update') : t('save')}
               </button>
             </div>
           </>
-        )}
       </div>
     </Shell>
   );

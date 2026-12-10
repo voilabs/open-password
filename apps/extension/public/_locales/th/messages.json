@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "เชื่อมต่อตู้เซฟ"
   },
+  "setupStepCount": {
+    "message": "ขั้นตอนที่ $1 จาก $2"
+  },
+  "setupNext": {
+    "message": "ดำเนินการต่อ"
+  },
+  "setupBack": {
+    "message": "ย้อนกลับ"
+  },
+  "setupStorageHeading": {
+    "message": "จะเก็บตู้เซฟของคุณไว้ที่ไหน"
+  },
+  "setupStorageLead": {
+    "message": "ทุกอย่างจะถูกเข้ารหัสบนอุปกรณ์นี้ก่อน เลือกที่เก็บตู้เซฟที่เข้ารหัสแล้ว"
+  },
+  "setupConnectLead": {
+    "message": "สร้างตู้เซฟใหม่หรือเชื่อมต่อกับตู้เซฟที่มีอยู่"
+  },
+  "setupPasswordHeadingNew": {
+    "message": "ตั้งรหัสผ่านหลัก"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "ป้อนรหัสผ่านหลัก"
+  },
+  "setupPasswordLeadNew": {
+    "message": "รหัสนี้ใช้ปลดล็อกตู้เซฟในทุกอุปกรณ์ ไม่มีใครกู้คืนให้คุณได้"
+  },
+  "setupPasswordLeadExisting": {
+    "message": "รหัสผ่านหลักที่ใช้ตอนสร้างตู้เซฟนี้"
+  },
+  "setupLinkSub": {
+    "message": "คัดลอกจากอุปกรณ์อื่น"
+  },
   "healthTitle": {
     "message": "ความปลอดภัยของรหัสผ่าน"
   },

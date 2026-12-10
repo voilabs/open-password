@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Connetti alla cassaforte"
   },
+  "setupStepCount": {
+    "message": "Passaggio $1 di $2"
+  },
+  "setupNext": {
+    "message": "Continua"
+  },
+  "setupBack": {
+    "message": "Indietro"
+  },
+  "setupStorageHeading": {
+    "message": "Dove vuoi tenere la cassaforte?"
+  },
+  "setupStorageLead": {
+    "message": "Tutto viene prima cifrato su questo dispositivo. Scegli dove conservare la cassaforte cifrata."
+  },
+  "setupConnectLead": {
+    "message": "Crea una nuova cassaforte o collegati a una esistente."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Scegli una password principale"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Inserisci la password principale"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Sblocca la cassaforte su ogni dispositivo. Nessuno può recuperarla al posto tuo."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "La password principale usata per creare questa cassaforte."
+  },
+  "setupLinkSub": {
+    "message": "Copia da un altro dispositivo"
+  },
   "healthTitle": {
     "message": "Sicurezza password"
   },

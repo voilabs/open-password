@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Csatlakozás széfhez"
   },
+  "setupStepCount": {
+    "message": "$1. lépés / $2"
+  },
+  "setupNext": {
+    "message": "Tovább"
+  },
+  "setupBack": {
+    "message": "Vissza"
+  },
+  "setupStorageHeading": {
+    "message": "Hol legyen a széfed?"
+  },
+  "setupStorageLead": {
+    "message": "Minden először ezen az eszközön titkosítódik. Válaszd ki, hol legyen a titkosított széf."
+  },
+  "setupConnectLead": {
+    "message": "Hozz létre új széfet, vagy csatlakozz egy meglévőhöz."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Válassz mesterjelszót"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Add meg a mesterjelszót"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Ez nyitja a széfedet minden eszközön. Senki sem tudja helyetted visszaállítani."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "A mesterjelszó, amellyel ezt a széfet létrehoztad."
+  },
+  "setupLinkSub": {
+    "message": "Másolás másik eszközről"
+  },
   "healthTitle": {
     "message": "Jelszó-egészség"
   },

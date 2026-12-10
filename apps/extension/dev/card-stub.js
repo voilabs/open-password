@@ -24,12 +24,16 @@
           ] },
           'inline:passkey-state': {
             kind: q.get('pk') === 'create' ? 'create' : 'get', status, rpId: 'github.com', rpName: 'GitHub', origin: 'https://github.com',
-            userName: 'ada', vaults: [{ id: 'default', name: T('Kişisel', 'Personal') }, { id: 'a1', name: T('Ekip', 'Team') }], vaultId: 'default', accounts: locked ? [] : [{ credentialId: 'a', userName: 'ada', title: 'GitHub' }],
+            userName: 'ada', vaults: [{ id: 'default', name: T('Kişisel', 'Personal') }, { id: 'a1', name: T('Ekip', 'Team') }], vaultId: 'default', accounts: locked ? [] : [{ credentialId: 'a', userName: 'ada', title: 'GitHub' }, ...(q.get('pa') === '2' ? [{ credentialId: 'b', userName: 'ada-work', title: 'GitHub · iş' }] : [])],
           },
         };
         const respond = (msg) => {
           if (msg.type in data) return { ok: true, data: data[msg.type] };
           if (msg.type === 'inline:generate-fill') return { ok: true, data: { filled: true } };
+          // Onay animasyonlarını stüdyoda görebilmek için işlemler başarılı döner
+          if (msg.type === 'inline:fill') return { ok: true, data: { filled: true, totp: q.get('totp') === '1' ? '123456' : null } };
+          if (msg.type === 'inline:save') return { ok: true, data: { saved: msg.payload?.action === 'save' } };
+          if (msg.type === 'inline:otp-fill') return { ok: true, data: { filled: true } };
           return { ok: true, data: null };
         };
         window.chrome = {
@@ -40,6 +44,17 @@
             getUILanguage: () => lang,
           },
         };
+        // ?click=<css seçici>: kart çizilince o öğeye tıklar (onay animasyonlarını tek tuşla tetiklemek için)
+        const clickSel = q.get('click');
+        if (clickSel) {
+          const t0 = Date.now();
+          const tryClick = () => {
+            const el = document.querySelector(clickSel);
+            if (el) setTimeout(() => el.click(), Number(q.get('delay')) || 500);
+            else if (Date.now() - t0 < 5000) setTimeout(tryClick, 50);
+          };
+          window.addEventListener('DOMContentLoaded', tryClick);
+        }
         // Yükseklik bildirimini galeriye ilet
         window.addEventListener('message', () => {});
       })();

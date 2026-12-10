@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Unganisha na hazina"
   },
+  "setupStepCount": {
+    "message": "Hatua $1 kati ya $2"
+  },
+  "setupNext": {
+    "message": "Endelea"
+  },
+  "setupBack": {
+    "message": "Rudi"
+  },
+  "setupStorageHeading": {
+    "message": "Hazina yako ikae wapi?"
+  },
+  "setupStorageLead": {
+    "message": "Kila kitu husimbwa kwanza kwenye kifaa hiki. Chagua mahali hazina iliyosimbwa itakapohifadhiwa."
+  },
+  "setupConnectLead": {
+    "message": "Unda hazina mpya au unganisha na iliyopo."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Chagua nenosiri kuu"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Weka nenosiri kuu"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Linafungua hazina yako kwenye kila kifaa. Hakuna anayeweza kulirejesha kwa niaba yako."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Nenosiri kuu lililotumika kuunda hazina hii."
+  },
+  "setupLinkSub": {
+    "message": "Nakili kutoka kifaa kingine"
+  },
   "healthTitle": {
     "message": "Afya ya nenosiri"
   },

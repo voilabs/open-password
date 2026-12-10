@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Повежи се са трезором"
   },
+  "setupStepCount": {
+    "message": "Корак $1 од $2"
+  },
+  "setupNext": {
+    "message": "Настави"
+  },
+  "setupBack": {
+    "message": "Назад"
+  },
+  "setupStorageHeading": {
+    "message": "Где ће бити ваш трезор?"
+  },
+  "setupStorageLead": {
+    "message": "Све се прво шифрује на овом уређају. Изаберите где ће се чувати шифровани трезор."
+  },
+  "setupConnectLead": {
+    "message": "Направите нови трезор или се повежите са постојећим."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Изаберите главну лозинку"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Унесите главну лозинку"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Откључава трезор на свим уређајима. Нико не може да је врати уместо вас."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Главна лозинка са којом је трезор направљен."
+  },
+  "setupLinkSub": {
+    "message": "Копирај са другог уређаја"
+  },
   "healthTitle": {
     "message": "Безбедност лозинки"
   },

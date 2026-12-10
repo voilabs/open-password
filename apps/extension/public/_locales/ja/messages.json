@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "保管庫に接続"
   },
+  "setupStepCount": {
+    "message": "ステップ $1/$2"
+  },
+  "setupNext": {
+    "message": "続行"
+  },
+  "setupBack": {
+    "message": "戻る"
+  },
+  "setupStorageHeading": {
+    "message": "保管庫をどこに置きますか？"
+  },
+  "setupStorageLead": {
+    "message": "すべてはまずこのデバイス上で暗号化されます。暗号化された保管庫の保存先を選んでください。"
+  },
+  "setupConnectLead": {
+    "message": "新しい保管庫を作成するか、既存の保管庫に接続します。"
+  },
+  "setupPasswordHeadingNew": {
+    "message": "マスターパスワードを決める"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "マスターパスワードを入力"
+  },
+  "setupPasswordLeadNew": {
+    "message": "すべてのデバイスで保管庫を開く鍵です。誰もあなたの代わりに復元できません。"
+  },
+  "setupPasswordLeadExisting": {
+    "message": "この保管庫を作成したときのマスターパスワードです。"
+  },
+  "setupLinkSub": {
+    "message": "別のデバイスからコピー"
+  },
   "healthTitle": {
     "message": "パスワードの健全性"
   },

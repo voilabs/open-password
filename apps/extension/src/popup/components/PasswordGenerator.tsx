@@ -86,7 +86,7 @@ export function PasswordGenerator({ onUse, useLabel = t('useThisPassword') }: { 
             type="button"
             onClick={() => setOpts({ ...opts, [k]: !opts[k] })}
             className={`rounded-lg border px-2.5 py-1 text-[11px] font-medium transition ${
-              opts[k] ? 'metal text-fg' : 'hairline text-muted hover:text-fg'
+              opts[k] ? 'border-transparent bg-fg text-bg' : 'hairline text-muted hover:text-fg'
             }`}
           >
             {label}

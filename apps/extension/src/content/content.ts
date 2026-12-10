@@ -522,7 +522,8 @@ function showCard(mode: CardMode, at?: HTMLInputElement | null, side?: 'right'):
     // Gölge ve köşeler iframe içinde çizilir; iframe tamamen şeffaf ve kenarsızdır.
     // color-scheme iframe içindekiyle birebir aynı ('light'); 'normal' üst sayfanın meta değerine göre koyuya dönebilir ve opak zemin çizdirir.
     `border:0;width:${width}px;height:96px;color-scheme:${scheme};background:transparent;` +
-    'opacity:0;transform:translateY(-8px);transition:opacity .18s ease,transform .18s ease,height .18s ease;';
+    // Yükseklik geçişi yok: kartın içi kendi yüksekliğini canlandırır, iframe her karede onu izler (geride kalıp kırpmasın)
+    'opacity:0;transform:translateY(-8px);transition:opacity .18s ease,transform .18s ease;';
   root.appendChild(frame);
   document.documentElement.appendChild(host);
   // Şifre önerisi alanın altında durur; diğer kartlar sabit konumda

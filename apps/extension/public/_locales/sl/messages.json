@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Poveži se s trezorjem"
   },
+  "setupStepCount": {
+    "message": "Korak $1 od $2"
+  },
+  "setupNext": {
+    "message": "Nadaljuj"
+  },
+  "setupBack": {
+    "message": "Nazaj"
+  },
+  "setupStorageHeading": {
+    "message": "Kje naj bo vaš trezor?"
+  },
+  "setupStorageLead": {
+    "message": "Vse se najprej šifrira v tej napravi. Izberite, kje bo šifrirani trezor shranjen."
+  },
+  "setupConnectLead": {
+    "message": "Ustvarite nov trezor ali se povežite z obstoječim."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Izberite glavno geslo"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Vnesite glavno geslo"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Odklene trezor v vseh napravah. Nihče ga ne more obnoviti namesto vas."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Glavno geslo, s katerim je bil trezor ustvarjen."
+  },
+  "setupLinkSub": {
+    "message": "Kopiraj iz druge naprave"
+  },
   "healthTitle": {
     "message": "Zdravje gesel"
   },

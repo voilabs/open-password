@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Conectar a la bóveda"
   },
+  "setupStepCount": {
+    "message": "Paso $1 de $2"
+  },
+  "setupNext": {
+    "message": "Continuar"
+  },
+  "setupBack": {
+    "message": "Atrás"
+  },
+  "setupStorageHeading": {
+    "message": "¿Dónde guardamos tu bóveda?"
+  },
+  "setupStorageLead": {
+    "message": "Todo se cifra primero en este dispositivo. Elige dónde se guarda la bóveda cifrada."
+  },
+  "setupConnectLead": {
+    "message": "Crea una bóveda nueva o conéctate a una que ya tengas."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Elige una contraseña maestra"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Introduce tu contraseña maestra"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Desbloquea tu bóveda en todos tus dispositivos. Nadie puede recuperarla por ti."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "La contraseña maestra con la que se creó esta bóveda."
+  },
+  "setupLinkSub": {
+    "message": "Copiar desde otro dispositivo"
+  },
   "healthTitle": {
     "message": "Salud de contraseñas"
   },

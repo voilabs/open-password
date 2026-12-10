@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Kết nối kho"
   },
+  "setupStepCount": {
+    "message": "Bước $1/$2"
+  },
+  "setupNext": {
+    "message": "Tiếp tục"
+  },
+  "setupBack": {
+    "message": "Quay lại"
+  },
+  "setupStorageHeading": {
+    "message": "Kho của bạn sẽ nằm ở đâu?"
+  },
+  "setupStorageLead": {
+    "message": "Mọi thứ được mã hóa trước trên thiết bị này. Chọn nơi lưu kho đã mã hóa."
+  },
+  "setupConnectLead": {
+    "message": "Tạo kho mới hoặc kết nối với kho bạn đã có."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Chọn mật khẩu chính"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Nhập mật khẩu chính"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Mật khẩu này mở kho trên mọi thiết bị. Không ai có thể khôi phục nó giúp bạn."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Mật khẩu chính đã dùng khi tạo kho này."
+  },
+  "setupLinkSub": {
+    "message": "Sao chép từ thiết bị khác"
+  },
   "healthTitle": {
     "message": "Sức khỏe mật khẩu"
   },

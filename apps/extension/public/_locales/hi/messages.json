@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "वॉल्ट से जुड़ें"
   },
+  "setupStepCount": {
+    "message": "चरण $1/$2"
+  },
+  "setupNext": {
+    "message": "जारी रखें"
+  },
+  "setupBack": {
+    "message": "वापस"
+  },
+  "setupStorageHeading": {
+    "message": "आपका वॉल्ट कहाँ रहे?"
+  },
+  "setupStorageLead": {
+    "message": "सब कुछ पहले इसी डिवाइस पर एन्क्रिप्ट होता है। चुनें कि एन्क्रिप्टेड वॉल्ट कहाँ रखा जाए।"
+  },
+  "setupConnectLead": {
+    "message": "नया वॉल्ट बनाएँ या किसी मौजूदा वॉल्ट से जुड़ें।"
+  },
+  "setupPasswordHeadingNew": {
+    "message": "मास्टर पासवर्ड चुनें"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "मास्टर पासवर्ड डालें"
+  },
+  "setupPasswordLeadNew": {
+    "message": "यह हर डिवाइस पर आपका वॉल्ट खोलता है। इसे कोई आपके लिए वापस नहीं ला सकता।"
+  },
+  "setupPasswordLeadExisting": {
+    "message": "वह मास्टर पासवर्ड जिससे यह वॉल्ट बनाया गया था।"
+  },
+  "setupLinkSub": {
+    "message": "दूसरे डिवाइस से कॉपी करें"
+  },
   "healthTitle": {
     "message": "पासवर्ड स्वास्थ्य"
   },

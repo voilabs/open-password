@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Pievienoties glabātavai"
   },
+  "setupStepCount": {
+    "message": "$1. solis no $2"
+  },
+  "setupNext": {
+    "message": "Turpināt"
+  },
+  "setupBack": {
+    "message": "Atpakaļ"
+  },
+  "setupStorageHeading": {
+    "message": "Kur glabāt jūsu glabātavu?"
+  },
+  "setupStorageLead": {
+    "message": "Viss vispirms tiek šifrēts šajā ierīcē. Izvēlieties, kur glabāt šifrēto glabātavu."
+  },
+  "setupConnectLead": {
+    "message": "Izveidojiet jaunu glabātavu vai pievienojieties esošai."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Izvēlieties galveno paroli"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Ievadiet galveno paroli"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Tā atbloķē glabātavu katrā ierīcē. Neviens to nevar atjaunot jūsu vietā."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Galvenā parole, ar kuru tika izveidota šī glabātava."
+  },
+  "setupLinkSub": {
+    "message": "Kopēt no citas ierīces"
+  },
   "healthTitle": {
     "message": "Paroļu drošība"
   },

@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "连接到保险库"
   },
+  "setupStepCount": {
+    "message": "第 $1 步，共 $2 步"
+  },
+  "setupNext": {
+    "message": "繼續"
+  },
+  "setupBack": {
+    "message": "返回"
+  },
+  "setupStorageHeading": {
+    "message": "保險庫要放在哪裡？"
+  },
+  "setupStorageLead": {
+    "message": "所有內容都會先在這台裝置上加密。請選擇加密保險庫的存放位置。"
+  },
+  "setupConnectLead": {
+    "message": "建立新的保險庫，或連線到現有的保險庫。"
+  },
+  "setupPasswordHeadingNew": {
+    "message": "設定主密碼"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "輸入主密碼"
+  },
+  "setupPasswordLeadNew": {
+    "message": "它會在每台裝置上解鎖你的保險庫。沒有人能替你找回。"
+  },
+  "setupPasswordLeadExisting": {
+    "message": "建立此保險庫時使用的主密碼。"
+  },
+  "setupLinkSub": {
+    "message": "從其他裝置複製"
+  },
   "healthTitle": {
     "message": "密碼健康度"
   },

@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "വോൾട്ടുമായി ബന്ധിപ്പിക്കുക"
   },
+  "setupStepCount": {
+    "message": "ഘട്ടം $1/$2"
+  },
+  "setupNext": {
+    "message": "തുടരുക"
+  },
+  "setupBack": {
+    "message": "പിന്നോട്ട്"
+  },
+  "setupStorageHeading": {
+    "message": "നിങ്ങളുടെ വോൾട്ട് എവിടെ സൂക്ഷിക്കണം?"
+  },
+  "setupStorageLead": {
+    "message": "എല്ലാം ആദ്യം ഈ ഉപകരണത്തിൽ തന്നെ എൻക്രിപ്റ്റ് ചെയ്യുന്നു. എൻക്രിപ്റ്റ് ചെയ്ത വോൾട്ട് എവിടെ സൂക്ഷിക്കണമെന്ന് തിരഞ്ഞെടുക്കുക."
+  },
+  "setupConnectLead": {
+    "message": "പുതിയ വോൾട്ട് സൃഷ്ടിക്കുക അല്ലെങ്കിൽ നിലവിലുള്ളതിലേക്ക് കണക്റ്റ് ചെയ്യുക."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "മാസ്റ്റർ പാസ്‌വേഡ് തിരഞ്ഞെടുക്കുക"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "മാസ്റ്റർ പാസ്‌വേഡ് നൽകുക"
+  },
+  "setupPasswordLeadNew": {
+    "message": "ഇത് എല്ലാ ഉപകരണങ്ങളിലും നിങ്ങളുടെ വോൾട്ട് തുറക്കുന്നു. ഇത് ആർക്കും നിങ്ങൾക്കായി വീണ്ടെടുക്കാനാകില്ല."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "ഈ വോൾട്ട് സൃഷ്ടിച്ച മാസ്റ്റർ പാസ്‌വേഡ്."
+  },
+  "setupLinkSub": {
+    "message": "മറ്റൊരു ഉപകരണത്തിൽ നിന്ന് പകർത്തുക"
+  },
   "healthTitle": {
     "message": "പാസ്‌വേഡ് സുരക്ഷ"
   },

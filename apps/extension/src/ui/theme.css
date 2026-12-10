@@ -2,67 +2,88 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Tasarım tokenları — gri/metalik nötr zemin; mor yalnızca birincil eylemler, odak ve seçim göstergesi için. */
+/* Fontlar eklentiyle birlikte gelir (çevrimdışı, harici istek yok). */
+@font-face { font-family: 'Instrument Sans'; src: url('./fonts/InstrumentSans-400.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Instrument Sans'; src: url('./fonts/InstrumentSans-500.ttf') format('truetype'); font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Instrument Sans'; src: url('./fonts/InstrumentSans-600.ttf') format('truetype'); font-weight: 600 700; font-display: swap; }
+@font-face { font-family: 'Bricolage Grotesque'; src: url('./fonts/BricolageGrotesque-500.ttf') format('truetype'); font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Bricolage Grotesque'; src: url('./fonts/BricolageGrotesque-600.ttf') format('truetype'); font-weight: 600 700; font-display: swap; }
+@font-face { font-family: 'JetBrains Mono'; src: url('./fonts/JetBrainsMono-400.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'JetBrains Mono'; src: url('./fonts/JetBrainsMono-500.ttf') format('truetype'); font-weight: 500 700; font-display: swap; }
+
+/* Web sitesinin dili: kâğıt zemin, mürekkep metin, tek mor. Değerler sitenin OKLCH renklerinin sRGB karşılığı
+   (rgb kanalları: Tailwind'in /opaklık değiştiricileri çalışsın). Koyu tema sitenin ters çevrilmiş bölümleri. */
 :root {
-  --bg: 232 233 237;
-  --surface: 222 224 229;
-  --elevated: 246 247 249;
-  --line: 20 22 28;
-  --line-a: 0.1;
-  --fg: 24 25 30;
-  --muted: 104 107 118;
-  --accent: 98 40 232;
-  --accent-2: 150 154 166;
-  --danger: 210 40 70;
-  --ok: 22 150 90;
-  --sheen: 255 255 255;
-  --sheen-a: 0.7;
+  --bg: 223 223 226;          /* paper */
+  --surface: 202 202 206;     /* paper-2 */
+  --surface-2: 191 191 196;   /* paper-3 */
+  --elevated: 250 250 252;    /* card */
+  --dot: 133 133 140;
+  --line: 11 11 15;
+  --line-a: 0.15;
+  --fg: 11 11 15;             /* ink */
+  --muted: 66 66 72;
+  --accent: 80 0 209;
+  --accent-hi: 129 84 255;
+  --accent-ink: 252 251 255;
+  --accent-muted: 209 201 252;
+  --accent-2: 129 84 255;
+  --danger: 194 23 37;
+  --ok: 0 136 75;
+  --warn: 190 120 0;
   color-scheme: light;
 }
 
 :root[data-theme='dark'] {
-  --bg: 16 17 20;
-  --surface: 24 25 29;
-  --elevated: 33 34 39;
-  --line: 255 255 255;
-  --line-a: 0.08;
-  --fg: 232 233 238;
-  --muted: 140 143 154;
-  --accent: 124 77 255;
-  --accent-2: 118 122 134;
-  --danger: 244 84 110;
-  --ok: 64 200 140;
-  --sheen: 255 255 255;
-  --sheen-a: 0.06;
+  --bg: 11 11 15;
+  --surface: 24 24 30;
+  --surface-2: 35 35 42;
+  --elevated: 18 18 23;
+  --dot: 85 85 91;
+  --line: 228 228 231;
+  --line-a: 0.12;
+  --fg: 228 228 231;
+  --muted: 158 158 165;
+  --accent: 129 84 255;
+  --accent-hi: 155 118 255;
+  --accent-ink: 252 251 255;
+  --accent-muted: 51 40 93;
+  --accent-2: 155 118 255;
+  --danger: 243 98 93;
+  --ok: 78 190 125;
+  --warn: 230 156 58;
   color-scheme: dark;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
-    --bg: 16 17 20;
-    --surface: 24 25 29;
-    --elevated: 33 34 39;
-    --line: 255 255 255;
-    --line-a: 0.08;
-    --fg: 232 233 238;
-    --muted: 140 143 154;
-    --accent: 124 77 255;
-    --accent-2: 118 122 134;
-    --danger: 244 84 110;
-    --ok: 64 200 140;
-    --sheen: 255 255 255;
-    --sheen-a: 0.06;
+    --bg: 11 11 15;
+    --surface: 24 24 30;
+    --surface-2: 35 35 42;
+    --elevated: 18 18 23;
+    --dot: 85 85 91;
+    --line: 228 228 231;
+    --line-a: 0.12;
+    --fg: 228 228 231;
+    --muted: 158 158 165;
+    --accent: 129 84 255;
+    --accent-hi: 155 118 255;
+    --accent-ink: 252 251 255;
+    --accent-muted: 51 40 93;
+    --accent-2: 155 118 255;
+    --danger: 243 98 93;
+    --ok: 78 190 125;
+    --warn: 230 156 58;
     color-scheme: dark;
   }
 }
 
 html,
 body {
-  font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-family: 'Instrument Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
   -webkit-font-smoothing: antialiased;
-  font-feature-settings: 'cv11', 'ss01';
-  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
-  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-spring: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-bounce: cubic-bezier(0.23, 1, 0.32, 1);
 }
 
 body.op-app,
@@ -76,15 +97,25 @@ body {
 }
 
 ::selection {
-  background: rgb(var(--accent) / 0.25);
+  background: rgb(var(--accent));
+  color: rgb(var(--accent-ink));
 }
 
 /* Tutarlı klavye odağı (fareyle tıklamada görünmez) */
 /* @layer base: bileşenlerdeki outline-none / ring sınıfları bunu ezebilsin */
 @layer base {
   :where(button, a, [role='button'], [role='option'], [role='switch'], [tabindex]):focus-visible {
-    outline: 2px solid rgb(var(--accent) / 0.7);
+    outline: 2px solid rgb(var(--accent));
     outline-offset: 2px;
+  }
+  /* Başlıklar sitenin display yazısıyla: Bricolage Grotesque, orta kalınlık, sıkı aralık */
+  h1, h2, h3 {
+    font-family: 'Bricolage Grotesque', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+    font-weight: 500;
+    letter-spacing: -0.03em;
+  }
+  code, kbd, samp, pre {
+    font-family: 'JetBrains Mono', ui-monospace, Consolas, monospace;
   }
 }
 
@@ -102,38 +133,42 @@ body {
     border-color: rgb(var(--line) / var(--line-a));
   }
   .accent-gradient {
-    background-image: linear-gradient(135deg, rgb(var(--accent)) 0%, rgb(var(--accent-2)) 100%);
+    background: rgb(var(--accent));
   }
-  /* Tüm yüzeylerin ortak dili: yuvarlak, ince kenar, yumuşak gölge */
-  /* Yüzeyler: derinlik yüzey adımı ve ince kenar çizgisinden gelir, parlaklıktan değil */
+  /* Yüzeyler düz ve tonal: kart = işlevsel yüzey, kâğıt = zemin. Parlama ve gölge yok, ince çizgi var. */
   .panel {
     border: 1px solid rgb(var(--line) / var(--line-a));
     background: rgb(var(--elevated));
     border-radius: 24px;
-    box-shadow: 0 1px 2px rgb(0 0 0 / 0.06);
   }
   .panel-muted {
-    border: 1px solid rgb(var(--line) / var(--line-a));
     background: rgb(var(--surface));
     border-radius: 24px;
   }
-  /* Metalik ikincil düğme / çip */
+  /* İkincil düğme / çip: sitenin "sessiz" Sq tonu (paper-2 → paper-3) */
   .metal {
-    border: 1px solid rgb(var(--line) / calc(var(--line-a) * 1.3));
-    background: linear-gradient(180deg, rgb(var(--sheen) / calc(var(--sheen-a) * 0.9)), transparent 85%), rgb(var(--elevated));
-    box-shadow:
-      inset 0 1px 0 rgb(var(--sheen) / var(--sheen-a)),
-      0 1px 2px rgb(0 0 0 / 0.1);
+    background: rgb(var(--surface));
+    transition: background-color 0.16s var(--ease-spring);
+  }
+  .metal:hover {
+    background: rgb(var(--surface-2));
   }
   .glass {
     background: rgb(var(--elevated));
   }
+  /* Birincil eylem: düz mor, üzerine gelince açık mor */
   .btn-primary {
-    background: linear-gradient(180deg, rgb(255 255 255 / 0.14), transparent 60%), rgb(var(--accent));
-    color: #fff;
-    box-shadow:
-      inset 0 1px 0 rgb(255 255 255 / 0.22),
-      0 1px 2px rgb(0 0 0 / 0.2);
+    background: rgb(var(--accent));
+    color: rgb(var(--accent-ink));
+    transition: background-color 0.16s var(--ease-spring), transform 0.16s var(--ease-spring);
+  }
+  .btn-primary:hover:not(:disabled) {
+    background: rgb(var(--accent-hi));
+  }
+  .font-display {
+    font-family: 'Bricolage Grotesque', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+    font-weight: 500;
+    letter-spacing: -0.035em;
   }
   .press {
     transition: transform 0.18s var(--ease-spring);
@@ -145,7 +180,7 @@ body {
     width: 8px;
   }
   .scrollbar-thin::-webkit-scrollbar-thumb {
-    background: rgb(var(--line) / 0.14);
+    background: rgb(var(--surface-2));
     border-radius: 8px;
     border: 2px solid transparent;
     background-clip: content-box;
@@ -156,7 +191,7 @@ body {
 }
 
 @keyframes op-fade-in {
-  from { opacity: 0; transform: translateY(6px) scale(0.985); }
+  from { opacity: 0; transform: translateY(10px) scale(0.99); }
   to { opacity: 1; transform: none; }
 }
 @keyframes op-pane-in {
@@ -168,7 +203,7 @@ body {
   to { opacity: 1; transform: none; }
 }
 @keyframes op-rise {
-  from { opacity: 0; transform: translateY(8px); }
+  from { opacity: 0; transform: translateY(12px); }
   to { opacity: 1; transform: none; }
 }
 @keyframes op-pop {
@@ -194,7 +229,7 @@ body {
 .animate-pane { animation: op-pane-in 0.28s var(--ease-spring) both; }
 .animate-tab { animation: op-tab-in 0.2s var(--ease-spring) both; }
 .animate-pop { animation: op-pop 0.32s var(--ease-spring) both; }
-.animate-glow { animation: op-glow 6s ease-in-out infinite; }
+.animate-glow { animation: none; }
 .animate-shake { animation: op-shake 0.4s ease both; }
 /* Liste öğeleri sırayla belirir: style={{ '--i': index }} */
 .animate-stagger {
@@ -202,7 +237,7 @@ body {
   animation-delay: calc(min(var(--i, 0), 12) * 22ms);
 }
 .shimmer {
-  background: linear-gradient(90deg, transparent 0%, rgb(255 255 255 / 0.35) 50%, transparent 100%);
+  background: linear-gradient(90deg, transparent 0%, rgb(var(--elevated) / 0.6) 50%, transparent 100%);
   background-size: 200% 100%;
   animation: op-shimmer 1.6s linear infinite;
 }
@@ -223,7 +258,67 @@ body {
 .op-dialog-in { animation: op-dialog-in 0.28s var(--ease-spring) both; }
 .op-dialog-out { animation: op-dialog-out 0.18s ease-in both; }
 
+/* Sihirbaz adımı: sağdan hafifçe kayarak gelir */
+@keyframes op-step-in { from { opacity: 0; transform: translateX(14px); } to { opacity: 1; transform: none; } }
+.animate-step { animation: op-step-in 0.32s var(--ease-spring) both; }
+
+/* Onay çizgisi: işlem tamamlanınca kartın kenarında mor bir çizgi bir tur çizilir. Önünde parlak bir uç gider,
+   arkasında yumuşak bir hale kalır; halka kapanınca tüm kenar bir an parlayıp söner (bildirim yerine).
+   Çizgiler SVG ile çizilir: pathLength=1, böylece kart boyu ne olursa olsun aynı zamanlama. */
+@keyframes op-trace-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+/* Uç: kısa parlak parça, çizginin önünde aynı hızla gider */
+@keyframes op-trace-head {
+  0% { stroke-dashoffset: 0.07; opacity: 1; }
+  90% { opacity: 1; }
+  100% { stroke-dashoffset: -0.93; opacity: 0; }
+}
+/* Hale: çizilirken hafif, halka kapanınca parlar, sonra söner */
+@keyframes op-trace-bloom {
+  0% { opacity: 0.55; stroke-width: 5; }
+  48% { opacity: 0.6; stroke-width: 5; }
+  60% { opacity: 1; stroke-width: 9; }
+  100% { opacity: 0; stroke-width: 12; }
+}
+@keyframes op-trace-life { 0%, 78% { opacity: 1; } 100% { opacity: 0; } }
+.op-trace {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+  animation: op-trace-life 1.9s ease-out both;
+}
+.op-trace rect {
+  fill: none;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+.op-trace .line {
+  stroke: rgb(var(--accent-hi));
+  stroke-width: 2;
+  animation: op-trace-draw 0.95s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+}
+.op-trace .glow {
+  stroke: rgb(var(--accent-hi));
+  animation:
+    op-trace-draw 0.95s cubic-bezier(0.65, 0, 0.35, 1) forwards,
+    op-trace-bloom 1.9s ease-out both;
+}
+.op-trace .head {
+  stroke: #f1ecff;
+  stroke-width: 3;
+  stroke-dasharray: 0.07 0.93;
+  stroke-dashoffset: 0.07;
+  animation: op-trace-head 0.95s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .animate-step { animation: none; }
+  /* Hareket kapalıyken çizgi çizilmez, kenar bir an mor yanıp söner */
+  .op-trace .line, .op-trace .glow { animation: none; stroke-dashoffset: 0; }
+  .op-trace .head { display: none; }
   .op-scrim-in, .op-scrim-out, .op-dialog-in, .op-dialog-out { animation-duration: 0.01ms; }
   .animate-in,
   .animate-pane,
@@ -244,7 +339,7 @@ body {
   appearance: none;
   height: 4px;
   border-radius: 9999px;
-  background: rgb(var(--line) / 0.12);
+  background: rgb(var(--surface-2));
   outline: none;
 }
 .op-range::-webkit-slider-thumb {
@@ -253,7 +348,7 @@ body {
   height: 16px;
   border-radius: 9999px;
   background: rgb(var(--accent));
-  box-shadow: 0 0 0 4px rgb(var(--accent) / 0.18);
+  box-shadow: 0 0 0 4px rgb(var(--accent) / 0.16);
   cursor: pointer;
   transition: box-shadow 0.15s;
 }

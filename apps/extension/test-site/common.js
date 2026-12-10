@@ -7,6 +7,7 @@ const PAGES = [
   ['totp.html', '2FA (TOTP)'],
   ['otp.html', '2FA giriş adımı'],
   ['passkey.html', 'Passkey'],
+  ['demo.html', 'Kart demosu'],
 ];
 
 document.addEventListener('DOMContentLoaded', () => {

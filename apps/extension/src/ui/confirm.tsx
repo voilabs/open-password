@@ -76,14 +76,14 @@ function Dialog({ opts, onDone }: { opts: ConfirmOptions; onDone: (v: boolean) =
         role="alertdialog"
         aria-modal="true"
         aria-labelledby="op-confirm-title"
-        className="op-dialog-in w-full max-w-[340px] rounded-3xl border hairline bg-elevated p-5 shadow-card"
+        className="op-dialog-in w-full max-w-[340px] rounded-3xl border hairline bg-elevated p-6 shadow-pop"
       >
         {opts.danger && (
           <div className="mb-3 grid h-10 w-10 place-items-center rounded-full bg-danger/10 text-danger">
             <IconTrash size={18} />
           </div>
         )}
-        <h2 id="op-confirm-title" className="text-[15px] font-semibold tracking-tight">
+        <h2 id="op-confirm-title" className="font-display text-[19px] leading-tight">
           {opts.title}
         </h2>
         {opts.message && <div className="mt-1.5 text-[13px] leading-relaxed text-muted">{opts.message}</div>}
@@ -92,7 +92,7 @@ function Dialog({ opts, onDone }: { opts: ConfirmOptions; onDone: (v: boolean) =
             ref={cancelRef}
             type="button"
             onClick={() => onDone(false)}
-            className="rounded-full px-4 py-2 text-[13px] font-medium text-fg transition hover:bg-line/[0.07] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/40"
+            className="rounded-full px-4 py-2 text-[13px] font-medium text-fg bg-surface transition hover:bg-surface2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/40"
           >
             {opts.cancelLabel ?? t('cancel')}
           </button>
@@ -100,8 +100,8 @@ function Dialog({ opts, onDone }: { opts: ConfirmOptions; onDone: (v: boolean) =
             ref={okRef}
             type="button"
             onClick={() => onDone(true)}
-            className={`rounded-full px-4 py-2 text-[13px] font-semibold text-white transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-[rgb(var(--elevated))] ${
-              opts.danger ? 'bg-danger focus-visible:ring-danger/50' : 'btn-primary focus-visible:ring-accent/50'
+            className={`rounded-full px-4 py-2 text-[13px] font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-[rgb(var(--elevated))] ${
+              opts.danger ? 'bg-danger text-white hover:brightness-110 focus-visible:ring-danger/50' : 'btn-primary focus-visible:ring-accent/50'
             }`}
           >
             {opts.confirmLabel ?? t('ok')}

@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Sambung ke peti besi"
   },
+  "setupStepCount": {
+    "message": "Langkah $1 daripada $2"
+  },
+  "setupNext": {
+    "message": "Teruskan"
+  },
+  "setupBack": {
+    "message": "Kembali"
+  },
+  "setupStorageHeading": {
+    "message": "Di manakah peti besi anda disimpan?"
+  },
+  "setupStorageLead": {
+    "message": "Semuanya disulitkan dahulu pada peranti ini. Pilih tempat peti besi yang disulitkan disimpan."
+  },
+  "setupConnectLead": {
+    "message": "Cipta peti besi baharu atau sambung ke peti besi sedia ada."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Pilih kata laluan utama"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Masukkan kata laluan utama"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Ia membuka peti besi anda pada setiap peranti. Tiada sesiapa boleh memulihkannya untuk anda."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Kata laluan utama yang digunakan semasa peti besi ini dicipta."
+  },
+  "setupLinkSub": {
+    "message": "Salin daripada peranti lain"
+  },
   "healthTitle": {
     "message": "Kesihatan kata laluan"
   },

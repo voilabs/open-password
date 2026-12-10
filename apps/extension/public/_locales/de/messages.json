@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Mit Tresor verbinden"
   },
+  "setupStepCount": {
+    "message": "Schritt $1 von $2"
+  },
+  "setupNext": {
+    "message": "Weiter"
+  },
+  "setupBack": {
+    "message": "Zurück"
+  },
+  "setupStorageHeading": {
+    "message": "Wo soll dein Tresor liegen?"
+  },
+  "setupStorageLead": {
+    "message": "Alles wird zuerst auf diesem Gerät verschlüsselt. Wähle, wo der verschlüsselte Tresor gespeichert wird."
+  },
+  "setupConnectLead": {
+    "message": "Erstelle einen neuen Tresor oder verbinde einen vorhandenen."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Master-Passwort festlegen"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Master-Passwort eingeben"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Es entsperrt deinen Tresor auf jedem Gerät. Niemand kann es für dich wiederherstellen."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Das Master-Passwort, mit dem dieser Tresor erstellt wurde."
+  },
+  "setupLinkSub": {
+    "message": "Von einem anderen Gerät übernehmen"
+  },
   "healthTitle": {
     "message": "Passwort-Sicherheit"
   },

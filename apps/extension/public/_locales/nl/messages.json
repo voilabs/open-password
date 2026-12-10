@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Verbinden met kluis"
   },
+  "setupStepCount": {
+    "message": "Stap $1 van $2"
+  },
+  "setupNext": {
+    "message": "Doorgaan"
+  },
+  "setupBack": {
+    "message": "Terug"
+  },
+  "setupStorageHeading": {
+    "message": "Waar moet je kluis staan?"
+  },
+  "setupStorageLead": {
+    "message": "Alles wordt eerst op dit apparaat versleuteld. Kies waar de versleutelde kluis wordt bewaard."
+  },
+  "setupConnectLead": {
+    "message": "Maak een nieuwe kluis of verbind met een bestaande."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Kies een hoofdwachtwoord"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Voer je hoofdwachtwoord in"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Het ontgrendelt je kluis op elk apparaat. Niemand kan het voor je herstellen."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Het hoofdwachtwoord waarmee deze kluis is gemaakt."
+  },
+  "setupLinkSub": {
+    "message": "Kopiëren van een ander apparaat"
+  },
   "healthTitle": {
     "message": "Wachtwoordgezondheid"
   },

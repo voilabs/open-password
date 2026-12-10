@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Forbind til boks"
   },
+  "setupStepCount": {
+    "message": "Trin $1 af $2"
+  },
+  "setupNext": {
+    "message": "Fortsæt"
+  },
+  "setupBack": {
+    "message": "Tilbage"
+  },
+  "setupStorageHeading": {
+    "message": "Hvor skal din boks ligge?"
+  },
+  "setupStorageLead": {
+    "message": "Alt krypteres først på denne enhed. Vælg, hvor den krypterede boks gemmes."
+  },
+  "setupConnectLead": {
+    "message": "Opret en ny boks, eller forbind til en, du allerede har."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Vælg en hovedadgangskode"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Indtast din hovedadgangskode"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Den låser din boks op på alle enheder. Ingen kan gendanne den for dig."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Den hovedadgangskode, boksen blev oprettet med."
+  },
+  "setupLinkSub": {
+    "message": "Kopiér fra en anden enhed"
+  },
   "healthTitle": {
     "message": "Adgangskodesundhed"
   },

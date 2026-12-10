@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Conectar ao cofre"
   },
+  "setupStepCount": {
+    "message": "Etapa $1 de $2"
+  },
+  "setupNext": {
+    "message": "Continuar"
+  },
+  "setupBack": {
+    "message": "Voltar"
+  },
+  "setupStorageHeading": {
+    "message": "Onde seu cofre deve ficar?"
+  },
+  "setupStorageLead": {
+    "message": "Tudo é criptografado primeiro neste dispositivo. Escolha onde o cofre criptografado fica guardado."
+  },
+  "setupConnectLead": {
+    "message": "Crie um cofre novo ou conecte-se a um que você já tem."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Crie uma senha mestra"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Digite sua senha mestra"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Ela desbloqueia seu cofre em todos os dispositivos. Ninguém pode recuperá-la por você."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "A senha mestra usada ao criar este cofre."
+  },
+  "setupLinkSub": {
+    "message": "Copiar de outro dispositivo"
+  },
   "healthTitle": {
     "message": "Saúde das senhas"
   },

@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Yhdistä holviin"
   },
+  "setupStepCount": {
+    "message": "Vaihe $1/$2"
+  },
+  "setupNext": {
+    "message": "Jatka"
+  },
+  "setupBack": {
+    "message": "Takaisin"
+  },
+  "setupStorageHeading": {
+    "message": "Missä holvisi säilytetään?"
+  },
+  "setupStorageLead": {
+    "message": "Kaikki salataan ensin tällä laitteella. Valitse, minne salattu holvi tallennetaan."
+  },
+  "setupConnectLead": {
+    "message": "Luo uusi holvi tai yhdistä olemassa olevaan."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Valitse pääsalasana"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Anna pääsalasana"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Se avaa holvisi kaikilla laitteilla. Kukaan ei voi palauttaa sitä puolestasi."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Pääsalasana, jolla tämä holvi luotiin."
+  },
+  "setupLinkSub": {
+    "message": "Kopioi toiselta laitteelta"
+  },
   "healthTitle": {
     "message": "Salasanojen kunto"
   },

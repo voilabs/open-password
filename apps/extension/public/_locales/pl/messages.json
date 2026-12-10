@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Połącz z sejfem"
   },
+  "setupStepCount": {
+    "message": "Krok $1 z $2"
+  },
+  "setupNext": {
+    "message": "Dalej"
+  },
+  "setupBack": {
+    "message": "Wstecz"
+  },
+  "setupStorageHeading": {
+    "message": "Gdzie ma być Twój sejf?"
+  },
+  "setupStorageLead": {
+    "message": "Wszystko jest najpierw szyfrowane na tym urządzeniu. Wybierz, gdzie przechowywać zaszyfrowany sejf."
+  },
+  "setupConnectLead": {
+    "message": "Utwórz nowy sejf lub połącz się z istniejącym."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Ustaw hasło główne"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Wpisz hasło główne"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Odblokowuje sejf na każdym urządzeniu. Nikt nie odzyska go za Ciebie."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Hasło główne, którym utworzono ten sejf."
+  },
+  "setupLinkSub": {
+    "message": "Skopiuj z innego urządzenia"
+  },
   "healthTitle": {
     "message": "Bezpieczeństwo haseł"
   },

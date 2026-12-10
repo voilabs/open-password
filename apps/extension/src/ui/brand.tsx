@@ -5,7 +5,8 @@ import { isEntryIcon } from '@core/site-icon';
 /** Open Password logosu ve kayıt avatarları. */
 
 /** Kasaya sabit renk (sıra numarasına göre); popup, ayarlar ve kartlarda aynı. */
-const VAULT_DOTS = ['bg-accent', 'bg-sky-400', 'bg-emerald-400', 'bg-amber-400', 'bg-rose-400', 'bg-teal-300'];
+// Masaüstü uygulamasıyla aynı kasa renkleri (v0–v5)
+const VAULT_DOTS = ['bg-accent', 'bg-[#00884b]', 'bg-[#d28500]', 'bg-[#1f6fd1]', 'bg-[#c21725]', 'bg-[#6d8a2a]'];
 export const vaultDot = (index: number): string => VAULT_DOTS[Math.max(0, index) % VAULT_DOTS.length]!;
 
 export function Logo({ size = 32 }: { size?: number }): JSX.Element {
@@ -103,7 +104,7 @@ export function Avatar({
   if (src) {
     return (
       <div
-        className={`grid shrink-0 place-items-center border hairline bg-white ${shape}`}
+        className={`grid shrink-0 place-items-center bg-[#fafafc] ${shape}`}
         style={{ width: size, height: size }}
       >
         <img
@@ -120,7 +121,7 @@ export function Avatar({
   const label = name.trim().replace(/^www\./, '');
   return (
     <div
-      className={`metal grid shrink-0 place-items-center font-medium text-muted ${shape}`}
+      className={`grid shrink-0 place-items-center bg-surface font-display text-fg ${shape}`}
       style={{ width: size, height: size, fontSize: size * 0.4 }}
     >
       {(label[0] ?? '?').toUpperCase()}
