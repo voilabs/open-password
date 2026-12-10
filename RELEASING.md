@@ -6,7 +6,7 @@ The initial repository and release are **private previews**. Do not change repos
 
 ## Version lines
 
-Desktop, extension and CLI use `0.3.0`. Mobile uses `1.1.0` with independently incremented Android version codes. Keep each app's package metadata and native/extension manifest consistent when changing versions.
+Desktop, extension and CLI use `0.3.1`. Mobile uses `1.1.0` with independently incremented Android version codes. Keep each app's package metadata and native/extension manifest consistent when changing versions.
 
 ## Local checks and artifacts
 
@@ -34,7 +34,7 @@ Write the user-facing changes in `docs/releases/vX.Y.Z.md` before tagging a rele
 The **Release** workflow (`.github/workflows/release.yml`) runs when a `v*` tag is pushed, or by hand for an existing tag:
 
 1. Set the same version in `package.json`, `apps/extension/package.json`, `apps/extension/src/manifest.json`, `apps/desktop/package.json`, `apps/desktop/src-tauri/tauri.conf.json`, `apps/cli/package.json` and `VERSION` in `apps/desktop/src/commands.ts`. The workflow stops if the tag and these differ.
-2. Commit, then `git tag v0.3.0 && git push origin v0.3.0`.
+2. Commit, then `git tag v0.3.1 && git push origin v0.3.1`.
 3. The workflow runs the tests, keeps the release as a draft and attaches only the desktop installers: the Windows (`.exe`, `.msi`), Linux (`.AppImage`, `.deb`, `.rpm`) and macOS (Apple silicon and Intel `.dmg`) installers.
 4. Before publishing, the workflow writes `SHA256SUMS` (first line `open-password-release vX.Y.Z`, then one `sha256  file` line per installer) and signs it with the Ed25519 key in the `UPDATE_SIGNING_KEY` secret (PEM). The desktop app (`apps/desktop/src-tauri/src/update.rs`) holds the public half and installs an update only when the signature, the tag and the installer's checksum match. Without the secret the release stays a draft. Keep an offline backup of the key: if it is lost, installed apps cannot accept later updates.
 5. When every installer is attached and signed, the release is published as the latest. If a build fails it stays a draft. Re-running a tag that already has a release empties it first. Tags with a hyphen (`v0.3.0-beta.1`) are marked as pre-releases.

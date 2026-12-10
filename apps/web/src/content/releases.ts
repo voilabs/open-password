@@ -7,6 +7,30 @@ export type Release = {
 
 export const RELEASES: Release[] = [
   {
+    version: "0.3.1",
+    status: "published",
+    en: {
+      title: "Smarter autofill",
+      summary: "Logins stay on their own site, saving asks which account, and duplicates can be merged.",
+      changes: [
+        "A login saved on a.example.com is offered only there and on its www. address. Whole-domain matching is a setting, or a choice per entry.",
+        "Saving a passkey or password lists your existing accounts for the site, with the matching one pre-selected, so passkeys no longer create duplicates.",
+        "The Security tab finds duplicate logins and merges them after you confirm, keeping every password, 2FA code, passkey and note.",
+        "The extension icon shows how many saved logins match the current tab, and nothing while the vault is locked.",
+      ],
+    },
+    tr: {
+      title: "Daha akıllı otomatik doldurma",
+      summary: "Girişler kendi sitesinde kalıyor, kaydederken hesap soruluyor ve yinelenen kayıtlar birleştirilebiliyor.",
+      changes: [
+        "a.example.com'da kaydedilen giriş yalnızca orada ve www. adresinde öneriliyor. Tüm alan adında eşleştirme bir ayar ya da kayıt başına bir seçenek.",
+        "Passkey ya da şifre kaydederken sitedeki mevcut hesaplarınız listeleniyor ve eşleşen önceden seçili geliyor; passkey'ler artık yinelenen kayıt açmıyor.",
+        "Güvenlik sekmesi yinelenen girişleri buluyor ve onayınızla birleştiriyor; her şifre, 2FA kodu, passkey ve not korunuyor.",
+        "Eklenti simgesi, açık sekmeyle eşleşen kayıtlı giriş sayısını gösteriyor; kasa kilitliyken hiçbir şey göstermiyor.",
+      ],
+    },
+  },
+  {
     version: "0.3.0",
     status: "published",
     en: {
