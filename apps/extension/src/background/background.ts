@@ -22,6 +22,7 @@ import type { Base64, EncryptedFile, GitHubConfig, PasskeyCredential, StorageCon
 import { parseHost, registrableDomain, stripWww, type UrlMatchMode } from '@core/url';
 import { Vault, VaultNotFoundError, WrongPasswordError, emptyEntryInput, entryMatch } from '@core/vault';
 import { attachPasskey, attachPassword, passkeyCandidates, passwordCandidates, signsInAs, type OwnedEntry } from '../shared/accounts';
+import { BADGE_COLOR, BADGE_TEXT_COLOR, badgeCount, badgeText } from '../shared/badge';
 import { ChromeLocalStore, ChromeSessionStore } from '../shared/chromeStore';
 import { LANG_KEY, initI18n, t } from '../shared/i18n';
 import { generateTotp } from '@core/totp';
@@ -473,6 +474,7 @@ async function openSession(key: CryptoKey, cfg: StorageConfig): Promise<void> {
     await vlocal.set(K.desktopToken, cfg.token ?? '');
   }
   void refreshPasskeyIndex(vault);
+  scheduleBadgeRefresh();
   if (cfg.kind !== 'local') {
     await chrome.alarms.create(ALARM_SYNC, { periodInMinutes: SYNC_PERIOD_MIN });
     void backgroundSync();
@@ -584,6 +586,7 @@ async function lock(): Promise<void> {
   for (const r of await vaultRefs()) await new PrefixedStore(vaultPrefix(r.id)).remove(K.persistedKey);
   await chrome.alarms.clear(ALARM_LOCK);
   await chrome.alarms.clear(ALARM_SYNC);
+  scheduleBadgeRefresh();
 }
 
 /** Hareketsizlik sayacını sıfırlar (0 ise otomatik kilitleme kapalıdır). */
@@ -605,12 +608,45 @@ async function backgroundSync(): Promise<void> {
     if (icons) await captureSiteIcons(v); // goes up with this sync
     await v.sync();
     void refreshPasskeyIndex(v); // başka cihazdan gelen kayıtlar
+    scheduleBadgeRefresh();
     await vlocal.set(K.lastSync, new Date().toISOString());
   } catch (e) {
     // Çevrimdışı: önbellekle çalışmaya devam; sonraki alarmda tekrar denenir.
     const isNetwork = (e instanceof GitHubError || e instanceof StorageError) && e.code === 'NETWORK';
     if (!isNetwork) console.warn('[open-password] sync:', (e as Error).message);
   }
+}
+
+// ---------------------------------------------------------------------------
+// Toolbar badge: number of entries for the tab ("For this site" in the popup)
+// ---------------------------------------------------------------------------
+
+/** Sets one tab's badge. Locked vaults and non-http(s) pages get no badge. */
+async function updateBadge(tabId: number, url: string | undefined): Promise<void> {
+  // The QR picker's "QR" badge (global) stays visible while it waits
+  if (await session.get(QR_DRAFT)) return;
+  const text = badgeText(badgeCount(url, await readView(), await matchMode()));
+  try {
+    await chrome.action.setBadgeText({ tabId, text });
+    if (text) {
+      await chrome.action.setBadgeBackgroundColor({ tabId, color: BADGE_COLOR });
+      await chrome.action.setBadgeTextColor({ tabId, color: BADGE_TEXT_COLOR });
+    }
+  } catch {
+    // Tab closed meanwhile
+  }
+}
+
+async function refreshBadges(): Promise<void> {
+  const tabs = await chrome.tabs.query({});
+  for (const tab of tabs) if (tab.id !== undefined) await updateBadge(tab.id, tab.url);
+}
+
+let badgeTimer: ReturnType<typeof setTimeout> | undefined;
+/** After unlock, lock, sync or an edit: recount every tab once things settle. */
+function scheduleBadgeRefresh(): void {
+  clearTimeout(badgeTimer);
+  badgeTimer = setTimeout(() => void refreshBadges().catch(() => undefined), 300);
 }
 
 // ---------------------------------------------------------------------------
@@ -1576,7 +1612,11 @@ chrome.runtime.onMessage.addListener((msg: Request, sender, sendResponse: (r: Re
 
   vaultsReady
     .then(() => handler(msg.payload, ctx))
-    .then((data) => sendResponse({ ok: true, data } as Response<MessageType>))
+    .then((data) => {
+      // Popup and in-page cards are where entries, vaults and settings change: keep badges current
+      if (kind !== 'content' && msg.type !== 'activity') scheduleBadgeRefresh();
+      sendResponse({ ok: true, data } as Response<MessageType>);
+    })
     .catch((e: unknown) => {
       const err = e instanceof Error ? e : new Error(String(e));
       const code = err instanceof GitHubError ? err.code : err instanceof CryptoError ? err.code : err.name;
@@ -1611,6 +1651,15 @@ chrome.runtime.onStartup.addListener(() => {
     }
   })();
 });
+
+// Badge per tab: on switching tabs and on every navigation (Chrome clears a tab's badge when it navigates)
+chrome.tabs.onActivated.addListener(({ tabId }) => {
+  void chrome.tabs.get(tabId).then((tab) => updateBadge(tabId, tab.url)).catch(() => undefined);
+});
+chrome.tabs.onUpdated.addListener((tabId, info, tab) => {
+  if (info.url !== undefined || info.status === 'complete') void updateBadge(tabId, tab.url).catch(() => undefined);
+});
+chrome.runtime.onInstalled.addListener(() => scheduleBadgeRefresh());
 
 // Sekme kapanınca bekleyen kaydı temizle
 chrome.tabs.onRemoved.addListener((tabId) => {
