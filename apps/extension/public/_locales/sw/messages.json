@@ -11,6 +11,10 @@
   "extName": {
     "message": "Open Password"
   },
+  "extStoreName": {
+    "message": "Open Password: Kidhibiti cha Nenosiri cha Bure, Chanzo Huria",
+    "description": "Extension name in the Chrome Web Store and on the extensions page (max 75 characters)"
+  },
   "extShortName": {
     "message": "OpenPW"
   },

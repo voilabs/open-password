@@ -304,7 +304,7 @@ fn handle(req: Request, root: &Path, token: &str, session_key: Option<&str>, por
     let method = req.method().clone();
 
     if method == Method::Get && path == "/health" {
-        let body = "{\"ok\":true,\"service\":\"open-password-desktop\",\"version\":\"0.2.9\",\"authRequired\":true}".to_string();
+        let body = "{\"ok\":true,\"service\":\"open-password-desktop\",\"version\":\"0.3.0\",\"authRequired\":true}".to_string();
         return respond(req, 200, body, None);
     }
     // A server without a token refuses everything: the app always generates one at start-up.
