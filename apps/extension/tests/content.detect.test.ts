@@ -74,6 +74,14 @@ describe('giriş formu tespiti', () => {
     ).toBe(false);
   });
 
+  it('profil ayarları (kullanıcı adı + Kaydet) → kart ÇIKMAZ', async () => {
+    expect(await cardShownFor(`<form><input type="text" autocomplete="username" value="ali"><button>Değişiklikleri kaydet</button></form>`)).toBe(false);
+  });
+
+  it('şifre alanı olmayan sayfa (yalnızca metin alanı) → kart ÇIKMAZ', async () => {
+    expect(await cardShownFor(`<main><input type="text" name="title"><textarea></textarea><button>Yayınla</button></main>`)).toBe(false);
+  });
+
   it('tek şifre alanlı giriş formu (autocomplete yok) → kart çıkar', async () => {
     expect(
       await cardShownFor(`<form><input type="email" name="email"><input type="password" name="password"><button type="submit">Giriş yap</button></form>`),

@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Este cofre fica apenas neste dispositivo, então não há nada para vincular."
+  },
+  "errMergeVaults": {
+    "message": "Só é possível mesclar itens do mesmo cofre."
+  },
+  "inlineChooseAccount": {
+    "message": "Escolha uma conta"
+  },
+  "inlineSaveAsNew": {
+    "message": "Salvar como novo item"
+  },
+  "inlinePasskeyCount": {
+    "message": "Chaves de acesso: $1"
+  },
+  "pkAttachDescription": {
+    "message": "A chave de acesso é adicionada a este item. A senha, o código 2FA e as notas continuam iguais."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Usar logins em todo o domínio"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Desativado: um login salvo em a.example.com aparece só ali e no endereço www. Ativado: em todos os subdomínios de example.com. Cada item pode alterar isso."
+  },
+  "editorMatchLabel": {
+    "message": "Onde oferecer este login"
+  },
+  "editorMatchHint": {
+    "message": "Com o host exato, o login de a.example.com não aparece em b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Padrão (das configurações)"
+  },
+  "editorMatchHost": {
+    "message": "Somente este host exato"
+  },
+  "editorMatchDomain": {
+    "message": "Todo o domínio (todos os subdomínios)"
+  },
+  "dupTitle": {
+    "message": "Logins duplicados ($1)"
+  },
+  "dupNone": {
+    "message": "Nenhum login duplicado."
+  },
+  "dupDescription": {
+    "message": "Estes itens são da mesma conta. Ao mesclar, fica um só item com todas as senhas, chaves de acesso, códigos 2FA e notas; senhas antigas vão para o histórico e os demais itens para a lixeira."
+  },
+  "dupPasswords": {
+    "message": "Senhas: $1"
+  },
+  "dupHasTotp": {
+    "message": "Código 2FA"
+  },
+  "dupKeepLabel": {
+    "message": "Manter este item"
+  },
+  "dupMerge": {
+    "message": "Mesclar"
+  },
+  "dupConfirmTitle": {
+    "message": "Mesclar $1 itens?"
+  },
+  "dupConfirmMessage": {
+    "message": "Tudo vai para “$1”. Os outros itens vão para a lixeira, de onde você pode restaurá-los."
   }
 }

@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "આ તિજોરી ફક્ત આ ઉપકરણ પર છે, તેથી લિંક કરવા માટે કંઈ નથી."
+  },
+  "errMergeVaults": {
+    "message": "ફક્ત એક જ વૉલ્ટની એન્ટ્રીઓ મર્જ કરી શકાય છે."
+  },
+  "inlineChooseAccount": {
+    "message": "એકાઉન્ટ પસંદ કરો"
+  },
+  "inlineSaveAsNew": {
+    "message": "નવી એન્ટ્રી તરીકે સાચવો"
+  },
+  "inlinePasskeyCount": {
+    "message": "પાસકી: $1"
+  },
+  "pkAttachDescription": {
+    "message": "પાસકી આ એન્ટ્રીમાં ઉમેરાશે. તેનો પાસવર્ડ, 2FA કોડ અને નોંધો એમ જ રહેશે."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "આખા ડોમેન પર લૉગિન મેળવો"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "બંધ: a.example.com પર સાચવેલું લૉગિન ફક્ત ત્યાં અને તેના www. સરનામે દેખાય છે. ચાલુ: example.com ના બધા સબડોમેન પર. દરેક એન્ટ્રી આ બદલી શકે છે."
+  },
+  "editorMatchLabel": {
+    "message": "આ લૉગિન ક્યાં સૂચવવું"
+  },
+  "editorMatchHint": {
+    "message": "ચોક્કસ હોસ્ટ પર, a.example.com નું લૉગિન b.example.com પર દેખાતું નથી."
+  },
+  "editorMatchDefault": {
+    "message": "ડિફૉલ્ટ (સેટિંગ્સમાંથી)"
+  },
+  "editorMatchHost": {
+    "message": "ફક્ત આ ચોક્કસ હોસ્ટ"
+  },
+  "editorMatchDomain": {
+    "message": "આખું ડોમેન (બધા સબડોમેન)"
+  },
+  "dupTitle": {
+    "message": "ડુપ્લિકેટ લૉગિન ($1)"
+  },
+  "dupNone": {
+    "message": "કોઈ ડુપ્લિકેટ લૉગિન નથી."
+  },
+  "dupDescription": {
+    "message": "આ એન્ટ્રીઓ એક જ એકાઉન્ટની છે. મર્જ કરવાથી બધા પાસવર્ડ, પાસકી, 2FA કોડ અને નોંધો સાથે એક એન્ટ્રી રહે છે; જૂના પાસવર્ડ ઇતિહાસમાં અને બાકીની એન્ટ્રીઓ ટ્રેશમાં જાય છે."
+  },
+  "dupPasswords": {
+    "message": "પાસવર્ડ: $1"
+  },
+  "dupHasTotp": {
+    "message": "2FA કોડ"
+  },
+  "dupKeepLabel": {
+    "message": "આ એન્ટ્રી રાખો"
+  },
+  "dupMerge": {
+    "message": "મર્જ કરો"
+  },
+  "dupConfirmTitle": {
+    "message": "$1 એન્ટ્રીઓ મર્જ કરીએ?"
+  },
+  "dupConfirmMessage": {
+    "message": "બધું “$1” માં ભેગું થશે. બાકીની એન્ટ્રીઓ ટ્રેશમાં જશે, જ્યાંથી તમે તેમને પાછી લાવી શકો છો."
   }
 }

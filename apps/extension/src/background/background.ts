@@ -19,8 +19,9 @@ import { EncryptedCache, type KeyValueStore } from '@core/storage/adapter';
 import { GitHubError } from '@core/storage/github';
 import { StorageError, createBackend, normalizeStorageConfig, storageLabel, storageOrigin } from '@core/storage';
 import type { Base64, EncryptedFile, GitHubConfig, PasskeyCredential, StorageConfig, StorageKind, UUID, VaultEntry, VaultMeta } from '@core/types';
-import { matchUrl, parseHost, registrableDomain } from '@core/url';
-import { Vault, VaultNotFoundError, WrongPasswordError, emptyEntryInput } from '@core/vault';
+import { parseHost, registrableDomain, stripWww, type UrlMatchMode } from '@core/url';
+import { Vault, VaultNotFoundError, WrongPasswordError, emptyEntryInput, entryMatch } from '@core/vault';
+import { attachPasskey, attachPassword, passkeyCandidates, passwordCandidates, signsInAs, type OwnedEntry } from '../shared/accounts';
 import { ChromeLocalStore, ChromeSessionStore } from '../shared/chromeStore';
 import { LANG_KEY, initI18n, t } from '../shared/i18n';
 import { generateTotp } from '@core/totp';
@@ -205,7 +206,7 @@ async function readView(): Promise<ReadView | null> {
   if (vs.length === 0) return null;
   if (vs.length === 1) return vs[0]!;
   return {
-    matchForUrl: (url) => vs.flatMap((v) => v.matchForUrl(url)),
+    matchForUrl: (url, mode) => vs.flatMap((v) => v.matchForUrl(url, mode)),
     get: (id) => {
       for (const v of vs) {
         const e = v.get(id);
@@ -303,6 +304,16 @@ async function pingDesktop(url: string | undefined): Promise<boolean | null> {
 
 async function getPrefs(): Promise<ExtensionPrefs> {
   return { ...DEFAULT_PREFS, ...(await local.get<Partial<ExtensionPrefs>>(K.prefs)) };
+}
+
+/** Default reach of a saved login (entries can override it): exact host, or the whole domain. */
+async function matchMode(): Promise<UrlMatchMode> {
+  return (await getPrefs()).matchWholeDomain ? 'domain' : 'host';
+}
+
+/** Live entries of every open vault, with the vault each belongs to. */
+async function ownedEntries(): Promise<OwnedEntry[]> {
+  return (await openVaultPairs()).flatMap(({ id, v }) => v.list().map((entry) => ({ entry, vaultId: id })));
 }
 
 async function isPausedHost(url: string): Promise<boolean> {
@@ -538,9 +549,10 @@ async function otpPrompt(tabUrl: string): Promise<OtpPrompt> {
   const host = new URL(tabUrl).hostname;
   const st = await state();
   const v = await readView();
+  const mode = await matchMode();
   const items: OtpItem[] = v
     ? v
-        .matchForUrl(tabUrl)
+        .matchForUrl(tabUrl, mode)
         .filter((m) => m.entry.totp)
         .map(({ entry }) => ({ id: entry.id, title: entry.title, username: entry.username, totp: entry.totp! }))
     : [];
@@ -623,8 +635,8 @@ async function autofill(
   // Popup akışında activeTab sayesinde chrome.tabs.get adresi döndürür.
   const url = knownUrl ?? (await chrome.tabs.get(tabId)).url;
   if (!url) throw new Error(t('errTabUrlReadFailed'));
-  // Phishing koruması: yalnızca kaydın URL'leriyle eşleşen sayfaya doldur.
-  if (!entry.urls.some((u) => matchUrl(u, url) !== 'none')) {
+  // Phishing koruması: yalnızca kaydın URL'leriyle eşleşen sayfaya doldur (kaydın eşleşme kapsamıyla).
+  if (entryMatch(entry, url, await matchMode()) === 'none') {
     throw new Error(t('errEntrySiteMismatch'));
   }
   const origin = new URL(url).protocol;
@@ -702,9 +714,10 @@ async function inlineState(tabUrl: string): Promise<InlineState> {
   await touch();
   const refs = await vaultRefs();
   const multi = pairs.length > 1;
+  const mode = await matchMode();
   // Kasalar arası en iyi eşleşme önce (her kasanın kendi sıralaması korunur)
   const items: InlineItem[] = pairs
-    .flatMap(({ id, name, v }) => v.matchForUrl(tabUrl).map((m) => ({ m, id, name })))
+    .flatMap(({ id, name, v }) => v.matchForUrl(tabUrl, mode).map((m) => ({ m, id, name })))
     .sort((a, b) => (a.m.quality === b.m.quality ? 0 : a.m.quality === 'exact' ? -1 : 1))
     .map(({ m: { entry }, id, name }) => ({
       id: entry.id,
@@ -760,10 +773,10 @@ async function getPending(tabId: number, tabUrl: string): Promise<Pending | null
 }
 
 /** Kayıtlı ve aynı kullanıcı adına sahip giriş (şifre güncellemesi için). */
-function findExisting(v: Vault, url: string, username: string): VaultEntry | undefined {
+function findExisting(v: Vault, url: string, username: string, mode: UrlMatchMode): VaultEntry | undefined {
   const u = username.toLowerCase();
   // Kullanıcı adı veya e-posta eşleşmesi
-  return v.matchForUrl(url).find((m) => m.entry.username.toLowerCase() === u || (!!u && (m.entry.email ?? '').toLowerCase() === u))?.entry;
+  return v.matchForUrl(url, mode).find((m) => m.entry.username.toLowerCase() === u || (!!u && (m.entry.email ?? '').toLowerCase() === u))?.entry;
 }
 
 async function capture(tabId: number, tabUrl: string, username: string, password: string): Promise<void> {
@@ -778,16 +791,18 @@ async function capture(tabId: number, tabUrl: string, username: string, password
   const user = username.trim() || prev?.username || '';
   const pending: Pending = { host, url: new URL(tabUrl).origin, username: user, password, at: Date.now() };
 
-  if (password) {
-    const v = await getVault();
-    if (v) {
-      const existing = findExisting(v, tabUrl, user);
-      // Bu sitedeki herhangi bir kayıtla aynı şifre (ör. şifre adımında kullanıcı adı alanı yok) → zaten kayıtlı
-      const samePassword = ((await readView()) ?? v).matchForUrl(tabUrl).some((m) => m.entry.password === password);
-      if ((existing && existing.password === password) || (!existing && samePassword)) {
-        await session.remove(pendingKey(tabId)); // zaten kayıtlı, sorma
-        return;
-      }
+  if (password && (await getVault())) {
+    // Already saved for this site (any subdomain of it): the same account with this password, or —
+    // when no account name was typed (password-only step) — any login of the site with this password.
+    const { candidates } = passwordCandidates(await ownedEntries(), tabUrl, user);
+    const view = await readView();
+    const saved = candidates.some((c) => {
+      const e = view?.get(c.id);
+      return !!e && e.password === password && (!user || signsInAs(e, [user]));
+    });
+    if (saved) {
+      await session.remove(pendingKey(tabId)); // zaten kayıtlı, sorma
+      return;
     }
   }
   await session.set(pendingKey(tabId), pending);
@@ -808,15 +823,18 @@ async function pendingInfo(tabId: number, tabUrl: string): Promise<PendingSave |
   if (!p?.password) return null;
   const st = await state();
   const pairs = await openVaultPairs();
-  const owner = pairs.find((x) => findExisting(x.v, p.url, p.username));
+  const { candidates, suggestedEntryId } = pairs.length > 0 ? passwordCandidates(await ownedEntries(), p.url, p.username) : { candidates: [], suggestedEntryId: null };
+  const suggested = candidates.find((c) => c.id === suggestedEntryId);
   return {
     status: pairs.length > 0 ? 'unlocked' : st.status,
     host: p.host,
     url: p.url,
     username: p.username,
-    update: !!owner,
+    update: !!suggested,
     vaults: pairs.map(({ id, name }) => ({ id, name })),
-    vaultId: owner?.id ?? activeVaultId,
+    vaultId: suggested?.vaultId ?? activeVaultId,
+    candidates,
+    suggestedEntryId,
   };
 }
 
@@ -827,6 +845,7 @@ async function savePending(
   masterPassword?: string,
   edits?: { title?: string; username?: string; email?: string },
   vaultId?: string,
+  entryId?: string,
 ): Promise<boolean> {
   const pending = await getPending(tabId, tabUrl);
   // Kaydetmeden önce kartta düzenlenen kullanıcı adı / başlık (sınırlı uzunluk)
@@ -845,11 +864,27 @@ async function savePending(
   }
   if (!(await getVault()) && masterPassword) await unlock(masterPassword);
   const active = await requireVault();
-  const v = (vaultId && (await openVaultPairs()).find((x) => x.id === vaultId)?.v) || active;
-  const existing = findExisting(v, p.url, p.username);
+  const mode = await matchMode();
+  const pairs = await openVaultPairs();
+  let v = (vaultId && pairs.find((x) => x.id === vaultId)?.v) || active;
+  let existing: VaultEntry | undefined;
+  if (entryId && entryId !== 'new') {
+    // The account the user picked on the card: only one of this site's logins is accepted
+    const { candidates } = passwordCandidates(await ownedEntries(), p.url, p.username);
+    const pick = candidates.find((c) => c.id === entryId);
+    const owner = pick && pairs.find((x) => x.id === pick.vaultId);
+    if (!pick || !owner) throw new Error(t('errEntryNotFound'));
+    v = owner.v;
+    existing = owner.v.get(pick.id as UUID);
+  } else if (entryId === undefined) {
+    existing = findExisting(v, p.url, p.username, mode);
+  }
   if (existing) {
-    const { id, createdAt: _c, updatedAt: _u, ...rest } = existing;
-    await v.update(id, { ...rest, ...(editedTitle ? { title: editedTitle } : {}), ...(editedEmail ? { email: editedEmail } : {}), password: p.password });
+    await v.update(existing.id, attachPassword(existing, p.password, p.url, mode, {
+      ...(editedTitle ? { title: editedTitle } : {}),
+      username: p.username,
+      email: editedEmail,
+    }));
   } else {
     const name = p.host.replace(/^www\./, '').replace(/^(accounts|login|auth|signin|id)\./, '');
     const title = (name.split('.')[0] ?? name).replace(/^./, (c) => c.toLocaleUpperCase('tr'));
@@ -898,9 +933,14 @@ async function rpHash(rpId: string): Promise<string> {
 // Kilitliyken "bu sitede kayıt var mı?" sorusu için kayıtlı sitelerin özetleri (düz metin değil)
 const SITE_INDEX = 'cfg:siteHashes';
 
-async function siteHash(urlOrHost: string): Promise<string | null> {
+/**
+ * Index hash of a saved login's reach: its exact host (www. stripped) for host-matched logins,
+ * its registrable domain for whole-domain ones. A page asks with both (see hasSiteInIndex).
+ */
+async function siteHash(urlOrHost: string, mode: UrlMatchMode): Promise<string | null> {
   const host = parseHost(urlOrHost);
-  return host ? rpHash(`site:${registrableDomain(host)}`) : null;
+  if (!host) return null;
+  return rpHash(mode === 'domain' ? `site:${registrableDomain(host)}` : `host:${stripWww(host)}`);
 }
 
 /** Kasanın kendi depolama alanı (özet dizinleri her kasada ayrı tutulur). */
@@ -919,13 +959,17 @@ async function anyIndexIncludes(key: string, hash: string): Promise<boolean> {
 }
 
 async function refreshSiteIndex(v: Vault): Promise<void> {
-  const hashes = await Promise.all(v.list().flatMap((e) => e.urls).map(siteHash));
+  const mode = await matchMode();
+  const hashes = await Promise.all(v.list().flatMap((e) => e.urls.map((u) => siteHash(u, e.matchMode ?? mode))));
   await storeOf(v).set(SITE_INDEX, [...new Set(hashes.filter((h): h is string => !!h))]);
 }
 
 async function hasSiteInIndex(tabUrl: string): Promise<boolean> {
-  const h = await siteHash(tabUrl);
-  return !!h && (await anyIndexIncludes(SITE_INDEX, h));
+  for (const mode of ['host', 'domain'] as const) {
+    const h = await siteHash(tabUrl, mode);
+    if (h && (await anyIndexIncludes(SITE_INDEX, h))) return true;
+  }
+  return false;
 }
 
 async function refreshPasskeyIndex(v: Vault): Promise<void> {
@@ -1014,16 +1058,21 @@ async function passkeyPrompt(tabId: number): Promise<PasskeyPrompt | null> {
       .filter((x) => allow.size === 0 || allow.has(x.passkey.credentialId))
       .map((x) => ({ credentialId: x.passkey.credentialId, userName: x.passkey.userName || x.entry.username, title: x.entry.title }));
   }
+  const user = req.create?.user;
+  const { candidates, suggestedEntryId } =
+    v && req.kind === 'create' ? passkeyCandidates(await ownedEntries(), req.rpId, req.origin, [user?.name ?? '', user?.displayName ?? '']) : { candidates: [], suggestedEntryId: null };
   return {
     kind: req.kind,
     status: v ? 'unlocked' : st.status,
     vaults: (await openVaultPairs()).map(({ id, name }) => ({ id, name })),
-    vaultId: activeVaultId,
+    vaultId: candidates.find((c) => c.id === suggestedEntryId)?.vaultId ?? activeVaultId,
     rpId: req.rpId,
     rpName: req.rpName,
     origin: req.origin,
     userName: req.create?.user.name ?? '',
     accounts,
+    candidates,
+    suggestedEntryId,
   };
 }
 
@@ -1041,10 +1090,21 @@ async function respondPasskey(tabId: number, p: MessageMap['inline:passkey-respo
 
   if (!(await getVault()) && p.masterPassword) await unlock(p.masterPassword);
   const active = await requireVault();
-  const v = (req.kind === 'create' && p.vaultId && (await openVaultPairs()).find((x) => x.id === p.vaultId)?.v) || active;
+  let v = (req.kind === 'create' && p.vaultId && (await openVaultPairs()).find((x) => x.id === p.vaultId)?.v) || active;
 
   if (req.kind === 'create') {
     const o = req.create!;
+    // The account the user picked: only an entry within this RP ID's scope is accepted
+    let target: VaultEntry | undefined;
+    if (p.entryId && p.entryId !== 'new') {
+      const { candidates } = passkeyCandidates(await ownedEntries(), req.rpId, req.origin, [o.user.name, o.user.displayName]);
+      const pick = candidates.find((c) => c.id === p.entryId);
+      const owner = pick && (await openVaultPairs()).find((x) => x.id === pick.vaultId);
+      if (!pick || !owner) throw new Error(t('errEntryNotFound'));
+      v = owner.v;
+      target = owner.v.get(pick.id as UUID);
+      if (!target) throw new Error(t('errEntryNotFound'));
+    }
     const { credential, result } = await createPasskey({
       origin: req.origin,
       rpId: req.rpId,
@@ -1054,11 +1114,11 @@ async function respondPasskey(tabId: number, p: MessageMap['inline:passkey-respo
       userDisplayName: String(o.user.displayName ?? '').slice(0, 256),
       challenge: o.challenge,
     });
-    // Aynı site + aynı kullanıcı adıyla kayıt varsa ona ekle; yoksa yeni kayıt
-    const existing = findExisting(v, req.origin, credential.userName);
+    // Seçilen hesaba ekle; seçim yoksa (eski kart) aynı site + aynı kullanıcı adıyla kayda, yoksa yeni kayıt
+    const mode = await matchMode();
+    const existing = target ?? (p.entryId === undefined ? findExisting(v, req.origin, credential.userName, mode) : undefined);
     if (existing) {
-      const { id, createdAt: _c, updatedAt: _u, ...rest } = existing;
-      await v.update(id, { ...rest, passkeys: [...(existing.passkeys ?? []), credential] });
+      await v.update(existing.id, attachPasskey(existing, credential, req.origin, mode));
     } else {
       await v.add({
         ...emptyEntryInput(),
@@ -1151,7 +1211,7 @@ const handlers: Handlers = {
     // Tercih açıksa açık tüm kasaların kayıtları tek listede; her kaydın kasası ayrıca bildirilir.
     const pairs = await openVaultPairs();
     const view = (await readView())!;
-    const suggested = tab ? view.matchForUrl(tab.url).map((m) => m.entry.id) : [];
+    const suggested = tab ? view.matchForUrl(tab.url, await matchMode()).map((m) => m.entry.id) : [];
     const entryVault: Record<string, string> = {};
     if (pairs.length > 1) for (const p of pairs) for (const e of [...p.v.list(), ...p.v.listTrash()]) entryVault[e.id] = p.id;
     return {
@@ -1179,7 +1239,7 @@ const handlers: Handlers = {
     await requireVault();
     return (await openVaults()).flatMap((v) => v.search(p.query ?? ''));
   },
-  matchUrl: async (p) => (await requireVault()).matchForUrl(p.url),
+  matchUrl: async (p) => (await requireVault()).matchForUrl(p.url, await matchMode()),
   saveEntry: async (p) => {
     const target = !p.id && p.vaultId ? (await openVaultPairs()).find((x) => x.id === p.vaultId)?.v : undefined;
     const v = p.id ? await ownerOf(p.id) : (target ?? (await requireVault()));
@@ -1212,6 +1272,16 @@ const handlers: Handlers = {
     await requireVault();
     const v = await ownerOf(p.id);
     const e = await v.restore(p.id);
+    void refreshPasskeyIndex(v);
+    void backgroundSync();
+    return e;
+  },
+  mergeEntries: async (p) => {
+    await requireVault();
+    const v = await ownerOf(p.keepId);
+    // Only entries of the same vault are merged (each vault is encrypted and synced on its own)
+    if (!v.get(p.keepId) || p.mergeIds.length === 0 || p.mergeIds.some((id) => !v.get(id))) throw new Error(t('errMergeVaults'));
+    const e = await v.merge(p.keepId, p.mergeIds);
     void refreshPasskeyIndex(v);
     void backgroundSync();
     return e;
@@ -1254,6 +1324,10 @@ const handlers: Handlers = {
   setPrefs: async (p) => {
     const cur = await getPrefs();
     await local.set(K.prefs, { ...cur, ...p });
+    // The locked-state site index records each login's reach; rebuild it when the default changes
+    if (p.matchWholeDomain !== undefined && p.matchWholeDomain !== cur.matchWholeDomain) {
+      for (const v of await openVaults()) void refreshSiteIndex(v);
+    }
     return state();
   },
   addNeverSave: async (p) => {
@@ -1371,7 +1445,7 @@ const handlers: Handlers = {
     const entry = (await readView())?.get(p.entryId);
     if (!entry?.totp) throw new Error(t('errEntryNoTotp'));
     // Phishing koruması: kod yalnızca kaydın sitesine doldurulur
-    if (!entry.urls.some((u) => matchUrl(u, tabUrl) !== 'none')) throw new Error(t('errEntrySiteMismatch'));
+    if (entryMatch(entry, tabUrl, await matchMode()) === 'none') throw new Error(t('errEntrySiteMismatch'));
     const res = await sendToTop<{ filled?: boolean }>(tabId, {
       type: 'op:fill-otp',
       code: generateTotp(entry.totp).code,
@@ -1437,7 +1511,8 @@ const handlers: Handlers = {
   },
   'inline:save': async (p, ctx) => {
     const { tabId, tabUrl } = requireTab(ctx);
-    const saved = await savePending(tabId, tabUrl, p.action, p.masterPassword, p.edits, p.vaultId);
+    const entryId = typeof p.entryId === 'string' ? p.entryId : undefined;
+    const saved = await savePending(tabId, tabUrl, p.action, p.masterPassword, p.edits, p.vaultId, entryId);
     return { saved };
   },
   'inline:state': async (_p, ctx) => inlineState(requireTab(ctx).tabUrl),
@@ -1551,7 +1626,7 @@ chrome.commands.onCommand.addListener((command) => {
     if (!tab?.id || !tab.url || !isAutofillableUrl(tab.url)) return;
     const v = await readView();
     if (v) {
-      const matches = v.matchForUrl(tab.url);
+      const matches = v.matchForUrl(tab.url, await matchMode());
       if (matches.length === 1) {
         const res = await autofill(tab.id, matches[0]!.entry.id);
         if (res.filled) return;

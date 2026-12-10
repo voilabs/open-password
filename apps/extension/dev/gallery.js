@@ -6,11 +6,13 @@
         ['fill · kilitli', 'mode=fill&v=locked'],
         ['save', 'mode=save'],
         ['save · güncelle', 'mode=save&u=1'],
+        ['save · hesap seç', 'mode=save&acc=1'],
         ['save · kilitli', 'mode=save&v=locked'],
         ['otp', 'mode=otp'],
         ['otp · kilitli', 'mode=otp&v=locked'],
         ['passkey · giriş', 'mode=passkey'],
         ['passkey · kaydet', 'mode=passkey&pk=create'],
+        ['passkey · hesap seç', 'mode=passkey&pk=create&acc=1'],
         ['passkey · kilitli', 'mode=passkey&v=locked'],
         ['generate', 'mode=generate'],
       ];

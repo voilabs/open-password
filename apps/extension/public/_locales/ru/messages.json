@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Это хранилище есть только на этом устройстве, привязывать нечего."
+  },
+  "errMergeVaults": {
+    "message": "Объединять можно только записи из одного хранилища."
+  },
+  "inlineChooseAccount": {
+    "message": "Выберите аккаунт"
+  },
+  "inlineSaveAsNew": {
+    "message": "Сохранить как новую запись"
+  },
+  "inlinePasskeyCount": {
+    "message": "Ключи доступа: $1"
+  },
+  "pkAttachDescription": {
+    "message": "Ключ доступа будет добавлен к этой записи. Пароль, код 2FA и заметки не изменятся."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Сопоставлять входы по всему домену"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Выкл.: вход, сохранённый на a.example.com, показывается только там и на адресе с www. Вкл.: на всех поддоменах example.com. Каждая запись может изменить это."
+  },
+  "editorMatchLabel": {
+    "message": "Где предлагать этот вход"
+  },
+  "editorMatchHint": {
+    "message": "При точном хосте вход с a.example.com не появится на b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "По умолчанию (из настроек)"
+  },
+  "editorMatchHost": {
+    "message": "Только этот хост"
+  },
+  "editorMatchDomain": {
+    "message": "Весь домен (все поддомены)"
+  },
+  "dupTitle": {
+    "message": "Повторяющиеся входы ($1)"
+  },
+  "dupNone": {
+    "message": "Повторяющихся входов нет."
+  },
+  "dupDescription": {
+    "message": "Эти записи относятся к одному аккаунту. После объединения останется одна запись со всеми паролями, ключами доступа, кодами 2FA и заметками; старые пароли попадут в историю, остальные записи — в корзину."
+  },
+  "dupPasswords": {
+    "message": "Паролей: $1"
+  },
+  "dupHasTotp": {
+    "message": "Код 2FA"
+  },
+  "dupKeepLabel": {
+    "message": "Оставить эту запись"
+  },
+  "dupMerge": {
+    "message": "Объединить"
+  },
+  "dupConfirmTitle": {
+    "message": "Объединить записи ($1)?"
+  },
+  "dupConfirmMessage": {
+    "message": "Всё будет собрано в «$1». Остальные записи попадут в корзину, откуда их можно восстановить."
   }
 }

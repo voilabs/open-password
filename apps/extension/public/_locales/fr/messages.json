@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Ce coffre n'est stocké que sur cet appareil : il n'y a rien à associer."
+  },
+  "errMergeVaults": {
+    "message": "Seules les entrées d’un même coffre peuvent être fusionnées."
+  },
+  "inlineChooseAccount": {
+    "message": "Choisir un compte"
+  },
+  "inlineSaveAsNew": {
+    "message": "Enregistrer comme nouvelle entrée"
+  },
+  "inlinePasskeyCount": {
+    "message": "Clés d’accès : $1"
+  },
+  "pkAttachDescription": {
+    "message": "La clé d’accès est ajoutée à cette entrée. Son mot de passe, son code 2FA et ses notes restent inchangés."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Associer les identifiants à tout le domaine"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Désactivé : un identifiant enregistré sur a.example.com n’apparaît que là et sur son adresse www. Activé : sur tous les sous-domaines d’example.com. Chaque entrée peut modifier ce choix."
+  },
+  "editorMatchLabel": {
+    "message": "Où proposer cet identifiant"
+  },
+  "editorMatchHint": {
+    "message": "Avec l’hôte exact, l’identifiant de a.example.com n’apparaît pas sur b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Par défaut (selon les paramètres)"
+  },
+  "editorMatchHost": {
+    "message": "Uniquement cet hôte exact"
+  },
+  "editorMatchDomain": {
+    "message": "Tout le domaine (tous les sous-domaines)"
+  },
+  "dupTitle": {
+    "message": "Identifiants en double ($1)"
+  },
+  "dupNone": {
+    "message": "Aucun identifiant en double."
+  },
+  "dupDescription": {
+    "message": "Ces entrées concernent le même compte. La fusion garde une seule entrée avec tous les mots de passe, clés d’accès, codes 2FA et notes ; les anciens mots de passe vont dans l’historique et les autres entrées dans la corbeille."
+  },
+  "dupPasswords": {
+    "message": "Mots de passe : $1"
+  },
+  "dupHasTotp": {
+    "message": "Code 2FA"
+  },
+  "dupKeepLabel": {
+    "message": "Garder cette entrée"
+  },
+  "dupMerge": {
+    "message": "Fusionner"
+  },
+  "dupConfirmTitle": {
+    "message": "Fusionner $1 entrées ?"
+  },
+  "dupConfirmMessage": {
+    "message": "Tout est regroupé dans « $1 ». Les autres entrées vont dans la corbeille, d’où vous pouvez les restaurer."
   }
 }

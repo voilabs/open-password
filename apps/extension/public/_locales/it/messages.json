@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Questa cassaforte è salvata solo su questo dispositivo: non c'è nulla da collegare."
+  },
+  "errMergeVaults": {
+    "message": "Si possono unire solo voci della stessa cassaforte."
+  },
+  "inlineChooseAccount": {
+    "message": "Scegli un account"
+  },
+  "inlineSaveAsNew": {
+    "message": "Salva come nuova voce"
+  },
+  "inlinePasskeyCount": {
+    "message": "Passkey: $1"
+  },
+  "pkAttachDescription": {
+    "message": "La passkey viene aggiunta a questa voce. Password, codice 2FA e note restano invariati."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Abbina gli accessi all’intero dominio"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Disattivato: un accesso salvato su a.example.com appare solo lì e sul suo indirizzo www. Attivato: su tutti i sottodomini di example.com. Ogni voce può modificarlo."
+  },
+  "editorMatchLabel": {
+    "message": "Dove proporre questo accesso"
+  },
+  "editorMatchHint": {
+    "message": "Con l’host esatto, l’accesso di a.example.com non appare su b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Predefinito (dalle impostazioni)"
+  },
+  "editorMatchHost": {
+    "message": "Solo questo host esatto"
+  },
+  "editorMatchDomain": {
+    "message": "Intero dominio (tutti i sottodomini)"
+  },
+  "dupTitle": {
+    "message": "Accessi duplicati ($1)"
+  },
+  "dupNone": {
+    "message": "Nessun accesso duplicato."
+  },
+  "dupDescription": {
+    "message": "Queste voci appartengono allo stesso account. Unendole resta una sola voce con tutte le password, passkey, codici 2FA e note; le password più vecchie finiscono nella cronologia e le altre voci nel cestino."
+  },
+  "dupPasswords": {
+    "message": "Password: $1"
+  },
+  "dupHasTotp": {
+    "message": "Codice 2FA"
+  },
+  "dupKeepLabel": {
+    "message": "Mantieni questa voce"
+  },
+  "dupMerge": {
+    "message": "Unisci"
+  },
+  "dupConfirmTitle": {
+    "message": "Unire $1 voci?"
+  },
+  "dupConfirmMessage": {
+    "message": "Tutto confluisce in “$1”. Le altre voci vanno nel cestino, da cui puoi ripristinarle."
   }
 }

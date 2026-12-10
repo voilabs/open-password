@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Ten sejf jest przechowywany tylko na tym urządzeniu, więc nie ma czego łączyć."
+  },
+  "errMergeVaults": {
+    "message": "Można scalać tylko wpisy z tego samego sejfu."
+  },
+  "inlineChooseAccount": {
+    "message": "Wybierz konto"
+  },
+  "inlineSaveAsNew": {
+    "message": "Zapisz jako nowy wpis"
+  },
+  "inlinePasskeyCount": {
+    "message": "Klucze dostępu: $1"
+  },
+  "pkAttachDescription": {
+    "message": "Klucz dostępu zostanie dodany do tego wpisu. Hasło, kod 2FA i notatki pozostaną bez zmian."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Dopasowuj logowania w całej domenie"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Wył.: logowanie zapisane na a.example.com pojawia się tylko tam i pod adresem www. Wł.: na wszystkich subdomenach example.com. Każdy wpis może to zmienić."
+  },
+  "editorMatchLabel": {
+    "message": "Gdzie proponować to logowanie"
+  },
+  "editorMatchHint": {
+    "message": "Przy dokładnym hoście logowanie z a.example.com nie pojawi się na b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Domyślnie (z ustawień)"
+  },
+  "editorMatchHost": {
+    "message": "Tylko ten dokładny host"
+  },
+  "editorMatchDomain": {
+    "message": "Cała domena (wszystkie subdomeny)"
+  },
+  "dupTitle": {
+    "message": "Zduplikowane logowania ($1)"
+  },
+  "dupNone": {
+    "message": "Brak zduplikowanych logowań."
+  },
+  "dupDescription": {
+    "message": "Te wpisy dotyczą tego samego konta. Po scaleniu zostaje jeden wpis ze wszystkimi hasłami, kluczami dostępu, kodami 2FA i notatkami; starsze hasła trafiają do historii, a pozostałe wpisy do kosza."
+  },
+  "dupPasswords": {
+    "message": "Hasła: $1"
+  },
+  "dupHasTotp": {
+    "message": "Kod 2FA"
+  },
+  "dupKeepLabel": {
+    "message": "Zachowaj ten wpis"
+  },
+  "dupMerge": {
+    "message": "Scal"
+  },
+  "dupConfirmTitle": {
+    "message": "Scalić wpisy ($1)?"
+  },
+  "dupConfirmMessage": {
+    "message": "Wszystko trafi do „$1”. Pozostałe wpisy przejdą do kosza, skąd można je przywrócić."
   }
 }

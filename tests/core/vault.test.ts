@@ -43,7 +43,9 @@ describe('vault', () => {
     const v2 = await Vault.unlock('correct horse battery', meta!, client2, c2);
     await v2.sync();
     expect(v2.get(e.id)?.username).toBe('ali');
-    expect(v2.matchForUrl('https://gist.github.com/x')[0]?.quality).toBe('domain');
+    expect(v2.matchForUrl('https://gist.github.com/x')).toHaveLength(0); // exact host by default
+    expect(v2.matchForUrl('https://gist.github.com/x', 'domain')[0]?.quality).toBe('domain');
+    expect(v2.matchForUrl('https://www.github.com/login')[0]?.quality).toBe('exact');
     expect(v2.search('git')).toHaveLength(1);
     v2.lock();
     expect(() => v2.list()).toThrow();

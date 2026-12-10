@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Denne boks ligger kun på denne enhed, så der er intet at tilknytte."
+  },
+  "errMergeVaults": {
+    "message": "Kun elementer i samme boks kan flettes."
+  },
+  "inlineChooseAccount": {
+    "message": "Vælg en konto"
+  },
+  "inlineSaveAsNew": {
+    "message": "Gem som nyt element"
+  },
+  "inlinePasskeyCount": {
+    "message": "Adgangsnøgler: $1"
+  },
+  "pkAttachDescription": {
+    "message": "Adgangsnøglen føjes til dette element. Adgangskode, 2FA-kode og noter forbliver uændrede."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Match logins på hele domænet"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Fra: et login gemt på a.example.com vises kun der og på www-adressen. Til: på alle underdomæner af example.com. Hvert element kan ændre dette."
+  },
+  "editorMatchLabel": {
+    "message": "Hvor dette login tilbydes"
+  },
+  "editorMatchHint": {
+    "message": "Med præcis vært vises login fra a.example.com ikke på b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Standard (fra indstillinger)"
+  },
+  "editorMatchHost": {
+    "message": "Kun præcis denne vært"
+  },
+  "editorMatchDomain": {
+    "message": "Hele domænet (alle underdomæner)"
+  },
+  "dupTitle": {
+    "message": "Dobbelte logins ($1)"
+  },
+  "dupNone": {
+    "message": "Ingen dobbelte logins."
+  },
+  "dupDescription": {
+    "message": "Disse elementer hører til samme konto. Fletning beholder ét element med alle adgangskoder, adgangsnøgler, 2FA-koder og noter; ældre adgangskoder flyttes til historikken og de øvrige elementer til papirkurven."
+  },
+  "dupPasswords": {
+    "message": "Adgangskoder: $1"
+  },
+  "dupHasTotp": {
+    "message": "2FA-kode"
+  },
+  "dupKeepLabel": {
+    "message": "Behold dette element"
+  },
+  "dupMerge": {
+    "message": "Flet"
+  },
+  "dupConfirmTitle": {
+    "message": "Flet $1 elementer?"
+  },
+  "dupConfirmMessage": {
+    "message": "Alt samles i “$1”. De øvrige elementer flyttes til papirkurven, hvor du kan gendanne dem."
   }
 }

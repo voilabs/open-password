@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Tämä holvi on vain tällä laitteella, joten yhdistettävää ei ole."
+  },
+  "errMergeVaults": {
+    "message": "Vain saman holvin kohteita voi yhdistää."
+  },
+  "inlineChooseAccount": {
+    "message": "Valitse tili"
+  },
+  "inlineSaveAsNew": {
+    "message": "Tallenna uutena kohteena"
+  },
+  "inlinePasskeyCount": {
+    "message": "Pääsyavaimet: $1"
+  },
+  "pkAttachDescription": {
+    "message": "Pääsyavain lisätään tähän kohteeseen. Salasana, 2FA-koodi ja muistiinpanot pysyvät ennallaan."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Täsmää kirjautumiset koko verkkotunnukseen"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Pois: osoitteeseen a.example.com tallennettu kirjautuminen näkyy vain siellä ja www-osoitteessa. Päällä: kaikissa example.comin aliverkkotunnuksissa. Jokainen kohde voi muuttaa tätä."
+  },
+  "editorMatchLabel": {
+    "message": "Missä tätä kirjautumista tarjotaan"
+  },
+  "editorMatchHint": {
+    "message": "Tarkalla isännällä a.example.comin kirjautuminen ei näy osoitteessa b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Oletus (asetuksista)"
+  },
+  "editorMatchHost": {
+    "message": "Vain tämä tarkka isäntä"
+  },
+  "editorMatchDomain": {
+    "message": "Koko verkkotunnus (kaikki aliverkkotunnukset)"
+  },
+  "dupTitle": {
+    "message": "Päällekkäiset kirjautumiset ($1)"
+  },
+  "dupNone": {
+    "message": "Ei päällekkäisiä kirjautumisia."
+  },
+  "dupDescription": {
+    "message": "Nämä kohteet kuuluvat samaan tiliin. Yhdistäminen jättää yhden kohteen, jossa ovat kaikki salasanat, pääsyavaimet, 2FA-koodit ja muistiinpanot; vanhat salasanat siirtyvät historiaan ja muut kohteet roskakoriin."
+  },
+  "dupPasswords": {
+    "message": "Salasanat: $1"
+  },
+  "dupHasTotp": {
+    "message": "2FA-koodi"
+  },
+  "dupKeepLabel": {
+    "message": "Säilytä tämä kohde"
+  },
+  "dupMerge": {
+    "message": "Yhdistä"
+  },
+  "dupConfirmTitle": {
+    "message": "Yhdistetäänkö $1 kohdetta?"
+  },
+  "dupConfirmMessage": {
+    "message": "Kaikki kootaan kohteeseen ”$1”. Muut kohteet siirtyvät roskakoriin, josta voit palauttaa ne."
   }
 }

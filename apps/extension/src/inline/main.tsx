@@ -27,7 +27,7 @@ applyDocumentLocale();
 document.title = t('extName');
 loadSavedTheme();
 
-import { CloseButton, Collapse, MasterField, SABER_MS, Saber, Shell, TopCard, VaultPicker, btnPrimary, close, footBtn, surface, useEscape } from './common';
+import { AccountPicker, CloseButton, Collapse, MasterField, SABER_MS, Saber, Shell, TopCard, VaultPicker, btnPrimary, close, footBtn, surface, useEscape } from './common';
 import { GenerateCard } from './GenerateCard';
 import { OtpCard } from './OtpCard';
 import { PasskeyCard } from './PasskeyCard';
@@ -244,6 +244,9 @@ function FillCard(): JSX.Element {
 // Kaydetme: sağ üstte kart
 // ---------------------------------------------------------------------------
 
+/** Title for a new entry: the host without "www." or a login prefix ("accounts.example.com" → "example.com"). */
+const newTitle = (host: string): string => host.replace(/^www\./, '').replace(/^(accounts|login|auth|signin|id)\./, '');
+
 function SaveCard(): JSX.Element {
   const [info, setInfo] = useState<PendingSave | null>(null);
   const [pw, setPw] = useState('');
@@ -251,6 +254,8 @@ function SaveCard(): JSX.Element {
   const [user, setUser] = useState('');
   const [email, setEmail] = useState('');
   const [vaultId, setVaultId] = useState('');
+  // Existing entry to update, or 'new'
+  const [entryId, setEntryId] = useState('new');
   const [menu, setMenu] = useState(false);
   const [busy, setBusy] = useState(false);
   const [done, setDone] = useState(false);
@@ -263,7 +268,8 @@ function SaveCard(): JSX.Element {
       const r = await send('inline:save', {
         action,
         ...(action === 'save' && pw ? { masterPassword: pw } : {}),
-        ...(action === 'save' ? { edits: { title, username: user, email }, vaultId } : {}),
+        // A locked vault has no candidates yet: the background then picks the matching account itself
+        ...(action === 'save' ? { edits: { title, username: user, email }, vaultId, ...(info?.status === 'unlocked' ? { entryId } : {}) } : {}),
       });
       if (r.saved) {
         setDone(true);
@@ -286,7 +292,9 @@ function SaveCard(): JSX.Element {
         if (p.username.includes('@')) setEmail(p.username);
         else setUser(p.username);
         setVaultId(p.vaultId);
-        setTitle(p.host.replace(/^www\./, '').replace(/^(accounts|login|auth|signin|id)\./, ''));
+        const pick = p.candidates.find((c) => c.id === p.suggestedEntryId);
+        setEntryId(pick ? pick.id : 'new');
+        setTitle(pick ? pick.title : newTitle(p.host));
       },
       () => close(),
     );
@@ -294,6 +302,15 @@ function SaveCard(): JSX.Element {
 
   if (!info) return <Shell>{null}</Shell>;
   const locked = info.status === 'locked';
+  const chosen = info.candidates.find((c) => c.id === entryId);
+  const updating = chosen !== undefined;
+  const choose = (id: string): void => {
+    setEntryId(id);
+    const c = info.candidates.find((x) => x.id === id);
+    // The title field shows the chosen entry's own title, so saving never renames it by accident
+    setTitle(c ? c.title : newTitle(info.host));
+    if (c) setVaultId(c.vaultId);
+  };
   const site = info.host.replace(/^www\./, '');
   const enter = (e: React.KeyboardEvent): void => {
     if (e.key === 'Enter' && !(locked && !pw)) void act('save');
@@ -307,14 +324,14 @@ function SaveCard(): JSX.Element {
       <div className={`animate-in relative w-full rounded-[24px] p-3 ${surface}`}>
         {done && <Saber />}
         <span className="sr-only" role="status">
-          {done ? (info.update ? t('inlinePasswordUpdated') : t('inlineSavedToVault')) : ''}
+          {done ? (updating ? t('inlinePasswordUpdated') : t('inlineSavedToVault')) : ''}
         </span>
           <>
             {/* Başlık: marka · başlık · ⋮ · × */}
             <div className="flex items-center gap-2.5 px-1 pb-3">
               <Logo size={20} />
               <div className="min-w-0 flex-1 truncate font-display text-[18px] leading-tight text-fg">
-                {info.update ? t('inlineUpdateLogin') : t('inlineSaveLogin')}
+                {updating ? t('inlineUpdateLogin') : t('inlineSaveLogin')}
               </div>
               <div className="relative">
                 <button type="button" aria-label={t('inlineMoreOptions')} title={t('inlineMoreOptions')} onClick={() => setMenu((m) => !m)} className={roundBtn}>
@@ -379,7 +396,8 @@ function SaveCard(): JSX.Element {
                 <span className="w-[76px] shrink-0 text-[12px] text-muted">{t('inlinePasswordLabel')}</span>
                 <span className="block h-6 flex-1 select-none text-[13px] leading-6 tracking-[0.15em] text-fg">••••••••••••</span>
               </div>
-              <VaultPicker vaults={info.vaults} value={vaultId} onChange={setVaultId} />
+              <AccountPicker candidates={info.candidates} value={entryId} onChange={choose} disabled={busy} />
+              {!updating && <VaultPicker vaults={info.vaults} value={vaultId} onChange={setVaultId} />}
             </div>
 
             {locked && (
@@ -399,7 +417,7 @@ function SaveCard(): JSX.Element {
                 {t('inlineNotNow')}
               </button>
               <button type="button" onClick={() => void act('save')} disabled={busy || (locked && !pw)} className={`${btnPrimary} h-10 flex-1 ${done ? 'disabled:!opacity-100' : ''}`}>
-                {done ? <IconCheck size={16} /> : busy ? <Spinner /> : info.update ? t('update') : t('save')}
+                {done ? <IconCheck size={16} /> : busy ? <Spinner /> : updating ? t('update') : t('save')}
               </button>
             </div>
           </>

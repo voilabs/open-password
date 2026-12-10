@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Peti besi ini hanya disimpan pada peranti ini, jadi tiada apa untuk dipautkan."
+  },
+  "errMergeVaults": {
+    "message": "Hanya entri dalam peti besi yang sama boleh digabungkan."
+  },
+  "inlineChooseAccount": {
+    "message": "Pilih akaun"
+  },
+  "inlineSaveAsNew": {
+    "message": "Simpan sebagai entri baharu"
+  },
+  "inlinePasskeyCount": {
+    "message": "Kunci laluan: $1"
+  },
+  "pkAttachDescription": {
+    "message": "Kunci laluan ditambah pada entri ini. Kata laluan, kod 2FA dan nota kekal sama."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Padankan log masuk pada seluruh domain"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Mati: log masuk yang disimpan di a.example.com hanya muncul di situ dan pada alamat www. Hidup: pada semua subdomain example.com. Setiap entri boleh mengubahnya."
+  },
+  "editorMatchLabel": {
+    "message": "Tempat menawarkan log masuk ini"
+  },
+  "editorMatchHint": {
+    "message": "Dengan hos tepat, log masuk a.example.com tidak muncul di b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Lalai (daripada tetapan)"
+  },
+  "editorMatchHost": {
+    "message": "Hos ini sahaja"
+  },
+  "editorMatchDomain": {
+    "message": "Seluruh domain (semua subdomain)"
+  },
+  "dupTitle": {
+    "message": "Log masuk pendua ($1)"
+  },
+  "dupNone": {
+    "message": "Tiada log masuk pendua."
+  },
+  "dupDescription": {
+    "message": "Entri ini milik akaun yang sama. Penggabungan mengekalkan satu entri dengan semua kata laluan, kunci laluan, kod 2FA dan nota; kata laluan lama masuk ke sejarah dan entri lain ke tong sampah."
+  },
+  "dupPasswords": {
+    "message": "Kata laluan: $1"
+  },
+  "dupHasTotp": {
+    "message": "Kod 2FA"
+  },
+  "dupKeepLabel": {
+    "message": "Kekalkan entri ini"
+  },
+  "dupMerge": {
+    "message": "Gabung"
+  },
+  "dupConfirmTitle": {
+    "message": "Gabungkan $1 entri?"
+  },
+  "dupConfirmMessage": {
+    "message": "Semuanya dikumpulkan dalam “$1”. Entri lain dipindahkan ke tong sampah, dan boleh dipulihkan dari situ."
   }
 }

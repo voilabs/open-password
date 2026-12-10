@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Ovaj trezor je spremljen samo na ovom uređaju pa nema što povezati."
+  },
+  "errMergeVaults": {
+    "message": "Spojiti se mogu samo stavke iz istog trezora."
+  },
+  "inlineChooseAccount": {
+    "message": "Odaberite račun"
+  },
+  "inlineSaveAsNew": {
+    "message": "Spremi kao novu stavku"
+  },
+  "inlinePasskeyCount": {
+    "message": "Pristupni ključevi: $1"
+  },
+  "pkAttachDescription": {
+    "message": "Pristupni ključ dodaje se ovoj stavci. Lozinka, 2FA kod i bilješke ostaju isti."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Uparivanje prijava na cijeloj domeni"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Isključeno: prijava spremljena na a.example.com prikazuje se samo ondje i na www. adresi. Uključeno: na svim poddomenama example.com. Svaka stavka to može promijeniti."
+  },
+  "editorMatchLabel": {
+    "message": "Gdje ponuditi ovu prijavu"
+  },
+  "editorMatchHint": {
+    "message": "S točnim hostom prijava s a.example.com ne prikazuje se na b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Zadano (iz postavki)"
+  },
+  "editorMatchHost": {
+    "message": "Samo ovaj točan host"
+  },
+  "editorMatchDomain": {
+    "message": "Cijela domena (sve poddomene)"
+  },
+  "dupTitle": {
+    "message": "Duplicirane prijave ($1)"
+  },
+  "dupNone": {
+    "message": "Nema dupliciranih prijava."
+  },
+  "dupDescription": {
+    "message": "Ove stavke pripadaju istom računu. Spajanjem ostaje jedna stavka sa svim lozinkama, pristupnim ključevima, 2FA kodovima i bilješkama; stare lozinke idu u povijest, a ostale stavke u otpad."
+  },
+  "dupPasswords": {
+    "message": "Lozinke: $1"
+  },
+  "dupHasTotp": {
+    "message": "2FA kod"
+  },
+  "dupKeepLabel": {
+    "message": "Zadrži ovu stavku"
+  },
+  "dupMerge": {
+    "message": "Spoji"
+  },
+  "dupConfirmTitle": {
+    "message": "Spojiti stavke ($1)?"
+  },
+  "dupConfirmMessage": {
+    "message": "Sve se spaja u „$1”. Ostale stavke idu u otpad, odakle ih možete vratiti."
   }
 }

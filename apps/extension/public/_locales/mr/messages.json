@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "हा व्हॉल्ट फक्त या डिव्हाइसवर आहे, त्यामुळे लिंक करण्यासारखे काही नाही."
+  },
+  "errMergeVaults": {
+    "message": "फक्त एकाच व्हॉल्टमधील नोंदी विलीन करता येतात."
+  },
+  "inlineChooseAccount": {
+    "message": "खाते निवडा"
+  },
+  "inlineSaveAsNew": {
+    "message": "नवीन नोंद म्हणून जतन करा"
+  },
+  "inlinePasskeyCount": {
+    "message": "पासकी: $1"
+  },
+  "pkAttachDescription": {
+    "message": "पासकी या नोंदीत जोडली जाईल. तिचा पासवर्ड, 2FA कोड आणि टिपा तशाच राहतील."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "संपूर्ण डोमेनवर लॉगिन जुळवा"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "बंद: a.example.com वर जतन केलेले लॉगिन फक्त तिथे आणि त्याच्या www. पत्त्यावर दिसते. चालू: example.com च्या सर्व सबडोमेनवर. प्रत्येक नोंद हे बदलू शकते."
+  },
+  "editorMatchLabel": {
+    "message": "हे लॉगिन कुठे सुचवावे"
+  },
+  "editorMatchHint": {
+    "message": "नेमक्या होस्टवर, a.example.com चे लॉगिन b.example.com वर दिसत नाही."
+  },
+  "editorMatchDefault": {
+    "message": "डीफॉल्ट (सेटिंग्जमधून)"
+  },
+  "editorMatchHost": {
+    "message": "फक्त हा नेमका होस्ट"
+  },
+  "editorMatchDomain": {
+    "message": "संपूर्ण डोमेन (सर्व सबडोमेन)"
+  },
+  "dupTitle": {
+    "message": "डुप्लिकेट लॉगिन ($1)"
+  },
+  "dupNone": {
+    "message": "डुप्लिकेट लॉगिन नाहीत."
+  },
+  "dupDescription": {
+    "message": "या नोंदी एकाच खात्याच्या आहेत. विलीन केल्यावर सर्व पासवर्ड, पासकी, 2FA कोड आणि टिपांसह एक नोंद राहते; जुने पासवर्ड इतिहासात आणि उरलेल्या नोंदी कचरापेटीत जातात."
+  },
+  "dupPasswords": {
+    "message": "पासवर्ड: $1"
+  },
+  "dupHasTotp": {
+    "message": "2FA कोड"
+  },
+  "dupKeepLabel": {
+    "message": "ही नोंद ठेवा"
+  },
+  "dupMerge": {
+    "message": "विलीन करा"
+  },
+  "dupConfirmTitle": {
+    "message": "$1 नोंदी विलीन करायच्या?"
+  },
+  "dupConfirmMessage": {
+    "message": "सर्व काही “$1” मध्ये एकत्र होईल. इतर नोंदी कचरापेटीत जातील, तिथून तुम्ही त्या परत आणू शकता."
   }
 }

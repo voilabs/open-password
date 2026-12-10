@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Ši saugykla yra tik šiame įrenginyje, todėl nėra ką susieti."
+  },
+  "errMergeVaults": {
+    "message": "Sujungti galima tik tos pačios saugyklos įrašus."
+  },
+  "inlineChooseAccount": {
+    "message": "Pasirinkite paskyrą"
+  },
+  "inlineSaveAsNew": {
+    "message": "Įrašyti kaip naują įrašą"
+  },
+  "inlinePasskeyCount": {
+    "message": "Prieigos raktai: $1"
+  },
+  "pkAttachDescription": {
+    "message": "Prieigos raktas bus pridėtas prie šio įrašo. Slaptažodis, 2FA kodas ir pastabos nepasikeis."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Derinti prisijungimus visame domene"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Išjungta: a.example.com išsaugotas prisijungimas rodomas tik ten ir www adresu. Įjungta: visuose example.com subdomenuose. Kiekvienas įrašas gali tai pakeisti."
+  },
+  "editorMatchLabel": {
+    "message": "Kur siūlyti šį prisijungimą"
+  },
+  "editorMatchHint": {
+    "message": "Pasirinkus tikslų pagrindinį kompiuterį, a.example.com prisijungimas nerodomas b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Numatytasis (iš nustatymų)"
+  },
+  "editorMatchHost": {
+    "message": "Tik šis tikslus pagrindinis kompiuteris"
+  },
+  "editorMatchDomain": {
+    "message": "Visas domenas (visi subdomenai)"
+  },
+  "dupTitle": {
+    "message": "Pasikartojantys prisijungimai ($1)"
+  },
+  "dupNone": {
+    "message": "Pasikartojančių prisijungimų nėra."
+  },
+  "dupDescription": {
+    "message": "Šie įrašai priklauso tai pačiai paskyrai. Sujungus lieka vienas įrašas su visais slaptažodžiais, prieigos raktais, 2FA kodais ir pastabomis; senesni slaptažodžiai patenka į istoriją, kiti įrašai – į šiukšlinę."
+  },
+  "dupPasswords": {
+    "message": "Slaptažodžiai: $1"
+  },
+  "dupHasTotp": {
+    "message": "2FA kodas"
+  },
+  "dupKeepLabel": {
+    "message": "Palikti šį įrašą"
+  },
+  "dupMerge": {
+    "message": "Sujungti"
+  },
+  "dupConfirmTitle": {
+    "message": "Sujungti įrašus ($1)?"
+  },
+  "dupConfirmMessage": {
+    "message": "Viskas sujungiama į „$1“. Kiti įrašai perkeliami į šiukšlinę, iš kurios juos galima atkurti."
   }
 }

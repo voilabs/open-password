@@ -68,6 +68,11 @@ export interface VaultEntry {
   readonly password: string;
   /** Eşleştirme için URL listesi (ilk eleman birincil). */
   readonly urls: readonly string[];
+  /**
+   * How widely this login applies (see UrlMatchMode in url.ts): 'host' = only the saved host
+   * (and its www. twin), 'domain' = the whole registrable domain. Unset = the app's default.
+   */
+  readonly matchMode?: 'host' | 'domain';
   readonly notes: string;
   readonly totp?: TotpConfig;
   readonly passkeys?: readonly PasskeyCredential[];

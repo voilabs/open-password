@@ -6,14 +6,20 @@ import type { UUID, VaultEntry } from '@core/types';
 import { strengthLabel, t } from '../../shared/i18n';
 import { Avatar } from '../../ui/brand';
 import { Button } from '../../ui/ui';
+import { DuplicatesPanel } from '../components/DuplicatesPanel';
 
 export function HealthScreen({
   entries,
+  entryVault,
   onSelect,
+  onMerged,
   onClose,
 }: {
   entries: readonly VaultEntry[];
+  /** With several vaults open: entry id → vault id (duplicates are only merged within a vault). */
+  entryVault?: Readonly<Record<string, string>> | undefined;
   onSelect: (id: UUID) => void;
+  onMerged: (id: UUID) => void;
   onClose: () => void;
 }): JSX.Element {
   const report = useMemo(() => analyzeVaultHealth(entries), [entries]);
@@ -35,7 +41,9 @@ export function HealthScreen({
       </div>
 
       <div className="scrollbar-thin flex-1 space-y-5 overflow-y-auto px-5 py-4">
-        <section className="space-y-2">
+        <DuplicatesPanel entries={entries} entryVault={entryVault} onSelect={onSelect} onMerged={onMerged} />
+
+        <section className="space-y-2 border-t hairline pt-4">
           <h3 className="text-[13px] font-medium text-muted">{t('healthWeakTitle', report.weak.length)}</h3>
           {report.weak.length === 0 ? (
             <p className="rounded-xl bg-line/[0.04] px-3 py-2.5 text-[13px] text-ok">{t('healthNoWeak')}</p>

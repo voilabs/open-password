@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "คลังนี้อยู่บนอุปกรณ์นี้เท่านั้น จึงไม่มีอะไรให้เชื่อมโยง"
+  },
+  "errMergeVaults": {
+    "message": "รวมได้เฉพาะรายการในห้องนิรภัยเดียวกันเท่านั้น"
+  },
+  "inlineChooseAccount": {
+    "message": "เลือกบัญชี"
+  },
+  "inlineSaveAsNew": {
+    "message": "บันทึกเป็นรายการใหม่"
+  },
+  "inlinePasskeyCount": {
+    "message": "พาสคีย์: $1"
+  },
+  "pkAttachDescription": {
+    "message": "จะเพิ่มพาสคีย์ลงในรายการนี้ รหัสผ่าน รหัส 2FA และบันทึกยังคงเหมือนเดิม"
+  },
+  "settingsMatchDomainTitle": {
+    "message": "จับคู่การเข้าสู่ระบบทั้งโดเมน"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "ปิด: การเข้าสู่ระบบที่บันทึกบน a.example.com จะแสดงเฉพาะที่นั่นและที่อยู่ www. เปิด: แสดงบนโดเมนย่อยทั้งหมดของ example.com แต่ละรายการเปลี่ยนค่านี้ได้"
+  },
+  "editorMatchLabel": {
+    "message": "เสนอการเข้าสู่ระบบนี้ที่ใด"
+  },
+  "editorMatchHint": {
+    "message": "เมื่อใช้โฮสต์ที่ตรงกันทุกตัวอักษร การเข้าสู่ระบบของ a.example.com จะไม่แสดงบน b.example.com"
+  },
+  "editorMatchDefault": {
+    "message": "ค่าเริ่มต้น (จากการตั้งค่า)"
+  },
+  "editorMatchHost": {
+    "message": "เฉพาะโฮสต์นี้"
+  },
+  "editorMatchDomain": {
+    "message": "ทั้งโดเมน (ทุกโดเมนย่อย)"
+  },
+  "dupTitle": {
+    "message": "การเข้าสู่ระบบที่ซ้ำกัน ($1)"
+  },
+  "dupNone": {
+    "message": "ไม่มีการเข้าสู่ระบบที่ซ้ำกัน"
+  },
+  "dupDescription": {
+    "message": "รายการเหล่านี้เป็นบัญชีเดียวกัน การรวมจะเหลือรายการเดียวที่มีรหัสผ่าน พาสคีย์ รหัส 2FA และบันทึกทั้งหมด รหัสผ่านเก่าจะไปอยู่ในประวัติ และรายการอื่นจะย้ายไปถังขยะ"
+  },
+  "dupPasswords": {
+    "message": "รหัสผ่าน: $1"
+  },
+  "dupHasTotp": {
+    "message": "รหัส 2FA"
+  },
+  "dupKeepLabel": {
+    "message": "เก็บรายการนี้"
+  },
+  "dupMerge": {
+    "message": "รวม"
+  },
+  "dupConfirmTitle": {
+    "message": "รวม $1 รายการไหม"
+  },
+  "dupConfirmMessage": {
+    "message": "ทุกอย่างจะรวมอยู่ใน “$1” รายการอื่นจะย้ายไปถังขยะ ซึ่งกู้คืนได้"
   }
 }

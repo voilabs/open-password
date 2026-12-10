@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "이 보관함은 이 기기에만 있어서 연결할 것이 없습니다."
+  },
+  "errMergeVaults": {
+    "message": "같은 보관함의 항목만 병합할 수 있습니다."
+  },
+  "inlineChooseAccount": {
+    "message": "계정 선택"
+  },
+  "inlineSaveAsNew": {
+    "message": "새 항목으로 저장"
+  },
+  "inlinePasskeyCount": {
+    "message": "패스키: $1"
+  },
+  "pkAttachDescription": {
+    "message": "패스키가 이 항목에 추가됩니다. 비밀번호, 2FA 코드, 메모는 그대로 유지됩니다."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "로그인을 도메인 전체에서 일치"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "끄기: a.example.com에 저장한 로그인은 그곳과 www. 주소에서만 표시됩니다. 켜기: example.com의 모든 하위 도메인에서 표시됩니다. 항목마다 변경할 수 있습니다."
+  },
+  "editorMatchLabel": {
+    "message": "이 로그인을 제안할 위치"
+  },
+  "editorMatchHint": {
+    "message": "정확한 호스트로 설정하면 a.example.com의 로그인이 b.example.com에 표시되지 않습니다."
+  },
+  "editorMatchDefault": {
+    "message": "기본값 (설정 따름)"
+  },
+  "editorMatchHost": {
+    "message": "이 호스트만"
+  },
+  "editorMatchDomain": {
+    "message": "도메인 전체 (모든 하위 도메인)"
+  },
+  "dupTitle": {
+    "message": "중복 로그인 ($1)"
+  },
+  "dupNone": {
+    "message": "중복 로그인이 없습니다."
+  },
+  "dupDescription": {
+    "message": "이 항목들은 같은 계정입니다. 병합하면 모든 비밀번호, 패스키, 2FA 코드, 메모를 가진 항목 하나만 남고, 이전 비밀번호는 기록으로, 나머지 항목은 휴지통으로 이동합니다."
+  },
+  "dupPasswords": {
+    "message": "비밀번호: $1"
+  },
+  "dupHasTotp": {
+    "message": "2FA 코드"
+  },
+  "dupKeepLabel": {
+    "message": "이 항목 유지"
+  },
+  "dupMerge": {
+    "message": "병합"
+  },
+  "dupConfirmTitle": {
+    "message": "항목 $1개를 병합할까요?"
+  },
+  "dupConfirmMessage": {
+    "message": "모든 내용이 “$1”에 모입니다. 다른 항목은 휴지통으로 이동하며 거기서 복원할 수 있습니다."
   }
 }

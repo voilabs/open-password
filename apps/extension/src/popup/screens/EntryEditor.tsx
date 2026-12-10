@@ -201,6 +201,25 @@ export function EntryEditor({
         <Field label={t('editorWebsitesLabel')} hint={t('editorWebsitesHint')}>
           <TextArea value={urlsText} onChange={(e) => setUrlsText(e.target.value)} rows={2} className="font-mono text-xs" />
         </Field>
+        <Field label={t('editorMatchLabel')} hint={t('editorMatchHint')}>
+          <Select<'default' | 'host' | 'domain'>
+            fullWidth
+            align="left"
+            ariaLabel={t('editorMatchLabel')}
+            value={input.matchMode ?? 'default'}
+            onChange={(m) =>
+              setInput((cur) => {
+                const { matchMode: _m, ...rest } = cur;
+                return m === 'default' ? rest : { ...rest, matchMode: m };
+              })
+            }
+            options={[
+              { value: 'default', label: t('editorMatchDefault') },
+              { value: 'host', label: t('editorMatchHost') },
+              { value: 'domain', label: t('editorMatchDomain') },
+            ]}
+          />
+        </Field>
         <Field label={t('editorTotpLabel')} hint={t('editorTotpHint')}>
           <PasswordInput
             value={totpText}

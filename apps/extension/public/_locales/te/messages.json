@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "ఈ వాల్ట్ ఈ పరికరంలో మాత్రమే ఉంది, కాబట్టి లింక్ చేయడానికి ఏమీ లేదు."
+  },
+  "errMergeVaults": {
+    "message": "ఒకే వాల్ట్‌లోని ఎంట్రీలను మాత్రమే విలీనం చేయవచ్చు."
+  },
+  "inlineChooseAccount": {
+    "message": "ఖాతాను ఎంచుకోండి"
+  },
+  "inlineSaveAsNew": {
+    "message": "కొత్త ఎంట్రీగా సేవ్ చేయండి"
+  },
+  "inlinePasskeyCount": {
+    "message": "పాస్‌కీలు: $1"
+  },
+  "pkAttachDescription": {
+    "message": "పాస్‌కీ ఈ ఎంట్రీకి జోడించబడుతుంది. దీని పాస్‌వర్డ్, 2FA కోడ్, గమనికలు అలాగే ఉంటాయి."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "మొత్తం డొమైన్‌లో లాగిన్‌లను సరిపోల్చండి"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "ఆఫ్: a.example.com లో సేవ్ చేసిన లాగిన్ అక్కడ మరియు దాని www. చిరునామాలో మాత్రమే కనిపిస్తుంది. ఆన్: example.com యొక్క అన్ని సబ్‌డొమైన్‌లలో. ప్రతి ఎంట్రీ దీన్ని మార్చవచ్చు."
+  },
+  "editorMatchLabel": {
+    "message": "ఈ లాగిన్‌ను ఎక్కడ సూచించాలి"
+  },
+  "editorMatchHint": {
+    "message": "ఖచ్చితమైన హోస్ట్‌తో, a.example.com లాగిన్ b.example.com లో కనిపించదు."
+  },
+  "editorMatchDefault": {
+    "message": "డిఫాల్ట్ (సెట్టింగ్‌ల నుండి)"
+  },
+  "editorMatchHost": {
+    "message": "ఈ ఖచ్చితమైన హోస్ట్ మాత్రమే"
+  },
+  "editorMatchDomain": {
+    "message": "మొత్తం డొమైన్ (అన్ని సబ్‌డొమైన్‌లు)"
+  },
+  "dupTitle": {
+    "message": "నకిలీ లాగిన్‌లు ($1)"
+  },
+  "dupNone": {
+    "message": "నకిలీ లాగిన్‌లు లేవు."
+  },
+  "dupDescription": {
+    "message": "ఈ ఎంట్రీలు ఒకే ఖాతాకు చెందినవి. విలీనం చేస్తే అన్ని పాస్‌వర్డ్‌లు, పాస్‌కీలు, 2FA కోడ్‌లు, గమనికలతో ఒకే ఎంట్రీ మిగులుతుంది; పాత పాస్‌వర్డ్‌లు చరిత్రకు, మిగతా ఎంట్రీలు ట్రాష్‌కు వెళ్తాయి."
+  },
+  "dupPasswords": {
+    "message": "పాస్‌వర్డ్‌లు: $1"
+  },
+  "dupHasTotp": {
+    "message": "2FA కోడ్"
+  },
+  "dupKeepLabel": {
+    "message": "ఈ ఎంట్రీని ఉంచండి"
+  },
+  "dupMerge": {
+    "message": "విలీనం చేయండి"
+  },
+  "dupConfirmTitle": {
+    "message": "$1 ఎంట్రీలను విలీనం చేయాలా?"
+  },
+  "dupConfirmMessage": {
+    "message": "అంతా “$1” లో చేరుతుంది. మిగతా ఎంట్రీలు ట్రాష్‌కు వెళ్తాయి, అక్కడి నుండి పునరుద్ధరించవచ్చు."
   }
 }

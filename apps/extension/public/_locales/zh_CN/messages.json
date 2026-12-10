@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "此保险库仅存储在本设备上，没有可关联的内容。"
+  },
+  "errMergeVaults": {
+    "message": "只能合并同一保险库中的条目。"
+  },
+  "inlineChooseAccount": {
+    "message": "选择账户"
+  },
+  "inlineSaveAsNew": {
+    "message": "另存为新条目"
+  },
+  "inlinePasskeyCount": {
+    "message": "通行密钥：$1"
+  },
+  "pkAttachDescription": {
+    "message": "通行密钥将添加到此条目。其密码、2FA 验证码和备注保持不变。"
+  },
+  "settingsMatchDomainTitle": {
+    "message": "在整个域名中匹配登录信息"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "关闭：在 a.example.com 保存的登录信息只在该地址及其 www. 地址显示。开启：在 example.com 的所有子域名显示。每个条目都可以单独设置。"
+  },
+  "editorMatchLabel": {
+    "message": "在哪里提供此登录信息"
+  },
+  "editorMatchHint": {
+    "message": "选择精确主机时，a.example.com 的登录信息不会出现在 b.example.com。"
+  },
+  "editorMatchDefault": {
+    "message": "默认（跟随设置）"
+  },
+  "editorMatchHost": {
+    "message": "仅此精确主机"
+  },
+  "editorMatchDomain": {
+    "message": "整个域名（所有子域名）"
+  },
+  "dupTitle": {
+    "message": "重复的登录信息（$1）"
+  },
+  "dupNone": {
+    "message": "没有重复的登录信息。"
+  },
+  "dupDescription": {
+    "message": "这些条目属于同一账户。合并后只保留一个条目，包含所有密码、通行密钥、2FA 验证码和备注；旧密码移入历史记录，其余条目移到回收站。"
+  },
+  "dupPasswords": {
+    "message": "密码：$1"
+  },
+  "dupHasTotp": {
+    "message": "2FA 验证码"
+  },
+  "dupKeepLabel": {
+    "message": "保留此条目"
+  },
+  "dupMerge": {
+    "message": "合并"
+  },
+  "dupConfirmTitle": {
+    "message": "合并 $1 个条目？"
+  },
+  "dupConfirmMessage": {
+    "message": "所有内容将合并到“$1”。其他条目会移到回收站，可从那里恢复。"
   }
 }

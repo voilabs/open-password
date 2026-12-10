@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Aquesta caixa forta només és en aquest dispositiu, així que no hi ha res a vincular."
+  },
+  "errMergeVaults": {
+    "message": "Només es poden combinar entrades de la mateixa caixa forta."
+  },
+  "inlineChooseAccount": {
+    "message": "Tria un compte"
+  },
+  "inlineSaveAsNew": {
+    "message": "Desa com a entrada nova"
+  },
+  "inlinePasskeyCount": {
+    "message": "Claus d’accés: $1"
+  },
+  "pkAttachDescription": {
+    "message": "La clau d’accés s’afegeix a aquesta entrada. La contrasenya, el codi 2FA i les notes no canvien."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Fes coincidir els inicis de sessió a tot el domini"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Desactivat: un inici de sessió desat a a.example.com només apareix allà i a l’adreça www. Activat: a tots els subdominis d’example.com. Cada entrada ho pot canviar."
+  },
+  "editorMatchLabel": {
+    "message": "On s’ofereix aquest inici de sessió"
+  },
+  "editorMatchHint": {
+    "message": "Amb l’amfitrió exacte, l’inici de sessió d’a.example.com no apareix a b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Per defecte (segons la configuració)"
+  },
+  "editorMatchHost": {
+    "message": "Només aquest amfitrió exacte"
+  },
+  "editorMatchDomain": {
+    "message": "Tot el domini (tots els subdominis)"
+  },
+  "dupTitle": {
+    "message": "Inicis de sessió duplicats ($1)"
+  },
+  "dupNone": {
+    "message": "No hi ha inicis de sessió duplicats."
+  },
+  "dupDescription": {
+    "message": "Aquestes entrades són del mateix compte. En combinar-les en queda una amb totes les contrasenyes, claus d’accés, codis 2FA i notes; les contrasenyes antigues van a l’historial i la resta d’entrades a la paperera."
+  },
+  "dupPasswords": {
+    "message": "Contrasenyes: $1"
+  },
+  "dupHasTotp": {
+    "message": "Codi 2FA"
+  },
+  "dupKeepLabel": {
+    "message": "Conserva aquesta entrada"
+  },
+  "dupMerge": {
+    "message": "Combina"
+  },
+  "dupConfirmTitle": {
+    "message": "Vols combinar $1 entrades?"
+  },
+  "dupConfirmMessage": {
+    "message": "Tot es reuneix a «$1». Les altres entrades van a la paperera, des d’on les pots restaurar."
   }
 }

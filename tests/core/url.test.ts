@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { matchUrl, publicSuffix, registrableDomain } from '../../src/core/url';
+import { hostInRpScope, matchUrl, publicSuffix, registrableDomain, sameHost, stripWww } from '../../src/core/url';
 
 describe('Public Suffix List matching', () => {
   it('keeps ordinary sites and common country suffixes working', () => {
@@ -7,24 +7,24 @@ describe('Public Suffix List matching', () => {
     expect(registrableDomain('a.b.example.com.tr')).toBe('example.com.tr');
     expect(registrableDomain('www.bbc.co.uk')).toBe('bbc.co.uk');
     expect(registrableDomain('example.com')).toBe('example.com');
-    expect(matchUrl('https://accounts.google.com', 'https://mail.google.com')).toBe('domain');
-    expect(matchUrl('example.com', 'https://evil-example.com')).toBe('none');
+    expect(matchUrl('https://accounts.google.com', 'https://mail.google.com', 'domain')).toBe('domain');
+    expect(matchUrl('example.com', 'https://evil-example.com', 'domain')).toBe('none');
   });
 
   it('separates registrants under suffixes the old hand-written list missed', () => {
     expect(registrableDomain('login.mybank.com.sg')).toBe('mybank.com.sg');
-    expect(matchUrl('https://mybank.com.sg', 'https://attacker.com.sg')).toBe('none');
-    expect(matchUrl('https://shop.co.id', 'https://other.co.id')).toBe('none');
-    expect(matchUrl('https://bank.com.my', 'https://phish.com.my')).toBe('none');
+    expect(matchUrl('https://mybank.com.sg', 'https://attacker.com.sg', 'domain')).toBe('none');
+    expect(matchUrl('https://shop.co.id', 'https://other.co.id', 'domain')).toBe('none');
+    expect(matchUrl('https://bank.com.my', 'https://phish.com.my', 'domain')).toBe('none');
   });
 
   it('treats shared-hosting tenants as different sites', () => {
-    expect(matchUrl('https://victim.web.app', 'https://attacker.web.app')).toBe('none');
-    expect(matchUrl('https://victim.firebaseapp.com', 'https://attacker.firebaseapp.com')).toBe('none');
-    expect(matchUrl('https://victim.blogspot.com', 'https://attacker.blogspot.com')).toBe('none');
-    expect(matchUrl('https://victim.s3.amazonaws.com', 'https://attacker.s3.amazonaws.com')).toBe('none');
-    expect(matchUrl('https://victim.github.io', 'https://attacker.github.io')).toBe('none');
-    expect(matchUrl('https://app.victim.web.app', 'https://victim.web.app')).toBe('domain');
+    expect(matchUrl('https://victim.web.app', 'https://attacker.web.app', 'domain')).toBe('none');
+    expect(matchUrl('https://victim.firebaseapp.com', 'https://attacker.firebaseapp.com', 'domain')).toBe('none');
+    expect(matchUrl('https://victim.blogspot.com', 'https://attacker.blogspot.com', 'domain')).toBe('none');
+    expect(matchUrl('https://victim.s3.amazonaws.com', 'https://attacker.s3.amazonaws.com', 'domain')).toBe('none');
+    expect(matchUrl('https://victim.github.io', 'https://attacker.github.io', 'domain')).toBe('none');
+    expect(matchUrl('https://app.victim.web.app', 'https://victim.web.app', 'domain')).toBe('domain');
   });
 
   it('follows wildcard and exception rules', () => {
@@ -49,6 +49,39 @@ describe('Public Suffix List matching', () => {
   it('matches internationalised names in their punycode form', () => {
     // 公司.cn is a public suffix
     expect(publicSuffix('example.xn--55qx5d.cn')).toBe('xn--55qx5d.cn');
-    expect(matchUrl('https://a.xn--55qx5d.cn', 'https://b.xn--55qx5d.cn')).toBe('none');
+    expect(matchUrl('https://a.xn--55qx5d.cn', 'https://b.xn--55qx5d.cn', 'domain')).toBe('none');
+  });
+});
+
+describe('host matching (default)', () => {
+  it('matches only the saved host and its www. twin', () => {
+    expect(matchUrl('https://a.bc.com/login', 'https://a.bc.com/x')).toBe('exact');
+    expect(matchUrl('https://a.bc.com', 'https://b.bc.com')).toBe('none');
+    expect(matchUrl('https://bc.com', 'https://a.bc.com')).toBe('none');
+    expect(matchUrl('https://a.bc.com', 'https://bc.com')).toBe('none');
+    expect(matchUrl('https://www.bc.com', 'https://bc.com')).toBe('exact');
+    expect(matchUrl('bc.com', 'https://www.bc.com/login')).toBe('exact');
+    expect(matchUrl('https://bc.com', 'https://www.a.bc.com')).toBe('none');
+  });
+
+  it('whole-domain matching is opt-in and still follows the Public Suffix List', () => {
+    expect(matchUrl('https://a.bc.com', 'https://b.bc.com', 'domain')).toBe('domain');
+    expect(matchUrl('https://a.bc.com', 'https://b.bc.com', 'host')).toBe('none');
+    expect(matchUrl('https://victim.github.io', 'https://attacker.github.io', 'domain')).toBe('none');
+  });
+
+  it('never treats a public suffix as the www. twin of a tenant', () => {
+    expect(stripWww('www.example.com')).toBe('example.com');
+    expect(stripWww('www.github.io')).toBe('www.github.io');
+    expect(stripWww('www.co.uk')).toBe('www.co.uk');
+    expect(matchUrl('https://www.github.io', 'https://github.io')).toBe('none');
+    expect(sameHost('www.bbc.co.uk', 'bbc.co.uk')).toBe(true);
+  });
+
+  it('scopes hosts to a WebAuthn RP ID', () => {
+    expect(hostInRpScope('example.com', 'example.com')).toBe(true);
+    expect(hostInRpScope('login.example.com', 'example.com')).toBe(true);
+    expect(hostInRpScope('evilexample.com', 'example.com')).toBe(false);
+    expect(hostInRpScope('example.com', 'login.example.com')).toBe(false);
   });
 });

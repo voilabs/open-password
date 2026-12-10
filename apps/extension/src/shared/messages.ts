@@ -21,6 +21,11 @@ export interface ExtensionPrefs {
   readonly showFavicons: boolean;
   /** Kasa değiştirince öncekini kilitleme; doldururken tüm açık kasalarda ara. */
   readonly keepVaultsUnlocked: boolean;
+  /**
+   * Logins without their own setting apply to the whole registrable domain (a.example.com's login
+   * also on b.example.com). Off: only the saved host and its www. twin.
+   */
+  readonly matchWholeDomain: boolean;
 }
 
 export const DEFAULT_PREFS: ExtensionPrefs = {
@@ -34,7 +39,23 @@ export const DEFAULT_PREFS: ExtensionPrefs = {
   authPasskeys: true,
   showFavicons: true,
   keepVaultsUnlocked: true,
+  matchWholeDomain: false,
 };
+
+/**
+ * An existing entry the user can attach a new password or passkey to, instead of saving a new
+ * entry. Only titles and account names: never passwords.
+ */
+export interface SaveCandidate {
+  readonly id: UUID;
+  readonly title: string;
+  readonly username: string;
+  readonly email: string;
+  readonly vaultId: string;
+  /** Site shown under the account (the entry's first host). */
+  readonly host: string;
+  readonly passkeys: number;
+}
 
 export interface VaultRef {
   readonly id: string;
@@ -105,6 +126,8 @@ export interface MessageMap {
   importEntries: { req: { entries: VaultEntryInput[] }; res: { added: number } };
   deleteEntry: { req: { id: UUID; permanent?: boolean }; res: null };
   restoreEntry: { req: { id: UUID }; res: VaultEntry };
+  /** Merges duplicate entries of one vault into `keepId`; the others go to the trash. */
+  mergeEntries: { req: { keepId: UUID; mergeIds: UUID[] }; res: VaultEntry };
   sync: { req: Record<string, never>; res: SyncReport };
   setAutoLock: { req: { minutes: number }; res: StateInfo };
   setClipboardClear: { req: { seconds: number }; res: StateInfo };
@@ -154,11 +177,19 @@ export interface MessageMap {
   'content:webauthn-abort': { req: { requestId: string }; res: null };
   'inline:passkey-state': { req: Record<string, never>; res: PasskeyPrompt | null };
   'inline:passkey-respond': {
-    req: { action: 'approve' | 'fallback' | 'cancel'; credentialId?: string; masterPassword?: string; vaultId?: string };
+    /** create: entryId = existing entry to attach the passkey to, or 'new' for a new entry. */
+    req: { action: 'approve' | 'fallback' | 'cancel'; credentialId?: string; masterPassword?: string; vaultId?: string; entryId?: string };
     res: { done: boolean };
   };
   'inline:save': {
-    req: { action: 'save' | 'dismiss' | 'never'; masterPassword?: string; edits?: { title?: string; username?: string; email?: string }; vaultId?: string };
+    /** entryId: existing entry to update, or 'new' to save a new entry. */
+    req: {
+      action: 'save' | 'dismiss' | 'never';
+      masterPassword?: string;
+      edits?: { title?: string; username?: string; email?: string };
+      vaultId?: string;
+      entryId?: string;
+    };
     res: { saved: boolean };
   };
 }
@@ -220,6 +251,10 @@ export interface PasskeyPrompt {
   /** create: kaydedilebilecek açık kasalar ve önerilen hedef */
   readonly vaults: readonly VaultRef[];
   readonly vaultId: string;
+  /** create: existing entries for this site the passkey can be attached to. */
+  readonly candidates: readonly SaveCandidate[];
+  /** create: the candidate whose username / e-mail matches the site's account name, if any. */
+  readonly suggestedEntryId: string | null;
 }
 
 export interface PendingSave {
@@ -232,6 +267,10 @@ export interface PendingSave {
   /** Kaydedilebilecek açık kasalar ve önerilen hedef. */
   readonly vaults: readonly VaultRef[];
   readonly vaultId: string;
+  /** Existing entries for this site the password can be saved to. */
+  readonly candidates: readonly SaveCandidate[];
+  /** The candidate whose username / e-mail matches what was typed, if any. */
+  readonly suggestedEntryId: string | null;
 }
 
 /** QR seçimi sırasında popup kapanır; düzenleyicinin taslağı burada saklanıp geri yüklenir. */

@@ -27,7 +27,8 @@ import {
   type VaultEntryInput,
   type VaultMeta,
 } from './types';
-import { matchUrl, type MatchQuality } from './url';
+import { matchUrl, type MatchQuality, type UrlMatchMode } from './url';
+import { mergeEntries } from './duplicates';
 import { isEntryIcon, siteHost } from './site-icon';
 
 export class WrongPasswordError extends Error {
@@ -210,16 +211,14 @@ export class Vault {
     );
   }
 
-  /** Sayfa URL'sine uyan kayıtlar; tam host eşleşmeleri önce. */
-  matchForUrl(pageUrl: string): MatchedEntry[] {
+  /**
+   * Sayfa URL'sine uyan kayıtlar; tam host eşleşmeleri önce. Each entry uses its own matchMode;
+   * entries without one use `defaultMode` ('host' unless the user chose whole-domain matching).
+   */
+  matchForUrl(pageUrl: string, defaultMode: UrlMatchMode = 'host'): MatchedEntry[] {
     const out: MatchedEntry[] = [];
     for (const entry of this.list()) {
-      let best: MatchQuality = 'none';
-      for (const u of entry.urls) {
-        const q = matchUrl(u, pageUrl);
-        if (q === 'exact') { best = 'exact'; break; }
-        if (q === 'domain') best = 'domain';
-      }
+      const best = entryMatch(entry, pageUrl, defaultMode);
       if (best !== 'none') out.push({ entry, quality: best });
     }
     return out.sort((a, b) => Number(b.quality === 'exact') - Number(a.quality === 'exact'));
@@ -271,6 +270,29 @@ export class Vault {
     if ((prev.icon ?? null) === icon) return;
     const { icon: _old, ...rest } = prev;
     await this.#persist(icon === null ? rest : { ...rest, icon });
+  }
+
+  /**
+   * Merges `otherIds` into `keepId` (see mergeEntries): the kept entry gets every password, TOTP,
+   * passkey, URL and note; the others go to the trash, where they can still be restored.
+   */
+  async merge(keepId: UUID, otherIds: readonly UUID[]): Promise<VaultEntry> {
+    this.#assertOpen();
+    const keep = this.#entries.get(keepId);
+    if (!keep || keep.deletedAt) throw new Error('Kayıt bulunamadı.');
+    const others = [...new Set(otherIds)]
+      .filter((id) => id !== keepId)
+      .map((id) => {
+        const e = this.#entries.get(id);
+        if (!e || e.deletedAt) throw new Error('Kayıt bulunamadı.');
+        return e;
+      });
+    if (others.length === 0) return keep;
+    const ts = nowIso();
+    const merged = mergeEntries(keep, others, ts);
+    await this.#persist(merged);
+    for (const o of others) await this.#persist({ ...o, deletedAt: ts, updatedAt: ts });
+    return merged;
   }
 
   async trash(id: UUID): Promise<VaultEntry> {
@@ -394,6 +416,18 @@ export class Vault {
       return 'local';
     }
   };
+}
+
+/** How well one entry matches a page, using the entry's own matchMode or the default. */
+export function entryMatch(entry: Pick<VaultEntry, 'urls' | 'matchMode'>, pageUrl: string, defaultMode: UrlMatchMode = 'host'): MatchQuality {
+  const mode = entry.matchMode ?? defaultMode;
+  let best: MatchQuality = 'none';
+  for (const u of entry.urls) {
+    const q = matchUrl(u, pageUrl, mode);
+    if (q === 'exact') return 'exact';
+    if (q === 'domain') best = 'domain';
+  }
+  return best;
 }
 
 /** Boş bir giriş şablonu (UI formları için). */

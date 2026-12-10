@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Dieser Tresor liegt nur auf diesem Gerät, es gibt nichts zu verknüpfen."
+  },
+  "errMergeVaults": {
+    "message": "Nur Einträge im selben Tresor können zusammengeführt werden."
+  },
+  "inlineChooseAccount": {
+    "message": "Konto auswählen"
+  },
+  "inlineSaveAsNew": {
+    "message": "Als neuen Eintrag speichern"
+  },
+  "inlinePasskeyCount": {
+    "message": "Passkeys: $1"
+  },
+  "pkAttachDescription": {
+    "message": "Der Passkey wird diesem Eintrag hinzugefügt. Passwort, 2FA-Code und Notizen bleiben unverändert."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Anmeldungen für die ganze Domain verwenden"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Aus: Eine auf a.example.com gespeicherte Anmeldung erscheint nur dort und unter www. An: auf allen Subdomains von example.com. Jeder Eintrag kann das überschreiben."
+  },
+  "editorMatchLabel": {
+    "message": "Wo diese Anmeldung angeboten wird"
+  },
+  "editorMatchHint": {
+    "message": "Mit exaktem Host erscheint die Anmeldung von a.example.com nicht auf b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Standard (aus den Einstellungen)"
+  },
+  "editorMatchHost": {
+    "message": "Nur genau dieser Host"
+  },
+  "editorMatchDomain": {
+    "message": "Ganze Domain (alle Subdomains)"
+  },
+  "dupTitle": {
+    "message": "Doppelte Anmeldungen ($1)"
+  },
+  "dupNone": {
+    "message": "Keine doppelten Anmeldungen."
+  },
+  "dupDescription": {
+    "message": "Diese Einträge gehören zum selben Konto. Beim Zusammenführen bleibt ein Eintrag mit allen Passwörtern, Passkeys, 2FA-Codes und Notizen; ältere Passwörter kommen in den Verlauf, die übrigen Einträge in den Papierkorb."
+  },
+  "dupPasswords": {
+    "message": "Passwörter: $1"
+  },
+  "dupHasTotp": {
+    "message": "2FA-Code"
+  },
+  "dupKeepLabel": {
+    "message": "Diesen Eintrag behalten"
+  },
+  "dupMerge": {
+    "message": "Zusammenführen"
+  },
+  "dupConfirmTitle": {
+    "message": "$1 Einträge zusammenführen?"
+  },
+  "dupConfirmMessage": {
+    "message": "Alles wird in „$1“ zusammengeführt. Die anderen Einträge kommen in den Papierkorb und lassen sich dort wiederherstellen."
   }
 }

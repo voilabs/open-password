@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "এই ভল্ট কেবল এই ডিভাইসে আছে, তাই লিংক করার কিছু নেই।"
+  },
+  "errMergeVaults": {
+    "message": "শুধু একই ভল্টের এন্ট্রিগুলো একত্র করা যায়।"
+  },
+  "inlineChooseAccount": {
+    "message": "একটি অ্যাকাউন্ট বেছে নিন"
+  },
+  "inlineSaveAsNew": {
+    "message": "নতুন এন্ট্রি হিসেবে সংরক্ষণ করুন"
+  },
+  "inlinePasskeyCount": {
+    "message": "পাসকি: $1"
+  },
+  "pkAttachDescription": {
+    "message": "পাসকিটি এই এন্ট্রিতে যোগ হবে। এর পাসওয়ার্ড, 2FA কোড ও নোট একই থাকবে।"
+  },
+  "settingsMatchDomainTitle": {
+    "message": "পুরো ডোমেনে লগইন মেলান"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "বন্ধ: a.example.com-এ সংরক্ষিত লগইন শুধু সেখানে ও এর www. ঠিকানায় দেখা যায়। চালু: example.com-এর সব সাবডোমেনে। প্রতিটি এন্ট্রি এটি বদলাতে পারে।"
+  },
+  "editorMatchLabel": {
+    "message": "এই লগইন কোথায় প্রস্তাব করা হবে"
+  },
+  "editorMatchHint": {
+    "message": "নির্দিষ্ট হোস্ট বেছে নিলে a.example.com-এর লগইন b.example.com-এ দেখা যাবে না।"
+  },
+  "editorMatchDefault": {
+    "message": "ডিফল্ট (সেটিংস থেকে)"
+  },
+  "editorMatchHost": {
+    "message": "শুধু এই নির্দিষ্ট হোস্ট"
+  },
+  "editorMatchDomain": {
+    "message": "পুরো ডোমেন (সব সাবডোমেন)"
+  },
+  "dupTitle": {
+    "message": "ডুপ্লিকেট লগইন ($1)"
+  },
+  "dupNone": {
+    "message": "কোনো ডুপ্লিকেট লগইন নেই।"
+  },
+  "dupDescription": {
+    "message": "এই এন্ট্রিগুলো একই অ্যাকাউন্টের। একত্র করলে সব পাসওয়ার্ড, পাসকি, 2FA কোড ও নোটসহ একটি এন্ট্রি থাকবে; পুরোনো পাসওয়ার্ড ইতিহাসে এবং বাকি এন্ট্রি ট্র্যাশে যাবে।"
+  },
+  "dupPasswords": {
+    "message": "পাসওয়ার্ড: $1"
+  },
+  "dupHasTotp": {
+    "message": "2FA কোড"
+  },
+  "dupKeepLabel": {
+    "message": "এই এন্ট্রি রাখুন"
+  },
+  "dupMerge": {
+    "message": "একত্র করুন"
+  },
+  "dupConfirmTitle": {
+    "message": "$1টি এন্ট্রি একত্র করবেন?"
+  },
+  "dupConfirmMessage": {
+    "message": "সবকিছু “$1”-এ একত্র হবে। অন্য এন্ট্রিগুলো ট্র্যাশে যাবে, সেখান থেকে ফিরিয়ে আনতে পারবেন।"
   }
 }

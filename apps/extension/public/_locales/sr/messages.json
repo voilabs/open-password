@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Овај сеф је сачуван само на овом уређају, па нема шта да се повеже."
+  },
+  "errMergeVaults": {
+    "message": "Могу да се споје само ставке из истог трезора."
+  },
+  "inlineChooseAccount": {
+    "message": "Изаберите налог"
+  },
+  "inlineSaveAsNew": {
+    "message": "Сачувај као нову ставку"
+  },
+  "inlinePasskeyCount": {
+    "message": "Приступни кључеви: $1"
+  },
+  "pkAttachDescription": {
+    "message": "Приступни кључ се додаје овој ставци. Лозинка, 2FA код и белешке остају исти."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Упаривање пријава на целом домену"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Искључено: пријава сачувана на a.example.com приказује се само тамо и на www. адреси. Укључено: на свим поддоменима example.com. Свака ставка то може да промени."
+  },
+  "editorMatchLabel": {
+    "message": "Где се нуди ова пријава"
+  },
+  "editorMatchHint": {
+    "message": "Са тачним хостом пријава са a.example.com се не приказује на b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Подразумевано (из подешавања)"
+  },
+  "editorMatchHost": {
+    "message": "Само овај тачан хост"
+  },
+  "editorMatchDomain": {
+    "message": "Цео домен (сви поддомени)"
+  },
+  "dupTitle": {
+    "message": "Дуплиране пријаве ($1)"
+  },
+  "dupNone": {
+    "message": "Нема дуплираних пријава."
+  },
+  "dupDescription": {
+    "message": "Ове ставке припадају истом налогу. Спајањем остаје једна ставка са свим лозинкама, приступним кључевима, 2FA кодовима и белешкама; старе лозинке иду у историју, а остале ставке у отпад."
+  },
+  "dupPasswords": {
+    "message": "Лозинке: $1"
+  },
+  "dupHasTotp": {
+    "message": "2FA код"
+  },
+  "dupKeepLabel": {
+    "message": "Задржи ову ставку"
+  },
+  "dupMerge": {
+    "message": "Споји"
+  },
+  "dupConfirmTitle": {
+    "message": "Спојити ставке ($1)?"
+  },
+  "dupConfirmMessage": {
+    "message": "Све се спаја у „$1“. Остале ставке иду у отпад, одакле их можете вратити."
   }
 }

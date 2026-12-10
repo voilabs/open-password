@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "این گاوصندوق فقط در این دستگاه است، پس چیزی برای اتصال نیست."
+  },
+  "errMergeVaults": {
+    "message": "فقط موارد یک گاوصندوق را می‌توان ادغام کرد."
+  },
+  "inlineChooseAccount": {
+    "message": "انتخاب حساب"
+  },
+  "inlineSaveAsNew": {
+    "message": "ذخیره به‌عنوان مورد جدید"
+  },
+  "inlinePasskeyCount": {
+    "message": "کلیدهای عبور: $1"
+  },
+  "pkAttachDescription": {
+    "message": "کلید عبور به این مورد افزوده می‌شود. گذرواژه، کد 2FA و یادداشت‌ها تغییری نمی‌کنند."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "تطبیق ورودها در کل دامنه"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "خاموش: ورود ذخیره‌شده در a.example.com فقط همان‌جا و در نشانی www. نمایش داده می‌شود. روشن: در همهٔ زیردامنه‌های example.com. هر مورد می‌تواند این را تغییر دهد."
+  },
+  "editorMatchLabel": {
+    "message": "این ورود کجا پیشنهاد شود"
+  },
+  "editorMatchHint": {
+    "message": "با میزبان دقیق، ورود a.example.com در b.example.com نمایش داده نمی‌شود."
+  },
+  "editorMatchDefault": {
+    "message": "پیش‌فرض (از تنظیمات)"
+  },
+  "editorMatchHost": {
+    "message": "فقط همین میزبان"
+  },
+  "editorMatchDomain": {
+    "message": "کل دامنه (همهٔ زیردامنه‌ها)"
+  },
+  "dupTitle": {
+    "message": "ورودهای تکراری ($1)"
+  },
+  "dupNone": {
+    "message": "ورود تکراری وجود ندارد."
+  },
+  "dupDescription": {
+    "message": "این موارد متعلق به یک حساب‌اند. با ادغام یک مورد با همهٔ گذرواژه‌ها، کلیدهای عبور، کدهای 2FA و یادداشت‌ها می‌ماند؛ گذرواژه‌های قدیمی به تاریخچه و بقیهٔ موارد به سطل زباله می‌روند."
+  },
+  "dupPasswords": {
+    "message": "گذرواژه‌ها: $1"
+  },
+  "dupHasTotp": {
+    "message": "کد 2FA"
+  },
+  "dupKeepLabel": {
+    "message": "این مورد بماند"
+  },
+  "dupMerge": {
+    "message": "ادغام"
+  },
+  "dupConfirmTitle": {
+    "message": "$1 مورد ادغام شود؟"
+  },
+  "dupConfirmMessage": {
+    "message": "همه‌چیز در «$1» جمع می‌شود. موارد دیگر به سطل زباله می‌روند و می‌توانید از آنجا بازیابی‌شان کنید."
   }
 }

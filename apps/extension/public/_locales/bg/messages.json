@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Този трезор е само на това устройство, така че няма какво да се свърже."
+  },
+  "errMergeVaults": {
+    "message": "Могат да се обединяват само записи от един и същ трезор."
+  },
+  "inlineChooseAccount": {
+    "message": "Изберете профил"
+  },
+  "inlineSaveAsNew": {
+    "message": "Запазване като нов запис"
+  },
+  "inlinePasskeyCount": {
+    "message": "Ключове за достъп: $1"
+  },
+  "pkAttachDescription": {
+    "message": "Ключът за достъп се добавя към този запис. Паролата, кодът 2FA и бележките остават същите."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Съпоставяне на влизанията в целия домейн"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Изкл.: влизане, запазено на a.example.com, се показва само там и на адреса с www. Вкл.: на всички поддомейни на example.com. Всеки запис може да промени това."
+  },
+  "editorMatchLabel": {
+    "message": "Къде да се предлага това влизане"
+  },
+  "editorMatchHint": {
+    "message": "При точен хост влизането от a.example.com не се показва на b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "По подразбиране (от настройките)"
+  },
+  "editorMatchHost": {
+    "message": "Само този точен хост"
+  },
+  "editorMatchDomain": {
+    "message": "Целият домейн (всички поддомейни)"
+  },
+  "dupTitle": {
+    "message": "Дублирани влизания ($1)"
+  },
+  "dupNone": {
+    "message": "Няма дублирани влизания."
+  },
+  "dupDescription": {
+    "message": "Тези записи са за един и същ профил. Обединяването оставя един запис с всички пароли, ключове за достъп, кодове 2FA и бележки; старите пароли отиват в историята, а останалите записи — в кошчето."
+  },
+  "dupPasswords": {
+    "message": "Пароли: $1"
+  },
+  "dupHasTotp": {
+    "message": "Код 2FA"
+  },
+  "dupKeepLabel": {
+    "message": "Запазване на този запис"
+  },
+  "dupMerge": {
+    "message": "Обединяване"
+  },
+  "dupConfirmTitle": {
+    "message": "Обединяване на $1 записа?"
+  },
+  "dupConfirmMessage": {
+    "message": "Всичко се събира в „$1“. Останалите записи отиват в кошчето, откъдето можете да ги възстановите."
   }
 }

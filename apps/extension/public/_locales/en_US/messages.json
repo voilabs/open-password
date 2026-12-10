@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "This vault is stored only on this device, so there is nothing to link."
+  },
+  "errMergeVaults": {
+    "message": "Only entries in the same vault can be merged."
+  },
+  "inlineChooseAccount": {
+    "message": "Choose an account"
+  },
+  "inlineSaveAsNew": {
+    "message": "Save as new entry"
+  },
+  "inlinePasskeyCount": {
+    "message": "Passkeys: $1"
+  },
+  "pkAttachDescription": {
+    "message": "The passkey is added to this entry. Its password, 2FA code and notes stay as they are."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Match logins on the whole domain"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Off: a login saved on a.example.com shows only there and on its www. address. On: on every subdomain of example.com. Each entry can override this."
+  },
+  "editorMatchLabel": {
+    "message": "Where to offer this login"
+  },
+  "editorMatchHint": {
+    "message": "With exact host, a.example.com's login does not show on b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Default (from settings)"
+  },
+  "editorMatchHost": {
+    "message": "This exact host only"
+  },
+  "editorMatchDomain": {
+    "message": "Whole domain (all subdomains)"
+  },
+  "dupTitle": {
+    "message": "Duplicate logins ($1)"
+  },
+  "dupNone": {
+    "message": "No duplicate logins."
+  },
+  "dupDescription": {
+    "message": "These entries hold the same account. Merging keeps one entry with all passwords, passkeys, 2FA codes and notes; older passwords go to its history and the rest move to the trash."
+  },
+  "dupPasswords": {
+    "message": "Passwords: $1"
+  },
+  "dupHasTotp": {
+    "message": "2FA code"
+  },
+  "dupKeepLabel": {
+    "message": "Keep this entry"
+  },
+  "dupMerge": {
+    "message": "Merge"
+  },
+  "dupConfirmTitle": {
+    "message": "Merge $1 entries?"
+  },
+  "dupConfirmMessage": {
+    "message": "Everything goes into “$1”. The other entries move to the trash, where you can restore them."
   }
 }

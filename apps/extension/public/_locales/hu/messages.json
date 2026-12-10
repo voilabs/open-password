@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Ez a széf csak ezen az eszközön van, így nincs mit összekapcsolni."
+  },
+  "errMergeVaults": {
+    "message": "Csak azonos széfben lévő elemek vonhatók össze."
+  },
+  "inlineChooseAccount": {
+    "message": "Válasszon fiókot"
+  },
+  "inlineSaveAsNew": {
+    "message": "Mentés új elemként"
+  },
+  "inlinePasskeyCount": {
+    "message": "Azonosítókulcsok: $1"
+  },
+  "pkAttachDescription": {
+    "message": "Az azonosítókulcs ehhez az elemhez kerül. A jelszó, a 2FA-kód és a jegyzetek változatlanok maradnak."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Bejelentkezések egyeztetése a teljes tartományon"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Ki: az a.example.com-on mentett bejelentkezés csak ott és a www.-s címen jelenik meg. Be: az example.com minden aldomainjén. Minden elem módosíthatja ezt."
+  },
+  "editorMatchLabel": {
+    "message": "Hol ajánlja fel ezt a bejelentkezést"
+  },
+  "editorMatchHint": {
+    "message": "Pontos gazdagép esetén az a.example.com bejelentkezése nem jelenik meg a b.example.com-on."
+  },
+  "editorMatchDefault": {
+    "message": "Alapértelmezett (a beállításokból)"
+  },
+  "editorMatchHost": {
+    "message": "Csak ez a pontos gazdagép"
+  },
+  "editorMatchDomain": {
+    "message": "Teljes tartomány (minden aldomain)"
+  },
+  "dupTitle": {
+    "message": "Ismétlődő bejelentkezések ($1)"
+  },
+  "dupNone": {
+    "message": "Nincsenek ismétlődő bejelentkezések."
+  },
+  "dupDescription": {
+    "message": "Ezek az elemek ugyanahhoz a fiókhoz tartoznak. Összevonáskor egy elem marad az összes jelszóval, azonosítókulccsal, 2FA-kóddal és jegyzettel; a régi jelszavak az előzményekbe, a többi elem a kukába kerül."
+  },
+  "dupPasswords": {
+    "message": "Jelszavak: $1"
+  },
+  "dupHasTotp": {
+    "message": "2FA-kód"
+  },
+  "dupKeepLabel": {
+    "message": "Ez az elem maradjon"
+  },
+  "dupMerge": {
+    "message": "Összevonás"
+  },
+  "dupConfirmTitle": {
+    "message": "Összevon $1 elemet?"
+  },
+  "dupConfirmMessage": {
+    "message": "Minden a(z) „$1” elembe kerül. A többi elem a kukába kerül, ahonnan visszaállítható."
   }
 }

@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Acest seif este stocat doar pe acest dispozitiv, deci nu ai ce asocia."
+  },
+  "errMergeVaults": {
+    "message": "Se pot îmbina doar intrări din același seif."
+  },
+  "inlineChooseAccount": {
+    "message": "Alege un cont"
+  },
+  "inlineSaveAsNew": {
+    "message": "Salvează ca intrare nouă"
+  },
+  "inlinePasskeyCount": {
+    "message": "Chei de acces: $1"
+  },
+  "pkAttachDescription": {
+    "message": "Cheia de acces este adăugată la această intrare. Parola, codul 2FA și notițele rămân neschimbate."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Potrivește autentificările pe tot domeniul"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Dezactivat: o autentificare salvată pe a.example.com apare doar acolo și la adresa www. Activat: pe toate subdomeniile example.com. Fiecare intrare poate schimba asta."
+  },
+  "editorMatchLabel": {
+    "message": "Unde se oferă această autentificare"
+  },
+  "editorMatchHint": {
+    "message": "Cu gazda exactă, autentificarea de pe a.example.com nu apare pe b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Implicit (din setări)"
+  },
+  "editorMatchHost": {
+    "message": "Doar această gazdă exactă"
+  },
+  "editorMatchDomain": {
+    "message": "Tot domeniul (toate subdomeniile)"
+  },
+  "dupTitle": {
+    "message": "Autentificări duplicate ($1)"
+  },
+  "dupNone": {
+    "message": "Nicio autentificare duplicată."
+  },
+  "dupDescription": {
+    "message": "Aceste intrări aparțin aceluiași cont. Îmbinarea păstrează o singură intrare cu toate parolele, cheile de acces, codurile 2FA și notițele; parolele vechi trec în istoric, iar celelalte intrări în coșul de gunoi."
+  },
+  "dupPasswords": {
+    "message": "Parole: $1"
+  },
+  "dupHasTotp": {
+    "message": "Cod 2FA"
+  },
+  "dupKeepLabel": {
+    "message": "Păstrează această intrare"
+  },
+  "dupMerge": {
+    "message": "Îmbină"
+  },
+  "dupConfirmTitle": {
+    "message": "Îmbini $1 intrări?"
+  },
+  "dupConfirmMessage": {
+    "message": "Totul se adună în „$1”. Celelalte intrări ajung în coșul de gunoi, de unde le poți restaura."
   }
 }
