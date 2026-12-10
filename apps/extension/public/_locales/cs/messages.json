@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Tento trezor je uložen jen v tomto zařízení, není co propojit."
+  },
+  "errMergeVaults": {
+    "message": "Sloučit lze jen položky ze stejného trezoru."
+  },
+  "inlineChooseAccount": {
+    "message": "Vyberte účet"
+  },
+  "inlineSaveAsNew": {
+    "message": "Uložit jako novou položku"
+  },
+  "inlinePasskeyCount": {
+    "message": "Přístupové klíče: $1"
+  },
+  "pkAttachDescription": {
+    "message": "Přístupový klíč se přidá k této položce. Heslo, kód 2FA a poznámky zůstanou beze změny."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Párovat přihlášení v celé doméně"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Vyp.: přihlášení uložené na a.example.com se nabízí jen tam a na adrese www. Zap.: na všech subdoménách example.com. Každá položka to může změnit."
+  },
+  "editorMatchLabel": {
+    "message": "Kde nabízet toto přihlášení"
+  },
+  "editorMatchHint": {
+    "message": "S přesným hostitelem se přihlášení z a.example.com nezobrazí na b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Výchozí (z nastavení)"
+  },
+  "editorMatchHost": {
+    "message": "Jen tento přesný hostitel"
+  },
+  "editorMatchDomain": {
+    "message": "Celá doména (všechny subdomény)"
+  },
+  "dupTitle": {
+    "message": "Duplicitní přihlášení ($1)"
+  },
+  "dupNone": {
+    "message": "Žádná duplicitní přihlášení."
+  },
+  "dupDescription": {
+    "message": "Tyto položky patří ke stejnému účtu. Sloučením zůstane jedna položka se všemi hesly, přístupovými klíči, kódy 2FA a poznámkami; starší hesla půjdou do historie a ostatní položky do koše."
+  },
+  "dupPasswords": {
+    "message": "Hesla: $1"
+  },
+  "dupHasTotp": {
+    "message": "Kód 2FA"
+  },
+  "dupKeepLabel": {
+    "message": "Ponechat tuto položku"
+  },
+  "dupMerge": {
+    "message": "Sloučit"
+  },
+  "dupConfirmTitle": {
+    "message": "Sloučit položky ($1)?"
+  },
+  "dupConfirmMessage": {
+    "message": "Vše se spojí do „$1“. Ostatní položky půjdou do koše, odkud je lze obnovit."
   }
 }

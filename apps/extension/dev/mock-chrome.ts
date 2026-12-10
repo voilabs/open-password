@@ -65,7 +65,7 @@ const handlers: Record<string, (p: Record<string, unknown>) => unknown> = {
   'inline:unlock': () => ((mockStatus = 'unlocked'), inlineSt()),
   'inline:fill': () => ({ filled: true, totp: '123456' }),
   'inline:close': () => null,
-  'inline:pending': () => ({ status: mockStatus, host: 'accounts.google.com', url: 'https://accounts.google.com', username: 'ali@gmail.com', update: params.has('update') }),
+  'inline:pending': () => ({ status: mockStatus, host: 'accounts.google.com', url: 'https://accounts.google.com', username: 'ali@gmail.com', update: params.has('update'), vaults: [{ id: 'default', name: 'Kişisel' }], vaultId: 'default', candidates: [], suggestedEntryId: null }),
   'inline:save': () => ({ saved: true }),
   'inline:otp-state': () => ({ status: mockStatus, host: 'github.com', items: entries.filter((e) => e.totp).map((e) => ({ id: e.id, title: e.title, username: e.username, totp: e.totp })) }),
   'inline:otp-fill': () => ({ filled: true }),

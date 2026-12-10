@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "ಈ ವಾಲ್ಟ್ ಈ ಸಾಧನದಲ್ಲಿ ಮಾತ್ರ ಇದೆ, ಆದ್ದರಿಂದ ಲಿಂಕ್ ಮಾಡಲು ಏನೂ ಇಲ್ಲ."
+  },
+  "errMergeVaults": {
+    "message": "ಒಂದೇ ವಾಲ್ಟ್‌ನ ನಮೂದುಗಳನ್ನು ಮಾತ್ರ ವಿಲೀನಗೊಳಿಸಬಹುದು."
+  },
+  "inlineChooseAccount": {
+    "message": "ಖಾತೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ"
+  },
+  "inlineSaveAsNew": {
+    "message": "ಹೊಸ ನಮೂದಾಗಿ ಉಳಿಸಿ"
+  },
+  "inlinePasskeyCount": {
+    "message": "ಪಾಸ್‌ಕೀಗಳು: $1"
+  },
+  "pkAttachDescription": {
+    "message": "ಪಾಸ್‌ಕೀಯನ್ನು ಈ ನಮೂದಿಗೆ ಸೇರಿಸಲಾಗುತ್ತದೆ. ಇದರ ಪಾಸ್‌ವರ್ಡ್, 2FA ಕೋಡ್ ಮತ್ತು ಟಿಪ್ಪಣಿಗಳು ಹಾಗೆಯೇ ಇರುತ್ತವೆ."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "ಸಂಪೂರ್ಣ ಡೊಮೇನ್‌ನಲ್ಲಿ ಲಾಗಿನ್ ಹೊಂದಿಸಿ"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "ಆಫ್: a.example.com ನಲ್ಲಿ ಉಳಿಸಿದ ಲಾಗಿನ್ ಅಲ್ಲಿ ಮತ್ತು ಅದರ www. ವಿಳಾಸದಲ್ಲಿ ಮಾತ್ರ ಕಾಣುತ್ತದೆ. ಆನ್: example.com ನ ಎಲ್ಲ ಉಪಡೊಮೇನ್‌ಗಳಲ್ಲಿ. ಪ್ರತಿ ನಮೂದು ಇದನ್ನು ಬದಲಿಸಬಹುದು."
+  },
+  "editorMatchLabel": {
+    "message": "ಈ ಲಾಗಿನ್ ಅನ್ನು ಎಲ್ಲಿ ಸೂಚಿಸಬೇಕು"
+  },
+  "editorMatchHint": {
+    "message": "ನಿಖರ ಹೋಸ್ಟ್‌ನಲ್ಲಿ a.example.com ನ ಲಾಗಿನ್ b.example.com ನಲ್ಲಿ ಕಾಣುವುದಿಲ್ಲ."
+  },
+  "editorMatchDefault": {
+    "message": "ಡೀಫಾಲ್ಟ್ (ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಂದ)"
+  },
+  "editorMatchHost": {
+    "message": "ಈ ನಿಖರ ಹೋಸ್ಟ್ ಮಾತ್ರ"
+  },
+  "editorMatchDomain": {
+    "message": "ಸಂಪೂರ್ಣ ಡೊಮೇನ್ (ಎಲ್ಲ ಉಪಡೊಮೇನ್‌ಗಳು)"
+  },
+  "dupTitle": {
+    "message": "ನಕಲಿ ಲಾಗಿನ್‌ಗಳು ($1)"
+  },
+  "dupNone": {
+    "message": "ನಕಲಿ ಲಾಗಿನ್‌ಗಳಿಲ್ಲ."
+  },
+  "dupDescription": {
+    "message": "ಈ ನಮೂದುಗಳು ಒಂದೇ ಖಾತೆಯವು. ವಿಲೀನಗೊಳಿಸಿದರೆ ಎಲ್ಲ ಪಾಸ್‌ವರ್ಡ್, ಪಾಸ್‌ಕೀ, 2FA ಕೋಡ್ ಮತ್ತು ಟಿಪ್ಪಣಿಗಳಿರುವ ಒಂದೇ ನಮೂದು ಉಳಿಯುತ್ತದೆ; ಹಳೆಯ ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ಇತಿಹಾಸಕ್ಕೆ, ಉಳಿದ ನಮೂದುಗಳು ಕಸದ ಬುಟ್ಟಿಗೆ ಹೋಗುತ್ತವೆ."
+  },
+  "dupPasswords": {
+    "message": "ಪಾಸ್‌ವರ್ಡ್‌ಗಳು: $1"
+  },
+  "dupHasTotp": {
+    "message": "2FA ಕೋಡ್"
+  },
+  "dupKeepLabel": {
+    "message": "ಈ ನಮೂದನ್ನು ಉಳಿಸಿ"
+  },
+  "dupMerge": {
+    "message": "ವಿಲೀನಗೊಳಿಸಿ"
+  },
+  "dupConfirmTitle": {
+    "message": "$1 ನಮೂದುಗಳನ್ನು ವಿಲೀನಗೊಳಿಸಬೇಕೆ?"
+  },
+  "dupConfirmMessage": {
+    "message": "ಎಲ್ಲವೂ “$1” ನಲ್ಲಿ ಸೇರುತ್ತದೆ. ಉಳಿದ ನಮೂದುಗಳು ಕಸದ ಬುಟ್ಟಿಗೆ ಹೋಗುತ್ತವೆ, ಅಲ್ಲಿಂದ ಮರುಸ್ಥಾಪಿಸಬಹುದು."
   }
 }

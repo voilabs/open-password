@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "See hoidla on ainult selles seadmes, seega pole midagi siduda."
+  },
+  "errMergeVaults": {
+    "message": "Ühendada saab ainult sama hoidla kirjeid."
+  },
+  "inlineChooseAccount": {
+    "message": "Valige konto"
+  },
+  "inlineSaveAsNew": {
+    "message": "Salvesta uue kirjena"
+  },
+  "inlinePasskeyCount": {
+    "message": "Pääsuvõtmed: $1"
+  },
+  "pkAttachDescription": {
+    "message": "Pääsuvõti lisatakse sellele kirjele. Parool, 2FA-kood ja märkmed jäävad samaks."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Sobita sisselogimised kogu domeenis"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Väljas: aadressil a.example.com salvestatud sisselogimine kuvatakse ainult seal ja www-aadressil. Sees: kõigil example.com alamdomeenidel. Iga kirje saab seda muuta."
+  },
+  "editorMatchLabel": {
+    "message": "Kus seda sisselogimist pakkuda"
+  },
+  "editorMatchHint": {
+    "message": "Täpse hostiga ei kuvata a.example.com sisselogimist aadressil b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Vaikimisi (seadetest)"
+  },
+  "editorMatchHost": {
+    "message": "Ainult see täpne host"
+  },
+  "editorMatchDomain": {
+    "message": "Kogu domeen (kõik alamdomeenid)"
+  },
+  "dupTitle": {
+    "message": "Korduvad sisselogimised ($1)"
+  },
+  "dupNone": {
+    "message": "Korduvaid sisselogimisi pole."
+  },
+  "dupDescription": {
+    "message": "Need kirjed kuuluvad samale kontole. Ühendamisel jääb üks kirje kõigi paroolide, pääsuvõtmete, 2FA-koodide ja märkmetega; vanemad paroolid lähevad ajalukku ja ülejäänud kirjed prügikasti."
+  },
+  "dupPasswords": {
+    "message": "Paroolid: $1"
+  },
+  "dupHasTotp": {
+    "message": "2FA-kood"
+  },
+  "dupKeepLabel": {
+    "message": "Jäta see kirje alles"
+  },
+  "dupMerge": {
+    "message": "Ühenda"
+  },
+  "dupConfirmTitle": {
+    "message": "Kas ühendada $1 kirjet?"
+  },
+  "dupConfirmMessage": {
+    "message": "Kõik koondatakse kirjesse „$1”. Teised kirjed liiguvad prügikasti, kust saate need taastada."
   }
 }

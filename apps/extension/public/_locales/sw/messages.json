@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Hifadhi hii iko kwenye kifaa hiki pekee, kwa hivyo hakuna cha kuunganisha."
+  },
+  "errMergeVaults": {
+    "message": "Ni maingizo ya hifadhi moja tu yanayoweza kuunganishwa."
+  },
+  "inlineChooseAccount": {
+    "message": "Chagua akaunti"
+  },
+  "inlineSaveAsNew": {
+    "message": "Hifadhi kama ingizo jipya"
+  },
+  "inlinePasskeyCount": {
+    "message": "Funguo za siri: $1"
+  },
+  "pkAttachDescription": {
+    "message": "Ufunguo wa siri utaongezwa kwenye ingizo hili. Nenosiri, msimbo wa 2FA na madokezo yatabaki vilevile."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Linganisha kuingia kwenye kikoa chote"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Imezimwa: kuingia kulikohifadhiwa kwenye a.example.com kunaonekana hapo tu na kwenye anwani ya www. Imewashwa: kwenye vikoa vidogo vyote vya example.com. Kila ingizo linaweza kubadilisha hili."
+  },
+  "editorMatchLabel": {
+    "message": "Mahali pa kupendekeza kuingia huku"
+  },
+  "editorMatchHint": {
+    "message": "Kwa seva pangishi kamili, kuingia kwa a.example.com hakuonekani kwenye b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Chaguomsingi (kutoka mipangilio)"
+  },
+  "editorMatchHost": {
+    "message": "Seva pangishi hii tu"
+  },
+  "editorMatchDomain": {
+    "message": "Kikoa chote (vikoa vidogo vyote)"
+  },
+  "dupTitle": {
+    "message": "Kuingia kunakojirudia ($1)"
+  },
+  "dupNone": {
+    "message": "Hakuna kuingia kunakojirudia."
+  },
+  "dupDescription": {
+    "message": "Maingizo haya ni ya akaunti moja. Kuunganisha kunabakiza ingizo moja lenye manenosiri, funguo za siri, misimbo ya 2FA na madokezo yote; manenosiri ya zamani yanaenda kwenye historia na maingizo mengine kwenye tupio."
+  },
+  "dupPasswords": {
+    "message": "Manenosiri: $1"
+  },
+  "dupHasTotp": {
+    "message": "Msimbo wa 2FA"
+  },
+  "dupKeepLabel": {
+    "message": "Baki na ingizo hili"
+  },
+  "dupMerge": {
+    "message": "Unganisha"
+  },
+  "dupConfirmTitle": {
+    "message": "Unganisha maingizo $1?"
+  },
+  "dupConfirmMessage": {
+    "message": "Kila kitu kinaenda kwenye “$1”. Maingizo mengine yanaenda kwenye tupio, unapoweza kuyarejesha."
   }
 }

@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Šī glabātava ir tikai šajā ierīcē, tāpēc nav ko sasaistīt."
+  },
+  "errMergeVaults": {
+    "message": "Apvienot var tikai vienas glabātavas ierakstus."
+  },
+  "inlineChooseAccount": {
+    "message": "Izvēlieties kontu"
+  },
+  "inlineSaveAsNew": {
+    "message": "Saglabāt kā jaunu ierakstu"
+  },
+  "inlinePasskeyCount": {
+    "message": "Piekļuves atslēgas: $1"
+  },
+  "pkAttachDescription": {
+    "message": "Piekļuves atslēga tiks pievienota šim ierakstam. Parole, 2FA kods un piezīmes paliek nemainīgas."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Saskaņot pieteikšanos visā domēnā"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Izslēgts: vietnē a.example.com saglabāta pieteikšanās redzama tikai tur un www adresē. Ieslēgts: visos example.com apakšdomēnos. Katrs ieraksts to var mainīt."
+  },
+  "editorMatchLabel": {
+    "message": "Kur piedāvāt šo pieteikšanos"
+  },
+  "editorMatchHint": {
+    "message": "Ar precīzu resursdatoru a.example.com pieteikšanās netiek rādīta vietnē b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Noklusējums (no iestatījumiem)"
+  },
+  "editorMatchHost": {
+    "message": "Tikai šis precīzais resursdators"
+  },
+  "editorMatchDomain": {
+    "message": "Viss domēns (visi apakšdomēni)"
+  },
+  "dupTitle": {
+    "message": "Dublētas pieteikšanās ($1)"
+  },
+  "dupNone": {
+    "message": "Nav dublētu pieteikšanos."
+  },
+  "dupDescription": {
+    "message": "Šie ieraksti pieder vienam kontam. Apvienojot paliek viens ieraksts ar visām parolēm, piekļuves atslēgām, 2FA kodiem un piezīmēm; vecās paroles nonāk vēsturē, pārējie ieraksti — atkritnē."
+  },
+  "dupPasswords": {
+    "message": "Paroles: $1"
+  },
+  "dupHasTotp": {
+    "message": "2FA kods"
+  },
+  "dupKeepLabel": {
+    "message": "Paturēt šo ierakstu"
+  },
+  "dupMerge": {
+    "message": "Apvienot"
+  },
+  "dupConfirmTitle": {
+    "message": "Apvienot ierakstus ($1)?"
+  },
+  "dupConfirmMessage": {
+    "message": "Viss tiks apvienots ierakstā “$1”. Pārējie ieraksti nonāks atkritnē, no kurienes tos var atjaunot."
   }
 }

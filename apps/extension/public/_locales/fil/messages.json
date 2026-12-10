@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Nasa device na ito lang ang vault na ito, kaya walang ili-link."
+  },
+  "errMergeVaults": {
+    "message": "Mga entry lang sa iisang vault ang puwedeng pagsamahin."
+  },
+  "inlineChooseAccount": {
+    "message": "Pumili ng account"
+  },
+  "inlineSaveAsNew": {
+    "message": "I-save bilang bagong entry"
+  },
+  "inlinePasskeyCount": {
+    "message": "Mga passkey: $1"
+  },
+  "pkAttachDescription": {
+    "message": "Idaragdag ang passkey sa entry na ito. Mananatili ang password, 2FA code at mga tala nito."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Itugma ang mga login sa buong domain"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Naka-off: ang login na na-save sa a.example.com ay lalabas lang doon at sa www na address. Naka-on: sa lahat ng subdomain ng example.com. Mababago ito ng bawat entry."
+  },
+  "editorMatchLabel": {
+    "message": "Saan iaalok ang login na ito"
+  },
+  "editorMatchHint": {
+    "message": "Sa eksaktong host, hindi lalabas ang login ng a.example.com sa b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Default (mula sa settings)"
+  },
+  "editorMatchHost": {
+    "message": "Itong eksaktong host lang"
+  },
+  "editorMatchDomain": {
+    "message": "Buong domain (lahat ng subdomain)"
+  },
+  "dupTitle": {
+    "message": "Mga dobleng login ($1)"
+  },
+  "dupNone": {
+    "message": "Walang dobleng login."
+  },
+  "dupDescription": {
+    "message": "Iisang account ang mga entry na ito. Kapag pinagsama, isang entry na lang ang matitira na may lahat ng password, passkey, 2FA code at tala; mapupunta sa history ang mga lumang password at sa trash ang iba pang entry."
+  },
+  "dupPasswords": {
+    "message": "Mga password: $1"
+  },
+  "dupHasTotp": {
+    "message": "2FA code"
+  },
+  "dupKeepLabel": {
+    "message": "Panatilihin ang entry na ito"
+  },
+  "dupMerge": {
+    "message": "Pagsamahin"
+  },
+  "dupConfirmTitle": {
+    "message": "Pagsamahin ang $1 entry?"
+  },
+  "dupConfirmMessage": {
+    "message": "Mapupunta ang lahat sa “$1”. Mapupunta sa trash ang ibang entry, kung saan maibabalik mo ang mga ito."
   }
 }

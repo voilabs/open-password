@@ -11,6 +11,20 @@
         x.send();
         const tr = JSON.parse(x.responseText);
         const now = Math.floor(Date.now() / 1000);
+        // ?acc=1: the site already has accounts ("choose an account" step)
+        const accounts = q.get('acc') === '1';
+        const googleCandidates = accounts && !locked
+          ? [
+              { id: 'g1', title: 'Google', username: '', email: 'ada@proton.me', vaultId: 'default', host: 'accounts.google.com', passkeys: 0 },
+              { id: 'g2', title: 'Google · iş', username: 'ada.work', email: '', vaultId: 'a1', host: 'mail.google.com', passkeys: 1 },
+            ]
+          : [];
+        const githubCandidates = accounts && !locked
+          ? [
+              { id: 'h1', title: 'GitHub', username: 'ada', email: 'ada@lovelace.dev', vaultId: 'default', host: 'github.com', passkeys: 0 },
+              { id: 'h2', title: 'GitHub · iş', username: 'ada-work', email: '', vaultId: 'a1', host: 'github.com', passkeys: 1 },
+            ]
+          : [];
         const data = {
           'inline:state': { status, host: 'accounts.google.com', items: q.get('n') === '1'
             ? [{ id: '1', title: 'Google', username: 'ada.lovelace@gmail.com', hasTotp: true }]
@@ -18,13 +32,14 @@
                 { id: '1', title: 'Google', username: 'ada.lovelace@gmail.com', hasTotp: true, vault: { id: 'default', name: T('Kişisel', 'Personal'), index: 0 } },
                 { id: '2', title: 'Google', username: 'ada@lovelace.dev', hasTotp: false, vault: { id: 'a1', name: T('Ekip', 'Team'), index: 1 } },
               ] },
-          'inline:pending': { status, host: 'accounts.google.com', url: 'https://accounts.google.com/signin', username: 'ada@proton.me', update: q.get('u') === '1', vaults: [{ id: 'default', name: T('Kişisel', 'Personal') }, { id: 'a1', name: T('Ekip', 'Team') }], vaultId: 'default' },
+          'inline:pending': { status, host: 'accounts.google.com', url: 'https://accounts.google.com/signin', username: 'ada@proton.me', update: q.get('u') === '1', vaults: [{ id: 'default', name: T('Kişisel', 'Personal') }, { id: 'a1', name: T('Ekip', 'Team') }], vaultId: 'default', candidates: googleCandidates, suggestedEntryId: googleCandidates[0]?.id ?? null },
           'inline:otp-state': { status, host: 'accounts.google.com', items: locked ? [] : [
             { id: '1', title: 'Google', username: 'ada.lovelace@gmail.com', totp: { secret: 'JBSWY3DPEHPK3PXP', digits: 6, period: 30, algorithm: 'SHA1' } },
           ] },
           'inline:passkey-state': {
             kind: q.get('pk') === 'create' ? 'create' : 'get', status, rpId: 'github.com', rpName: 'GitHub', origin: 'https://github.com',
             userName: 'ada', vaults: [{ id: 'default', name: T('Kişisel', 'Personal') }, { id: 'a1', name: T('Ekip', 'Team') }], vaultId: 'default', accounts: locked ? [] : [{ credentialId: 'a', userName: 'ada', title: 'GitHub' }, ...(q.get('pa') === '2' ? [{ credentialId: 'b', userName: 'ada-work', title: 'GitHub · iş' }] : [])],
+            candidates: githubCandidates, suggestedEntryId: githubCandidates[0]?.id ?? null,
           },
         };
         const respond = (msg) => {

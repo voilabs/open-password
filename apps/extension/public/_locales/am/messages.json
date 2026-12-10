@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "ይህ ካዝና በዚህ መሣሪያ ላይ ብቻ ነው፣ ስለዚህ የሚገናኝ ነገር የለም።"
+  },
+  "errMergeVaults": {
+    "message": "ማዋሃድ የሚቻለው በአንድ ካዝና ውስጥ ያሉ ግቤቶችን ብቻ ነው።"
+  },
+  "inlineChooseAccount": {
+    "message": "መለያ ይምረጡ"
+  },
+  "inlineSaveAsNew": {
+    "message": "እንደ አዲስ ግቤት አስቀምጥ"
+  },
+  "inlinePasskeyCount": {
+    "message": "የይለፍ ቁልፎች: $1"
+  },
+  "pkAttachDescription": {
+    "message": "የይለፍ ቁልፉ ወደዚህ ግቤት ይታከላል። የይለፍ ቃሉ፣ የ2FA ኮዱ እና ማስታወሻዎቹ እንዳሉ ይቆያሉ።"
+  },
+  "settingsMatchDomainTitle": {
+    "message": "መግቢያዎችን በመላው ጎራ አዛምድ"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "ጠፍቷል: በa.example.com የተቀመጠ መግቢያ እዚያ እና በwww. አድራሻው ብቻ ይታያል። በርቷል: በሁሉም የexample.com ንዑስ ጎራዎች። እያንዳንዱ ግቤት ይህን መቀየር ይችላል።"
+  },
+  "editorMatchLabel": {
+    "message": "ይህ መግቢያ የት ይቅረብ"
+  },
+  "editorMatchHint": {
+    "message": "በትክክለኛ አስተናጋጅ የa.example.com መግቢያ በb.example.com ላይ አይታይም።"
+  },
+  "editorMatchDefault": {
+    "message": "ነባሪ (ከቅንብሮች)"
+  },
+  "editorMatchHost": {
+    "message": "ይህ ትክክለኛ አስተናጋጅ ብቻ"
+  },
+  "editorMatchDomain": {
+    "message": "መላው ጎራ (ሁሉም ንዑስ ጎራዎች)"
+  },
+  "dupTitle": {
+    "message": "የተደጋገሙ መግቢያዎች ($1)"
+  },
+  "dupNone": {
+    "message": "የተደጋገመ መግቢያ የለም።"
+  },
+  "dupDescription": {
+    "message": "እነዚህ ግቤቶች የአንድ መለያ ናቸው። ማዋሃድ ሁሉንም የይለፍ ቃላት፣ የይለፍ ቁልፎች፣ የ2FA ኮዶች እና ማስታወሻዎች የያዘ አንድ ግቤት ያስቀራል፤ የቆዩ የይለፍ ቃላት ወደ ታሪክ፣ ሌሎቹ ግቤቶች ወደ መጣያ ይሄዳሉ።"
+  },
+  "dupPasswords": {
+    "message": "የይለፍ ቃላት: $1"
+  },
+  "dupHasTotp": {
+    "message": "የ2FA ኮድ"
+  },
+  "dupKeepLabel": {
+    "message": "ይህን ግቤት አቆይ"
+  },
+  "dupMerge": {
+    "message": "አዋህድ"
+  },
+  "dupConfirmTitle": {
+    "message": "$1 ግቤቶች ይዋሃዱ?"
+  },
+  "dupConfirmMessage": {
+    "message": "ሁሉም ነገር ወደ “$1” ይሰበሰባል። ሌሎቹ ግቤቶች ወደ መጣያ ይሄዳሉ፤ ከዚያ ወደነበሩበት መመለስ ይችላሉ።"
   }
 }

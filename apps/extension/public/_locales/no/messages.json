@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Dette hvelvet ligger bare på denne enheten, så det er ingenting å koble til."
+  },
+  "errMergeVaults": {
+    "message": "Bare oppføringer i samme hvelv kan slås sammen."
+  },
+  "inlineChooseAccount": {
+    "message": "Velg en konto"
+  },
+  "inlineSaveAsNew": {
+    "message": "Lagre som ny oppføring"
+  },
+  "inlinePasskeyCount": {
+    "message": "Tilgangsnøkler: $1"
+  },
+  "pkAttachDescription": {
+    "message": "Tilgangsnøkkelen legges til i denne oppføringen. Passord, 2FA-kode og notater forblir uendret."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Match pålogginger på hele domenet"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Av: en pålogging lagret på a.example.com vises bare der og på www-adressen. På: på alle underdomener av example.com. Hver oppføring kan endre dette."
+  },
+  "editorMatchLabel": {
+    "message": "Hvor denne påloggingen tilbys"
+  },
+  "editorMatchHint": {
+    "message": "Med nøyaktig vert vises ikke påloggingen for a.example.com på b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Standard (fra innstillinger)"
+  },
+  "editorMatchHost": {
+    "message": "Bare nøyaktig denne verten"
+  },
+  "editorMatchDomain": {
+    "message": "Hele domenet (alle underdomener)"
+  },
+  "dupTitle": {
+    "message": "Dupliserte pålogginger ($1)"
+  },
+  "dupNone": {
+    "message": "Ingen dupliserte pålogginger."
+  },
+  "dupDescription": {
+    "message": "Disse oppføringene hører til samme konto. Sammenslåing beholder én oppføring med alle passord, tilgangsnøkler, 2FA-koder og notater; eldre passord går til historikken og resten til papirkurven."
+  },
+  "dupPasswords": {
+    "message": "Passord: $1"
+  },
+  "dupHasTotp": {
+    "message": "2FA-kode"
+  },
+  "dupKeepLabel": {
+    "message": "Behold denne oppføringen"
+  },
+  "dupMerge": {
+    "message": "Slå sammen"
+  },
+  "dupConfirmTitle": {
+    "message": "Slå sammen $1 oppføringer?"
+  },
+  "dupConfirmMessage": {
+    "message": "Alt samles i «$1». De andre oppføringene flyttes til papirkurven, der du kan gjenopprette dem."
   }
 }

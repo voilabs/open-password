@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Deze kluis staat alleen op dit apparaat, dus er is niets te koppelen."
+  },
+  "errMergeVaults": {
+    "message": "Alleen items in dezelfde kluis kunnen worden samengevoegd."
+  },
+  "inlineChooseAccount": {
+    "message": "Kies een account"
+  },
+  "inlineSaveAsNew": {
+    "message": "Opslaan als nieuw item"
+  },
+  "inlinePasskeyCount": {
+    "message": "Passkeys: $1"
+  },
+  "pkAttachDescription": {
+    "message": "De passkey wordt aan dit item toegevoegd. Wachtwoord, 2FA-code en notities blijven ongewijzigd."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Aanmeldingen op het hele domein gebruiken"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Uit: een aanmelding van a.example.com verschijnt alleen daar en op het www.-adres. Aan: op alle subdomeinen van example.com. Elk item kan dit aanpassen."
+  },
+  "editorMatchLabel": {
+    "message": "Waar deze aanmelding wordt aangeboden"
+  },
+  "editorMatchHint": {
+    "message": "Met de exacte host verschijnt de aanmelding van a.example.com niet op b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Standaard (uit instellingen)"
+  },
+  "editorMatchHost": {
+    "message": "Alleen deze exacte host"
+  },
+  "editorMatchDomain": {
+    "message": "Hele domein (alle subdomeinen)"
+  },
+  "dupTitle": {
+    "message": "Dubbele aanmeldingen ($1)"
+  },
+  "dupNone": {
+    "message": "Geen dubbele aanmeldingen."
+  },
+  "dupDescription": {
+    "message": "Deze items horen bij hetzelfde account. Samenvoegen houdt één item over met alle wachtwoorden, passkeys, 2FA-codes en notities; oudere wachtwoorden gaan naar de geschiedenis en de andere items naar de prullenbak."
+  },
+  "dupPasswords": {
+    "message": "Wachtwoorden: $1"
+  },
+  "dupHasTotp": {
+    "message": "2FA-code"
+  },
+  "dupKeepLabel": {
+    "message": "Dit item behouden"
+  },
+  "dupMerge": {
+    "message": "Samenvoegen"
+  },
+  "dupConfirmTitle": {
+    "message": "$1 items samenvoegen?"
+  },
+  "dupConfirmMessage": {
+    "message": "Alles komt in “$1”. De andere items gaan naar de prullenbak, waar je ze kunt herstellen."
   }
 }

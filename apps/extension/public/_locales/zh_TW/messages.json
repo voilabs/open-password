@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "此保險庫只存放在這台裝置上，沒有可連結的內容。"
+  },
+  "errMergeVaults": {
+    "message": "只能合併同一保險庫中的項目。"
+  },
+  "inlineChooseAccount": {
+    "message": "選擇帳號"
+  },
+  "inlineSaveAsNew": {
+    "message": "另存為新項目"
+  },
+  "inlinePasskeyCount": {
+    "message": "密碼金鑰：$1"
+  },
+  "pkAttachDescription": {
+    "message": "密碼金鑰會加入此項目。其密碼、2FA 驗證碼和備註維持不變。"
+  },
+  "settingsMatchDomainTitle": {
+    "message": "在整個網域比對登入資訊"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "關閉：在 a.example.com 儲存的登入資訊只會在該位址及其 www. 位址顯示。開啟：在 example.com 的所有子網域顯示。每個項目都可個別設定。"
+  },
+  "editorMatchLabel": {
+    "message": "在哪裡提供此登入資訊"
+  },
+  "editorMatchHint": {
+    "message": "選擇精確主機時，a.example.com 的登入資訊不會出現在 b.example.com。"
+  },
+  "editorMatchDefault": {
+    "message": "預設（依照設定）"
+  },
+  "editorMatchHost": {
+    "message": "僅限此精確主機"
+  },
+  "editorMatchDomain": {
+    "message": "整個網域（所有子網域）"
+  },
+  "dupTitle": {
+    "message": "重複的登入資訊（$1）"
+  },
+  "dupNone": {
+    "message": "沒有重複的登入資訊。"
+  },
+  "dupDescription": {
+    "message": "這些項目屬於同一帳號。合併後只保留一個項目，包含所有密碼、密碼金鑰、2FA 驗證碼和備註；舊密碼移入歷史記錄，其餘項目移到垃圾桶。"
+  },
+  "dupPasswords": {
+    "message": "密碼：$1"
+  },
+  "dupHasTotp": {
+    "message": "2FA 驗證碼"
+  },
+  "dupKeepLabel": {
+    "message": "保留此項目"
+  },
+  "dupMerge": {
+    "message": "合併"
+  },
+  "dupConfirmTitle": {
+    "message": "要合併 $1 個項目嗎？"
+  },
+  "dupConfirmMessage": {
+    "message": "所有內容會合併到「$1」。其他項目會移到垃圾桶，可從那裡還原。"
   }
 }

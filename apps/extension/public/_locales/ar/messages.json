@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "هذه الخزنة مخزنة على هذا الجهاز فقط، فلا يوجد ما يُربط."
+  },
+  "errMergeVaults": {
+    "message": "لا يمكن دمج إلا العناصر الموجودة في الخزنة نفسها."
+  },
+  "inlineChooseAccount": {
+    "message": "اختر حسابًا"
+  },
+  "inlineSaveAsNew": {
+    "message": "حفظ كعنصر جديد"
+  },
+  "inlinePasskeyCount": {
+    "message": "مفاتيح المرور: $1"
+  },
+  "pkAttachDescription": {
+    "message": "سيُضاف مفتاح المرور إلى هذا العنصر. تبقى كلمة المرور ورمز 2FA والملاحظات كما هي."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "مطابقة تسجيلات الدخول على النطاق بالكامل"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "إيقاف: يظهر تسجيل الدخول المحفوظ على a.example.com هناك وعلى عنوان www. فقط. تشغيل: على كل النطاقات الفرعية لـ example.com. يمكن لكل عنصر تغيير ذلك."
+  },
+  "editorMatchLabel": {
+    "message": "أين يُقترح تسجيل الدخول هذا"
+  },
+  "editorMatchHint": {
+    "message": "مع المضيف المطابق تمامًا، لا يظهر تسجيل دخول a.example.com على b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "الافتراضي (من الإعدادات)"
+  },
+  "editorMatchHost": {
+    "message": "هذا المضيف فقط"
+  },
+  "editorMatchDomain": {
+    "message": "النطاق بالكامل (كل النطاقات الفرعية)"
+  },
+  "dupTitle": {
+    "message": "تسجيلات دخول مكررة ($1)"
+  },
+  "dupNone": {
+    "message": "لا توجد تسجيلات دخول مكررة."
+  },
+  "dupDescription": {
+    "message": "هذه العناصر للحساب نفسه. عند الدمج يبقى عنصر واحد يضم كل كلمات المرور ومفاتيح المرور ورموز 2FA والملاحظات؛ تنتقل كلمات المرور القديمة إلى السجل وبقية العناصر إلى المهملات."
+  },
+  "dupPasswords": {
+    "message": "كلمات المرور: $1"
+  },
+  "dupHasTotp": {
+    "message": "رمز 2FA"
+  },
+  "dupKeepLabel": {
+    "message": "الإبقاء على هذا العنصر"
+  },
+  "dupMerge": {
+    "message": "دمج"
+  },
+  "dupConfirmTitle": {
+    "message": "دمج $1 عناصر؟"
+  },
+  "dupConfirmMessage": {
+    "message": "سيُجمع كل شيء في «$1». تنتقل العناصر الأخرى إلى المهملات ويمكنك استعادتها من هناك."
   }
 }

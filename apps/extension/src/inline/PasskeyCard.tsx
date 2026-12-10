@@ -10,7 +10,7 @@ import { send, type PasskeyPrompt } from '../shared/messages';
 import { Avatar } from '../ui/brand';
 import { IconCheck, IconChevronDown } from '../ui/icons';
 import { Spinner, useTransientError } from '../ui/ui';
-import { CardHeader, CloseButton, Collapse, FieldRow, MasterField, SABER_MS, Saber, Shell, TopCard, VaultPicker, btnOutline, btnPrimary, cardBox, close, footBtn, groupBox, surface, useEscape } from './common';
+import { AccountPicker, CardHeader, CloseButton, Collapse, FieldRow, MasterField, SABER_MS, Saber, Shell, TopCard, VaultPicker, btnOutline, btnPrimary, cardBox, close, footBtn, groupBox, surface, useEscape } from './common';
 
 export function PasskeyIcon({ size = 15 }: { size?: number }): JSX.Element {
   return (
@@ -29,6 +29,8 @@ export function PasskeyCard(): JSX.Element {
   const [prompt, setPrompt] = useState<PasskeyPrompt | null>(null);
   const [pw, setPw] = useState('');
   const [vaultId, setVaultId] = useState('');
+  // create: the existing entry to attach the passkey to, or 'new' ('' until the prompt arrives)
+  const [entryId, setEntryId] = useState('');
   const [busy, setBusy] = useState<string | null>(null);
   const [done, setDone] = useState(false);
   const [expanded, setExpanded] = useState(false); // giriş: diğer hesaplar listesi açık mı
@@ -41,6 +43,7 @@ export function PasskeyCard(): JSX.Element {
         if (!p) return close();
         setPrompt(p);
         setVaultId((cur) => cur || p.vaultId);
+        if (p.kind === 'create' && p.status === 'unlocked') setEntryId((cur) => cur || (p.suggestedEntryId ?? 'new'));
       },
       () => close(),
     );
@@ -52,7 +55,12 @@ export function PasskeyCard(): JSX.Element {
       setBusy(credentialId ?? action);
       setErr('');
       try {
-        await send('inline:passkey-respond', { action, ...(credentialId ? { credentialId } : {}), ...(vaultId ? { vaultId } : {}) });
+        await send('inline:passkey-respond', {
+          action,
+          ...(credentialId ? { credentialId } : {}),
+          ...(vaultId ? { vaultId } : {}),
+          ...(entryId ? { entryId } : {}),
+        });
         if (action === 'approve') {
           setExpanded(false);
           // Bildirim yerine kart yerinde kalır; kenarında mor ışık bir tur döner, sonra kart kapanır
@@ -64,7 +72,7 @@ export function PasskeyCard(): JSX.Element {
         setBusy(null);
       }
     },
-    [vaultId],
+    [vaultId, entryId],
   );
   const fallback = useCallback(() => void respond('fallback'), [respond]);
   useEscape(fallback);
@@ -233,9 +241,12 @@ export function PasskeyCard(): JSX.Element {
           <FieldRow label={t('inlineAccount')}>
             <span className="truncate">{prompt.userName || '—'}</span>
           </FieldRow>
-          <VaultPicker vaults={prompt.vaults} value={vaultId} onChange={setVaultId} />
+          <AccountPicker candidates={prompt.candidates} value={entryId} onChange={setEntryId} disabled={busy !== null} />
+          {(entryId === 'new' || prompt.candidates.length === 0) && <VaultPicker vaults={prompt.vaults} value={vaultId} onChange={setVaultId} />}
         </div>
-        <p className="mt-2.5 px-1 text-[12px] leading-snug text-muted">{t('pkSaveDescription')}</p>
+        <p className="mt-2.5 px-1 text-[12px] leading-snug text-muted">
+          {entryId && entryId !== 'new' ? t('pkAttachDescription') : t('pkSaveDescription')}
+        </p>
         <div className="mt-3 flex items-center gap-2">
           <button type="button" onClick={fallback} disabled={busy !== null} className={btnOutline}>
             {t('pkUseAnotherDevice')}

@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Det här valvet finns bara på den här enheten, så det finns inget att länka."
+  },
+  "errMergeVaults": {
+    "message": "Bara poster i samma valv kan slås ihop."
+  },
+  "inlineChooseAccount": {
+    "message": "Välj ett konto"
+  },
+  "inlineSaveAsNew": {
+    "message": "Spara som ny post"
+  },
+  "inlinePasskeyCount": {
+    "message": "Nycklar: $1"
+  },
+  "pkAttachDescription": {
+    "message": "Nyckeln läggs till i den här posten. Lösenord, 2FA-kod och anteckningar förblir oförändrade."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Matcha inloggningar på hela domänen"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Av: en inloggning sparad på a.example.com visas bara där och på www-adressen. På: på alla underdomäner till example.com. Varje post kan ändra detta."
+  },
+  "editorMatchLabel": {
+    "message": "Var inloggningen erbjuds"
+  },
+  "editorMatchHint": {
+    "message": "Med exakt värd visas inte inloggningen för a.example.com på b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Standard (från inställningar)"
+  },
+  "editorMatchHost": {
+    "message": "Bara exakt denna värd"
+  },
+  "editorMatchDomain": {
+    "message": "Hela domänen (alla underdomäner)"
+  },
+  "dupTitle": {
+    "message": "Dubbla inloggningar ($1)"
+  },
+  "dupNone": {
+    "message": "Inga dubbla inloggningar."
+  },
+  "dupDescription": {
+    "message": "De här posterna hör till samma konto. Sammanslagning behåller en post med alla lösenord, nycklar, 2FA-koder och anteckningar; äldre lösenord hamnar i historiken och övriga poster i papperskorgen."
+  },
+  "dupPasswords": {
+    "message": "Lösenord: $1"
+  },
+  "dupHasTotp": {
+    "message": "2FA-kod"
+  },
+  "dupKeepLabel": {
+    "message": "Behåll den här posten"
+  },
+  "dupMerge": {
+    "message": "Slå ihop"
+  },
+  "dupConfirmTitle": {
+    "message": "Slå ihop $1 poster?"
+  },
+  "dupConfirmMessage": {
+    "message": "Allt samlas i ”$1”. Övriga poster flyttas till papperskorgen, där du kan återställa dem."
   }
 }

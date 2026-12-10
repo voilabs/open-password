@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Ta trezor je shranjen samo na tej napravi, zato ni kaj povezati."
+  },
+  "errMergeVaults": {
+    "message": "Združiti je mogoče le vnose iz istega trezorja."
+  },
+  "inlineChooseAccount": {
+    "message": "Izberite račun"
+  },
+  "inlineSaveAsNew": {
+    "message": "Shrani kot nov vnos"
+  },
+  "inlinePasskeyCount": {
+    "message": "Ključi za dostop: $1"
+  },
+  "pkAttachDescription": {
+    "message": "Ključ za dostop bo dodan temu vnosu. Geslo, koda 2FA in opombe ostanejo enaki."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Ujemanje prijav na celotni domeni"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Izklopljeno: prijava, shranjena na a.example.com, se prikaže le tam in na naslovu www. Vklopljeno: na vseh poddomenah example.com. Vsak vnos lahko to spremeni."
+  },
+  "editorMatchLabel": {
+    "message": "Kje ponuditi to prijavo"
+  },
+  "editorMatchHint": {
+    "message": "Z natančnim gostiteljem se prijava z a.example.com ne prikaže na b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Privzeto (iz nastavitev)"
+  },
+  "editorMatchHost": {
+    "message": "Samo ta natančni gostitelj"
+  },
+  "editorMatchDomain": {
+    "message": "Celotna domena (vse poddomene)"
+  },
+  "dupTitle": {
+    "message": "Podvojene prijave ($1)"
+  },
+  "dupNone": {
+    "message": "Ni podvojenih prijav."
+  },
+  "dupDescription": {
+    "message": "Ti vnosi pripadajo istemu računu. Združitev ohrani en vnos z vsemi gesli, ključi za dostop, kodami 2FA in opombami; starejša gesla gredo v zgodovino, ostali vnosi pa v koš."
+  },
+  "dupPasswords": {
+    "message": "Gesla: $1"
+  },
+  "dupHasTotp": {
+    "message": "Koda 2FA"
+  },
+  "dupKeepLabel": {
+    "message": "Obdrži ta vnos"
+  },
+  "dupMerge": {
+    "message": "Združi"
+  },
+  "dupConfirmTitle": {
+    "message": "Združim vnose ($1)?"
+  },
+  "dupConfirmMessage": {
+    "message": "Vse se združi v »$1«. Ostali vnosi gredo v koš, od koder jih lahko obnovite."
   }
 }

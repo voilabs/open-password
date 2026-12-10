@@ -1078,7 +1078,9 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
             <div key="health" className="animate-pane h-full">
               <HealthScreen
                 entries={data.entries}
+                entryVault={data.entryVault}
                 onSelect={(id) => setPane({ kind: 'view', id })}
+                onMerged={() => void refresh()}
                 onClose={() => setPane({ kind: 'empty' })}
               />
             </div>

@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Tento trezor je uložený len v tomto zariadení, nie je čo prepojiť."
+  },
+  "errMergeVaults": {
+    "message": "Zlúčiť možno len položky z rovnakého trezoru."
+  },
+  "inlineChooseAccount": {
+    "message": "Vyberte účet"
+  },
+  "inlineSaveAsNew": {
+    "message": "Uložiť ako novú položku"
+  },
+  "inlinePasskeyCount": {
+    "message": "Prístupové kľúče: $1"
+  },
+  "pkAttachDescription": {
+    "message": "Prístupový kľúč sa pridá k tejto položke. Heslo, kód 2FA a poznámky zostanú bez zmeny."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Párovať prihlásenia v celej doméne"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Vyp.: prihlásenie uložené na a.example.com sa ponúka len tam a na adrese www. Zap.: na všetkých subdoménach example.com. Každá položka to môže zmeniť."
+  },
+  "editorMatchLabel": {
+    "message": "Kde ponúkať toto prihlásenie"
+  },
+  "editorMatchHint": {
+    "message": "S presným hostiteľom sa prihlásenie z a.example.com nezobrazí na b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Predvolené (z nastavení)"
+  },
+  "editorMatchHost": {
+    "message": "Len tento presný hostiteľ"
+  },
+  "editorMatchDomain": {
+    "message": "Celá doména (všetky subdomény)"
+  },
+  "dupTitle": {
+    "message": "Duplicitné prihlásenia ($1)"
+  },
+  "dupNone": {
+    "message": "Žiadne duplicitné prihlásenia."
+  },
+  "dupDescription": {
+    "message": "Tieto položky patria k rovnakému účtu. Zlúčením zostane jedna položka so všetkými heslami, prístupovými kľúčmi, kódmi 2FA a poznámkami; staršie heslá pôjdu do histórie a ostatné položky do koša."
+  },
+  "dupPasswords": {
+    "message": "Heslá: $1"
+  },
+  "dupHasTotp": {
+    "message": "Kód 2FA"
+  },
+  "dupKeepLabel": {
+    "message": "Ponechať túto položku"
+  },
+  "dupMerge": {
+    "message": "Zlúčiť"
+  },
+  "dupConfirmTitle": {
+    "message": "Zlúčiť položky ($1)?"
+  },
+  "dupConfirmMessage": {
+    "message": "Všetko sa spojí do „$1“. Ostatné položky pôjdu do koša, odkiaľ ich možno obnoviť."
   }
 }

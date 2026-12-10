@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Brankas ini hanya tersimpan di perangkat ini, jadi tidak ada yang perlu ditautkan."
+  },
+  "errMergeVaults": {
+    "message": "Hanya entri di brankas yang sama yang dapat digabungkan."
+  },
+  "inlineChooseAccount": {
+    "message": "Pilih akun"
+  },
+  "inlineSaveAsNew": {
+    "message": "Simpan sebagai entri baru"
+  },
+  "inlinePasskeyCount": {
+    "message": "Kunci sandi: $1"
+  },
+  "pkAttachDescription": {
+    "message": "Kunci sandi ditambahkan ke entri ini. Kata sandi, kode 2FA, dan catatannya tetap sama."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Cocokkan login di seluruh domain"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Mati: login yang disimpan di a.example.com hanya muncul di sana dan di alamat www-nya. Nyala: di semua subdomain example.com. Setiap entri dapat mengubahnya."
+  },
+  "editorMatchLabel": {
+    "message": "Tempat menawarkan login ini"
+  },
+  "editorMatchHint": {
+    "message": "Dengan host persis, login a.example.com tidak muncul di b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Bawaan (dari pengaturan)"
+  },
+  "editorMatchHost": {
+    "message": "Hanya host ini"
+  },
+  "editorMatchDomain": {
+    "message": "Seluruh domain (semua subdomain)"
+  },
+  "dupTitle": {
+    "message": "Login duplikat ($1)"
+  },
+  "dupNone": {
+    "message": "Tidak ada login duplikat."
+  },
+  "dupDescription": {
+    "message": "Entri ini milik akun yang sama. Menggabungkan menyisakan satu entri dengan semua kata sandi, kunci sandi, kode 2FA, dan catatan; kata sandi lama masuk riwayat dan entri lainnya ke sampah."
+  },
+  "dupPasswords": {
+    "message": "Kata sandi: $1"
+  },
+  "dupHasTotp": {
+    "message": "Kode 2FA"
+  },
+  "dupKeepLabel": {
+    "message": "Pertahankan entri ini"
+  },
+  "dupMerge": {
+    "message": "Gabungkan"
+  },
+  "dupConfirmTitle": {
+    "message": "Gabungkan $1 entri?"
+  },
+  "dupConfirmMessage": {
+    "message": "Semuanya masuk ke “$1”. Entri lainnya dipindahkan ke sampah, tempat Anda dapat memulihkannya."
   }
 }

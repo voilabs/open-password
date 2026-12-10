@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Esta bóveda solo está en este dispositivo, así que no hay nada que vincular."
+  },
+  "errMergeVaults": {
+    "message": "Solo se pueden combinar entradas de la misma bóveda."
+  },
+  "inlineChooseAccount": {
+    "message": "Elige una cuenta"
+  },
+  "inlineSaveAsNew": {
+    "message": "Guardar como entrada nueva"
+  },
+  "inlinePasskeyCount": {
+    "message": "Llaves de acceso: $1"
+  },
+  "pkAttachDescription": {
+    "message": "La llave de acceso se añade a esta entrada. Su contraseña, código 2FA y notas no cambian."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Usar los inicios de sesión en todo el dominio"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Desactivado: un inicio de sesión guardado en a.example.com solo aparece allí y en su dirección www. Activado: en todos los subdominios de example.com. Cada entrada puede cambiarlo."
+  },
+  "editorMatchLabel": {
+    "message": "Dónde ofrecer este inicio de sesión"
+  },
+  "editorMatchHint": {
+    "message": "Con el host exacto, el inicio de sesión de a.example.com no aparece en b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Predeterminado (según los ajustes)"
+  },
+  "editorMatchHost": {
+    "message": "Solo este host exacto"
+  },
+  "editorMatchDomain": {
+    "message": "Todo el dominio (todos los subdominios)"
+  },
+  "dupTitle": {
+    "message": "Inicios de sesión duplicados ($1)"
+  },
+  "dupNone": {
+    "message": "No hay inicios de sesión duplicados."
+  },
+  "dupDescription": {
+    "message": "Estas entradas son de la misma cuenta. Al combinarlas queda una sola entrada con todas las contraseñas, llaves de acceso, códigos 2FA y notas; las contraseñas antiguas pasan al historial y las demás entradas a la papelera."
+  },
+  "dupPasswords": {
+    "message": "Contraseñas: $1"
+  },
+  "dupHasTotp": {
+    "message": "Código 2FA"
+  },
+  "dupKeepLabel": {
+    "message": "Conservar esta entrada"
+  },
+  "dupMerge": {
+    "message": "Combinar"
+  },
+  "dupConfirmTitle": {
+    "message": "¿Combinar $1 entradas?"
+  },
+  "dupConfirmMessage": {
+    "message": "Todo se reúne en «$1». Las demás entradas pasan a la papelera, desde donde puedes restaurarlas."
   }
 }

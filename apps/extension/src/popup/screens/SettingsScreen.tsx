@@ -376,6 +376,13 @@ export function SettingsScreen({
                     onToggle={() => togglePref('loginAutofill')}
                   />
                   <CheckRow
+                    checked={state.prefs.matchWholeDomain}
+                    disabled={busy}
+                    title={tr('settingsMatchDomainTitle')}
+                    description={tr('settingsMatchDomainDesc')}
+                    onToggle={() => togglePref('matchWholeDomain')}
+                  />
+                  <CheckRow
                     checked={state.prefs.otpAutofill}
                     disabled={busy}
                     title={tr('settingsOtpAutofillTitle')}

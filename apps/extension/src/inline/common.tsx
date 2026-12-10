@@ -2,9 +2,9 @@
 
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { t } from '../shared/i18n';
-import { send, type VaultRef } from '../shared/messages';
-import { Logo, vaultDot } from '../ui/brand';
-import { IconArrowLeft, IconCheck, IconChevronDown, IconX } from '../ui/icons';
+import { send, type SaveCandidate, type VaultRef } from '../shared/messages';
+import { Avatar, Logo, vaultDot } from '../ui/brand';
+import { IconArrowLeft, IconCheck, IconChevronDown, IconPlus, IconX } from '../ui/icons';
 import { Spinner } from '../ui/ui';
 
 /** İçerik yüksekliğini üst sayfaya bildirir (yalnızca sayı; veri yok). */
@@ -357,6 +357,58 @@ export function VaultPicker({
           })}
         </div>
       )}
+    </div>
+  );
+}
+
+/**
+ * "Which account?" when saving a password or passkey: this site's existing entries plus
+ * "Save as new entry". `value` is an entry id or 'new'. Only names and titles are shown.
+ */
+export function AccountPicker({
+  candidates,
+  value,
+  onChange,
+  disabled = false,
+}: {
+  candidates: readonly SaveCandidate[];
+  value: string;
+  onChange: (id: string) => void;
+  disabled?: boolean;
+}): JSX.Element | null {
+  if (candidates.length === 0) return null;
+  const row = (sel: boolean): string =>
+    `op-shape rounded-full flex w-full items-center gap-3 py-1.5 pl-1.5 pr-4 text-left transition-colors disabled:opacity-60 ${
+      sel ? 'bg-accentMuted/60' : 'bg-line/[0.07] hover:bg-line/[0.1]'
+    }`;
+  return (
+    <div role="radiogroup" aria-label={t('inlineChooseAccount')} className="space-y-0.5">
+      <div className="px-5 pb-1 pt-1.5 text-[12px] text-muted">{t('inlineChooseAccount')}</div>
+      {candidates.map((c) => {
+        const sel = c.id === value;
+        const name = c.username || c.email || t('inlineNoUsername');
+        const sub = [c.title, c.host.replace(/^www\./, '')].filter((x, i, a) => x && a.indexOf(x) === i).join(' · ');
+        return (
+          <button key={c.id} type="button" role="radio" aria-checked={sel} disabled={disabled} onClick={() => onChange(c.id)} className={row(sel)}>
+            <Avatar name={name} size={30} circle />
+            <span className="min-w-0 flex-1">
+              <span className="block truncate text-[13px] font-medium text-fg">{name}</span>
+              <span className="block truncate text-[11px] text-muted">
+                {sub}
+                {c.passkeys > 0 ? ` · ${t('inlinePasskeyCount', c.passkeys)}` : ''}
+              </span>
+            </span>
+            {sel && <IconCheck size={15} className="shrink-0 text-accent" />}
+          </button>
+        );
+      })}
+      <button type="button" role="radio" aria-checked={value === 'new'} disabled={disabled} onClick={() => onChange('new')} className={row(value === 'new')}>
+        <span className="grid h-[30px] w-[30px] shrink-0 place-items-center rounded-full bg-line/[0.08] text-muted">
+          <IconPlus size={15} />
+        </span>
+        <span className="min-w-0 flex-1 truncate text-[13px] font-medium text-fg">{t('inlineSaveAsNew')}</span>
+        {value === 'new' && <IconCheck size={15} className="shrink-0 text-accent" />}
+      </button>
     </div>
   );
 }

@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "この保管庫はこのデバイスにしかないため、リンクするものがありません。"
+  },
+  "errMergeVaults": {
+    "message": "結合できるのは同じ保管庫の項目だけです。"
+  },
+  "inlineChooseAccount": {
+    "message": "アカウントを選択"
+  },
+  "inlineSaveAsNew": {
+    "message": "新しい項目として保存"
+  },
+  "inlinePasskeyCount": {
+    "message": "パスキー: $1"
+  },
+  "pkAttachDescription": {
+    "message": "パスキーをこの項目に追加します。パスワード、2FA コード、メモはそのまま残ります。"
+  },
+  "settingsMatchDomainTitle": {
+    "message": "ログインをドメイン全体で照合"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "オフ: a.example.com で保存したログインはそこと www. のアドレスでのみ表示されます。オン: example.com のすべてのサブドメインで表示されます。項目ごとに変更できます。"
+  },
+  "editorMatchLabel": {
+    "message": "このログインを表示する場所"
+  },
+  "editorMatchHint": {
+    "message": "ホスト完全一致では、a.example.com のログインは b.example.com に表示されません。"
+  },
+  "editorMatchDefault": {
+    "message": "デフォルト（設定に従う）"
+  },
+  "editorMatchHost": {
+    "message": "このホストのみ"
+  },
+  "editorMatchDomain": {
+    "message": "ドメイン全体（すべてのサブドメイン）"
+  },
+  "dupTitle": {
+    "message": "重複したログイン（$1）"
+  },
+  "dupNone": {
+    "message": "重複したログインはありません。"
+  },
+  "dupDescription": {
+    "message": "これらの項目は同じアカウントです。結合すると、すべてのパスワード、パスキー、2FA コード、メモを持つ 1 つの項目が残ります。古いパスワードは履歴に移り、残りの項目はゴミ箱に移動します。"
+  },
+  "dupPasswords": {
+    "message": "パスワード: $1"
+  },
+  "dupHasTotp": {
+    "message": "2FA コード"
+  },
+  "dupKeepLabel": {
+    "message": "この項目を残す"
+  },
+  "dupMerge": {
+    "message": "結合"
+  },
+  "dupConfirmTitle": {
+    "message": "$1 件の項目を結合しますか？"
+  },
+  "dupConfirmMessage": {
+    "message": "すべて「$1」にまとめます。ほかの項目はゴミ箱に移動し、そこから復元できます。"
   }
 }

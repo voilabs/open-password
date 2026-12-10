@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "הכספת הזו שמורה רק במכשיר הזה, כך שאין מה לקשר."
+  },
+  "errMergeVaults": {
+    "message": "אפשר למזג רק פריטים מאותה כספת."
+  },
+  "inlineChooseAccount": {
+    "message": "בחירת חשבון"
+  },
+  "inlineSaveAsNew": {
+    "message": "שמירה כפריט חדש"
+  },
+  "inlinePasskeyCount": {
+    "message": "מפתחות גישה: $1"
+  },
+  "pkAttachDescription": {
+    "message": "מפתח הגישה יתווסף לפריט הזה. הסיסמה, קוד ה-2FA וההערות יישארו כפי שהם."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "התאמת כניסות בכל הדומיין"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "כבוי: כניסה שנשמרה ב-a.example.com מוצגת רק שם ובכתובת www. מופעל: בכל תתי-הדומיינים של example.com. כל פריט יכול לשנות זאת."
+  },
+  "editorMatchLabel": {
+    "message": "איפה להציע את הכניסה הזו"
+  },
+  "editorMatchHint": {
+    "message": "עם מארח מדויק, הכניסה של a.example.com לא תוצג ב-b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "ברירת מחדל (מההגדרות)"
+  },
+  "editorMatchHost": {
+    "message": "רק המארח המדויק הזה"
+  },
+  "editorMatchDomain": {
+    "message": "כל הדומיין (כל תתי-הדומיינים)"
+  },
+  "dupTitle": {
+    "message": "כניסות כפולות ($1)"
+  },
+  "dupNone": {
+    "message": "אין כניסות כפולות."
+  },
+  "dupDescription": {
+    "message": "הפריטים האלה שייכים לאותו חשבון. מיזוג משאיר פריט אחד עם כל הסיסמאות, מפתחות הגישה, קודי ה-2FA וההערות; סיסמאות ישנות עוברות להיסטוריה ושאר הפריטים לאשפה."
+  },
+  "dupPasswords": {
+    "message": "סיסמאות: $1"
+  },
+  "dupHasTotp": {
+    "message": "קוד 2FA"
+  },
+  "dupKeepLabel": {
+    "message": "להשאיר את הפריט הזה"
+  },
+  "dupMerge": {
+    "message": "מיזוג"
+  },
+  "dupConfirmTitle": {
+    "message": "למזג $1 פריטים?"
+  },
+  "dupConfirmMessage": {
+    "message": "הכול יאוחד ב-„$1”. שאר הפריטים יעברו לאשפה, ומשם אפשר לשחזר אותם."
   }
 }

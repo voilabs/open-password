@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Este cofre está guardado apenas neste dispositivo, por isso não há nada a associar."
+  },
+  "errMergeVaults": {
+    "message": "Só é possível juntar entradas do mesmo cofre."
+  },
+  "inlineChooseAccount": {
+    "message": "Escolha uma conta"
+  },
+  "inlineSaveAsNew": {
+    "message": "Guardar como nova entrada"
+  },
+  "inlinePasskeyCount": {
+    "message": "Chaves de acesso: $1"
+  },
+  "pkAttachDescription": {
+    "message": "A chave de acesso é adicionada a esta entrada. A palavra-passe, o código 2FA e as notas mantêm-se."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Usar inícios de sessão em todo o domínio"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Desativado: um início de sessão guardado em a.example.com só aparece aí e no endereço www. Ativado: em todos os subdomínios de example.com. Cada entrada pode alterar isto."
+  },
+  "editorMatchLabel": {
+    "message": "Onde sugerir este início de sessão"
+  },
+  "editorMatchHint": {
+    "message": "Com o anfitrião exato, o início de sessão de a.example.com não aparece em b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Predefinição (das definições)"
+  },
+  "editorMatchHost": {
+    "message": "Apenas este anfitrião exato"
+  },
+  "editorMatchDomain": {
+    "message": "Todo o domínio (todos os subdomínios)"
+  },
+  "dupTitle": {
+    "message": "Inícios de sessão duplicados ($1)"
+  },
+  "dupNone": {
+    "message": "Sem inícios de sessão duplicados."
+  },
+  "dupDescription": {
+    "message": "Estas entradas são da mesma conta. Ao juntar, fica uma só entrada com todas as palavras-passe, chaves de acesso, códigos 2FA e notas; as palavras-passe antigas passam para o histórico e as restantes entradas para o lixo."
+  },
+  "dupPasswords": {
+    "message": "Palavras-passe: $1"
+  },
+  "dupHasTotp": {
+    "message": "Código 2FA"
+  },
+  "dupKeepLabel": {
+    "message": "Manter esta entrada"
+  },
+  "dupMerge": {
+    "message": "Juntar"
+  },
+  "dupConfirmTitle": {
+    "message": "Juntar $1 entradas?"
+  },
+  "dupConfirmMessage": {
+    "message": "Tudo fica em “$1”. As outras entradas vão para o lixo, de onde as pode restaurar."
   }
 }

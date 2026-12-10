@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Kho này chỉ được lưu trên thiết bị này nên không có gì để liên kết."
+  },
+  "errMergeVaults": {
+    "message": "Chỉ có thể gộp các mục trong cùng một kho."
+  },
+  "inlineChooseAccount": {
+    "message": "Chọn tài khoản"
+  },
+  "inlineSaveAsNew": {
+    "message": "Lưu thành mục mới"
+  },
+  "inlinePasskeyCount": {
+    "message": "Khóa truy cập: $1"
+  },
+  "pkAttachDescription": {
+    "message": "Khóa truy cập sẽ được thêm vào mục này. Mật khẩu, mã 2FA và ghi chú vẫn giữ nguyên."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Khớp thông tin đăng nhập trên toàn miền"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Tắt: thông tin đăng nhập lưu ở a.example.com chỉ hiện ở đó và địa chỉ www. Bật: hiện trên mọi miền con của example.com. Mỗi mục có thể thay đổi điều này."
+  },
+  "editorMatchLabel": {
+    "message": "Đề xuất thông tin đăng nhập này ở đâu"
+  },
+  "editorMatchHint": {
+    "message": "Với máy chủ chính xác, thông tin đăng nhập của a.example.com không hiện trên b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Mặc định (theo cài đặt)"
+  },
+  "editorMatchHost": {
+    "message": "Chỉ máy chủ này"
+  },
+  "editorMatchDomain": {
+    "message": "Toàn miền (mọi miền con)"
+  },
+  "dupTitle": {
+    "message": "Thông tin đăng nhập trùng lặp ($1)"
+  },
+  "dupNone": {
+    "message": "Không có thông tin đăng nhập trùng lặp."
+  },
+  "dupDescription": {
+    "message": "Các mục này thuộc cùng một tài khoản. Khi gộp chỉ còn một mục chứa mọi mật khẩu, khóa truy cập, mã 2FA và ghi chú; mật khẩu cũ chuyển vào lịch sử, các mục còn lại vào thùng rác."
+  },
+  "dupPasswords": {
+    "message": "Mật khẩu: $1"
+  },
+  "dupHasTotp": {
+    "message": "Mã 2FA"
+  },
+  "dupKeepLabel": {
+    "message": "Giữ mục này"
+  },
+  "dupMerge": {
+    "message": "Gộp"
+  },
+  "dupConfirmTitle": {
+    "message": "Gộp $1 mục?"
+  },
+  "dupConfirmMessage": {
+    "message": "Mọi thứ được gộp vào “$1”. Các mục khác chuyển vào thùng rác, nơi bạn có thể khôi phục."
   }
 }

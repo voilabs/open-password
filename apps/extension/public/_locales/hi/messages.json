@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "यह वॉल्ट सिर्फ़ इसी डिवाइस पर है, इसलिए लिंक करने को कुछ नहीं है।"
+  },
+  "errMergeVaults": {
+    "message": "केवल एक ही वॉल्ट की एंट्री मर्ज की जा सकती हैं।"
+  },
+  "inlineChooseAccount": {
+    "message": "खाता चुनें"
+  },
+  "inlineSaveAsNew": {
+    "message": "नई एंट्री के रूप में सहेजें"
+  },
+  "inlinePasskeyCount": {
+    "message": "पासकी: $1"
+  },
+  "pkAttachDescription": {
+    "message": "पासकी इस एंट्री में जोड़ी जाएगी। इसका पासवर्ड, 2FA कोड और नोट्स वैसे ही रहेंगे।"
+  },
+  "settingsMatchDomainTitle": {
+    "message": "पूरे डोमेन पर लॉगिन मिलाएँ"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "बंद: a.example.com पर सहेजा गया लॉगिन केवल वहीं और उसके www. पते पर दिखता है। चालू: example.com के सभी सबडोमेन पर। हर एंट्री इसे बदल सकती है।"
+  },
+  "editorMatchLabel": {
+    "message": "यह लॉगिन कहाँ सुझाएँ"
+  },
+  "editorMatchHint": {
+    "message": "सटीक होस्ट पर, a.example.com का लॉगिन b.example.com पर नहीं दिखता।"
+  },
+  "editorMatchDefault": {
+    "message": "डिफ़ॉल्ट (सेटिंग्स से)"
+  },
+  "editorMatchHost": {
+    "message": "केवल यही होस्ट"
+  },
+  "editorMatchDomain": {
+    "message": "पूरा डोमेन (सभी सबडोमेन)"
+  },
+  "dupTitle": {
+    "message": "डुप्लिकेट लॉगिन ($1)"
+  },
+  "dupNone": {
+    "message": "कोई डुप्लिकेट लॉगिन नहीं।"
+  },
+  "dupDescription": {
+    "message": "ये एंट्री एक ही खाते की हैं। मर्ज करने पर सभी पासवर्ड, पासकी, 2FA कोड और नोट्स वाली एक एंट्री बचती है; पुराने पासवर्ड इतिहास में और बाकी एंट्री ट्रैश में चली जाती हैं।"
+  },
+  "dupPasswords": {
+    "message": "पासवर्ड: $1"
+  },
+  "dupHasTotp": {
+    "message": "2FA कोड"
+  },
+  "dupKeepLabel": {
+    "message": "यह एंट्री रखें"
+  },
+  "dupMerge": {
+    "message": "मर्ज करें"
+  },
+  "dupConfirmTitle": {
+    "message": "$1 एंट्री मर्ज करें?"
+  },
+  "dupConfirmMessage": {
+    "message": "सब कुछ “$1” में आ जाएगा। बाकी एंट्री ट्रैश में जाएँगी, जहाँ से आप उन्हें वापस ला सकते हैं।"
   }
 }

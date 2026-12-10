@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Це сховище є лише на цьому пристрої, тож прив'язувати нічого."
+  },
+  "errMergeVaults": {
+    "message": "Об’єднувати можна лише записи з одного сховища."
+  },
+  "inlineChooseAccount": {
+    "message": "Виберіть обліковий запис"
+  },
+  "inlineSaveAsNew": {
+    "message": "Зберегти як новий запис"
+  },
+  "inlinePasskeyCount": {
+    "message": "Ключі доступу: $1"
+  },
+  "pkAttachDescription": {
+    "message": "Ключ доступу буде додано до цього запису. Пароль, код 2FA і нотатки не зміняться."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Зіставляти входи на всьому домені"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Вимк.: вхід, збережений на a.example.com, з’являється лише там і на адресі з www. Увімк.: на всіх піддоменах example.com. Кожен запис може це змінити."
+  },
+  "editorMatchLabel": {
+    "message": "Де пропонувати цей вхід"
+  },
+  "editorMatchHint": {
+    "message": "З точним хостом вхід з a.example.com не з’явиться на b.example.com."
+  },
+  "editorMatchDefault": {
+    "message": "Типово (з налаштувань)"
+  },
+  "editorMatchHost": {
+    "message": "Лише цей хост"
+  },
+  "editorMatchDomain": {
+    "message": "Увесь домен (усі піддомени)"
+  },
+  "dupTitle": {
+    "message": "Повторювані входи ($1)"
+  },
+  "dupNone": {
+    "message": "Повторюваних входів немає."
+  },
+  "dupDescription": {
+    "message": "Ці записи належать одному обліковому запису. Після об’єднання залишиться один запис з усіма паролями, ключами доступу, кодами 2FA і нотатками; старі паролі потраплять в історію, інші записи — у кошик."
+  },
+  "dupPasswords": {
+    "message": "Паролів: $1"
+  },
+  "dupHasTotp": {
+    "message": "Код 2FA"
+  },
+  "dupKeepLabel": {
+    "message": "Залишити цей запис"
+  },
+  "dupMerge": {
+    "message": "Об’єднати"
+  },
+  "dupConfirmTitle": {
+    "message": "Об’єднати записи ($1)?"
+  },
+  "dupConfirmMessage": {
+    "message": "Усе буде зібрано в «$1». Інші записи потраплять у кошик, звідки їх можна відновити."
   }
 }

@@ -80,7 +80,9 @@ function findUsernameField(password: HTMLInputElement | null): HTMLInputElement 
 // ---------------------------------------------------------------------------
 
 const LOGIN_WORDS = /log ?in|sign ?in|giriş|oturum|next|continue|devam|ileri|sonraki|anmelden|connexion|iniciar/i;
-const NOT_LOGIN_WORDS = /subscribe|newsletter|abone|bülten|search|ara(?:ma)?\b|contact|iletişim|comment|yorum|send|gönder|checkout|ödeme|coupon|kupon|sign ?up|register|kaydol|üye ol|create account|hesap oluştur/i;
+// Profile / account settings forms also carry autocomplete="username" fields: "Save changes" is not a login.
+const NOT_LOGIN_WORDS =
+  /subscribe|newsletter|abone|bülten|search|ara(?:ma)?\b|contact|iletişim|comment|yorum|send|gönder|checkout|ödeme|coupon|kupon|sign ?up|register|kaydol|üye ol|create account|hesap oluştur|save|kaydet|update|güncelle|profile|profil|settings|ayarlar/i;
 
 function textOf(el: Element): string {
   return `${el.textContent ?? ''} ${el.getAttribute('aria-label') ?? ''} ${(el as HTMLInputElement).value ?? ''}`

@@ -1231,5 +1231,68 @@
   },
   "linkLocalVault": {
     "message": "Bu kasa yalnızca bu cihazda duruyor; bağlanacak bir şey yok."
+  },
+  "errMergeVaults": {
+    "message": "Yalnızca aynı kasadaki kayıtlar birleştirilebilir."
+  },
+  "inlineChooseAccount": {
+    "message": "Hesap seçin"
+  },
+  "inlineSaveAsNew": {
+    "message": "Yeni kayıt olarak kaydet"
+  },
+  "inlinePasskeyCount": {
+    "message": "Passkey: $1"
+  },
+  "pkAttachDescription": {
+    "message": "Passkey bu kayda eklenir. Şifresi, 2FA kodu ve notları olduğu gibi kalır."
+  },
+  "settingsMatchDomainTitle": {
+    "message": "Girişleri tüm alan adında eşleştir"
+  },
+  "settingsMatchDomainDesc": {
+    "message": "Kapalı: a.example.com'da kaydedilen giriş yalnızca orada ve www. adresinde çıkar. Açık: example.com'un tüm alt alan adlarında çıkar. Her kayıt bunu kendisi değiştirebilir."
+  },
+  "editorMatchLabel": {
+    "message": "Bu giriş nerede önerilsin"
+  },
+  "editorMatchHint": {
+    "message": "Tam adres seçiliyse a.example.com girişi b.example.com'da çıkmaz."
+  },
+  "editorMatchDefault": {
+    "message": "Varsayılan (ayarlardan)"
+  },
+  "editorMatchHost": {
+    "message": "Yalnızca bu tam adres"
+  },
+  "editorMatchDomain": {
+    "message": "Tüm alan adı (tüm alt alan adları)"
+  },
+  "dupTitle": {
+    "message": "Yinelenen girişler ($1)"
+  },
+  "dupNone": {
+    "message": "Yinelenen giriş yok."
+  },
+  "dupDescription": {
+    "message": "Bu kayıtlar aynı hesaba ait. Birleştirince tek kayıt kalır; tüm şifreler, passkey'ler, 2FA kodları ve notlar korunur, eski şifreler şifre geçmişine geçer, diğer kayıtlar çöp kutusuna taşınır."
+  },
+  "dupPasswords": {
+    "message": "Şifre: $1"
+  },
+  "dupHasTotp": {
+    "message": "2FA kodu"
+  },
+  "dupKeepLabel": {
+    "message": "Bu kayıt kalsın"
+  },
+  "dupMerge": {
+    "message": "Birleştir"
+  },
+  "dupConfirmTitle": {
+    "message": "$1 kayıt birleştirilsin mi?"
+  },
+  "dupConfirmMessage": {
+    "message": "Her şey “$1” kaydında toplanır. Diğer kayıtlar çöp kutusuna taşınır; oradan geri yükleyebilirsiniz."
   }
 }
