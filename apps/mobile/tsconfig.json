@@ -4,7 +4,9 @@
     "strict": true,
     "lib": ["ESNext", "DOM"],
     "paths": {
-      "@core/*": ["./../../src/core/*"]
+      "@core/*": ["./../../src/core/*"],
+      "@noble/hashes/*": ["./node_modules/@noble/hashes/*"],
+      "otpauth": ["./node_modules/otpauth"]
     }
   },
   "include": ["**/*.ts", "**/*.tsx", "../../src/core/**/*.ts"],

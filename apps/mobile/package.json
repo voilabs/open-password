@@ -56,7 +56,7 @@
     "android": "expo run:android",
     "ios": "expo run:ios",
     "i18n:import": "node scripts/import-ext-locales.cjs",
-    "test:autofill": "esbuild tests/autofill-format.test.mts --bundle --platform=node --format=esm --alias:@core=../../src/core --outfile=.expo/autofill-test.mjs --log-level=warning && node .expo/autofill-test.mjs",
+    "test:autofill": "esbuild tests/autofill-format.test.mts --bundle --platform=node --format=esm --alias:@core=../../src/core --alias:otpauth=./node_modules/otpauth/dist/otpauth.node.mjs --outfile=.expo/autofill-test.mjs --log-level=warning && node .expo/autofill-test.mjs",
     "autofill:rules": "node scripts/gen-autofill-rules.cjs",
     "i18n:check": "node scripts/i18n-check.cjs",
     "typecheck": "tsc --noEmit",
