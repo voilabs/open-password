@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "התחברות לכספת"
   },
+  "setupStepCount": {
+    "message": "שלב $1 מתוך $2"
+  },
+  "setupNext": {
+    "message": "המשך"
+  },
+  "setupBack": {
+    "message": "חזרה"
+  },
+  "setupStorageHeading": {
+    "message": "איפה הכספת שלך תישמר?"
+  },
+  "setupStorageLead": {
+    "message": "הכול מוצפן קודם במכשיר הזה. בחר איפה לשמור את הכספת המוצפנת."
+  },
+  "setupConnectLead": {
+    "message": "צור כספת חדשה או התחבר לכספת קיימת."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "בחר סיסמה ראשית"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "הזן את הסיסמה הראשית"
+  },
+  "setupPasswordLeadNew": {
+    "message": "היא פותחת את הכספת בכל מכשיר. אף אחד לא יכול לשחזר אותה בשבילך."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "הסיסמה הראשית שאיתה נוצרה הכספת."
+  },
+  "setupLinkSub": {
+    "message": "העתקה ממכשיר אחר"
+  },
   "healthTitle": {
     "message": "תקינות סיסמאות"
   },

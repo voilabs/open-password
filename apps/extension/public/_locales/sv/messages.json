@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Anslut till valv"
   },
+  "setupStepCount": {
+    "message": "Steg $1 av $2"
+  },
+  "setupNext": {
+    "message": "Fortsätt"
+  },
+  "setupBack": {
+    "message": "Tillbaka"
+  },
+  "setupStorageHeading": {
+    "message": "Var ska ditt valv ligga?"
+  },
+  "setupStorageLead": {
+    "message": "Allt krypteras först på den här enheten. Välj var det krypterade valvet sparas."
+  },
+  "setupConnectLead": {
+    "message": "Skapa ett nytt valv eller anslut till ett du redan har."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Välj ett huvudlösenord"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Ange ditt huvudlösenord"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Det låser upp valvet på alla enheter. Ingen kan återställa det åt dig."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Huvudlösenordet som valvet skapades med."
+  },
+  "setupLinkSub": {
+    "message": "Kopiera från en annan enhet"
+  },
   "healthTitle": {
     "message": "Lösenordshälsa"
   },

@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Свързване с трезор"
   },
+  "setupStepCount": {
+    "message": "Стъпка $1 от $2"
+  },
+  "setupNext": {
+    "message": "Напред"
+  },
+  "setupBack": {
+    "message": "Назад"
+  },
+  "setupStorageHeading": {
+    "message": "Къде да бъде трезорът ви?"
+  },
+  "setupStorageLead": {
+    "message": "Всичко първо се шифрова на това устройство. Изберете къде да се пази шифрованият трезор."
+  },
+  "setupConnectLead": {
+    "message": "Създайте нов трезор или се свържете със съществуващ."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Изберете главна парола"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Въведете главната парола"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Тя отключва трезора на всяко устройство. Никой не може да я възстанови вместо вас."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Главната парола, с която е създаден трезорът."
+  },
+  "setupLinkSub": {
+    "message": "Копиране от друго устройство"
+  },
   "healthTitle": {
     "message": "Сигурност на паролите"
   },

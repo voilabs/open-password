@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "اتصال به گاوصندوق"
   },
+  "setupStepCount": {
+    "message": "مرحله $1 از $2"
+  },
+  "setupNext": {
+    "message": "ادامه"
+  },
+  "setupBack": {
+    "message": "بازگشت"
+  },
+  "setupStorageHeading": {
+    "message": "گاوصندوق شما کجا نگه داشته شود؟"
+  },
+  "setupStorageLead": {
+    "message": "همه چیز ابتدا روی همین دستگاه رمزگذاری می‌شود. محل نگهداری گاوصندوق رمزگذاری‌شده را انتخاب کنید."
+  },
+  "setupConnectLead": {
+    "message": "یک گاوصندوق جدید بسازید یا به گاوصندوق موجود وصل شوید."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "یک رمز عبور اصلی انتخاب کنید"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "رمز عبور اصلی را وارد کنید"
+  },
+  "setupPasswordLeadNew": {
+    "message": "این رمز گاوصندوق را در همه دستگاه‌ها باز می‌کند. هیچ‌کس نمی‌تواند آن را برای شما بازیابی کند."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "رمز عبور اصلی‌ای که این گاوصندوق با آن ساخته شد."
+  },
+  "setupLinkSub": {
+    "message": "کپی از دستگاه دیگر"
+  },
   "healthTitle": {
     "message": "سلامت رمزهای عبور"
   },

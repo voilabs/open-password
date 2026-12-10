@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Připojit k trezoru"
   },
+  "setupStepCount": {
+    "message": "Krok $1 z $2"
+  },
+  "setupNext": {
+    "message": "Pokračovat"
+  },
+  "setupBack": {
+    "message": "Zpět"
+  },
+  "setupStorageHeading": {
+    "message": "Kde má být váš trezor?"
+  },
+  "setupStorageLead": {
+    "message": "Vše se nejprve zašifruje v tomto zařízení. Vyberte, kde bude zašifrovaný trezor uložen."
+  },
+  "setupConnectLead": {
+    "message": "Vytvořte nový trezor nebo se připojte k existujícímu."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Zvolte hlavní heslo"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Zadejte hlavní heslo"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Odemyká trezor na všech zařízeních. Nikdo ho za vás neobnoví."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Hlavní heslo, se kterým byl trezor vytvořen."
+  },
+  "setupLinkSub": {
+    "message": "Zkopírovat z jiného zařízení"
+  },
   "healthTitle": {
     "message": "Zdraví hesel"
   },

@@ -22,7 +22,7 @@
   ];
   const entryVault = { e1: 'default', e2: 'a1', e3: 'a1', e4: 'a1', e5: 'default', e6: 'a1' };
   const state = {
-    status: 'unlocked', repo: 'ada/vault', lastSync: now, autoLockMinutes: 5, clipboardClearSeconds: 30, autoSubmit: true,
+    status: q.get('status') || 'unlocked', repo: 'ada/vault', lastSync: now, autoLockMinutes: 5, clipboardClearSeconds: 30, autoSubmit: true,
     storageKind: 'github', desktopOnline: null, theme, neverSaveHosts: [],
     prefs: { loginAutofill: true, otpAutofill: true, autoCopyTotp: true, promptAutoSave: true, suggestPasswords: true, copyGeneratedPassword: true, savePasskeys: true, authPasskeys: true, showFavicons: true, keepVaultsUnlocked: true },
     vaults: [

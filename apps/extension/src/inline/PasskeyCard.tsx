@@ -8,8 +8,9 @@ import { useCallback, useEffect, useState, type FormEvent } from 'react';
 import { t } from '../shared/i18n';
 import { send, type PasskeyPrompt } from '../shared/messages';
 import { Avatar } from '../ui/brand';
+import { IconCheck, IconChevronDown } from '../ui/icons';
 import { Spinner, useTransientError } from '../ui/ui';
-import { CardHeader, DoneRow, FieldRow, MasterField, Shell, VaultPicker, btnOutline, btnPrimary, cardBox, close, groupBox, useEscape } from './common';
+import { CardHeader, CloseButton, Collapse, FieldRow, MasterField, SABER_MS, Saber, Shell, TopCard, VaultPicker, btnOutline, btnPrimary, cardBox, close, footBtn, groupBox, surface, useEscape } from './common';
 
 export function PasskeyIcon({ size = 15 }: { size?: number }): JSX.Element {
   return (
@@ -30,6 +31,8 @@ export function PasskeyCard(): JSX.Element {
   const [vaultId, setVaultId] = useState('');
   const [busy, setBusy] = useState<string | null>(null);
   const [done, setDone] = useState(false);
+  const [expanded, setExpanded] = useState(false); // giriş: diğer hesaplar listesi açık mı
+  const [chosen, setChosen] = useState<string | null>(null);
   const [err, setErr] = useTransientError();
 
   const load = useCallback((): void => {
@@ -51,8 +54,10 @@ export function PasskeyCard(): JSX.Element {
       try {
         await send('inline:passkey-respond', { action, ...(credentialId ? { credentialId } : {}), ...(vaultId ? { vaultId } : {}) });
         if (action === 'approve') {
+          setExpanded(false);
+          // Bildirim yerine kart yerinde kalır; kenarında mor ışık bir tur döner, sonra kart kapanır
           setDone(true);
-          setTimeout(() => close(false, true), 900);
+          setTimeout(() => close(false, true), SABER_MS);
         } else close(false, true);
       } catch (e) {
         setErr((e as Error).message);
@@ -84,12 +89,124 @@ export function PasskeyCard(): JSX.Element {
   const site = prompt.rpId.replace(/^www\./, '');
 
   const create = prompt.kind === 'create';
-  const title = create ? t('pkSavePrompt') : t('pkSignInTitle');
+  const title = t('pkSavePrompt');
+
+  /**
+   * Passkey ile giriş: doldurma kartı gibi üstte ortada tek satırlık hap.
+   * Birden çok hesap varsa "Diğer hesaplar" altından açılır; başka cihaz seçeneği hep altta durur.
+   */
+  function renderSignIn(): JSX.Element {
+    const p = prompt!;
+    const pill = (content: React.ReactNode): JSX.Element => (
+      <div className={`animate-in relative flex w-full items-center gap-3 rounded-full py-2 pl-2 pr-2.5 ${surface}`}>{content}</div>
+    );
+    const siteIcon = <Avatar name={site} url={p.origin} size={36} circle />;
+
+    if (p.status === 'locked') {
+      return (
+        <Shell>
+          {pill(
+            <form onSubmit={(e) => void unlock(e)} className="flex w-full items-center gap-3">
+              {siteIcon}
+              <MasterField value={pw} onChange={setPw} busy={busy === 'unlock'} placeholder={t('pkMasterPwPlaceholder')} />
+              <CloseButton onClick={fallback} />
+            </form>,
+          )}
+          {err && <p className={`animate-in rounded-full px-4 py-1.5 text-xs text-danger ${surface}`}>{err}</p>}
+        </Shell>
+      );
+    }
+
+    const first = p.accounts.find((a) => a.credentialId === chosen) ?? p.accounts[0];
+    const rest = p.accounts.filter((a) => a !== first);
+    // Alt bölüm ana kartla tek parça: solda diğer hesaplar, sağda başka cihaz; liste aynı yüzeyde açılır
+    const footer = first ? (
+      <>
+        <div className="flex items-center gap-1">
+          {rest.length > 0 && (
+            <button type="button" onClick={() => setExpanded((x) => !x)} aria-expanded={expanded} disabled={busy !== null} className={footBtn}>
+              {t('inlineOtherAccounts', rest.length)}
+              <IconChevronDown size={12} className={`transition-transform ${expanded ? 'rotate-180' : ''}`} />
+            </button>
+          )}
+          <button type="button" onClick={fallback} disabled={busy !== null} title={t('pkUseAnotherDeviceOrKey')} className={`${footBtn} ml-auto`}>
+            {t('pkUseAnotherDevice')}
+          </button>
+        </div>
+        {rest.length > 0 && (
+          <Collapse open={expanded}>
+          <div className="space-y-0.5 pt-0.5">
+            {p.accounts.map((a) => {
+              const active = a === first;
+              return (
+                <button
+                  key={a.credentialId}
+                  type="button"
+                  disabled={busy !== null}
+                  onClick={() => {
+                    setChosen(a.credentialId);
+                    void respond('approve', a.credentialId);
+                  }}
+                  className={`flex w-full items-center gap-3 rounded-full py-1.5 pl-1.5 pr-3 text-left transition hover:bg-line/[0.06] ${active ? 'bg-line/[0.05]' : ''}`}
+                >
+                  <Avatar name={a.userName || a.title} size={30} circle />
+                  <div className="min-w-0 flex-1">
+                    <div className="truncate text-[13px] font-medium text-fg">{a.userName || a.title}</div>
+                    <div className="truncate text-xs text-muted">{a.title}</div>
+                  </div>
+                  {busy === a.credentialId ? <Spinner /> : active && <IconCheck size={15} className="shrink-0 text-accent" />}
+                </button>
+              );
+            })}
+          </div>
+          </Collapse>
+        )}
+      </>
+    ) : undefined;
+    return (
+      <Shell>
+        <TopCard
+          footer={footer}
+          row={
+            <>
+              {siteIcon}
+              <div className="min-w-0 flex-1">
+                <div className="truncate font-display text-[16px] leading-tight text-fg">{site}</div>
+                <div className="truncate text-[12px] text-muted">{first ? first.userName || first.title : t('pkNoPasskeyForSite')}</div>
+              </div>
+              {first ? (
+                <button
+                  type="button"
+                  onClick={() => void respond('approve', first.credentialId)}
+                  disabled={busy !== null}
+                  className={`${btnPrimary} ${done ? 'disabled:!opacity-100' : ''}`}
+                >
+                  {done ? <IconCheck size={15} /> : busy === first.credentialId ? <Spinner /> : <PasskeyIcon />}
+                  {t('signIn')}
+                </button>
+              ) : (
+                <button type="button" onClick={fallback} disabled={busy !== null} className={btnPrimary}>
+                  {t('pkUseAnotherDevice')}
+                </button>
+              )}
+              <CloseButton onClick={fallback} />
+              {done && <Saber />}
+              <span className="sr-only" role="status">
+                {done ? t('pkSignedIn') : ''}
+              </span>
+            </>
+          }
+        />
+        {err && <p className={`animate-in rounded-full px-4 py-1.5 text-xs text-danger ${surface}`}>{err}</p>}
+      </Shell>
+    );
+  }
+
+  // Düz fonksiyon olarak çağrılır: bileşen olsaydı her çizimde yeniden kurulur, alan odağını kaybederdi
+  if (!create) return renderSignIn();
 
   let body: JSX.Element;
-  if (done) {
-    body = <DoneRow text={create ? t('pkSavedToVault') : t('pkSignedIn')} sub={site} />;
-  } else if (prompt.status === 'locked') {
+  if (prompt.status === 'locked') {
     body = (
       <form onSubmit={(e) => void unlock(e)}>
         <CardHeader title={title} sub={t('pkVaultLocked', site)} onClose={fallback} />
@@ -98,7 +215,7 @@ export function PasskeyCard(): JSX.Element {
         </div>
       </form>
     );
-  } else if (create) {
+  } else {
     body = (
       <>
         <CardHeader title={title} onClose={fallback} />
@@ -107,7 +224,7 @@ export function PasskeyCard(): JSX.Element {
             <Avatar name={site} url={prompt.origin} size={40} />
             <span className="min-w-0 flex-1">
               <span className="block text-[11px] text-muted">{t('inlineSite')}</span>
-              <span className="block truncate text-[16px] font-semibold text-fg">{prompt.rpName || site}</span>
+              <span className="block truncate font-display text-[18px] leading-tight text-fg">{prompt.rpName || site}</span>
             </span>
             <span className="text-muted">
               <PasskeyIcon size={18} />
@@ -123,38 +240,10 @@ export function PasskeyCard(): JSX.Element {
           <button type="button" onClick={fallback} disabled={busy !== null} className={btnOutline}>
             {t('pkUseAnotherDevice')}
           </button>
-          <button type="button" onClick={() => void respond('approve')} disabled={busy !== null} className={`${btnPrimary} h-10 flex-1`}>
-            {busy === 'approve' ? <Spinner /> : t('save')}
+          <button type="button" onClick={() => void respond('approve')} disabled={busy !== null} className={`${btnPrimary} h-10 flex-1 ${done ? 'disabled:!opacity-100' : ''}`}>
+            {busy === 'approve' ? done ? <IconCheck size={16} /> : <Spinner /> : t('save')}
           </button>
         </div>
-      </>
-    );
-  } else {
-    body = (
-      <>
-        <CardHeader title={title} sub={site} onClose={fallback} />
-        <div className={groupBox}>
-          {prompt.accounts.map((a) => (
-            <button
-              key={a.credentialId}
-              type="button"
-              onClick={() => void respond('approve', a.credentialId)}
-              disabled={busy !== null}
-              className="op-shape flex w-full items-center gap-3 rounded-full bg-line/[0.05] py-2 pl-2 pr-4 text-left transition-colors hover:bg-line/[0.09] disabled:opacity-60"
-            >
-              <Avatar name={a.userName || a.title} size={32} circle />
-              <div className="min-w-0 flex-1">
-                <div className="truncate text-[13px] font-medium text-fg">{a.userName || a.title}</div>
-                <div className="truncate text-[12px] text-muted">{a.title}</div>
-              </div>
-              {busy === a.credentialId ? <Spinner /> : <span className="text-muted"><PasskeyIcon /></span>}
-            </button>
-          ))}
-          {prompt.accounts.length === 0 && <p className="rounded-full bg-line/[0.05] px-5 py-3 text-[12px] text-muted">{t('pkNoPasskeyForSite')}</p>}
-        </div>
-        <button type="button" onClick={fallback} disabled={busy !== null} className={`mt-3 w-full ${btnOutline}`}>
-          {t('pkUseAnotherDeviceOrKey')}
-        </button>
       </>
     );
   }
@@ -164,6 +253,10 @@ export function PasskeyCard(): JSX.Element {
       <div className={cardBox}>
         {body}
         {err && <p className="mt-2 px-2 text-[12px] text-danger">{err}</p>}
+        {done && <Saber />}
+        <span className="sr-only" role="status">
+          {done ? t('pkSavedToVault') : ''}
+        </span>
       </div>
     </Shell>
   );

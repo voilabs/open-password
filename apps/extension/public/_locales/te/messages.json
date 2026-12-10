@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "వాల్ట్‌కు కనెక్ట్ అవ్వు"
   },
+  "setupStepCount": {
+    "message": "దశ $1/$2"
+  },
+  "setupNext": {
+    "message": "కొనసాగించు"
+  },
+  "setupBack": {
+    "message": "వెనుకకు"
+  },
+  "setupStorageHeading": {
+    "message": "మీ వాల్ట్ ఎక్కడ ఉండాలి?"
+  },
+  "setupStorageLead": {
+    "message": "అన్నీ ముందుగా ఈ పరికరంలోనే ఎన్‌క్రిప్ట్ అవుతాయి. ఎన్‌క్రిప్ట్ చేసిన వాల్ట్ ఎక్కడ ఉంచాలో ఎంచుకోండి."
+  },
+  "setupConnectLead": {
+    "message": "కొత్త వాల్ట్ సృష్టించండి లేదా ఉన్న వాల్ట్‌కు కనెక్ట్ అవ్వండి."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "మాస్టర్ పాస్‌వర్డ్ ఎంచుకోండి"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "మాస్టర్ పాస్‌వర్డ్ నమోదు చేయండి"
+  },
+  "setupPasswordLeadNew": {
+    "message": "ఇది ప్రతి పరికరంలో మీ వాల్ట్‌ను తెరుస్తుంది. దీన్ని మీ కోసం ఎవరూ తిరిగి పొందలేరు."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "ఈ వాల్ట్ సృష్టించిన మాస్టర్ పాస్‌వర్డ్."
+  },
+  "setupLinkSub": {
+    "message": "మరో పరికరం నుండి కాపీ చేయండి"
+  },
   "healthTitle": {
     "message": "పాస్‌వర్డ్ ఆరోగ్యం"
   },

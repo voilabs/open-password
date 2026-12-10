@@ -85,7 +85,7 @@ export function EmptyVaultWizard({
           ))}
         </div>
 
-        <h2 className="mt-5 text-[20px] font-semibold tracking-tight text-danger">{t('emptyVaultTitle')}</h2>
+        <h2 className="mt-5 text-[20px] font-display leading-tight text-danger">{t('emptyVaultTitle')}</h2>
 
         {step === 0 && (
           <div className="mt-3 space-y-3 text-[13px] leading-relaxed">

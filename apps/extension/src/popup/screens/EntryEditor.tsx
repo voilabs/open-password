@@ -140,12 +140,12 @@ export function EntryEditor({
           placeholder={t('editorTitlePlaceholder')}
           required
           autoFocus={!entry}
-          className="min-w-0 flex-1 bg-transparent text-[18px] font-semibold tracking-tight outline-none placeholder:text-muted/60"
+          className="min-w-0 flex-1 bg-transparent font-display text-[20px] leading-tight outline-none placeholder:text-muted/60"
         />
         <IconButton
           label={input.favorite ? t('editorRemoveFavorite') : t('editorAddFavorite')}
           onClick={() => set('favorite', !input.favorite)}
-          className={input.favorite ? '!text-amber-400' : ''}
+          className={input.favorite ? '!text-warn' : ''}
         >
           <IconStar filled={input.favorite} size={17} />
         </IconButton>

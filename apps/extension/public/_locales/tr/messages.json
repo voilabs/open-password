@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Kasaya bağlan"
   },
+  "setupStepCount": {
+    "message": "Adım $1 / $2"
+  },
+  "setupNext": {
+    "message": "Devam"
+  },
+  "setupBack": {
+    "message": "Geri"
+  },
+  "setupStorageHeading": {
+    "message": "Kasan nerede dursun?"
+  },
+  "setupStorageLead": {
+    "message": "Her şey önce bu cihazda şifrelenir. Şifreli kasanın nerede saklanacağını seç."
+  },
+  "setupConnectLead": {
+    "message": "Yeni bir kasa başlat ya da mevcut kasana bağlan."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Master password belirle"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Master password gir"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Kasanı her cihazda bu şifre açar. Kimse senin yerine kurtaramaz."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Bu kasayı oluştururken kullandığın master password."
+  },
+  "setupLinkSub": {
+    "message": "Başka cihazdan aktar"
+  },
   "healthTitle": {
     "message": "Şifre sağlığı"
   },

@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Σύνδεση σε θησαυροφυλάκιο"
   },
+  "setupStepCount": {
+    "message": "Βήμα $1 από $2"
+  },
+  "setupNext": {
+    "message": "Συνέχεια"
+  },
+  "setupBack": {
+    "message": "Πίσω"
+  },
+  "setupStorageHeading": {
+    "message": "Πού θα βρίσκεται το θησαυροφυλάκιό σας;"
+  },
+  "setupStorageLead": {
+    "message": "Όλα κρυπτογραφούνται πρώτα σε αυτή τη συσκευή. Επιλέξτε πού θα φυλάσσεται το κρυπτογραφημένο θησαυροφυλάκιο."
+  },
+  "setupConnectLead": {
+    "message": "Δημιουργήστε νέο θησαυροφυλάκιο ή συνδεθείτε σε υπάρχον."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Ορίστε κύριο κωδικό"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Εισαγάγετε τον κύριο κωδικό"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Ξεκλειδώνει το θησαυροφυλάκιο σε κάθε συσκευή. Κανείς δεν μπορεί να τον ανακτήσει για εσάς."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Ο κύριος κωδικός με τον οποίο δημιουργήθηκε αυτό το θησαυροφυλάκιο."
+  },
+  "setupLinkSub": {
+    "message": "Αντιγραφή από άλλη συσκευή"
+  },
   "healthTitle": {
     "message": "Υγεία κωδικών"
   },

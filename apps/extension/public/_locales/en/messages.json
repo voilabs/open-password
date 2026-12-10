@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Connect to vault"
   },
+  "setupStepCount": {
+    "message": "Step $1 of $2"
+  },
+  "setupNext": {
+    "message": "Continue"
+  },
+  "setupBack": {
+    "message": "Back"
+  },
+  "setupStorageHeading": {
+    "message": "Where should your vault live?"
+  },
+  "setupStorageLead": {
+    "message": "Everything is encrypted on this device first. Choose where the encrypted vault is kept."
+  },
+  "setupConnectLead": {
+    "message": "Start a new vault or connect to one you already have."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Choose a master password"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Enter your master password"
+  },
+  "setupPasswordLeadNew": {
+    "message": "It unlocks your vault on every device. No one can recover it for you."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Use the master password this vault was created with."
+  },
+  "setupLinkSub": {
+    "message": "Copy from another device"
+  },
   "healthTitle": {
     "message": "Password health"
   },

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tasarım stüdyosu</title>
+    <!--
+      Yalnızca geliştirme: eklentinin bütün ekranlarını ve kartlarını tek tek tetikler,
+      animasyonlarını yeniden oynatır, yavaşlatır, durdurup kare kare inceler.
+      Çalıştırma: npx vite --config dev/vite.config.ts → http://localhost:5174/dev/studio.html
+      Kaynak dosyalar değişince Vite (HMR) sahneyi kendiliğinden günceller.
+    -->
+    <link rel="stylesheet" href="/dev/studio.css" />
+  </head>
+  <body>
+    <aside id="nav">
+      <header>
+        <b>Tasarım stüdyosu</b>
+        <input id="filter" placeholder="Ara…  ( / )" autocomplete="off" />
+      </header>
+      <nav id="list"></nav>
+      <footer>
+        <kbd>↑</kbd><kbd>↓</kbd> seç · <kbd>R</kbd> tekrar · <kbd>Space</kbd> durdur<br />
+        <kbd>1</kbd>–<kbd>5</kbd> hız · <kbd>T</kbd> tema · <kbd>L</kbd> dil · <kbd>B</kbd> zemin
+      </footer>
+    </aside>
+
+    <main>
+      <div id="bar">
+        <div class="title"><span id="group"></span><strong id="name"></strong></div>
+        <div class="tools">
+          <button id="replay" title="Tekrar oynat (R)">↻ Tekrar</button>
+          <button id="pause" title="Durdur / devam (Space)">❚❚</button>
+          <div class="seg" id="speed"></div>
+          <div class="seg" id="theme"></div>
+          <div class="seg" id="lang"></div>
+          <div class="seg" id="bg"></div>
+          <button id="open" title="Yeni sekmede aç">↗</button>
+        </div>
+      </div>
+
+      <div id="stage"><div id="frame-wrap"><iframe id="frame"></iframe></div></div>
+
+    </main>
+
+    <script type="module" src="/dev/studio.js"></script>
+  </body>
+</html>

@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Connecta't a la caixa forta"
   },
+  "setupStepCount": {
+    "message": "Pas $1 de $2"
+  },
+  "setupNext": {
+    "message": "Continua"
+  },
+  "setupBack": {
+    "message": "Enrere"
+  },
+  "setupStorageHeading": {
+    "message": "On vols guardar la caixa forta?"
+  },
+  "setupStorageLead": {
+    "message": "Tot es xifra primer en aquest dispositiu. Tria on es guarda la caixa forta xifrada."
+  },
+  "setupConnectLead": {
+    "message": "Crea una caixa forta nova o connecta’t a una que ja tinguis."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Tria una contrasenya mestra"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Introdueix la contrasenya mestra"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Desbloqueja la caixa forta a tots els dispositius. Ningú no la pot recuperar per tu."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "La contrasenya mestra amb què es va crear aquesta caixa forta."
+  },
+  "setupLinkSub": {
+    "message": "Copia des d’un altre dispositiu"
+  },
   "healthTitle": {
     "message": "Salut de les contrasenyes"
   },

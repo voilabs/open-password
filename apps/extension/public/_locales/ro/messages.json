@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Conectează-te la seif"
   },
+  "setupStepCount": {
+    "message": "Pasul $1 din $2"
+  },
+  "setupNext": {
+    "message": "Continuă"
+  },
+  "setupBack": {
+    "message": "Înapoi"
+  },
+  "setupStorageHeading": {
+    "message": "Unde să stea seiful tău?"
+  },
+  "setupStorageLead": {
+    "message": "Totul este criptat mai întâi pe acest dispozitiv. Alege unde se păstrează seiful criptat."
+  },
+  "setupConnectLead": {
+    "message": "Creează un seif nou sau conectează-te la unul existent."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Alege o parolă principală"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Introdu parola principală"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Ea deblochează seiful pe fiecare dispozitiv. Nimeni nu o poate recupera în locul tău."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Parola principală cu care a fost creat acest seif."
+  },
+  "setupLinkSub": {
+    "message": "Copiază de pe alt dispozitiv"
+  },
   "healthTitle": {
     "message": "Sănătatea parolelor"
   },

@@ -17,17 +17,17 @@ export function HealthScreen({
   onClose: () => void;
 }): JSX.Element {
   const report = useMemo(() => analyzeVaultHealth(entries), [entries]);
-  const tone = report.score >= 80 ? 'text-ok' : report.score >= 50 ? 'text-amber-500' : 'text-danger';
+  const tone = report.score >= 80 ? 'text-ok' : report.score >= 50 ? 'text-warn' : 'text-danger';
 
   return (
     <div className="flex h-full flex-col">
       <div className="flex items-center justify-between border-b hairline px-5 py-4">
         <div>
-          <h2 className="text-[18px] font-semibold tracking-tight">{t('healthTitle')}</h2>
+          <h2 className="text-[18px] font-display leading-tight">{t('healthTitle')}</h2>
           <p className="text-[12px] text-muted">{t('healthAnalyzedCount', report.totalWithPassword)}</p>
         </div>
         <div className="flex items-center gap-3">
-          <div className={`text-[22px] font-bold tabular-nums ${tone}`}>{report.score}/100</div>
+          <div className={`font-display text-[26px] leading-none tabular-nums ${tone}`}>{report.score}/100</div>
           <Button variant="secondary" onClick={onClose}>
             {t('close')}
           </Button>

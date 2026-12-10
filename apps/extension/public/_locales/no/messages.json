@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Koble til hvelv"
   },
+  "setupStepCount": {
+    "message": "Trinn $1 av $2"
+  },
+  "setupNext": {
+    "message": "Fortsett"
+  },
+  "setupBack": {
+    "message": "Tilbake"
+  },
+  "setupStorageHeading": {
+    "message": "Hvor skal hvelvet ditt ligge?"
+  },
+  "setupStorageLead": {
+    "message": "Alt krypteres først på denne enheten. Velg hvor det krypterte hvelvet lagres."
+  },
+  "setupConnectLead": {
+    "message": "Opprett et nytt hvelv eller koble til et du allerede har."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Velg et hovedpassord"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Skriv inn hovedpassordet"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Det låser opp hvelvet på alle enheter. Ingen kan gjenopprette det for deg."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Hovedpassordet hvelvet ble opprettet med."
+  },
+  "setupLinkSub": {
+    "message": "Kopier fra en annen enhet"
+  },
   "healthTitle": {
     "message": "Passordhelse"
   },

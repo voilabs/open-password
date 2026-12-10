@@ -34,7 +34,8 @@ export function useEscape(onEsc: () => void): void {
   }, [onEsc]);
 }
 
-export const surface = 'border hairline bg-elevated shadow-[0_4px_12px_-2px_rgb(0_0_0/0.28)] ';
+// Kart: düz kart yüzeyi + ince çizgi; sayfadan ayrılması için yalnızca kısa, yumuşak bir gölge
+export const surface = 'border hairline bg-elevated shadow-[0_10px_28px_-14px_rgb(0_0_0/0.35)] ';
 
 export function CloseButton({ onClick }: { onClick: () => void }): JSX.Element {
   return (
@@ -43,7 +44,7 @@ export function CloseButton({ onClick }: { onClick: () => void }): JSX.Element {
       aria-label={t('close')}
       title={t('closeWithEsc')}
       onClick={onClick}
-      className="grid h-8 w-8 shrink-0 place-items-center rounded-lg text-muted transition-[color,background-color,border-color,box-shadow,transform,opacity] duration-200 ease-spring hover:bg-line/[0.08] hover:text-fg active:scale-90"
+      className="grid h-8 w-8 shrink-0 place-items-center rounded-lg text-muted transition-[color,background-color,border-color,box-shadow,transform,opacity] duration-200 ease-spring hover:bg-surface hover:text-fg active:scale-95"
     >
       <IconX size={16} />
     </button>
@@ -65,9 +66,9 @@ export function Shell({ children }: { children: React.ReactNode }): JSX.Element 
 // ---------------------------------------------------------------------------
 
 export const btnPrimary =
-  'btn-primary inline-flex h-9 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap px-5 text-[13px] font-medium transition-transform duration-200 active:scale-95 disabled:opacity-40';
+  'btn-primary inline-flex h-9 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap px-5 text-[13px] font-medium active:scale-[.98] disabled:opacity-40';
 export const btnGhost =
-  'inline-flex h-9 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap bg-line/[0.06] px-4 text-[13px] font-medium text-fg transition-colors hover:bg-line/[0.1] disabled:opacity-40';
+  'inline-flex h-9 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap bg-line/[0.07] px-4 text-[13px] font-medium text-fg transition-colors hover:bg-line/[0.12] disabled:opacity-40';
 export const btnText =
   'inline-flex h-9 shrink-0 items-center whitespace-nowrap px-3 text-[12px] text-muted transition-colors hover:bg-line/[0.05] hover:text-fg';
 
@@ -77,7 +78,7 @@ export function CardHead({ icon, title, sub, onClose }: { icon: React.ReactNode;
     <div className="flex items-center gap-3 p-1">
       <div className="shrink-0">{icon}</div>
       <div className="min-w-0 flex-1">
-        <div className="truncate text-[14px] font-medium leading-tight text-fg">{title}</div>
+        <div className="truncate font-display text-[16px] leading-tight text-fg">{title}</div>
         {sub && <div className="mt-0.5 truncate text-[12px] text-muted">{sub}</div>}
       </div>
       {onClose && <CloseButton onClick={onClose} />}
@@ -105,7 +106,7 @@ export function MasterField({
   onEnter?: () => void;
 }): JSX.Element {
   return (
-    <div className="flex h-10 min-w-0 flex-1 items-center rounded-full bg-line/[0.06] pl-4 pr-1 transition-shadow focus-within:ring-2 focus-within:ring-accent/40">
+    <div className="flex h-10 min-w-0 flex-1 items-center rounded-full bg-line/[0.06] pl-4 pr-1 transition-shadow focus-within:ring-2 focus-within:ring-accent">
       <input
         type="password"
         value={value}
@@ -121,7 +122,7 @@ export function MasterField({
           type="submit"
           disabled={!value || busy}
           aria-label={t('unlock')}
-          className="grid h-8 w-8 shrink-0 place-items-center text-muted transition-colors enabled:bg-accent enabled:text-white disabled:opacity-60"
+          className="grid h-8 w-8 shrink-0 place-items-center text-muted transition-colors enabled:bg-accent enabled:text-accentInk enabled:hover:bg-accentHi disabled:opacity-60"
         >
           {busy ? <Spinner /> : <IconArrowLeft size={15} className="rotate-180" />}
         </button>
@@ -130,20 +131,106 @@ export function MasterField({
   );
 }
 
-/** Başarı satırı (yeşil onay + metin). */
-export function DoneRow({ text, sub }: { text: string; sub?: string }): JSX.Element {
+/**
+ * Üstte ortada çıkan tek parça kart (doldurma, passkey ile giriş): üstte hap biçimli ana satır,
+ * gerekirse altında ince bir çizgiyle ayrılmış alt bölüm (diğer hesaplar, başka cihaz…).
+ * Tek satırken tam hap görünür; alt bölüm açıldıkça kart aşağı doğru uzar.
+ */
+export function TopCard({ row, footer }: { row: React.ReactNode; footer?: React.ReactNode }): JSX.Element {
   return (
-    <div className="animate-in flex items-center gap-3 p-1">
-      <div className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-ok/15 text-ok">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
-      </div>
-      <div className="min-w-0">
-        <div className="text-[14px] font-medium text-fg">{text}</div>
-        {sub && <div className="text-[12px] text-muted">{sub}</div>}
-      </div>
+    <div className={`animate-in relative w-full rounded-[26px] ${surface}`}>
+      {/* rounded-[inherit]: içteki onay ışığı kartın köşesini izlesin */}
+      <div className="flex items-center gap-3 rounded-[inherit] py-2 pl-2 pr-2.5">{row}</div>
+      {footer && <div className="mx-1.5 border-t hairline px-0 pb-1.5 pt-1">{footer}</div>}
     </div>
   );
 }
+
+/**
+ * Açılır bölüm: yüksekliği tak diye değişmez, ölçülen yükseklik ile 0 arasında yumuşakça kayar.
+ * Açılış bitince yükseklik "auto"ya döner (içerik değişirse kendiliğinden uyar).
+ * Kapalıyken içerik DOM'da kalır ama erişilemez (inert), böylece kapanış da canlandırılabilir.
+ * Kartın iframe'i her karede bu yüksekliği izler (useReportHeight).
+ */
+export function Collapse({ open, children }: { open: boolean; children: React.ReactNode }): JSX.Element {
+  const ref = useRef<HTMLDivElement>(null);
+  const first = useRef(true);
+  useLayoutEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    // React 18 inert özelliğini tanımıyor; doğrudan DOM'a yazılır
+    el.toggleAttribute('inert', !open);
+    if (first.current) {
+      first.current = false;
+      el.style.height = open ? 'auto' : '0px';
+      return;
+    }
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const target = open ? el.scrollHeight : 0;
+    if (reduce) {
+      el.style.height = open ? 'auto' : '0px';
+      return;
+    }
+    // Başlangıç: şu anki gerçek yükseklik (auto ise piksele çevrilir), sonra hedefe geçiş
+    el.style.height = `${el.getBoundingClientRect().height}px`;
+    void el.offsetHeight;
+    el.style.height = `${target}px`;
+    const end = (e: TransitionEvent): void => {
+      if (e.target === el && e.propertyName === 'height' && open) el.style.height = 'auto';
+    };
+    el.addEventListener('transitionend', end);
+    return () => el.removeEventListener('transitionend', end);
+  }, [open]);
+  return (
+    <div
+      ref={ref}
+      aria-hidden={!open}
+      className={`overflow-hidden transition-[height,opacity] duration-300 ease-spring ${open ? 'opacity-100' : 'opacity-0'}`}
+    >
+      {children}
+    </div>
+  );
+}
+
+/** Kartın alt bölümündeki küçük metin düğmesi. */
+export const footBtn =
+  'flex h-8 items-center gap-1 rounded-full px-3 text-[12px] font-medium text-muted transition-colors hover:bg-line/[0.05] hover:text-fg disabled:opacity-50';
+
+/**
+ * Onay çizgisi: kartın kenarında bir tur çizilen ince mor çizgi. Kart kabının (relative, yuvarlak) içine konur;
+ * köşe yarıçapını kabın kendisinden okur, böylece hap ve kart biçimlerinde aynı kenarı izler.
+ */
+export function Saber(): JSX.Element {
+  const ref = useRef<SVGSVGElement>(null);
+  const [r, setR] = useState(24);
+  useLayoutEffect(() => {
+    const host = ref.current?.parentElement;
+    if (host) setR(parseFloat(getComputedStyle(host).borderTopLeftRadius) || 24);
+  }, []);
+  return (
+    <svg ref={ref} className="op-trace" aria-hidden="true">
+      <defs>
+        <filter id="op-trace-blur" x="-20%" y="-50%" width="140%" height="200%">
+          <feGaussianBlur stdDeviation="5" />
+        </filter>
+        <filter id="op-trace-shine" x="-20%" y="-50%" width="140%" height="200%">
+          <feGaussianBlur stdDeviation="2.5" result="b" />
+          <feMerge>
+            <feMergeNode in="b" />
+            <feMergeNode in="SourceGraphic" />
+          </feMerge>
+        </filter>
+      </defs>
+      {/* Çizgiler kenarın tam üstünde: yarısı içte yarısı dışta. Alttan üste: hale · çizgi · parlak uç */}
+      <rect className="glow" x="0" y="0" width="100%" height="100%" rx={r} ry={r} pathLength={1} filter="url(#op-trace-blur)" />
+      <rect className="line" x="0" y="0" width="100%" height="100%" rx={r} ry={r} pathLength={1} />
+      <rect className="head" x="0" y="0" width="100%" height="100%" rx={r} ry={r} pathLength={1} filter="url(#op-trace-shine)" />
+    </svg>
+  );
+}
+
+/** Çizgi çizilip kart kapanana kadar geçen süre (ms). */
+export const SABER_MS = 1900;
 
 // ---------------------------------------------------------------------------
 // Kaydetme kartı düzeni: başlık (logo · başlık · yuvarlak düğmeler) → alan kutusu → alt düğmeler
@@ -158,7 +245,7 @@ export const rowPill = 'op-shape rounded-full bg-line/[0.07]';
 export const roundBtn =
   'grid h-8 w-8 shrink-0 place-items-center rounded-full bg-line/[0.07] text-muted transition-colors hover:bg-line/[0.12] hover:text-fg';
 export const btnOutline =
-  'inline-flex h-10 shrink-0 items-center justify-center whitespace-nowrap border border-line/20 px-4 text-[13px] font-medium text-fg transition-colors hover:bg-line/[0.06] disabled:opacity-40';
+  'inline-flex h-10 shrink-0 items-center justify-center whitespace-nowrap bg-line/[0.07] px-4 text-[13px] font-medium text-fg transition-colors hover:bg-line/[0.12] disabled:opacity-40';
 
 /** Kart başlığı: marka · başlık (+ alt satır) · ek düğmeler · kapat. */
 export function CardHeader({
@@ -176,7 +263,7 @@ export function CardHeader({
     <div className="flex items-center gap-2.5 px-1 pb-3">
       <Logo size={20} />
       <div className="min-w-0 flex-1">
-        <div className="truncate text-[15px] font-semibold leading-tight text-fg">{title}</div>
+        <div className="truncate font-display text-[18px] leading-tight text-fg">{title}</div>
         {sub && <div className="mt-0.5 truncate text-[12px] text-muted">{sub}</div>}
       </div>
       {actions}
@@ -259,7 +346,7 @@ export function VaultPicker({
                   setOpen(false);
                 }}
                 className={`flex h-9 w-full items-center gap-2.5 px-3 text-left text-[13px] text-fg transition-colors ${
-                  sel ? 'bg-accent/[0.14]' : 'hover:bg-line/[0.06]'
+                  sel ? 'bg-accentMuted/60' : 'hover:bg-line/[0.06]'
                 }`}
               >
                 <span className={`h-2 w-2 shrink-0 rounded-full ${vaultDot(i)}`} aria-hidden />

@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "व्हॉल्टशी जोडा"
   },
+  "setupStepCount": {
+    "message": "पायरी $1/$2"
+  },
+  "setupNext": {
+    "message": "पुढे"
+  },
+  "setupBack": {
+    "message": "मागे"
+  },
+  "setupStorageHeading": {
+    "message": "तुमचा व्हॉल्ट कुठे ठेवायचा?"
+  },
+  "setupStorageLead": {
+    "message": "सर्व काही आधी याच डिव्हाइसवर एन्क्रिप्ट होते. एन्क्रिप्ट केलेला व्हॉल्ट कुठे ठेवायचा ते निवडा."
+  },
+  "setupConnectLead": {
+    "message": "नवीन व्हॉल्ट तयार करा किंवा असलेल्या व्हॉल्टशी जोडा."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "मास्टर पासवर्ड निवडा"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "मास्टर पासवर्ड टाका"
+  },
+  "setupPasswordLeadNew": {
+    "message": "तो प्रत्येक डिव्हाइसवर तुमचा व्हॉल्ट उघडतो. तो कोणीही तुमच्यासाठी परत मिळवू शकत नाही."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "हा व्हॉल्ट ज्या मास्टर पासवर्डने तयार केला तो."
+  },
+  "setupLinkSub": {
+    "message": "दुसऱ्या डिव्हाइसवरून कॉपी करा"
+  },
   "healthTitle": {
     "message": "पासवर्ड आरोग्य"
   },

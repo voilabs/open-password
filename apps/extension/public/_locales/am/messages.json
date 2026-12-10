@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "ከካዝና ጋር ተገናኝ"
   },
+  "setupStepCount": {
+    "message": "ደረጃ $1 ከ$2"
+  },
+  "setupNext": {
+    "message": "ቀጥል"
+  },
+  "setupBack": {
+    "message": "ተመለስ"
+  },
+  "setupStorageHeading": {
+    "message": "ካዝናዎ የት ይቀመጥ?"
+  },
+  "setupStorageLead": {
+    "message": "ሁሉም ነገር መጀመሪያ በዚህ መሣሪያ ላይ ይመሰጠራል። የተመሰጠረው ካዝና የት እንደሚቀመጥ ይምረጡ።"
+  },
+  "setupConnectLead": {
+    "message": "አዲስ ካዝና ይፍጠሩ ወይም ካለ ካዝና ጋር ይገናኙ።"
+  },
+  "setupPasswordHeadingNew": {
+    "message": "ዋና የይለፍ ቃል ይምረጡ"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "ዋና የይለፍ ቃል ያስገቡ"
+  },
+  "setupPasswordLeadNew": {
+    "message": "በእያንዳንዱ መሣሪያ ላይ ካዝናዎን ይከፍታል። ማንም ሊመልስልዎ አይችልም።"
+  },
+  "setupPasswordLeadExisting": {
+    "message": "ይህ ካዝና የተፈጠረበት ዋና የይለፍ ቃል።"
+  },
+  "setupLinkSub": {
+    "message": "ከሌላ መሣሪያ ቅዳ"
+  },
   "healthTitle": {
     "message": "የይለፍ ቃል ጤና"
   },

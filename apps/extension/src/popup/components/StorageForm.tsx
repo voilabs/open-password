@@ -221,7 +221,7 @@ export function StoragePicker({
           onClick={() => onChange(o.kind)}
           aria-pressed={value === o.kind}
           className={`relative flex items-center gap-2.5 rounded-2xl border p-2.5 text-left transition ${
-            value === o.kind ? 'metal ring-1 ring-accent/40' : 'hairline hover:bg-line/[0.04]'
+            value === o.kind ? 'border-accent bg-accent/[0.08]' : 'hairline hover:bg-line/[0.04]'
           }`}
         >
           <span className={value === o.kind ? 'text-fg' : 'text-muted'}>{o.icon}</span>

@@ -26,10 +26,10 @@ export function useTransientError(ms = 5000): [string, (msg: string) => void] {
 type Variant = 'primary' | 'secondary' | 'ghost' | 'danger';
 
 const VARIANTS: Record<Variant, string> = {
-  primary: 'btn-primary hover:brightness-110 disabled:opacity-50',
-  secondary: 'metal text-fg hover:brightness-[1.03] disabled:opacity-40',
-  ghost: 'text-muted hover:bg-line/[0.07] hover:text-fg disabled:opacity-30',
-  danger: 'bg-danger/10 text-danger hover:bg-danger/20',
+  primary: 'btn-primary disabled:opacity-45',
+  secondary: 'bg-surface text-fg hover:bg-surface2 disabled:opacity-40',
+  ghost: 'text-muted hover:bg-surface hover:text-fg disabled:opacity-30',
+  danger: 'bg-danger/10 text-danger hover:bg-danger/15',
 };
 
 export function Button({
@@ -40,7 +40,7 @@ export function Button({
   return (
     <button
       type="button"
-      className={`inline-flex items-center justify-center gap-1.5 rounded-xl px-3.5 py-2 text-[13px] font-semibold transition-[color,background-color,border-color,box-shadow,transform,opacity] duration-200 ease-spring active:scale-[.97] disabled:cursor-not-allowed ${VARIANTS[variant]} ${className}`}
+      className={`inline-flex min-h-9 items-center justify-center gap-1.5 rounded-xl px-4 py-2 text-[13px] font-medium transition-[color,background-color,border-color,transform,opacity] duration-150 ease-spring active:scale-[.98] disabled:cursor-not-allowed ${VARIANTS[variant]} ${className}`}
       {...props}
     />
   );
@@ -56,7 +56,7 @@ export function IconButton({
       type="button"
       title={label}
       aria-label={label}
-      className={`grid h-8 w-8 place-items-center rounded-xl text-muted transition-[color,background-color,border-color,box-shadow,transform,opacity] duration-200 ease-spring hover:bg-line/[0.08] hover:text-fg active:scale-90 disabled:opacity-30 ${className}`}
+      className={`grid h-8 w-8 place-items-center rounded-xl text-muted transition-[color,background-color,border-color,box-shadow,transform,opacity] duration-200 ease-spring hover:bg-surface hover:text-fg active:scale-95 disabled:opacity-30 ${className}`}
       {...props}
     />
   );
@@ -75,7 +75,7 @@ export function Field({ label, hint, children }: { label: string; hint?: string;
 }
 
 export const inputClass =
-  'w-full rounded-xl border hairline bg-line/[0.035] px-3 py-2 text-[13px] text-fg placeholder:text-muted/70 outline-none transition-[color,background-color,border-color,box-shadow,transform,opacity] duration-200 ease-spring hover:border-line/20 focus:border-accent/60 focus:bg-elevated focus:shadow-soft focus:ring-4 focus:ring-accent/15';
+  'w-full rounded-xl border hairline bg-elevated px-3.5 py-2 text-[13px] text-fg placeholder:text-muted/70 outline-none transition-[color,background-color,border-color] duration-150 ease-spring hover:border-line/30 focus:border-accent';
 
 export function Input({ className = '', ...props }: InputHTMLAttributes<HTMLInputElement>): JSX.Element {
   return <input className={`${inputClass} ${className}`} {...props} />;
@@ -268,7 +268,7 @@ export function Select<T extends string | number>({
         className={
           renderTrigger
             ? 'flex w-full items-center text-left outline-none disabled:opacity-40'
-            : `flex ${fullWidth ? 'w-full' : 'min-w-[160px]'} items-center justify-between gap-2 rounded-xl border hairline bg-surface px-3.5 py-2 text-[13px] text-fg outline-none transition hover:border-line/20 focus:border-accent disabled:opacity-40`
+            : `flex ${fullWidth ? 'w-full' : 'min-w-[160px]'} items-center justify-between gap-2 rounded-xl border hairline bg-elevated px-3.5 py-2 text-[13px] text-fg outline-none transition hover:border-line/30 focus:border-accent disabled:opacity-40`
         }
       >
         {renderTrigger ? (
@@ -306,7 +306,7 @@ export function Select<T extends string | number>({
                       onChange(o.value);
                     }}
                     className={`flex w-full items-center justify-between gap-2 rounded-xl px-2.5 py-1.5 text-left transition ${
-                      active ? 'bg-line/[0.08] font-medium text-fg' : 'hover:bg-line/[0.06]'
+                      active ? 'bg-surface font-medium text-fg' : 'hover:bg-surface/70'
                     }`}
                   >
                     <span className="truncate">{o.label}</span>
@@ -347,11 +347,11 @@ export function Switch({
         onChange(!checked);
       }}
       className={`relative h-5 w-9 shrink-0 rounded-full transition-colors duration-300 ease-spring disabled:opacity-40 ${
-        checked ? 'btn-primary' : 'bg-line/20'
+        checked ? 'bg-accent' : 'bg-surface2'
       }`}
     >
       <span
-        className={`absolute top-[3px] h-[14px] w-[14px] rounded-full bg-white shadow-sm transition-[color,background-color,border-color,box-shadow,transform,opacity] duration-300 ease-spring ${
+        className={`absolute top-[3px] h-[14px] w-[14px] rounded-full bg-accentInk transition-[left] duration-200 ease-spring ${
           checked ? 'left-[19px]' : 'left-[3px]'
         }`}
       />
@@ -373,9 +373,9 @@ export function PaneHeader({
 }): JSX.Element {
   return (
     <div className="flex items-center gap-3 border-b hairline px-5 py-4">
-      {icon && <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl metal text-fg">{icon}</div>}
+      {icon && <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-surface text-fg">{icon}</div>}
       <div className="min-w-0 flex-1">
-        <h2 className="truncate text-[17px] font-semibold tracking-tight">{title}</h2>
+        <h2 className="truncate font-display text-[20px] leading-tight">{title}</h2>
         {subtitle && <p className="truncate text-[12px] text-muted">{subtitle}</p>}
       </div>
       {actions && <div className="flex shrink-0 items-center gap-1">{actions}</div>}
@@ -565,14 +565,14 @@ export function Modal({
  * Şifre gücü: anahtar dişi gibi kertikli 4 parça. Ürünün imza detayı; yalnızca şifre gücünde kullanılır.
  */
 export function KeyStrength({ level, label, meta }: { level: 0 | 1 | 2 | 3 | 4; label: string; meta?: ReactNode }): JSX.Element {
-  const tone = level >= 3 ? 'bg-ok/80' : level === 2 ? 'bg-amber-500/80' : 'bg-danger/80';
+  const tone = level >= 4 ? 'bg-accent' : level === 3 ? 'bg-accentHi' : level === 2 ? 'bg-warn' : 'bg-danger';
   return (
     <div className="flex items-center gap-2" role="meter" aria-valuemin={0} aria-valuemax={4} aria-valuenow={level} aria-label={t('passwordStrengthAria', label)}>
       <div className="flex flex-1 gap-1">
         {[1, 2, 3, 4].map((n) => (
           <span
             key={n}
-            className={`h-1 flex-1 rounded-full transition-colors duration-200 ${n <= level ? tone : 'bg-line/10'}`}
+            className={`h-1 flex-1 rounded-full transition-colors duration-200 ${n <= level ? tone : 'bg-surface2'}`}
           />
         ))}
       </div>

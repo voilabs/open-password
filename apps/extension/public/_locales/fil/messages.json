@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Kumonekta sa vault"
   },
+  "setupStepCount": {
+    "message": "Hakbang $1 sa $2"
+  },
+  "setupNext": {
+    "message": "Magpatuloy"
+  },
+  "setupBack": {
+    "message": "Bumalik"
+  },
+  "setupStorageHeading": {
+    "message": "Saan ilalagay ang vault mo?"
+  },
+  "setupStorageLead": {
+    "message": "Lahat ay ini-encrypt muna sa device na ito. Piliin kung saan itatago ang naka-encrypt na vault."
+  },
+  "setupConnectLead": {
+    "message": "Gumawa ng bagong vault o kumonekta sa dati mo nang vault."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Pumili ng master password"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Ilagay ang master password"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Binubuksan nito ang vault mo sa bawat device. Walang makakabawi nito para sa iyo."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Ang master password na ginamit sa paggawa ng vault na ito."
+  },
+  "setupLinkSub": {
+    "message": "Kopyahin mula sa ibang device"
+  },
   "healthTitle": {
     "message": "Kalusugan ng password"
   },

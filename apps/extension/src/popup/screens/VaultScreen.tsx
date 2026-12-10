@@ -275,7 +275,7 @@ function ListItem({
       // açık gri kenar rengi görünmesin. Odak çerçevesi yok: seçim, klavye odağıyla birlikte hareket eder.
       className={`group relative flex h-12 w-full items-center gap-3 overflow-hidden rounded-full border border-transparent pl-2 pr-4 text-left outline-none focus-visible:!outline-none transition-[background-color] duration-200 ease-spring ${
         active
-          ? 'bg-accent/[0.14] text-fg'
+          ? 'bg-accentMuted/60 text-fg'
           : menuOpen
             ? 'bg-line/[0.05]'
             : 'hover:bg-line/[0.04]'
@@ -295,7 +295,7 @@ function ListItem({
           <>
             <div className="flex items-center gap-1 truncate text-[14px] font-medium">
               <span className="truncate">{entry.username || entry.title}</span>
-              {entry.favorite && <IconStar filled size={10} className="shrink-0 text-amber-400" />}
+              {entry.favorite && <IconStar filled size={10} className="shrink-0 text-warn" />}
             </div>
             {entry.username && entry.title.toLowerCase() !== domainOf(entry) && (
               <div className="truncate text-[12px] text-muted">{entry.title}</div>
@@ -305,7 +305,7 @@ function ListItem({
           <>
             <div className="flex items-center gap-1 truncate text-[14px] font-medium">
               {entry.title}
-              {entry.favorite && <IconStar filled size={10} className="shrink-0 text-amber-400" />}
+              {entry.favorite && <IconStar filled size={10} className="shrink-0 text-warn" />}
             </div>
             <div className="truncate text-[12px] text-muted">{entry.username || entry.email || '—'}</div>
           </>
@@ -361,7 +361,7 @@ function Row({
   );
 }
 
-const STRENGTH_COLOR = ['text-danger', 'text-danger', 'text-amber-500', 'text-ok', 'text-ok'] as const;
+const STRENGTH_COLOR = ['text-danger', 'text-danger', 'text-warn', 'text-ok', 'text-ok'] as const;
 
 function Detail({
   entry,
@@ -393,7 +393,7 @@ function Detail({
     <div className="flex h-full flex-col">
       <div className="flex items-center gap-3 border-b hairline px-5 py-4">
         <Avatar name={entry.title} url={entry.urls[0]} icon={entry.icon} size={46} />
-        <h2 className="min-w-0 flex-1 truncate text-[18px] font-semibold tracking-tight">{entry.title}</h2>
+        <h2 className="min-w-0 flex-1 truncate font-display text-[24px] leading-tight tracking-[-0.035em]">{entry.title}</h2>
         {entry.deletedAt ? (
           <div className="flex items-center gap-2">
             {onRestore && (
@@ -406,7 +406,7 @@ function Detail({
             </Button>
           </div>
         ) : canFill ? (
-          <Button variant="secondary" onClick={onFill} className="px-5">
+          <Button onClick={onFill} className="px-5">
             {t('fill')}
           </Button>
         ) : (
@@ -876,7 +876,7 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
               onClick={() => setPane({ kind: 'view', id: f.id })}
               style={{ '--i': i } as React.CSSProperties}
               className={`flex shrink-0 items-center gap-2 rounded-full border py-1 pl-1 pr-3 text-[13px] transition-[color,background-color,border-color,box-shadow,transform,opacity] duration-200 ease-spring hover:shadow-soft ${
-                selectedId === f.id ? 'border-accent/30 bg-accent/[0.12] text-fg' : 'hairline bg-transparent text-muted hover:bg-line/[0.05] hover:text-fg'
+                selectedId === f.id ? 'border-accent/30 bg-accentMuted/60 text-fg' : 'hairline bg-transparent text-muted hover:bg-line/[0.05] hover:text-fg'
               }`}
             >
               <Avatar name={f.title} url={f.urls[0]} icon={f.icon} size={20} />
@@ -1029,7 +1029,7 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
                 aria-pressed={pane.kind === kind}
                 onClick={() => setPane({ kind })}
                 className={`flex h-9 flex-1 items-center justify-center gap-2 text-[13px] font-medium transition-colors duration-200 ${
-                  pane.kind === kind ? 'bg-accent/[0.14] text-fg' : 'bg-line/[0.06] text-muted hover:bg-line/[0.1] hover:text-fg'
+                  pane.kind === kind ? 'bg-accentMuted/60 text-fg' : 'bg-line/[0.06] text-muted hover:bg-line/[0.1] hover:text-fg'
                 }`}
               >
                 {icon}

@@ -98,7 +98,7 @@ export function VaultsPanel({
                       {v.name}
                     </span>
                     {active && (
-                      <span className="shrink-0 rounded-full bg-accent/[0.14] px-2 py-0.5 text-[11px] text-fg">
+                      <span className="shrink-0 rounded-full bg-accentMuted/60 px-2 py-0.5 text-[11px] text-fg">
                         {t("vaultsDefault")}
                       </span>
                     )}

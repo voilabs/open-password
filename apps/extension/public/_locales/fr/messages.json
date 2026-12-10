@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Se connecter au coffre"
   },
+  "setupStepCount": {
+    "message": "Étape $1 sur $2"
+  },
+  "setupNext": {
+    "message": "Continuer"
+  },
+  "setupBack": {
+    "message": "Retour"
+  },
+  "setupStorageHeading": {
+    "message": "Où conserver votre coffre ?"
+  },
+  "setupStorageLead": {
+    "message": "Tout est d’abord chiffré sur cet appareil. Choisissez où le coffre chiffré est conservé."
+  },
+  "setupConnectLead": {
+    "message": "Créez un nouveau coffre ou connectez-vous à un coffre existant."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Choisissez un mot de passe principal"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Saisissez votre mot de passe principal"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Il déverrouille votre coffre sur chaque appareil. Personne ne peut le récupérer pour vous."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Le mot de passe principal utilisé à la création de ce coffre."
+  },
+  "setupLinkSub": {
+    "message": "Copier depuis un autre appareil"
+  },
   "healthTitle": {
     "message": "Santé des mots de passe"
   },

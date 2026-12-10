@@ -11,8 +11,9 @@ import { useTotp } from '../popup/hooks/useTotp';
 import { t as tr } from '../shared/i18n';
 import { send, type OtpItem, type OtpPrompt } from '../shared/messages';
 import { Spinner, useTransientError } from '../ui/ui';
-import { CardHeader, DoneRow, MasterField, Shell, btnPrimary, cardBox, close, groupBox, useEscape } from './common';
+import { CardHeader, MasterField, SABER_MS, Saber, Shell, btnPrimary, cardBox, close, groupBox, useEscape } from './common';
 import { Avatar } from '../ui/brand';
+import { IconCheck } from '../ui/icons';
 
 const R = 15;
 const C = 2 * Math.PI * R;
@@ -23,7 +24,7 @@ function group(code: string): string {
   return `${code.slice(0, half)} ${code.slice(half)}`;
 }
 
-function CodeButton({ item, cfg, busy, onFill, host }: { host: string; item: OtpItem; cfg: TotpConfig; busy: boolean; onFill: () => void }): JSX.Element | null {
+function CodeButton({ item, cfg, busy, done, onFill, host }: { host: string; item: OtpItem; cfg: TotpConfig; busy: boolean; done: boolean; onFill: () => void }): JSX.Element | null {
   const t = useTotp(cfg);
   if (!t) return null;
   const urgent = t.remaining <= 5;
@@ -63,8 +64,8 @@ function CodeButton({ item, cfg, busy, onFill, host }: { host: string; item: Otp
           {ring}
         </div>
       </div>
-      <button type="button" onClick={onFill} disabled={busy} title={tr('otpClickToFill')} className={`${btnPrimary} mt-2.5 h-10 w-full`}>
-        {busy ? <Spinner size={12} /> : tr('fill')}
+      <button type="button" onClick={onFill} disabled={busy} title={tr('otpClickToFill')} className={`${btnPrimary} mt-2.5 h-10 w-full ${done ? 'disabled:!opacity-100' : ''}`}>
+        {busy ? done ? <IconCheck size={16} /> : <Spinner size={12} /> : tr('fill')}
       </button>
     </div>
   );
@@ -93,8 +94,9 @@ export function OtpCard(): JSX.Element {
     try {
       const r = await send('inline:otp-fill', { entryId: item.id });
       if (!r.filled) throw new Error(tr('otpNoCodeField'));
+      // Bildirim yerine kart yerinde kalır; kenarında onay ışığı döner
       setDone(true);
-      setTimeout(() => close(false, true), 800);
+      setTimeout(() => close(false, true), SABER_MS);
     } catch (e) {
       setErr((e as Error).message);
       setBusy(null);
@@ -123,26 +125,26 @@ export function OtpCard(): JSX.Element {
   return (
     <Shell>
       <div className={cardBox}>
-        {done ? (
-          <DoneRow text={tr('otpFilled')} sub={site} />
-        ) : (
-          <CardHeader title={tr('otpTitle')} sub={site} onClose={dismiss} />
-        )}
+        <CardHeader title={tr('otpTitle')} sub={site} onClose={dismiss} />
 
-        {!done && prompt.status === 'locked' && (
+        {prompt.status === 'locked' && (
           <form onSubmit={(e) => void unlock(e)} className="flex">
             <MasterField value={pw} onChange={setPw} busy={busy === 'unlock'} placeholder={tr('otpMasterPwToView')} />
           </form>
         )}
 
-        {!done && prompt.status === 'unlocked' && (
+        {prompt.status === 'unlocked' && (
           <div className="space-y-3">
             {prompt.items.map((it) => (
-              <CodeButton key={it.id} host={prompt.host} item={it} cfg={it.totp} busy={busy === it.id} onFill={() => void fill(it)} />
+              <CodeButton key={it.id} host={prompt.host} item={it} cfg={it.totp} busy={busy === it.id} done={done} onFill={() => void fill(it)} />
             ))}
           </div>
         )}
         {err && <p className="mt-2 px-2 text-[12px] text-danger">{err}</p>}
+        {done && <Saber />}
+        <span className="sr-only" role="status">
+          {done ? tr('otpFilled') : ''}
+        </span>
       </div>
     </Shell>
   );

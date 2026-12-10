@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "ವಾಲ್ಟ್‌ಗೆ ಸಂಪರ್ಕಿಸಿ"
   },
+  "setupStepCount": {
+    "message": "ಹಂತ $1/$2"
+  },
+  "setupNext": {
+    "message": "ಮುಂದುವರಿಸಿ"
+  },
+  "setupBack": {
+    "message": "ಹಿಂದೆ"
+  },
+  "setupStorageHeading": {
+    "message": "ನಿಮ್ಮ ವಾಲ್ಟ್ ಎಲ್ಲಿರಬೇಕು?"
+  },
+  "setupStorageLead": {
+    "message": "ಎಲ್ಲವೂ ಮೊದಲು ಈ ಸಾಧನದಲ್ಲೇ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಆಗುತ್ತದೆ. ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಿದ ವಾಲ್ಟ್ ಎಲ್ಲಿ ಇಡಬೇಕು ಎಂದು ಆಯ್ಕೆಮಾಡಿ."
+  },
+  "setupConnectLead": {
+    "message": "ಹೊಸ ವಾಲ್ಟ್ ರಚಿಸಿ ಅಥವಾ ಇರುವ ವಾಲ್ಟ್‌ಗೆ ಸಂಪರ್ಕಿಸಿ."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "ಮಾಸ್ಟರ್ ಪಾಸ್‌ವರ್ಡ್ ಆಯ್ಕೆಮಾಡಿ"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "ಮಾಸ್ಟರ್ ಪಾಸ್‌ವರ್ಡ್ ನಮೂದಿಸಿ"
+  },
+  "setupPasswordLeadNew": {
+    "message": "ಇದು ಪ್ರತಿಯೊಂದು ಸಾಧನದಲ್ಲಿ ನಿಮ್ಮ ವಾಲ್ಟ್ ತೆರೆಯುತ್ತದೆ. ಇದನ್ನು ಯಾರೂ ನಿಮಗಾಗಿ ಮರುಪಡೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "ಈ ವಾಲ್ಟ್ ರಚಿಸಿದ ಮಾಸ್ಟರ್ ಪಾಸ್‌ವರ್ಡ್."
+  },
+  "setupLinkSub": {
+    "message": "ಇನ್ನೊಂದು ಸಾಧನದಿಂದ ನಕಲಿಸಿ"
+  },
   "healthTitle": {
     "message": "ಪಾಸ್‌ವರ್ಡ್ ಆರೋಗ್ಯ"
   },

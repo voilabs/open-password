@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Prisijungti prie saugyklos"
   },
+  "setupStepCount": {
+    "message": "$1 žingsnis iš $2"
+  },
+  "setupNext": {
+    "message": "Tęsti"
+  },
+  "setupBack": {
+    "message": "Atgal"
+  },
+  "setupStorageHeading": {
+    "message": "Kur laikyti jūsų saugyklą?"
+  },
+  "setupStorageLead": {
+    "message": "Viskas pirmiausia užšifruojama šiame įrenginyje. Pasirinkite, kur laikyti užšifruotą saugyklą."
+  },
+  "setupConnectLead": {
+    "message": "Sukurkite naują saugyklą arba prisijunkite prie esamos."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Sukurkite pagrindinį slaptažodį"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Įveskite pagrindinį slaptažodį"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Jis atrakina saugyklą visuose įrenginiuose. Niekas negali jo atkurti už jus."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Pagrindinis slaptažodis, kuriuo sukurta ši saugykla."
+  },
+  "setupLinkSub": {
+    "message": "Kopijuoti iš kito įrenginio"
+  },
   "healthTitle": {
     "message": "Slaptažodžių būklė"
   },

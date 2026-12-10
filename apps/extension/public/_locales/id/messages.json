@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Hubungkan ke brankas"
   },
+  "setupStepCount": {
+    "message": "Langkah $1 dari $2"
+  },
+  "setupNext": {
+    "message": "Lanjut"
+  },
+  "setupBack": {
+    "message": "Kembali"
+  },
+  "setupStorageHeading": {
+    "message": "Di mana brankas Anda disimpan?"
+  },
+  "setupStorageLead": {
+    "message": "Semuanya dienkripsi dulu di perangkat ini. Pilih tempat brankas terenkripsi disimpan."
+  },
+  "setupConnectLead": {
+    "message": "Buat brankas baru atau sambungkan ke brankas yang sudah ada."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Pilih kata sandi utama"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Masukkan kata sandi utama"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Kata sandi ini membuka brankas di setiap perangkat. Tidak ada yang bisa memulihkannya untuk Anda."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Kata sandi utama yang dipakai saat brankas ini dibuat."
+  },
+  "setupLinkSub": {
+    "message": "Salin dari perangkat lain"
+  },
   "healthTitle": {
     "message": "Kesehatan kata sandi"
   },

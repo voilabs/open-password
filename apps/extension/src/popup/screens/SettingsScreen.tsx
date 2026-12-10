@@ -71,8 +71,8 @@ function getClipboardOptions(): ReadonlyArray<SelectOption<number>> {
 
 function ThemePreview({ kind }: { kind: ThemePreference }): JSX.Element {
   const mini = (dark: boolean): JSX.Element => (
-    <div className={`flex h-full w-full ${dark ? 'bg-[#171424] text-white/40' : 'bg-[#f4f2fa] text-black/30'}`}>
-      <div className={`w-[30%] space-y-1.5 border-r p-2 ${dark ? 'border-white/10 bg-[#0f0d18]' : 'border-black/10 bg-white'}`}>
+    <div className={`flex h-full w-full ${dark ? 'bg-[#0b0b0f] text-white/40' : 'bg-[#dfdfe2] text-black/30'}`}>
+      <div className={`w-[30%] space-y-1.5 border-r p-2 ${dark ? 'border-white/10 bg-[#121217]' : 'border-black/10 bg-[#fafafc]'}`}>
         <div className="h-1.5 w-3/4 rounded bg-current" />
         <div className="h-1.5 w-full rounded bg-accent/60" />
         <div className="h-1.5 w-2/3 rounded bg-current" />
@@ -104,10 +104,13 @@ function ThemePreview({ kind }: { kind: ThemePreference }): JSX.Element {
 
 function Card({ title, subtitle, children }: { title: string; subtitle?: string; children: React.ReactNode }): JSX.Element {
   return (
-    <section className="animate-in py-7 first:pt-0">
-      <h2 className="text-[16px] font-medium tracking-tight">{title}</h2>
-      {subtitle && <p className="mt-1 text-[13px] text-muted">{subtitle}</p>}
-      <div className="mt-3 rounded-[28px] bg-line/[0.045] p-4">{children}</div>
+    // Sitenin bölüm düzeni: solda display başlık + açıklama, sağda kart yüzeyinde kontroller; bölümler ince çizgiyle ayrılır
+    <section className="animate-in grid gap-4 py-8 first:pt-0 sm:grid-cols-[188px_minmax(0,1fr)] sm:gap-8">
+      <div>
+        <h2 className="font-display text-[22px] leading-[1.05] tracking-[-0.035em]">{title}</h2>
+        {subtitle && <p className="mt-2 text-[13px] leading-snug text-muted">{subtitle}</p>}
+      </div>
+      <div className="min-w-0 rounded-[24px] border hairline bg-elevated p-4">{children}</div>
     </section>
   );
 }
@@ -133,8 +136,8 @@ function CheckRow({
       className="flex w-full items-start gap-3 rounded-xl py-1.5 text-left transition hover:opacity-90 disabled:opacity-50"
     >
       <span
-        className={`mt-0.5 grid h-4 w-4 shrink-0 place-items-center rounded-[5px] border transition ${
-          checked ? 'border-accent bg-accent text-white' : 'border-line/30 bg-bg'
+        className={`mt-0.5 grid h-4 w-4 shrink-0 place-items-center rounded-[4px] border transition ${
+          checked ? 'border-accent bg-accent text-accentInk' : 'border-line/40 bg-elevated'
         }`}
       >
         {checked && <IconCheck size={11} />}
@@ -164,7 +167,8 @@ export function SettingsScreen({
   onClose: () => void;
   closeLabel?: string;
 }): JSX.Element {
-  const [tab, setTab] = useState<SettingsTab>('general');
+  // Yalnızca geliştirme önizlemesi: ?tab=security gibi bir sekmeyle açılır (üretim derlemesinde silinir)
+  const [tab, setTab] = useState<SettingsTab>(() => (import.meta.env.DEV ? (new URLSearchParams(location.search).get('tab') as SettingsTab | null) : null) ?? 'general');
   const [err, setErr] = useTransientError();
   const [info, setInfo] = useState('');
   const [busy, setBusy] = useState(false);
@@ -288,7 +292,7 @@ export function SettingsScreen({
             <Logo size={18} />
             <span className="font-mono">{state.vaults.length > 1 ? tr('vaultsCountDevice', state.vaults.length) : (state.repo ?? state.storageKind ?? tr('settingsLocalVault'))}</span>
           </div>
-          <h1 className="mt-3 text-[34px] font-semibold leading-none tracking-tight">{tr('settingsHeading')}</h1>
+          <h1 className="mt-3 font-display text-[48px] leading-[0.95] tracking-[-0.05em]">{tr('settingsHeading')}</h1>
         </div>
         <Button variant="secondary" onClick={onClose}>
           {closeLabel}
@@ -311,7 +315,7 @@ export function SettingsScreen({
 
       {/* İçerik */}
       <main className="scrollbar-thin flex-1 overflow-y-auto px-6 py-8">
-        <div key={tab} className="animate-tab mx-auto max-w-[672px] divide-y divide-line/[0.08]">
+        <div key={tab} className="animate-tab mx-auto max-w-[672px] divide-y divide-line/15">
           {tab === 'general' && (
             <>
               <Card title={tr('settingsLanguage')} subtitle={tr('settingsLanguageDesc')}>
@@ -584,7 +588,7 @@ export function SettingsScreen({
                   <Field label={tr('settingsCurrentMasterPw')}>
                     <PasswordInput value={curPw} onChange={(e) => setCurPw(e.target.value)} required />
                   </Field>
-                  <div className="grid grid-cols-2 gap-3">
+                  <div className="grid gap-3">
                     <Field label={tr('settingsNewMasterPw')} hint={tr('setupMasterPwHint')}>
                       <PasswordInput value={newPw} onChange={(e) => setNewPw(e.target.value)} required />
                     </Field>

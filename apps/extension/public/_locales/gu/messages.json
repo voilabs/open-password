@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "વૉલ્ટ સાથે જોડાઓ"
   },
+  "setupStepCount": {
+    "message": "પગલું $1/$2"
+  },
+  "setupNext": {
+    "message": "ચાલુ રાખો"
+  },
+  "setupBack": {
+    "message": "પાછા"
+  },
+  "setupStorageHeading": {
+    "message": "તમારું વૉલ્ટ ક્યાં રાખવું?"
+  },
+  "setupStorageLead": {
+    "message": "બધું પહેલા આ જ ઉપકરણ પર એન્ક્રિપ્ટ થાય છે. એન્ક્રિપ્ટેડ વૉલ્ટ ક્યાં રાખવું તે પસંદ કરો."
+  },
+  "setupConnectLead": {
+    "message": "નવું વૉલ્ટ બનાવો અથવા હાલના વૉલ્ટ સાથે જોડાઓ."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "માસ્ટર પાસવર્ડ પસંદ કરો"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "માસ્ટર પાસવર્ડ દાખલ કરો"
+  },
+  "setupPasswordLeadNew": {
+    "message": "તે દરેક ઉપકરણ પર તમારું વૉલ્ટ ખોલે છે. તેને કોઈ તમારા માટે પાછું લાવી શકતું નથી."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "જે માસ્ટર પાસવર્ડથી આ વૉલ્ટ બનાવાયું હતું."
+  },
+  "setupLinkSub": {
+    "message": "બીજા ઉપકરણથી કૉપિ કરો"
+  },
   "healthTitle": {
     "message": "પાસવર્ડ આરોગ્ય"
   },

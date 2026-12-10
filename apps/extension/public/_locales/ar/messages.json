@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "الاتصال بالخزنة"
   },
+  "setupStepCount": {
+    "message": "الخطوة $1 من $2"
+  },
+  "setupNext": {
+    "message": "متابعة"
+  },
+  "setupBack": {
+    "message": "رجوع"
+  },
+  "setupStorageHeading": {
+    "message": "أين تريد حفظ خزنتك؟"
+  },
+  "setupStorageLead": {
+    "message": "يُشفَّر كل شيء أولًا على هذا الجهاز. اختر مكان حفظ الخزنة المشفّرة."
+  },
+  "setupConnectLead": {
+    "message": "أنشئ خزنة جديدة أو اتصل بخزنة موجودة."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "اختر كلمة مرور رئيسية"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "أدخل كلمة المرور الرئيسية"
+  },
+  "setupPasswordLeadNew": {
+    "message": "تفتح خزنتك على كل جهاز. لا يمكن لأحد استعادتها نيابةً عنك."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "كلمة المرور الرئيسية التي أُنشئت بها هذه الخزنة."
+  },
+  "setupLinkSub": {
+    "message": "النسخ من جهاز آخر"
+  },
   "healthTitle": {
     "message": "صحة كلمات المرور"
   },

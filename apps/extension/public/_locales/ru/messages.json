@@ -407,6 +407,39 @@
   "setupConnectVault": {
     "message": "Подключиться"
   },
+  "setupStepCount": {
+    "message": "Шаг $1 из $2"
+  },
+  "setupNext": {
+    "message": "Далее"
+  },
+  "setupBack": {
+    "message": "Назад"
+  },
+  "setupStorageHeading": {
+    "message": "Где будет храниться ваше хранилище?"
+  },
+  "setupStorageLead": {
+    "message": "Всё сначала шифруется на этом устройстве. Выберите, где хранить зашифрованное хранилище."
+  },
+  "setupConnectLead": {
+    "message": "Создайте новое хранилище или подключитесь к существующему."
+  },
+  "setupPasswordHeadingNew": {
+    "message": "Придумайте мастер-пароль"
+  },
+  "setupPasswordHeadingExisting": {
+    "message": "Введите мастер-пароль"
+  },
+  "setupPasswordLeadNew": {
+    "message": "Он открывает хранилище на всех устройствах. Никто не сможет восстановить его за вас."
+  },
+  "setupPasswordLeadExisting": {
+    "message": "Мастер-пароль, с которым было создано это хранилище."
+  },
+  "setupLinkSub": {
+    "message": "Перенести с другого устройства"
+  },
   "healthTitle": {
     "message": "Безопасность паролей"
   },
