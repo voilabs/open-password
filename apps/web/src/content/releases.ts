@@ -7,6 +7,28 @@ export type Release = {
 
 export const RELEASES: Release[] = [
   {
+    version: "0.3.0",
+    status: "published",
+    en: {
+      title: "A new look for the extension",
+      summary: "The browser extension is redesigned to match the website, with a guided setup.",
+      changes: [
+        "The popup, settings and in-page autofill, 2FA and passkey cards share the website's type, colors and layout. The fonts ship inside the extension.",
+        "Creating or connecting a vault is a short step-by-step flow: where the vault lives, new or existing, then your master password.",
+        "In the Chrome Web Store the extension is now called “Open Password: Free Open-Source Password Manager”, in every supported language.",
+      ],
+    },
+    tr: {
+      title: "Eklentiye yeni görünüm",
+      summary: "Tarayıcı eklentisi sitenin tasarımına göre yenilendi ve adım adım kurulum geldi.",
+      changes: [
+        "Açılır pencere, ayarlar ve sayfa içindeki otomatik doldurma, 2FA ve geçiş anahtarı kartları sitenin yazı tipini, renklerini ve düzenini kullanıyor. Yazı tipleri eklentinin içinde geliyor.",
+        "Kasa oluşturmak ya da bağlamak artık kısa bir adım adım akış: kasanın nerede duracağı, yeni ya da mevcut kasa, sonra ana parola.",
+        "Chrome Web Store'da eklentinin adı artık “Open Password: Ücretsiz Açık Kaynak Şifre Yöneticisi” ve desteklenen her dilde çevrili.",
+      ],
+    },
+  },
+  {
     version: "0.2.9",
     status: "published",
     en: {

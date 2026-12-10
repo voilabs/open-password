@@ -11,6 +11,10 @@
   "extName": {
     "message": "Open Password"
   },
+  "extStoreName": {
+    "message": "Open Password: இலவச ஓப்பன் சோர்ஸ் பாஸ்வேர்டு மேலாளர்",
+    "description": "Extension name in the Chrome Web Store and on the extensions page (max 75 characters)"
+  },
   "extShortName": {
     "message": "OpenPW"
   },

@@ -1,4 +1,4 @@
-<p align="center"><img src="apps/web/public/logo.png" alt="Open Password" width="88" /></p>
+<p align="center"><img src="docs/store/chrome-web-store/marquee-1400x560.png" alt="Open Password: your passwords, seen by no one. A free, open-source password manager." width="100%" /></p>
 
 # Open Password
 
@@ -83,7 +83,7 @@ tests/           Shared core and desktop integration tests
 
 ## Build and release
 
-See [RELEASING.md](RELEASING.md) for reproducible packaging, signing, store submissions and release checks. The versioned desktop/CLI/extension release is currently `0.2.9`; mobile has its own `1.0.0` version line.
+See [RELEASING.md](RELEASING.md) for reproducible packaging, signing, store submissions and release checks. The versioned desktop/CLI/extension release is currently `0.3.0`; mobile has its own `1.0.0` version line.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and the [privacy policy](https://www.open-password.com/privacy) before contributing or reporting an issue. Do not include passwords, vault contents, access tokens or signing keys in issues.
 
