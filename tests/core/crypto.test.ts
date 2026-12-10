@@ -1,4 +1,3 @@
-import * as nodeCrypto from 'node:crypto';
 import { describe, expect, it } from 'vitest';
 import {
   ARGON2_DEFAULTS,
@@ -19,11 +18,6 @@ import { EncryptedCache, MemoryStore } from '../../src/core/storage/adapter';
 import type { KdfParams } from '../../src/core/types';
 import { SyncEngine } from '../../src/core/storage/sync';
 import { Vault, emptyEntryInput } from '../../src/core/vault';
-
-// Node 24 ships crypto.argon2Sync (OpenSSL); @types/node 22 does not declare it yet.
-const { argon2Sync } = nodeCrypto as unknown as {
-  argon2Sync(algorithm: 'argon2id', p: { message: Buffer; nonce: Buffer; memory: number; passes: number; parallelism: number; tagLength: number }): Buffer;
-};
 
 describe('crypto', () => {
   it('base64 round-trip', () => {
@@ -56,18 +50,18 @@ describe('crypto', () => {
     expect(isLegacyKdf(createPbkdf2KdfParams())).toBe(true);
   });
 
-  it('Argon2id output matches the native RFC 9106 implementation', async () => {
-    const kdf = createKdfParams({ memory: 19_456, iterations: 2, parallelism: 1 });
-    const key = await deriveKeyFromParams('correct horse şifre', kdf, true);
-    const expected = argon2Sync('argon2id', {
-      message: Buffer.from('correct horse şifre'.normalize('NFKC')),
-      nonce: Buffer.from(base64ToBytes(kdf.salt)),
+  // Expected value computed with Node 24's native crypto.argon2Sync (OpenSSL), so this pins
+  // the pure-JS implementation to RFC 9106 output on every Node version CI uses.
+  it('Argon2id output matches a native RFC 9106 known answer', async () => {
+    const kdf = {
+      algorithm: 'Argon2id',
       memory: 19_456,
-      passes: 2,
+      iterations: 2,
       parallelism: 1,
-      tagLength: 32,
-    });
-    expect(await exportRawKey(key)).toBe(expected.toString('base64'));
+      salt: 'AAECAwQFBgcICQoLDA0ODw==',
+    } as KdfParams;
+    const key = await deriveKeyFromParams('correct horse şifre', kdf, true);
+    expect(await exportRawKey(key)).toBe('75k/WBKIQ4cAoRxvWnzWtF/5UbIjyrI4rkI9sKpsjh0=');
   }, 30_000);
 
   it('rejects unknown algorithms and out-of-range costs', async () => {
