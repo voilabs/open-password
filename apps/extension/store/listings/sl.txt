@@ -4,7 +4,7 @@ Izberite svoj prostor za shranjevanje: ta brskalnik, vaš zasebni repozitorij Gi
 
 Izpolnite prijave; shranjevanje in posodabljanje računov; ustvarjanje močnih gesel; uporabite geslo; zajemanje 2FA QR kod z zaslona; iskanje po več trezorjih; pregled stanja gesla; uvoz, izvoz in sinhronizacija šifriranih podatkov.
 
-Vaš trezor je v vaši napravi šifriran z AES-256-GCM in ključem, pridobljenim iz vašega glavnega gesla s pomočjo PBKDF2-SHA256. Ponudniki prostora za shranjevanje prejmejo samo šifrirane datoteke trezorja. Razvijalec ne more obnoviti vašega glavnega gesla. Izvozi navadnega besedila vsebujejo občutljive informacije.
+Vaš trezor je v vaši napravi šifriran z AES-256-GCM in ključem, pridobljenim iz vašega glavnega gesla s pomočjo Argon2id. Ponudniki prostora za shranjevanje prejmejo samo šifrirane datoteke trezorja. Razvijalec ne more obnoviti vašega glavnega gesla. Izvozi navadnega besedila vsebujejo občutljive informacije.
 
 Razširitev uporablja dostop do spletnega mesta za samodejno izpolnjevanje in shranjevanje predlogov. Sprožite zajem QR, ki se obdela lokalno. Ni baze podatkov trezorja ali analitike, ki bi jo upravljal razvijalec. Skupna raba namizja deluje na istem računalniku; uporabite svojega ponudnika pomnilnika za sinhronizacijo med napravami.
 

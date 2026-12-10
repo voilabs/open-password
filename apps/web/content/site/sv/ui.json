@@ -41,7 +41,7 @@
     "metaDescription": "Spara lösenord, nycklar och 2FA-koder i ett valv. Valvet krypteras på din enhet med AES-256-GCM. Ingen server, inget konto, inga annonser.",
     "heroLines": ["Du öppnar", "ditt valv."],
     "heroLead": "Lösenord, nycklar och 2FA-koder i ett valv, krypterat på din enhet. Ingen server, inget konto, gratis och med öppen källkod.",
-    "facts": ["GCM-kryptering", "PBKDF2-rundor", "språk att välja bland"],
+    "facts": ["GCM-kryptering", "Argon2id-minne", "språk att välja bland"],
     "featuresLines": ["Allt i", "ett valv."],
     "featuresLead": "Lösenord, nycklar och 2FA-koder. Allt på samma ställe, med samma kryptering.",
     "features": [
@@ -56,7 +56,7 @@
     "securityLead": "Därför kan ingen utom du öppna valvet, inte ens utvecklaren. Det har ett pris: glömmer du huvudlösenordet finns det inget sätt att få tillbaka valvet.",
     "steps": [
       ["Huvudlösenord", "Stannar på din enhet och sparas ingenstans."],
-      ["PBKDF2", "En nyckel skapas på 600 000 rundor."],
+      ["Argon2id", "Nyckeln härleds med 64 MB minne."],
       ["Nyckel", "Finns bara i minnet under den här sessionen."],
       ["AES-256-GCM", "Valvet krypteras med nyckeln."],
       ["Krypterad fil", "Först därefter sparas den."]

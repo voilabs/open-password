@@ -4,7 +4,7 @@ Choisissez votre stockage : ce navigateur, votre référentiel GitHub privé, v
 
 Remplissez les connexions ; enregistrer et mettre à jour les comptes ; générer des mots de passe forts ; utiliser des mots de passe ; capturer les codes QR 2FA à partir de l'écran ; rechercher plusieurs coffres-forts ; examiner l'état du mot de passe ; importer, exporter et synchroniser des données cryptées.
 
-Votre coffre-fort est crypté sur votre appareil avec AES-256-GCM et une clé dérivée de votre mot de passe principal à l'aide de PBKDF2-SHA256. Les fournisseurs de stockage reçoivent uniquement des fichiers de coffre-fort chiffrés. Le développeur ne peut pas récupérer votre mot de passe principal. Les exportations en texte brut contiennent des informations sensibles.
+Votre coffre-fort est crypté sur votre appareil avec AES-256-GCM et une clé dérivée de votre mot de passe principal à l'aide de Argon2id. Les fournisseurs de stockage reçoivent uniquement des fichiers de coffre-fort chiffrés. Le développeur ne peut pas récupérer votre mot de passe principal. Les exportations en texte brut contiennent des informations sensibles.
 
 L'extension utilise l'accès au site pour le remplissage automatique et l'enregistrement des suggestions. Vous déclenchez la capture QR, qui est traitée localement. Il n’existe pas de base de données ou d’analyses de coffre-fort exploitées par les développeurs. Le partage de bureau fonctionne sur le même ordinateur ; utilisez votre fournisseur de stockage pour la synchronisation entre appareils.
 

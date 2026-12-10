@@ -367,7 +367,7 @@
     "message": "○ 데스크톱 오프라인(로컬 캐시)"
   },
   "derivingKey": {
-    "message": "키 생성 중(PBKDF2 60만 회)…"
+    "message": "키 생성 중…"
   },
   "resetThisDevice": {
     "message": "이 기기 초기화"

@@ -49,7 +49,7 @@
     "heroLead": "Passwords, passkeys and 2FA codes in one vault, encrypted on your device. No server, no account, free and open source.",
     "facts": [
       "GCM encryption",
-      "PBKDF2 rounds",
+      "Argon2id memory",
       "languages available"
     ],
     "featuresLines": [
@@ -95,8 +95,8 @@
         "Stays on your device and is stored nowhere."
       ],
       [
-        "PBKDF2",
-        "A key is derived in 600,000 rounds."
+        "Argon2id",
+        "A key is derived using 64 MB of memory."
       ],
       [
         "Key",

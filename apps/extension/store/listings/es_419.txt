@@ -4,7 +4,7 @@ Elija su almacenamiento: este navegador, su repositorio privado de GitHub, su pr
 
 Complete los inicios de sesión; guardar y actualizar cuentas; generar contraseñas seguras; utilizar claves de acceso; capturar códigos QR 2FA desde la pantalla; buscar múltiples bóvedas; revisar el estado de la contraseña; importar, exportar y sincronizar datos cifrados.
 
-Su bóveda está cifrada en su dispositivo con AES-256-GCM y una clave derivada de su contraseña maestra usando PBKDF2-SHA256. Los proveedores de almacenamiento solo reciben archivos de bóveda cifrados. El desarrollador no puede recuperar su contraseña maestra. Las exportaciones de texto sin formato contienen información confidencial.
+Su bóveda está cifrada en su dispositivo con AES-256-GCM y una clave derivada de su contraseña maestra usando Argon2id. Los proveedores de almacenamiento solo reciben archivos de bóveda cifrados. El desarrollador no puede recuperar su contraseña maestra. Las exportaciones de texto sin formato contienen información confidencial.
 
 La extensión utiliza el acceso al sitio para autocompletar y guardar sugerencias. Activa la captura de QR, que se procesa localmente. No existe una base de datos ni análisis de bóveda operados por desarrolladores. El uso compartido de escritorio funciona en la misma computadora; utilice su proveedor de almacenamiento para la sincronización entre dispositivos.
 

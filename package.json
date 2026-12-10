@@ -1,6 +1,6 @@
 {
   "name": "open-password",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "private": true,
   "description": "Open-source, client-side password manager with encrypted sync, desktop and mobile apps, browser extension and CLI.",
   "license": "MIT",
@@ -23,6 +23,9 @@
     "build:cli": "node apps/cli/build.mjs",
     "desktop:server": "node apps/cli/dist/open-password.mjs serve",
     "package:release": "node scripts/package-release.mjs"
+  },
+  "dependencies": {
+    "@noble/hashes": "^2.4.0"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",

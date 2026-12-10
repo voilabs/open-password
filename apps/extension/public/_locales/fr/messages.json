@@ -367,7 +367,7 @@
     "message": "○ Bureau hors ligne (cache local)"
   },
   "derivingKey": {
-    "message": "Dérivation de la clé (600 000 tours PBKDF2)…"
+    "message": "Dérivation de la clé…"
   },
   "resetThisDevice": {
     "message": "Réinitialiser cet appareil"

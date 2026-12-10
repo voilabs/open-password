@@ -3,42 +3,14 @@
   "title": "Sigurnost",
   "menuIntro": "Vaša glavna lozinka nikad ne napušta vaš uređaj.",
   "metaTitle": "Sigurnost i šifriranje | Open Password",
-  "metaDescription": "Open Password šifrira vaš trezor s AES-256-GCM, a ključ izvodi pomoću PBKDF2 u 600.000 krugova. Bez poslužitelja, bez računa. Nitko osim vas ne može ga otvoriti.",
   "h1": "Vi držite ključ, trezor ostaje zaključan.",
   "lead": "Vaš se trezor šifrira na vašem uređaju ključem izvedenim iz vaše glavne lozinke. Tek se nakon toga sprema bilo gdje.",
   "items": [
     {
       "slug": "encryption",
       "title": "Šifriranje",
-      "short": "AES-256-GCM i PBKDF2 sa 600.000 krugova.",
-      "metaTitle": "AES-256-GCM šifriranje i PBKDF2 | Open Password",
-      "metaDescription": "Open Password šifrira vaš trezor algoritmom AES-256-GCM. Ključ se izvodi iz vaše glavne lozinke pomoću PBKDF2 u 600.000 krugova, na vašem uređaju prije spremanja.",
       "h1": "Najprije šifrirajte, zatim spremite.",
-      "lead": "Vaš se trezor šifrira na vašem uređaju ključem izvedenim iz vaše glavne lozinke. Tek se nakon toga sprema bilo gdje.",
-      "sections": [
-        {
-          "h": "Ključ: PBKDF2, 600.000 krugova",
-          "p": "Vaša se glavna lozinka ne koristi izravno kao ključ. Ključ se iz nje izvodi pomoću PBKDF2 u 600.000 krugova. Ti krugovi čine svako pogađanje sporim i skupim za svakoga tko pokušava otkriti vašu glavnu lozinku."
-        },
-        {
-          "h": "Trezor: AES-256-GCM",
-          "p": "Trezor se tim ključem šifrira pomoću AES-256-GCM. Način rada GCM također provjerava jesu li šifrirani podaci mijenjani, pa se neovlaštena izmjena trezora odmah uočava."
-        },
-        {
-          "h": "Šifriranje se odvija na vašem uređaju",
-          "p": "Sve se to događa na vašem uređaju. U pohranu idu samo šifrirane datoteke, bilo da je to preglednik ili vaš vlastiti poslužitelj."
-        }
-      ],
-      "faq": [
-        [
-          "Sprema li se moja glavna lozinka negdje?",
-          "Ne. Vaša glavna lozinka nikad ne napušta vaš uređaj i ne sprema se nigdje."
-        ],
-        [
-          "Čemu služi 600.000 krugova PBKDF2?",
-          "Namjerno usporavaju izvođenje ključa, što znatno otežava pronalaženje glavne lozinke metodom pokušaja i pogrešaka."
-        ]
-      ]
+      "lead": "Vaš se trezor šifrira na vašem uređaju ključem izvedenim iz vaše glavne lozinke. Tek se nakon toga sprema bilo gdje."
     },
     {
       "slug": "serverless",

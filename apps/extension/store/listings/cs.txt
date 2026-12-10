@@ -4,7 +4,7 @@ Vyberte si úložiště: tento prohlížeč, soukromé úložiště GitHub, proj
 
 Vyplňte přihlašovací údaje; ukládat a aktualizovat účty; vytvářet silná hesla; používat přístupové klíče; zachytit 2FA QR kódy z obrazovky; prohledávat více trezorů; zkontrolovat stav hesla; import, export a synchronizace šifrovaných dat.
 
-Váš trezor je na vašem zařízení zašifrován pomocí AES-256-GCM a klíče odvozeného z vašeho hlavního hesla pomocí PBKDF2-SHA256. Poskytovatelé úložiště obdrží pouze zašifrované soubory úschovny. Vývojář nemůže obnovit vaše hlavní heslo. Exporty v prostém textu obsahují citlivé informace.
+Váš trezor je na vašem zařízení zašifrován pomocí AES-256-GCM a klíče odvozeného z vašeho hlavního hesla pomocí Argon2id. Poskytovatelé úložiště obdrží pouze zašifrované soubory úschovny. Vývojář nemůže obnovit vaše hlavní heslo. Exporty v prostém textu obsahují citlivé informace.
 
 Rozšíření využívá přístup k webu pro automatické vyplňování a ukládání návrhů. Spustíte zachycení QR kódu, který se zpracuje lokálně. Neexistuje žádná vývojářsky provozovaná databáze úložiště ani analytika. Sdílení plochy funguje na stejném počítači; použijte svého poskytovatele úložiště pro synchronizaci mezi zařízeními.
 

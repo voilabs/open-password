@@ -367,7 +367,7 @@
     "message": "○ Skrivebordet er offline (lokal cache)"
   },
   "derivingKey": {
-    "message": "Danner nøgle (600.000 PBKDF2-runder)…"
+    "message": "Danner nøgle…"
   },
   "resetThisDevice": {
     "message": "Nulstil denne enhed"

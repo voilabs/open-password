@@ -3,42 +3,14 @@
   "title": "Seguridad",
   "menuIntro": "Tu contraseña maestra nunca sale de tu dispositivo.",
   "metaTitle": "Seguridad y cifrado | Open Password",
-  "metaDescription": "Open Password cifra tu bóveda con AES-256-GCM y deriva la clave con 600.000 rondas de PBKDF2. Sin servidor ni cuenta: nadie más que tú puede abrirla.",
   "h1": "La clave es tuya, la bóveda está cerrada.",
   "lead": "Tu bóveda se cifra en tu dispositivo con una clave derivada de tu contraseña maestra. Solo entonces se guarda en algún lugar.",
   "items": [
     {
       "slug": "encryption",
       "title": "Cifrado",
-      "short": "AES-256-GCM y PBKDF2 con 600.000 rondas.",
-      "metaTitle": "Cifrado AES-256-GCM y PBKDF2 | Open Password",
-      "metaDescription": "Open Password cifra tu bóveda con AES-256-GCM; la clave se deriva de tu contraseña maestra con 600.000 rondas de PBKDF2. El cifrado ocurre en tu dispositivo antes de guardar.",
       "h1": "Primero cifra, después guarda.",
-      "lead": "Tu bóveda se cifra en tu dispositivo con una clave derivada de tu contraseña maestra. Solo entonces se guarda en algún lugar.",
-      "sections": [
-        {
-          "h": "La clave: PBKDF2, 600.000 rondas",
-          "p": "Tu contraseña maestra no se usa directamente como clave. Con PBKDF2 se deriva una clave en 600.000 rondas. Estas rondas hacen que cada intento de quien quiera adivinar tu contraseña maestra sea lento y costoso."
-        },
-        {
-          "h": "La bóveda: AES-256-GCM",
-          "p": "La bóveda se cifra con esta clave usando AES-256-GCM. El modo GCM también comprueba si los datos cifrados fueron modificados, así que una bóveda alterada se detecta."
-        },
-        {
-          "h": "El cifrado ocurre en tu dispositivo",
-          "p": "Todo este proceso sucede en tu dispositivo. Al almacenamiento, sea tu navegador o tu propio servidor, solo van archivos cifrados."
-        }
-      ],
-      "faq": [
-        [
-          "¿Mi contraseña maestra se guarda en algún lugar?",
-          "No. Tu contraseña maestra nunca sale de tu dispositivo y no se guarda en ningún lado."
-        ],
-        [
-          "¿Para qué sirven las 600.000 rondas de PBKDF2?",
-          "Hacen más lenta a propósito la derivación de la clave, lo que vuelve muy difícil encontrar la contraseña maestra por ensayo y error."
-        ]
-      ]
+      "lead": "Tu bóveda se cifra en tu dispositivo con una clave derivada de tu contraseña maestra. Solo entonces se guarda en algún lugar."
     },
     {
       "slug": "serverless",

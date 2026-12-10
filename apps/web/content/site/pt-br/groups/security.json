@@ -3,42 +3,14 @@
   "title": "Segurança",
   "menuIntro": "Sua senha mestra nunca sai do dispositivo.",
   "metaTitle": "Segurança e criptografia | Open Password",
-  "metaDescription": "O Open Password criptografa o cofre com AES-256-GCM e deriva a chave com PBKDF2 em 600.000 rodadas. Sem servidor nem conta: só você abre o cofre.",
   "h1": "A chave é sua, o cofre é trancado.",
   "lead": "O cofre é criptografado no seu dispositivo, com uma chave derivada da sua senha mestra. Só depois disso ele é salvo em algum lugar.",
   "items": [
     {
       "slug": "encryption",
       "title": "Criptografia",
-      "short": "AES-256-GCM e PBKDF2 com 600.000 rodadas.",
-      "metaTitle": "Criptografia AES-256-GCM e PBKDF2 | Open Password",
-      "metaDescription": "O Open Password criptografa o cofre com AES-256-GCM; a chave é derivada da senha mestra com PBKDF2 em 600.000 rodadas. A criptografia ocorre no seu dispositivo antes de salvar.",
       "h1": "Primeiro criptografa, depois salva.",
-      "lead": "O cofre é criptografado no seu dispositivo, com uma chave derivada da sua senha mestra. Só depois disso ele é salvo em algum lugar.",
-      "sections": [
-        {
-          "h": "A chave: PBKDF2, 600.000 rodadas",
-          "p": "Sua senha mestra não é usada diretamente como chave. Com o PBKDF2, uma chave é derivada em 600.000 rodadas. Essas rodadas deixam cada tentativa de quem quer adivinhar sua senha mestra cara e lenta."
-        },
-        {
-          "h": "O cofre: AES-256-GCM",
-          "p": "O cofre é criptografado com essa chave usando AES-256-GCM. O modo GCM também verifica se os dados criptografados foram alterados, então um cofre adulterado é percebido."
-        },
-        {
-          "h": "A criptografia acontece no seu dispositivo",
-          "p": "Todo esse processo acontece no seu dispositivo. Para o armazenamento, seja o navegador ou o seu próprio servidor, só vão arquivos criptografados."
-        }
-      ],
-      "faq": [
-        [
-          "Minha senha mestra fica guardada em algum lugar?",
-          "Não. Sua senha mestra nunca sai do dispositivo e não é guardada em lugar nenhum."
-        ],
-        [
-          "Para que servem as 600.000 rodadas do PBKDF2?",
-          "Elas tornam a derivação da chave propositalmente lenta, o que dificulta muito descobrir a senha mestra por tentativa e erro."
-        ]
-      ]
+      "lead": "O cofre é criptografado no seu dispositivo, com uma chave derivada da sua senha mestra. Só depois disso ele é salvo em algum lugar."
     },
     {
       "slug": "serverless",

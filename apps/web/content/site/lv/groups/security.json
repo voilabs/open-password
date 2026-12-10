@@ -3,42 +3,14 @@
   "title": "Drošība",
   "menuIntro": "Jūsu galvenā parole nekad neatstāj ierīci.",
   "metaTitle": "Drošība un šifrēšana | Open Password",
-  "metaDescription": "Open Password šifrē jūsu glabātavu ar AES-256-GCM un atvasina atslēgu ar PBKDF2 600 000 kārtās. Bez servera, bez konta. Neviens cits kā tikai jūs nevar to atvērt.",
   "h1": "Atslēga ir jums, glabātava paliek aizslēgta.",
   "lead": "Jūsu glabātava tiek šifrēta jūsu ierīcē ar atslēgu, kas atvasināta no jūsu galvenās paroles. Tikai pēc tam tā tiek saglabāta.",
   "items": [
     {
       "slug": "encryption",
       "title": "Šifrēšana",
-      "short": "AES-256-GCM un PBKDF2 ar 600 000 kārtām.",
-      "metaTitle": "AES-256-GCM šifrēšana un PBKDF2 | Open Password",
-      "metaDescription": "Open Password šifrē jūsu glabātavu ar AES-256-GCM. Atslēga tiek atvasināta no jūsu galvenās paroles ar PBKDF2 600 000 kārtās jūsu ierīcē pirms saglabāšanas.",
       "h1": "Vispirms šifrē, pēc tam saglabā.",
-      "lead": "Jūsu glabātava tiek šifrēta jūsu ierīcē ar atslēgu, kas atvasināta no jūsu galvenās paroles. Tikai pēc tam tā tiek saglabāta.",
-      "sections": [
-        {
-          "h": "Atslēga: PBKDF2, 600 000 kārtas",
-          "p": "Jūsu galvenā parole netiek izmantota tieši kā atslēga. No tās tiek atvasināta atslēga ar PBKDF2 600 000 kārtās. Šīs kārtas padara katru minējumu lēnu un dārgu ikvienam, kurš mēģina uzminēt jūsu galveno paroli."
-        },
-        {
-          "h": "Glabātava: AES-256-GCM",
-          "p": "Glabātava tiek šifrēta ar šo atslēgu, izmantojot AES-256-GCM. GCM režīms arī pārbauda, vai šifrētie dati nav mainīti, tāpēc jebkāda iejaukšanās glabātavā tiek pamanīta."
-        },
-        {
-          "h": "Šifrēšana notiek jūsu ierīcē",
-          "p": "Viss notiek jūsu ierīcē. Uz krātuvi nonāk tikai šifrēti faili, neatkarīgi no tā, vai tas ir pārlūks vai jūsu pašu serveris."
-        }
-      ],
-      "faq": [
-        [
-          "Vai mana galvenā parole tiek kaut kur glabāta?",
-          "Nē. Jūsu galvenā parole nekad neatstāj ierīci un netiek nekur glabāta."
-        ],
-        [
-          "Kam domātas 600 000 PBKDF2 kārtas?",
-          "Tās apzināti palēnina atslēgas atvasināšanu, padarot galvenās paroles atrašanu ar minēšanas metodi daudz grūtāku."
-        ]
-      ]
+      "lead": "Jūsu glabātava tiek šifrēta jūsu ierīcē ar atslēgu, kas atvasināta no jūsu galvenās paroles. Tikai pēc tam tā tiek saglabāta."
     },
     {
       "slug": "serverless",

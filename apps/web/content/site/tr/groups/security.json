@@ -3,22 +3,22 @@
   "title": "Güvenlik",
   "menuIntro": "Ana parolan cihazından hiç çıkmaz.",
   "metaTitle": "Güvenlik ve şifreleme | Open Password",
-  "metaDescription": "Open Password kasanı AES-256-GCM ile şifreler, anahtarı PBKDF2 ile 600.000 turda türetir. Sunucu yok, hesap yok; kasanı senden başka kimse açamaz.",
+  "metaDescription": "Open Password kasanı AES-256-GCM ile şifreler, anahtarı Argon2id ile 64 MB bellek kullanarak türetir. Sunucu yok, hesap yok; kasanı senden başka kimse açamaz.",
   "h1": "Anahtar sende, kasa kilitli.",
   "lead": "Kasan cihazında, ana parolandan türetilen bir anahtarla şifrelenir. Ancak bundan sonra herhangi bir yere kaydedilir.",
   "items": [
     {
       "slug": "encryption",
       "title": "Şifreleme",
-      "short": "AES-256-GCM ve 600.000 turluk PBKDF2.",
-      "metaTitle": "AES-256-GCM şifreleme ve PBKDF2 | Open Password",
-      "metaDescription": "Open Password kasanı AES-256-GCM ile şifreler; anahtar ana parolandan PBKDF2 ile 600.000 turda türetilir. Şifreleme kaydetmeden önce cihazında yapılır.",
+      "short": "AES-256-GCM ve Argon2id.",
+      "metaTitle": "AES-256-GCM şifreleme ve Argon2id | Open Password",
+      "metaDescription": "Open Password kasanı AES-256-GCM ile şifreler; anahtar ana parolandan Argon2id ile 64 MB bellek kullanılarak türetilir. Şifreleme kaydetmeden önce cihazında yapılır.",
       "h1": "Önce şifrele, sonra kaydet.",
       "lead": "Kasan cihazında, ana parolandan türetilen bir anahtarla şifrelenir. Ancak bundan sonra herhangi bir yere kaydedilir.",
       "sections": [
         {
-          "h": "Anahtar: PBKDF2, 600.000 tur",
-          "p": "Ana parolan doğrudan anahtar olarak kullanılmaz. PBKDF2 ile 600.000 turda bir anahtar türetilir. Bu turlar, ana parolanı tahmin etmeye çalışan birinin her denemesini pahalı ve yavaş hâle getirir."
+          "h": "Anahtar: Argon2id, 64 MB",
+          "p": "Ana parolan doğrudan anahtar olarak kullanılmaz. Argon2id ile, her denemede 64 MB bellek ve üç geçiş harcanarak bir anahtar türetilir. Bellek gerektirdiği için ekran kartlarıyla milyonlarca tahmini aynı anda denemek çok pahalıdır."
         },
         {
           "h": "Kasa: AES-256-GCM",
@@ -35,8 +35,57 @@
           "Hayır. Ana parolan hiçbir zaman cihazından çıkmaz ve hiçbir yerde saklanmaz."
         ],
         [
-          "PBKDF2'deki 600.000 tur ne işe yarar?",
-          "Anahtar türetmeyi kasıtlı olarak yavaşlatır; bu da ana parolayı deneme yanılmayla bulmayı çok zorlaştırır."
+          "Neden Argon2id?",
+          "Argon2id, parola özetleme yarışmasını kazanan ve RFC 9106 ile standartlaşan yöntemdir. Her tahmin bellek gerektirdiği için deneme yanılma saldırıları PBKDF2'ye göre çok daha pahalıdır."
+        ],
+        [
+          "Eski kasam ne olacak?",
+          "Eski sürümlerle oluşturulan kasalar PBKDF2 (600.000 tur) ile açılmaya devam eder. Ana parolanı değiştirdiğinde kasan Argon2id'ye geçer."
+        ]
+      ]
+    },
+    {
+      "slug": "threat-model",
+      "title": "Depolama ne görür?",
+      "short": "Sunucunun gördükleri, göremedikleri ve sızarsa ne olur.",
+      "metaTitle": "Güvenlik modeli: depolama ne görür? | Open Password",
+      "metaDescription": "WebDAV, GitHub ya da başka bir depolama kasanı açamaz: yalnızca şifreli dosyaları görür. Neyin görünüp neyin görünmediğini ve depolama sızarsa ne olacağını açıkça anlatıyoruz.",
+      "h1": "Depolamaya güvenmen gerekmiyor.",
+      "lead": "Kasan nereye kaydedilirse kaydedilsin, oraya yalnızca şifreli dosyalar gider. Depolama kasanı saklar ama açamaz.",
+      "sections": [
+        {
+          "h": "Depolamanın göremedikleri",
+          "p": "Başlıklar, kullanıcı adları, adresler, şifreler, notlar, 2FA kodları ve passkey'ler. Hepsi cihazında şifrelenir; depolamaya ulaşan yalnızca anlamsız baytlardır. Ana parolan ve anahtarın hiçbir zaman cihazından çıkmaz."
+        },
+        {
+          "h": "Depolamanın görebildikleri",
+          "p": "Kaç kayıt olduğunu (her kayıt ayrı bir dosyadır), dosyaların yaklaşık boyutunu, ne zaman değiştiklerini ve anahtar türetme ayarlarını. Kurcalanmış bir dosya şifre çözülürken fark edilir; ancak bir dosyanın silinmesi ya da eski bir kopyasının sunulması şu an ayrıca algılanmıyor."
+        },
+        {
+          "h": "Depolama sızarsa",
+          "p": "Ele geçirilen dosyaları açmak için ana parolanı tahmin etmek gerekir. Argon2id her tahmini 64 MB bellek ve zaman harcamaya zorlar. Uzun ve tahmin edilemez bir ana parola, bu tahminleri pratikte imkânsız kılar."
+        }
+      ],
+      "faq": [
+        [
+          "WebDAV güvenli mi?",
+          "Güvenlik WebDAV'dan değil, şifrelemeden gelir. WebDAV sunucun yalnızca şifreli dosyaları saklar. Yine de HTTPS kullanmanı ve sunucuna güçlü bir parolayla erişmeni öneririz."
+        ],
+        [
+          "Amazon S3 ya da başka bir buluta kaydetsem şirket kasamı okuyabilir mi?",
+          "Hayır. Hangi sağlayıcı olursa olsun dosyalar cihazında şifrelenir ve sağlayıcı yalnızca şifreli veriyi görür. Kendi sunucunu tercih etmen gizliliği artırır ama kasanın içeriği için şart değildir."
+        ],
+        [
+          "Sunucuyu kendim yönetmiyorsam yine güvende miyim?",
+          "Evet. Kasanın gizliliği sunucunun ne kadar iyi korunduğuna bağlı değildir; ana parolana ve cihazının güvenliğine bağlıdır. Sunucu ele geçirilse bile içerik okunamaz."
+        ],
+        [
+          "Neye karşı koruma sağlamaz?",
+          "Kilidi açık bir cihazda kasa bellekte çözülmüş durumdadır; cihazına zararlı yazılım bulaşmışsa veya biri ana parolanı öğrenirse koruma sağlanamaz. Ana parolanı unutursan da kasan kurtarılamaz."
+        ],
+        [
+          "Bağımsız bir güvenlik denetiminden geçti mi?",
+          "Henüz hayır. Kodun tamamı açık kaynak ve herkes inceleyebilir; bağımsız bir denetim hedeflerimiz arasında."
         ]
       ]
     },

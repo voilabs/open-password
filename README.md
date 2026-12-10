@@ -59,7 +59,7 @@ Desktop development also requires Rust and the platform prerequisites described 
 
 ## How storage works
 
-Each shared vault contains `vault/meta.json` and one encrypted `vault/<uuid>.enc` file per entry. The metadata contains key-derivation parameters and an encrypted password verifier. Individual entries are encrypted with AES-256-GCM; the key is derived from the master password with PBKDF2-SHA256 (600,000 iterations).
+Each shared vault contains `vault/meta.json` and one encrypted `vault/<uuid>.enc` file per entry. The metadata contains key-derivation parameters and an encrypted password verifier. Individual entries are encrypted with AES-256-GCM; the key is derived from the master password with Argon2id (64 MiB, 3 passes). Vaults created before 0.3.2 use PBKDF2-SHA256 (600,000 iterations) and keep opening; changing the master password moves them to Argon2id.
 
 Sync services receive encrypted vault files. Storage credentials are protected locally. An unlocked client still holds decrypted data in memory; protecting your device and master password remains essential. The project has not been independently security audited.
 
@@ -83,7 +83,7 @@ tests/           Shared core and desktop integration tests
 
 ## Build and release
 
-See [RELEASING.md](RELEASING.md) for reproducible packaging, signing, store submissions and release checks. The versioned desktop/CLI/extension release is currently `0.3.1`; mobile has its own `1.0.0` version line.
+See [RELEASING.md](RELEASING.md) for reproducible packaging, signing, store submissions and release checks. The versioned desktop/CLI/extension release is currently `0.3.2`; mobile has its own `1.0.0` version line.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and the [privacy policy](https://www.open-password.com/privacy) before contributing or reporting an issue. Do not include passwords, vault contents, access tokens or signing keys in issues.
 

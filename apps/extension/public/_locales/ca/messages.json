@@ -367,7 +367,7 @@
     "message": "○ Escriptori fora de línia (memòria cau local)"
   },
   "derivingKey": {
-    "message": "S'està generant la clau (600.000 rondes PBKDF2)…"
+    "message": "S'està generant la clau…"
   },
   "resetThisDevice": {
     "message": "Restableix aquest dispositiu"

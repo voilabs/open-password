@@ -367,7 +367,7 @@
     "message": "○ ዴስክቶፕ ከመስመር ውጭ (የአካባቢ መሸጎጫ)"
   },
   "derivingKey": {
-    "message": "ቁልፍ በመፍጠር ላይ (600,000 የPBKDF2 ዙሮች)…"
+    "message": "ቁልፍ በመፍጠር ላይ…"
   },
   "resetThisDevice": {
     "message": "ይህን መሣሪያ ዳግም አስጀምር"

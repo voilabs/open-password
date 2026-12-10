@@ -3,42 +3,14 @@
   "title": "Sicurezza",
   "menuIntro": "La tua password principale non lascia mai il dispositivo.",
   "metaTitle": "Sicurezza e cifratura | Open Password",
-  "metaDescription": "Open Password cifra la cassaforte con AES-256-GCM e deriva la chiave con PBKDF2 in 600.000 iterazioni. Niente server né account: solo tu apri la cassaforte.",
   "h1": "La chiave è tua, la cassaforte è chiusa.",
   "lead": "La cassaforte viene cifrata sul tuo dispositivo con una chiave derivata dalla tua password principale. Solo dopo viene salvata da qualche parte.",
   "items": [
     {
       "slug": "encryption",
       "title": "Cifratura",
-      "short": "AES-256-GCM e PBKDF2 a 600.000 iterazioni.",
-      "metaTitle": "Cifratura AES-256-GCM e PBKDF2 | Open Password",
-      "metaDescription": "Open Password cifra la cassaforte con AES-256-GCM; la chiave è derivata dalla password principale con PBKDF2 in 600.000 iterazioni. La cifratura avviene sul tuo dispositivo prima del salvataggio.",
       "h1": "Prima cifra, poi salva.",
-      "lead": "La cassaforte viene cifrata sul tuo dispositivo con una chiave derivata dalla tua password principale. Solo dopo viene salvata da qualche parte.",
-      "sections": [
-        {
-          "h": "La chiave: PBKDF2, 600.000 iterazioni",
-          "p": "La password principale non viene usata direttamente come chiave. Con PBKDF2 si deriva una chiave in 600.000 iterazioni. Queste iterazioni rendono costoso e lento ogni tentativo di chi prova a indovinare la tua password principale."
-        },
-        {
-          "h": "La cassaforte: AES-256-GCM",
-          "p": "La cassaforte viene cifrata con questa chiave tramite AES-256-GCM. La modalità GCM controlla anche se i dati cifrati sono stati modificati, quindi una cassaforte manomessa viene riconosciuta."
-        },
-        {
-          "h": "La cifratura avviene sul tuo dispositivo",
-          "p": "Tutto questo succede sul tuo dispositivo. Nell'archivio, sia che si tratti del browser sia che si tratti del tuo server, arrivano solo file cifrati."
-        }
-      ],
-      "faq": [
-        [
-          "La mia password principale è salvata da qualche parte?",
-          "No. La password principale non lascia mai il tuo dispositivo e non viene salvata da nessuna parte."
-        ],
-        [
-          "A cosa servono le 600.000 iterazioni di PBKDF2?",
-          "Rallentano di proposito la derivazione della chiave, e questo rende molto più difficile trovare la password principale per tentativi."
-        ]
-      ]
+      "lead": "La cassaforte viene cifrata sul tuo dispositivo con una chiave derivata dalla tua password principale. Solo dopo viene salvata da qualche parte."
     },
     {
       "slug": "serverless",

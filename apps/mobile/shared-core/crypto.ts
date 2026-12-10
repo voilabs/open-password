@@ -1,7 +1,9 @@
 /**
  * Kriptografi modülü — yalnızca Web Crypto API (globalThis.crypto.subtle).
  *
- *  - KDF:        PBKDF2-HMAC-SHA256, >= 600.000 iterasyon, 16 byte salt → 256-bit anahtar
+ *  - KDF:        Argon2id (64 MiB, 3 geçiş) — yeni kasalar. Eski kasalar için
+ *                PBKDF2-HMAC-SHA256 (>= 600.000 iterasyon) okunmaya devam eder.
+ *                16 byte salt → 256-bit anahtar.
  *  - Şifreleme:  AES-256-GCM, 12 byte rastgele IV, 128-bit auth tag
  *
  * Bu dosya chrome.*, window veya localStorage KULLANMAZ; Web Crypto'yu
@@ -12,8 +14,10 @@
  * byte'ları JS tarafından asla okunamaz.
  */
 
+import { argon2idAsync } from '@noble/hashes/argon2.js';
 import {
   ENCRYPTED_FILE_VERSION,
+  type Argon2idKdfParams,
   type Base64,
   type EncryptedFile,
   type KdfParams,
@@ -31,6 +35,17 @@ export type Bytes = Uint8Array<ArrayBuffer>;
 
 export const PBKDF2_MIN_ITERATIONS = 600_000;
 export const PBKDF2_DEFAULT_ITERATIONS = 600_000;
+/** Upper bound so a tampered meta.json cannot make unlock hang for minutes. */
+export const PBKDF2_MAX_ITERATIONS = 10_000_000;
+
+/** Argon2id defaults for new vaults: 64 MiB, 3 passes, 1 lane (RFC 9106 second recommended option). */
+export const ARGON2_DEFAULTS = { memory: 65_536, iterations: 3, parallelism: 1 } as const;
+/** Floors (OWASP minimum: 19 MiB, 2 passes) and ceilings (a tampered meta.json must not exhaust memory). */
+export const ARGON2_MIN_MEMORY = 19_456;
+export const ARGON2_MAX_MEMORY = 1_048_576;
+export const ARGON2_MIN_ITERATIONS = 2;
+export const ARGON2_MAX_ITERATIONS = 16;
+export const ARGON2_MAX_PARALLELISM = 8;
 export const SALT_LENGTH = 16;
 export const IV_LENGTH = 12;
 export const KEY_LENGTH_BITS = 256;
@@ -162,27 +177,36 @@ export function randomUUID(): string {
 }
 
 // ---------------------------------------------------------------------------
-// Anahtar türetme (PBKDF2)
+// Anahtar türetme
 // ---------------------------------------------------------------------------
 
+function passwordBytes(masterPassword: string): Bytes {
+  if (masterPassword.length === 0) {
+    throw new CryptoError('Master password boş olamaz.', 'INVALID_INPUT');
+  }
+  return textEncoder.encode(masterPassword.normalize('NFKC'));
+}
+
+function assertSalt(salt: Bytes): void {
+  if (salt.length < SALT_LENGTH) {
+    throw new CryptoError(`Salt en az ${SALT_LENGTH} byte olmalı.`, 'WEAK_PARAMS');
+  }
+}
+
+/** PBKDF2-SHA256 (eski kasalar ve cihaz eşleştirme). */
 export async function deriveKey(
   masterPassword: string,
   salt: Bytes,
   iterations: number = PBKDF2_DEFAULT_ITERATIONS,
   extractable = false,
 ): Promise<CryptoKey> {
-  if (masterPassword.length === 0) {
-    throw new CryptoError('Master password boş olamaz.', 'INVALID_INPUT');
-  }
-  if (salt.length < SALT_LENGTH) {
-    throw new CryptoError(`Salt en az ${SALT_LENGTH} byte olmalı.`, 'WEAK_PARAMS');
-  }
-  if (!Number.isInteger(iterations) || iterations < PBKDF2_MIN_ITERATIONS) {
-    throw new CryptoError(`İterasyon sayısı en az ${PBKDF2_MIN_ITERATIONS} olmalı.`, 'WEAK_PARAMS');
+  assertSalt(salt);
+  if (!Number.isInteger(iterations) || iterations < PBKDF2_MIN_ITERATIONS || iterations > PBKDF2_MAX_ITERATIONS) {
+    throw new CryptoError(`İterasyon sayısı ${PBKDF2_MIN_ITERATIONS}–${PBKDF2_MAX_ITERATIONS} aralığında olmalı.`, 'WEAK_PARAMS');
   }
 
   const subtle = getCrypto().subtle;
-  const pwBytes = textEncoder.encode(masterPassword.normalize('NFKC'));
+  const pwBytes = passwordBytes(masterPassword);
   try {
     const baseKey = await subtle.importKey('raw', pwBytes, 'PBKDF2', false, ['deriveKey']);
     return await subtle.deriveKey(
@@ -197,7 +221,85 @@ export async function deriveKey(
   }
 }
 
-export function createKdfParams(iterations: number = PBKDF2_DEFAULT_ITERATIONS): KdfParams {
+export type Argon2Cost = Pick<Argon2idKdfParams, 'memory' | 'iterations' | 'parallelism'>;
+
+/** Ham Argon2id (v1.3) çıktısı üreten uygulama. Platform daha hızlı bir native sürüm kaydedebilir. */
+export type Argon2idImpl = (password: Bytes, salt: Bytes, cost: Argon2Cost, dkLen: number) => Promise<Uint8Array>;
+
+const nobleArgon2id: Argon2idImpl = (password, salt, cost, dkLen) =>
+  argon2idAsync(password, salt, {
+    m: cost.memory,
+    t: cost.iterations,
+    p: cost.parallelism,
+    dkLen,
+    asyncTick: 25,
+  });
+
+let argon2idImpl: Argon2idImpl = nobleArgon2id;
+
+/**
+ * Argon2id uygulamasını değiştirir (ör. mobilde native modül). Çıktı RFC 9106 ile
+ * bayt bayt aynı olmalı; aksi halde kasalar diğer cihazlarda açılmaz.
+ */
+export function setArgon2idImpl(impl: Argon2idImpl | null): void {
+  argon2idImpl = impl ?? nobleArgon2id;
+}
+
+function assertArgon2Cost(cost: Argon2Cost): void {
+  const { memory, iterations, parallelism } = cost;
+  const int = Number.isInteger;
+  if (!int(parallelism) || parallelism < 1 || parallelism > ARGON2_MAX_PARALLELISM) {
+    throw new CryptoError('Geçersiz Argon2 paralellik değeri.', 'WEAK_PARAMS');
+  }
+  if (!int(memory) || memory < ARGON2_MIN_MEMORY || memory > ARGON2_MAX_MEMORY || memory < 8 * parallelism) {
+    throw new CryptoError(`Argon2 belleği ${ARGON2_MIN_MEMORY}–${ARGON2_MAX_MEMORY} KiB aralığında olmalı.`, 'WEAK_PARAMS');
+  }
+  if (!int(iterations) || iterations < ARGON2_MIN_ITERATIONS || iterations > ARGON2_MAX_ITERATIONS) {
+    throw new CryptoError(`Argon2 geçiş sayısı ${ARGON2_MIN_ITERATIONS}–${ARGON2_MAX_ITERATIONS} aralığında olmalı.`, 'WEAK_PARAMS');
+  }
+}
+
+/** Argon2id → AES-256-GCM anahtarı. Ham anahtar byte'ları içe aktarıldıktan sonra sıfırlanır. */
+export async function deriveKeyArgon2id(
+  masterPassword: string,
+  salt: Bytes,
+  cost: Argon2Cost = ARGON2_DEFAULTS,
+  extractable = false,
+): Promise<CryptoKey> {
+  assertSalt(salt);
+  assertArgon2Cost(cost);
+  const pwBytes = passwordBytes(masterPassword);
+  let raw: Uint8Array | null = null;
+  try {
+    raw = await argon2idImpl(pwBytes, salt, cost, KEY_LENGTH_BITS / 8);
+    if (raw.length !== KEY_LENGTH_BITS / 8) {
+      throw new CryptoError('Argon2 beklenmeyen uzunlukta çıktı üretti.', 'UNSUPPORTED');
+    }
+    const keyBytes = new Uint8Array(raw);
+    try {
+      return await getCrypto().subtle.importKey('raw', keyBytes, { name: 'AES-GCM' }, extractable, ['encrypt', 'decrypt']);
+    } finally {
+      keyBytes.fill(0);
+    }
+  } finally {
+    pwBytes.fill(0);
+    raw?.fill(0);
+  }
+}
+
+/** Yeni kasalar için KDF parametreleri (Argon2id). */
+export function createKdfParams(cost: Argon2Cost = ARGON2_DEFAULTS): KdfParams {
+  return {
+    algorithm: 'Argon2id',
+    memory: cost.memory,
+    iterations: cost.iterations,
+    parallelism: cost.parallelism,
+    salt: bytesToBase64(generateSalt()),
+  };
+}
+
+/** Eski format; yalnızca testler ve geriye dönük uyumluluk için. */
+export function createPbkdf2KdfParams(iterations: number = PBKDF2_DEFAULT_ITERATIONS): KdfParams {
   return {
     algorithm: 'PBKDF2',
     hash: 'SHA-256',
@@ -206,12 +308,31 @@ export function createKdfParams(iterations: number = PBKDF2_DEFAULT_ITERATIONS):
   };
 }
 
+/** Kasa daha güçlü bir KDF'e (Argon2id varsayılanlarına) yükseltilmeli mi? */
+export function isLegacyKdf(params: KdfParams): boolean {
+  return (
+    params.algorithm !== 'Argon2id' ||
+    params.memory < ARGON2_DEFAULTS.memory ||
+    params.iterations < ARGON2_DEFAULTS.iterations
+  );
+}
+
 export function deriveKeyFromParams(
   masterPassword: string,
   params: KdfParams,
   extractable = false,
 ): Promise<CryptoKey> {
-  return deriveKey(masterPassword, base64ToBytes(params.salt), params.iterations, extractable);
+  const p = params as KdfParams | { algorithm?: unknown };
+  if (p.algorithm === 'Argon2id') {
+    const a = params as Argon2idKdfParams;
+    return deriveKeyArgon2id(masterPassword, base64ToBytes(a.salt), a, extractable);
+  }
+  if (p.algorithm === 'PBKDF2' && (params as { hash?: unknown }).hash === 'SHA-256') {
+    return deriveKey(masterPassword, base64ToBytes(params.salt), params.iterations, extractable);
+  }
+  return Promise.reject(
+    new CryptoError('Bu kasa desteklenmeyen bir anahtar türetme yöntemi kullanıyor; uygulamayı güncelleyin.', 'UNSUPPORTED'),
+  );
 }
 
 /**
@@ -367,17 +488,18 @@ export async function checkVerifier(key: CryptoKey, verifier: EncryptedFile): Pr
 
 // ---------------------------------------------------------------------------
 // Anahtar önbelleği (yalnızca RAM). Her .enc dosyasında salt bulunduğundan,
-// aynı salt için 600k iterasyonu tekrar tekrar çalıştırmamak adına kullanılır.
+// aynı salt için pahalı KDF'i tekrar tekrar çalıştırmamak adına kullanılır.
 // ---------------------------------------------------------------------------
 
 export class KeyRing {
   readonly #keys = new Map<string, Promise<CryptoKey>>();
   #password: string | null;
-  readonly #iterations: number;
+  readonly #params: KdfParams;
 
-  constructor(masterPassword: string, iterations: number = PBKDF2_DEFAULT_ITERATIONS) {
+  /** @param params Kasanın KDF parametreleri; başka salt'lar aynı maliyetle türetilir. */
+  constructor(masterPassword: string, params: KdfParams) {
     this.#password = masterPassword;
-    this.#iterations = iterations;
+    this.#params = params;
   }
 
   /** Bilinen bir salt+anahtar çiftini ekler (ör. kilit açılışında türetilen). */
@@ -389,7 +511,7 @@ export class KeyRing {
     const cached = this.#keys.get(salt);
     if (cached) return cached;
     if (this.#password === null) throw new CryptoError('KeyRing kilitli.', 'INVALID_INPUT');
-    const p = deriveKey(this.#password, base64ToBytes(salt), this.#iterations);
+    const p = deriveKeyFromParams(this.#password, { ...this.#params, salt });
     p.catch(() => this.#keys.delete(salt));
     this.#keys.set(salt, p);
     return p;

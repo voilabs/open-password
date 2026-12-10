@@ -107,12 +107,24 @@ export interface EncryptedFile {
 // Kasa meta verisi (vault/meta.json — şifresiz ama gizli bilgi içermez)
 // ---------------------------------------------------------------------------
 
-export interface KdfParams {
+/** Legacy KDF used by vaults created before 0.3.1. Still opens, never created anew. */
+export interface Pbkdf2KdfParams {
   readonly algorithm: 'PBKDF2';
   readonly hash: 'SHA-256';
   readonly iterations: number;
   readonly salt: Base64;
 }
+
+/** Argon2id (RFC 9106, v1.3). `memory` is in KiB, `iterations` is the pass count. */
+export interface Argon2idKdfParams {
+  readonly algorithm: 'Argon2id';
+  readonly memory: number;
+  readonly iterations: number;
+  readonly parallelism: number;
+  readonly salt: Base64;
+}
+
+export type KdfParams = Pbkdf2KdfParams | Argon2idKdfParams;
 
 export interface VaultMeta {
   readonly v: typeof ENCRYPTED_FILE_VERSION;

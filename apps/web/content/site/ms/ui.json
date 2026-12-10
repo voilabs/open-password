@@ -41,7 +41,7 @@
     "metaDescription": "Simpan kata laluan, kunci laluan dan kod 2FA dalam satu peti besi. Peti besi disulitkan dengan AES-256-GCM pada peranti anda; tiada pelayan, akaun atau iklan.",
     "heroLines": ["Peti besi,", "anda yang buka."],
     "heroLead": "Kata laluan, kunci laluan dan kod 2FA dalam satu peti besi, disulitkan pada peranti anda. Tiada pelayan, tiada akaun, percuma dan sumber terbuka.",
-    "facts": ["penyulitan GCM", "pusingan PBKDF2", "bahasa tersedia"],
+    "facts": ["penyulitan GCM", "memori Argon2id", "bahasa tersedia"],
     "featuresLines": ["Semuanya", "dalam satu peti."],
     "featuresLead": "Kata laluan, kunci laluan dan kod 2FA. Semuanya di satu tempat, dengan penyulitan yang sama.",
     "features": [
@@ -56,7 +56,7 @@
     "securityLead": "Sebab itu tiada sesiapa selain anda boleh membuka peti besi, termasuk pembangun. Ada harganya: jika anda terlupa kata laluan induk, tiada cara untuk memulihkannya.",
     "steps": [
       ["Kata laluan induk", "Kekal pada peranti anda, tidak disimpan di mana-mana."],
-      ["PBKDF2", "Kunci dijana dalam 600,000 pusingan."],
+      ["Argon2id", "Kunci diterbitkan menggunakan memori 64 MB."],
       ["Kunci", "Hanya wujud dalam memori semasa sesi ini."],
       ["AES-256-GCM", "Peti besi disulitkan dengan kunci ini."],
       ["Fail tersulit", "Hanya selepas itu ia disimpan."]

@@ -367,7 +367,7 @@
     "message": "○ Offline ang desktop (lokal na cache)"
   },
   "derivingKey": {
-    "message": "Ginagawa ang key (600,000 PBKDF2 round)…"
+    "message": "Ginagawa ang key…"
   },
   "resetThisDevice": {
     "message": "I-reset ang device na ito"

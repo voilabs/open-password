@@ -7,6 +7,32 @@ export type Release = {
 
 export const RELEASES: Release[] = [
   {
+    version: "0.3.2",
+    status: "published",
+    en: {
+      title: "Stronger key derivation",
+      summary: "New vaults derive their key with Argon2id, and the site explains what your storage can and cannot see.",
+      changes: [
+        "New vaults use Argon2id with 64 MB of memory and three passes instead of PBKDF2, so every guess at a master password costs memory as well as time.",
+        "Vaults from earlier versions keep opening with PBKDF2 and move to Argon2id when you change the master password.",
+        "Key derivation settings read from storage are checked against limits, so a tampered file cannot weaken the key or stall unlocking.",
+        "A new Security page lists what WebDAV, GitHub or other storage can see, what it cannot, and what happens if it leaks.",
+        "Update every device: a vault created or re-keyed with 0.3.2 does not open in earlier versions.",
+      ],
+    },
+    tr: {
+      title: "Daha güçlü anahtar türetme",
+      summary: "Yeni kasalar anahtarı Argon2id ile türetiyor; site de depolamanın neyi görüp neyi göremediğini anlatıyor.",
+      changes: [
+        "Yeni kasalar PBKDF2 yerine 64 MB bellek ve üç geçişli Argon2id kullanıyor; ana parolaya yönelik her tahmin artık zamanın yanında bellek de harcıyor.",
+        "Eski sürümlerle oluşturulan kasalar PBKDF2 ile açılmaya devam ediyor ve ana parolayı değiştirdiğinizde Argon2id'ye geçiyor.",
+        "Depolamadan okunan anahtar türetme ayarları sınırlarla denetleniyor; kurcalanmış bir dosya anahtarı zayıflatamıyor ya da kilit açmayı kilitleyemiyor.",
+        "Yeni Güvenlik sayfası WebDAV, GitHub ya da başka bir depolamanın neyi görebildiğini, neyi göremediğini ve sızarsa ne olacağını anlatıyor.",
+        "Tüm cihazlarınızı güncelleyin: 0.3.2 ile oluşturulan ya da şifresi değiştirilen bir kasa eski sürümlerde açılmaz.",
+      ],
+    },
+  },
+  {
     version: "0.3.1",
     status: "published",
     en: {

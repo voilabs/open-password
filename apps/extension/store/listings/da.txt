@@ -4,7 +4,7 @@ Vælg dit lager: denne browser, dit private GitHub-lager, dit GitLab-projekt, di
 
 Udfyld logins; gemme og opdatere konti; generere stærke adgangskoder; brug adgangsnøgler; fange 2FA QR-koder fra skærmen; søg i flere hvælvinger; gennemgå adgangskode sundhed; importere, eksportere og synkronisere krypterede data.
 
-Din boks er krypteret på din enhed med AES-256-GCM og en nøgle afledt af din hovedadgangskode ved hjælp af PBKDF2-SHA256. Lagerudbydere modtager kun krypterede vault-filer. Udvikleren kan ikke gendanne din hovedadgangskode. Eksport i almindelig tekst indeholder følsomme oplysninger.
+Din boks er krypteret på din enhed med AES-256-GCM og en nøgle afledt af din hovedadgangskode ved hjælp af Argon2id. Lagerudbydere modtager kun krypterede vault-filer. Udvikleren kan ikke gendanne din hovedadgangskode. Eksport i almindelig tekst indeholder følsomme oplysninger.
 
 Udvidelsen bruger webstedsadgang til autofyld og gemme forslag. Du udløser QR-optagelse, som behandles lokalt. Der er ingen udviklerdrevet vault-database eller analyse. Skrivebordsdeling fungerer på den samme computer; brug din lagerudbyder til synkronisering på tværs af enheder.
 

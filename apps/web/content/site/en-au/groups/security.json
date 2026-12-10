@@ -3,42 +3,14 @@
   "title": "Security",
   "menuIntro": "Your master password never leaves your device.",
   "metaTitle": "Security and encryption | Open Password",
-  "metaDescription": "Open Password encrypts your vault with AES-256-GCM and derives the key with PBKDF2 in 600,000 rounds. No server, no account. Nobody but you can open it.",
   "h1": "You hold the key, the vault stays locked.",
   "lead": "Your vault is encrypted on your device with a key derived from your master password. Only after that is it saved anywhere.",
   "items": [
     {
       "slug": "encryption",
       "title": "Encryption",
-      "short": "AES-256-GCM and PBKDF2 with 600,000 rounds.",
-      "metaTitle": "AES-256-GCM encryption and PBKDF2 | Open Password",
-      "metaDescription": "Open Password encrypts your vault with AES-256-GCM. The key is derived from your master password with PBKDF2 in 600,000 rounds, on your device before saving.",
       "h1": "Encrypt first, then save.",
-      "lead": "Your vault is encrypted on your device with a key derived from your master password. Only after that is it saved anywhere.",
-      "sections": [
-        {
-          "h": "The key: PBKDF2, 600,000 rounds",
-          "p": "Your master password is not used directly as the key. A key is derived from it with PBKDF2 in 600,000 rounds. These rounds make every guess slow and expensive for anyone trying to work out your master password."
-        },
-        {
-          "h": "The vault: AES-256-GCM",
-          "p": "The vault is encrypted with this key using AES-256-GCM. GCM mode also checks whether the encrypted data has been changed, so a tampered vault is noticed."
-        },
-        {
-          "h": "Encryption happens on your device",
-          "p": "All of this happens on your device. Only encrypted files go to storage, whether that is a browser or your own server."
-        }
-      ],
-      "faq": [
-        [
-          "Is my master password stored anywhere?",
-          "No. Your master password never leaves your device and is stored nowhere."
-        ],
-        [
-          "What are the 600,000 PBKDF2 rounds for?",
-          "They deliberately slow down key derivation, which makes finding the master password by trial and error much harder."
-        ]
-      ]
+      "lead": "Your vault is encrypted on your device with a key derived from your master password. Only after that is it saved anywhere."
     },
     {
       "slug": "serverless",

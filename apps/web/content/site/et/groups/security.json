@@ -3,42 +3,14 @@
   "title": "Turvalisus",
   "menuIntro": "Teie ülemparool ei lahku kunagi teie seadmest.",
   "metaTitle": "Turvalisus ja krüpteerimine | Open Password",
-  "metaDescription": "Open Password krüpteerib teie hoidla AES-256-GCM-iga ja tuletab võtme PBKDF2 abil 600 000 voorus. Serverit pole, kontot pole. Keegi peale teie ei saa seda avada.",
   "h1": "Võti on teie käes, hoidla jääb lukustatuks.",
   "lead": "Teie hoidla krüpteeritakse teie seadmes võtmega, mis on tuletatud teie ülemparoolist. Alles seejärel salvestatakse see kuhugi.",
   "items": [
     {
       "slug": "encryption",
       "title": "Krüpteerimine",
-      "short": "AES-256-GCM ja PBKDF2 600 000 vooruga.",
-      "metaTitle": "AES-256-GCM krüpteerimine ja PBKDF2 | Open Password",
-      "metaDescription": "Open Password krüpteerib teie hoidla AES-256-GCM-iga. Võti tuletatakse teie ülemparoolist PBKDF2 abil 600 000 voorus teie seadmes enne salvestamist.",
       "h1": "Esmalt krüpteeri, siis salvesta.",
-      "lead": "Teie hoidla krüpteeritakse teie seadmes võtmega, mis on tuletatud teie ülemparoolist. Alles seejärel salvestatakse see kuhugi.",
-      "sections": [
-        {
-          "h": "Võti: PBKDF2, 600 000 vooru",
-          "p": "Teie ülemparooli ei kasutata otse võtmena. Sellest tuletatakse võti PBKDF2 abil 600 000 voorus. Need voorud muudavad iga arvamise aeglaseks ja kulukaks igaühele, kes püüab teie ülemparooli välja selgitada."
-        },
-        {
-          "h": "Hoidla: AES-256-GCM",
-          "p": "Hoidla krüpteeritakse selle võtmega, kasutades AES-256-GCM-i. GCM-režiim kontrollib ka seda, kas krüpteeritud andmeid on muudetud, nii et rikutud hoidla märgatakse kohe."
-        },
-        {
-          "h": "Krüpteerimine toimub teie seadmes",
-          "p": "Kõik see toimub teie seadmes. Salvestuskohta lähevad ainult krüpteeritud failid, olgu selleks brauser või teie oma server."
-        }
-      ],
-      "faq": [
-        [
-          "Kas minu ülemparooli salvestatakse kuhugi?",
-          "Ei. Teie ülemparool ei lahku kunagi teie seadmest ja seda ei salvestata kuhugi."
-        ],
-        [
-          "Milleks on 600 000 PBKDF2 vooru?",
-          "Need aeglustavad teadlikult võtme tuletamist, mis muudab ülemparooli leidmise katse-eksituse meetodil palju raskemaks."
-        ]
-      ]
+      "lead": "Teie hoidla krüpteeritakse teie seadmes võtmega, mis on tuletatud teie ülemparoolist. Alles seejärel salvestatakse see kuhugi."
     },
     {
       "slug": "serverless",

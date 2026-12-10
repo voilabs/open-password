@@ -4,7 +4,7 @@ Chọn bộ nhớ của bạn: trình duyệt này, kho lưu trữ GitHub riêng
 
 Điền thông tin đăng nhập; lưu và cập nhật tài khoản; tạo mật khẩu mạnh; sử dụng mật mã; chụp mã QR 2FA từ màn hình; tìm kiếm nhiều kho tiền; xem xét tình trạng mật khẩu; nhập, xuất và đồng bộ hóa dữ liệu được mã hóa.
 
-Vault của bạn được mã hóa trên thiết bị của bạn bằng AES-256-GCM và khóa lấy từ mật khẩu chính của bạn bằng PBKDF2-SHA256. Nhà cung cấp dịch vụ lưu trữ chỉ nhận được các tệp vault được mã hóa. Nhà phát triển không thể khôi phục mật khẩu chính của bạn. Xuất bản rõ chứa thông tin nhạy cảm.
+Vault của bạn được mã hóa trên thiết bị của bạn bằng AES-256-GCM và khóa lấy từ mật khẩu chính của bạn bằng Argon2id. Nhà cung cấp dịch vụ lưu trữ chỉ nhận được các tệp vault được mã hóa. Nhà phát triển không thể khôi phục mật khẩu chính của bạn. Xuất bản rõ chứa thông tin nhạy cảm.
 
 Tiện ích mở rộng sử dụng quyền truy cập trang web để tự động điền và lưu đề xuất. Bạn kích hoạt chụp QR, được xử lý cục bộ. Không có cơ sở dữ liệu hoặc phân tích vault do nhà phát triển vận hành. Chia sẻ màn hình hoạt động trên cùng một máy tính; sử dụng nhà cung cấp bộ nhớ của bạn để đồng bộ hóa trên nhiều thiết bị.
 

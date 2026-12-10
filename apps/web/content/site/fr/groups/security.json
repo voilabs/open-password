@@ -3,42 +3,14 @@
   "title": "Sécurité",
   "menuIntro": "Votre mot de passe principal ne quitte jamais votre appareil.",
   "metaTitle": "Sécurité et chiffrement | Open Password",
-  "metaDescription": "Open Password chiffre votre coffre en AES-256-GCM et dérive la clé avec PBKDF2 en 600 000 tours. Sans serveur ni compte : personne d'autre que vous ne l'ouvre.",
   "h1": "La clé chez vous, le coffre verrouillé.",
   "lead": "Votre coffre est chiffré sur votre appareil avec une clé dérivée de votre mot de passe principal. Il n'est enregistré nulle part avant cela.",
   "items": [
     {
       "slug": "encryption",
       "title": "Chiffrement",
-      "short": "AES-256-GCM et PBKDF2 en 600 000 tours.",
-      "metaTitle": "Chiffrement AES-256-GCM et PBKDF2 | Open Password",
-      "metaDescription": "Open Password chiffre votre coffre en AES-256-GCM ; la clé est dérivée de votre mot de passe principal par PBKDF2 en 600 000 tours, sur votre appareil.",
       "h1": "Chiffrer d'abord, enregistrer ensuite.",
-      "lead": "Votre coffre est chiffré sur votre appareil avec une clé dérivée de votre mot de passe principal. Il n'est enregistré nulle part avant cela.",
-      "sections": [
-        {
-          "h": "La clé : PBKDF2, 600 000 tours",
-          "p": "Votre mot de passe principal n'est pas utilisé directement comme clé. Une clé en est dérivée avec PBKDF2 en 600 000 tours. Ces tours rendent chaque essai coûteux et lent pour quiconque tenterait de deviner votre mot de passe principal."
-        },
-        {
-          "h": "Le coffre : AES-256-GCM",
-          "p": "Le coffre est chiffré avec cette clé en AES-256-GCM. Le mode GCM vérifie aussi que les données chiffrées n'ont pas été modifiées : un coffre altéré est donc détecté."
-        },
-        {
-          "h": "Le chiffrement se fait sur votre appareil",
-          "p": "Tout ce travail se passe sur votre appareil. Que le stockage soit un navigateur ou votre propre serveur, seuls des fichiers chiffrés y sont envoyés."
-        }
-      ],
-      "faq": [
-        [
-          "Mon mot de passe principal est-il stocké quelque part ?",
-          "Non. Votre mot de passe principal ne quitte jamais votre appareil et n'est stocké nulle part."
-        ],
-        [
-          "À quoi servent les 600 000 tours de PBKDF2 ?",
-          "Ils ralentissent volontairement la dérivation de la clé, ce qui rend très difficile de retrouver le mot de passe principal par essais successifs."
-        ]
-      ]
+      "lead": "Votre coffre est chiffré sur votre appareil avec une clé dérivée de votre mot de passe principal. Il n'est enregistré nulle part avant cela."
     },
     {
       "slug": "serverless",

@@ -367,7 +367,7 @@
     "message": "○ Desktop je izvan mreže (lokalna predmemorija)"
   },
   "derivingKey": {
-    "message": "Stvaranje ključa (600.000 krugova PBKDF2)…"
+    "message": "Stvaranje ključa…"
   },
   "resetThisDevice": {
     "message": "Poništi ovaj uređaj"

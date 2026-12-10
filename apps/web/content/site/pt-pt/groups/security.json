@@ -3,42 +3,14 @@
   "title": "Segurança",
   "menuIntro": "A palavra-passe mestra nunca sai do seu dispositivo.",
   "metaTitle": "Segurança e cifragem | Open Password",
-  "metaDescription": "O Open Password cifra o cofre com AES-256-GCM e deriva a chave com PBKDF2 em 600.000 iterações. Sem servidor nem conta: só você abre o cofre.",
   "h1": "A chave é sua, o cofre está trancado.",
   "lead": "O cofre é cifrado no seu dispositivo, com uma chave derivada da palavra-passe mestra. Só depois disso é guardado seja onde for.",
   "items": [
     {
       "slug": "encryption",
       "title": "Cifragem",
-      "short": "AES-256-GCM e PBKDF2 com 600.000 iterações.",
-      "metaTitle": "Cifragem AES-256-GCM e PBKDF2 | Open Password",
-      "metaDescription": "O Open Password cifra o cofre com AES-256-GCM; a chave é derivada da palavra-passe mestra com PBKDF2 em 600.000 iterações. A cifragem ocorre no seu dispositivo.",
       "h1": "Primeiro cifrar, depois guardar.",
-      "lead": "O cofre é cifrado no seu dispositivo, com uma chave derivada da palavra-passe mestra. Só depois disso é guardado seja onde for.",
-      "sections": [
-        {
-          "h": "A chave: PBKDF2, 600.000 iterações",
-          "p": "A palavra-passe mestra não é usada diretamente como chave. É derivada uma chave com PBKDF2, em 600.000 iterações. Estas iterações tornam cada tentativa de adivinhar a palavra-passe mestra cara e lenta."
-        },
-        {
-          "h": "O cofre: AES-256-GCM",
-          "p": "O cofre é cifrado com esta chave, em AES-256-GCM. O modo GCM também verifica se os dados cifrados foram alterados, por isso um cofre adulterado é detetado."
-        },
-        {
-          "h": "A cifragem acontece no dispositivo",
-          "p": "Todo este processo decorre no seu dispositivo. Para o armazenamento, seja o navegador ou o seu próprio servidor, só vão ficheiros cifrados."
-        }
-      ],
-      "faq": [
-        [
-          "A minha palavra-passe mestra fica guardada em algum lado?",
-          "Não. A palavra-passe mestra nunca sai do seu dispositivo e não é guardada em lado nenhum."
-        ],
-        [
-          "Para que servem as 600.000 iterações do PBKDF2?",
-          "Tornam a derivação da chave deliberadamente lenta, o que dificulta muito descobrir a palavra-passe mestra por tentativa e erro."
-        ]
-      ]
+      "lead": "O cofre é cifrado no seu dispositivo, com uma chave derivada da palavra-passe mestra. Só depois disso é guardado seja onde for."
     },
     {
       "slug": "serverless",

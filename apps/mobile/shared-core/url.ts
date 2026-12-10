@@ -53,11 +53,41 @@ export function registrableDomain(host: string): string {
 
 export type MatchQuality = 'exact' | 'domain' | 'none';
 
+/**
+ * How widely a saved login applies:
+ *  - 'host'   (default): only the saved host itself, plus its "www." twin. A login for a.example.com
+ *              does not show up on b.example.com.
+ *  - 'domain': every host under the same registrable domain (Public Suffix List based, so
+ *              victim.github.io never matches attacker.github.io).
+ */
+export type UrlMatchMode = 'host' | 'domain';
+
+/**
+ * "www.example.com" → "example.com"; other hosts stay as they are. A "www." label that is itself
+ * the registrant under a public suffix ("www.github.io", "www.ck") is kept: "github.io" is not its twin.
+ */
+export function stripWww(host: string): string {
+  if (!host.startsWith('www.') || host.length <= 4) return host;
+  const rest = host.slice(4);
+  return isIp(rest) || publicSuffix(rest) === rest ? host : rest;
+}
+
+/** Two hosts are the same site for a "host" match: identical, or differing only by a leading "www.". */
+export function sameHost(a: string, b: string): boolean {
+  return a === b || stripWww(a) === stripWww(b);
+}
+
 /** Kayıt URL'si ile sayfa URL'sini karşılaştırır. */
-export function matchUrl(entryUrl: string, pageUrl: string): MatchQuality {
+export function matchUrl(entryUrl: string, pageUrl: string, mode: UrlMatchMode = 'host'): MatchQuality {
   const a = parseHost(entryUrl);
   const b = parseHost(pageUrl);
   if (!a || !b) return 'none';
-  if (a === b) return 'exact';
+  if (sameHost(a, b)) return 'exact';
+  if (mode !== 'domain') return 'none';
   return registrableDomain(a) === registrableDomain(b) ? 'domain' : 'none';
+}
+
+/** Whether a host falls within a WebAuthn RP ID's scope (the RP ID itself or one of its subdomains). */
+export function hostInRpScope(host: string, rpId: string): boolean {
+  return host === rpId || host.endsWith(`.${rpId}`);
 }

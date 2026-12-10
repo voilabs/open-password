@@ -3,42 +3,14 @@
   "title": "Beveiliging",
   "menuIntro": "Je hoofdwachtwoord verlaat je apparaat nooit.",
   "metaTitle": "Beveiliging en versleuteling | Open Password",
-  "metaDescription": "Open Password versleutelt je kluis met AES-256-GCM en leidt de sleutel af met PBKDF2 in 600.000 ronden. Geen server, geen account: alleen jij opent je kluis.",
   "h1": "De sleutel is van jou, de kluis zit op slot.",
   "lead": "Je kluis wordt op je apparaat versleuteld met een sleutel die uit je hoofdwachtwoord wordt afgeleid. Pas daarna wordt hij ergens opgeslagen.",
   "items": [
     {
       "slug": "encryption",
       "title": "Versleuteling",
-      "short": "AES-256-GCM en PBKDF2 met 600.000 ronden.",
-      "metaTitle": "AES-256-GCM-versleuteling en PBKDF2 | Open Password",
-      "metaDescription": "Open Password versleutelt je kluis met AES-256-GCM. De sleutel wordt met PBKDF2 in 600.000 ronden uit je hoofdwachtwoord afgeleid, op je apparaat en vóór het opslaan.",
       "h1": "Eerst versleutelen, dan opslaan.",
-      "lead": "Je kluis wordt op je apparaat versleuteld met een sleutel die uit je hoofdwachtwoord wordt afgeleid. Pas daarna wordt hij ergens opgeslagen.",
-      "sections": [
-        {
-          "h": "De sleutel: PBKDF2, 600.000 ronden",
-          "p": "Je hoofdwachtwoord wordt niet rechtstreeks als sleutel gebruikt. Met PBKDF2 wordt in 600.000 ronden een sleutel afgeleid. Die ronden maken elke poging van iemand die je hoofdwachtwoord probeert te raden duur en traag."
-        },
-        {
-          "h": "De kluis: AES-256-GCM",
-          "p": "De kluis wordt met deze sleutel versleuteld met AES-256-GCM. De GCM-modus controleert ook of de versleutelde gegevens zijn gewijzigd, dus een kluis waarmee is geknoeid, valt op."
-        },
-        {
-          "h": "Versleuteld op je apparaat",
-          "p": "Dit hele proces gebeurt op je apparaat. Naar de opslag gaan alleen versleutelde bestanden, of dat nu je browser is of je eigen server."
-        }
-      ],
-      "faq": [
-        [
-          "Wordt mijn hoofdwachtwoord ergens opgeslagen?",
-          "Nee. Je hoofdwachtwoord verlaat je apparaat nooit en wordt nergens opgeslagen."
-        ],
-        [
-          "Waar dienen de 600.000 ronden van PBKDF2 voor?",
-          "Ze vertragen het afleiden van de sleutel bewust. Daardoor is het hoofdwachtwoord veel moeilijker te achterhalen door te proberen."
-        ]
-      ]
+      "lead": "Je kluis wordt op je apparaat versleuteld met een sleutel die uit je hoofdwachtwoord wordt afgeleid. Pas daarna wordt hij ergens opgeslagen."
     },
     {
       "slug": "serverless",

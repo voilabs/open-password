@@ -3,22 +3,22 @@
   "title": "Security",
   "menuIntro": "Your master password never leaves your device.",
   "metaTitle": "Security and encryption | Open Password",
-  "metaDescription": "Open Password encrypts your vault with AES-256-GCM and derives the key with PBKDF2 in 600,000 rounds. No server, no account. Nobody but you can open it.",
+  "metaDescription": "Open Password encrypts your vault with AES-256-GCM and derives the key with Argon2id using 64 MB of memory. No server, no account. Nobody but you can open it.",
   "h1": "You hold the key, the vault stays locked.",
   "lead": "Your vault is encrypted on your device with a key derived from your master password. Only after that is it saved anywhere.",
   "items": [
     {
       "slug": "encryption",
       "title": "Encryption",
-      "short": "AES-256-GCM and PBKDF2 with 600,000 rounds.",
-      "metaTitle": "AES-256-GCM encryption and PBKDF2 | Open Password",
-      "metaDescription": "Open Password encrypts your vault with AES-256-GCM. The key is derived from your master password with PBKDF2 in 600,000 rounds, on your device before saving.",
+      "short": "AES-256-GCM and Argon2id.",
+      "metaTitle": "AES-256-GCM encryption and Argon2id | Open Password",
+      "metaDescription": "Open Password encrypts your vault with AES-256-GCM. The key is derived from your master password with Argon2id using 64 MB of memory, on your device before saving.",
       "h1": "Encrypt first, then save.",
       "lead": "Your vault is encrypted on your device with a key derived from your master password. Only after that is it saved anywhere.",
       "sections": [
         {
-          "h": "The key: PBKDF2, 600,000 rounds",
-          "p": "Your master password is not used directly as the key. A key is derived from it with PBKDF2 in 600,000 rounds. These rounds make every guess slow and expensive for anyone trying to work out your master password."
+          "h": "The key: Argon2id, 64 MB",
+          "p": "Your master password is not used directly as the key. A key is derived from it with Argon2id, spending 64 MB of memory and three passes on every attempt. Because each guess needs memory, trying millions of them at once on graphics cards is very expensive."
         },
         {
           "h": "The vault: AES-256-GCM",
@@ -35,8 +35,57 @@
           "No. Your master password never leaves your device and is stored nowhere."
         ],
         [
-          "What are the 600,000 PBKDF2 rounds for?",
-          "They deliberately slow down key derivation, which makes finding the master password by trial and error much harder."
+          "Why Argon2id?",
+          "Argon2id won the Password Hashing Competition and is standardised in RFC 9106. Every guess needs memory, so brute-force attacks cost far more than with PBKDF2."
+        ],
+        [
+          "What happens to my existing vault?",
+          "Vaults created with earlier versions keep opening with PBKDF2 (600,000 rounds). When you change your master password, the vault moves to Argon2id."
+        ]
+      ]
+    },
+    {
+      "slug": "threat-model",
+      "title": "What storage sees",
+      "short": "What the server sees, what it cannot, and what happens if it leaks.",
+      "metaTitle": "Security model: what does storage see? | Open Password",
+      "metaDescription": "WebDAV, GitHub or any other storage cannot open your vault: it only sees encrypted files. Here is plainly what is visible, what is not, and what happens if storage leaks.",
+      "h1": "You do not have to trust your storage.",
+      "lead": "Wherever your vault is saved, only encrypted files go there. Storage keeps your vault but cannot open it.",
+      "sections": [
+        {
+          "h": "What storage cannot see",
+          "p": "Titles, usernames, addresses, passwords, notes, 2FA codes and passkeys. All of it is encrypted on your device; storage only ever receives meaningless bytes. Your master password and key never leave your device."
+        },
+        {
+          "h": "What storage can see",
+          "p": "How many entries there are (each entry is its own file), roughly how large the files are, when they change, and the key derivation settings. A tampered file is noticed when it is decrypted; a deleted file or an old copy being served back is not yet detected separately."
+        },
+        {
+          "h": "If storage leaks",
+          "p": "Opening stolen files means guessing your master password. Argon2id forces every guess to spend 64 MB of memory and time. A long, unpredictable master password makes those guesses impractical."
+        }
+      ],
+      "faq": [
+        [
+          "Is WebDAV safe?",
+          "The security comes from the encryption, not from WebDAV. Your WebDAV server only stores encrypted files. We still recommend HTTPS and a strong password for the server itself."
+        ],
+        [
+          "If I use Amazon S3 or another cloud, can the company read my vault?",
+          "No. Whatever the provider, files are encrypted on your device and the provider only sees ciphertext. Running your own server adds privacy, but your vault's contents do not depend on it."
+        ],
+        [
+          "Am I still safe if I do not run the server myself?",
+          "Yes. Your vault's secrecy does not depend on how well the server is protected; it depends on your master password and the security of your device. Even a compromised server cannot read the contents."
+        ],
+        [
+          "What does it not protect against?",
+          "On an unlocked device the vault is decrypted in memory, so malware on your device or someone who learns your master password defeats the protection. If you forget your master password, the vault cannot be recovered."
+        ],
+        [
+          "Has it been independently audited?",
+          "Not yet. All the code is open source and anyone can review it; an independent audit is one of our goals."
         ]
       ]
     },

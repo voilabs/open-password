@@ -39,7 +39,7 @@ Where your data lives
 You choose the storage for each vault: this browser only, a private GitHub repository, GitLab, a WebDAV server (Nextcloud, Synology…) or the Open Password desktop app. Only encrypted files are written there.
 
 Security
-• Keys are derived from your master password with PBKDF2 (600,000 rounds); data is encrypted with AES-GCM
+• Keys are derived from your master password with Argon2id (64 MB of memory); data is encrypted with AES-GCM
 • Your master password never leaves your device and cannot be recovered
 • Autofill works only on HTTPS pages and only for entries that match the site
 • Auto-lock and automatic clipboard clearing

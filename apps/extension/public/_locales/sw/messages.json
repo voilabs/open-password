@@ -367,7 +367,7 @@
     "message": "○ Kompyuta iko nje ya mtandao (akiba ya ndani)"
   },
   "derivingKey": {
-    "message": "Inaunda ufunguo (mizunguko 600,000 ya PBKDF2)…"
+    "message": "Inaunda ufunguo…"
   },
   "resetThisDevice": {
     "message": "Weka upya kifaa hiki"

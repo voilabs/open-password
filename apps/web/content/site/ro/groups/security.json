@@ -3,42 +3,14 @@
   "title": "Securitate",
   "menuIntro": "Parola ta principală nu părăsește niciodată dispozitivul.",
   "metaTitle": "Securitate și criptare | Open Password",
-  "metaDescription": "Open Password îți criptează seiful cu AES-256-GCM și derivă cheia cu PBKDF2 în 600.000 de runde. Fără server, fără cont. Nimeni în afară de tine nu îl poate deschide.",
   "h1": "Tu ții cheia, seiful rămâne încuiat.",
   "lead": "Seiful tău este criptat pe dispozitivul tău cu o cheie derivată din parola ta principală. Abia după aceea este salvat undeva.",
   "items": [
     {
       "slug": "encryption",
       "title": "Criptare",
-      "short": "AES-256-GCM și PBKDF2 în 600.000 de runde.",
-      "metaTitle": "Criptare AES-256-GCM și PBKDF2 | Open Password",
-      "metaDescription": "Open Password îți criptează seiful cu AES-256-GCM. Cheia este derivată din parola ta principală cu PBKDF2 în 600.000 de runde, pe dispozitivul tău, înainte de salvare.",
       "h1": "Mai întâi criptează, apoi salvează.",
-      "lead": "Seiful tău este criptat pe dispozitivul tău cu o cheie derivată din parola ta principală. Abia după aceea este salvat undeva.",
-      "sections": [
-        {
-          "h": "Cheia: PBKDF2, 600.000 de runde",
-          "p": "Parola ta principală nu este folosită direct ca cheie. O cheie este derivată din ea cu PBKDF2 în 600.000 de runde. Aceste runde fac fiecare încercare lentă și costisitoare pentru oricine încearcă să îți ghicească parola principală."
-        },
-        {
-          "h": "Seiful: AES-256-GCM",
-          "p": "Seiful este criptat cu această cheie folosind AES-256-GCM. Modul GCM verifică și dacă datele criptate au fost modificate, astfel încât un seif alterat este detectat."
-        },
-        {
-          "h": "Criptarea are loc pe dispozitivul tău",
-          "p": "Toate acestea se întâmplă pe dispozitivul tău. În stocare ajung doar fișiere criptate, fie că este vorba de un browser sau de propriul tău server."
-        }
-      ],
-      "faq": [
-        [
-          "Este parola mea principală stocată undeva?",
-          "Nu. Parola ta principală nu părăsește niciodată dispozitivul și nu este stocată nicăieri."
-        ],
-        [
-          "La ce folosesc cele 600.000 de runde PBKDF2?",
-          "Încetinesc intenționat derivarea cheii, ceea ce face mult mai grea găsirea parolei principale prin încercări repetate."
-        ]
-      ]
+      "lead": "Seiful tău este criptat pe dispozitivul tău cu o cheie derivată din parola ta principală. Abia după aceea este salvat undeva."
     },
     {
       "slug": "serverless",

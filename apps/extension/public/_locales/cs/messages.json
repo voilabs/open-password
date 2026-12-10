@@ -367,7 +367,7 @@
     "message": "○ Desktop offline (místní mezipaměť)"
   },
   "derivingKey": {
-    "message": "Odvozování klíče (600 000 kol PBKDF2)…"
+    "message": "Odvozování klíče…"
   },
   "resetThisDevice": {
     "message": "Obnovit toto zařízení"

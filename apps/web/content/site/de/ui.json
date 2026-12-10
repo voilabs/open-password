@@ -41,7 +41,7 @@
     "metaDescription": "Passwörter, Passkeys und 2FA-Codes in einem Tresor. Er wird auf Ihrem Gerät mit AES-256-GCM verschlüsselt. Kein Server, kein Konto, keine Werbung.",
     "heroLines": ["Ihren Tresor", "öffnen nur Sie."],
     "heroLead": "Passwörter, Passkeys und 2FA-Codes in einem Tresor, verschlüsselt auf Ihrem Gerät. Kein Server, kein Konto, kostenlos und quelloffen.",
-    "facts": ["GCM-Verschlüsselung", "PBKDF2-Runden", "Sprachen verfügbar"],
+    "facts": ["GCM-Verschlüsselung", "Argon2id-Speicher", "Sprachen verfügbar"],
     "featuresLines": ["Alles in", "einem Tresor."],
     "featuresLead": "Passwörter, Passkeys und 2FA-Codes. Alles an einem Ort, mit derselben Verschlüsselung.",
     "features": [
@@ -56,7 +56,7 @@
     "securityLead": "Deshalb kann niemand außer Ihnen den Tresor öffnen, auch der Entwickler nicht. Das hat einen Preis: Wenn Sie Ihr Master-Passwort vergessen, gibt es keinen Weg zurück.",
     "steps": [
       ["Master-Passwort", "Bleibt auf Ihrem Gerät und wird nirgends gespeichert."],
-      ["PBKDF2", "Der Schlüssel wird in 600.000 Runden abgeleitet."],
+      ["Argon2id", "Der Schlüssel wird mit 64 MB Arbeitsspeicher abgeleitet."],
       ["Schlüssel", "Existiert nur in dieser Sitzung, im Arbeitsspeicher."],
       ["AES-256-GCM", "Der Tresor wird mit diesem Schlüssel verschlüsselt."],
       ["Verschlüsselte Datei", "Erst danach wird gespeichert."]

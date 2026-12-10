@@ -4,7 +4,7 @@ Pilih storan anda: penyemak imbas ini, repositori GitHub peribadi anda, projek G
 
 Isi log masuk; simpan dan kemas kini akaun; menjana kata laluan yang kukuh; gunakan kekunci laluan; tangkap kod QR 2FA dari skrin; cari berbilang peti besi; semak kesihatan kata laluan; mengimport, mengeksport dan menyegerakkan data yang disulitkan.
 
-Bilik kebal anda disulitkan pada peranti anda dengan AES-256-GCM dan kunci yang diperoleh daripada kata laluan induk anda menggunakan PBKDF2-SHA256. Pembekal storan hanya menerima fail bilik kebal yang disulitkan. Pembangun tidak dapat memulihkan kata laluan induk anda. Eksport teks biasa mengandungi maklumat sensitif.
+Bilik kebal anda disulitkan pada peranti anda dengan AES-256-GCM dan kunci yang diperoleh daripada kata laluan induk anda menggunakan Argon2id. Pembekal storan hanya menerima fail bilik kebal yang disulitkan. Pembangun tidak dapat memulihkan kata laluan induk anda. Eksport teks biasa mengandungi maklumat sensitif.
 
 Sambungan menggunakan akses tapak untuk autolengkap dan menyimpan cadangan. Anda mencetuskan tangkapan QR, yang diproses secara setempat. Tiada pangkalan data bilik kebal atau analitis yang dikendalikan oleh pembangun. Perkongsian desktop berfungsi pada komputer yang sama; gunakan pembekal storan anda untuk penyegerakan merentas peranti.
 

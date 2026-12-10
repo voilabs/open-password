@@ -41,7 +41,7 @@
     "metaDescription": "Guarda tus contraseñas, passkeys y códigos 2FA en una sola bóveda. Se cifra en tu dispositivo con AES-256-GCM. Sin servidor, sin cuenta, sin anuncios.",
     "heroLines": ["Tú abres", "tu bóveda."],
     "heroLead": "Contraseñas, passkeys y códigos 2FA en una sola bóveda, cifrada en tu dispositivo. Sin servidor, sin cuenta, gratis y de código abierto.",
-    "facts": ["cifrado GCM", "rondas de PBKDF2", "idiomas disponibles"],
+    "facts": ["cifrado GCM", "de memoria Argon2id", "idiomas disponibles"],
     "featuresLines": ["Todo en", "una bóveda."],
     "featuresLead": "Contraseñas, passkeys y códigos 2FA. Todo en el mismo lugar y con el mismo cifrado.",
     "features": [
@@ -56,7 +56,7 @@
     "securityLead": "Por eso nadie más que tú puede abrir la bóveda, ni siquiera el desarrollador. Hay un costo: si olvidas tu contraseña maestra, no hay forma de recuperarla.",
     "steps": [
       ["Contraseña maestra", "Se queda en tu dispositivo y no se guarda en ningún lado."],
-      ["PBKDF2", "La clave se deriva con 600.000 rondas."],
+      ["Argon2id", "La clave se deriva usando 64 MB de memoria."],
       ["Clave", "Existe solo en la memoria durante esta sesión."],
       ["AES-256-GCM", "La bóveda se cifra con esta clave."],
       ["Archivo cifrado", "Solo entonces se guarda."]

@@ -367,7 +367,7 @@
     "message": "○ Aplikacja offline (lokalna pamięć)"
   },
   "derivingKey": {
-    "message": "Wyprowadzanie klucza (600 000 rund PBKDF2)…"
+    "message": "Wyprowadzanie klucza…"
   },
   "resetThisDevice": {
     "message": "Zresetuj to urządzenie"

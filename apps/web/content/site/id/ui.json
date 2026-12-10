@@ -41,7 +41,7 @@
     "metaDescription": "Simpan kata sandi, kunci sandi, dan kode 2FA di satu brankas. Brankas dienkripsi AES-256-GCM di perangkat Anda; tanpa server, akun, atau iklan.",
     "heroLines": ["Hanya Anda", "yang buka brankas."],
     "heroLead": "Kata sandi, kunci sandi, dan kode 2FA dalam satu brankas, terenkripsi di perangkat Anda. Tanpa server, tanpa akun, gratis, dan sumber terbuka.",
-    "facts": ["dengan mode GCM", "putaran PBKDF2", "bahasa didukung"],
+    "facts": ["dengan mode GCM", "memori Argon2id", "bahasa didukung"],
     "featuresLines": ["Semua dalam", "satu brankas."],
     "featuresLead": "Kata sandi, kunci sandi, dan kode 2FA. Semuanya di satu tempat, dengan enkripsi yang sama.",
     "features": [
@@ -56,7 +56,7 @@
     "securityLead": "Karena itu tidak ada orang lain yang bisa membuka brankas Anda, termasuk pengembang. Ada harganya: jika Anda lupa kata sandi utama, tidak ada cara untuk memulihkannya.",
     "steps": [
       ["Kata sandi utama", "Tetap di perangkat Anda, tidak disimpan di mana pun."],
-      ["PBKDF2", "Kunci diturunkan lewat 600.000 putaran."],
+      ["Argon2id", "Kunci diturunkan menggunakan memori 64 MB."],
       ["Kunci", "Hanya ada di memori selama sesi ini."],
       ["AES-256-GCM", "Brankas dienkripsi dengan kunci ini."],
       ["File terenkripsi", "Baru setelah itu disimpan."]

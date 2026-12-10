@@ -3,42 +3,14 @@
   "title": "Seguretat",
   "menuIntro": "La teva contrasenya mestra no surt mai del teu dispositiu.",
   "metaTitle": "Seguretat i xifrat | Open Password",
-  "metaDescription": "Open Password xifra la teva caixa forta amb AES-256-GCM i genera la clau amb PBKDF2 en 600.000 rondes. Sense servidor, sense compte. Ningú més que tu no la pot obrir.",
   "h1": "Tu tens la clau, la caixa forta roman tancada.",
   "lead": "La teva caixa forta es xifra al teu dispositiu amb una clau generada a partir de la teva contrasenya mestra. Només després es desa enlloc.",
   "items": [
     {
       "slug": "encryption",
       "title": "Xifrat",
-      "short": "AES-256-GCM i PBKDF2 amb 600.000 rondes.",
-      "metaTitle": "Xifrat AES-256-GCM i PBKDF2 | Open Password",
-      "metaDescription": "Open Password xifra la teva caixa forta amb AES-256-GCM. La clau es genera a partir de la teva contrasenya mestra amb PBKDF2 en 600.000 rondes, al teu dispositiu abans de desar-la.",
       "h1": "Primer xifra, després desa.",
-      "lead": "La teva caixa forta es xifra al teu dispositiu amb una clau generada a partir de la teva contrasenya mestra. Només després es desa enlloc.",
-      "sections": [
-        {
-          "h": "La clau: PBKDF2, 600.000 rondes",
-          "p": "La teva contrasenya mestra no es fa servir directament com a clau. Se'n genera una clau amb PBKDF2 en 600.000 rondes. Aquestes rondes fan que cada intent sigui lent i costós per a qualsevol que provi d'endevinar la teva contrasenya mestra."
-        },
-        {
-          "h": "La caixa forta: AES-256-GCM",
-          "p": "La caixa forta es xifra amb aquesta clau mitjançant AES-256-GCM. El mode GCM també comprova si les dades xifrades s'han modificat, de manera que es detecta qualsevol caixa manipulada."
-        },
-        {
-          "h": "El xifrat passa al teu dispositiu",
-          "p": "Tot això passa al teu dispositiu. Només van fitxers xifrats a l'emmagatzematge, tant si és un navegador com si és el teu propi servidor."
-        }
-      ],
-      "faq": [
-        [
-          "La meva contrasenya mestra es desa en algun lloc?",
-          "No. La teva contrasenya mestra no surt mai del teu dispositiu i no es desa enlloc."
-        ],
-        [
-          "Per a què serveixen les 600.000 rondes de PBKDF2?",
-          "Alenteixen deliberadament la generació de la clau, la qual cosa fa molt més difícil trobar la contrasenya mestra per prova i error."
-        ]
-      ]
+      "lead": "La teva caixa forta es xifra al teu dispositiu amb una clau generada a partir de la teva contrasenya mestra. Només després es desa enlloc."
     },
     {
       "slug": "serverless",

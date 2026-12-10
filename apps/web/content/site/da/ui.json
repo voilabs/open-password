@@ -41,7 +41,7 @@
     "metaDescription": "Gem adgangskoder, adgangsnøgler og 2FA-koder i én boks. Boksen krypteres på din enhed med AES-256-GCM. Ingen server, ingen konto, ingen reklamer.",
     "heroLines": ["Det er dig,", "der åbner boksen."],
     "heroLead": "Adgangskoder, adgangsnøgler og 2FA-koder i én boks, krypteret på din enhed. Ingen server, ingen konto, gratis og med åben kildekode.",
-    "facts": ["GCM-kryptering", "PBKDF2-runder", "sprog at vælge mellem"],
+    "facts": ["GCM-kryptering", "Argon2id-hukommelse", "sprog at vælge mellem"],
     "featuresLines": ["Alt samlet", "i én boks."],
     "featuresLead": "Adgangskoder, adgangsnøgler og 2FA-koder. Alt samme sted, med samme kryptering.",
     "features": [
@@ -56,7 +56,7 @@
     "securityLead": "Derfor kan ingen andre end dig åbne boksen, heller ikke udvikleren. Det har en pris: glemmer du din hovedadgangskode, er der ingen vej tilbage.",
     "steps": [
       ["Hovedadgangskode", "Bliver på din enhed og gemmes ingen steder."],
-      ["PBKDF2", "Nøglen udledes med 600.000 runder."],
+      ["Argon2id", "Nøglen udledes med 64 MB hukommelse."],
       ["Nøgle", "Findes kun i hukommelsen under denne session."],
       ["AES-256-GCM", "Boksen krypteres med denne nøgle."],
       ["Krypteret fil", "Først derefter gemmes den."]

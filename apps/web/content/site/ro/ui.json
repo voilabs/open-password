@@ -41,7 +41,7 @@
     "metaDescription": "Păstrează parolele, cheile de acces și codurile 2FA într-un singur seif. Seiful este criptat pe dispozitivul tău cu AES-256-GCM. Fără server, cont sau reclame.",
     "heroLines": ["Seiful îl", "deschizi tu."],
     "heroLead": "Parole, chei de acces și coduri 2FA într-un singur seif, criptat pe dispozitivul tău. Fără server, fără cont, gratuit și open source.",
-    "facts": ["criptare GCM", "runde PBKDF2", "de limbi disponibile"],
+    "facts": ["criptare GCM", "memorie Argon2id", "de limbi disponibile"],
     "featuresLines": ["Totul într-un", "singur seif."],
     "featuresLead": "Parole, chei de acces și coduri 2FA. Toate în același loc, cu aceeași criptare.",
     "features": [
@@ -56,7 +56,7 @@
     "securityLead": "De aceea nimeni nu îți poate deschide seiful, nici dezvoltatorul. Există și un preț: dacă uiți parola principală, nu există nicio cale de recuperare.",
     "steps": [
       ["Parola principală", "Rămâne pe dispozitivul tău și nu este salvată nicăieri."],
-      ["PBKDF2", "Cheia este derivată în 600.000 de runde."],
+      ["Argon2id", "Cheia este derivată folosind 64 MB de memorie."],
       ["Cheia", "Trăiește doar în această sesiune, în memorie."],
       ["AES-256-GCM", "Seiful este criptat cu această cheie."],
       ["Fișier criptat", "Abia după aceea este salvat."]

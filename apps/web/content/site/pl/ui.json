@@ -41,7 +41,7 @@
     "metaDescription": "Trzymaj hasła, klucze dostępu i kody 2FA w jednym sejfie. Sejf jest szyfrowany na Twoim urządzeniu AES-256-GCM. Bez serwera, konta i reklam.",
     "heroLines": ["Sejf otwierasz", "tylko Ty."],
     "heroLead": "Hasła, klucze dostępu i kody 2FA w jednym sejfie, zaszyfrowane na Twoim urządzeniu. Bez serwera i konta, darmowy i open source.",
-    "facts": ["w trybie GCM", "rund PBKDF2", "języki do wyboru"],
+    "facts": ["w trybie GCM", "pamięci Argon2id", "języki do wyboru"],
     "featuresLines": ["Wszystko", "w jednym sejfie."],
     "featuresLead": "Hasła, klucze dostępu i kody 2FA. Wszystko w jednym miejscu, z tym samym szyfrowaniem.",
     "features": [
@@ -56,7 +56,7 @@
     "securityLead": "Dlatego nikt poza Tobą nie otworzy sejfu, łącznie z twórcą. Ma to swoją cenę: jeśli zapomnisz hasła głównego, nie ma sposobu, by je odzyskać.",
     "steps": [
       ["Hasło główne", "Zostaje na Twoim urządzeniu i nigdzie nie jest zapisywane."],
-      ["PBKDF2", "Klucz jest wyprowadzany w 600 000 rund."],
+      ["Argon2id", "Klucz jest wyprowadzany z użyciem 64 MB pamięci."],
       ["Klucz", "Żyje tylko w tej sesji, w pamięci."],
       ["AES-256-GCM", "Sejf jest szyfrowany tym kluczem."],
       ["Zaszyfrowany plik", "Dopiero wtedy jest zapisywany."]

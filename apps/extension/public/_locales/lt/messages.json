@@ -367,7 +367,7 @@
     "message": "○ Kompiuteris neprisijungęs (vietinė talpykla)"
   },
   "derivingKey": {
-    "message": "Kuriamas raktas (600 000 PBKDF2 ciklų)…"
+    "message": "Kuriamas raktas…"
   },
   "resetThisDevice": {
     "message": "Atkurti šį įrenginį"
