@@ -3,7 +3,7 @@
  * before `eas submit`, so the committed eas.json keeps working for manual submits.
  * Only file paths and IDs are written; the key files themselves stay in $RUNNER_TEMP.
  *
- *   node scripts/ci-submit-profile.cjs android   (PLAY_KEY_PATH, PLAY_TRACK)
+ *   node scripts/ci-submit-profile.cjs android   (PLAY_KEY_PATH, PLAY_TRACK, PLAY_RELEASE_STATUS)
  *   node scripts/ci-submit-profile.cjs ios       (ASC_KEY_PATH, ASC_KEY_ID, ASC_ISSUER_ID, ASC_APP_ID, APPLE_TEAM_ID)
  */
 const fs = require('fs');
@@ -34,6 +34,15 @@ if (platform === 'android') {
     profile.track = track;
   }
   profile.track ??= 'internal';
+  // completed = rolled out to the track's testers/users right away; draft = waits in Play Console
+  const status = (process.env.PLAY_RELEASE_STATUS || '').trim();
+  if (status) {
+    if (!['completed', 'draft', 'inProgress', 'halted'].includes(status)) {
+      console.error(`::error::Unknown Play release status ${status}`);
+      process.exit(1);
+    }
+    profile.releaseStatus = status;
+  }
 } else if (platform === 'ios') {
   profile.ascApiKeyPath = need('ASC_KEY_PATH');
   profile.ascApiKeyId = need('ASC_KEY_ID');
