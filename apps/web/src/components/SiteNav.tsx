@@ -1,4 +1,4 @@
-import { VoiLabsBar } from "@/components/VoiLabsBar";
+import { VoiLabsParent } from "@/components/VoiLabsBar";
 import {
   ArrowLeftRight,
   AtSign,
@@ -532,16 +532,9 @@ export function SiteNav({
   const [mobileGroup, setMobileGroup] = useState<string | null>(null);
   const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  // the VoiLabs bar (45px) sits above the page; the floating header rides
-  // below it and settles at 16px once the bar has scrolled away
-  const [top, setTop] = useState(57);
-
   // a plain scroll listener: it reacts at once, whatever the frame loop is doing
   useEffect(() => {
-    const on = () => {
-      setScrolled(window.scrollY > 24);
-      setTop(Math.max(16, 57 - window.scrollY));
-    };
+    const on = () => setScrolled(window.scrollY > 24);
     on();
     window.addEventListener("scroll", on, { passive: true });
     return () => window.removeEventListener("scroll", on);
@@ -604,293 +597,290 @@ export function SiteNav({
   );
 
   return (
-    <>
-      <VoiLabsBar current="open-password" locale={locale} />
-      <motion.header
-        className="pointer-events-none fixed inset-x-0 z-50"
-        style={{ top }}
-        initial={{ y: -24, opacity: 0 }}
-        animate={{ y: 0, opacity: 1 }}
-        transition={{ duration: 0.6, ease: EASE }}
-      >
-        <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-16">
-          {/* -mx-3/px-3: the card reaches 12px past the container, the content stays on its edge */}
-          <div
-            className={`pointer-events-auto relative -mx-3 flex items-center justify-between gap-6 px-3 py-2 ${c.text}`}
-            onPointerLeave={closeSoon}
-            onPointerEnter={() =>
-              closeTimer.current && clearTimeout(closeTimer.current)
-            }
-          >
-            <motion.span
+    <motion.header
+      className="pointer-events-none fixed inset-x-0 top-4 z-50"
+      initial={{ y: -24, opacity: 0 }}
+      animate={{ y: 0, opacity: 1 }}
+      transition={{ duration: 0.6, ease: EASE }}
+    >
+      <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-16">
+        {/* -mx-3/px-3: the card reaches 12px past the container, the content stays on its edge */}
+        <div
+          className={`pointer-events-auto relative -mx-3 flex items-center justify-between gap-6 px-3 py-2 ${c.text}`}
+          onPointerLeave={closeSoon}
+          onPointerEnter={() =>
+            closeTimer.current && clearTimeout(closeTimer.current)
+          }
+        >
+          <motion.span
+            aria-hidden="true"
+            className="absolute inset-0 rounded-2xl border border-ink/10 bg-card/95 shadow-[0_16px_40px_-18px_oklch(15%_0.01_286/0.45)] backdrop-blur-xl"
+            initial={false}
+            animate={{ opacity: solid ? 1 : 0, scale: solid ? 1 : 0.985 }}
+            transition={{ duration: 0.3, ease: EASE }}
+          />
+
+          {/* Lockup: "VOILABS | Open Password", the maker first, then the product. */}
+          <div className="relative flex items-center gap-2.5">
+            <span className="mr-1 flex items-center gap-3.5">
+              <VoiLabsParent />
+            </span>
+            <a
+              href={home}
+              tabIndex={-1}
               aria-hidden="true"
-              className="absolute inset-0 rounded-2xl border border-ink/10 bg-card/95 shadow-[0_16px_40px_-18px_oklch(15%_0.01_286/0.45)] backdrop-blur-xl"
-              initial={false}
-              animate={{ opacity: solid ? 1 : 0, scale: solid ? 1 : 0.985 }}
-              transition={{ duration: 0.3, ease: EASE }}
-            />
-
-            {/* Product lockup. The VoiLabs family bar sits above the page. */}
-            <div className="relative flex items-center gap-2.5">
-              <a
-                href={home}
-                tabIndex={-1}
-                aria-hidden="true"
-                className="shrink-0 rounded-xl no-underline"
-              >
-                <img
-                  src="/logo.png"
-                  alt=""
-                  width={40}
-                  height={40}
-                  className="size-10 rounded-[11px]"
-                />
-              </a>
-              <a
-                href={home}
-                className="font-display text-[1.125rem] leading-none font-semibold tracking-[-0.022em] whitespace-nowrap no-underline sm:text-[1.25rem]"
-              >
-                Open Password
-              </a>
-            </div>
-
-            <nav
-              className="relative hidden items-center lg:flex"
-              aria-label={ui.common.mainMenu}
-              onPointerLeave={() => setHover(null)}
+              className="shrink-0 rounded-xl no-underline"
             >
-              {menus.map((m, i) => (
-                <Fragment key={m.id}>
-                  {i === menus.length - 1 && downloadsLink}
-                  <a
-                    href={m.href}
-                    aria-haspopup="true"
-                    aria-expanded={menu === m.id}
-                    onPointerEnter={() => {
-                      setHover(m.id);
-                      openMenu(m.id);
-                    }}
-                    onFocus={() => {
-                      setHover(m.id);
-                      openMenu(m.id);
-                    }}
-                    className={`relative flex items-center gap-1.5 rounded-xl px-4 py-2.5 text-sm font-medium no-underline transition-colors ${c.link}`}
-                  >
-                    {hover === m.id && (
-                      <motion.span
-                        layoutId="site-nav-hover"
-                        className={`absolute inset-0 rounded-xl ${c.pill}`}
-                        transition={{
-                          type: "spring",
-                          stiffness: 500,
-                          damping: 40,
-                        }}
-                      />
-                    )}
-                    <span className="relative">{m.title}</span>
-                    <span className="relative">
-                      <Chevron open={menu === m.id} />
-                    </span>
-                  </a>
-                </Fragment>
-              ))}
-            </nav>
+              <img
+                src="/logo.png"
+                alt=""
+                width={40}
+                height={40}
+                className="size-10 rounded-[11px]"
+              />
+            </a>
+            <a
+              href={home}
+              className="font-display text-[1.125rem] leading-none font-semibold tracking-[-0.022em] whitespace-nowrap no-underline sm:text-[1.25rem]"
+            >
+              Open Password
+            </a>
+          </div>
 
-            <div className="relative flex items-center gap-1.5">
-              <motion.a
-                href={REPOSITORY_URL}
-                whileTap={{ scale: 0.95 }}
-                aria-label="GitHub"
-                className={`hidden h-11 min-w-11 items-center justify-center gap-2 rounded-xl px-3 no-underline transition-colors sm:flex ${c.ghost}`}
-              >
-                <GitHub />
-                <GitHubStars locale={locale} />
-              </motion.a>
-              <LangSwitch ghost={c.ghost} locale={locale} links={links} />
-              <motion.a
-                href={lp("/download")}
-                initial="rest"
-                animate="rest"
-                whileHover="hover"
-                whileTap={{ scale: 0.97 }}
-                className={`flex min-h-11 items-center gap-2 rounded-xl px-4 text-sm font-semibold no-underline transition-colors sm:px-5 ${c.cta}`}
-              >
-                {ui.common.downloadShort}
-                <span className="hidden sm:inline">
-                  <Arrow />
-                </span>
-              </motion.a>
-              {/* phone menu toggle: two bars that cross into an X */}
-              <motion.button
-                type="button"
-                aria-label={open ? ui.common.closeMenu : ui.common.openMenu}
-                aria-expanded={open}
-                aria-controls="site-nav-menu"
-                onClick={() => setOpen((o) => !o)}
-                whileTap={{ scale: 0.95 }}
-                className={`relative grid size-11 place-items-center rounded-xl transition-colors lg:hidden ${c.ghost}`}
-              >
-                <motion.span
-                  className="absolute h-[2px] w-5 rounded-full bg-current"
-                  animate={open ? { rotate: 45, y: 0 } : { rotate: 0, y: -4 }}
-                  transition={{ duration: 0.25, ease: EASE }}
-                />
-                <motion.span
-                  className="absolute h-[2px] w-5 rounded-full bg-current"
-                  animate={open ? { rotate: -45, y: 0 } : { rotate: 0, y: 4 }}
-                  transition={{ duration: 0.25, ease: EASE }}
-                />
-              </motion.button>
-            </div>
-
-            {/* desktop mega menu */}
-            <AnimatePresence>
-              {current && (
-                <motion.div
-                  key="mega"
-                  initial={{ opacity: 0, y: -8, scale: 0.985 }}
-                  animate={{ opacity: 1, y: 0, scale: 1 }}
-                  exit={{ opacity: 0, y: -6, scale: 0.985 }}
-                  transition={{ duration: 0.22, ease: EASE }}
-                  className="absolute inset-x-0 top-full hidden origin-top pt-2 text-ink lg:block"
+          <nav
+            className="relative hidden items-center lg:flex"
+            aria-label={ui.common.mainMenu}
+            onPointerLeave={() => setHover(null)}
+          >
+            {menus.map((m, i) => (
+              <Fragment key={m.id}>
+                {i === menus.length - 1 && downloadsLink}
+                <a
+                  href={m.href}
+                  aria-haspopup="true"
+                  aria-expanded={menu === m.id}
+                  onPointerEnter={() => {
+                    setHover(m.id);
+                    openMenu(m.id);
+                  }}
+                  onFocus={() => {
+                    setHover(m.id);
+                    openMenu(m.id);
+                  }}
+                  className={`relative flex items-center gap-1.5 rounded-xl px-4 py-2.5 text-sm font-medium no-underline transition-colors ${c.link}`}
                 >
-                  <div className="rounded-2xl border border-ink/10 bg-card p-3 shadow-[0_24px_60px_-24px_oklch(15%_0.01_286/0.5)]">
-                    <AnimatePresence mode="wait" initial={false}>
-                      <motion.div
-                        key={current.id}
-                        initial={{ opacity: 0, x: 8 }}
-                        animate={{ opacity: 1, x: 0 }}
-                        exit={{ opacity: 0, x: -8 }}
-                        transition={{ duration: 0.16, ease: EASE }}
+                  {hover === m.id && (
+                    <motion.span
+                      layoutId="site-nav-hover"
+                      className={`absolute inset-0 rounded-xl ${c.pill}`}
+                      transition={{
+                        type: "spring",
+                        stiffness: 500,
+                        damping: 40,
+                      }}
+                    />
+                  )}
+                  <span className="relative">{m.title}</span>
+                  <span className="relative">
+                    <Chevron open={menu === m.id} />
+                  </span>
+                </a>
+              </Fragment>
+            ))}
+          </nav>
+
+          <div className="relative flex items-center gap-1.5">
+            <motion.a
+              href={REPOSITORY_URL}
+              whileTap={{ scale: 0.95 }}
+              aria-label="GitHub"
+              className={`hidden h-11 min-w-11 items-center justify-center gap-2 rounded-xl px-3 no-underline transition-colors sm:flex ${c.ghost}`}
+            >
+              <GitHub />
+              <GitHubStars locale={locale} />
+            </motion.a>
+            <LangSwitch ghost={c.ghost} locale={locale} links={links} />
+            <motion.a
+              href={lp("/download")}
+              initial="rest"
+              animate="rest"
+              whileHover="hover"
+              whileTap={{ scale: 0.97 }}
+              className={`flex min-h-11 items-center gap-2 rounded-xl px-4 text-sm font-semibold no-underline transition-colors sm:px-5 ${c.cta}`}
+            >
+              {ui.common.downloadShort}
+              <span className="hidden sm:inline">
+                <Arrow />
+              </span>
+            </motion.a>
+            {/* phone menu toggle: two bars that cross into an X */}
+            <motion.button
+              type="button"
+              aria-label={open ? ui.common.closeMenu : ui.common.openMenu}
+              aria-expanded={open}
+              aria-controls="site-nav-menu"
+              onClick={() => setOpen((o) => !o)}
+              whileTap={{ scale: 0.95 }}
+              className={`relative grid size-11 place-items-center rounded-xl transition-colors lg:hidden ${c.ghost}`}
+            >
+              <motion.span
+                className="absolute h-[2px] w-5 rounded-full bg-current"
+                animate={open ? { rotate: 45, y: 0 } : { rotate: 0, y: -4 }}
+                transition={{ duration: 0.25, ease: EASE }}
+              />
+              <motion.span
+                className="absolute h-[2px] w-5 rounded-full bg-current"
+                animate={open ? { rotate: -45, y: 0 } : { rotate: 0, y: 4 }}
+                transition={{ duration: 0.25, ease: EASE }}
+              />
+            </motion.button>
+          </div>
+
+          {/* desktop mega menu */}
+          <AnimatePresence>
+            {current && (
+              <motion.div
+                key="mega"
+                initial={{ opacity: 0, y: -8, scale: 0.985 }}
+                animate={{ opacity: 1, y: 0, scale: 1 }}
+                exit={{ opacity: 0, y: -6, scale: 0.985 }}
+                transition={{ duration: 0.22, ease: EASE }}
+                className="absolute inset-x-0 top-full hidden origin-top pt-2 text-ink lg:block"
+              >
+                <div className="rounded-2xl border border-ink/10 bg-card p-3 shadow-[0_24px_60px_-24px_oklch(15%_0.01_286/0.5)]">
+                  <AnimatePresence mode="wait" initial={false}>
+                    <motion.div
+                      key={current.id}
+                      initial={{ opacity: 0, x: 8 }}
+                      animate={{ opacity: 1, x: 0 }}
+                      exit={{ opacity: 0, x: -8 }}
+                      transition={{ duration: 0.16, ease: EASE }}
+                    >
+                      <MegaPanel m={current} />
+                    </motion.div>
+                  </AnimatePresence>
+                </div>
+              </motion.div>
+            )}
+          </AnimatePresence>
+
+          {/* phone menu: each group folds open to show its pages */}
+          <AnimatePresence>
+            {open && (
+              <motion.nav
+                id="site-nav-menu"
+                aria-label={ui.common.mobileMenu}
+                initial={{ opacity: 0, y: -8, scale: 0.98 }}
+                animate={{ opacity: 1, y: 0, scale: 1 }}
+                exit={{ opacity: 0, y: -6, scale: 0.98 }}
+                transition={{ duration: 0.22, ease: EASE }}
+                className="absolute inset-x-0 top-full mt-2 max-h-[calc(100svh-7rem)] origin-top overflow-y-auto rounded-2xl border border-ink/10 bg-card p-2 text-ink shadow-[0_16px_40px_-18px_oklch(15%_0.01_286/0.45)] lg:hidden"
+              >
+                {menus
+                  .flatMap((m) => [
+                    menus.length > 1 && m.sections.length > 1 ? (
+                      <p
+                        key={m.id}
+                        className="m-0 px-4 pt-4 pb-1 text-[0.8125rem] font-semibold text-muted"
                       >
-                        <MegaPanel m={current} />
-                      </motion.div>
-                    </AnimatePresence>
-                  </div>
-                </motion.div>
-              )}
-            </AnimatePresence>
-
-            {/* phone menu: each group folds open to show its pages */}
-            <AnimatePresence>
-              {open && (
-                <motion.nav
-                  id="site-nav-menu"
-                  aria-label={ui.common.mobileMenu}
-                  initial={{ opacity: 0, y: -8, scale: 0.98 }}
-                  animate={{ opacity: 1, y: 0, scale: 1 }}
-                  exit={{ opacity: 0, y: -6, scale: 0.98 }}
-                  transition={{ duration: 0.22, ease: EASE }}
-                  className="absolute inset-x-0 top-full mt-2 max-h-[calc(100svh-7rem)] origin-top overflow-y-auto rounded-2xl border border-ink/10 bg-card p-2 text-ink shadow-[0_16px_40px_-18px_oklch(15%_0.01_286/0.45)] lg:hidden"
-                >
-                  {menus
-                    .flatMap((m) => [
-                      menus.length > 1 && m.sections.length > 1 ? (
-                        <p
-                          key={m.id}
-                          className="m-0 px-4 pt-4 pb-1 text-[0.8125rem] font-semibold text-muted"
+                        {m.title}
+                      </p>
+                    ) : null,
+                    ...m.sections.map((g) => ({
+                      g,
+                      key: `${m.id}-${g.slug}`,
+                    })),
+                  ])
+                  .map((entry) => {
+                    if (!entry || !("g" in entry)) return entry;
+                    const { g } = entry;
+                    const isOpen = mobileGroup === g.slug;
+                    return (
+                      <div key={entry.key}>
+                        <button
+                          type="button"
+                          aria-expanded={isOpen}
+                          onClick={() => setMobileGroup(isOpen ? null : g.slug)}
+                          className="flex w-full items-center justify-between rounded-xl px-4 py-3.5 text-left text-[1.0625rem] font-medium transition-colors hover:bg-ink/[0.06]"
                         >
-                          {m.title}
-                        </p>
-                      ) : null,
-                      ...m.sections.map((g) => ({
-                        g,
-                        key: `${m.id}-${g.slug}`,
-                      })),
-                    ])
-                    .map((entry) => {
-                      if (!entry || !("g" in entry)) return entry;
-                      const { g } = entry;
-                      const isOpen = mobileGroup === g.slug;
-                      return (
-                        <div key={entry.key}>
-                          <button
-                            type="button"
-                            aria-expanded={isOpen}
-                            onClick={() =>
-                              setMobileGroup(isOpen ? null : g.slug)
-                            }
-                            className="flex w-full items-center justify-between rounded-xl px-4 py-3.5 text-left text-[1.0625rem] font-medium transition-colors hover:bg-ink/[0.06]"
-                          >
-                            {g.title}
-                            <Chevron open={isOpen} />
-                          </button>
-                          <AnimatePresence initial={false}>
-                            {isOpen && (
-                              <motion.ul
-                                initial={{ height: 0, opacity: 0 }}
-                                animate={{ height: "auto", opacity: 1 }}
-                                exit={{ height: 0, opacity: 0 }}
-                                transition={{ duration: 0.28, ease: EASE }}
-                                className="m-0 list-none overflow-hidden p-0 pl-3"
-                              >
-                                <li>
+                          {g.title}
+                          <Chevron open={isOpen} />
+                        </button>
+                        <AnimatePresence initial={false}>
+                          {isOpen && (
+                            <motion.ul
+                              initial={{ height: 0, opacity: 0 }}
+                              animate={{ height: "auto", opacity: 1 }}
+                              exit={{ height: 0, opacity: 0 }}
+                              transition={{ duration: 0.28, ease: EASE }}
+                              className="m-0 list-none overflow-hidden p-0 pl-3"
+                            >
+                              <li>
+                                <a
+                                  href={lp(pagePath(g.slug))}
+                                  onClick={() => setOpen(false)}
+                                  className="block rounded-xl px-4 py-2.5 text-sm font-semibold text-accent no-underline"
+                                >
+                                  {ui.common.seeAll}
+                                </a>
+                              </li>
+                              {g.items.map((it) => (
+                                <li key={it.slug}>
                                   <a
-                                    href={lp(pagePath(g.slug))}
+                                    href={lp(pagePath(g.slug, it.slug))}
                                     onClick={() => setOpen(false)}
-                                    className="block rounded-xl px-4 py-2.5 text-sm font-semibold text-accent no-underline"
+                                    className="block rounded-xl px-4 py-2.5 text-[0.9375rem] text-muted no-underline transition-colors hover:bg-ink/[0.06] hover:text-ink"
                                   >
-                                    {ui.common.seeAll}
+                                    {it.title}
                                   </a>
                                 </li>
-                                {g.items.map((it) => (
-                                  <li key={it.slug}>
-                                    <a
-                                      href={lp(pagePath(g.slug, it.slug))}
-                                      onClick={() => setOpen(false)}
-                                      className="block rounded-xl px-4 py-2.5 text-[0.9375rem] text-muted no-underline transition-colors hover:bg-ink/[0.06] hover:text-ink"
-                                    >
-                                      {it.title}
-                                    </a>
-                                  </li>
-                                ))}
-                              </motion.ul>
-                            )}
-                          </AnimatePresence>
-                        </div>
-                      );
-                    })}
-                  <div className="mt-1 border-t border-ink/10 px-2 pt-3 pb-2">
-                    <span className="flex items-center gap-2 px-2 text-sm font-medium">
-                      <Globe /> {ui.common.language}
-                    </span>
-                    <ul className="m-0 mt-2 flex list-none gap-2 overflow-x-auto p-0 pb-1">
-                      {SITE_LOCALES.map((l) => (
-                        <li key={l.code} className="shrink-0">
-                          <a
-                            href={hrefFor(l.code, links)}
-                            hrefLang={hreflang(l.code)}
-                            className={`flex items-center gap-2 rounded-lg px-3 py-2 text-sm no-underline ${l.code === locale ? "bg-accent font-semibold text-accent-ink" : "bg-ink/[0.06]"}`}
-                          >
-                            <Flag code={l.flag} />
-                            {l.name}
-                          </a>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                  {[
-                    [lp("/download"), ui.common.navDownloads],
-                    [lp("/blog"), ui.common.blog],
-                    [lp("/faq"), ui.common.faqAbbr],
-                    [REPOSITORY_URL, "GitHub"],
-                  ].map(([href, label]) => (
-                    <a
-                      key={label}
-                      href={href}
-                      onClick={() => setOpen(false)}
-                      className="flex items-center justify-between rounded-xl px-4 py-3.5 text-[1.0625rem] font-medium no-underline transition-colors hover:bg-ink/[0.06]"
-                    >
-                      {label}
-                      <Arrow />
-                    </a>
-                  ))}
-                </motion.nav>
-              )}
-            </AnimatePresence>
-          </div>
+                              ))}
+                            </motion.ul>
+                          )}
+                        </AnimatePresence>
+                      </div>
+                    );
+                  })}
+                <div className="mt-1 border-t border-ink/10 px-2 pt-3 pb-2">
+                  <span className="flex items-center gap-2 px-2 text-sm font-medium">
+                    <Globe /> {ui.common.language}
+                  </span>
+                  <ul className="m-0 mt-2 flex list-none gap-2 overflow-x-auto p-0 pb-1">
+                    {SITE_LOCALES.map((l) => (
+                      <li key={l.code} className="shrink-0">
+                        <a
+                          href={hrefFor(l.code, links)}
+                          hrefLang={hreflang(l.code)}
+                          className={`flex items-center gap-2 rounded-lg px-3 py-2 text-sm no-underline ${l.code === locale ? "bg-accent font-semibold text-accent-ink" : "bg-ink/[0.06]"}`}
+                        >
+                          <Flag code={l.flag} />
+                          {l.name}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                {[
+                  [lp("/download"), ui.common.navDownloads],
+                  [lp("/blog"), ui.common.blog],
+                  [lp("/faq"), ui.common.faqAbbr],
+                  [REPOSITORY_URL, "GitHub"],
+                ].map(([href, label]) => (
+                  <a
+                    key={label}
+                    href={href}
+                    onClick={() => setOpen(false)}
+                    className="flex items-center justify-between rounded-xl px-4 py-3.5 text-[1.0625rem] font-medium no-underline transition-colors hover:bg-ink/[0.06]"
+                  >
+                    {label}
+                    <Arrow />
+                  </a>
+                ))}
+              </motion.nav>
+            )}
+          </AnimatePresence>
         </div>
-      </motion.header>
-    </>
+      </div>
+    </motion.header>
   );
 }
