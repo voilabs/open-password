@@ -160,7 +160,7 @@ export function createDesktopServer(opts: DesktopServerOptions): Server {
       const path = url.pathname;
 
       if (req.method === 'GET' && path === '/health') {
-        sendJson(res, 200, { ok: true, service: 'open-password-desktop', version: '0.3.2', authRequired: true });
+        sendJson(res, 200, { ok: true, service: 'open-password-desktop', version: '0.3.3', authRequired: true });
         return;
       }
 

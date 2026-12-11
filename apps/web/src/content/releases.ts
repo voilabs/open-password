@@ -7,6 +7,28 @@ export type Release = {
 
 export const RELEASES: Release[] = [
   {
+    version: "0.3.3",
+    status: "published",
+    en: {
+      title: "Argon2id on every platform",
+      summary: "The desktop app and command line get 0.3.2's stronger key derivation, and all three apps share one version again.",
+      changes: [
+        "0.3.2's desktop release was never published because its macOS builds did not get a runner; 0.3.3 ships the same changes to Windows, macOS and Linux.",
+        "New vaults derive their key with Argon2id (64 MB, three passes); vaults from earlier versions keep opening and move to Argon2id when you change the master password.",
+        "The desktop app, browser extension and command line are all on 0.3.3. Use mobile 1.2.0 or later with vaults created on 0.3.2 or later.",
+      ],
+    },
+    tr: {
+      title: "Argon2id her platformda",
+      summary: "Masaüstü uygulaması ve komut satırı 0.3.2'deki güçlü anahtar türetmeyi alıyor; üç uygulama yeniden aynı sürümde.",
+      changes: [
+        "0.3.2'nin masaüstü sürümü, macOS derlemeleri makine bulamadığı için yayınlanamadı; 0.3.3 aynı değişiklikleri Windows, macOS ve Linux'a getiriyor.",
+        "Yeni kasalar anahtarı Argon2id ile (64 MB, üç geçiş) türetiyor; eski kasalar açılmaya devam ediyor ve ana parolayı değiştirdiğinizde Argon2id'ye geçiyor.",
+        "Masaüstü uygulaması, tarayıcı eklentisi ve komut satırı 0.3.3'te. 0.3.2 ve sonrasında oluşturulan kasalar için mobilde 1.2.0 veya sonrasını kullanın.",
+      ],
+    },
+  },
+  {
     version: "0.3.2",
     status: "published",
     en: {
