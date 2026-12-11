@@ -1,8 +1,8 @@
-import { REPOSITORY_URL } from "@/content/downloads";
 import {
   ArrowLeftRight,
   AtSign,
   BadgeCheck,
+  CircleHelp,
   Code,
   Dices,
   Download,
@@ -27,14 +27,14 @@ import {
   SquareTerminal,
   TabletSmartphone,
   TextCursorInput,
-  CircleHelp,
   WholeWord,
 } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import { Fragment, useEffect, useRef, useState } from "react";
+import { GitHubStars } from "@/components/GitHubStars";
 import { EYE, Halftone, KEY, PHONE, RACK, SHIELD } from "@/components/Halftone";
 import { Arrow, EASE } from "@/components/Motion";
-import { GitHubStars } from "@/components/GitHubStars";
+import { REPOSITORY_URL } from "@/content/downloads";
 import {
   findLocale,
   hreflang,
@@ -619,21 +619,43 @@ export function SiteNav({
             transition={{ duration: 0.3, ease: EASE }}
           />
 
-          <a
-            href={home}
-            className="relative flex items-center gap-2.5 rounded-xl no-underline"
-          >
-            <img
-              src="/logo.png"
-              alt=""
-              width={40}
-              height={40}
-              className="size-10 rounded-[11px]"
-            />
-            <span className="font-display text-[1.125rem] font-semibold tracking-[-0.022em] sm:text-[1.25rem]">
-              Open Password
-            </span>
-          </a>
+          {/* Endorsed lockup: the product name, with a quiet "by VoiLabs" under it. */}
+          <div className="relative flex items-center gap-2.5">
+            <a
+              href={home}
+              tabIndex={-1}
+              aria-hidden="true"
+              className="shrink-0 rounded-xl no-underline"
+            >
+              <img
+                src="/logo.png"
+                alt=""
+                width={40}
+                height={40}
+                className="size-10 rounded-[11px]"
+              />
+            </a>
+            <div className="flex flex-col gap-[5px]">
+              <a
+                href={home}
+                className="font-display text-[1.125rem] leading-none font-semibold tracking-[-0.022em] no-underline sm:text-[1.25rem]"
+              >
+                Open Password
+              </a>
+              <a
+                href="https://voilabs.com"
+                title="A VoiLabs product"
+                className="flex items-center gap-[5px] text-[0.6875rem] leading-none font-medium no-underline opacity-50 transition-opacity hover:opacity-100"
+              >
+                by
+                <span
+                  aria-hidden="true"
+                  className="h-[10px] w-[41px] bg-current [mask:url(/voilabs-wordmark.png)_left_center/contain_no-repeat]"
+                />
+                <span className="sr-only">VoiLabs</span>
+              </a>
+            </div>
+          </div>
 
           <nav
             className="relative hidden items-center lg:flex"
