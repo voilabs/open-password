@@ -532,15 +532,15 @@ export function SiteNav({
   const [mobileGroup, setMobileGroup] = useState<string | null>(null);
   const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  // the VoiLabs bar (49px) sits above the page; the floating header rides
+  // the VoiLabs bar (45px) sits above the page; the floating header rides
   // below it and settles at 16px once the bar has scrolled away
-  const [top, setTop] = useState(61);
+  const [top, setTop] = useState(57);
 
   // a plain scroll listener: it reacts at once, whatever the frame loop is doing
   useEffect(() => {
     const on = () => {
       setScrolled(window.scrollY > 24);
-      setTop(Math.max(16, 61 - window.scrollY));
+      setTop(Math.max(16, 57 - window.scrollY));
     };
     on();
     window.addEventListener("scroll", on, { passive: true });
