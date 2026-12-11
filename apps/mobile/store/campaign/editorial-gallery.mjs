@@ -1,0 +1,13 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {content} from './editorial-style.mjs';
+const out=path.join(path.dirname(fileURLToPath(import.meta.url)),'output','editorial');
+const packets=JSON.parse(await fs.readFile(path.join(out,'localizations.json'),'utf8'));
+for(const p of packets)p.pages=p.pages.map((item,i)=>({...item,...content(p,i)}));
+await fs.writeFile(path.join(out,'localizations.json'),JSON.stringify(packets,null,2));
+const cell=v=>'"'+String(v).replaceAll('"','""')+'"';
+const fields=['locale','direction',...Array.from({length:5},(_,i)=>[`title_${i+1}`,`subtitle_${i+1}`,`category_${i+1}`]).flat()];
+await fs.writeFile(path.join(out,'canva-bulk-create.csv'),'\uFEFF'+[fields.map(cell).join(','),...packets.map(p=>[p.locale,p.direction,...p.pages.flatMap(s=>[s.title,s.subtitle,s.category])].map(cell).join(','))].join('\r\n'));
+process.env.CAMPAIGN_OUTPUT=out;
+await import('./complete-gallery.mjs');

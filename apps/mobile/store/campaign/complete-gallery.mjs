@@ -1,0 +1,20 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+const dir=process.env.CAMPAIGN_OUTPUT||path.join(path.dirname(fileURLToPath(import.meta.url)),'output','complete');
+process.env.CAMPAIGN_OUTPUT=dir;
+await import('./gallery.mjs');
+const file=path.join(dir,'index.html');
+let html=await fs.readFile(file,'utf8');
+html=html.replace('55 yerelleştirme · 5 sahne · Play Store ve App Store · 605 taslak görsel','55 dil/bölge · 5 farklı ve bağlantılı kompozisyon · 605 görsel');
+if(path.basename(dir)==='editorial')html=html.replace('5 farklı ve bağlantılı kompozisyon','5 sade, ürün odaklı kompozisyon');
+html=html.replace('Bunlar yerleşim taslaklarıdır. Telefon alanlarına gerçek Android/iOS ekranları eklenecek. Çeviriler ana dil kontrolünden geçmedi. Mağaza yayını yapılmadı.','Telefonlarda sitede kullanılan özgün Android ve iOS ekranları yer alıyor. Ekran arayüzleri İngilizce; çevresindeki tanıtım metinleri 55 dil/bölge için yerelleştirildi. Çeviriler henüz ana dil kontrolünden geçmedi.');
+html=html.replace('</style>','.grid{display:flex;gap:0;overflow-x:auto;align-items:flex-start}.grid figure{flex:0 0 20%;min-width:190px}.grid img{border-radius:0}.grid figcaption{padding:10px 12px}.note{border-color:#6228e8}</style>');
+html=html.replace("a.textContent=item.platform+' · '+item.batch+'/6';","a.textContent=item.platform+' · '+(item.platform==='play-feature'?55:item.pages/5)+' dil';");
+html=html.replace('<label>Dil ', '<div class="links"><a href="open-password-google-play-55-locales.zip" download>Google Play PNG paketi</a><a href="open-password-app-store-55-locales.zip" download>App Store PNG paketi</a></div><label>Dil ');
+await fs.writeFile(file,html);
+const previousIndex=path.join(dir,'..','index.html');
+const archivedIndex=path.join(dir,'..','index-drafts.html');
+try{await fs.access(archivedIndex)}catch{try{await fs.copyFile(previousIndex,archivedIndex)}catch{}}
+await fs.writeFile(previousIndex,`<!doctype html><html lang="tr"><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=${path.basename(dir)}/index.html"><title>Open Password · Güncel seri</title><a href="${path.basename(dir)}/index.html">Güncel mobil mağaza serisini aç</a></html>`);
+console.log('Completed campaign gallery written');
