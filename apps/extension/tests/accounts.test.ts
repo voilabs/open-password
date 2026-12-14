@@ -111,3 +111,21 @@ describe('password save: choose an account', () => {
     expect(out.matchMode).toBe('domain');
   });
 });
+
+describe('account list: one row per account', () => {
+  it('lists an entry once even when its vault is listed twice, and folds exact copies', () => {
+    const a = owned({ title: 'github.com', username: 'clqu', password: 'p1', urls: ['https://github.com'] });
+    const copy = owned({ title: 'github.com', username: 'clqu', password: 'p1', urls: ['https://github.com/'] });
+    const blank = owned({ title: 'github.com', username: '', password: 'x', urls: ['https://github.com'] });
+    const { candidates, suggestedEntryId } = passwordCandidates([a, copy, blank, a, blank], 'https://github.com/login', 'clqu');
+    expect(candidates.map((c) => c.id)).toEqual([copy.entry.id, blank.entry.id]);
+    expect(suggestedEntryId).toBe(copy.entry.id);
+    expect(candidates[0]!.updatedAt).toBe(copy.entry.updatedAt);
+  });
+
+  it('keeps accounts that differ in password or passkeys', () => {
+    const a = owned({ title: 'GitHub', username: 'clqu', password: 'p1', urls: ['https://github.com'] });
+    const b = owned({ title: 'GitHub', username: 'clqu', password: 'p2', urls: ['https://github.com'] });
+    expect(passwordCandidates([a, b], 'https://github.com', 'clqu').candidates).toHaveLength(2);
+  });
+});

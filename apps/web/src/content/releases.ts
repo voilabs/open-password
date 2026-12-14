@@ -7,6 +7,28 @@ export type Release = {
 
 export const RELEASES: Release[] = [
   {
+    version: "0.3.4",
+    status: "published",
+    en: {
+      title: "Clearer account choice when saving",
+      summary: "The extension's \"which account?\" list shows each account once, and rows that would look alike say when they were last changed.",
+      changes: [
+        "When a new password or passkey is saved, each account is listed once, even if its vault was open twice or an import was done twice.",
+        "Two accounts that would look the same in the list show the date each was last changed.",
+        "Entries without a username show the first letter of their title or site instead of a stray bracket.",
+      ],
+    },
+    tr: {
+      title: "Kaydederken daha net hesap seçimi",
+      summary: "Eklentinin \"hangi hesap?\" listesi her hesabı bir kez gösteriyor; birbirine benzeyen satırlar son değiştirildikleri tarihi yazıyor.",
+      changes: [
+        "Yeni bir şifre ya da passkey kaydedilirken, kasa iki kez açık olsa ya da içe aktarma iki kez yapılmış olsa bile her hesap bir kez listeleniyor.",
+        "Listede aynı görünecek iki hesap, son değiştirildikleri tarihi gösteriyor.",
+        "Kullanıcı adı olmayan kayıtların avatarında başıboş bir parantez yerine başlığın ya da sitenin ilk harfi görünüyor.",
+      ],
+    },
+  },
+  {
     version: "0.3.3",
     status: "published",
     en: {

@@ -174,8 +174,8 @@ async function openVaultPairs(): Promise<Array<{ id: string; name: string; v: Va
   const active = await getVault();
   const list = active ? [{ id: activeVaultId, name: nameOf(activeVaultId), v: active }] : [];
   if (!(await getPrefs()).keepVaultsUnlocked) return list;
-  for (const r of await vaultRefs()) {
-    if (r.id === activeVaultId) continue;
+  for (const r of refs) {
+    if (r.id === activeVaultId || list.some((x) => x.id === r.id)) continue;
     let v = others.get(r.id);
     if (!v) {
       v = (await restoreVault(r.id)) ?? undefined;

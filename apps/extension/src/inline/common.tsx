@@ -386,11 +386,15 @@ export function AccountPicker({
       <div className="px-5 pb-1 pt-1.5 text-[12px] text-muted">{t('inlineChooseAccount')}</div>
       {candidates.map((c) => {
         const sel = c.id === value;
+        const site = c.host.replace(/^www\./, '');
         const name = c.username || c.email || t('inlineNoUsername');
-        const sub = [c.title, c.host.replace(/^www\./, '')].filter((x, i, a) => x && a.indexOf(x) === i).join(' · ');
+        const label = (x: SaveCandidate): string => `${x.username || x.email}|${[x.title, x.host].join('|')}|${x.passkeys}`;
+        const twin = candidates.some((o) => o.id !== c.id && label(o) === label(c));
+        const date = twin && c.updatedAt ? new Date(c.updatedAt).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) : '';
+        const sub = [c.title, site, date].filter((x, i, a) => x && a.indexOf(x) === i).join(' · ');
         return (
           <button key={c.id} type="button" role="radio" aria-checked={sel} disabled={disabled} onClick={() => onChange(c.id)} className={row(sel)}>
-            <Avatar name={name} size={30} circle />
+            <Avatar name={c.username || c.email || c.title || site || '?'} size={30} circle />
             <span className="min-w-0 flex-1">
               <span className="block truncate text-[13px] font-medium text-fg">{name}</span>
               <span className="block truncate text-[11px] text-muted">
