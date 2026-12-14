@@ -32,6 +32,7 @@ function toCandidate({ entry, vaultId }: OwnedEntry): SaveCandidate {
     vaultId,
     host: parseHost(entry.urls[0] ?? '') ?? '',
     passkeys: entry.passkeys?.length ?? 0,
+    updatedAt: entry.updatedAt,
   };
 }
 
@@ -44,7 +45,38 @@ export function signsInAs(entry: Pick<VaultEntry, 'username' | 'email'>, names: 
   });
 }
 
-function rank(list: OwnedEntry[], names: readonly string[], pageUrl: string | null): CandidateList {
+/** What makes two entries the same account to the user: same sign-in, password, sites and passkeys. */
+function sameness({ entry }: OwnedEntry): string {
+  return JSON.stringify([
+    entry.title.trim().toLowerCase(),
+    entry.username.trim().toLowerCase(),
+    (entry.email ?? '').trim().toLowerCase(),
+    entry.password,
+    [...entry.urls.map((u) => parseHost(u) ?? u)].sort(),
+    (entry.passkeys ?? []).map((p) => p.credentialId).sort(),
+  ]);
+}
+
+/**
+ * One row per account: an entry listed twice (the same vault opened twice) or a copy that looks
+ * exactly the same (an import done twice) would give rows the user cannot tell apart.
+ */
+function distinct(list: readonly OwnedEntry[]): OwnedEntry[] {
+  const ids = new Set<string>();
+  const seen = new Set<string>();
+  const out: OwnedEntry[] = [];
+  for (const o of [...list].sort((a, b) => b.entry.updatedAt.localeCompare(a.entry.updatedAt))) {
+    const key = sameness(o);
+    if (ids.has(o.entry.id) || seen.has(key)) continue;
+    ids.add(o.entry.id);
+    seen.add(key);
+    out.push(o);
+  }
+  return out;
+}
+
+function rank(all: OwnedEntry[], names: readonly string[], pageUrl: string | null): CandidateList {
+  const list = distinct(all);
   const scored = list.map((o) => ({
     o,
     who: signsInAs(o.entry, names) ? 0 : 1,

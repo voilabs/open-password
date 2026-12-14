@@ -55,6 +55,8 @@ export interface SaveCandidate {
   /** Site shown under the account (the entry's first host). */
   readonly host: string;
   readonly passkeys: number;
+  /** ISO time of the last change, shown when two rows would otherwise look the same. */
+  readonly updatedAt: string;
 }
 
 export interface VaultRef {
