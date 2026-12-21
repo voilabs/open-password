@@ -816,15 +816,14 @@ function findExisting(v: Vault, url: string, username: string, mode: UrlMatchMod
 }
 
 async function capture(tabId: number, tabUrl: string, username: string, password: string): Promise<void> {
-  if (!isAutofillableUrl(tabUrl)) return;
+  if (!isAutofillableUrl(tabUrl) || (await isPausedHost(tabUrl))) return;
   const host = new URL(tabUrl).hostname;
-  if (((await local.get<string[]>(NEVER_SAVE)) ?? []).includes(host)) return;
   const st = await state();
   if (st.status === 'uninitialized' || !st.prefs.promptAutoSave) return;
 
   const prev = await getPending(tabId, tabUrl);
   // Çok adımlı girişler: önce e-posta, sonraki sayfada şifre
-  const user = username.trim() || prev?.username || '';
+  const user = username.trim() || (prev && !prev.password ? prev.username : '');
   const pending: Pending = { host, url: new URL(tabUrl).origin, username: user, password, at: Date.now() };
 
   if (password && (await getVault())) {
@@ -1664,6 +1663,7 @@ chrome.runtime.onInstalled.addListener(() => scheduleBadgeRefresh());
 // Sekme kapanınca bekleyen kaydı temizle
 chrome.tabs.onRemoved.addListener((tabId) => {
   void session.remove(pendingKey(tabId));
+  void session.remove(followupKey(tabId));
   settlePasskey(tabId, { status: 'fallback' });
 });
 

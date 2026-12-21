@@ -12,7 +12,8 @@ beforeAll(() => {
   (globalThis as unknown as { chrome: unknown }).chrome = {
     runtime: {
       id: 'ext',
-      getURL: (p: string) => `chrome-extension://ext/${p}`,
+      // happy-dom cannot navigate an iframe to a chrome-extension URL.
+      getURL: (p: string) => p ? 'about:blank' : 'chrome-extension://ext/',
       onMessage: { addListener: () => undefined },
       // Background her zaman "kayıt var, göster" desin; karar content script'in form tespitine kalsın
       sendMessage: vi.fn(async () => ({ ok: true, data: { mode: 'fill' } })),
@@ -42,6 +43,22 @@ describe('giriş formu tespiti', () => {
 
   it('çok adımlı ilk adım (e-posta + İleri) → kart çıkar', async () => {
     expect(await cardShownFor(`<div><input type="email" autocomplete="username"><button>İleri</button></div>`)).toBe(true);
+  });
+
+  it('giriş formunun yanındaki kurtarma ve kayıt bağlantıları İleri düğmesini gizlemez', async () => {
+    expect(await cardShownFor(`<form>
+      <input type="email" autocomplete="username webauthn">
+      <button type="button">Forgot your username?</button>
+      <button type="submit">Next</button>
+      <a role="button">Create an account</a>
+    </form>`)).toBe(true);
+  });
+
+  it('kayıt formundaki ikincil giriş bağlantısı doldurma kartı açmaz', async () => {
+    expect(await cardShownFor(`<form>
+      <input type="email" autocomplete="username">
+      <button type="submit">Create an account</button><a role="button">Sign in</a>
+    </form>`)).toBe(false);
   });
 
   it('bülten aboneliği (e-posta + Abone ol) → kart ÇIKMAZ', async () => {
