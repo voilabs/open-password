@@ -92,7 +92,8 @@ enum OPKeyStore {
       return key.publicKey.x963Representation
     }
     var err: Unmanaged<CFError>?
-    guard let ac = SecAccessControlCreateWithFlags(nil, kSecAttrAccessibleWhenPasscodeSetThisDeviceOnly, [.privateKeyUsage, .biometryAny] // yalnızca Face ID / Touch ID; cihaz kodu yedeği YOK, &err) else {
+    // yalnızca Face ID / Touch ID; cihaz kodu yedeği YOK
+    guard let ac = SecAccessControlCreateWithFlags(nil, kSecAttrAccessibleWhenPasscodeSetThisDeviceOnly, [.privateKeyUsage, .biometryAny], &err) else {
       throw err!.takeRetainedValue() as Error
     }
     let key = try SecureEnclave.P256.KeyAgreement.PrivateKey(accessControl: ac)
