@@ -92,7 +92,14 @@ jobs:
             if [ "$PLATFORMS" = all ] || [ "$PLATFORMS" = "$platform" ]; then
               need=(EXPO_TOKEN)
               if [ "$SUBMIT" = true ]; then
-                if [ "$platform" = android ]; then need+=(PLAY_SERVICE_ACCOUNT_JSON); else need+=(ASC_API_KEY_P8 ASC_KEY_ID ASC_ISSUER_ID ASC_APP_ID); fi
+                if [ "$platform" = android ]; then
+                  need+=(PLAY_SERVICE_ACCOUNT_JSON)
+                else
+                  # the app ID may be committed in eas.json; without an API key here, EAS uses the one it stores
+                  [ -n "$ASC_APP_ID" ] || ASC_APP_ID=$(node -p "require('./eas.json').submit?.production?.ios?.ascAppId ?? ''")
+                  need+=(ASC_APP_ID)
+                  if [ -n "$ASC_API_KEY_P8$ASC_KEY_ID$ASC_ISSUER_ID" ]; then need+=(ASC_API_KEY_P8 ASC_KEY_ID ASC_ISSUER_ID); fi
+                fi
               fi
               m=$(missing "${need[@]}")
               if [ -n "$m" ]; then echo "::warning::$m is not set; skipping $platform"; else ok=true; fi

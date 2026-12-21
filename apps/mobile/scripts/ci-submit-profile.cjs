@@ -44,10 +44,14 @@ if (platform === 'android') {
     profile.releaseStatus = status;
   }
 } else if (platform === 'ios') {
-  profile.ascApiKeyPath = need('ASC_KEY_PATH');
-  profile.ascApiKeyId = need('ASC_KEY_ID');
-  profile.ascApiKeyIssuerId = need('ASC_ISSUER_ID');
-  profile.ascAppId = need('ASC_APP_ID');
+  // with no key file, eas submit uses the App Store Connect API key stored on EAS
+  const keyPath = (process.env.ASC_KEY_PATH || '').trim();
+  if (keyPath && fs.existsSync(keyPath) && fs.statSync(keyPath).size > 0) {
+    profile.ascApiKeyPath = keyPath;
+    profile.ascApiKeyId = need('ASC_KEY_ID');
+    profile.ascApiKeyIssuerId = need('ASC_ISSUER_ID');
+  }
+  profile.ascAppId = (process.env.ASC_APP_ID || '').trim() || String(profile.ascAppId || '');
   if (!/^\d+$/.test(profile.ascAppId)) {
     console.error('::error::ASC_APP_ID must be the numeric Apple ID of the app in App Store Connect');
     process.exit(1);

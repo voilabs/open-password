@@ -18,9 +18,14 @@ Use the preview profile for an APK intended for device testing; it is not the Pl
 
 ## iOS
 
-**App Store: Coming soon.** Do not start a paid membership or submit an iOS release as part of the Android launch.
+The identifiers are app.openpassword.mobile, app.openpassword.mobile.autofill and group.app.openpassword.mobile, the same as on Android.
 
-Future iOS publishing requires an Apple Developer membership, valid signing/provisioning for the app and autofill extension, and an App Store Connect record. The configured identifiers are app.openpassword.mobile, app.openpassword.mobile.autofill and group.app.openpassword.mobile. Review the App Group, Keychain groups, autofill entitlement and encryption/export-compliance questions before a future submission.
+One-time setup, run in `apps/mobile` with your Apple ID:
+
+1. `npx eas-cli build -p ios --profile production --auto-submit`. EAS creates the App Store distribution certificate and profiles for the app and its autofill extension. It also creates the App Store Connect record if it is missing and stores an App Store Connect API key on EAS. It then uploads the build to TestFlight.
+2. Put the app's numeric Apple ID (App Store Connect → App Information → Apple ID) in `submit.production.ios.ascAppId` in `eas.json`, or in the `ASC_APP_ID` secret.
+
+After that, a `mobile-v*` tag builds on EAS and uploads the result to TestFlight with only the `EXPO_TOKEN` secret. The `ASC_API_KEY_P8`, `ASC_KEY_ID` and `ASC_ISSUER_ID` secrets are optional. When all three are set, CI uses that key instead of the one stored on EAS. Answer the export-compliance question in App Store Connect. Submitting a build for App Store review stays a manual step.
 
 ## Distribution links
 
