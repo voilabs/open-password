@@ -6,7 +6,15 @@ The initial repository and release are **private previews**. Do not change repos
 
 ## Version lines
 
-Desktop, extension and CLI use `0.3.4`. Mobile uses `1.1.0` with independently incremented Android version codes. Keep each app's package metadata and native/extension manifest consistent when changing versions.
+Desktop, extension and CLI use `0.3.5`. Mobile uses `1.2.0` with independently incremented Android version codes. Keep each app's package metadata and native/extension manifest consistent when changing versions.
+
+## Mobile previews in CI
+
+Push to `main` or run **CI** on `main` in GitHub Actions. Download `mobile-apk` and `mobile-ipa` under **Artifacts** for 14 days. Each platform builds independently. Pull requests skip these jobs. CI never submits these previews to a store.
+
+- The default APK uses a fresh test key for each run. Use a test device and a disposable vault. Android cannot update an existing install signed with another key.
+- The default IPA contains the device build and its AutoFill extension. It is unsigned and needs signing and provisioning before installation.
+- For signed previews, set the repository variable `CI_SIGN_ANDROID` or `CI_SIGN_IOS` to `true` and configure the `EXPO_TOKEN` secret. Each enabled platform uses the existing EAS `preview` profile on its GitHub runner. Set up the credentials in EAS first. For iOS ad hoc testing, register the devices and provision both app targets. If signing fails, the job fails instead of publishing an unsigned fallback.
 
 ## Local checks and artifacts
 
@@ -34,7 +42,7 @@ Write the user-facing changes in `docs/releases/vX.Y.Z.md` before tagging a rele
 The **Release** workflow (`.github/workflows/release.yml`) runs when a `v*` tag is pushed, or by hand for an existing tag:
 
 1. Set the same version in `package.json`, `apps/extension/package.json`, `apps/extension/src/manifest.json`, `apps/desktop/package.json`, `apps/desktop/src-tauri/tauri.conf.json`, `apps/cli/package.json` and `VERSION` in `apps/desktop/src/commands.ts`. The workflow stops if the tag and these differ.
-2. Commit, then `git tag v0.3.4 && git push origin v0.3.4`.
+2. Commit, then `git tag v0.3.5 && git push origin v0.3.5`.
 3. The workflow runs the tests, keeps the release as a draft and attaches only the desktop installers: the Windows (`.exe`, `.msi`), Linux (`.AppImage`, `.deb`, `.rpm`) and macOS (Apple silicon and Intel `.dmg`) installers.
 4. Before publishing, the workflow writes `SHA256SUMS` (first line `open-password-release vX.Y.Z`, then one `sha256  file` line per installer) and signs it with the Ed25519 key in the `UPDATE_SIGNING_KEY` secret (PEM). The desktop app (`apps/desktop/src-tauri/src/update.rs`) holds the public half and installs an update only when the signature, the tag and the installer's checksum match. Without the secret the release stays a draft. Keep an offline backup of the key: if it is lost, installed apps cannot accept later updates.
 5. When every installer is attached and signed, the release is published as the latest. If a build fails it stays a draft. Re-running a tag that already has a release empties it first. Tags with a hyphen (`v0.3.0-beta.1`) are marked as pre-releases.

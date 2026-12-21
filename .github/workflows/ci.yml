@@ -30,3 +30,118 @@ jobs:
           path: release/
           if-no-files-found: error
           retention-days: 14
+
+  mobile:
+    name: Mobile ${{ matrix.format }}
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: android
+            format: apk
+            runner: ubuntu-latest
+            signing: CI_SIGN_ANDROID
+          - platform: ios
+            format: ipa
+            runner: macos-latest
+            signing: CI_SIGN_IOS
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: apps/mobile
+        shell: bash
+    env:
+      EXPO_NO_TELEMETRY: '1'
+      PLATFORM: ${{ matrix.platform }}
+      SIGN_WITH_EAS: ${{ vars[matrix.signing] == 'true' }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: apps/mobile/package-lock.json
+      - if: matrix.platform == 'android'
+        uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 17
+      - if: matrix.platform == 'ios'
+        uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+      - run: npm ci
+      - run: npm run sync-core
+      - name: Check mobile sources
+        if: matrix.platform == 'android'
+        run: |
+          npm run typecheck
+          npm run test:autofill
+          npm run i18n:check
+      - name: Name the preview
+        run: |
+          version=$(node -p "require('./app.json').expo.version")
+          test "$version" = "$(node -p "require('./package.json').version")"
+          kind=preview
+          if [ "$SIGN_WITH_EAS" != true ]; then
+            if [ "$PLATFORM" = ios ]; then kind=unsigned; else kind=test; fi
+          fi
+          echo "OUTPUT=$RUNNER_TEMP/open-password-$version-$kind.${{ matrix.format }}" >> "$GITHUB_ENV"
+      - name: Build with the EAS preview credentials
+        if: env.SIGN_WITH_EAS == 'true'
+        env:
+          EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+        run: |
+          : "${EXPO_TOKEN:?Configure EXPO_TOKEN for signed previews}"
+          npx --yes eas-cli@latest build --platform "$PLATFORM" --profile preview \
+            --local --non-interactive --output "$OUTPUT"
+      - name: Generate native project
+        if: env.SIGN_WITH_EAS != 'true'
+        run: npm run prebuild -- --platform "$PLATFORM" --no-install
+      - name: Build APK with a temporary test key
+        if: matrix.platform == 'android' && env.SIGN_WITH_EAS != 'true'
+        run: |
+          cd android
+          key="$RUNNER_TEMP/preview.jks"
+          password=$(openssl rand -hex 24)
+          keytool -genkeypair -keystore "$key" -storepass "$password" -keypass "$password" \
+            -alias preview -keyalg RSA -keysize 2048 -validity 365 -dname "CN=Open Password CI"
+          ./gradlew :app:assembleRelease --no-daemon --max-workers=2 \
+            -Pandroid.injected.signing.store.file="$key" -Pandroid.injected.signing.store.password="$password" \
+            -Pandroid.injected.signing.key.alias=preview -Pandroid.injected.signing.key.password="$password"
+          cp app/build/outputs/apk/release/app-release.apk "$OUTPUT"
+      - name: Package unsigned iOS device build
+        if: matrix.platform == 'ios' && env.SIGN_WITH_EAS != 'true'
+        run: |
+          cd ios
+          pod install
+          workspace=(*.xcworkspace)
+          scheme="${workspace[0]%.xcworkspace}"
+          xcodebuild -quiet -workspace "${workspace[0]}" -scheme "$scheme" \
+            -configuration Release -destination 'generic/platform=iOS' \
+            -derivedDataPath "$RUNNER_TEMP/DerivedData" CODE_SIGNING_ALLOWED=NO build
+          mkdir -p "$RUNNER_TEMP/Payload"
+          ditto "$RUNNER_TEMP/DerivedData/Build/Products/Release-iphoneos/$scheme.app" "$RUNNER_TEMP/Payload/$scheme.app"
+          cd "$RUNNER_TEMP"
+          /usr/bin/zip -qry "$OUTPUT" Payload
+      - name: Verify mobile archive
+        run: |
+          unzip -tq "$OUTPUT"
+          unzip -Z1 "$OUTPUT" > "$RUNNER_TEMP/contents.txt"
+          if [ "$PLATFORM" = android ]; then
+            grep -qx AndroidManifest.xml "$RUNNER_TEMP/contents.txt"
+            grep -qx classes.dex "$RUNNER_TEMP/contents.txt"
+          else
+            grep -Eq '^Payload/[^/]+\.app/Info\.plist$' "$RUNNER_TEMP/contents.txt"
+            grep -Eq '^Payload/[^/]+\.app/PlugIns/[^/]+\.appex/Info\.plist$' "$RUNNER_TEMP/contents.txt"
+          fi
+      - uses: actions/upload-artifact@v7
+        with:
+          name: mobile-${{ matrix.format }}
+          path: ${{ env.OUTPUT }}
+          if-no-files-found: error
+          retention-days: 14
