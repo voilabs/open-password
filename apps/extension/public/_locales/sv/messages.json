@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Allt samlas i ”$1”. Övriga poster flyttas till papperskorgen, där du kan återställa dem."
+  },
+  "editorMatchOrigin": {
+    "message": "Bara detta ursprung (protokoll, värd, port)"
+  },
+  "editorMatchPrefix": {
+    "message": "Sidor som börjar med den här adressen"
+  },
+  "editorMatchExact": {
+    "message": "Bara exakt den här adressen"
+  },
+  "inlineLookalikeWarning": {
+    "message": "Den här webbplatsen ser bara ut som $1. Ange inte ditt lösenord här."
   }
 }

@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Kila kitu kinaenda kwenye “$1”. Maingizo mengine yanaenda kwenye tupio, unapoweza kuyarejesha."
+  },
+  "editorMatchOrigin": {
+    "message": "Asili hii tu (itifaki, seva pangishi, mlango)"
+  },
+  "editorMatchPrefix": {
+    "message": "Kurasa zinazoanza na anwani hii"
+  },
+  "editorMatchExact": {
+    "message": "Anwani hii kamili tu"
+  },
+  "inlineLookalikeWarning": {
+    "message": "Tovuti hii inafanana tu na $1. Usiweke nenosiri lako hapa."
   }
 }

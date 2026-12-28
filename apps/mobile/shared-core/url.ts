@@ -59,8 +59,11 @@ export type MatchQuality = 'exact' | 'domain' | 'none';
  *              does not show up on b.example.com.
  *  - 'domain': every host under the same registrable domain (Public Suffix List based, so
  *              victim.github.io never matches attacker.github.io).
+ *  - 'origin': same scheme, host and port (no "www." twin).
+ *  - 'prefix': same origin, and the page's path lies under the saved path.
+ *  - 'exact':  same origin and path (and the same query, when one was saved).
  */
-export type UrlMatchMode = 'host' | 'domain';
+export type UrlMatchMode = 'host' | 'domain' | 'origin' | 'prefix' | 'exact';
 
 /**
  * "www.example.com" → "example.com"; other hosts stay as they are. A "www." label that is itself
@@ -77,11 +80,30 @@ export function sameHost(a: string, b: string): boolean {
   return a === b || stripWww(a) === stripWww(b);
 }
 
+function parseUrl(input: string): URL | null {
+  const s = input.trim();
+  if (!parseHost(s)) return null;
+  return new URL(/^[a-z][a-z0-9+.-]*:\/\//i.test(s) ? s : `https://${s}`);
+}
+
+/** The strict modes: the origin must be identical, then the path decides. */
+function matchStrict(entryUrl: string, pageUrl: string, mode: 'origin' | 'prefix' | 'exact'): boolean {
+  const a = parseUrl(entryUrl);
+  const b = parseUrl(pageUrl);
+  if (!a || !b || a.origin !== b.origin) return false;
+  if (mode === 'origin') return true;
+  if (mode === 'exact') return a.pathname === b.pathname && (!a.search || a.search === b.search);
+  // "/team" covers "/team" and "/team/login", never "/teammate"
+  const base = a.pathname.replace(/\/+$/, '');
+  return b.pathname === base || b.pathname.startsWith(`${base}/`);
+}
+
 /** Kayıt URL'si ile sayfa URL'sini karşılaştırır. */
 export function matchUrl(entryUrl: string, pageUrl: string, mode: UrlMatchMode = 'host'): MatchQuality {
   const a = parseHost(entryUrl);
   const b = parseHost(pageUrl);
   if (!a || !b) return 'none';
+  if (mode === 'origin' || mode === 'prefix' || mode === 'exact') return matchStrict(entryUrl, pageUrl, mode) ? 'exact' : 'none';
   if (sameHost(a, b)) return 'exact';
   if (mode !== 'domain') return 'none';
   return registrableDomain(a) === registrableDomain(b) ? 'domain' : 'none';

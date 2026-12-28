@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Све се спаја у „$1“. Остале ставке иду у отпад, одакле их можете вратити."
+  },
+  "editorMatchOrigin": {
+    "message": "Само ово порекло (протокол, хост, порт)"
+  },
+  "editorMatchPrefix": {
+    "message": "Странице које почињу овом адресом"
+  },
+  "editorMatchExact": {
+    "message": "Само ова тачна адреса"
+  },
+  "inlineLookalikeWarning": {
+    "message": "Овај сајт само личи на $1. Не уносите своју лозинку овде."
   }
 }

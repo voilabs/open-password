@@ -1,14 +1,65 @@
 export type Release = {
   version: string;
-  status: "published" | "upcoming";
   en: { title: string; summary: string; changes: string[] };
   tr: { title: string; summary: string; changes: string[] };
 };
 
+/* Newest first. The site takes its version from the first entry until GitHub answers (see downloads.ts). */
 export const RELEASES: Release[] = [
   {
+    version: "0.4.0",
+    en: {
+      title: "A new autofill engine",
+      summary: "The browser extension recognizes far more sign-in forms, opens from an icon inside the field, and asks to save only after a sign-in looks successful.",
+      changes: [
+        "An Open Password icon in sign-in fields opens your accounts, unlocks the vault, adds a new entry or generates a password.",
+        "Sign-in, sign-up, password change, password reset, two-factor and multi-step forms are told apart, also in dialogs, web components and pages that load without a refresh.",
+        "The save card appears only after a sign-in looks successful. A password that is already saved is not asked about again.",
+        "Filling no longer submits the form by default, also if you never changed this setting. You can turn it back on in the settings.",
+        "Sites that imitate a domain in your vault show a warning, and forms embedded from another site are never filled.",
+        "Each login can match by domain, host, origin, address prefix or exact address.",
+        "Long account lists scroll inside the card, so the save button stays in reach.",
+      ],
+    },
+    tr: {
+      title: "Yeni otomatik doldurma motoru",
+      summary: "Tarayıcı eklentisi çok daha fazla giriş formunu tanıyor, alanın içindeki simgeden açılıyor ve kaydetmeyi ancak giriş başarılı görünürse soruyor.",
+      changes: [
+        "Giriş alanlarındaki Open Password simgesi hesaplarınızı açıyor, kasanın kilidini açıyor, yeni kayıt ekliyor ya da şifre üretiyor.",
+        "Giriş, kayıt, şifre değiştirme, şifre sıfırlama, iki adımlı doğrulama ve çok adımlı formlar ayırt ediliyor; açılır pencerelerde, web bileşenlerinde ve yenilenmeden değişen sayfalarda da.",
+        "Kaydetme kartı yalnızca giriş başarılı göründüğünde çıkıyor. Zaten kayıtlı bir şifre yeniden sorulmuyor.",
+        "Doldurma artık varsayılan olarak formu göndermiyor; bu ayarı hiç değiştirmediyseniz sizin için de geçerli. Ayarlardan yeniden açabilirsiniz.",
+        "Kasanızdaki bir alan adını taklit eden siteler uyarı gösteriyor; başka bir siteden gömülen formlar hiç doldurulmuyor.",
+        "Her giriş alan adı, sunucu, kaynak, adres başlangıcı ya da tam adresle eşleşebiliyor.",
+        "Uzun hesap listeleri kartın içinde kayıyor, kaydet düğmesi hep ulaşılabilir kalıyor.",
+      ],
+    },
+  },
+  {
+    version: "0.3.6",
+    en: {
+      title: "More accurate autofill",
+      summary: "The extension follows the form you are using when it fills and saves. This release includes the changes made in 0.3.5.",
+      changes: [
+        "The active form decides where to fill and which login to save. A search or newsletter form leaves other forms alone.",
+        "On password changes, the generator targets the new password fields, and the save prompt waits for matching confirmation fields.",
+        "Two-factor codes are offered only where the labels and the form fit, and unrelated short fields are skipped.",
+        "Saving a password no longer brings back a sign-in suggestion over the completed form.",
+      ],
+    },
+    tr: {
+      title: "Daha isabetli otomatik doldurma",
+      summary: "Eklenti doldururken ve kaydederken kullandığınız formu izliyor. Bu sürüm 0.3.5'teki değişiklikleri de içeriyor.",
+      changes: [
+        "Nerenin doldurulacağını ve hangi girişin kaydedileceğini etkin form belirliyor. Arama ya da bülten formu diğer formlara karışmıyor.",
+        "Şifre değiştirirken üretici yeni şifre alanlarını hedefliyor; kaydetme önerisi onay alanı eşleşene kadar bekliyor.",
+        "İki adımlı doğrulama kodu yalnızca etiketler ve form uygunsa öneriliyor; ilgisiz kısa alanlar atlanıyor.",
+        "Şifre kaydedildikten sonra tamamlanan formun üzerinde yeniden giriş önerisi çıkmıyor.",
+      ],
+    },
+  },
+  {
     version: "0.3.4",
-    status: "published",
     en: {
       title: "Clearer account choice when saving",
       summary: "The extension's \"which account?\" list shows each account once, and rows that would look alike say when they were last changed.",
@@ -30,7 +81,6 @@ export const RELEASES: Release[] = [
   },
   {
     version: "0.3.3",
-    status: "published",
     en: {
       title: "Argon2id on every platform",
       summary: "The desktop app and command line get 0.3.2's stronger key derivation, and all three apps share one version again.",
@@ -52,7 +102,6 @@ export const RELEASES: Release[] = [
   },
   {
     version: "0.3.2",
-    status: "published",
     en: {
       title: "Stronger key derivation",
       summary: "New vaults derive their key with Argon2id, and the site explains what your storage can and cannot see.",
@@ -78,7 +127,6 @@ export const RELEASES: Release[] = [
   },
   {
     version: "0.3.1",
-    status: "published",
     en: {
       title: "Smarter autofill",
       summary: "Logins stay on their own site, saving asks which account, and duplicates can be merged.",
@@ -102,7 +150,6 @@ export const RELEASES: Release[] = [
   },
   {
     version: "0.3.0",
-    status: "published",
     en: {
       title: "A new look for the extension",
       summary: "The browser extension is redesigned to match the website, with a guided setup.",
@@ -124,7 +171,6 @@ export const RELEASES: Release[] = [
   },
   {
     version: "0.2.9",
-    status: "published",
     en: {
       title: "Security release",
       summary: "Fixes from an end-to-end security review: a locked-down sync server, signed updates and stricter site matching.",
@@ -146,7 +192,6 @@ export const RELEASES: Release[] = [
   },
   {
     version: "0.2.8",
-    status: "published",
     en: {
       title: "Every icon, still private",
       summary: "Each saved site now gets its real icon, fetched once and kept encrypted.",
@@ -168,7 +213,6 @@ export const RELEASES: Release[] = [
   },
   {
     version: "0.2.7",
-    status: "published",
     en: {
       title: "Icons, privately",
       summary: "Site icons everywhere, and desktop updates that install themselves.",
@@ -190,7 +234,6 @@ export const RELEASES: Release[] = [
   },
   {
     version: "0.2.6",
-    status: "published",
     en: {
       title: "Link codes, easier to find",
       summary: "The device link code now shows up where you look for it.",
@@ -210,7 +253,6 @@ export const RELEASES: Release[] = [
   },
   {
     version: "0.2.5",
-    status: "published",
     en: {
       title: "One token, every device",
       summary: "Set up another device with your synced vault without creating a new access token.",
@@ -232,7 +274,6 @@ export const RELEASES: Release[] = [
   },
   {
     version: "0.2.4",
-    status: "published",
     en: {
       title: "More ways to bring your passkeys",
       summary: "Passkey migration is expanding across Open Password apps. Availability may differ by platform.",
@@ -254,7 +295,6 @@ export const RELEASES: Release[] = [
   },
   {
     version: "0.2.3",
-    status: "published",
     en: {
       title: "A clearer path into Open Password",
       summary: "Import more of your data and find the right app for each device.",
@@ -276,7 +316,6 @@ export const RELEASES: Release[] = [
   },
   {
     version: "0.2.2",
-    status: "published",
     en: {
       title: "Desktop downloads restored",
       summary: "A release packaging fix restores installer files in GitHub Releases.",
@@ -290,7 +329,6 @@ export const RELEASES: Release[] = [
   },
   {
     version: "0.2.1",
-    status: "published",
     en: {
       title: "A simpler desktop vault",
       summary: "Vault switching and settings are easier to use.",

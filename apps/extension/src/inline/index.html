@@ -7,6 +7,9 @@
       /* Varsayılan; gerçek değer main.tsx'te iframe öğesiyle eşlenir (?cs=). */
       :root { color-scheme: light; }
       html, body { background: transparent !important; margin: 0; overflow: hidden; }
+      /* Scrolls only when the window is lower than the card (see useReportHeight) */
+      html { scrollbar-width: none; overscroll-behavior: contain; }
+      body { overflow: visible; }
     </style>
   </head>
   <body>

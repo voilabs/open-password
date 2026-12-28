@@ -70,9 +70,9 @@ export interface VaultEntry {
   readonly urls: readonly string[];
   /**
    * How widely this login applies (see UrlMatchMode in url.ts): 'host' = only the saved host
-   * (and its www. twin), 'domain' = the whole registrable domain. Unset = the app's default.
+   * (and its www. twin), 'domain' = the whole registrable domain, 'origin' / 'prefix' / 'exact' = stricter URL rules. Unset = the app's default.
    */
-  readonly matchMode?: 'host' | 'domain';
+  readonly matchMode?: 'host' | 'domain' | 'origin' | 'prefix' | 'exact';
   readonly notes: string;
   readonly totp?: TotpConfig;
   readonly passkeys?: readonly PasskeyCredential[];

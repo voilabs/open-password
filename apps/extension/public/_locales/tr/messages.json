@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Her şey “$1” kaydında toplanır. Diğer kayıtlar çöp kutusuna taşınır; oradan geri yükleyebilirsiniz."
+  },
+  "editorMatchOrigin": {
+    "message": "Yalnızca bu köken (protokol, sunucu, port)"
+  },
+  "editorMatchPrefix": {
+    "message": "Bu adresle başlayan sayfalar"
+  },
+  "editorMatchExact": {
+    "message": "Yalnızca birebir bu sayfa adresi"
+  },
+  "inlineLookalikeWarning": {
+    "message": "Bu site yalnızca $1 sitesine benziyor. Şifrenizi buraya girmeyin."
   }
 }

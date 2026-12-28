@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Totul se adună în „$1”. Celelalte intrări ajung în coșul de gunoi, de unde le poți restaura."
+  },
+  "editorMatchOrigin": {
+    "message": "Doar această origine (protocol, gazdă, port)"
+  },
+  "editorMatchPrefix": {
+    "message": "Pagini care încep cu această adresă"
+  },
+  "editorMatchExact": {
+    "message": "Doar această adresă exactă"
+  },
+  "inlineLookalikeWarning": {
+    "message": "Acest site doar seamănă cu $1. Nu introduceți parola aici."
   }
 }

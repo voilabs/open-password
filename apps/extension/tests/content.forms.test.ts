@@ -1,16 +1,17 @@
 // @vitest-environment happy-dom
 import { beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
-import { detectForms } from '../src/content/forms';
+import { detectForms } from '../src/content/form-classifier';
+import { submitForm } from './submit-event';
 
 type Listener = (command: unknown, sender: { id: string }, reply: (res: unknown) => void) => void;
 let listener: Listener;
 const captures: unknown[] = [];
 const input = (id: string) => document.getElementById(id) as HTMLInputElement;
-const submit = (id: string) => document.getElementById(id)!.dispatchEvent(new Event('submit', { bubbles: true }));
+const submit = (id: string) => submitForm(document.getElementById(id)!);
 function send(command: unknown) {
   return new Promise((resolve) => listener(command, { id: 'ext' }, resolve));
 }
-const fill = () => send({ type: 'op:fill', username: 'ali', password: 'test-password' });
+const fill = () => send({ type: 'op:fill', origin: location.origin, username: 'ali', password: 'test-password' });
 
 beforeAll(async () => {
   HTMLElement.prototype.getBoundingClientRect = () => ({ width: 200, height: 30, right: 200, bottom: 30 } as DOMRect);
@@ -49,9 +50,9 @@ describe('scope and submission', () => {
     expect(captures).toEqual([]);
     input('pass').value = 'edited';
     submit('login');
-    expect(captures).toEqual([{ username: 'ali', password: 'edited' }]);
+    expect(captures).toEqual([{ username: 'ali', password: 'edited', kind: 'login' }]);
     submit('signup');
-    expect(captures[1]).toEqual({ username: 'new@example.org', password: 'other' });
+    expect(captures[1]).toEqual({ username: 'new@example.org', password: 'other', kind: 'signup' });
   });
 
   it('respects the focused form and ignores Enter in an unrelated widget', async () => {
@@ -82,10 +83,10 @@ describe('scope and submission', () => {
     expect(captures).toEqual([]);
     expect(await fill()).toEqual({ filled: false, password: false });
     input('new').focus();
-    expect(await send({ type: 'op:fill-new-password', password: 'generated' })).toEqual({ filled: true });
+    expect(await send({ type: 'op:fill-new-password', origin: location.origin, password: 'generated' })).toEqual({ filled: true });
     expect(['old', 'new', 'again', 'other'].map((id) => input(id).value)).toEqual(['old', 'generated', 'generated', '']);
     submit('change');
-    expect(captures).toEqual([{ username: '', password: 'generated' }]);
+    expect(captures).toEqual([{ username: '', password: 'generated', kind: 'change-password', currentPassword: 'old' }]);
   });
 
   it('waits for native form validation before capturing', () => {
@@ -109,7 +110,7 @@ describe('scope and submission', () => {
     submit('profile');
     submit('news');
     document.querySelector<HTMLButtonElement>('div button')!.click();
-    expect(captures).toEqual([{ username: 'js-user', password: '' }]);
+    expect(captures).toEqual([{ username: 'js-user', password: '', kind: 'username-step' }]);
   });
 
   it.each([
@@ -149,7 +150,7 @@ describe('one-time codes', () => {
   it('uses labels and prevents masked OTPs from being saved or filled as passwords', async () => {
     document.body.innerHTML = '<form id="f"><label for="masked">Doğrulama kodu</label><input type="password" id="masked" maxlength="6"><button>Doğrula</button></form>';
     expect(await fill()).toEqual({ filled: false, password: false });
-    expect(await send({ type: 'op:fill-otp', code: '012345' })).toEqual({ filled: true });
+    expect(await send({ type: 'op:fill-otp', origin: location.origin, code: '012345' })).toEqual({ filled: true });
     expect(input('masked').value).toBe('012345');
     submit('f');
     expect(captures).toEqual([]);
@@ -157,7 +158,7 @@ describe('one-time codes', () => {
 
   it('requires focus when multiple code fields share one form', async () => {
     document.body.innerHTML = '<form><input id="a" autocomplete="one-time-code"><input id="b" autocomplete="one-time-code"></form>';
-    const command = { type: 'op:fill-otp', code: '012345' };
+    const command = { type: 'op:fill-otp', origin: location.origin, code: '012345' };
     expect(await send(command)).toEqual({ filled: false });
     input('b').focus();
     expect(await send(command)).toEqual({ filled: true });
@@ -173,7 +174,7 @@ describe('one-time codes', () => {
     const boxes = '<input maxlength="1" inputmode="numeric">'.repeat(4);
     document.body.innerHTML = '<form>' + boxes + '</form><form class="otp">' + boxes + '</form>';
     expect(detectForms().map((f) => f.otpGroups[0]?.length ?? 0)).toEqual([0, 4]);
-    expect(await send({ type: 'op:fill-otp', code: '123456' })).toEqual({ filled: false });
+    expect(await send({ type: 'op:fill-otp', origin: location.origin, code: '123456' })).toEqual({ filled: false });
     expect([...document.querySelectorAll('input')].every((el) => !el.value)).toBe(true);
   });
 });

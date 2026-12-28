@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "すべて「$1」にまとめます。ほかの項目はゴミ箱に移動し、そこから復元できます。"
+  },
+  "editorMatchOrigin": {
+    "message": "このオリジンのみ（プロトコル、ホスト、ポート）"
+  },
+  "editorMatchPrefix": {
+    "message": "このアドレスで始まるページ"
+  },
+  "editorMatchExact": {
+    "message": "このアドレスのみ（完全一致）"
+  },
+  "inlineLookalikeWarning": {
+    "message": "このサイトは $1 に似せているだけです。ここにパスワードを入力しないでください。"
   }
 }

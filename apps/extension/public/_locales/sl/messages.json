@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Vse se združi v »$1«. Ostali vnosi gredo v koš, od koder jih lahko obnovite."
+  },
+  "editorMatchOrigin": {
+    "message": "Samo ta izvor (protokol, gostitelj, vrata)"
+  },
+  "editorMatchPrefix": {
+    "message": "Strani, ki se začnejo s tem naslovom"
+  },
+  "editorMatchExact": {
+    "message": "Samo ta natančni naslov"
+  },
+  "inlineLookalikeWarning": {
+    "message": "To spletno mesto je le podobno $1. Tukaj ne vnašajte svojega gesla."
   }
 }

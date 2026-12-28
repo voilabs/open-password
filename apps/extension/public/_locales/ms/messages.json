@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Semuanya dikumpulkan dalam “$1”. Entri lain dipindahkan ke tong sampah, dan boleh dipulihkan dari situ."
+  },
+  "editorMatchOrigin": {
+    "message": "Asal ini sahaja (protokol, hos, port)"
+  },
+  "editorMatchPrefix": {
+    "message": "Halaman yang bermula dengan alamat ini"
+  },
+  "editorMatchExact": {
+    "message": "Alamat tepat ini sahaja"
+  },
+  "inlineLookalikeWarning": {
+    "message": "Laman ini hanya kelihatan seperti $1. Jangan masukkan kata laluan anda di sini."
   }
 }

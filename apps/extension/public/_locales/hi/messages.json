@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "सब कुछ “$1” में आ जाएगा। बाकी एंट्री ट्रैश में जाएँगी, जहाँ से आप उन्हें वापस ला सकते हैं।"
+  },
+  "editorMatchOrigin": {
+    "message": "केवल यही ओरिजिन (प्रोटोकॉल, होस्ट, पोर्ट)"
+  },
+  "editorMatchPrefix": {
+    "message": "इस पते से शुरू होने वाले पेज"
+  },
+  "editorMatchExact": {
+    "message": "केवल यही सटीक पता"
+  },
+  "inlineLookalikeWarning": {
+    "message": "यह साइट सिर्फ़ $1 जैसी दिखती है। यहाँ अपना पासवर्ड न डालें।"
   }
 }

@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "બધું “$1” માં ભેગું થશે. બાકીની એન્ટ્રીઓ ટ્રેશમાં જશે, જ્યાંથી તમે તેમને પાછી લાવી શકો છો."
+  },
+  "editorMatchOrigin": {
+    "message": "ફક્ત આ ઓરિજિન (પ્રોટોકોલ, હોસ્ટ, પોર્ટ)"
+  },
+  "editorMatchPrefix": {
+    "message": "આ સરનામાથી શરૂ થતાં પેજ"
+  },
+  "editorMatchExact": {
+    "message": "ફક્ત આ ચોક્કસ સરનામું"
+  },
+  "inlineLookalikeWarning": {
+    "message": "આ સાઇટ ફક્ત $1 જેવી દેખાય છે. અહીં તમારો પાસવર્ડ દાખલ કરશો નહીં."
   }
 }

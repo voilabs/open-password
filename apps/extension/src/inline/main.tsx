@@ -4,6 +4,7 @@
  *
  *  ?mode=fill → üstte ortada hap şeklinde "Giriş yap" kartı
  *  ?mode=save → sağ üstte "Kaydedilsin mi?" kartı
+ *  ?mode=menu → alandaki simgenin altında açılan menü (bkz. MenuCard)
  *  ?mode=passkey → üstte ortada passkey kaydetme / passkey ile giriş kartı
  */
 
@@ -27,13 +28,15 @@ applyDocumentLocale();
 document.title = t('extName');
 loadSavedTheme();
 
-import { AccountPicker, CloseButton, Collapse, MasterField, SABER_MS, Saber, Shell, TopCard, VaultPicker, btnPrimary, close, footBtn, surface, useEscape } from './common';
+import { AccountPicker, CloseButton, Collapse, LookalikeWarning, MasterField, SABER_MS, Saber, ScrollList, Shell, TopCard, VaultPicker, btnPrimary, close, footBtn, surface, useEscape } from './common';
 import { GenerateCard } from './GenerateCard';
+import { MenuCard } from './MenuCard';
 import { OtpCard } from './OtpCard';
 import { PasskeyCard } from './PasskeyCard';
 
 const RAW_MODE = new URLSearchParams(location.search).get('mode');
-const MODE = RAW_MODE === 'save' || RAW_MODE === 'passkey' || RAW_MODE === 'otp' || RAW_MODE === 'generate' ? RAW_MODE : 'fill';
+const RAW_FIELD = new URLSearchParams(location.search).get('field');
+const MODE = RAW_MODE === 'save' || RAW_MODE === 'passkey' || RAW_MODE === 'otp' || RAW_MODE === 'generate' || RAW_MODE === 'menu' ? RAW_MODE : 'fill';
 
 // ---------------------------------------------------------------------------
 // Doldurma: üstte ortada tam yuvarlak hap
@@ -164,6 +167,7 @@ function FillCard(): JSX.Element {
                   })}
                 </div>
               )}
+              <ScrollList max={300}>
               {shown.map((it) => {
                 const active = it.id === first.id;
                 return (
@@ -195,6 +199,7 @@ function FillCard(): JSX.Element {
                   </button>
                 );
               })}
+              </ScrollList>
               <button type="button" onClick={() => close(true)} className={`${footBtn} w-full`}>
                 {t('inlineHideForSession', host)}
               </button>
@@ -219,7 +224,7 @@ function FillCard(): JSX.Element {
               className={`${btnPrimary} ${done ? 'disabled:!opacity-100' : ''}`}
             >
               {done ? <IconCheck size={15} /> : busy ? <Spinner /> : <IconLogin size={15} />}
-              {t('signIn')}
+              {state.submits ? t('signIn') : t('fill')}
             </button>
             <CloseButton onClick={() => close()} />
             {done && <Saber />}
@@ -354,6 +359,8 @@ function SaveCard(): JSX.Element {
               </button>
             </div>
 
+            {info.lookalike && <LookalikeWarning domain={info.lookalike} />}
+
             {/* Alan grubu: tek kart, ince ayraçlar */}
             <div className="op-group space-y-0.5">
               <label className="op-shape rounded-full bg-line/[0.07] flex items-center gap-3 py-2 pl-2 pr-5">
@@ -442,6 +449,8 @@ if (el) {
         <OtpCard />
       ) : MODE === 'generate' ? (
         <GenerateCard />
+      ) : MODE === 'menu' ? (
+        <MenuCard field={RAW_FIELD === 'new' || RAW_FIELD === 'otp' ? RAW_FIELD : 'login'} />
       ) : (
         <FillCard />
       )}

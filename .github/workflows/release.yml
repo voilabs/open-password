@@ -44,6 +44,8 @@ jobs:
             if [ "$got" != "$want" ]; then echo "::error file=$f::version $got does not match tag $TAG"; exit 1; fi
           done
           grep -q "VERSION = '$want'" apps/desktop/src/commands.ts || { echo "::error::CLI VERSION does not match tag $TAG"; exit 1; }
+          # the website shows this list and takes its version from it
+          case "$TAG" in *-*) ;; *) grep -qF "version: \"$want\"" apps/web/src/content/releases.ts || { echo "::error::apps/web/src/content/releases.ts has no entry for $TAG"; exit 1; };; esac
       - run: npm ci
       - run: npm run typecheck
       - run: npm test

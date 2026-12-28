@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Alt samles i “$1”. De øvrige elementer flyttes til papirkurven, hvor du kan gendanne dem."
+  },
+  "editorMatchOrigin": {
+    "message": "Kun denne oprindelse (protokol, vært, port)"
+  },
+  "editorMatchPrefix": {
+    "message": "Sider, der begynder med denne adresse"
+  },
+  "editorMatchExact": {
+    "message": "Kun præcis denne adresse"
+  },
+  "inlineLookalikeWarning": {
+    "message": "Dette websted ligner kun $1. Indtast ikke din adgangskode her."
   }
 }

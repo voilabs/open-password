@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "所有內容會合併到「$1」。其他項目會移到垃圾桶，可從那裡還原。"
+  },
+  "editorMatchOrigin": {
+    "message": "僅限此來源（通訊協定、主機、連接埠）"
+  },
+  "editorMatchPrefix": {
+    "message": "以此網址開頭的頁面"
+  },
+  "editorMatchExact": {
+    "message": "僅限此精確網址"
+  },
+  "inlineLookalikeWarning": {
+    "message": "此網站只是看起來像 $1。請勿在此輸入您的密碼。"
   }
 }

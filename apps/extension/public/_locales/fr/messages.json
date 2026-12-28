@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Tout est regroupé dans « $1 ». Les autres entrées vont dans la corbeille, d’où vous pouvez les restaurer."
+  },
+  "editorMatchOrigin": {
+    "message": "Uniquement cette origine (protocole, hôte, port)"
+  },
+  "editorMatchPrefix": {
+    "message": "Pages commençant par cette adresse"
+  },
+  "editorMatchExact": {
+    "message": "Uniquement cette adresse exacte"
+  },
+  "inlineLookalikeWarning": {
+    "message": "Ce site ressemble seulement à $1. Ne saisissez pas votre mot de passe ici."
   }
 }

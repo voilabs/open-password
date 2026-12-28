@@ -3,7 +3,7 @@
   "default_locale": "en",
   "name": "__MSG_extStoreName__",
   "short_name": "__MSG_extShortName__",
-  "version": "0.3.6",
+  "version": "0.4.0",
   "homepage_url": "https://www.open-password.com",
   "description": "__MSG_extDescription__",
   "minimum_chrome_version": "116",
@@ -85,7 +85,7 @@
         "src/content/content.ts"
       ],
       "run_at": "document_idle",
-      "all_frames": false
+      "all_frames": true
     }
   ],
   "web_accessible_resources": [

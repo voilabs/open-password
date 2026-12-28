@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Everything goes into “$1”. The other entries move to the trash, where you can restore them."
+  },
+  "editorMatchOrigin": {
+    "message": "This origin only (protocol, host, port)"
+  },
+  "editorMatchPrefix": {
+    "message": "Pages that start with this address"
+  },
+  "editorMatchExact": {
+    "message": "This exact address only"
+  },
+  "inlineLookalikeWarning": {
+    "message": "This site only looks like $1. Do not enter your password here."
   }
 }

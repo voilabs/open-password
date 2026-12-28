@@ -1,5 +1,6 @@
 // @vitest-environment happy-dom
 import { expect, it, vi } from 'vitest';
+import { submitForm } from './submit-event';
 
 it('tracks a login, a masked code challenge and a pending save across SPA steps', async () => {
   HTMLElement.prototype.getBoundingClientRect = () => ({ width: 200, height: 30, right: 200, bottom: 30 } as DOMRect);
@@ -56,7 +57,7 @@ it('tracks a login, a masked code challenge and a pending save across SPA steps'
 
   document.body.innerHTML = '<form><input type="password" autocomplete="current-password" value="edited"></form>';
   const form = document.querySelector('form')!;
-  form.dispatchEvent(new Event('submit', { bubbles: true }));
+  submitForm(form);
   pending = true;
   receive({ type: 'op:inline-show', mode: 'save' }, { id: 'ext' }, () => {});
   await vi.waitFor(() => expect(modes.at(-1)).toBe('save'));

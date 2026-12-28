@@ -85,3 +85,22 @@ describe('host matching (default)', () => {
     expect(hostInRpScope('example.com', 'login.example.com')).toBe(false);
   });
 });
+
+describe('strict match modes', () => {
+  const m = (saved: string, page: string, mode: 'origin' | 'prefix' | 'exact') => matchUrl(saved, page, mode) !== 'none';
+  it('origin: scheme, host and port must be identical', () => {
+    expect(m('https://a.example/x', 'https://a.example/y', 'origin')).toBe(true);
+    for (const page of ['https://www.a.example/', 'https://a.example:8443/', 'http://a.example/']) expect(m('https://a.example', page, 'origin')).toBe(false);
+  });
+  it('prefix: ends at a path segment', () => {
+    expect(m('https://a.example/team', 'https://a.example/team', 'prefix')).toBe(true);
+    expect(m('https://a.example/team/', 'https://a.example/team/login?x=1', 'prefix')).toBe(true);
+    expect(m('https://a.example', 'https://a.example/any', 'prefix')).toBe(true);
+    for (const page of ['https://a.example/teammate', 'https://a.example/team/../admin', 'https://b.example/team']) expect(m('https://a.example/team', page, 'prefix')).toBe(false);
+  });
+  it('exact: path, and the query when one was saved', () => {
+    expect(m('https://a.example/in', 'https://a.example/in?next=1#x', 'exact')).toBe(true);
+    expect(m('https://a.example/in?org=1', 'https://a.example/in?org=2', 'exact')).toBe(false);
+    expect(m('https://a.example/in', 'https://a.example/in/2', 'exact')).toBe(false);
+  });
+});

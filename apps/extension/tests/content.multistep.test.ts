@@ -50,7 +50,7 @@ beforeAll(async () => {
       sendMessage: vi.fn(async (m: { type: string }) => {
         if (m.type === 'content:followup') {
           if (!followupPassword) return { ok: true, data: { filled: false } };
-          const r = await deliver<{ filled: boolean }>({ type: 'op:fill', username: '', password: followupPassword, submit: true });
+          const r = await deliver<{ filled: boolean }>({ type: 'op:fill', origin: location.origin, username: '', password: followupPassword, submit: true });
           followupPassword = null;
           return { ok: true, data: { filled: r.filled } };
         }
@@ -65,6 +65,8 @@ describe('content script — çok adımlı giriş + otomatik gönderme', () => {
   it('e-posta → İleri → şifre → Giriş yap', async () => {
     const r = await deliver<{ filled: boolean; password: boolean }>({
       type: 'op:fill',
+      origin: location.origin,
+      awaitPassword: true,
       username: 'ali@gmail.com',
       password: 'S3cret!pass',
       submit: true,

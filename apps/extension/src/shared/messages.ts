@@ -81,7 +81,7 @@ export interface StateInfo {
   readonly autoLockMinutes: number;
   /** Kopyalanan şifrenin panodan temizlenme süresi (sn; 0 = kapalı). */
   readonly clipboardClearSeconds: number;
-  /** Doldurduktan sonra formu otomatik gönder (varsayılan: açık). */
+  /** Doldurduktan sonra formu otomatik gönder (varsayılan: kapalı). */
   readonly autoSubmit: boolean;
   /** Depolama türü (local → senkron yok) */
   readonly storageKind: StorageKind | null;
@@ -104,6 +104,12 @@ export interface SetupParams {
   /** true: yeni kasa oluştur; false: depolamadaki mevcut kasaya bağlan. */
   readonly createNew: boolean;
 }
+
+/** What a detected form is for. */
+export const FORM_KINDS = ['login', 'signup', 'change-password', 'reset-password', 'otp', 'username-step', 'passwordless', 'unknown'] as const;
+export type FormKind = (typeof FORM_KINDS)[number];
+/** Which kind of field the in-page menu was opened on. */
+export type MenuField = 'login' | 'new' | 'otp';
 
 /** İstek tipi → yanıt tipi eşlemesi. */
 export interface MessageMap {
@@ -153,8 +159,14 @@ export interface MessageMap {
   // ---- Sayfa içi (inline) autofill kartı ----
   // Content script yalnızca 'inline:check' gönderebilir ve sadece true/false alır;
   // kayıt verisi sayfaya hiç girmez — yalnızca izole eklenti iframe'ine gider.
-  /** otp: sayfada 2FA kodu alanı var; newPassword: kayıt / yeni şifre alanı var */
-  'inline:check': { req: { otp?: boolean; newPassword?: boolean }; res: { mode: CardMode | null } };
+  /** otp: sayfada 2FA kodu alanı var; newPassword: kayıt / yeni şifre alanı var; login: doldurulabilir giriş alanı var */
+  'inline:check': { req: { otp?: boolean; newPassword?: boolean; login?: boolean }; res: { mode: CardMode | null } };
+  /** Content script: may the Open Password icon be placed in this page's fields? */
+  'content:policy': { req: Record<string, never>; res: { icon: boolean } };
+  /** Same-origin subframe: show (or, with null, take back) a card in the tab's top frame. */
+  'content:show': { req: { mode: 'fill' | 'otp' | 'generate' | 'menu' | null; field?: MenuField }; res: null };
+  /** Card: save an entry for this site from the menu (entryId: update that account), then fill it. */
+  'inline:create': { req: { username: string; password: string; entryId?: string }; res: { filled: boolean } };
   'inline:otp-state': { req: Record<string, never>; res: OtpPrompt };
   'inline:otp-fill': { req: { entryId: UUID }; res: { filled: boolean } };
   'inline:generate-fill': { req: { password: string }; res: { filled: boolean } };
@@ -166,7 +178,11 @@ export interface MessageMap {
 
   // ---- "Kaydedilsin mi?" akışı ----
   /** Content script: form gönderilirken yakalanan kimlik bilgileri (yalnızca background alır). */
-  'content:capture': { req: { username: string; password: string }; res: null };
+  'content:capture': { req: { username: string; password: string; kind: FormKind; currentPassword?: string }; res: null };
+  /** Content script: how the captured sign-in ended, judged from several page signals. */
+  'content:outcome': { req: { verdict: 'success' | 'failure' }; res: null };
+  /** A document finished loading: what it shows, so a sign-in sent by the previous one can be judged. */
+  'content:arrived': { req: { form: FormKind | null; error: boolean; challenge: boolean }; res: { awaiting: FormKind | null } };
   /** Content script: çok adımlı girişte şifre alanı belirdi; seçilen kaydın şifresi doldurulsun. */
   'content:followup': { req: Record<string, never>; res: { filled: boolean } };
   'inline:pending': { req: Record<string, never>; res: PendingSave | null };
@@ -196,7 +212,7 @@ export interface MessageMap {
   };
 }
 
-export type CardMode = 'fill' | 'save' | 'passkey' | 'otp' | 'generate';
+export type CardMode = 'fill' | 'save' | 'passkey' | 'otp' | 'generate' | 'menu';
 
 export interface OtpItem {
   readonly id: UUID;
@@ -273,6 +289,8 @@ export interface PendingSave {
   readonly candidates: readonly SaveCandidate[];
   /** The candidate whose username / e-mail matches what was typed, if any. */
   readonly suggestedEntryId: string | null;
+  /** The saved domain this site imitates, if any. */
+  readonly lookalike?: string;
 }
 
 /** QR seçimi sırasında popup kapanır; düzenleyicinin taslağı burada saklanıp geri yüklenir. */
@@ -315,22 +333,41 @@ export interface InlineState {
   readonly status: VaultStatus;
   readonly host: string;
   readonly items: InlineItem[];
+  /** Filling also presses the sign-in button (user setting). */
+  readonly submits: boolean;
+  /** The saved domain this site imitates, if any. */
+  readonly lookalike?: string;
 }
 
 /** Hangi mesajı hangi bağlamın gönderebileceği (background'da zorlanır). */
 export const CONTENT_ALLOWED: ReadonlySet<MessageType> = new Set<MessageType>([
   'inline:check',
+  'content:policy',
+  'content:show',
   'content:capture',
+  'content:outcome',
+  'content:arrived',
   'content:followup',
   'content:webauthn',
   'content:webauthn-abort',
   'content:qr-region',
   'content:qr-cancel',
 ]);
+/** The part of CONTENT_ALLOWED a same-origin subframe may use; passkeys and QR stay in the top frame. */
+export const SUBFRAME_ALLOWED: ReadonlySet<MessageType> = new Set<MessageType>([
+  'inline:check',
+  'content:policy',
+  'content:show',
+  'content:capture',
+  'content:outcome',
+  'content:arrived',
+  'content:followup',
+]);
 export const INLINE_ALLOWED: ReadonlySet<MessageType> = new Set<MessageType>([
   'inline:state',
   'inline:unlock',
   'inline:fill',
+  'inline:create',
   'inline:close',
   'inline:pending',
   'inline:save',
@@ -367,20 +404,49 @@ export async function send<K extends MessageType>(type: K, payload: MessageMap[K
 
 // ---- Background → content script ----
 
+//
+// Commands that carry a secret name the origin they are meant for. The content script compares it
+// with its own, so a page that navigated in the meantime receives nothing.
+
 export interface FillOtpCommand {
   readonly type: 'op:fill-otp';
+  readonly origin: string;
   readonly code: string;
   readonly submit: boolean;
 }
 
+/** Asks which values the page can take, so that only those are sent. */
+export interface FillPlanCommand {
+  readonly type: 'op:fill-plan';
+  readonly origin: string;
+}
+
+export interface FillPlan {
+  /** 'email': the field explicitly asks for an e-mail address. */
+  readonly username: 'username' | 'email' | null;
+  readonly password: boolean;
+  /** Names of the other empty fields in the form, for the entry's custom fields. */
+  readonly custom: ReadonlyArray<readonly string[]>;
+}
+
 export interface FillCommand {
   readonly type: 'op:fill';
+  readonly origin: string;
   readonly username: string;
-  /** E-posta alanı olan sitelerde kullanılır (kayıtta varsa). */
-  readonly email?: string;
   readonly password: string;
+  /** The password step comes later: watch for it and ask for the follow-up. */
+  readonly awaitPassword?: boolean;
+  /** Custom field values by their index in the plan. */
+  readonly custom?: ReadonlyArray<{ readonly index: number; readonly value: string }>;
   /** Doldurduktan sonra "İleri/Giriş yap" düğmesine bas. */
   readonly submit?: boolean;
+  /** The user just picked this account, so what they typed before may be replaced. */
+  readonly overwrite?: boolean;
+}
+
+export interface FillResult {
+  readonly filled: boolean;
+  readonly password: boolean;
 }
 
 export interface InlineCloseCommand {
@@ -393,11 +459,41 @@ export interface InlineShowCommand {
   readonly mode: CardMode;
   /** passkey kaydı sağ üstte gösterilir (kullanma ortada) */
   readonly side?: 'right';
+  /** The fields are in a same-origin subframe. */
+  readonly remote?: boolean;
+  readonly field?: MenuField;
+}
+
+/** The subframe's fields are gone: take its card down. */
+export interface InlineHideCommand {
+  readonly type: 'op:inline-hide';
+}
+
+/** Is our card really on screen, unmodified by the page? Asked right before a click on it is obeyed. */
+export interface InlineVerifyCommand {
+  readonly type: 'op:inline-verify';
 }
 
 export interface FillNewPasswordCommand {
   readonly type: 'op:fill-new-password';
+  readonly origin: string;
   readonly password: string;
+  /** Account name for the same sign-up form, when it has an empty field for it. */
+  readonly username?: string;
 }
 
-export type ContentCommand = FillCommand | FillOtpCommand | FillNewPasswordCommand | InlineCloseCommand | InlineShowCommand;
+/** The vault was locked: drop everything that came from it. */
+export interface LockedCommand {
+  readonly type: 'op:locked';
+}
+
+export type ContentCommand =
+  | FillPlanCommand
+  | FillCommand
+  | FillOtpCommand
+  | FillNewPasswordCommand
+  | InlineCloseCommand
+  | InlineShowCommand
+  | InlineHideCommand
+  | InlineVerifyCommand
+  | LockedCommand;

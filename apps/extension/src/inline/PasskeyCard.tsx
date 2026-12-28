@@ -10,7 +10,7 @@ import { send, type PasskeyPrompt } from '../shared/messages';
 import { Avatar } from '../ui/brand';
 import { IconCheck, IconChevronDown } from '../ui/icons';
 import { Spinner, useTransientError } from '../ui/ui';
-import { AccountPicker, CardHeader, CloseButton, Collapse, FieldRow, MasterField, SABER_MS, Saber, Shell, TopCard, VaultPicker, btnOutline, btnPrimary, cardBox, close, footBtn, groupBox, surface, useEscape } from './common';
+import { AccountPicker, CardHeader, CloseButton, Collapse, FieldRow, MasterField, SABER_MS, Saber, ScrollList, Shell, TopCard, VaultPicker, btnOutline, btnPrimary, cardBox, close, footBtn, groupBox, surface, useEscape } from './common';
 
 export function PasskeyIcon({ size = 15 }: { size?: number }): JSX.Element {
   return (
@@ -143,7 +143,8 @@ export function PasskeyCard(): JSX.Element {
         </div>
         {rest.length > 0 && (
           <Collapse open={expanded}>
-          <div className="space-y-0.5 pt-0.5">
+          <div className="pt-0.5">
+            <ScrollList max={300}>
             {p.accounts.map((a) => {
               const active = a === first;
               return (
@@ -166,6 +167,7 @@ export function PasskeyCard(): JSX.Element {
                 </button>
               );
             })}
+            </ScrollList>
           </div>
           </Collapse>
         )}

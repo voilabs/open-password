@@ -4,6 +4,8 @@ import { EYE, Halftone } from "@/components/Halftone";
 import { useLatest } from "@/components/DownloadLinks";
 import { CountUp, EASE, Lines, Rule, Sq } from "@/components/Motion";
 import { SiteNav } from "@/components/SiteNav";
+import { REPOSITORY_URL } from "@/content/downloads";
+import { RELEASES } from "@/content/releases";
 import { SITE_LOCALES } from "@/content/locales";
 import { useI18n, useLp, useUi } from "@/lib/i18n";
 
@@ -22,7 +24,10 @@ export function Hero() {
   const lp = useLp();
   const { locale } = useI18n();
   const latest = useLatest();
-  const updateAvailable = latest.version === "0.3.4";
+  // a release this build of the site has no notes for yet opens on GitHub
+  const notes = RELEASES.some((r) => r.version === latest.version)
+    ? `${lp("/updates")}#v${latest.version}`
+    : `${REPOSITORY_URL}/releases/tag/v${latest.version}`;
   const h = ui.home;
   const facts: [ReactNode, string][] = [
     [<span key="a">AES-256</span>, h.facts[0]],
@@ -38,12 +43,12 @@ export function Hero() {
           {/* room for the fixed navbar */}
           <div aria-hidden="true" className="h-24 w-full flex-none" />
           <motion.a
-            href={`${lp("/updates")}#v0.3.4`}
+            href={notes}
             className="mt-8 inline-flex w-fit items-center gap-3 border border-ink/20 px-3 py-2 font-mono text-xs no-underline transition-colors hover:border-accent hover:text-accent"
             {...enter(0.05)}
           >
             <span className="size-2 rounded-full bg-accent" aria-hidden="true" />
-            <span>v0.3.4 {updateAvailable ? (locale === "tr" ? "yayında" : "available") : (locale === "tr" ? "hazırlanıyor" : "in progress")}</span>
+            <span>v{latest.version} {locale === "tr" ? "yayında" : "available"}</span>
             <span aria-hidden="true">↗</span>
           </motion.a>
           <Lines

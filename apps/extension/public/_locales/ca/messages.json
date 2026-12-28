@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Tot es reuneix a «$1». Les altres entrades van a la paperera, des d’on les pots restaurar."
+  },
+  "editorMatchOrigin": {
+    "message": "Només aquest origen (protocol, amfitrió, port)"
+  },
+  "editorMatchPrefix": {
+    "message": "Pàgines que comencen amb aquesta adreça"
+  },
+  "editorMatchExact": {
+    "message": "Només aquesta adreça exacta"
+  },
+  "inlineLookalikeWarning": {
+    "message": "Aquest lloc només s'assembla a $1. No hi introduïu la contrasenya."
   }
 }

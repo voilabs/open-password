@@ -22,6 +22,27 @@ Autofill, save/update suggestions, password generation, passkeys, TOTP, screen Q
 
 Shortcuts: `Ctrl+Shift+U` opens the extension and `Ctrl+Shift+L` requests autofill. On macOS use Command instead of Ctrl. Configure conflicts through the browser's extension-shortcut settings.
 
+## Form detection and autofill
+
+Detection runs locally in the page. No page content or credential is sent to an analysis service.
+
+- **Fields and forms** (`src/content`): each input gets a type and a 0–100 confidence from its attributes, labels, position and form. Forms are told apart as sign-in, sign-up, password change, password reset, one-time code, first step of a multi-step sign-in, and passwordless. Hidden, disabled and honeypot inputs are left out.
+- **Filling** needs a click on an account or the shortcut. The form is not submitted unless **submit after filling** is turned on in the settings; it is off by default.
+- **Saving** is offered only after a sign-in looks successful, and nothing is written to the vault before you approve it.
+- **Frames:** frames of the page's own origin are supported. Cross-origin frames are never filled.
+- **Addresses:** each login can match by domain, host, origin, address prefix or exact address. Sites that imitate a saved domain show a warning instead of an account.
+- **Messages** (`src/background/sender.ts`, `src/shared/message-schema.ts`): every message from a page is checked for sender, tab, frame, origin and shape. Captured credentials stay in memory, expire after a few minutes and are dropped when the vault locks.
+
+## Tests
+
+```sh
+npm test                                      # unit tests, from apps/extension
+npm run build && npx playwright install chromium
+npm run test:e2e                              # the built extension in Chromium
+```
+
+The browser tests answer every site from memory and use made-up credentials only.
+
 ## Publishing
 
 The store listing is pending. See [../../RELEASING.md](../../RELEASING.md) and [../../docs/store-listings.md](../../docs/store-listings.md). Chrome Web Store and other stores have separate submission and review processes. The current release artifacts target Chromium; a Firefox submission needs a separately verified Firefox build and manifest.

@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Alles wird in „$1“ zusammengeführt. Die anderen Einträge kommen in den Papierkorb und lassen sich dort wiederherstellen."
+  },
+  "editorMatchOrigin": {
+    "message": "Nur dieser Ursprung (Protokoll, Host, Port)"
+  },
+  "editorMatchPrefix": {
+    "message": "Seiten, die mit dieser Adresse beginnen"
+  },
+  "editorMatchExact": {
+    "message": "Nur genau diese Adresse"
+  },
+  "inlineLookalikeWarning": {
+    "message": "Diese Website sieht nur aus wie $1. Gib hier nicht dein Passwort ein."
   }
 }

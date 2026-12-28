@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Усе буде зібрано в «$1». Інші записи потраплять у кошик, звідки їх можна відновити."
+  },
+  "editorMatchOrigin": {
+    "message": "Лише це джерело (протокол, хост, порт)"
+  },
+  "editorMatchPrefix": {
+    "message": "Сторінки, що починаються з цієї адреси"
+  },
+  "editorMatchExact": {
+    "message": "Лише ця точна адреса"
+  },
+  "inlineLookalikeWarning": {
+    "message": "Цей сайт лише схожий на $1. Не вводьте тут свій пароль."
   }
 }

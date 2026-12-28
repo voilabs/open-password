@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Kaikki kootaan kohteeseen ”$1”. Muut kohteet siirtyvät roskakoriin, josta voit palauttaa ne."
+  },
+  "editorMatchOrigin": {
+    "message": "Vain tämä alkuperä (protokolla, isäntä, portti)"
+  },
+  "editorMatchPrefix": {
+    "message": "Sivut, jotka alkavat tällä osoitteella"
+  },
+  "editorMatchExact": {
+    "message": "Vain tämä tarkka osoite"
+  },
+  "inlineLookalikeWarning": {
+    "message": "Tämä sivusto vain näyttää sivustolta $1. Älä kirjoita salasanaasi tähän."
   }
 }

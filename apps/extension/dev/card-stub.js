@@ -26,7 +26,8 @@
             ]
           : [];
         const data = {
-          'inline:state': { status, host: 'accounts.google.com', items: q.get('n') === '1'
+          // ?submit=1: "sign in after filling" is on, ?like=1: look-alike warning
+          'inline:state': { status, host: 'accounts.google.com', submits: q.get('submit') === '1', ...(q.get('like') === '1' ? { lookalike: 'google.com' } : {}), items: locked || q.get('like') === '1' ? [] : q.get('n') === '1'
             ? [{ id: '1', title: 'Google', username: 'ada.lovelace@gmail.com', hasTotp: true }]
             : [
                 { id: '1', title: 'Google', username: 'ada.lovelace@gmail.com', hasTotp: true, vault: { id: 'default', name: T('Kişisel', 'Personal'), index: 0 } },
@@ -44,6 +45,7 @@
         };
         const respond = (msg) => {
           if (msg.type in data) return { ok: true, data: data[msg.type] };
+          if (msg.type === 'inline:create') return { ok: true, data: { filled: true } };
           if (msg.type === 'inline:generate-fill') return { ok: true, data: { filled: true } };
           // Onay animasyonlarını stüdyoda görebilmek için işlemler başarılı döner
           if (msg.type === 'inline:fill') return { ok: true, data: { filled: true, totp: q.get('totp') === '1' ? '123456' : null } };

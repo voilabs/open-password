@@ -22,19 +22,25 @@ import type { Base64, EncryptedFile, GitHubConfig, PasskeyCredential, StorageCon
 import { parseHost, registrableDomain, stripWww, type UrlMatchMode } from '@core/url';
 import { Vault, VaultNotFoundError, WrongPasswordError, emptyEntryInput, entryMatch } from '@core/vault';
 import { attachPasskey, attachPassword, passkeyCandidates, passwordCandidates, signsInAs, type OwnedEntry } from '../shared/accounts';
+import { imitatedDomain, rankMatches, rememberUse, valuesFor, type LastUsed } from './credential-matcher';
+import { LoginFlowManager } from './login-flow';
+import { verifySender, type Ctx } from './sender';
+import { SavePromptManager, type Pending, type Sender } from './save-prompt';
 import { BADGE_COLOR, BADGE_TEXT_COLOR, badgeCount, badgeText } from '../shared/badge';
+import { parsePayload } from '../shared/message-schema';
+import { isSecurePage, originOf } from '../shared/security-policy';
 import { ChromeLocalStore, ChromeSessionStore } from '../shared/chromeStore';
 import { LANG_KEY, initI18n, t } from '../shared/i18n';
 import { generateTotp } from '@core/totp';
 import { createPasskey, getAssertion, isValidRpId } from '@core/passkey';
 import {
-  CONTENT_ALLOWED,
   DEFAULT_PREFS,
-  INLINE_ALLOWED,
   type CardMode,
   type ContentCommand,
   type ExtensionPrefs,
   type FillCommand,
+  type FillPlan,
+  type FillResult,
   type InlineItem,
   type InlineState,
   type OtpItem,
@@ -255,6 +261,7 @@ const K = {
   theme: 'cfg:theme',
   lastSync: 'cfg:lastSync',
   autoSubmit: 'cfg:autoSubmit',
+  lastUsed: 'cfg:lastUsed', // entry id → time of the last fill (no names, no sites)
   prefs: 'cfg:prefs',
   persistedKey: 'cfg:persistedKey',
   sessionKey: 'session:key',
@@ -262,6 +269,8 @@ const K = {
 
 const ALARM_LOCK = 'op:autolock';
 const ALARM_SYNC = 'op:sync';
+/** Drops expired temporary credentials from session memory. */
+const ALARM_PURGE = 'op:purge';
 const DEFAULT_AUTOLOCK_MIN = 5;
 const DEFAULT_CLIPBOARD_CLEAR_SEC = 30;
 const SYNC_PERIOD_MIN = 0.5; // Retry and pull remote changes at Chrome's minimum alarm interval.
@@ -380,7 +389,8 @@ async function readStorageConfig(key: CryptoKey, store: KeyValueStore = vlocal):
 }
 
 async function autoSubmitEnabled(): Promise<boolean> {
-  return (await local.get<boolean>(K.autoSubmit)) ?? true;
+  // Off unless the user turns it on: a form is only sent by the person in front of it
+  return (await local.get<boolean>(K.autoSubmit)) ?? false;
 }
 
 /** Masaüstü uygulaması açıksa ve kasa kilidi açık ise eşleştirilmiş uzantı oturumunu otomatik açar. */
@@ -586,7 +596,17 @@ async function lock(): Promise<void> {
   for (const r of await vaultRefs()) await new PrefixedStore(vaultPrefix(r.id)).remove(K.persistedKey);
   await chrome.alarms.clear(ALARM_LOCK);
   await chrome.alarms.clear(ALARM_SYNC);
+  await chrome.alarms.clear(ALARM_PURGE);
   scheduleBadgeRefresh();
+  void tellPagesLocked();
+}
+
+/** Pages forget what they still hold from the vault: open cards and multi-step sign-ins. */
+async function tellPagesLocked(): Promise<void> {
+  const tabs = await chrome.tabs.query({}).catch(() => []);
+  for (const { id } of tabs) {
+    if (id !== undefined) void chrome.tabs.sendMessage(id, { type: 'op:locked' } satisfies ContentCommand).catch(() => undefined);
+  }
 }
 
 /** Hareketsizlik sayacını sıfırlar (0 ise otomatik kilitleme kapalıdır). */
@@ -653,17 +673,91 @@ function scheduleBadgeRefresh(): void {
 // Autofill
 // ---------------------------------------------------------------------------
 
+/** One document of a tab: the top frame, or a same-origin subframe that reported its fields. */
+type Target = { readonly frameId: number } | { readonly documentId: string };
+const TOP: Target = { frameId: 0 };
+
+/** The subframe whose card the top frame shows. The document id changes on every navigation. */
+interface FrameTarget {
+  readonly documentId: string;
+  readonly origin: string;
+}
+const frameKey = (tabId: number): string => `frame:${tabId}`;
+
+const flows = new LoginFlowManager(session);
+const prompts = new SavePromptManager(session);
+
+async function schedulePurge(): Promise<void> {
+  await chrome.alarms.create(ALARM_PURGE, { periodInMinutes: 1 });
+}
+
+async function purgeTemporary(): Promise<void> {
+  if ((await flows.purge()) + (await prompts.purge()) === 0) await chrome.alarms.clear(ALARM_PURGE);
+}
+
+const pause = (ms: number): Promise<void> => new Promise((resolve) => setTimeout(resolve, ms));
+
 /**
- * @param knownUrl Mesajı gönderen çerçevenin sekme adresi (tarayıcının verdiği
- *   sender.tab.url). Sayfa içi karttan gelen isteklerde chrome.tabs.get adresi
- *   döndürmez ("tabs" izni yok), bu yüzden tarayıcının sağladığı değer kullanılır.
+ * Sekmenin üst çerçevesine komut gönderir. Content script henüz yoksa
+ * (ör. eklenti kurulmadan önce açılmış sekme) activeTab ile enjekte edip tekrar dener.
  */
-async function autofill(
-  tabId: number,
-  entryId: UUID,
-  knownUrl?: string,
-  passwordOnly = false,
-): Promise<{ filled: boolean }> {
+async function sendToTop<T>(tabId: number, cmd: ContentCommand): Promise<T | undefined> {
+  try {
+    return (await chrome.tabs.sendMessage(tabId, cmd, TOP)) as T | undefined;
+  } catch {
+    await chrome.scripting.executeScript({ target: { tabId, frameIds: [0] }, files: [contentScriptPath] });
+    // The injected file loads the script itself asynchronously: give it a moment to start listening
+    for (let attempt = 0; ; attempt++) {
+      try {
+        return (await chrome.tabs.sendMessage(tabId, cmd, TOP)) as T | undefined;
+      } catch (e) {
+        if (attempt >= 10) throw e;
+        await pause(50);
+      }
+    }
+  }
+}
+
+async function sendTo<T>(tabId: number, target: Target, cmd: ContentCommand): Promise<T | undefined> {
+  if ('frameId' in target && target.frameId === 0) return sendToTop<T>(tabId, cmd);
+  return (await chrome.tabs.sendMessage(tabId, cmd, target)) as T | undefined;
+}
+
+async function frameTarget(tabId: number): Promise<Target | null> {
+  const f = await session.get<FrameTarget>(frameKey(tabId));
+  return f ? { documentId: f.documentId } : null;
+}
+
+/**
+ * Where a click on the in-page card should act. Refused when the card is not really on screen: a
+ * page that hides or covers it could otherwise collect the user's clicks.
+ */
+async function cardTarget(tabId: number): Promise<Target> {
+  const seen = (await chrome.tabs.sendMessage(tabId, { type: 'op:inline-verify' } satisfies ContentCommand, TOP).catch(() => null)) as { ok?: boolean; remote?: boolean } | null;
+  const target = seen?.ok === true ? (seen.remote ? await frameTarget(tabId) : TOP) : null;
+  if (!target) throw new Error(t('errPageNotAutofillable'));
+  return target;
+}
+
+/** What the page can take; null when it moved to another origin or did not answer. */
+async function fillPlan(tabId: number, target: Target, origin: string): Promise<FillPlan | null> {
+  const plan = await sendTo<Partial<FillPlan>>(tabId, target, { type: 'op:fill-plan', origin });
+  return plan && Array.isArray(plan.custom) ? (plan as FillPlan) : null;
+}
+
+interface AutofillOptions {
+  /**
+   * Mesajı gönderen çerçevenin sekme adresi (tarayıcının verdiği sender.tab.url). Sayfa içi karttan
+   * gelen isteklerde chrome.tabs.get adresi döndürmez ("tabs" izni yok).
+   */
+  readonly url?: string;
+  /** Default: the top frame, or the subframe that has the fields. */
+  readonly target?: Target;
+  /** The second step of a sign-in the user started: only the password, and nothing typed is replaced. */
+  readonly followUp?: boolean;
+}
+
+async function autofill(tabId: number, entryId: UUID, { url: knownUrl, target, followUp = false }: AutofillOptions = {}): Promise<{ filled: boolean }> {
   await requireAnyVault();
   const entry = (await readView())?.get(entryId);
   if (!entry) throw new Error(t('errEntryNotFound'));
@@ -672,64 +766,52 @@ async function autofill(
   const url = knownUrl ?? (await chrome.tabs.get(tabId)).url;
   if (!url) throw new Error(t('errTabUrlReadFailed'));
   // Phishing koruması: yalnızca kaydın URL'leriyle eşleşen sayfaya doldur (kaydın eşleşme kapsamıyla).
-  if (entryMatch(entry, url, await matchMode()) === 'none') {
-    throw new Error(t('errEntrySiteMismatch'));
-  }
-  const origin = new URL(url).protocol;
-  if (origin !== 'https:' && !/^http:\/\/(localhost|127\.0\.0\.1)(:|\/)/.test(url)) {
-    throw new Error(t('errHttpsOnlyAutofill'));
-  }
+  if (entryMatch(entry, url, await matchMode()) === 'none') throw new Error(t('errEntrySiteMismatch'));
+  if (!isSecurePage(url)) throw new Error(t('errHttpsOnlyAutofill'));
+  const origin = originOf(url)!;
 
+  // Ask first which values the page has fields for, so that nothing else leaves the background
+  let to = target ?? TOP;
+  let plan = await fillPlan(tabId, to, origin);
+  if (!target && !plan?.username && !plan?.password) {
+    const frame = await frameTarget(tabId);
+    const inner = frame && (await fillPlan(tabId, frame, origin).catch(() => null));
+    if (frame && inner) [to, plan] = [frame, inner];
+  }
+  if (!plan) return { filled: false };
+  const values = valuesFor(entry, plan, followUp);
+  if (!values.username && !values.password && !values.custom.length) return { filled: false };
+
+  // Çok adımlı giriş (Google, Microsoft…): bu adımda yalnızca e-posta alanı var. Kullanıcı bu kaydı
+  // seçti; şifre adımı aynı sitede belirince yalnızca şifre doldurulur (RAM, 2 dk, tek kullanımlık).
+  const awaitPassword = !followUp && !plan.password && !!values.username && !!entry.password;
+  if (awaitPassword) {
+    await flows.begin(tabId, entryId, origin);
+    await schedulePurge();
+  } else if (!followUp) await flows.end(tabId);
   const cmd: FillCommand = {
     type: 'op:fill',
-    username: passwordOnly ? '' : entry.username || entry.email || '',
-    ...(!passwordOnly && entry.email ? { email: entry.email } : {}),
-    password: entry.password,
+    origin,
+    ...values,
+    awaitPassword,
     submit: await autoSubmitEnabled(),
+    overwrite: !followUp,
   };
-  const res = await sendToTop<{ filled?: boolean; password?: boolean }>(tabId, cmd);
+  const res = await sendTo<FillResult>(tabId, to, cmd);
   const filled = res?.filled === true;
-
-  // Çok adımlı giriş (Google, Microsoft…): bu adımda yalnızca e-posta alanı vardı.
-  // Kullanıcı bu kaydı seçti; şifre adımı aynı sitede belirince şifreyi otomatik doldurmak
-  // için kısa süreli (RAM, 2 dk, tek kullanımlık) bir "devam" kaydı tutulur.
-  if (filled && !passwordOnly && res?.password !== true && entry.password) {
-    const f: Followup = { entryId, host: new URL(url).hostname, at: Date.now() };
-    await session.set(followupKey(tabId), f);
-  }
+  if (filled) await local.set(K.lastUsed, rememberUse((await local.get<LastUsed>(K.lastUsed)) ?? {}, entryId, Date.now()));
+  else if (awaitPassword) await flows.end(tabId);
   return { filled };
 }
 
-interface Followup {
-  readonly entryId: UUID;
-  readonly host: string;
-  readonly at: number;
-}
-const FOLLOWUP_TTL_MS = 2 * 60_000;
-const followupKey = (tabId: number): string => `followup:${tabId}`;
-
 /** Şifre adımı belirdiğinde content script sorar; geçerli bir "devam" kaydı varsa yalnızca şifreyi doldurur. */
-async function followupFill(tabId: number, tabUrl: string): Promise<{ filled: boolean }> {
-  const f = await session.get<Followup>(followupKey(tabId));
-  if (!f) return { filled: false };
-  await session.remove(followupKey(tabId)); // tek kullanımlık
-  const sameSite = registrableDomain(f.host) === registrableDomain(new URL(tabUrl).hostname);
-  if (!sameSite || Date.now() - f.at > FOLLOWUP_TTL_MS || !(await getVault())) return { filled: false };
-  return autofill(tabId, f.entryId, tabUrl, true);
+async function followupFill(from: Sender): Promise<{ filled: boolean }> {
+  const entryId = await flows.take(from.tabId, from.tabUrl);
+  if (!entryId || !(await readView())) return { filled: false };
+  return autofill(from.tabId, entryId, { url: from.tabUrl, target: targetOf(from), followUp: true });
 }
 
-/**
- * Sekmenin üst çerçevesine komut gönderir. Content script henüz yoksa
- * (ör. eklenti kurulmadan önce açılmış sekme) activeTab ile enjekte edip tekrar dener.
- */
-async function sendToTop<T>(tabId: number, cmd: ContentCommand): Promise<T | undefined> {
-  try {
-    return (await chrome.tabs.sendMessage(tabId, cmd, { frameId: 0 })) as T | undefined;
-  } catch {
-    await chrome.scripting.executeScript({ target: { tabId, frameIds: [0] }, files: [contentScriptPath] });
-    return (await chrome.tabs.sendMessage(tabId, cmd, { frameId: 0 })) as T | undefined;
-  }
-}
+const targetOf = (from: Sender): Target => (from.frameId === 0 || !from.documentId ? { frameId: from.frameId } : { documentId: from.documentId });
 
 // ---------------------------------------------------------------------------
 // Sayfa içi autofill kartı
@@ -738,35 +820,41 @@ async function sendToTop<T>(tabId: number, cmd: ContentCommand): Promise<T | und
 /** Kullanıcının "bu sitede gösterme" dediği host'lar (oturum boyunca). */
 const dismissedHosts = new Set<string>();
 
-function isAutofillableUrl(url: string | undefined): url is string {
-  return !!url && (url.startsWith('https://') || /^http:\/\/(localhost|127\.0\.0\.1)(:|\/)/.test(url));
+/** Matches of every open vault in the order they are offered: closest address first, then last used. */
+async function rankedMatches(tabUrl: string) {
+  const mode = await matchMode();
+  const list = (await openVaultPairs()).flatMap(({ id, name, v }) => v.matchForUrl(tabUrl, mode).map((match) => ({ match, id, name })));
+  return rankMatches(list, tabUrl, (await local.get<LastUsed>(K.lastUsed)) ?? {});
+}
+
+/** The saved domain this page imitates, if any (needs an open vault). */
+async function imitated(tabUrl: string): Promise<string | null> {
+  const view = await readView();
+  return view ? imitatedDomain(tabUrl, view, await matchMode()) : null;
 }
 
 async function inlineState(tabUrl: string): Promise<InlineState> {
   const host = new URL(tabUrl).hostname;
   const st = await state();
   const pairs = await openVaultPairs();
-  if (pairs.length === 0) return { status: st.status, host, items: [] };
+  const submits = await autoSubmitEnabled();
+  if (pairs.length === 0) return { status: st.status, host, items: [], submits };
   await touch();
   const refs = await vaultRefs();
   const multi = pairs.length > 1;
-  const mode = await matchMode();
-  // Kasalar arası en iyi eşleşme önce (her kasanın kendi sıralaması korunur)
-  const items: InlineItem[] = pairs
-    .flatMap(({ id, name, v }) => v.matchForUrl(tabUrl, mode).map((m) => ({ m, id, name })))
-    .sort((a, b) => (a.m.quality === b.m.quality ? 0 : a.m.quality === 'exact' ? -1 : 1))
-    .map(({ m: { entry }, id, name }) => ({
-      id: entry.id,
-      title: entry.title,
-      username: entry.username,
-      hasTotp: entry.totp !== undefined,
-      ...(multi ? { vault: { id, name, index: refs.findIndex((r) => r.id === id) } } : {}),
-    }));
-  return { status: 'unlocked', host, items };
+  const items: InlineItem[] = (await rankedMatches(tabUrl)).map(({ match: { entry }, id, name }) => ({
+    id: entry.id,
+    title: entry.title,
+    username: entry.username || entry.email || '',
+    hasTotp: entry.totp !== undefined,
+    ...(multi ? { vault: { id, name, index: refs.findIndex((r) => r.id === id) } } : {}),
+  }));
+  const lookalike = items.length ? null : await imitated(tabUrl);
+  return { status: 'unlocked', host, items, submits, ...(lookalike ? { lookalike } : {}) };
 }
 
 async function inlineShouldShow(tabUrl: string): Promise<boolean> {
-  if (!isAutofillableUrl(tabUrl)) return false;
+  if (!isSecurePage(tabUrl)) return false;
   if (dismissedHosts.has(new URL(tabUrl).hostname)) return false;
   const st = await state();
   if (st.status === 'uninitialized') return false;
@@ -780,86 +868,92 @@ async function inlineShouldShow(tabUrl: string): Promise<boolean> {
 // "Kaydedilsin mi?" — form gönderiminde yakalanan kimlik bilgileri
 // ---------------------------------------------------------------------------
 //
-// Yakalanan bilgi yalnızca chrome.storage.session'da (RAM, content script'lere
-// kapalı) birkaç dakika tutulur; giriş sonrası sayfa yenilendiğinde kart
-// yeni sayfada gösterilebilsin diye. Kaydet/vazgeç/süre dolumu ile silinir.
+// The temporary side of this lives in SavePromptManager (session memory only). Here is what needs
+// the vault: is it saved already, which account is meant, and the write the user approved.
 
-interface Pending {
-  readonly host: string;
-  readonly url: string;
-  readonly username: string;
-  readonly password: string;
-  readonly at: number;
-}
-
-const PENDING_TTL_MS = 3 * 60_000;
-const USERNAME_CARRY_MS = 5 * 60_000;
 const NEVER_SAVE = 'cfg:neverSave';
-const pendingKey = (tabId: number): string => `pending:${tabId}`;
 
-async function getPending(tabId: number, tabUrl: string): Promise<Pending | null> {
-  const p = await session.get<Pending>(pendingKey(tabId));
-  if (!p) return null;
-  const sameSite = registrableDomain(p.host) === registrableDomain(new URL(tabUrl).hostname);
-  if (!sameSite || Date.now() - p.at > USERNAME_CARRY_MS) {
-    await session.remove(pendingKey(tabId));
-    return null;
-  }
-  return p;
+/** One thing at a time per tab: a result never overtakes its submission, a double click saves once. */
+const queues = new Map<number, Promise<unknown>>();
+function serial<T>(tabId: number, run: () => Promise<T>): Promise<T> {
+  const next = (queues.get(tabId) ?? Promise.resolve()).then(run);
+  queues.set(tabId, next.catch(() => undefined));
+  return next;
 }
 
-/** Kayıtlı ve aynı kullanıcı adına sahip giriş (şifre güncellemesi için). */
+const sameSite = (entry: VaultEntry, host: string): boolean =>
+  entry.urls.some((u) => {
+    const h = parseHost(u);
+    return !!h && registrableDomain(h) === registrableDomain(host);
+  });
+
+/**
+ * Already saved for this site (any subdomain of it): the same account with this password, or — when
+ * no account name was typed (password-only step) — any login of the site with this password.
+ */
+async function alreadySaved(p: Pending): Promise<boolean> {
+  return (await ownedEntries()).some(({ entry }) => entry.password === p.password && sameSite(entry, p.host) && (!p.username || signsInAs(entry, [p.username])));
+}
+
+/** Kayıtlı ve aynı kullanıcı adına (veya e-postaya) sahip giriş. */
 function findExisting(v: Vault, url: string, username: string, mode: UrlMatchMode): VaultEntry | undefined {
-  const u = username.toLowerCase();
-  // Kullanıcı adı veya e-posta eşleşmesi
-  return v.matchForUrl(url, mode).find((m) => m.entry.username.toLowerCase() === u || (!!u && (m.entry.email ?? '').toLowerCase() === u))?.entry;
+  return username.trim() ? v.matchForUrl(url, mode).find((m) => signsInAs(m.entry, [username]))?.entry : undefined;
 }
 
-async function capture(tabId: number, tabUrl: string, username: string, password: string): Promise<void> {
-  if (!isAutofillableUrl(tabUrl) || (await isPausedHost(tabUrl))) return;
-  const host = new URL(tabUrl).hostname;
+/** The accounts a submission can be saved to, and the one it most likely belongs to. */
+async function saveOptions(p: Pending): Promise<ReturnType<typeof passwordCandidates>> {
+  const found = passwordCandidates(await ownedEntries(), p.url, p.username);
+  if (found.suggestedEntryId || p.username) return found;
+  // Change forms rarely name the account: the old password tells, or there is only one to choose
+  const view = await readView();
+  const byOld = p.currentPassword ? found.candidates.filter((c) => view?.get(c.id)?.password === p.currentPassword) : [];
+  const changes = p.kind === 'change-password' || p.kind === 'reset-password';
+  const only = byOld.length === 1 ? byOld[0] : changes && found.candidates.length === 1 ? found.candidates[0] : undefined;
+  return { ...found, suggestedEntryId: only?.id ?? null };
+}
+
+async function capture(from: Sender, req: MessageMap['content:capture']['req']): Promise<void> {
+  const { tabId, tabUrl } = from;
+  if (!isSecurePage(tabUrl) || (await isPausedHost(tabUrl))) return;
   const st = await state();
   if (st.status === 'uninitialized' || !st.prefs.promptAutoSave) return;
-
-  const prev = await getPending(tabId, tabUrl);
-  // Çok adımlı girişler: önce e-posta, sonraki sayfada şifre
-  const user = username.trim() || (prev && !prev.password ? prev.username : '');
-  const pending: Pending = { host, url: new URL(tabUrl).origin, username: user, password, at: Date.now() };
-
-  if (password && (await getVault())) {
-    // Already saved for this site (any subdomain of it): the same account with this password, or —
-    // when no account name was typed (password-only step) — any login of the site with this password.
-    const { candidates } = passwordCandidates(await ownedEntries(), tabUrl, user);
-    const view = await readView();
-    const saved = candidates.some((c) => {
-      const e = view?.get(c.id);
-      return !!e && e.password === password && (!user || signsInAs(e, [user]));
-    });
-    if (saved) {
-      await session.remove(pendingKey(tabId)); // zaten kayıtlı, sorma
-      return;
-    }
+  // An account name alone does not push out a finished sign-in the user has yet to decide about
+  if (!req.password && (await prompts.ready(tabId, tabUrl))) return;
+  const pending = await prompts.merge(from, req);
+  if (pending.password && ((await alreadySaved(pending)) || (await prompts.wasDismissed(pending)))) {
+    await prompts.forget(tabId);
+    return;
   }
-  await session.set(pendingKey(tabId), pending);
-  // Sayfa yönlenmezse (SPA) kartı hemen göster; yönlenirse yeni sayfa inline:check ile soracak
-  if (password) await sendToTop(tabId, { type: 'op:inline-show', mode: 'save' }).catch(() => undefined);
+  await prompts.hold(tabId, pending);
+  await schedulePurge();
+}
+
+/** Several signals agreed on how the sign-in ended: ask now, or forget it. */
+async function judged(tabId: number, tabUrl: string, verdict: 'success' | 'failure' | 'pending'): Promise<void> {
+  if (await prompts.settle(tabId, tabUrl, verdict)) await sendToTop(tabId, { type: 'op:inline-show', mode: 'save' }).catch(() => undefined);
 }
 
 async function inlineMode(tabId: number, tabUrl: string): Promise<CardMode | null> {
-  if (!isAutofillableUrl(tabUrl) || (await isPausedHost(tabUrl))) return null;
+  if (!isSecurePage(tabUrl) || (await isPausedHost(tabUrl))) return null;
   const prefs = await getPrefs();
-  const p = await getPending(tabId, tabUrl);
-  if (p?.password && Date.now() - p.at < PENDING_TTL_MS) return prefs.promptAutoSave ? 'save' : null;
+  const p = await prompts.ready(tabId, tabUrl);
+  if (p) {
+    if (!prefs.promptAutoSave) return null;
+    // The vault may have been opened since, or the login saved from another tab
+    if (!(await alreadySaved(p))) return 'save';
+    await prompts.forget(tabId);
+  }
   return prefs.loginAutofill && (await inlineShouldShow(tabUrl)) ? 'fill' : null;
 }
 
 async function pendingInfo(tabId: number, tabUrl: string): Promise<PendingSave | null> {
-  const p = await getPending(tabId, tabUrl);
-  if (!p?.password) return null;
+  const p = await prompts.ready(tabId, tabUrl);
+  if (!p) return null;
   const st = await state();
   const pairs = await openVaultPairs();
-  const { candidates, suggestedEntryId } = pairs.length > 0 ? passwordCandidates(await ownedEntries(), p.url, p.username) : { candidates: [], suggestedEntryId: null };
+  const { candidates, suggestedEntryId } = await saveOptions(p);
   const suggested = candidates.find((c) => c.id === suggestedEntryId);
+  const lookalike = await imitated(tabUrl);
   return {
     status: pairs.length > 0 ? 'unlocked' : st.status,
     host: p.host,
@@ -870,65 +964,93 @@ async function pendingInfo(tabId: number, tabUrl: string): Promise<PendingSave |
     vaultId: suggested?.vaultId ?? activeVaultId,
     candidates,
     suggestedEntryId,
+    ...(lookalike ? { lookalike } : {}),
   };
 }
 
-async function savePending(
-  tabId: number,
-  tabUrl: string,
-  action: 'save' | 'dismiss' | 'never',
-  masterPassword?: string,
-  edits?: { title?: string; username?: string; email?: string },
-  vaultId?: string,
-  entryId?: string,
-): Promise<boolean> {
-  const pending = await getPending(tabId, tabUrl);
-  // Kaydetmeden önce kartta düzenlenen kullanıcı adı / başlık (sınırlı uzunluk)
-  const editedUser = typeof edits?.username === 'string' ? edits.username.trim().slice(0, 512) : undefined;
-  const editedTitle = typeof edits?.title === 'string' ? edits.title.trim().slice(0, 256) : '';
-  const editedEmail = typeof edits?.email === 'string' ? edits.email.trim().slice(0, 512) : '';
-  const p = pending && editedUser !== undefined ? { ...pending, username: editedUser } : pending;
-  if (!p?.password) return false;
+/** The entry the user picked on a card. Only this site's logins are accepted. */
+async function pickedEntry(url: string, username: string, entryId: string): Promise<{ v: Vault; entry: VaultEntry }> {
+  const pick = passwordCandidates(await ownedEntries(), url, username).candidates.find((c) => c.id === entryId);
+  const v = pick && (await openVaultPairs()).find((x) => x.id === pick.vaultId)?.v;
+  const entry = pick && v?.get(pick.id);
+  if (!v || !entry) throw new Error(t('errEntryNotFound'));
+  return { v, entry };
+}
+
+/** Writes a login the user approved. The same account with the same password is never stored twice. */
+async function storeLogin(
+  v: Vault,
+  existing: VaultEntry | undefined,
+  login: { url: string; username: string; email: string; title: string; password: string },
+): Promise<UUID> {
+  const { url, username, email, title, password } = login;
+  const host = new URL(url).hostname;
+  let id: UUID;
+  if (existing) {
+    const next = attachPassword(existing, password, url, await matchMode(), { ...(title ? { title } : {}), username, email });
+    await v.update(existing.id, next);
+    id = existing.id;
+  } else {
+    const names = [username, email].filter(Boolean);
+    const twin = v.list().find((e) => e.password === password && e.urls.some((u) => parseHost(u) === host) && (names.length ? signsInAs(e, names) : !e.username && !e.email));
+    if (twin) return twin.id;
+    const name = host.replace(/^www\./, '').replace(/^(accounts|login|auth|signin|id)\./, '');
+    const fallback = (name.split('.')[0] ?? name).replace(/^./, (c) => c.toLocaleUpperCase('tr'));
+    id = (await v.add({ ...emptyEntryInput(), title: title || fallback, username, ...(email ? { email } : {}), password, urls: [url] })).id;
+  }
+  void refreshPasskeyIndex(v);
+  void backgroundSync();
+  return id;
+}
+
+async function savePending(tabId: number, tabUrl: string, req: MessageMap['inline:save']['req']): Promise<boolean> {
+  const { action, masterPassword, edits, vaultId, entryId } = req;
+  const p = await prompts.get(tabId, tabUrl);
+  if (!p?.password || !p.confirmed) return false;
   if (action !== 'save') {
     if (action === 'never') {
       const list = (await local.get<string[]>(NEVER_SAVE)) ?? [];
       await local.set(NEVER_SAVE, [...new Set([...list, p.host])]);
     }
-    await session.remove(pendingKey(tabId));
+    await prompts.dismiss(p);
+    await prompts.forget(tabId);
     return false;
   }
+  await cardTarget(tabId); // the click counts only on a card the user can see
   if (!(await getVault()) && masterPassword) await unlock(masterPassword);
   const active = await requireVault();
-  const mode = await matchMode();
-  const pairs = await openVaultPairs();
-  let v = (vaultId && pairs.find((x) => x.id === vaultId)?.v) || active;
+  // Kaydetmeden önce kartta düzenlenen kullanıcı adı / başlık (sınırlı uzunluk)
+  const username = edits?.username?.trim().slice(0, 512) ?? p.username;
+  const email = edits?.email?.trim().slice(0, 512) ?? '';
+  const title = edits?.title?.trim().slice(0, 256) ?? '';
+  let v = (vaultId && (await openVaultPairs()).find((x) => x.id === vaultId)?.v) || active;
   let existing: VaultEntry | undefined;
   if (entryId && entryId !== 'new') {
-    // The account the user picked on the card: only one of this site's logins is accepted
-    const { candidates } = passwordCandidates(await ownedEntries(), p.url, p.username);
-    const pick = candidates.find((c) => c.id === entryId);
-    const owner = pick && pairs.find((x) => x.id === pick.vaultId);
-    if (!pick || !owner) throw new Error(t('errEntryNotFound'));
-    v = owner.v;
-    existing = owner.v.get(pick.id as UUID);
+    ({ v, entry: existing } = await pickedEntry(p.url, p.username, entryId));
   } else if (entryId === undefined) {
-    existing = findExisting(v, p.url, p.username, mode);
+    // The vault was locked when the card was drawn, so it could not offer a choice
+    existing = findExisting(v, p.url, username || email, await matchMode());
+    const { suggestedEntryId } = existing ? { suggestedEntryId: null } : await saveOptions({ ...p, username: username || email });
+    if (suggestedEntryId) ({ v, entry: existing } = await pickedEntry(p.url, p.username, suggestedEntryId));
   }
-  if (existing) {
-    await v.update(existing.id, attachPassword(existing, p.password, p.url, mode, {
-      ...(editedTitle ? { title: editedTitle } : {}),
-      username: p.username,
-      email: editedEmail,
-    }));
-  } else {
-    const name = p.host.replace(/^www\./, '').replace(/^(accounts|login|auth|signin|id)\./, '');
-    const title = (name.split('.')[0] ?? name).replace(/^./, (c) => c.toLocaleUpperCase('tr'));
-    await v.add({ ...emptyEntryInput(), title: editedTitle || title, username: p.username, ...(editedEmail ? { email: editedEmail } : {}), password: p.password, urls: [p.url] });
-  }
-  await session.remove(pendingKey(tabId));
-  void refreshPasskeyIndex(v);
-  void backgroundSync();
+  await storeLogin(v, existing, { url: p.url, username, email, title, password: p.password });
+  await prompts.forget(tabId);
   return true;
+}
+
+/** "New entry" in the in-page menu: save what the user entered on the card, then fill it. */
+async function createFromMenu(tabId: number, tabUrl: string, req: MessageMap['inline:create']['req']): Promise<{ filled: boolean }> {
+  if (!req.password) return { filled: false };
+  const target = await cardTarget(tabId);
+  const active = await requireVault();
+  const origin = originOf(tabUrl)!;
+  const name = req.username.trim();
+  const picked = req.entryId ? await pickedEntry(origin, name, req.entryId) : undefined;
+  const isEmail = name.includes('@');
+  const id = await storeLogin(picked?.v ?? active, picked?.entry, { url: origin, username: isEmail ? '' : name, email: isEmail ? name : '', title: '', password: req.password });
+  // A sign-up form takes the new password in all its fields; otherwise it is a normal sign-in
+  const res = await sendTo<{ filled?: boolean }>(tabId, target, { type: 'op:fill-new-password', origin, password: req.password, username: name });
+  return res?.filled ? { filled: true } : autofill(tabId, id, { url: tabUrl, target });
 }
 
 // ---------------------------------------------------------------------------
@@ -1029,7 +1151,7 @@ const err = (name: string, message: string): WebauthnReply => ({ status: 'error'
 async function handleWebauthn(p: MessageMap['content:webauthn']['req'], ctx: Ctx): Promise<WebauthnReply> {
   const { tabId } = requireTab(ctx);
   const origin = ctx.origin;
-  if (!origin || !isAutofillableUrl(`${origin}/`)) return { status: 'fallback' };
+  if (!origin || !isSecurePage(`${origin}/`)) return { status: 'fallback' };
   const host = new URL(origin).hostname;
   const st = await state();
   if (st.status === 'uninitialized' || (await isPausedHost(`${origin}/`))) return { status: 'fallback' };
@@ -1123,6 +1245,7 @@ async function respondPasskey(tabId: number, p: MessageMap['inline:passkey-respo
     return { done: true };
   }
 
+  await cardTarget(tabId);
   if (!(await getVault()) && p.masterPassword) await unlock(p.masterPassword);
   const active = await requireVault();
   let v = (req.kind === 'create' && p.vaultId && (await openVaultPairs()).find((x) => x.id === p.vaultId)?.v) || active;
@@ -1206,18 +1329,18 @@ async function reopenPopup(): Promise<void> {
   }
 }
 
-/** Mesajı gönderen bağlam. Sekme bilgisi tarayıcıdan gelir, sayfa tarafından taklit edilemez. */
-interface Ctx {
-  readonly tabId?: number;
-  readonly tabUrl?: string;
-  /** Gönderen çerçevenin origin'i (tarayıcı sağlar; sayfa taklit edemez). */
-  readonly origin?: string;
-  readonly windowId?: number;
+function requireTab(ctx: Ctx): { tabId: number; tabUrl: string } {
+  if (ctx.tabId === undefined || !isSecurePage(ctx.tabUrl)) throw new Error(t('errPageNotAutofillable'));
+  return { tabId: ctx.tabId, tabUrl: ctx.tabUrl };
 }
 
-function requireTab(ctx: Ctx): { tabId: number; tabUrl: string } {
-  if (ctx.tabId === undefined || !isAutofillableUrl(ctx.tabUrl)) throw new Error(t('errPageNotAutofillable'));
-  return { tabId: ctx.tabId, tabUrl: ctx.tabUrl };
+function requireSender(ctx: Ctx): Sender {
+  return { ...requireTab(ctx), frameId: ctx.frameId ?? 0, documentId: ctx.documentId ?? '' };
+}
+
+async function documentAlive(tabId: number, documentId: string): Promise<boolean> {
+  if (!documentId) return false;
+  return chrome.tabs.sendMessage(tabId, { type: 'op:inline-verify' } satisfies ContentCommand, { documentId }).then(() => true, () => false);
 }
 
 
@@ -1245,8 +1368,7 @@ const handlers: Handlers = {
     await requireVault();
     // Tercih açıksa açık tüm kasaların kayıtları tek listede; her kaydın kasası ayrıca bildirilir.
     const pairs = await openVaultPairs();
-    const view = (await readView())!;
-    const suggested = tab ? view.matchForUrl(tab.url, await matchMode()).map((m) => m.entry.id) : [];
+    const suggested = tab ? (await rankedMatches(tab.url)).map(({ match }) => match.entry.id) : [];
     const entryVault: Record<string, string> = {};
     if (pairs.length > 1) for (const p of pairs) for (const e of [...p.v.list(), ...p.v.listTrash()]) entryVault[e.id] = p.id;
     return {
@@ -1451,7 +1573,7 @@ const handlers: Handlers = {
 
   'inline:check': async (p, ctx) => {
     if (!ctx.tabUrl || ctx.tabId === undefined) return { mode: null };
-    if (!isAutofillableUrl(ctx.tabUrl) || (await isPausedHost(ctx.tabUrl))) return { mode: null };
+    if (!isSecurePage(ctx.tabUrl) || (await isPausedHost(ctx.tabUrl))) return { mode: null };
     const prefs = await getPrefs();
     if (p.otp && prefs.otpAutofill) {
       const st = await state();
@@ -1463,15 +1585,36 @@ const handlers: Handlers = {
     // Bekleyen "kaydet" önce gelir. Kullanıcı yeni şifre alanındaysa öneri, sitenin "doldur" kartından önce gelir:
     // aksi halde kayıtlı hesabı olan (veya kasa kilitliyken) sitelerde öneri hiç açılmıyordu.
     if (mode === 'save') return { mode };
+    // Looks like a site in the vault but is another one: say so where the password would go
+    if (p.login && prefs.loginAutofill && !mode && (await imitated(ctx.tabUrl))) return { mode: 'menu' };
     if (p.newPassword && prefs.suggestPasswords) return { mode: 'generate' };
     return { mode };
   },
+  'content:policy': async (_p, ctx) => {
+    const { tabUrl } = requireTab(ctx);
+    const icon = (await getPrefs()).loginAutofill && !(await isPausedHost(tabUrl)) && (await state()).status !== 'uninitialized';
+    return { icon };
+  },
+  'content:show': async (p, ctx) => {
+    const { tabId, frameId, documentId } = requireSender(ctx);
+    if (frameId === 0 || !documentId || !ctx.origin) return null;
+    const shown = await session.get<FrameTarget>(frameKey(tabId));
+    if (p.mode === null) {
+      if (shown?.documentId === documentId) await sendToTop(tabId, { type: 'op:inline-hide' }).catch(() => undefined);
+      return null;
+    }
+    await session.set<FrameTarget>(frameKey(tabId), { documentId, origin: ctx.origin });
+    await sendToTop(tabId, { type: 'op:inline-show', mode: p.mode, remote: true, ...(p.field ? { field: p.field } : {}) }).catch(() => undefined);
+    return null;
+  },
   'inline:generate-fill': async (p, ctx) => {
-    if (ctx.tabId === undefined) return { filled: false };
-    const r = (await chrome.tabs
-      .sendMessage(ctx.tabId, { type: 'op:fill-new-password', password: p.password } satisfies ContentCommand, { frameId: 0 })
-      .catch(() => null)) as { filled?: boolean } | null;
-    return { filled: Boolean(r?.filled) };
+    const { tabId, tabUrl } = requireTab(ctx);
+    const res = await sendTo<{ filled?: boolean }>(tabId, await cardTarget(tabId), { type: 'op:fill-new-password', origin: originOf(tabUrl)!, password: p.password });
+    return { filled: res?.filled === true };
+  },
+  'inline:create': (p, ctx) => {
+    const { tabId, tabUrl } = requireTab(ctx);
+    return serial(tabId, () => createFromMenu(tabId, tabUrl, p));
   },
   'inline:otp-state': async (_p, ctx) => otpPrompt(requireTab(ctx).tabUrl),
   'inline:otp-fill': async (p, ctx) => {
@@ -1481,18 +1624,32 @@ const handlers: Handlers = {
     if (!entry?.totp) throw new Error(t('errEntryNoTotp'));
     // Phishing koruması: kod yalnızca kaydın sitesine doldurulur
     if (entryMatch(entry, tabUrl, await matchMode()) === 'none') throw new Error(t('errEntrySiteMismatch'));
-    const res = await sendToTop<{ filled?: boolean }>(tabId, {
+    const res = await sendTo<{ filled?: boolean }>(tabId, await cardTarget(tabId), {
       type: 'op:fill-otp',
+      origin: originOf(tabUrl)!,
       code: generateTotp(entry.totp).code,
       submit: await autoSubmitEnabled(),
     });
     return { filled: res?.filled === true };
   },
   'content:capture': async (p, ctx) => {
-    const { tabId, tabUrl } = requireTab(ctx);
-    if (typeof p.username !== 'string' || typeof p.password !== 'string' || p.password.length > 1024 || p.username.length > 512) return null;
-    await capture(tabId, tabUrl, p.username, p.password);
+    const from = requireSender(ctx);
+    await serial(from.tabId, () => capture(from, p));
     return null;
+  },
+  'content:outcome': async (p, ctx) => {
+    const { tabId, tabUrl } = requireTab(ctx);
+    await serial(tabId, () => judged(tabId, tabUrl, p.verdict));
+    return null;
+  },
+  'content:arrived': async (p, ctx) => {
+    const from = requireSender(ctx);
+    return serial(from.tabId, async () => {
+      const res = await prompts.arrive(from, p, (id) => documentAlive(from.tabId, id));
+      if (!res) return { awaiting: null };
+      await judged(from.tabId, from.tabUrl, res.verdict);
+      return { awaiting: res.verdict === 'pending' ? res.kind : null };
+    });
   },
   qrStart: async (p) => {
     await session.set(QR_DRAFT, { ...p.draft, tabId: p.tabId });
@@ -1536,19 +1693,14 @@ const handlers: Handlers = {
   },
   'inline:passkey-state': async (_p, ctx) => passkeyPrompt(requireTab(ctx).tabId),
   'inline:passkey-respond': async (p, ctx) => respondPasskey(requireTab(ctx).tabId, p),
-  'content:followup': async (_p, ctx) => {
-    const { tabId, tabUrl } = requireTab(ctx);
-    return followupFill(tabId, tabUrl);
-  },
+  'content:followup': (_p, ctx) => followupFill(requireSender(ctx)),
   'inline:pending': async (_p, ctx) => {
     const { tabId, tabUrl } = requireTab(ctx);
     return pendingInfo(tabId, tabUrl);
   },
   'inline:save': async (p, ctx) => {
     const { tabId, tabUrl } = requireTab(ctx);
-    const entryId = typeof p.entryId === 'string' ? p.entryId : undefined;
-    const saved = await savePending(tabId, tabUrl, p.action, p.masterPassword, p.edits, p.vaultId, entryId);
-    return { saved };
+    return { saved: await serial(tabId, () => savePending(tabId, tabUrl, p)) };
   },
   'inline:state': async (_p, ctx) => inlineState(requireTab(ctx).tabUrl),
   'inline:unlock': async (p, ctx) => {
@@ -1560,7 +1712,7 @@ const handlers: Handlers = {
     const { tabId, tabUrl } = requireTab(ctx);
     await requireAnyVault();
     const entry = (await readView())?.get(p.entryId);
-    const res = await autofill(tabId, p.entryId, tabUrl);
+    const res = await autofill(tabId, p.entryId, { url: tabUrl, target: await cardTarget(tabId) });
     const prefs = await getPrefs();
     let totp: string | null = null;
     if (res.filled && entry?.totp && prefs.autoCopyTotp) totp = generateTotp(entry.totp).code;
@@ -1569,48 +1721,29 @@ const handlers: Handlers = {
   'inline:close': async (p, ctx) => {
     const { tabId, tabUrl } = requireTab(ctx);
     if (p.forSite) dismissedHosts.add(new URL(tabUrl).hostname);
-    await sendToTop(tabId, { type: 'op:inline-close', done: p.done === true }).catch(() => undefined);
+    const cmd: ContentCommand = { type: 'op:inline-close', done: p.done === true };
+    const seen = await sendToTop<{ remote?: boolean }>(tabId, cmd).catch(() => undefined);
+    const frame = seen?.remote ? await frameTarget(tabId) : null;
+    if (frame) await sendTo(tabId, frame, cmd).catch(() => undefined);
     return null;
   },
 };
 
-const POPUP_PREFIX = chrome.runtime.getURL('src/popup/');
-const OPTIONS_PREFIX = chrome.runtime.getURL('src/options/');
-const INLINE_PREFIX = chrome.runtime.getURL('src/inline/');
-
-/** Göndereni sınıflandırır: popup/options, sayfa içi eklenti iframe'i veya content script. */
-function classify(sender: chrome.runtime.MessageSender): 'popup' | 'inline' | 'content' | null {
-  if (sender.id !== chrome.runtime.id) return null;
-  const url = sender.url ?? '';
-  if (url.startsWith(OPTIONS_PREFIX)) return 'popup';
-  if (!sender.tab) return url.startsWith(POPUP_PREFIX) ? 'popup' : null;
-  if (url.startsWith(INLINE_PREFIX)) return 'inline';
-  if (sender.frameId === 0 && !url.startsWith(chrome.runtime.getURL(''))) return 'content';
-  return null;
-}
+const EXTENSION_URL = chrome.runtime.getURL('');
 
 chrome.runtime.onMessage.addListener((msg: Request, sender, sendResponse: (r: Response<MessageType>) => void) => {
-  const kind = classify(sender);
-  if (!kind || typeof msg?.type !== 'string') return false;
-  // En az yetki: content script yalnızca "kart gösterilsin mi?" sorabilir; iframe yalnızca inline:* çağırabilir.
-  if (kind === 'content' && !CONTENT_ALLOWED.has(msg.type)) return false;
-  if (kind === 'inline' && !INLINE_ALLOWED.has(msg.type)) return false;
-  if (kind === 'popup' && (CONTENT_ALLOWED.has(msg.type) || INLINE_ALLOWED.has(msg.type))) return false;
-
-  const handler = handlers[msg.type] as ((req: unknown, ctx: Ctx) => Promise<unknown>) | undefined;
+  if (typeof msg?.type !== 'string') return false;
+  const from = verifySender(msg.type, sender, chrome.runtime.id, EXTENSION_URL);
+  if (!from) return false;
+  const { kind, ctx } = from;
+  const handler = Object.hasOwn(handlers, msg.type) ? (handlers[msg.type] as (req: unknown, ctx: Ctx) => Promise<unknown>) : undefined;
   if (!handler) return false;
-  const frameOrigin = sender.origin ?? (sender.url ? new URL(sender.url).origin : undefined);
-  const ctx: Ctx = sender.tab
-    ? {
-        ...(sender.tab.id !== undefined ? { tabId: sender.tab.id } : {}),
-        ...(sender.tab.url ? { tabUrl: sender.tab.url } : {}),
-        ...(frameOrigin ? { origin: frameOrigin } : {}),
-        ...(sender.tab.windowId !== undefined ? { windowId: sender.tab.windowId } : {}),
-      }
-    : {};
+  // Our own pages are typed by the compiler; whatever comes out of a web page is checked field by field
+  const payload: unknown = kind === 'popup' ? msg.payload : parsePayload(msg.type, msg.payload);
+  if (payload === null) return false;
 
   vaultsReady
-    .then(() => handler(msg.payload, ctx))
+    .then(() => handler(payload, ctx))
     .then((data) => {
       // Popup and in-page cards are where entries, vaults and settings change: keep badges current
       if (kind !== 'content' && msg.type !== 'activity') scheduleBadgeRefresh();
@@ -1631,6 +1764,7 @@ chrome.runtime.onMessage.addListener((msg: Request, sender, sendResponse: (r: Re
 chrome.alarms.onAlarm.addListener((alarm) => {
   if (alarm.name === ALARM_LOCK) void lock();
   else if (alarm.name === ALARM_SYNC) void backgroundSync();
+  else if (alarm.name === ALARM_PURGE) void purgeTemporary();
 });
 
 // Tarayıcı açılışında: otomatik kilitleme kapalıysa (0) kasayı açık tut, değilse temizle.
@@ -1662,8 +1796,10 @@ chrome.runtime.onInstalled.addListener(() => scheduleBadgeRefresh());
 
 // Sekme kapanınca bekleyen kaydı temizle
 chrome.tabs.onRemoved.addListener((tabId) => {
-  void session.remove(pendingKey(tabId));
-  void session.remove(followupKey(tabId));
+  void prompts.forget(tabId);
+  void flows.end(tabId);
+  void session.remove(frameKey(tabId));
+  queues.delete(tabId);
   settlePasskey(tabId, { status: 'fallback' });
 });
 
@@ -1672,15 +1808,17 @@ chrome.commands.onCommand.addListener((command) => {
   if (command !== 'quick-autofill') return;
   void (async () => {
     const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
-    if (!tab?.id || !tab.url || !isAutofillableUrl(tab.url)) return;
-    const v = await readView();
-    if (v) {
-      const matches = v.matchForUrl(tab.url, await matchMode());
-      if (matches.length === 1) {
-        const res = await autofill(tab.id, matches[0]!.entry.id);
-        if (res.filled) return;
-      }
+    if (!tab?.id || !tab.url || !isSecurePage(tab.url)) return;
+    const { id: tabId, url } = tab;
+    const matches = await rankedMatches(url);
+    if (matches.length === 1) {
+      const res = await autofill(tabId, matches[0]!.match.entry.id, { url }).catch(() => null);
+      if (res?.filled) return;
     }
-    await sendToTop(tab.id, { type: 'op:inline-show', mode: 'fill' }).catch(() => undefined);
+    // Several accounts (or a locked vault): let the user choose, where the fields are
+    const top = await fillPlan(tabId, TOP, originOf(url)!).catch(() => null);
+    const frame = top?.username || top?.password ? null : await frameTarget(tabId);
+    const show: ContentCommand = { type: 'op:inline-show', mode: 'fill' };
+    await sendTo(tabId, frame ?? TOP, show).catch(() => (frame ? sendToTop(tabId, show) : undefined)).catch(() => undefined);
   })();
 });

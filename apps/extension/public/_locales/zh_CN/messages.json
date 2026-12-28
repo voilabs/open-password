@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "所有内容将合并到“$1”。其他条目会移到回收站，可从那里恢复。"
+  },
+  "editorMatchOrigin": {
+    "message": "仅此来源（协议、主机、端口）"
+  },
+  "editorMatchPrefix": {
+    "message": "以此地址开头的页面"
+  },
+  "editorMatchExact": {
+    "message": "仅此精确地址"
+  },
+  "inlineLookalikeWarning": {
+    "message": "此网站只是看起来像 $1。请勿在此输入您的密码。"
   }
 }

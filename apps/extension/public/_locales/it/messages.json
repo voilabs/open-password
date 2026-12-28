@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Tutto confluisce in “$1”. Le altre voci vanno nel cestino, da cui puoi ripristinarle."
+  },
+  "editorMatchOrigin": {
+    "message": "Solo questa origine (protocollo, host, porta)"
+  },
+  "editorMatchPrefix": {
+    "message": "Pagine che iniziano con questo indirizzo"
+  },
+  "editorMatchExact": {
+    "message": "Solo questo indirizzo esatto"
+  },
+  "inlineLookalikeWarning": {
+    "message": "Questo sito somiglia soltanto a $1. Non inserire qui la tua password."
   }
 }

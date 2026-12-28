@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Sve se spaja u „$1”. Ostale stavke idu u otpad, odakle ih možete vratiti."
+  },
+  "editorMatchOrigin": {
+    "message": "Samo ovo izvorište (protokol, host, port)"
+  },
+  "editorMatchPrefix": {
+    "message": "Stranice koje počinju ovom adresom"
+  },
+  "editorMatchExact": {
+    "message": "Samo ova točna adresa"
+  },
+  "inlineLookalikeWarning": {
+    "message": "Ova stranica samo izgleda kao $1. Ne unosite svoju lozinku ovdje."
   }
 }

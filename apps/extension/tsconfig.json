@@ -7,5 +7,5 @@
     "baseUrl": ".",
     "paths": { "@core/*": ["../../src/core/*"], "@ext/*": ["./src/*"] }
   },
-  "include": ["src", "tests", "dev", "vite.config.ts"]
+  "include": ["src", "tests", "e2e", "dev", "vite.config.ts", "playwright.config.ts"]
 }

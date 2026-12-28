@@ -12,11 +12,23 @@ function useReportHeight(ref: React.RefObject<HTMLElement>): void {
   useLayoutEffect(() => {
     const el = ref.current;
     if (!el) return;
-    const post = (): void => window.parent.postMessage({ op: 'op:resize', height: Math.ceil(el.getBoundingClientRect().height) }, '*');
+    const height = (): number => Math.ceil(el.getBoundingClientRect().height);
+    const post = (): void => window.parent.postMessage({ op: 'op:resize', height: height() }, '*');
+    // In a low window the frame is shorter than the card: then the card itself scrolls
+    const fit = (): void => {
+      document.documentElement.style.overflowY = height() > window.innerHeight + 1 ? 'auto' : 'hidden';
+    };
     post();
-    const ro = new ResizeObserver(post);
+    const ro = new ResizeObserver(() => {
+      post();
+      fit();
+    });
     ro.observe(el);
-    return () => ro.disconnect();
+    window.addEventListener('resize', fit);
+    return () => {
+      ro.disconnect();
+      window.removeEventListener('resize', fit);
+    };
   }, [ref]);
 }
 
@@ -51,6 +63,15 @@ export function CloseButton({ onClick }: { onClick: () => void }): JSX.Element {
   );
 }
 
+/** The site imitates one in the vault. */
+export function LookalikeWarning({ domain }: { domain: string }): JSX.Element {
+  return (
+    <p role="alert" className="mb-3 rounded-[20px] bg-danger/10 px-4 py-3 text-[13px] leading-snug text-danger">
+      {t('inlineLookalikeWarning', domain)}
+    </p>
+  );
+}
+
 export function Shell({ children }: { children: React.ReactNode }): JSX.Element {
   const ref = useRef<HTMLDivElement>(null);
   useReportHeight(ref);
@@ -71,6 +92,26 @@ export const btnGhost =
   'inline-flex h-9 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap bg-line/[0.07] px-4 text-[13px] font-medium text-fg transition-colors hover:bg-line/[0.12] disabled:opacity-40';
 export const btnText =
   'inline-flex h-9 shrink-0 items-center whitespace-nowrap px-3 text-[12px] text-muted transition-colors hover:bg-line/[0.05] hover:text-fg';
+
+/**
+ * A list of accounts that scrolls on its own, so that a long one never pushes the buttons out of the card.
+ * It starts at the selected row. At its end the card goes on scrolling, never the page behind (index.html).
+ */
+export function ScrollList({ max, children }: { max: number; children: React.ReactNode }): JSX.Element {
+  const ref = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    const list = ref.current;
+    const row = list?.querySelector('[aria-checked="true"]');
+    if (!list || !row) return;
+    const over = row.getBoundingClientRect().bottom - list.getBoundingClientRect().bottom;
+    if (over > 0) list.scrollTop += over;
+  }, []);
+  return (
+    <div ref={ref} style={{ maxHeight: max }} className="scrollbar-thin space-y-0.5 overflow-y-auto">
+      {children}
+    </div>
+  );
+}
 
 /** Kart başlığı: ikon/avatar · başlık + alt satır · kapat. */
 export function CardHead({ icon, title, sub, onClose }: { icon: React.ReactNode; title: React.ReactNode; sub?: React.ReactNode; onClose?: () => void }): JSX.Element {
@@ -331,7 +372,7 @@ export function VaultPicker({
       {open && (
         <div
           role="listbox"
-          className="animate-in absolute inset-x-1.5 bottom-full z-20 mb-1 space-y-0.5 rounded-[22px] border hairline bg-elevated p-[5px] shadow-pop"
+          className="scrollbar-thin animate-in absolute inset-x-1.5 bottom-full z-20 mb-1 max-h-[200px] space-y-0.5 overflow-y-auto overscroll-contain rounded-[22px] border hairline bg-elevated p-[5px] shadow-pop"
         >
           {vaults.map((v, i) => {
             const sel = v.id === value;
@@ -384,6 +425,7 @@ export function AccountPicker({
   return (
     <div role="radiogroup" aria-label={t('inlineChooseAccount')} className="space-y-0.5">
       <div className="px-5 pb-1 pt-1.5 text-[12px] text-muted">{t('inlineChooseAccount')}</div>
+      <ScrollList max={174}>
       {candidates.map((c) => {
         const sel = c.id === value;
         const site = c.host.replace(/^www\./, '');
@@ -406,6 +448,7 @@ export function AccountPicker({
           </button>
         );
       })}
+      </ScrollList>
       <button type="button" role="radio" aria-checked={value === 'new'} disabled={disabled} onClick={() => onChange('new')} className={row(value === 'new')}>
         <span className="grid h-[30px] w-[30px] shrink-0 place-items-center rounded-full bg-line/[0.08] text-muted">
           <IconPlus size={15} />

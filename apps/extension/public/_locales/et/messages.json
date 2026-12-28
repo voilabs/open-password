@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Kõik koondatakse kirjesse „$1”. Teised kirjed liiguvad prügikasti, kust saate need taastada."
+  },
+  "editorMatchOrigin": {
+    "message": "Ainult see päritolu (protokoll, host, port)"
+  },
+  "editorMatchPrefix": {
+    "message": "Lehed, mis algavad selle aadressiga"
+  },
+  "editorMatchExact": {
+    "message": "Ainult see täpne aadress"
+  },
+  "inlineLookalikeWarning": {
+    "message": "See sait ainult näeb välja nagu $1. Ära sisesta siia oma parooli."
   }
 }

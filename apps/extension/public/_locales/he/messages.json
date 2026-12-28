@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "הכול יאוחד ב-„$1”. שאר הפריטים יעברו לאשפה, ומשם אפשר לשחזר אותם."
+  },
+  "editorMatchOrigin": {
+    "message": "רק המקור הזה (פרוטוקול, מארח, פורט)"
+  },
+  "editorMatchPrefix": {
+    "message": "דפים שמתחילים בכתובת הזו"
+  },
+  "editorMatchExact": {
+    "message": "רק הכתובת המדויקת הזו"
+  },
+  "inlineLookalikeWarning": {
+    "message": "האתר הזה רק נראה כמו $1. אין להזין כאן את הסיסמה."
   }
 }

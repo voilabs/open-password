@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Mọi thứ được gộp vào “$1”. Các mục khác chuyển vào thùng rác, nơi bạn có thể khôi phục."
+  },
+  "editorMatchOrigin": {
+    "message": "Chỉ nguồn gốc này (giao thức, máy chủ, cổng)"
+  },
+  "editorMatchPrefix": {
+    "message": "Các trang bắt đầu bằng địa chỉ này"
+  },
+  "editorMatchExact": {
+    "message": "Chỉ đúng địa chỉ này"
+  },
+  "inlineLookalikeWarning": {
+    "message": "Trang web này chỉ trông giống $1. Đừng nhập mật khẩu của bạn ở đây."
   }
 }

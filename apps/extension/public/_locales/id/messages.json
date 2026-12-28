@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Semuanya masuk ke “$1”. Entri lainnya dipindahkan ke sampah, tempat Anda dapat memulihkannya."
+  },
+  "editorMatchOrigin": {
+    "message": "Hanya origin ini (protokol, host, port)"
+  },
+  "editorMatchPrefix": {
+    "message": "Halaman yang diawali alamat ini"
+  },
+  "editorMatchExact": {
+    "message": "Hanya alamat persis ini"
+  },
+  "inlineLookalikeWarning": {
+    "message": "Situs ini hanya mirip $1. Jangan masukkan kata sandi Anda di sini."
   }
 }

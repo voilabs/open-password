@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Wszystko trafi do „$1”. Pozostałe wpisy przejdą do kosza, skąd można je przywrócić."
+  },
+  "editorMatchOrigin": {
+    "message": "Tylko to źródło (protokół, host, port)"
+  },
+  "editorMatchPrefix": {
+    "message": "Strony zaczynające się od tego adresu"
+  },
+  "editorMatchExact": {
+    "message": "Tylko ten dokładny adres"
+  },
+  "inlineLookalikeWarning": {
+    "message": "Ta strona tylko wygląda jak $1. Nie wpisuj tutaj swojego hasła."
   }
 }

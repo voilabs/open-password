@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Alles komt in “$1”. De andere items gaan naar de prullenbak, waar je ze kunt herstellen."
+  },
+  "editorMatchOrigin": {
+    "message": "Alleen deze oorsprong (protocol, host, poort)"
+  },
+  "editorMatchPrefix": {
+    "message": "Pagina's die met dit adres beginnen"
+  },
+  "editorMatchExact": {
+    "message": "Alleen dit exacte adres"
+  },
+  "inlineLookalikeWarning": {
+    "message": "Deze site lijkt alleen op $1. Voer hier je wachtwoord niet in."
   }
 }

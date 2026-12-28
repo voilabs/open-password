@@ -1,6 +1,7 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import { parseTotpInput, toOtpauthUri } from '@core/totp';
 import type { TotpConfig, UUID, VaultEntry, VaultEntryInput } from '@core/types';
+import type { UrlMatchMode } from '@core/url';
 import { emptyEntryInput } from '@core/vault';
 import { getUILanguage, t } from '../../shared/i18n';
 import { send, type QrResume } from '../../shared/messages';
@@ -202,7 +203,7 @@ export function EntryEditor({
           <TextArea value={urlsText} onChange={(e) => setUrlsText(e.target.value)} rows={2} className="font-mono text-xs" />
         </Field>
         <Field label={t('editorMatchLabel')} hint={t('editorMatchHint')}>
-          <Select<'default' | 'host' | 'domain'>
+          <Select<'default' | UrlMatchMode>
             fullWidth
             align="left"
             ariaLabel={t('editorMatchLabel')}
@@ -217,6 +218,9 @@ export function EntryEditor({
               { value: 'default', label: t('editorMatchDefault') },
               { value: 'host', label: t('editorMatchHost') },
               { value: 'domain', label: t('editorMatchDomain') },
+              { value: 'origin', label: t('editorMatchOrigin') },
+              { value: 'prefix', label: t('editorMatchPrefix') },
+              { value: 'exact', label: t('editorMatchExact') },
             ]}
           />
         </Field>

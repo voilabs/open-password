@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Minden a(z) „$1” elembe kerül. A többi elem a kukába kerül, ahonnan visszaállítható."
+  },
+  "editorMatchOrigin": {
+    "message": "Csak ez az eredet (protokoll, gazdagép, port)"
+  },
+  "editorMatchPrefix": {
+    "message": "Ezzel a címmel kezdődő oldalak"
+  },
+  "editorMatchExact": {
+    "message": "Csak ez a pontos cím"
+  },
+  "inlineLookalikeWarning": {
+    "message": "Ez a webhely csak hasonlít erre: $1. Ne adja meg itt a jelszavát."
   }
 }

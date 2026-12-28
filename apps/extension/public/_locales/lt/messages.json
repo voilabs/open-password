@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Viskas sujungiama į „$1“. Kiti įrašai perkeliami į šiukšlinę, iš kurios juos galima atkurti."
+  },
+  "editorMatchOrigin": {
+    "message": "Tik ši kilmė (protokolas, pagrindinis kompiuteris, prievadas)"
+  },
+  "editorMatchPrefix": {
+    "message": "Puslapiai, prasidedantys šiuo adresu"
+  },
+  "editorMatchExact": {
+    "message": "Tik šis tikslus adresas"
+  },
+  "inlineLookalikeWarning": {
+    "message": "Ši svetainė tik atrodo kaip $1. Neįveskite čia savo slaptažodžio."
   }
 }

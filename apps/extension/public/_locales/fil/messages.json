@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Mapupunta ang lahat sa “$1”. Mapupunta sa trash ang ibang entry, kung saan maibabalik mo ang mga ito."
+  },
+  "editorMatchOrigin": {
+    "message": "Itong origin lang (protocol, host, port)"
+  },
+  "editorMatchPrefix": {
+    "message": "Mga page na nagsisimula sa address na ito"
+  },
+  "editorMatchExact": {
+    "message": "Itong eksaktong address lang"
+  },
+  "inlineLookalikeWarning": {
+    "message": "Kamukha lang ng $1 ang site na ito. Huwag ilagay ang iyong password dito."
   }
 }

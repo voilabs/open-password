@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "سيُجمع كل شيء في «$1». تنتقل العناصر الأخرى إلى المهملات ويمكنك استعادتها من هناك."
+  },
+  "editorMatchOrigin": {
+    "message": "هذا المصدر فقط (البروتوكول والمضيف والمنفذ)"
+  },
+  "editorMatchPrefix": {
+    "message": "الصفحات التي تبدأ بهذا العنوان"
+  },
+  "editorMatchExact": {
+    "message": "هذا العنوان بالضبط فقط"
+  },
+  "inlineLookalikeWarning": {
+    "message": "هذا الموقع يشبه $1 فقط. لا تُدخل كلمة مرورك هنا."
   }
 }

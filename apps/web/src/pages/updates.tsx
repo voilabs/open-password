@@ -34,7 +34,8 @@ export default function UpdatesPage() {
         <div className={container}>
           {RELEASES.map((release) => {
             const copy = tr ? release.tr : release.en;
-            const published = release.status === "published" || release.version === latest.version;
+            // everything up to the latest GitHub release is out; a newer entry is still on its way
+            const published = release.version.localeCompare(latest.version, "en", { numeric: true }) <= 0;
             return (
               <article id={`v${release.version}`} key={release.version} className="relative grid scroll-mt-28 gap-8 py-12 lg:grid-cols-[minmax(0,3fr)_minmax(0,7fr)] lg:gap-20 lg:py-16">
                 <Rule />

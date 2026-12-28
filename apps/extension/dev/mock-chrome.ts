@@ -22,7 +22,7 @@ const st = () => ({
   lastSync: now,
   autoLockMinutes: 5,
   clipboardClearSeconds: 30,
-  autoSubmit: true,
+  autoSubmit: false,
   storageKind: 'github',
   desktopOnline: null,
   theme: 'system',
@@ -42,6 +42,8 @@ const st = () => ({
 const inlineSt = () => ({
   status: mockStatus,
   host: 'github.com',
+  submits: false,
+  ...(params.has('lookalike') ? { lookalike: 'github.com' } : {}),
   items: entries.slice(0, params.get('one') ? 1 : 2).map((e) => ({ id: e.id, title: e.title, username: e.username, hasTotp: !!e.totp })),
 });
 
@@ -64,6 +66,8 @@ const handlers: Record<string, (p: Record<string, unknown>) => unknown> = {
   'inline:state': inlineSt,
   'inline:unlock': () => ((mockStatus = 'unlocked'), inlineSt()),
   'inline:fill': () => ({ filled: true, totp: '123456' }),
+  'inline:create': () => ({ filled: true }),
+  'inline:generate-fill': () => ({ filled: true }),
   'inline:close': () => null,
   'inline:pending': () => ({ status: mockStatus, host: 'accounts.google.com', url: 'https://accounts.google.com', username: 'ali@gmail.com', update: params.has('update'), vaults: [{ id: 'default', name: 'Kişisel' }], vaultId: 'default', candidates: [], suggestedEntryId: null }),
   'inline:save': () => ({ saved: true }),

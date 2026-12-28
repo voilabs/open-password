@@ -1,10 +1,12 @@
+import { RELEASES } from "./releases";
+
 export const REPOSITORY_URL = "https://github.com/voilabs/open-password";
 export const REPOSITORY_API = "https://api.github.com/repos/voilabs/open-password";
 
-/* The desktop installers. The page asks GitHub for the latest release when it opens, so new
-   releases need no change here. Until that answer arrives, or when there is no published release,
-   the button opens the latest release's page instead of guessing a file that may not exist. */
-export const DESKTOP_VERSION = "0.3.4";
+/* The desktop installers. The page asks GitHub for the latest release when it opens. Until that
+   answer arrives, or when there is no published release, the version is the newest entry in
+   releases.ts and the button opens the latest release's page instead of guessing a file. */
+export const DESKTOP_VERSION = RELEASES[0].version;
 export const LATEST_RELEASE_API = "https://api.github.com/repos/voilabs/open-password/releases/latest";
 const FALLBACK = `${REPOSITORY_URL}/releases/latest`;
 

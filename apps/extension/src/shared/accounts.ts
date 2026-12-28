@@ -117,8 +117,12 @@ export function passkeyCandidates(entries: readonly OwnedEntry[], rpId: string, 
   return rank(list, names, origin);
 }
 
-/** The entry with `pageUrl` added to its URLs when it would not match that page yet. */
+/**
+ * The entry with `pageUrl` added to its URLs when it would not match that page yet. An entry the
+ * user limited to one path keeps that limit: its own origin is not added on top.
+ */
 function withUrl(entry: VaultEntry, pageUrl: string, mode: UrlMatchMode): string[] {
+  if (entryMatch({ urls: entry.urls, matchMode: 'origin' }, pageUrl) !== 'none') return [...entry.urls];
   return entryMatch(entry, pageUrl, mode) === 'none' ? [...entry.urls, pageUrl] : [...entry.urls];
 }
 

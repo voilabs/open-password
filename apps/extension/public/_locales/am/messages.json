@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "ሁሉም ነገር ወደ “$1” ይሰበሰባል። ሌሎቹ ግቤቶች ወደ መጣያ ይሄዳሉ፤ ከዚያ ወደነበሩበት መመለስ ይችላሉ።"
+  },
+  "editorMatchOrigin": {
+    "message": "ይህ ትክክለኛ መነሻ ብቻ (ፕሮቶኮል፣ አስተናጋጅ፣ ፖርት)"
+  },
+  "editorMatchPrefix": {
+    "message": "በዚህ አድራሻ የሚጀምሩ ገጾች"
+  },
+  "editorMatchExact": {
+    "message": "ይህ ትክክለኛ አድራሻ ብቻ"
+  },
+  "inlineLookalikeWarning": {
+    "message": "ይህ ጣቢያ $1ን ብቻ ይመስላል። የይለፍ ቃልዎን እዚህ አያስገቡ።"
   }
 }

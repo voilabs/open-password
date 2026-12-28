@@ -36,7 +36,7 @@ async function load(html: string): Promise<void> {
 }
 
 const fillOtp = (code: string): Promise<{ filled: boolean }> =>
-  new Promise((resolve) => listener!({ type: 'op:fill-otp', code, submit: false }, { id: 'ext' }, resolve as (r: unknown) => void));
+  new Promise((resolve) => listener!({ type: 'op:fill-otp', origin: location.origin, code, submit: false }, { id: 'ext' }, resolve as (r: unknown) => void));
 
 describe('2FA kod alanı', () => {
   it('tek kutu (one-time-code) algılanır ve doldurulur', async () => {

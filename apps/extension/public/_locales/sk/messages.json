@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Všetko sa spojí do „$1“. Ostatné položky pôjdu do koša, odkiaľ ich možno obnoviť."
+  },
+  "editorMatchOrigin": {
+    "message": "Len tento pôvod (protokol, hostiteľ, port)"
+  },
+  "editorMatchPrefix": {
+    "message": "Stránky začínajúce touto adresou"
+  },
+  "editorMatchExact": {
+    "message": "Len táto presná adresa"
+  },
+  "inlineLookalikeWarning": {
+    "message": "Táto stránka len vyzerá ako $1. Nezadávajte tu svoje heslo."
   }
 }

@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "ทุกอย่างจะรวมอยู่ใน “$1” รายการอื่นจะย้ายไปถังขยะ ซึ่งกู้คืนได้"
+  },
+  "editorMatchOrigin": {
+    "message": "เฉพาะต้นทางนี้ (โปรโตคอล โฮสต์ พอร์ต)"
+  },
+  "editorMatchPrefix": {
+    "message": "หน้าที่ขึ้นต้นด้วยที่อยู่นี้"
+  },
+  "editorMatchExact": {
+    "message": "เฉพาะที่อยู่นี้เท่านั้น"
+  },
+  "inlineLookalikeWarning": {
+    "message": "เว็บไซต์นี้เพียงดูคล้าย $1 อย่าป้อนรหัสผ่านของคุณที่นี่"
   }
 }

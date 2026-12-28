@@ -1294,5 +1294,17 @@
   },
   "dupConfirmMessage": {
     "message": "Viss tiks apvienots ierakstā “$1”. Pārējie ieraksti nonāks atkritnē, no kurienes tos var atjaunot."
+  },
+  "editorMatchOrigin": {
+    "message": "Tikai šī izcelsme (protokols, resursdators, ports)"
+  },
+  "editorMatchPrefix": {
+    "message": "Lapas, kas sākas ar šo adresi"
+  },
+  "editorMatchExact": {
+    "message": "Tikai šī precīzā adrese"
+  },
+  "inlineLookalikeWarning": {
+    "message": "Šī vietne tikai izskatās pēc $1. Neievadiet šeit savu paroli."
   }
 }
