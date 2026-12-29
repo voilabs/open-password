@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // Renders every logo and app icon from the vector mark in scripts/logo.mjs:
-//   website, and inside every app    the bare mark
-//   extension icon                   the mark in a white ring
-//   desktop and mobile app icons     the mark on a white tile
+//   website, and inside every app     the bare mark
+//   extension icon, website favicon   the mark in a white ring
+//   desktop and mobile app icons      the mark on a white tile
 // Needs the dependencies of apps/web (sharp) and apps/desktop (the Tauri CLI).
 //
 //   node scripts/gen-logo.mjs && node scripts/gen-store-promos.mjs
@@ -36,10 +36,11 @@ const square = placedSvg({ background: '<rect width="512" height="512" fill="#ff
 
 // website
 await save('apps/web/public/logo.png', mark, 512);
-writeFileSync(join(root, 'apps/web/public/logo.svg'), `${mark}\n`);
+// the favicon wears the extension's white ring, so it stays visible on dark tabs
+writeFileSync(join(root, 'apps/web/public/favicon.svg'), `${ringTight}\n`);
 await save('apps/web/public/apple-touch-icon.png', square, 180, { opaque: true });
 const sizes = [16, 32, 48];
-const images = await Promise.all(sizes.map((s) => png(mark, s)));
+const images = await Promise.all(sizes.map((s) => png(ringTight, s)));
 const head = Buffer.alloc(6 + 16 * sizes.length);
 head.writeUInt16LE(1, 2);
 head.writeUInt16LE(sizes.length, 4);
