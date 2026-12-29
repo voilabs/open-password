@@ -15,7 +15,8 @@
         "NSUserActivityTypes": [
           "ASCredentialExchangeActivity",
           "ASCredentialExchangeActivityType"
-        ]
+        ],
+        "ITSAppUsesNonExemptEncryption": false
       },
       "entitlements": {
         "com.apple.security.application-groups": [
