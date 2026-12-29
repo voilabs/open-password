@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "Zlúčiť položky ($1)?"
   },
+  "dupMaybeTitle": {
+    "message": "Možno rovnaký účet ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "Tieto položky patria k rovnakému webu, ale nie je isté, že ide o rovnaký účet. Označte len tie, ktoré patria k sebe."
+  },
+  "dupDifferentPasskeys": {
+    "message": "Prístupové kľúče v týchto položkách patria rôznym používateľom tohto webu. Zlúčte ich, len ak máte istotu."
+  },
   "dupConfirmMessage": {
     "message": "Všetko sa spojí do „$1“. Ostatné položky pôjdu do koša, odkiaľ ich možno obnoviť."
   },

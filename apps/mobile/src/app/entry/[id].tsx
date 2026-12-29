@@ -3,8 +3,10 @@ import { Linking, Platform, Pressable, Text, View } from 'react-native';
 import { appAlert } from '../../ui/AppAlert';
 import { router, useLocalSearchParams, useNavigation } from 'expo-router';
 import type { UUID } from '@core/types';
+import { findDuplicateGroups, sameSiteEntries } from '@core/duplicates';
 import { Avatar, Button, FormRow, Group, H, IconButton, Label, Muted, Screen, VaultDot } from '../../ui/kit';
 import { IconCopy, IconExternal, IconEye, IconEyeOff, IconStar, IconTrash } from '../../ui/icons';
+import { MergePicker } from '../../ui/MergePicker';
 import { TotpView } from '../../ui/Totp';
 import { HeaderButton } from '../../ui/AppHeader';
 import { useSession } from '../../lib/session';
@@ -43,6 +45,8 @@ export default function EntryDetail() {
   const { entries, trash, settings, vaults, vaultOf, trashEntry, restore, removeForever } = useSession();
   const e = entries.find((x) => x.id === id) ?? trash.find((x) => x.id === id);
   const inTrash = !!e?.deletedAt;
+  const others = e && !inTrash ? sameSiteEntries(e, entries.filter((x) => vaultOf(x.id) === vaultOf(e.id))) : [];
+  const [merging, setMerging] = useState(false);
   const vault = e ? vaults.find((v) => v.id === vaultOf(e.id)) : undefined;
 
   useLayoutEffect(() => {
@@ -138,6 +142,23 @@ export default function EntryDetail() {
       ) : null}
 
       <Muted style={{ textAlign: 'center' }}>{t('updated')}: {new Date(e.updatedAt).toLocaleString()}</Muted>
+
+      {e && others.length ? (
+        merging ? (
+          <>
+            <Label>{t('dupMerge')}</Label>
+            <Muted style={{ marginHorizontal: 18, marginTop: 6 }}>{t('dupMaybeDescription')}</Muted>
+            <MergePicker
+              key={[e, ...others].map((x) => x.id).join()}
+              entries={[e, ...others]}
+              ticked={findDuplicateGroups([e, ...others]).find((g) => g.includes(e)) ?? (others.length === 1 ? [e, ...others] : [e])}
+              onMerged={(kept) => { setMerging(false); router.setParams({ id: kept }); }}
+            />
+          </>
+        ) : (
+          <Button variant="secondary" title={t('dupMerge')} onPress={() => setMerging(true)} />
+        )
+      ) : null}
 
       {inTrash ? (
         <View style={{ gap: 8 }}>

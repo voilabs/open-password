@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "$1 件の項目を結合しますか？"
   },
+  "dupMaybeTitle": {
+    "message": "同じアカウントの可能性あり ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "これらの項目は同じサイトのものですが、同じアカウントかどうかは確実ではありません。同じアカウントの項目だけを選択してください。"
+  },
+  "dupDifferentPasskeys": {
+    "message": "これらの項目のパスキーは、このサイトの別々のユーザーのものです。確実な場合のみ結合してください。"
+  },
   "dupConfirmMessage": {
     "message": "すべて「$1」にまとめます。ほかの項目はゴミ箱に移動し、そこから復元できます。"
   },

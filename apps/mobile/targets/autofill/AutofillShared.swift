@@ -42,6 +42,8 @@ struct OPItem: Codable {
   let domains: [String]
   let packages: [String]
   let passkeys: [OPPasskeyIdentity]
+  /// Site ikonu (data URL); eski dosyalarda yok.
+  let icon: String?
   let iv: String
   let ct: String
 }

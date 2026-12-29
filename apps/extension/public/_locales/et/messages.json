@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "Kas ühendada $1 kirjet?"
   },
+  "dupMaybeTitle": {
+    "message": "Võib-olla sama konto ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "Need kirjed kuuluvad samale saidile, kuid pole kindel, et tegu on sama kontoga. Märgi ainult kokkukuuluvad."
+  },
+  "dupDifferentPasskeys": {
+    "message": "Nende kirjete pääsuvõtmed kuuluvad saidi eri kasutajatele. Ühenda need ainult siis, kui oled kindel."
+  },
   "dupConfirmMessage": {
     "message": "Kõik koondatakse kirjesse „$1”. Teised kirjed liiguvad prügikasti, kust saate need taastada."
   },

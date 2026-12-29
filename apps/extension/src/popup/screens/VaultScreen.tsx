@@ -8,6 +8,7 @@ import { vaultDot } from '../components/VaultSwitcher';
  */
 
 import { useCallback, useDeferredValue, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { sameSiteEntries } from '@core/duplicates';
 import { passwordStrength } from '@core/generator';
 import { generateTotp } from '@core/totp';
 import type { UUID, VaultEntry } from '@core/types';
@@ -29,6 +30,7 @@ import {
   IconLock,
   IconMail,
   IconLogin,
+  IconMerge,
   IconMore,
   IconNote,
   IconPlus,
@@ -41,6 +43,7 @@ import {
   IconUser,
 } from '../../ui/icons';
 import { Button, ErrorText, IconButton, Select, Spinner, type SelectOption, PaneHeader, useTransientError } from '../../ui/ui';
+import { MergeDialog } from '../components/DuplicatesPanel';
 import { PasswordGenerator } from '../components/PasswordGenerator';
 import { TotpBadge } from '../components/TotpBadge';
 import { EntryEditor } from './EntryEditor';
@@ -369,6 +372,7 @@ function Detail({
   clipboardClearSeconds,
   onFill,
   onEdit,
+  onMerge,
   onRestore,
   onDelete,
 }: {
@@ -377,6 +381,8 @@ function Detail({
   clipboardClearSeconds: number;
   onFill: () => void;
   onEdit: () => void;
+  /** Set when the vault holds other entries for this site. */
+  onMerge?: (() => void) | undefined;
   onRestore?: () => void;
   onDelete: () => void;
 }): JSX.Element {
@@ -426,6 +432,18 @@ function Detail({
               <button type="button" onClick={onEdit} className="flex h-8 w-full items-center gap-2.5 px-3 transition-colors hover:bg-line/[0.07]">
                 <IconEdit size={14} /> {t('edit')}
               </button>
+              {onMerge && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setMenu(false);
+                    onMerge();
+                  }}
+                  className="flex h-8 w-full items-center gap-2.5 px-3 transition-colors hover:bg-line/[0.07]"
+                >
+                  <IconMerge size={14} /> {t('dupMerge')}
+                </button>
+              )}
               <button
                 type="button"
                 onClick={() => void copy(entry.password, clipboardClearSeconds)}
@@ -599,6 +617,11 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
   const [menu, setMenu] = useState(false);
   const [ctxMenu, setCtxMenu] = useState<{ entry: VaultEntry; x: number; y: number } | null>(null);
   const closeCtx = useCallback(() => setCtxMenu(null), []);
+  /** The entry whose "Merge" was chosen. */
+  const [merging, setMerging] = useState<VaultEntry | null>(null);
+  const vaultOf = (e: VaultEntry): string => data.entryVault?.[e.id] ?? '';
+  const mergeable = (e: VaultEntry): VaultEntry[] =>
+    e.deletedAt ? [] : sameSiteEntries(e, data.entries.filter((x) => vaultOf(x) === vaultOf(e)));
   const [syncing, setSyncing] = useState(false);
   const [err, setErr] = useTransientError();
   const searchRef = useRef<HTMLInputElement>(null);
@@ -797,6 +820,7 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
     const more: MenuAction[] = [];
     if (url) more.push({ label: t('ctxOpenSite'), icon: <IconExternal size={14} />, run: () => void chrome.tabs.create({ url: /^https?:\/\//.test(url) ? url : `https://${url}` }) });
     more.push({ label: t('edit'), icon: <IconEdit size={14} />, run: () => setPane({ kind: 'edit', id: e.id }) });
+    if (mergeable(e).length > 0) more.push({ label: t('dupMerge'), icon: <IconMerge size={14} />, run: () => setMerging(e) });
     more.push({ label: e.favorite ? t('editorRemoveFavorite') : t('editorAddFavorite'), icon: <IconStar size={14} filled={e.favorite} />, run: () => toggleFavorite(e) });
     return [quick, more, [{ label: t('delete'), icon: <IconTrash size={14} />, run: () => remove(e), danger: true }]].filter((g) => g.length > 0);
   };
@@ -807,6 +831,17 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
   return (
     <div className="flex h-full flex-col">
       {ctxMenu && <ContextMenu x={ctxMenu.x} y={ctxMenu.y} groups={menuGroups(ctxMenu.entry)} onClose={closeCtx} />}
+      {merging && (
+        <MergeDialog
+          entry={merging}
+          others={mergeable(merging)}
+          onClose={() => setMerging(null)}
+          onMerged={(id) => {
+            setMerging(null);
+            void refresh().then(() => setPane({ kind: 'view', id }));
+          }}
+        />
+      )}
       {/* Üst çubuk */}
       <header className="flex items-center gap-3 px-4 pb-2 pt-3">
         <button
@@ -1049,6 +1084,7 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
                 clipboardClearSeconds={data.state.clipboardClearSeconds}
                 onFill={() => void fill(selected)}
                 onEdit={() => setPane({ kind: 'edit', id: selected.id })}
+                onMerge={mergeable(selected).length > 0 ? () => setMerging(selected) : undefined}
                 onRestore={() => void restore(selected)}
                 onDelete={() => void remove(selected)}
               />

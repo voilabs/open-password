@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "$1 kayıt birleştirilsin mi?"
   },
+  "dupMaybeTitle": {
+    "message": "Aynı hesap olabilir ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "Bu kayıtlar aynı siteye ait, ama aynı hesap oldukları kesin değil. Yalnızca birbirine ait olanları işaretleyin."
+  },
+  "dupDifferentPasskeys": {
+    "message": "Bu kayıtlardaki passkey'ler sitede farklı kullanıcılara ait. Yalnızca eminseniz birleştirin."
+  },
   "dupConfirmMessage": {
     "message": "Her şey “$1” kaydında toplanır. Diğer kayıtlar çöp kutusuna taşınır; oradan geri yükleyebilirsiniz."
   },

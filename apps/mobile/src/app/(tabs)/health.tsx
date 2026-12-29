@@ -3,8 +3,10 @@ import { Pressable, Text, View } from 'react-native';
 import { router } from 'expo-router';
 import type { VaultEntry } from '@core/types';
 import { analyzeVaultHealth } from '@core/health';
+import { findDuplicateGroups, findInEachVault, findPossibleDuplicates, likelySame } from '@core/duplicates';
 import { IconChevronDown } from '../../ui/icons';
 import { LargeTitle, Avatar, Card, H, Label, Muted, Screen } from '../../ui/kit';
+import { MergePicker } from '../../ui/MergePicker';
 import { useSession } from '../../lib/session';
 import { useT } from '../../lib/i18n';
 import { useTheme } from '../../lib/theme';
@@ -26,8 +28,10 @@ function EntryLine({ e, note }: { e: VaultEntry; note?: string }) {
 export default function Health() {
   const t = useT();
   const { c } = useTheme();
-  const { entries } = useSession();
+  const { entries, vaultOf } = useSession();
   const r = useMemo(() => analyzeVaultHealth(entries), [entries]);
+  const same = useMemo(() => findInEachVault(findDuplicateGroups, entries, vaultOf), [entries, vaultOf]);
+  const maybe = useMemo(() => findInEachVault(findPossibleDuplicates, entries, vaultOf), [entries, vaultOf]);
   const color = r.score >= 80 ? c.ok : r.score >= 50 ? c.warn : c.danger;
 
   return (
@@ -40,6 +44,21 @@ export default function Health() {
         <H size={18}>{t('healthScore')}</H>
         <Muted>{r.totalWithPassword} {t('password').toLowerCase()}</Muted>
       </Card>
+
+      {same.length ? (
+        <>
+          <Label>{t('dupTitle', same.length)}</Label>
+          <Muted style={{ marginHorizontal: 18, marginTop: 6 }}>{t('dupDescription')}</Muted>
+          {same.map((g) => <MergePicker key={g.map((e) => e.id).join()} entries={g} ticked={g} />)}
+        </>
+      ) : null}
+      {maybe.length ? (
+        <>
+          <Label>{t('dupMaybeTitle', maybe.length)}</Label>
+          <Muted style={{ marginHorizontal: 18, marginTop: 6 }}>{t('dupMaybeDescription')}</Muted>
+          {maybe.map((g) => <MergePicker key={g.map((e) => e.id).join()} entries={g} ticked={likelySame(g)} />)}
+        </>
+      ) : null}
 
       <Label>{t('weak')} · {r.weak.length}</Label>
       <Card>{r.weak.length ? r.weak.map((w) => <EntryLine key={w.entry.id} e={w.entry} note={w.label} />) : <Muted>{t('allGood')}</Muted>}</Card>

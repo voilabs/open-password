@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "Slå sammen $1 oppføringer?"
   },
+  "dupMaybeTitle": {
+    "message": "Muligens samme konto ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "Disse oppføringene gjelder samme nettsted, men det er ikke sikkert at det er samme konto. Merk bare dem som hører sammen."
+  },
+  "dupDifferentPasskeys": {
+    "message": "Tilgangsnøklene i disse oppføringene tilhører ulike brukere på nettstedet. Slå dem bare sammen hvis du er sikker."
+  },
   "dupConfirmMessage": {
     "message": "Alt samles i «$1». De andre oppføringene flyttes til papirkurven, der du kan gjenopprette dem."
   },

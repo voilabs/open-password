@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "Fusionner $1 entrées ?"
   },
+  "dupMaybeTitle": {
+    "message": "Peut-être le même compte ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "Ces éléments concernent le même site, mais il n’est pas certain qu’il s’agisse du même compte. Cochez uniquement ceux qui vont ensemble."
+  },
+  "dupDifferentPasskeys": {
+    "message": "Les clés d’accès de ces éléments appartiennent à des utilisateurs différents de ce site. Ne les fusionnez que si vous êtes sûr."
+  },
   "dupConfirmMessage": {
     "message": "Tout est regroupé dans « $1 ». Les autres entrées vont dans la corbeille, d’où vous pouvez les restaurer."
   },

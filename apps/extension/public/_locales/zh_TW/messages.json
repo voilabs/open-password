@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "要合併 $1 個項目嗎？"
   },
+  "dupMaybeTitle": {
+    "message": "可能是同一個帳號 ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "這些項目屬於同一個網站，但無法確定是同一個帳號。請只勾選屬於同一個帳號的項目。"
+  },
+  "dupDifferentPasskeys": {
+    "message": "這些項目中的密碼金鑰屬於該網站的不同使用者。請僅在確定時合併。"
+  },
   "dupConfirmMessage": {
     "message": "所有內容會合併到「$1」。其他項目會移到垃圾桶，可從那裡還原。"
   },

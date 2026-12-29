@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "Slå ihop $1 poster?"
   },
+  "dupMaybeTitle": {
+    "message": "Möjligen samma konto ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "Posterna gäller samma webbplats, men det är inte säkert att det är samma konto. Markera bara dem som hör ihop."
+  },
+  "dupDifferentPasskeys": {
+    "message": "Nycklarna i de här posterna tillhör olika användare på webbplatsen. Slå bara ihop dem om du är säker."
+  },
   "dupConfirmMessage": {
     "message": "Allt samlas i ”$1”. Övriga poster flyttas till papperskorgen, där du kan återställa dem."
   },

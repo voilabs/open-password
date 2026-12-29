@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "Apvienot ierakstus ($1)?"
   },
+  "dupMaybeTitle": {
+    "message": "Iespējams, tas pats konts ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "Šie ieraksti ir no vienas vietnes, taču nav droši, ka tas ir viens konts. Atzīmējiet tikai tos, kas pieder kopā."
+  },
+  "dupDifferentPasskeys": {
+    "message": "Šo ierakstu piekļuves atslēgas pieder dažādiem vietnes lietotājiem. Apvienojiet tikai tad, ja esat pārliecināts."
+  },
   "dupConfirmMessage": {
     "message": "Viss tiks apvienots ierakstā “$1”. Pārējie ieraksti nonāks atkritnē, no kurienes tos var atjaunot."
   },

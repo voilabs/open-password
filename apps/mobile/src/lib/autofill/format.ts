@@ -7,7 +7,7 @@
  *  - Uygulama yalnızca AÇIK anahtarı bilir: her yazımda geçici bir anahtarla ECDH yapar,
  *    HKDF-SHA256 ile AES-256-GCM anahtarı türetir ve her kaydın sırlarını ayrı IV ile şifreler.
  *    → Yazmak biyometri istemez; çözmek yalnızca çipteki anahtarla mümkündür.
- *  - Dosyadaki açık alanlar yalnızca eşleştirme ve listeleme içindir (başlık, kullanıcı adı, alan adları).
+ *  - Dosyadaki açık alanlar yalnızca eşleştirme ve listeleme içindir (başlık, kullanıcı adı, alan adları, site ikonu).
  *    Parola, TOTP ve geçiş anahtarı özel anahtarları her zaman şifrelidir.
  *  - Ana parola ve kasa anahtarı yerel koda hiç verilmez.
  *
@@ -23,6 +23,7 @@ import { gcm } from '@noble/ciphers/aes.js';
 import type { VaultEntry } from '@core/types';
 import { parseHost, registrableDomain } from '@core/url';
 import { toOtpauthUri } from '@core/totp';
+import { isEntryIcon } from '@core/site-icon';
 
 export const FORMAT_VERSION = 1;
 const INFO = new TextEncoder().encode('open-password/autofill/v1');
@@ -46,6 +47,8 @@ export interface SnapshotItem {
   /** android://<paket> URL'lerinden açıkça bağlanmış Android uygulamaları. */
   packages: string[];
   passkeys: PasskeyIdentity[];
+  /** Site ikonu (küçük data URL); yalnızca listede gösterilir. */
+  icon?: string;
   iv: string;
   ct: string;
 }
@@ -133,6 +136,7 @@ export function buildSnapshot(
       domains: [...new Set(hosts.map(registrableDomain))],
       packages,
       passkeys,
+      ...(isEntryIcon(e.icon) ? { icon: e.icon } : {}),
       iv: b64(iv),
       ct: b64(ct),
     });

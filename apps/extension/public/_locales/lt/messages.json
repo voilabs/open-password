@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "Sujungti įrašus ($1)?"
   },
+  "dupMaybeTitle": {
+    "message": "Galbūt ta pati paskyra ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "Šie įrašai yra tos pačios svetainės, bet nėra aišku, ar tai ta pati paskyra. Pažymėkite tik tuos, kurie priklauso kartu."
+  },
+  "dupDifferentPasskeys": {
+    "message": "Šių įrašų prieigos raktai priklauso skirtingiems svetainės naudotojams. Sujunkite tik jei esate tikri."
+  },
   "dupConfirmMessage": {
     "message": "Viskas sujungiama į „$1“. Kiti įrašai perkeliami į šiukšlinę, iš kurios juos galima atkurti."
   },

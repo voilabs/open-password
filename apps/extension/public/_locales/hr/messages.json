@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "Spojiti stavke ($1)?"
   },
+  "dupMaybeTitle": {
+    "message": "Možda isti račun ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "Ovi unosi pripadaju istoj web-lokaciji, ali nije sigurno da je riječ o istom računu. Označite samo one koji idu zajedno."
+  },
+  "dupDifferentPasskeys": {
+    "message": "Pristupni ključevi u ovim unosima pripadaju različitim korisnicima ove web-lokacije. Spojite ih samo ako ste sigurni."
+  },
   "dupConfirmMessage": {
     "message": "Sve se spaja u „$1”. Ostale stavke idu u otpad, odakle ih možete vratiti."
   },

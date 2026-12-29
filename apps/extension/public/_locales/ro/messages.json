@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "Îmbini $1 intrări?"
   },
+  "dupMaybeTitle": {
+    "message": "Posibil același cont ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "Aceste intrări sunt pentru același site, dar nu este sigur că este același cont. Bifează doar intrările care aparțin împreună."
+  },
+  "dupDifferentPasskeys": {
+    "message": "Cheile de acces din aceste intrări aparțin unor utilizatori diferiți ai site-ului. Îmbină-le doar dacă ai certitudinea."
+  },
   "dupConfirmMessage": {
     "message": "Totul se adună în „$1”. Celelalte intrări ajung în coșul de gunoi, de unde le poți restaura."
   },

@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "Merge $1 entries?"
   },
+  "dupMaybeTitle": {
+    "message": "Possibly the same account ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "These entries are for the same site, but it is not certain that they are the same account. Tick only the ones that belong together."
+  },
+  "dupDifferentPasskeys": {
+    "message": "The passkeys in these entries belong to different users of this site. Merge them only if you are sure."
+  },
   "dupConfirmMessage": {
     "message": "Everything goes into “$1”. The other entries move to the trash, where you can restore them."
   },

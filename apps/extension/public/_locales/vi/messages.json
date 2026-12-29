@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "Gộp $1 mục?"
   },
+  "dupMaybeTitle": {
+    "message": "Có thể là cùng một tài khoản ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "Các mục này thuộc cùng một trang web, nhưng chưa chắc là cùng một tài khoản. Chỉ chọn những mục thuộc cùng một tài khoản."
+  },
+  "dupDifferentPasskeys": {
+    "message": "Các khóa truy cập trong những mục này thuộc về những người dùng khác nhau của trang web. Chỉ gộp nếu bạn chắc chắn."
+  },
   "dupConfirmMessage": {
     "message": "Mọi thứ được gộp vào “$1”. Các mục khác chuyển vào thùng rác, nơi bạn có thể khôi phục."
   },

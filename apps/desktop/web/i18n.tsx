@@ -3,6 +3,17 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 
 const en = {
+  dupTitle: 'Duplicate logins ({n})',
+  dupDescription: 'These entries hold the same account. Merging keeps one entry with all passwords, passkeys, 2FA codes and notes; older passwords go to its history and the rest move to the trash.',
+  dupMaybeTitle: 'Possibly the same account ({n})',
+  dupMaybeDescription: 'These entries are for the same site, but it is not certain that they are the same account. Tick only the ones that belong together.',
+  dupDifferentPasskeys: 'The passkeys in these entries belong to different users of this site. Merge them only if you are sure.',
+  dupKeep: 'Keep this entry',
+  merge: 'Merge',
+  dupConfirmTitle: 'Merge {n} entries?',
+  dupConfirmMessage: 'Everything goes into “{title}”. The other entries move to the trash, where you can restore them.',
+  merged: 'Merged',
+  noUsername: 'No username',
   loading: 'Loading…',
   wrongPassword: 'Wrong master password.',
   unlock: 'Unlock',
@@ -235,6 +246,17 @@ const en = {
 export type Key = keyof typeof en;
 
 const tr: Record<Key, string> = {
+  dupTitle: 'Yinelenen girişler ({n})',
+  dupDescription: 'Bu kayıtlar aynı hesaba ait. Birleştirince tek kayıt kalır; tüm şifreler, passkey\'ler, 2FA kodları ve notlar korunur, eski şifreler şifre geçmişine geçer, diğer kayıtlar çöp kutusuna taşınır.',
+  dupMaybeTitle: 'Aynı hesap olabilir ({n})',
+  dupMaybeDescription: 'Bu kayıtlar aynı siteye ait, ama aynı hesap oldukları kesin değil. Yalnızca birbirine ait olanları işaretleyin.',
+  dupDifferentPasskeys: 'Bu kayıtlardaki passkey\'ler sitede farklı kullanıcılara ait. Yalnızca eminseniz birleştirin.',
+  dupKeep: 'Bu kayıt kalsın',
+  merge: 'Birleştir',
+  dupConfirmTitle: '{n} kayıt birleştirilsin mi?',
+  dupConfirmMessage: 'Her şey “{title}” kaydında toplanır. Diğer kayıtlar çöp kutusuna taşınır; oradan geri yükleyebilirsiniz.',
+  merged: 'Birleştirildi',
+  noUsername: 'Kullanıcı adı yok',
   loading: 'Yükleniyor…',
   wrongPassword: 'Ana şifre yanlış.',
   unlock: 'Kilidi aç',

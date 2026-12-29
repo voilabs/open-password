@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "Gabungkan $1 entri?"
   },
+  "dupMaybeTitle": {
+    "message": "Mungkin akun yang sama ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "Entri ini untuk situs yang sama, tetapi belum pasti akunnya sama. Centang hanya yang termasuk akun yang sama."
+  },
+  "dupDifferentPasskeys": {
+    "message": "Kunci sandi dalam entri ini milik pengguna yang berbeda di situs ini. Gabungkan hanya jika Anda yakin."
+  },
   "dupConfirmMessage": {
     "message": "Semuanya masuk ke “$1”. Entri lainnya dipindahkan ke sampah, tempat Anda dapat memulihkannya."
   },

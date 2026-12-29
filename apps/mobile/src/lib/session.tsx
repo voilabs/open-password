@@ -71,6 +71,8 @@ interface Session {
   /** Kaydı başka bir açık kasaya taşır (yeni kasaya ekler, eskisinden siler). */
   move(id: UUID, input: VaultEntryInput, toVaultId: string): Promise<VaultEntry>;
   trashEntry(id: UUID): Promise<void>;
+  /** Aynı kasadaki kayıtları `keepId` içinde birleştirir; diğerleri çöp kutusuna gider. */
+  merge(keepId: UUID, otherIds: readonly UUID[]): Promise<VaultEntry>;
   restore(id: UUID): Promise<void>;
   removeForever(id: UUID): Promise<void>;
   sync(): Promise<void>;
@@ -535,6 +537,7 @@ export function SessionProvider({ children }: { children: React.ReactNode }) {
         return created;
       },
       trashEntry: (id) => mutate(ownerOf(id), (v) => v.trash(id)).then(() => undefined),
+      merge: (keepId, otherIds) => mutate(ownerOf(keepId), (v) => v.merge(keepId, otherIds)),
       restore: (id) => mutate(ownerOf(id), (v) => v.restore(id)).then(() => undefined),
       removeForever: (id) => mutate(ownerOf(id), (v) => v.remove(id)),
       sync: doSync,

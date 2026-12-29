@@ -30,6 +30,8 @@ const IMPORT = [
   'detailEmail', 'editorPasskeysLabel', 'editorPasskeysHint', 'editorPasskeysEmpty', 'editorPasskeyRemove',
   'editorPasskeyRemoveMsg', 'editorPasskeyAdd',
   'settingsLanguage',
+  'dupTitle', 'dupDescription', 'dupMaybeTitle', 'dupMaybeDescription', 'dupDifferentPasskeys', 'dupKeepLabel', 'dupMerge',
+  'dupConfirmTitle', 'dupConfirmMessage', 'inlineNoUsername', 'inlinePasskeyCount',
 ];
 
 const read = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));

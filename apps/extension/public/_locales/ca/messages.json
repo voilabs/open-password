@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "Vols combinar $1 entrades?"
   },
+  "dupMaybeTitle": {
+    "message": "Possiblement el mateix compte ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "Aquestes entrades són del mateix lloc, però no és segur que siguin el mateix compte. Marca només les que van juntes."
+  },
+  "dupDifferentPasskeys": {
+    "message": "Les claus d’accés d’aquestes entrades pertanyen a usuaris diferents d’aquest lloc. Combina-les només si n’estàs segur."
+  },
   "dupConfirmMessage": {
     "message": "Tot es reuneix a «$1». Les altres entrades van a la paperera, des d’on les pots restaurar."
   },

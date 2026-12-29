@@ -4,6 +4,7 @@
  * Yazmak yalnızca açık anahtar ister → biyometri istemi çıkmaz. Kilitli kasaların dosyalarına dokunulmaz.
  */
 import { useEffect, useRef } from 'react';
+import { Platform } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { OpAutofill, type AutofillStatus } from '../../../modules/op-autofill';
 import { useSession } from '../session';
@@ -11,6 +12,8 @@ import { buildSnapshot } from './format';
 import { getLockFallback } from '../bioKeys';
 
 const PUB = 'op-af-pub';
+/** Site ikonlarını yalnızca iOS listesi gösterir; Android dosyası boşuna büyümesin. */
+const ICONS = Platform.OS === 'ios';
 
 export const autofillAvailable = (): boolean => !!OpAutofill && OpAutofill.isSupported();
 
@@ -74,10 +77,10 @@ export function AutofillSync() {
       for (const v of vaults.filter((x) => x.open)) {
         const list = entries.filter((e) => vaultOf(e.id) === v.id);
         // Değişmeyen kasayı yeniden yazma (her yazım yeni ECDH demek)
-        const sig = `${v.name}|${list.map((e) => `${e.id}:${e.updatedAt}`).join(',')}`;
+        const sig = `${v.name}|${list.map((e) => `${e.id}:${e.updatedAt}:${ICONS ? (e.icon?.length ?? 0) : ''}`).join(',')}`;
         if (last.current.get(v.id) === sig) continue;
         try {
-          await OpAutofill!.writeVault(v.id, JSON.stringify(buildSnapshot(v.id, v.name, list, pub)));
+          await OpAutofill!.writeVault(v.id, JSON.stringify(buildSnapshot(v.id, v.name, ICONS ? list : list.map(({ icon: _i, ...e }) => e), pub)));
           last.current.set(v.id, sig);
         } catch {
           // bir sonraki değişiklikte tekrar denenir

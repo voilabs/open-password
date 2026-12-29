@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "Unire $1 voci?"
   },
+  "dupMaybeTitle": {
+    "message": "Forse lo stesso account ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "Queste voci sono dello stesso sito, ma non è certo che siano lo stesso account. Seleziona solo quelle che vanno insieme."
+  },
+  "dupDifferentPasskeys": {
+    "message": "Le passkey in queste voci appartengono a utenti diversi di questo sito. Uniscile solo se hai la certezza."
+  },
   "dupConfirmMessage": {
     "message": "Tutto confluisce in “$1”. Le altre voci vanno nel cestino, da cui puoi ripristinarle."
   },

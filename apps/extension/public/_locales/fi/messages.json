@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "Yhdistetäänkö $1 kohdetta?"
   },
+  "dupMaybeTitle": {
+    "message": "Mahdollisesti sama tili ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "Nämä kohteet kuuluvat samalle sivustolle, mutta ei ole varmaa, että kyseessä on sama tili. Valitse vain yhteen kuuluvat."
+  },
+  "dupDifferentPasskeys": {
+    "message": "Näiden kohteiden pääsyavaimet kuuluvat sivuston eri käyttäjille. Yhdistä ne vain, jos olet varma."
+  },
   "dupConfirmMessage": {
     "message": "Kaikki kootaan kohteeseen ”$1”. Muut kohteet siirtyvät roskakoriin, josta voit palauttaa ne."
   },

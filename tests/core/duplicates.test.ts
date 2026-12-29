@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { findDuplicateGroups, mergeEntries } from '../../src/core/duplicates';
+import { accountLabel, findDuplicateGroups, findInEachVault, findPossibleDuplicates, haveDifferentPasskeyUsers, likelySame, mergeEntries, sameSiteEntries, suggestedKeep } from '../../src/core/duplicates';
 import { EncryptedCache, MemoryStore } from '../../src/core/storage/adapter';
 import type { PasskeyCredential, UUID, VaultEntry } from '../../src/core/types';
 import { Vault, emptyEntryInput, entryMatch } from '../../src/core/vault';
@@ -42,6 +42,78 @@ describe('findDuplicateGroups', () => {
     const tenantA = entry({ username: 'me', urls: ['https://victim.github.io'] });
     const tenantB = entry({ username: 'me', urls: ['https://attacker.github.io'] });
     expect(findDuplicateGroups([live, trashed, noName1, noName2, tenantA, tenantB])).toEqual([]);
+  });
+});
+
+describe('entries without an account name', () => {
+  const urls = ['https://example.com'];
+  const nameless = (p: Partial<VaultEntry> = {}): VaultEntry => entry({ username: '', urls, ...p });
+
+  it('go by the account name in their passkey', () => {
+    const login = entry({ username: 'Me@x.com', urls });
+    const key = nameless({ passkeys: [passkey('p1')] });
+    const keyWithoutUrl = nameless({ urls: [], passkeys: [passkey('p2', 'login.example.com')] });
+    expect(findDuplicateGroups([login, key, keyWithoutUrl])[0]).toHaveLength(3);
+    expect(findPossibleDuplicates([login, key, keyWithoutUrl])).toEqual([]);
+  });
+  it('an own name wins over the passkey name', () => {
+    expect(findDuplicateGroups([entry({ username: 'me@x.com', urls }), entry({ username: 'other', urls, passkeys: [passkey('p1')] })])).toEqual([]);
+  });
+  it('are only possible matches when nothing names the account', () => {
+    const key = nameless({ passkeys: [{ ...passkey('p1'), userName: '' }] });
+    const a = entry({ username: 'a', urls });
+    const b = entry({ username: 'b', urls: ['https://login.example.com'] });
+    const elsewhere = nameless({ urls: ['https://other.com'] });
+    const all = [key, a, b, elsewhere, nameless({ deletedAt: '2026-04-01T00:00:00.000Z' })];
+    expect(findDuplicateGroups(all)).toEqual([]);
+    expect(findPossibleDuplicates(all).map((g) => g.map((e) => e.id).sort())).toEqual([[key.id, a.id, b.id].sort()]);
+    expect(findPossibleDuplicates([a, b])).toEqual([]);
+    expect(sameSiteEntries(a, all).map((e) => e.id).sort()).toEqual([key.id, b.id].sort());
+  });
+  it('lists entries that share two sites once', () => {
+    const two = ['https://example.com', 'https://example.org'];
+    expect(findPossibleDuplicates([nameless({ urls: two }), nameless({ urls: two })])).toHaveLength(1);
+  });
+  it('exact copies are duplicates, with or without a site', () => {
+    const copies = [nameless({ password: 'fake' }), nameless({ password: 'fake' }), nameless({ password: 'fake' })];
+    expect(findDuplicateGroups(copies)[0]).toHaveLength(3);
+    expect(findPossibleDuplicates(copies)).toEqual([]);
+    const note = { title: 'Home Wi-Fi', urls: [], password: 'fake-wifi' };
+    expect(findDuplicateGroups([nameless(note), nameless({ ...note, title: 'home wi-fi ' })])).toHaveLength(1);
+    expect(findDuplicateGroups([entry({ title: 'Bank', username: 'me', password: 'a' }), entry({ title: 'Bank', username: 'me', password: 'b' })])).toHaveLength(1);
+  });
+  it('the same title with other content, or nothing in it, is no copy', () => {
+    const note = { title: 'Wi-Fi', urls: [] };
+    expect(findDuplicateGroups([nameless({ ...note, password: 'a' }), nameless({ ...note, password: 'b' })])).toEqual([]);
+    expect(findDuplicateGroups([nameless(note), nameless(note)])).toEqual([]);
+  });
+  it('notices passkeys of different users of one site', () => {
+    const one = { passkeys: [passkey('p1')] };
+    expect(haveDifferentPasskeyUsers([one, { passkeys: [passkey('p2')] }, { passkeys: [passkey('p3', 'other.com', 'u9')] }])).toBe(false);
+    expect(haveDifferentPasskeyUsers([one, { passkeys: [passkey('p2', 'example.com', 'u2')] }])).toBe(true);
+  });
+  it('ticks the unnamed entries and an only named one, but never entries the site tells apart', () => {
+    const [n1, n2, a, b] = [nameless(), nameless(), entry({ username: 'a', urls }), entry({ username: 'b', urls })];
+    expect(likelySame([n1, a])).toEqual([n1, a]);
+    expect(likelySame([n1, n2, a, b])).toEqual([n1, n2]);
+    expect(likelySame([n1, a, b])).toEqual([]);
+    const other = (id: string, user: string): VaultEntry => nameless({ passkeys: [{ ...passkey(id, 'example.com', user), userName: '' }] });
+    expect(likelySame([other('p1', 'u1'), other('p2', 'u2')])).toEqual([]);
+    expect([accountLabel(a), accountLabel(nameless({ passkeys: [passkey('p')] })), accountLabel(n1)]).toEqual(['a', 'me@x.com', '']);
+  });
+  it('looks for duplicates in each vault by itself', () => {
+    const [x, y, z] = [entry({ username: 'me', urls }), entry({ username: 'me', urls }), entry({ username: 'me', urls })];
+    const groups = findInEachVault(findDuplicateGroups, [x, y, z], (id) => (id === z.id ? 'work' : 'home'));
+    expect(groups.map((g) => g.map((e) => e.id).sort())).toEqual([[x.id, y.id].sort()]);
+  });
+  it('keep the entry with a name, then with a password; merging keeps every passkey', () => {
+    const newest = nameless({ passkeys: [{ ...passkey('p1'), userName: '' }], updatedAt: '2026-09-01T00:00:00.000Z' });
+    const pw = nameless({ password: 'fake', passkeys: [{ ...passkey('p2'), userName: '' }] });
+    const named = entry({ username: 'me', urls });
+    expect(suggestedKeep([newest, pw])!.id).toBe(pw.id);
+    expect(suggestedKeep([newest, pw, named])!.id).toBe(named.id);
+    const merged = mergeEntries(named, [newest, pw], '2026-10-01T00:00:00.000Z');
+    expect([merged.username, merged.password, merged.passkeys?.map((p) => p.credentialId)]).toEqual(['me', 'fake', ['p1', 'p2']]);
   });
 });
 

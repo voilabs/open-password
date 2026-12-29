@@ -1,4 +1,5 @@
 import { TotpQr } from './TotpQr';
+import { Duplicates, MergeWith, type Merge } from './Duplicates';
 import { ScreenQrCapture } from './ScreenQrCapture';
 import { QuickSave } from './QuickSave';
 import { LinkCodeFields, LinkDevice } from './DeviceLink';
@@ -37,6 +38,9 @@ type Filter = 'all' | 'favorites' | 'totp' | 'trash';
 /* the entries one filter shows: favourites, or the logins that have a 2FA code */
 const byFilter = (list: VaultEntry[], f: Filter) => (f === 'favorites' ? list.filter((e) => e.favorite) : f === 'totp' ? list.filter((e) => e.totp) : list);
 type Pane = { kind: 'view'; id: string } | { kind: 'edit'; id: string | null } | { kind: 'generator' } | { kind: 'health' } | { kind: 'settings' } | { kind: 'none' };
+
+/* small site icon for the merge lists */
+const entryIcon = (e: VaultEntry) => <Avatar title={e.title} url={e.urls[0]} icon={e.icon} />;
 
 const errText = (e: unknown): string => ((e as Error)?.name === 'WrongPasswordError' ? tNow('wrongPassword') : (e as Error)?.message ?? String(e));
 
@@ -414,6 +418,7 @@ function Workspace({ engine, session, records, onLock, onRecords, onShare, syncR
   }, [session]);
 
   const after = (msg: string, next: Pane) => { bump(); setPane(next); say(msg); };
+  const merge: Merge = async (keep, others) => { await v.merge(keep.id, others.map((e) => e.id)); after(tNow('merged'), pane.kind === 'view' ? { kind: 'view', id: keep.id } : pane); };
   const currentId = pane.kind === 'view' ? pane.id : pane.kind === 'edit' ? pane.id : null;
   const current = currentId ? v.get(currentId as never) : undefined;
   const idx = records.findIndex((r) => r.id === session.record.id);
@@ -477,6 +482,8 @@ function Workspace({ engine, session, records, onLock, onRecords, onShare, syncR
           <Detail
             entry={current}
             trashed={filter === 'trash'}
+            siblings={v.list()}
+            onMerge={merge}
             onEdit={() => setPane({ kind: 'edit', id: current.id })}
             onCopy={async (t, what) => { await copyText(t); say(`${what} copied · cleared in 30 s`); }}
             onFav={async () => { await v.update(current.id, { ...current, favorite: !current.favorite }); after(current.favorite ? 'Removed from favorites' : 'Added to favorites', pane); }}
@@ -493,7 +500,7 @@ function Workspace({ engine, session, records, onLock, onRecords, onShare, syncR
           />
         )}
         {pane.kind === 'generator' && <Generator onCopy={async (t) => { await copyText(t); say('Password copied · cleared in 30 s'); }} />}
-        {pane.kind === 'health' && <Health entries={v.list()} onOpen={(id) => setPane({ kind: 'view', id })} />}
+        {pane.kind === 'health' && <Health entries={v.list()} onMerge={merge} onOpen={(id) => setPane({ kind: 'view', id })} />}
         {pane.kind === 'settings' && (
           <Settings
             onCopy={async (t) => { await copyText(t, 120_000); say('Copied'); }}
@@ -526,8 +533,8 @@ function hostOf(u: string): string {
   try { return new URL(u.includes('://') ? u : `https://${u}`).host; } catch { return u; }
 }
 
-function Detail({ entry, trashed, onEdit, onCopy, onFav, onTrash, onRestore, onPurge, compact }: {
-  entry: VaultEntry; trashed: boolean; onEdit?: () => void; onCopy: (t: string, what: string) => void; onFav?: () => void; onTrash?: () => void; onRestore?: () => void; onPurge?: () => void; compact?: boolean;
+function Detail({ entry, trashed, siblings, onMerge, onEdit, onCopy, onFav, onTrash, onRestore, onPurge, compact }: {
+  entry: VaultEntry; trashed: boolean; siblings: VaultEntry[]; onMerge: Merge; onEdit?: () => void; onCopy: (t: string, what: string) => void; onFav?: () => void; onTrash?: () => void; onRestore?: () => void; onPurge?: () => void; compact?: boolean;
 }) {
   const [show, setShow] = useState(false);
   useEffect(() => setShow(false), [entry.id]);
@@ -562,6 +569,7 @@ function Detail({ entry, trashed, onEdit, onCopy, onFav, onTrash, onRestore, onP
       {!!entry.passkeys?.length && <div className="group"><Row k={t('passkeys')} v={t('passkeysSaved', { n: entry.passkeys.length })} /></div>}
       {entry.notes && <div className="group"><div className="notes">{entry.notes}</div></div>}
       {entry.tags.length > 0 && <div className="tags">{entry.tags.map((t) => <span key={t} className="tag">{t}</span>)}</div>}
+      {!trashed && <MergeWith key={`merge:${entry.id}`} entry={entry} entries={siblings} icon={entryIcon} onMerge={onMerge} />}
       {!compact && (
         <div className="pane-foot">
           <span className="muted small grow">{t('updated', { date: new Date(entry.updatedAt).toLocaleString() })}</span>
@@ -727,7 +735,7 @@ function Generator({ onCopy }: { onCopy: (t: string) => void }) {
   );
 }
 
-function Health({ entries, onOpen }: { entries: VaultEntry[]; onOpen: (id: string) => void }) {
+function Health({ entries, onMerge, onOpen }: { entries: VaultEntry[]; onMerge: Merge; onOpen: (id: string) => void }) {
   const h = useMemo(() => analyzeVaultHealth(entries), [entries]);
   const t = useT();
   const list = (title: string, items: VaultEntry[]) => items.length > 0 && (
@@ -738,6 +746,7 @@ function Health({ entries, onOpen }: { entries: VaultEntry[]; onOpen: (id: strin
   return (
     <div className="pane">
       <div className="hero"><span className="heroico"><IShield size={22} /></span><h2 className="grow">{t('passwordHealth')}</h2><span className="score num">{h.score}<small>/100</small></span></div>
+      <Duplicates entries={entries} icon={entryIcon} onMerge={onMerge} />
       {list(t('weak'), h.weak.map((w) => w.entry))}
       {list(t('reused'), h.reused.flatMap((g) => g.entries))}
       {list(t('missingTotp'), [...h.missingTotp])}
@@ -986,6 +995,7 @@ function Mini({ session, vaults, onLock, onShare, onRemoveVault, syncState, link
   const detailEntry = sub?.kind === 'detail' ? vault.get(sub.id as never) : undefined;
   const editEntry = sub?.kind === 'edit' && sub.id ? vault.get(sub.id as never) : undefined;
   const copy = async (text: string, label: string) => { try { await copyText(text); say(t('copied', { what: label })); } catch (error) { say(errText(error)); } };
+  const merge: Merge = async (keep, others) => { await vault.merge(keep.id, others.map((e) => e.id)); setRev((n) => n + 1); if (sub) setSub({ kind: 'detail', id: keep.id }); say(t('merged')); };
   const tabs = [['vault', t('vault'), <IKey size={21} />], ['generator', t('generate'), <IWand size={21} />], ['security', t('security'), <IShield size={21} />], ['settings', t('settings'), <IGear size={21} />]] as const;
   const switchTab = (next: typeof tab) => {
     const order = ['vault', 'generator', 'security', 'settings'];
@@ -1022,7 +1032,7 @@ function Mini({ session, vaults, onLock, onShare, onRemoveVault, syncState, link
         <>
           <button className="mobile-back" onClick={goBack}><IBack size={16}/>{t('allItems')}</button>
           <div className="entryhead"><Avatar title={detailEntry.title} url={detailEntry.urls[0]} icon={detailEntry.icon} big/><b>{detailEntry.title}</b></div>
-          <Detail entry={detailEntry} trashed={filter === 'trash'} compact onCopy={(text,label) => void copy(text,label)}/>
+          <Detail entry={detailEntry} trashed={filter === 'trash'} siblings={all} onMerge={merge} compact onCopy={(text,label) => void copy(text,label)}/>
           <div className="mini-actions">
             {filter === 'trash' ? (
               <>
@@ -1041,7 +1051,7 @@ function Mini({ session, vaults, onLock, onShare, onRemoveVault, syncState, link
         <div className="rows" data-rev={rev}>{entries.map(e => <div className="quick-item" key={e.id}><button className="quick-item-open" onClick={() => openDetail(e.id)}><Avatar title={e.title} url={e.urls[0]} icon={e.icon}/><span><b>{e.title}</b><small>{e.username || e.email || e.urls[0] || t('login')}</small></span></button>{e.totp && filter !== 'trash' && <TotpChip entry={e} onCopy={(c) => void copy(c, t('twoFaCode'))} />}{e.password && filter !== 'trash' && !(filter === 'totp' && e.totp) && <button className="iconbtn" aria-label={t('copyPasswordFor', { title: e.title })} onClick={() => void copy(e.password, t('password'))}><ICopy size={17}/></button>}</div>)}{!entries.length && <p className="center-text muted">{query ? t('noMatches') : filter === 'trash' ? t('trashEmpty') : t('noItems')}</p>}</div>
       ))}
       {tab === 'generator' && <Generator onCopy={text => void copy(text, t('password'))}/>}
-      {tab === 'security' && <Health entries={all} onOpen={id => { setTab('vault'); openDetail(id); }}/>}
+      {tab === 'security' && <Health entries={all} onMerge={merge} onOpen={id => { setTab('vault'); openDetail(id); }}/>}
       {tab === 'settings' && <Settings onImport={async (items) => { for (const it of items) await vault.add(it); setRev((r) => r + 1); }} onShare={onShare} onCopy={(text) => void copy(text, t('value'))} onRemoveVault={() => void onRemoveVault()} current={session.record} vaults={vaults} {...(linkCode ? { linkCode } : {})}/>}
     </div>
     <nav className="tabbar" aria-label={t('quickNav')}>{tabs.map(([id,label,icon]) => <button key={id} className={'tab ' + (tab === id ? 'on' : '')} aria-current={tab === id ? 'page' : undefined} onClick={() => switchTab(id)}>{icon}<span>{label}</span></button>)}</nav>

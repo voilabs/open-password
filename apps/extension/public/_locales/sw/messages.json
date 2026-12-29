@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "Unganisha maingizo $1?"
   },
+  "dupMaybeTitle": {
+    "message": "Huenda ni akaunti ileile ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "Maingizo haya ni ya tovuti moja, lakini si hakika kwamba ni akaunti moja. Chagua tu yale ya akaunti moja."
+  },
+  "dupDifferentPasskeys": {
+    "message": "Funguo za siri katika maingizo haya ni za watumiaji tofauti wa tovuti hii. Yaunganishe tu ikiwa una uhakika."
+  },
   "dupConfirmMessage": {
     "message": "Kila kitu kinaenda kwenye “$1”. Maingizo mengine yanaenda kwenye tupio, unapoweza kuyarejesha."
   },

@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "Mesclar $1 itens?"
   },
+  "dupMaybeTitle": {
+    "message": "Possivelmente a mesma conta ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "Estas entradas são do mesmo site, mas não é certo que sejam a mesma conta. Marque apenas as que pertencem à mesma conta."
+  },
+  "dupDifferentPasskeys": {
+    "message": "As chaves de acesso destas entradas pertencem a usuários diferentes deste site. Mescle somente se tiver certeza."
+  },
   "dupConfirmMessage": {
     "message": "Tudo vai para “$1”. Os outros itens vão para a lixeira, de onde você pode restaurá-los."
   },

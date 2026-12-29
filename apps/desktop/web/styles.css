@@ -425,3 +425,17 @@ textarea.field { border-radius: var(--radius-card); }
 .linkbox img { border-radius: 12px; background: #fff; flex-shrink: 0; }
 .linkcode { max-height: 72px; overflow-y: auto; word-break: break-all; font: 11px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; padding: 8px; margin: 6px 0 10px; border-radius: 10px; background: var(--card); user-select: all; }
 textarea.field.mono { font: 11px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; resize: vertical; border-radius: 14px; }
+
+/* merging entries */
+.mergelist { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); }
+.mergelist h3 { font-size: 20px; }
+.mergecard { display: grid; gap: 4px; grid-template-columns: minmax(0, 1fr); padding: 12px; border-radius: var(--radius-card); background: var(--card); }
+.mergerow { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; padding-right: 8px; border-radius: 16px; }
+.mergerow.on { background: var(--accent-muted); }
+.mergerow label { display: flex; align-items: center; gap: 12px; flex: 1 1 220px; min-width: 0; padding: 8px; cursor: pointer; }
+.mergerow input { width: 18px; height: 18px; flex: none; accent-color: var(--accent); }
+.mergerow .chip { margin: 0 0 0 auto; }
+.mergerow .chip.on { background: var(--accent); color: var(--accent-ink); }
+.mergewarn { color: var(--danger); padding: 4px 8px; }
+.mergecard > .btn { justify-self: end; margin-top: 6px; }
+.mergeopen { justify-self: start; }

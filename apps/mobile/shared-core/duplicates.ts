@@ -3,11 +3,14 @@
  *
  * Two entries are the same login when they share a site (registrable domain of any of their URLs,
  * so "accounts.example.com" and "example.com" count as one site) and an identity (username or
- * e-mail, case-insensitive; an e-mail typed into the username field counts as that e-mail).
- * Nothing is merged here without the caller asking: findDuplicateGroups only reports.
+ * e-mail, case-insensitive; an e-mail typed into the username field counts as that e-mail). An entry
+ * without either goes by the account names in its passkeys. When those are missing too, only an exact
+ * copy counts as the same login; anything else on that site is a possible match
+ * (findPossibleDuplicates), and the user decides. Entries without any site are compared by title.
+ * Nothing is merged here without the caller asking: the find functions only report.
  */
 
-import type { CustomField, ISODateString, PasskeyCredential, PasswordHistoryItem, VaultEntry } from './types';
+import type { CustomField, ISODateString, PasskeyCredential, PasswordHistoryItem, VaultEntry, UUID } from './types';
 import { parseHost, registrableDomain, stripWww } from './url';
 
 /** Registrable domains of an entry's URLs ("login.example.co.uk" → "example.co.uk"). */
@@ -30,6 +33,111 @@ export function entryIdentities(entry: Pick<VaultEntry, 'username' | 'email'>): 
   return [...out];
 }
 
+/** Account names to compare entries by: the entry's own, else those its passkeys were made for. */
+export function accountNames(entry: Pick<VaultEntry, 'username' | 'email' | 'passkeys'>): string[] {
+  const own = entryIdentities(entry);
+  if (own.length > 0) return own;
+  return [...new Set((entry.passkeys ?? []).map((p) => p.userName.trim().toLowerCase()).filter(Boolean))];
+}
+
+/** Sites of an entry's URLs, else (a passkey saved without a URL) the sites of its passkeys. */
+function accountSites(entry: Pick<VaultEntry, 'urls' | 'passkeys'>): string[] {
+  const sites = entrySites(entry);
+  return sites.length > 0 ? sites : entrySites({ urls: (entry.passkeys ?? []).map((p) => p.rpId) });
+}
+
+/** Where an entry belongs: its sites, or its title when it has none (a note, a licence, a Wi-Fi password). */
+function places(entry: VaultEntry): string[] {
+  const sites = accountSites(entry);
+  const title = entry.title.trim().toLowerCase();
+  return sites.length > 0 ? sites : title ? [`title:${title}`] : [];
+}
+
+/** What to recognise an entry by within one place: its account names, else its whole secret content. */
+function marks(entry: VaultEntry): string[] {
+  const names = accountNames(entry);
+  if (names.length > 0) return names.map((n) => `name:${n}`);
+  const content = [
+    entry.password,
+    entry.totp?.secret ?? '',
+    entry.notes.trim(),
+    ...(entry.passkeys ?? []).map((p) => p.credentialId).sort(),
+    ...entry.customFields.map((f) => `${f.name}=${f.value}`),
+  ];
+  return content.some(Boolean) ? [`copy:${JSON.stringify(content)}`] : [];
+}
+
+/** The other live entries that share a site with `entry`, newest change first. */
+export function sameSiteEntries(entry: VaultEntry, entries: readonly VaultEntry[]): VaultEntry[] {
+  const sites = new Set(accountSites(entry));
+  return entries.filter((e) => e.id !== entry.id && !e.deletedAt && accountSites(e).some((s) => sites.has(s))).sort(byNewest);
+}
+
+/**
+ * Sites where at least one entry carries no account name at all, each with every live entry of that
+ * site. These may or may not be one account, so they are for the user to choose from.
+ */
+export function findPossibleDuplicates(entries: readonly VaultEntry[]): VaultEntry[][] {
+  const bySite = new Map<string, VaultEntry[]>();
+  for (const e of entries) {
+    if (e.deletedAt) continue;
+    for (const site of accountSites(e)) bySite.set(site, [...(bySite.get(site) ?? []), e]);
+  }
+  // Sites whose entries are all one login already are left to findDuplicateGroups
+  const known = findDuplicateGroups(entries).map((g) => new Set(g.map((e) => e.id)));
+  const seen = new Set<string>();
+  return [...bySite.values()]
+    .filter((g) => g.length > 1 && g.some((e) => accountNames(e).length === 0) && !known.some((k) => g.every((e) => k.has(e.id))))
+    .map((g) => [...g].sort(byNewest))
+    .filter((g) => {
+      const key = g.map((e) => e.id).join();
+      return !seen.has(key) && !!seen.add(key);
+    })
+    .sort((a, b) => a[0]!.title.localeCompare(b[0]!.title) || a[0]!.id.localeCompare(b[0]!.id));
+}
+
+/** The site itself tells these apart: they hold passkeys for one site with different user ids. */
+export function haveDifferentPasskeyUsers(entries: readonly Pick<VaultEntry, 'passkeys'>[]): boolean {
+  const user = new Map<string, string>();
+  for (const p of entries.flatMap((e) => e.passkeys ?? [])) {
+    if ((user.get(p.rpId) ?? p.userHandle) !== p.userHandle) return true;
+    user.set(p.rpId, p.userHandle);
+  }
+  return false;
+}
+
+/** The account an entry shows to the user, '' when nothing in it names one. */
+export function accountLabel(entry: Pick<VaultEntry, 'username' | 'email' | 'passkeys'>): string {
+  return entry.username || entry.email || entry.passkeys?.find((p) => p.userName)?.userName || '';
+}
+
+/**
+ * What to tick beforehand in a group from findPossibleDuplicates: the unnamed entries and the site's
+ * only named one, unless the site tells them apart.
+ */
+export function likelySame(group: readonly VaultEntry[]): VaultEntry[] {
+  const named = group.filter((e) => accountNames(e).length > 0);
+  const pick = named.length === 1 ? [...group] : group.filter((e) => !named.includes(e));
+  return pick.length > 1 && !haveDifferentPasskeyUsers(pick) ? pick : [];
+}
+
+/** Runs a find function on each vault by itself: entries of different vaults are never merged. */
+export function findInEachVault(
+  find: (entries: readonly VaultEntry[]) => VaultEntry[][],
+  entries: readonly VaultEntry[],
+  vaultOf: (id: UUID) => string | undefined,
+): VaultEntry[][] {
+  const byVault = new Map<string, VaultEntry[]>();
+  for (const e of entries) byVault.set(vaultOf(e.id) ?? '', [...(byVault.get(vaultOf(e.id) ?? '') ?? []), e]);
+  return [...byVault.values()].flatMap((list) => find(list));
+}
+
+/** Which entry to keep unless the user says otherwise: one with an account name, then a password, then the newest. */
+export function suggestedKeep(entries: readonly VaultEntry[]): VaultEntry | undefined {
+  const rank = (e: VaultEntry): number => (accountNames(e).length > 0 ? 2 : 0) + (e.password ? 1 : 0);
+  return [...entries].sort((a, b) => rank(b) - rank(a) || byNewest(a, b))[0];
+}
+
 /**
  * Groups of live (not trashed) entries that hold the same login. Each group has two or more
  * entries, newest change first; groups come in a stable order (by the newest entry's title).
@@ -46,9 +154,9 @@ export function findDuplicateGroups(entries: readonly VaultEntry[]): VaultEntry[
   };
   const owner = new Map<string, number>();
   live.forEach((e, i) => {
-    for (const site of entrySites(e)) {
-      for (const id of entryIdentities(e)) {
-        const key = `${site}\u0000${id}`;
+    for (const place of places(e)) {
+      for (const mark of marks(e)) {
+        const key = `${place}\u0000${mark}`;
         const j = owner.get(key);
         if (j === undefined) owner.set(key, i);
         else parent[find(i)] = find(j);

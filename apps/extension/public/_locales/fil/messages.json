@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "Pagsamahin ang $1 entry?"
   },
+  "dupMaybeTitle": {
+    "message": "Posibleng iisang account ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "Para sa iisang site ang mga entry na ito, pero hindi tiyak kung iisang account ang mga ito. Lagyan lang ng tsek ang magkakasama."
+  },
+  "dupDifferentPasskeys": {
+    "message": "Magkakaibang user ng site na ito ang may-ari ng mga passkey sa mga entry na ito. Pagsamahin lang kung sigurado ka."
+  },
   "dupConfirmMessage": {
     "message": "Mapupunta ang lahat sa “$1”. Mapupunta sa trash ang ibang entry, kung saan maibabalik mo ang mga ito."
   },

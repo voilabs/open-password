@@ -56,12 +56,15 @@ function Themed() {
           <Stack.Screen name="master" options={{ title: t('changeMaster') }} />
           <Stack.Screen name="link-device" options={{ title: t('linkTitle') }} />
           <Stack.Screen name="trash" options={{ title: t('trash') }} />
-          <Stack.Screen name="scan" options={{ presentation: 'modal', title: t('scanQr') }} />
           <Stack.Screen name="vaults" options={{ title: t('vaultsTitle') }} />
           <Stack.Screen name="empty" options={{ presentation: 'modal', title: t('emptyVaultTitle') }} />
           <Stack.Screen name="language" options={{ title: t('language') }} />
           <Stack.Screen name="autofill" options={{ title: t('autofillTitle') }} />
           <Stack.Screen name="unlock-vault" options={{ presentation: 'modal', title: t('unlock') }} />
+        </Stack.Protected>
+        {/* Also during setup: "I have a link code" scans one before there is a vault to unlock */}
+        <Stack.Protected guard={unlocked || status === 'setup'}>
+          <Stack.Screen name="scan" options={{ presentation: 'modal', title: t('scanQr') }} />
         </Stack.Protected>
         <Stack.Screen name="index" options={{ headerShown: false }} />
       </Stack>

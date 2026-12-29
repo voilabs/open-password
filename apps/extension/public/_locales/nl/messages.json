@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "$1 items samenvoegen?"
   },
+  "dupMaybeTitle": {
+    "message": "Mogelijk hetzelfde account ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "Deze items horen bij dezelfde site, maar het is niet zeker dat het hetzelfde account is. Vink alleen aan wat bij elkaar hoort."
+  },
+  "dupDifferentPasskeys": {
+    "message": "De passkeys in deze items horen bij verschillende gebruikers van deze site. Voeg ze alleen samen als je het zeker weet."
+  },
   "dupConfirmMessage": {
     "message": "Alles komt in “$1”. De andere items gaan naar de prullenbak, waar je ze kunt herstellen."
   },

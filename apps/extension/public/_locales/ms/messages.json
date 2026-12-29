@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "Gabungkan $1 entri?"
   },
+  "dupMaybeTitle": {
+    "message": "Mungkin akaun yang sama ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "Entri ini untuk tapak yang sama, tetapi belum pasti akaunnya sama. Tandakan hanya yang tergolong dalam akaun yang sama."
+  },
+  "dupDifferentPasskeys": {
+    "message": "Kunci laluan dalam entri ini milik pengguna berbeza di tapak ini. Gabungkan hanya jika anda pasti."
+  },
   "dupConfirmMessage": {
     "message": "Semuanya dikumpulkan dalam “$1”. Entri lain dipindahkan ke tong sampah, dan boleh dipulihkan dari situ."
   },

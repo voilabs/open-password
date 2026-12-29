@@ -33,6 +33,10 @@ Detection runs locally in the page. No page content or credential is sent to an 
 - **Addresses:** each login can match by domain, host, origin, address prefix or exact address. Sites that imitate a saved domain show a warning instead of an account.
 - **Messages** (`src/background/sender.ts`, `src/shared/message-schema.ts`): every message from a page is checked for sender, tab, frame, origin and shape. Captured credentials stay in memory, expire after a few minutes and are dropped when the vault locks.
 
+## Merging duplicate entries
+
+**Security → Duplicate logins** groups entries of one vault that hold the same account: the same user name or e-mail on one site, the same account name in a passkey, or an exact copy. Entries without any account name are listed separately, and you tick the ones that belong together. **Merge** in an entry's menu does the same for any entries of one site. The kept entry gets every password, passkey, 2FA code and note; the others go to the trash.
+
 ## Tests
 
 ```sh

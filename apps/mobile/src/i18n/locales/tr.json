@@ -206,5 +206,18 @@
   "autofillNeedsAndroid12": "Android 12 veya üstü gerekir.",
   "privacyPolicy": "Gizlilik politikası",
   "siteIcons": "Site ikonlarını indir",
-  "siteIconsDesc": "Her site için bir kez, doğrudan siteden, çerez olmadan. Kasada şifreli durur."
+  "siteIconsDesc": "Her site için bir kez, doğrudan siteden, çerez olmadan. Kasada şifreli durur.",
+  "cameraNeeded": "QR kodunu taramak için kameraya izin verin.",
+  "openSettings": "Ayarları aç",
+  "dupTitle": "Yinelenen girişler ({{p1}})",
+  "dupDescription": "Bu kayıtlar aynı hesaba ait. Birleştirince tek kayıt kalır; tüm şifreler, passkey'ler, 2FA kodları ve notlar korunur, eski şifreler şifre geçmişine geçer, diğer kayıtlar çöp kutusuna taşınır.",
+  "dupMaybeTitle": "Aynı hesap olabilir ({{p1}})",
+  "dupMaybeDescription": "Bu kayıtlar aynı siteye ait, ama aynı hesap oldukları kesin değil. Yalnızca birbirine ait olanları işaretleyin.",
+  "dupDifferentPasskeys": "Bu kayıtlardaki passkey'ler sitede farklı kullanıcılara ait. Yalnızca eminseniz birleştirin.",
+  "dupKeepLabel": "Bu kayıt kalsın",
+  "dupMerge": "Birleştir",
+  "dupConfirmTitle": "{{p1}} kayıt birleştirilsin mi?",
+  "dupConfirmMessage": "Her şey “{{p1}}” kaydında toplanır. Diğer kayıtlar çöp kutusuna taşınır; oradan geri yükleyebilirsiniz.",
+  "inlineNoUsername": "(kullanıcı adı yok)",
+  "inlinePasskeyCount": "Passkey: {{p1}}"
 }

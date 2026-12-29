@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "合并 $1 个条目？"
   },
+  "dupMaybeTitle": {
+    "message": "可能是同一账号 ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "这些条目属于同一网站，但不能确定是同一账号。请只勾选属于同一账号的条目。"
+  },
+  "dupDifferentPasskeys": {
+    "message": "这些条目中的通行密钥属于该网站的不同用户。请仅在确定时合并。"
+  },
   "dupConfirmMessage": {
     "message": "所有内容将合并到“$1”。其他条目会移到回收站，可从那里恢复。"
   },

@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "Združim vnose ($1)?"
   },
+  "dupMaybeTitle": {
+    "message": "Morda isti račun ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "Ti vnosi so za isto spletno mesto, vendar ni gotovo, da gre za isti račun. Označite samo tiste, ki spadajo skupaj."
+  },
+  "dupDifferentPasskeys": {
+    "message": "Ključi za dostop v teh vnosih pripadajo različnim uporabnikom tega mesta. Združite jih le, če ste prepričani."
+  },
   "dupConfirmMessage": {
     "message": "Vse se združi v »$1«. Ostali vnosi gredo v koš, od koder jih lahko obnovite."
   },

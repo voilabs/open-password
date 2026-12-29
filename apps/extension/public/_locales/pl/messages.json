@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "Scalić wpisy ($1)?"
   },
+  "dupMaybeTitle": {
+    "message": "Możliwe, że to samo konto ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "Te wpisy dotyczą tej samej witryny, ale nie ma pewności, że to samo konto. Zaznacz tylko te, które należą do siebie."
+  },
+  "dupDifferentPasskeys": {
+    "message": "Klucze dostępu w tych wpisach należą do różnych użytkowników tej witryny. Scal je tylko, jeśli masz pewność."
+  },
   "dupConfirmMessage": {
     "message": "Wszystko trafi do „$1”. Pozostałe wpisy przejdą do kosza, skąd można je przywrócić."
   },

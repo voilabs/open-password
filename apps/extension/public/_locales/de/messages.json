@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "$1 Einträge zusammenführen?"
   },
+  "dupMaybeTitle": {
+    "message": "Möglicherweise dasselbe Konto ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "Diese Einträge gehören zur selben Website, aber es ist nicht sicher, dass es dasselbe Konto ist. Wähle nur die aus, die zusammengehören."
+  },
+  "dupDifferentPasskeys": {
+    "message": "Die Passkeys in diesen Einträgen gehören zu verschiedenen Nutzern dieser Website. Führe sie nur zusammen, wenn du sicher bist."
+  },
   "dupConfirmMessage": {
     "message": "Alles wird in „$1“ zusammengeführt. Die anderen Einträge kommen in den Papierkorb und lassen sich dort wiederherstellen."
   },

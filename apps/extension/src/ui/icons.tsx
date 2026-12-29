@@ -124,6 +124,11 @@ export const IconShield = (p: P) => (
     <path d="M12 3 4 6v6c0 5 3.4 8.3 8 9 4.6-.7 8-4 8-9V6l-8-3Z" />
   </Base>
 );
+export const IconMerge = (p: P) => (
+  <Base {...p}>
+    <path d="M6 4v4a4 4 0 0 0 4 4h4a4 4 0 0 1 4 4v4M18 4v4a4 4 0 0 1-4 4M15 17l3 3 3-3" />
+  </Base>
+);
 export const IconMore = (p: P) => (
   <Base {...p} strokeWidth={2.6}>
     <path d="M5 12h.01M12 12h.01M19 12h.01" />

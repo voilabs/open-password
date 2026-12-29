@@ -1292,6 +1292,15 @@
   "dupConfirmTitle": {
     "message": "Összevon $1 elemet?"
   },
+  "dupMaybeTitle": {
+    "message": "Lehet, hogy ugyanaz a fiók ($1)"
+  },
+  "dupMaybeDescription": {
+    "message": "Ezek a bejegyzések ugyanahhoz a webhelyhez tartoznak, de nem biztos, hogy ugyanaz a fiók. Csak az összetartozókat jelölje be."
+  },
+  "dupDifferentPasskeys": {
+    "message": "A bejegyzésekben lévő azonosítókulcsok a webhely különböző felhasználóihoz tartoznak. Csak akkor egyesítse őket, ha biztos benne."
+  },
   "dupConfirmMessage": {
     "message": "Minden a(z) „$1” elembe kerül. A többi elem a kukába kerül, ahonnan visszaállítható."
   },
