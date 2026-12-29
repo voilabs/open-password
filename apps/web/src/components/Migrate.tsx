@@ -46,7 +46,7 @@ function Transfer({ s, labels }: { s: Source; labels: Record<string, string> }) 
           />
         </div>
         <div className="flex flex-col items-center gap-3">
-          <span className={`${tile} bg-accent`}><img src="/logo.png" alt="" aria-hidden="true" width={52} height={52} className="size-13 rounded-[14px]" /></span>
+          <span className={tile}><img src="/logo.png" alt="" aria-hidden="true" width={52} height={52} className="size-13" /></span>
           <span className="font-mono text-[0.75rem] text-muted">{labels.to}</span>
         </div>
       </div>

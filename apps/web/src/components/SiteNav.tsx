@@ -629,14 +629,14 @@ export function SiteNav({
               href={home}
               tabIndex={-1}
               aria-hidden="true"
-              className="shrink-0 rounded-xl no-underline"
+              className="shrink-0 rounded-full no-underline"
             >
               <img
                 src="/logo.png"
                 alt=""
                 width={40}
                 height={40}
-                className="size-10 rounded-[11px]"
+                className="size-10"
               />
             </a>
             <a

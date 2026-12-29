@@ -26,7 +26,7 @@ const softShadow: ViewStyle = {};
 // eslint-disable-next-line @typescript-eslint/no-require-imports
 const logo = require('../../assets/logo.png');
 export function Logo({ size = 32 }: { size?: number }) {
-  return <Image source={logo} style={{ width: size, height: size, borderRadius: size * 0.22 }} contentFit="contain" />;
+  return <Image source={logo} style={{ width: size, height: size }} contentFit="contain" />;
 }
 
 export function Screen({ children, scroll = true, edges }: { children: React.ReactNode; scroll?: boolean; edges?: ('top' | 'bottom')[] }) {

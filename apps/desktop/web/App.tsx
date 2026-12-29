@@ -1099,7 +1099,7 @@ function Avatar({ title, url, icon, big }: { title: string; url?: string | undef
   return <span className={`avatar ${big ? 'big' : ''}`}>{ch}</span>;
 }
 
-// Canonical brand artwork, copied from apps/web/public/logo.png for offline packaging.
+// The website's logo, rendered by scripts/gen-logo.mjs. The white tile is only for the app icon.
 export function Logo({ size }: { size: number }) {
   return <img className="brand-logo" src={brandLogo} width={size} height={size} alt="" aria-hidden="true" draggable={false} />;
 }

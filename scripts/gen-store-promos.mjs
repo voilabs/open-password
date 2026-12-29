@@ -13,11 +13,11 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { transformSync } from 'esbuild';
+import { logoSvg } from './logo.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const out = join(root, 'docs/store/chrome-web-store');
 const fonts = pathToFileURL(join(root, 'apps/extension/src/ui/fonts')).href;
-const icon = pathToFileURL(join(root, 'apps/extension/public/icons/icon-128.png')).href;
 
 // the pure dot-sampling half of Halftone.tsx (everything before the React component)
 const source = readFileSync(join(root, 'apps/web/src/components/Halftone.tsx'), 'utf8');
@@ -59,14 +59,14 @@ const small = `<!doctype html><html><head><meta charset="utf-8"><style>${base}
 body { width: 440px; height: 280px; background: ${C.accent}; color: ${C.accentInk}; }
 .wrap { position: absolute; left: 28px; top: 28px; right: 28px; bottom: 28px; display: flex; flex-direction: column; }
 .brand { display: flex; align-items: center; gap: 10px; }
-.brand img { width: 34px; height: 34px; border-radius: 8px; box-shadow: 0 0 0 1px oklch(86% 0.07 292 / 0.35); }
+.brand svg { width: 34px; height: 34px; }
 .brand span { font-size: 13px; opacity: .85; letter-spacing: .02em; }
 h1 { margin-top: auto; font-size: 54px; }
 p { margin-top: 12px; font-size: 16px; line-height: 1.3; color: ${C.accentMuted}; max-width: 230px; }
 </style></head><body>
 ${eye(300, 190, 6)}
 <div class="wrap">
-  <div class="brand"><img src="${icon}"><span class="mono">open source</span></div>
+  <div class="brand">${logoSvg(C.accentInk)}<span class="mono">open source</span></div>
   <h1 class="display">Open<br>Password</h1>
   <p>Free password manager. Encrypted on your device.</p>
 </div>
@@ -78,7 +78,7 @@ const marquee = `<!doctype html><html><head><meta charset="utf-8"><style>${base}
 body { width: 1400px; height: 560px; background: ${C.paper}; color: ${C.ink}; }
 .left { position: absolute; left: 72px; top: 64px; bottom: 64px; width: 720px; display: flex; flex-direction: column; }
 .brand { display: flex; align-items: center; gap: 14px; }
-.brand img { width: 48px; height: 48px; border-radius: 11px; }
+.brand svg { width: 52px; height: 52px; }
 .brand > span:not(.tag) { font-size: 22px; font-family: 'Bricolage Grotesque'; font-weight: 600; letter-spacing: -0.02em; }
 .tag { margin-left: 6px; border: 1px solid oklch(15% 0.01 286 / 0.2); padding: 6px 10px; font-family: 'JetBrains Mono', monospace; font-weight: 400; font-size: 13px; letter-spacing: 0; color: ${C.muted}; }
 h1 { margin-top: 44px; font-size: 92px; }
@@ -92,7 +92,7 @@ dd { margin: 6px 0 0; font-size: 15px; color: ${C.muted}; }
 </style></head><body>
 <div class="panel">${eye(440, 40, 151)}</div>
 <div class="left">
-  <div class="brand"><img src="${icon}"><span>Open Password</span><span class="tag mono">free · open source</span></div>
+  <div class="brand">${logoSvg(C.accent)}<span>Open Password</span><span class="tag mono">free · open source</span></div>
   <h1 class="display">Your passwords,<br>seen by no one.</h1>
   <p>A free, open-source password manager. Everything is encrypted on your device before it syncs anywhere.</p>
   <dl>${fact('AES-256', 'encrypted on device')}${fact('Zero-knowledge', 'no account, no tracking')}${fact('2FA + passkeys', 'built into autofill')}</dl>

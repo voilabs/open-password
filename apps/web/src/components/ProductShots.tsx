@@ -48,7 +48,7 @@ export function ExtensionShot() {
               <span className="size-2.5 rounded-full bg-ink/15" />
             </span>
             <span className="flex h-7 flex-1 items-center rounded-full bg-card px-4 font-mono text-[0.75rem] text-muted">accounts.google.com</span>
-            <img src="/logo.png" alt="" className="size-6 rounded-[6px]" />
+            <img src="/logo.png" alt="" className="size-6" />
           </div>
           <Shot src="extension-google.webp" w={2560} h={1240} />
         </motion.div>

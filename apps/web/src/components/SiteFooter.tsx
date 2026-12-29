@@ -26,7 +26,7 @@ export function SiteFooter() {
                 alt=""
                 width={36}
                 height={36}
-                className="size-9 rounded-[10px]"
+                className="size-9"
               />
               <span className="font-display text-[1.25rem] font-semibold tracking-[-0.022em]">
                 Open Password
