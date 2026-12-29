@@ -130,5 +130,13 @@
   "dupConfirmTitle": "Yhdistetäänkö {{p1}} kohdetta?",
   "dupConfirmMessage": "Kaikki kootaan kohteeseen ”{{p1}}”. Muut kohteet siirtyvät roskakoriin, josta voit palauttaa ne.",
   "inlineNoUsername": "(ei käyttäjänimeä)",
-  "inlinePasskeyCount": "Pääsyavaimet: {{p1}}"
+  "inlinePasskeyCount": "Pääsyavaimet: {{p1}}",
+  "dupNone": "Ei päällekkäisiä kirjautumisia.",
+  "dupSuggestions": "Yhdistämisehdotukset",
+  "dupMergeAll": "Yhdistä kaikki ({{p1}})",
+  "dupMergeAllMessage": "Muut kohteet siirtyvät roskakoriin, josta voit palauttaa ne.",
+  "dupKeepBy": "Säilytettävä kohde",
+  "dupByUsed": "Viimeksi käytetty",
+  "dupByChanged": "Viimeksi muutettu",
+  "dupNoUse": "ei tietoa tällä laitteella"
 }

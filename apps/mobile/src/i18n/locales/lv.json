@@ -130,5 +130,13 @@
   "dupConfirmTitle": "Apvienot ierakstus ({{p1}})?",
   "dupConfirmMessage": "Viss tiks apvienots ierakstā “{{p1}}”. Pārējie ieraksti nonāks atkritnē, no kurienes tos var atjaunot.",
   "inlineNoUsername": "(bez lietotājvārda)",
-  "inlinePasskeyCount": "Piekļuves atslēgas: {{p1}}"
+  "inlinePasskeyCount": "Piekļuves atslēgas: {{p1}}",
+  "dupNone": "Nav dublētu pieteikšanos.",
+  "dupSuggestions": "Apvienošanas ieteikumi",
+  "dupMergeAll": "Apvienot visu ({{p1}})",
+  "dupMergeAllMessage": "Pārējie ieraksti nonāks atkritnē, no kurienes tos var atjaunot.",
+  "dupKeepBy": "Kuru ierakstu paturēt",
+  "dupByUsed": "Pēdējoreiz lietots",
+  "dupByChanged": "Pēdējoreiz mainīts",
+  "dupNoUse": "šajā ierīcē nav datu"
 }

@@ -3,14 +3,16 @@
 import { useMemo } from 'react';
 import { analyzeVaultHealth } from '@core/health';
 import type { UUID, VaultEntry } from '@core/types';
+import type { LastUsed } from '@core/usage';
 import { strengthLabel, t } from '../../shared/i18n';
 import { Avatar } from '../../ui/brand';
 import { Button } from '../../ui/ui';
-import { DuplicatesPanel } from '../components/DuplicatesPanel';
+import { DuplicatesPanel, mergeSuggestions } from '../components/DuplicatesPanel';
 
 export function HealthScreen({
   entries,
   entryVault,
+  lastUsed,
   onSelect,
   onMerged,
   onClose,
@@ -18,11 +20,13 @@ export function HealthScreen({
   entries: readonly VaultEntry[];
   /** With several vaults open: entry id → vault id (duplicates are only merged within a vault). */
   entryVault?: Readonly<Record<string, string>> | undefined;
+  lastUsed: LastUsed;
   onSelect: (id: UUID) => void;
   onMerged: (id: UUID) => void;
   onClose: () => void;
 }): JSX.Element {
   const report = useMemo(() => analyzeVaultHealth(entries), [entries]);
+  const suggestions = useMemo(() => mergeSuggestions(entries, entryVault), [entries, entryVault]);
   const tone = report.score >= 80 ? 'text-ok' : report.score >= 50 ? 'text-warn' : 'text-danger';
 
   return (
@@ -41,7 +45,11 @@ export function HealthScreen({
       </div>
 
       <div className="scrollbar-thin flex-1 space-y-5 overflow-y-auto px-5 py-4">
-        <DuplicatesPanel entries={entries} entryVault={entryVault} onSelect={onSelect} onMerged={onMerged} />
+        <section className="space-y-2">
+          <h3 className="text-[13px] font-medium text-muted">{t('dupTitle', suggestions.sure.length)}</h3>
+          {suggestions.sure.length > 0 && <p className="px-1 text-[12px] leading-snug text-muted">{t('dupDescription')}</p>}
+          <DuplicatesPanel suggestions={suggestions} lastUsed={lastUsed} onSelect={onSelect} onMerged={onMerged} />
+        </section>
 
         <section className="space-y-2 border-t hairline pt-4">
           <h3 className="text-[13px] font-medium text-muted">{t('healthWeakTitle', report.weak.length)}</h3>

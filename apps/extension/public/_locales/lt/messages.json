@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "Ši svetainė tik atrodo kaip $1. Neįveskite čia savo slaptažodžio."
+  },
+  "dupSuggestions": {
+    "message": "Sujungimo pasiūlymai"
+  },
+  "dupMergeAll": {
+    "message": "Sujungti viską ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Kurį įrašą palikti"
+  },
+  "dupByUsed": {
+    "message": "Paskutinį kartą naudota"
+  },
+  "dupByChanged": {
+    "message": "Paskutinį kartą keista"
+  },
+  "dupNoUse": {
+    "message": "šiame įrenginyje duomenų nėra"
+  },
+  "dupMergeAllMessage": {
+    "message": "Kiti įrašai perkeliami į šiukšlinę, iš kurios juos galima atkurti."
   }
 }

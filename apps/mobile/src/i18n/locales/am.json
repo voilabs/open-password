@@ -130,5 +130,13 @@
   "dupConfirmTitle": "{{p1}} ግቤቶች ይዋሃዱ?",
   "dupConfirmMessage": "ሁሉም ነገር ወደ “{{p1}}” ይሰበሰባል። ሌሎቹ ግቤቶች ወደ መጣያ ይሄዳሉ፤ ከዚያ ወደነበሩበት መመለስ ይችላሉ።",
   "inlineNoUsername": "(የተጠቃሚ ስም የለም)",
-  "inlinePasskeyCount": "የይለፍ ቁልፎች: {{p1}}"
+  "inlinePasskeyCount": "የይለፍ ቁልፎች: {{p1}}",
+  "dupNone": "የተደጋገመ መግቢያ የለም።",
+  "dupSuggestions": "የማዋሃድ ጥቆማዎች",
+  "dupMergeAll": "ሁሉንም አዋህድ ({{p1}})",
+  "dupMergeAllMessage": "ሌሎቹ ግቤቶች ወደ መጣያ ይሄዳሉ፤ ከዚያ ወደነበሩበት መመለስ ይችላሉ።",
+  "dupKeepBy": "የሚቆየው ግቤት",
+  "dupByUsed": "መጨረሻ ጥቅም ላይ የዋለ",
+  "dupByChanged": "መጨረሻ የተቀየረ",
+  "dupNoUse": "በዚህ መሣሪያ ላይ መዝገብ የለም"
 }

@@ -130,5 +130,13 @@
   "dupConfirmTitle": "Gabungkan {{p1}} entri?",
   "dupConfirmMessage": "Semuanya dikumpulkan dalam “{{p1}}”. Entri lain dipindahkan ke tong sampah, dan boleh dipulihkan dari situ.",
   "inlineNoUsername": "(tiada nama pengguna)",
-  "inlinePasskeyCount": "Kunci laluan: {{p1}}"
+  "inlinePasskeyCount": "Kunci laluan: {{p1}}",
+  "dupNone": "Tiada log masuk pendua.",
+  "dupSuggestions": "Cadangan penggabungan",
+  "dupMergeAll": "Gabung semua ({{p1}})",
+  "dupMergeAllMessage": "Entri lain dipindahkan ke tong sampah, dan boleh dipulihkan dari situ.",
+  "dupKeepBy": "Entri yang dikekalkan",
+  "dupByUsed": "Kali terakhir digunakan",
+  "dupByChanged": "Kali terakhir diubah",
+  "dupNoUse": "tiada rekod pada peranti ini"
 }

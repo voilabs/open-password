@@ -56,6 +56,7 @@ const handlers: Record<string, (p: Record<string, unknown>) => unknown> = {
     trash: [],
     suggested: mockStatus === 'unlocked' ? ['1', '2'] : [],
     tab: { id: 1, url: 'https://github.com/login' },
+    lastUsed: {},
   }),
   unlock: () => ((mockStatus = 'unlocked'), st()),
   lock: () => ((mockStatus = 'locked'), st()),

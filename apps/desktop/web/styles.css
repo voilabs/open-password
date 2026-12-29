@@ -427,6 +427,9 @@ textarea.field { border-radius: var(--radius-card); }
 textarea.field.mono { font: 11px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; resize: vertical; border-radius: 14px; }
 
 /* merging entries */
+.mergebar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+.keepby { align-items: center; }
+.mergerow small + small { margin-top: 1px; }
 .mergelist { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); }
 .mergelist h3 { font-size: 20px; }
 .mergecard { display: grid; gap: 4px; grid-template-columns: minmax(0, 1fr); padding: 12px; border-radius: var(--radius-card); background: var(--card); }

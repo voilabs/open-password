@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "هذا الموقع يشبه $1 فقط. لا تُدخل كلمة مرورك هنا."
+  },
+  "dupSuggestions": {
+    "message": "اقتراحات الدمج"
+  },
+  "dupMergeAll": {
+    "message": "دمج الكل ($1)"
+  },
+  "dupKeepBy": {
+    "message": "العنصر الذي يبقى"
+  },
+  "dupByUsed": {
+    "message": "آخر استخدام"
+  },
+  "dupByChanged": {
+    "message": "آخر تغيير"
+  },
+  "dupNoUse": {
+    "message": "لا يوجد سجل على هذا الجهاز"
+  },
+  "dupMergeAllMessage": {
+    "message": "تنتقل العناصر الأخرى إلى المهملات ويمكنك استعادتها من هناك."
   }
 }

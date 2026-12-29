@@ -40,6 +40,8 @@ class OpAutofillModule : Module() {
 
     AsyncFunction("setLockFallback") { on: Boolean -> AutofillStore.setLockFallback(ctx, on) }
 
+    AsyncFunction("getUsage") { -> AutofillStore.usage(ctx) }
+
     AsyncFunction("openSettings") {
       val intent = Intent(Settings.ACTION_REQUEST_SET_AUTOFILL_SERVICE, Uri.parse("package:${ctx.packageName}"))
         .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)

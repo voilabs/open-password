@@ -130,5 +130,13 @@
   "dupConfirmTitle": "Spojiti stavke ({{p1}})?",
   "dupConfirmMessage": "Sve se spaja u „{{p1}}”. Ostale stavke idu u otpad, odakle ih možete vratiti.",
   "inlineNoUsername": "(bez korisničkog imena)",
-  "inlinePasskeyCount": "Pristupni ključevi: {{p1}}"
+  "inlinePasskeyCount": "Pristupni ključevi: {{p1}}",
+  "dupNone": "Nema dupliciranih prijava.",
+  "dupSuggestions": "Prijedlozi za spajanje",
+  "dupMergeAll": "Spoji sve ({{p1}})",
+  "dupMergeAllMessage": "Ostale stavke idu u otpad, odakle ih možete vratiti.",
+  "dupKeepBy": "Koja stavka ostaje",
+  "dupByUsed": "Zadnja upotreba",
+  "dupByChanged": "Zadnja promjena",
+  "dupNoUse": "nema zapisa na ovom uređaju"
 }

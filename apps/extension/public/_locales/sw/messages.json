@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "Tovuti hii inafanana tu na $1. Usiweke nenosiri lako hapa."
+  },
+  "dupSuggestions": {
+    "message": "Mapendekezo ya kuunganisha"
+  },
+  "dupMergeAll": {
+    "message": "Unganisha yote ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Ingizo litakalobaki"
+  },
+  "dupByUsed": {
+    "message": "Ilitumika mwisho"
+  },
+  "dupByChanged": {
+    "message": "Ilibadilishwa mwisho"
+  },
+  "dupNoUse": {
+    "message": "hakuna rekodi kwenye kifaa hiki"
+  },
+  "dupMergeAllMessage": {
+    "message": "Maingizo mengine yanaenda kwenye tupio, unapoweza kuyarejesha."
   }
 }

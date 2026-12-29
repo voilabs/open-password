@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "Tämä sivusto vain näyttää sivustolta $1. Älä kirjoita salasanaasi tähän."
+  },
+  "dupSuggestions": {
+    "message": "Yhdistämisehdotukset"
+  },
+  "dupMergeAll": {
+    "message": "Yhdistä kaikki ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Säilytettävä kohde"
+  },
+  "dupByUsed": {
+    "message": "Viimeksi käytetty"
+  },
+  "dupByChanged": {
+    "message": "Viimeksi muutettu"
+  },
+  "dupNoUse": {
+    "message": "ei tietoa tällä laitteella"
+  },
+  "dupMergeAllMessage": {
+    "message": "Muut kohteet siirtyvät roskakoriin, josta voit palauttaa ne."
   }
 }

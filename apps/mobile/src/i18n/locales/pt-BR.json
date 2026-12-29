@@ -130,5 +130,13 @@
   "dupConfirmTitle": "Mesclar {{p1}} itens?",
   "dupConfirmMessage": "Tudo vai para “{{p1}}”. Os outros itens vão para a lixeira, de onde você pode restaurá-los.",
   "inlineNoUsername": "(sem usuário)",
-  "inlinePasskeyCount": "Chaves de acesso: {{p1}}"
+  "inlinePasskeyCount": "Chaves de acesso: {{p1}}",
+  "dupNone": "Nenhum login duplicado.",
+  "dupSuggestions": "Sugestões para mesclar",
+  "dupMergeAll": "Mesclar tudo ({{p1}})",
+  "dupMergeAllMessage": "Os outros itens vão para a lixeira, de onde você pode restaurá-los.",
+  "dupKeepBy": "Qual item manter",
+  "dupByUsed": "Último uso",
+  "dupByChanged": "Última alteração",
+  "dupNoUse": "sem registro neste dispositivo"
 }

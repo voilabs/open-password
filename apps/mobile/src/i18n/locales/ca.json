@@ -130,5 +130,13 @@
   "dupConfirmTitle": "Vols combinar {{p1}} entrades?",
   "dupConfirmMessage": "Tot es reuneix a «{{p1}}». Les altres entrades van a la paperera, des d’on les pots restaurar.",
   "inlineNoUsername": "(sense nom d'usuari)",
-  "inlinePasskeyCount": "Claus d’accés: {{p1}}"
+  "inlinePasskeyCount": "Claus d’accés: {{p1}}",
+  "dupNone": "No hi ha inicis de sessió duplicats.",
+  "dupSuggestions": "Suggeriments per combinar",
+  "dupMergeAll": "Combina-ho tot ({{p1}})",
+  "dupMergeAllMessage": "Les altres entrades van a la paperera, des d’on les pots restaurar.",
+  "dupKeepBy": "Entrada que es conserva",
+  "dupByUsed": "Darrer ús",
+  "dupByChanged": "Darrer canvi",
+  "dupNoUse": "sense registre en aquest dispositiu"
 }

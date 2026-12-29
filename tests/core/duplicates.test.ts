@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { accountLabel, findDuplicateGroups, findInEachVault, findPossibleDuplicates, haveDifferentPasskeyUsers, likelySame, mergeEntries, sameSiteEntries, suggestedKeep } from '../../src/core/duplicates';
+import { accountLabel, findDuplicateGroups, findInEachVault, findPossibleDuplicates, haveDifferentPasskeyUsers, likelySame, mergeEntries, mergePlan, sameSiteEntries, suggestedKeep } from '../../src/core/duplicates';
+import { moveUse, parseUse, rememberUse } from '../../src/core/usage';
 import { EncryptedCache, MemoryStore } from '../../src/core/storage/adapter';
 import type { PasskeyCredential, UUID, VaultEntry } from '../../src/core/types';
 import { Vault, emptyEntryInput, entryMatch } from '../../src/core/vault';
@@ -114,6 +115,34 @@ describe('entries without an account name', () => {
     expect(suggestedKeep([newest, pw, named])!.id).toBe(named.id);
     const merged = mergeEntries(named, [newest, pw], '2026-10-01T00:00:00.000Z');
     expect([merged.username, merged.password, merged.passkeys?.map((p) => p.credentialId)]).toEqual(['me', 'fake', ['p1', 'p2']]);
+  });
+});
+
+describe('choosing what stays', () => {
+  const urls = ['https://example.com'];
+  const old = entry({ username: 'me', urls, password: 'old', updatedAt: '2026-01-01T00:00:00.000Z' });
+  const mid = entry({ username: 'me', urls, password: 'mid', updatedAt: '2026-02-01T00:00:00.000Z' });
+  const fresh = entry({ username: 'me', urls, password: 'fresh', updatedAt: '2026-03-01T00:00:00.000Z' });
+  const all = { ids: [old.id, mid.id, fresh.id] };
+
+  it('goes by the last use or the last change, and the user\'s own pick wins', () => {
+    const used = { [old.id]: 200, [mid.id]: 100 };
+    expect(mergePlan([fresh, mid, old], all, 'used', used)).toEqual({ keep: old, others: [mid, fresh] });
+    expect(mergePlan([old, mid, fresh], all, 'changed', used)).toEqual({ keep: fresh, others: [mid, old] });
+    expect(mergePlan([old, mid, fresh], { ...all, keep: mid.id }, 'used', used)?.keep).toBe(mid);
+    // Nothing used yet: the newest
+    expect(mergePlan([old, mid, fresh], all)?.keep).toBe(fresh);
+  });
+  it('needs two entries, and forgets a kept one that was unticked', () => {
+    expect(mergePlan([old, mid, fresh], { ids: [old.id] })).toBeUndefined();
+    expect(mergePlan([old, mid, fresh], { ids: [old.id, mid.id], keep: fresh.id })?.keep).toBe(mid);
+  });
+  it('hands the latest use to the kept entry and ignores broken records', () => {
+    const map = rememberUse(rememberUse({}, old.id, 5), mid.id, 9);
+    expect(moveUse(map, fresh.id, [old.id, mid.id])).toEqual({ [fresh.id]: 9 });
+    expect(moveUse(map, old.id, [fresh.id])).toEqual(map);
+    expect(moveUse({}, old.id, [mid.id])).toEqual({});
+    expect([parseUse('{"a":5,"b":"x","c":-1}'), parseUse('nope'), parseUse(null), parseUse('[1]')]).toEqual([{ a: 5 }, {}, {}, {}]);
   });
 });
 

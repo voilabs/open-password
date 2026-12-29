@@ -219,5 +219,13 @@
   "dupConfirmTitle": "{{p1}} kayıt birleştirilsin mi?",
   "dupConfirmMessage": "Her şey “{{p1}}” kaydında toplanır. Diğer kayıtlar çöp kutusuna taşınır; oradan geri yükleyebilirsiniz.",
   "inlineNoUsername": "(kullanıcı adı yok)",
-  "inlinePasskeyCount": "Passkey: {{p1}}"
+  "inlinePasskeyCount": "Passkey: {{p1}}",
+  "dupNone": "Yinelenen giriş yok.",
+  "dupSuggestions": "Birleştirme önerileri",
+  "dupMergeAll": "Tümünü birleştir ({{p1}})",
+  "dupMergeAllMessage": "Diğer kayıtlar çöp kutusuna taşınır; oradan geri yükleyebilirsiniz.",
+  "dupKeepBy": "Hangi kayıt kalsın",
+  "dupByUsed": "Son kullanılma",
+  "dupByChanged": "Son değişiklik",
+  "dupNoUse": "bu cihazda kaydı yok"
 }

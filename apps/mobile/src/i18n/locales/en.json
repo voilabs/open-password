@@ -219,5 +219,13 @@
   "dupConfirmTitle": "Merge {{p1}} entries?",
   "dupConfirmMessage": "Everything goes into “{{p1}}”. The other entries move to the trash, where you can restore them.",
   "inlineNoUsername": "(no username)",
-  "inlinePasskeyCount": "Passkeys: {{p1}}"
+  "inlinePasskeyCount": "Passkeys: {{p1}}",
+  "dupNone": "No duplicate logins.",
+  "dupSuggestions": "Merge suggestions",
+  "dupMergeAll": "Merge all ({{p1}})",
+  "dupMergeAllMessage": "The other entries move to the trash, where you can restore them.",
+  "dupKeepBy": "Which entry to keep",
+  "dupByUsed": "Last used",
+  "dupByChanged": "Last changed",
+  "dupNoUse": "no record on this device"
 }

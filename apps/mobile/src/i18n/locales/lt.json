@@ -130,5 +130,13 @@
   "dupConfirmTitle": "Sujungti įrašus ({{p1}})?",
   "dupConfirmMessage": "Viskas sujungiama į „{{p1}}“. Kiti įrašai perkeliami į šiukšlinę, iš kurios juos galima atkurti.",
   "inlineNoUsername": "(be naudotojo vardo)",
-  "inlinePasskeyCount": "Prieigos raktai: {{p1}}"
+  "inlinePasskeyCount": "Prieigos raktai: {{p1}}",
+  "dupNone": "Pasikartojančių prisijungimų nėra.",
+  "dupSuggestions": "Sujungimo pasiūlymai",
+  "dupMergeAll": "Sujungti viską ({{p1}})",
+  "dupMergeAllMessage": "Kiti įrašai perkeliami į šiukšlinę, iš kurios juos galima atkurti.",
+  "dupKeepBy": "Kurį įrašą palikti",
+  "dupByUsed": "Paskutinį kartą naudota",
+  "dupByChanged": "Paskutinį kartą keista",
+  "dupNoUse": "šiame įrenginyje duomenų nėra"
 }

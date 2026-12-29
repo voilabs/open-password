@@ -130,5 +130,13 @@
   "dupConfirmTitle": "合并 {{p1}} 个条目？",
   "dupConfirmMessage": "所有内容将合并到“{{p1}}”。其他条目会移到回收站，可从那里恢复。",
   "inlineNoUsername": "(无用户名)",
-  "inlinePasskeyCount": "通行密钥：{{p1}}"
+  "inlinePasskeyCount": "通行密钥：{{p1}}",
+  "dupNone": "没有重复的登录信息。",
+  "dupSuggestions": "合并建议",
+  "dupMergeAll": "全部合并 ({{p1}})",
+  "dupMergeAllMessage": "其他条目会移到回收站，可从那里恢复。",
+  "dupKeepBy": "保留哪个条目",
+  "dupByUsed": "上次使用",
+  "dupByChanged": "上次更改",
+  "dupNoUse": "此设备上无记录"
 }

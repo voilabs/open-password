@@ -8,6 +8,7 @@ import { IconChevronDown, IconClock, IconInbox, IconLock, IconPlus, IconSearch, 
 import { useSession } from '../../lib/session';
 import { useT } from '../../lib/i18n';
 import { useTheme } from '../../lib/theme';
+import { markUsed } from '../../lib/usage';
 import { copySecret } from '../../lib/clipboard';
 
 type Filter = 'all' | 'fav' | 'totp';
@@ -98,7 +99,11 @@ export default function VaultList() {
         renderItem={({ item, index }) => (
           <Pressable
             onPress={() => router.push({ pathname: '/entry/[id]', params: { id: item.id } })}
-            onLongPress={() => item.password && copySecret(item.password, settings.clipboardClearSeconds, t('copied'))}
+            onLongPress={() => {
+              if (!item.password) return;
+              void copySecret(item.password, settings.clipboardClearSeconds, t('copied'));
+              void markUsed(item.id);
+            }}
             style={({ pressed }) => ({
               flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 10, paddingHorizontal: 16,
               backgroundColor: pressed ? c.surface : c.elevated,

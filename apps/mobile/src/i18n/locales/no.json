@@ -130,5 +130,13 @@
   "dupConfirmTitle": "Slå sammen {{p1}} oppføringer?",
   "dupConfirmMessage": "Alt samles i «{{p1}}». De andre oppføringene flyttes til papirkurven, der du kan gjenopprette dem.",
   "inlineNoUsername": "(uten brukernavn)",
-  "inlinePasskeyCount": "Tilgangsnøkler: {{p1}}"
+  "inlinePasskeyCount": "Tilgangsnøkler: {{p1}}",
+  "dupNone": "Ingen dupliserte pålogginger.",
+  "dupSuggestions": "Forslag til sammenslåing",
+  "dupMergeAll": "Slå sammen alle ({{p1}})",
+  "dupMergeAllMessage": "De andre oppføringene flyttes til papirkurven, der du kan gjenopprette dem.",
+  "dupKeepBy": "Oppføring som beholdes",
+  "dupByUsed": "Sist brukt",
+  "dupByChanged": "Sist endret",
+  "dupNoUse": "ikke registrert på denne enheten"
 }

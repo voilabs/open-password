@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "Ez a webhely csak hasonlít erre: $1. Ne adja meg itt a jelszavát."
+  },
+  "dupSuggestions": {
+    "message": "Összevonási javaslatok"
+  },
+  "dupMergeAll": {
+    "message": "Összes összevonása ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Melyik elem maradjon"
+  },
+  "dupByUsed": {
+    "message": "Utolsó használat"
+  },
+  "dupByChanged": {
+    "message": "Utolsó módosítás"
+  },
+  "dupNoUse": {
+    "message": "nincs adat ezen az eszközön"
+  },
+  "dupMergeAllMessage": {
+    "message": "A többi elem a kukába kerül, ahonnan visszaállítható."
   }
 }

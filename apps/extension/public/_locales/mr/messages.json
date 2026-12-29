@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "ही साइट फक्त $1 सारखी दिसते. येथे तुमचा पासवर्ड टाकू नका."
+  },
+  "dupSuggestions": {
+    "message": "विलीन करण्याच्या सूचना"
+  },
+  "dupMergeAll": {
+    "message": "सर्व विलीन करा ($1)"
+  },
+  "dupKeepBy": {
+    "message": "कोणती नोंद ठेवायची"
+  },
+  "dupByUsed": {
+    "message": "शेवटचा वापर"
+  },
+  "dupByChanged": {
+    "message": "शेवटचा बदल"
+  },
+  "dupNoUse": {
+    "message": "या डिव्हाइसवर माहिती नाही"
+  },
+  "dupMergeAllMessage": {
+    "message": "इतर नोंदी कचरापेटीत जातील, तिथून तुम्ही त्या परत आणू शकता."
   }
 }

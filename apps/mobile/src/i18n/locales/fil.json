@@ -130,5 +130,13 @@
   "dupConfirmTitle": "Pagsamahin ang {{p1}} entry?",
   "dupConfirmMessage": "Mapupunta ang lahat sa “{{p1}}”. Mapupunta sa trash ang ibang entry, kung saan maibabalik mo ang mga ito.",
   "inlineNoUsername": "(walang username)",
-  "inlinePasskeyCount": "Mga passkey: {{p1}}"
+  "inlinePasskeyCount": "Mga passkey: {{p1}}",
+  "dupNone": "Walang dobleng login.",
+  "dupSuggestions": "Mga mungkahing pagsamahin",
+  "dupMergeAll": "Pagsamahin lahat ({{p1}})",
+  "dupMergeAllMessage": "Mapupunta sa trash ang ibang entry, kung saan maibabalik mo ang mga ito.",
+  "dupKeepBy": "Aling entry ang mananatili",
+  "dupByUsed": "Huling ginamit",
+  "dupByChanged": "Huling binago",
+  "dupNoUse": "walang tala sa device na ito"
 }

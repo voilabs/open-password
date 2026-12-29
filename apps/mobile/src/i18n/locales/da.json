@@ -130,5 +130,13 @@
   "dupConfirmTitle": "Flet {{p1}} elementer?",
   "dupConfirmMessage": "Alt samles i “{{p1}}”. De øvrige elementer flyttes til papirkurven, hvor du kan gendanne dem.",
   "inlineNoUsername": "(intet brugernavn)",
-  "inlinePasskeyCount": "Adgangsnøgler: {{p1}}"
+  "inlinePasskeyCount": "Adgangsnøgler: {{p1}}",
+  "dupNone": "Ingen dobbelte logins.",
+  "dupSuggestions": "Forslag til fletning",
+  "dupMergeAll": "Flet alle ({{p1}})",
+  "dupMergeAllMessage": "De øvrige elementer flyttes til papirkurven, hvor du kan gendanne dem.",
+  "dupKeepBy": "Element der beholdes",
+  "dupByUsed": "Sidst brugt",
+  "dupByChanged": "Sidst ændret",
+  "dupNoUse": "ingen registrering på denne enhed"
 }

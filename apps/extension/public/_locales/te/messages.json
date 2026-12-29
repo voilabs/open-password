@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "ఈ సైట్ $1 లాగా కనిపిస్తుంది అంతే. మీ పాస్‌వర్డ్‌ను ఇక్కడ నమోదు చేయకండి."
+  },
+  "dupSuggestions": {
+    "message": "విలీన సూచనలు"
+  },
+  "dupMergeAll": {
+    "message": "అన్నీ విలీనం చేయండి ($1)"
+  },
+  "dupKeepBy": {
+    "message": "ఏ ఎంట్రీని ఉంచాలి"
+  },
+  "dupByUsed": {
+    "message": "చివరి వినియోగం"
+  },
+  "dupByChanged": {
+    "message": "చివరి మార్పు"
+  },
+  "dupNoUse": {
+    "message": "ఈ పరికరంలో రికార్డు లేదు"
+  },
+  "dupMergeAllMessage": {
+    "message": "మిగతా ఎంట్రీలు ట్రాష్‌కు వెళ్తాయి, అక్కడి నుండి పునరుద్ధరించవచ్చు."
   }
 }

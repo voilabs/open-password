@@ -22,7 +22,8 @@ import type { Base64, EncryptedFile, GitHubConfig, PasskeyCredential, StorageCon
 import { parseHost, registrableDomain, stripWww, type UrlMatchMode } from '@core/url';
 import { Vault, VaultNotFoundError, WrongPasswordError, emptyEntryInput, entryMatch } from '@core/vault';
 import { attachPasskey, attachPassword, passkeyCandidates, passwordCandidates, signsInAs, type OwnedEntry } from '../shared/accounts';
-import { imitatedDomain, rankMatches, rememberUse, valuesFor, type LastUsed } from './credential-matcher';
+import { moveUse, rememberUse, type LastUsed } from '@core/usage';
+import { imitatedDomain, rankMatches, valuesFor } from './credential-matcher';
 import { LoginFlowManager } from './login-flow';
 import { verifySender, type Ctx } from './sender';
 import { SavePromptManager, type Pending, type Sender } from './save-prompt';
@@ -261,7 +262,7 @@ const K = {
   theme: 'cfg:theme',
   lastSync: 'cfg:lastSync',
   autoSubmit: 'cfg:autoSubmit',
-  lastUsed: 'cfg:lastUsed', // entry id → time of the last fill (no names, no sites)
+  lastUsed: 'cfg:lastUsed', // entry id → time of the last use (no names, no sites)
   prefs: 'cfg:prefs',
   persistedKey: 'cfg:persistedKey',
   sessionKey: 'session:key',
@@ -757,6 +758,16 @@ interface AutofillOptions {
   readonly followUp?: boolean;
 }
 
+const usage = async (): Promise<LastUsed> => (await local.get<LastUsed>(K.lastUsed)) ?? {};
+let usageWrites: Promise<unknown> = Promise.resolve();
+/** Changes the use times one after another, so that two uses at once are both kept. */
+function updateUsage(change: (now: LastUsed) => LastUsed): Promise<void> {
+  const next = usageWrites.then(async () => local.set(K.lastUsed, change(await usage())));
+  usageWrites = next.catch(() => undefined);
+  return next;
+}
+const markUsed = (id: UUID): Promise<void> => updateUsage((u) => rememberUse(u, id, Date.now()));
+
 async function autofill(tabId: number, entryId: UUID, { url: knownUrl, target, followUp = false }: AutofillOptions = {}): Promise<{ filled: boolean }> {
   await requireAnyVault();
   const entry = (await readView())?.get(entryId);
@@ -799,7 +810,7 @@ async function autofill(tabId: number, entryId: UUID, { url: knownUrl, target, f
   };
   const res = await sendTo<FillResult>(tabId, to, cmd);
   const filled = res?.filled === true;
-  if (filled) await local.set(K.lastUsed, rememberUse((await local.get<LastUsed>(K.lastUsed)) ?? {}, entryId, Date.now()));
+  if (filled) await markUsed(entryId);
   else if (awaitPassword) await flows.end(tabId);
   return { filled };
 }
@@ -824,7 +835,7 @@ const dismissedHosts = new Set<string>();
 async function rankedMatches(tabUrl: string) {
   const mode = await matchMode();
   const list = (await openVaultPairs()).flatMap(({ id, name, v }) => v.matchForUrl(tabUrl, mode).map((match) => ({ match, id, name })));
-  return rankMatches(list, tabUrl, (await local.get<LastUsed>(K.lastUsed)) ?? {});
+  return rankMatches(list, tabUrl, await usage());
 }
 
 /** The saved domain this page imitates, if any (needs an open vault). */
@@ -1297,6 +1308,7 @@ async function respondPasskey(tabId: number, p: MessageMap['inline:passkey-respo
   const allow = req.get!.allowCredentials;
   if (allow.length > 0 && !allow.some((c) => c.id === match.passkey.credentialId)) throw new Error(t('errPasskeyNotAllowed'));
   const result = await getAssertion(match.passkey, { origin: req.origin, rpId: req.rpId, challenge: req.get!.challenge });
+  await markUsed(match.entry.id);
   settlePasskey(tabId, { status: 'ok', credential: { ...result } });
   return { done: true };
 }
@@ -1363,7 +1375,7 @@ const handlers: Handlers = {
   bootstrap: async () => {
     const [st, [t]] = await Promise.all([state(), chrome.tabs.query({ active: true, lastFocusedWindow: true })]);
     const tab = t?.id !== undefined && t.url ? { id: t.id, url: t.url } : null;
-    if (st.status !== 'unlocked') return { resume: null, state: st, entries: [], trash: [], suggested: [], tab };
+    if (st.status !== 'unlocked') return { resume: null, state: st, entries: [], trash: [], suggested: [], tab, lastUsed: {} };
     const resume = await takeQrResume();
     await requireVault();
     // Tercih açıksa açık tüm kasaların kayıtları tek listede; her kaydın kasası ayrıca bildirilir.
@@ -1379,6 +1391,7 @@ const handlers: Handlers = {
       suggested,
       tab,
       entryVault,
+      lastUsed: await usage(),
     };
   },
   setup: (p) => setup(p),
@@ -1439,9 +1452,14 @@ const handlers: Handlers = {
     // Only entries of the same vault are merged (each vault is encrypted and synced on its own)
     if (!v.get(p.keepId) || p.mergeIds.length === 0 || p.mergeIds.some((id) => !v.get(id))) throw new Error(t('errMergeVaults'));
     const e = await v.merge(p.keepId, p.mergeIds);
+    await updateUsage((u) => moveUse(u, p.keepId, p.mergeIds));
     void refreshPasskeyIndex(v);
     void backgroundSync();
     return e;
+  },
+  entryUsed: async (p) => {
+    if ((await readView())?.get(p.id)) await markUsed(p.id);
+    return null;
   },
   sync: async () => {
     const r = await (await requireVault()).sync();
@@ -1630,6 +1648,7 @@ const handlers: Handlers = {
       code: generateTotp(entry.totp).code,
       submit: await autoSubmitEnabled(),
     });
+    if (res?.filled === true) await markUsed(entry.id);
     return { filled: res?.filled === true };
   },
   'content:capture': async (p, ctx) => {

@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "See sait ainult näeb välja nagu $1. Ära sisesta siia oma parooli."
+  },
+  "dupSuggestions": {
+    "message": "Ühendamise soovitused"
+  },
+  "dupMergeAll": {
+    "message": "Ühenda kõik ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Milline kirje jääb"
+  },
+  "dupByUsed": {
+    "message": "Viimati kasutatud"
+  },
+  "dupByChanged": {
+    "message": "Viimati muudetud"
+  },
+  "dupNoUse": {
+    "message": "selles seadmes kirjet pole"
+  },
+  "dupMergeAllMessage": {
+    "message": "Teised kirjed liiguvad prügikasti, kust saate need taastada."
   }
 }

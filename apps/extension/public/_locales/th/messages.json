@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "เว็บไซต์นี้เพียงดูคล้าย $1 อย่าป้อนรหัสผ่านของคุณที่นี่"
+  },
+  "dupSuggestions": {
+    "message": "คำแนะนำในการรวม"
+  },
+  "dupMergeAll": {
+    "message": "รวมทั้งหมด ($1)"
+  },
+  "dupKeepBy": {
+    "message": "รายการที่จะเก็บไว้"
+  },
+  "dupByUsed": {
+    "message": "ใช้ล่าสุด"
+  },
+  "dupByChanged": {
+    "message": "เปลี่ยนล่าสุด"
+  },
+  "dupNoUse": {
+    "message": "ไม่มีบันทึกในอุปกรณ์นี้"
+  },
+  "dupMergeAllMessage": {
+    "message": "รายการอื่นจะย้ายไปถังขยะ ซึ่งกู้คืนได้"
   }
 }

@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "Этот сайт только похож на $1. Не вводите здесь свой пароль."
+  },
+  "dupSuggestions": {
+    "message": "Предложения по объединению"
+  },
+  "dupMergeAll": {
+    "message": "Объединить всё ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Какую запись оставить"
+  },
+  "dupByUsed": {
+    "message": "Последнее использование"
+  },
+  "dupByChanged": {
+    "message": "Последнее изменение"
+  },
+  "dupNoUse": {
+    "message": "на этом устройстве нет данных"
+  },
+  "dupMergeAllMessage": {
+    "message": "Остальные записи попадут в корзину, откуда их можно восстановить."
   }
 }

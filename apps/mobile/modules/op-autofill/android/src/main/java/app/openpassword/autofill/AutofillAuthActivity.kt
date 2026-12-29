@@ -59,6 +59,7 @@ class AutofillAuthActivity : FragmentActivity() {
           null
         }
         if (secret == null) return finishWith(null)
+        AutofillStore.markUsed(this@AutofillAuthActivity, item.id)
         finishWith(dataset(item, secret))
       }
       override fun onAuthenticationError(errorCode: Int, errString: CharSequence) {

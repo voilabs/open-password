@@ -30,7 +30,8 @@ const IMPORT = [
   'detailEmail', 'editorPasskeysLabel', 'editorPasskeysHint', 'editorPasskeysEmpty', 'editorPasskeyRemove',
   'editorPasskeyRemoveMsg', 'editorPasskeyAdd',
   'settingsLanguage',
-  'dupTitle', 'dupDescription', 'dupMaybeTitle', 'dupMaybeDescription', 'dupDifferentPasskeys', 'dupKeepLabel', 'dupMerge',
+  'dupTitle', 'dupDescription', 'dupMaybeTitle', 'dupMaybeDescription', 'dupDifferentPasskeys', 'dupKeepLabel', 'dupMerge', 'dupNone',
+  'dupSuggestions', 'dupMergeAll', 'dupMergeAllMessage', 'dupKeepBy', 'dupByUsed', 'dupByChanged', 'dupNoUse',
   'dupConfirmTitle', 'dupConfirmMessage', 'inlineNoUsername', 'inlinePasskeyCount',
 ];
 

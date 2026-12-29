@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "ഈ സൈറ്റ് $1 പോലെ തോന്നിക്കുക മാത്രമാണ്. നിങ്ങളുടെ പാസ്‌വേഡ് ഇവിടെ നൽകരുത്."
+  },
+  "dupSuggestions": {
+    "message": "ലയന നിർദ്ദേശങ്ങൾ"
+  },
+  "dupMergeAll": {
+    "message": "എല്ലാം ലയിപ്പിക്കുക ($1)"
+  },
+  "dupKeepBy": {
+    "message": "ഏത് എൻട്രി നിലനിർത്തണം"
+  },
+  "dupByUsed": {
+    "message": "അവസാന ഉപയോഗം"
+  },
+  "dupByChanged": {
+    "message": "അവസാന മാറ്റം"
+  },
+  "dupNoUse": {
+    "message": "ഈ ഉപകരണത്തിൽ രേഖയില്ല"
+  },
+  "dupMergeAllMessage": {
+    "message": "മറ്റ് എൻട്രികൾ ട്രാഷിലേക്ക് പോകും, അവിടെ നിന്ന് പുനഃസ്ഥാപിക്കാം."
   }
 }

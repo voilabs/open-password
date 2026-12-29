@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "Šī vietne tikai izskatās pēc $1. Neievadiet šeit savu paroli."
+  },
+  "dupSuggestions": {
+    "message": "Apvienošanas ieteikumi"
+  },
+  "dupMergeAll": {
+    "message": "Apvienot visu ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Kuru ierakstu paturēt"
+  },
+  "dupByUsed": {
+    "message": "Pēdējoreiz lietots"
+  },
+  "dupByChanged": {
+    "message": "Pēdējoreiz mainīts"
+  },
+  "dupNoUse": {
+    "message": "šajā ierīcē nav datu"
+  },
+  "dupMergeAllMessage": {
+    "message": "Pārējie ieraksti nonāks atkritnē, no kurienes tos var atjaunot."
   }
 }

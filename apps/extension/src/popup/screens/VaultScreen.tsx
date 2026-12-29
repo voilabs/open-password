@@ -12,7 +12,7 @@ import { sameSiteEntries } from '@core/duplicates';
 import { passwordStrength } from '@core/generator';
 import { generateTotp } from '@core/totp';
 import type { UUID, VaultEntry } from '@core/types';
-import { getUILanguage, strengthLabel, t } from '../../shared/i18n';
+import { getUILanguage, relTime, strengthLabel, t } from '../../shared/i18n';
 import { send, type Bootstrap } from '../../shared/messages';
 import { Avatar } from '../../ui/brand';
 import { useConfirm } from '../../ui/confirm';
@@ -76,22 +76,12 @@ function matches(e: VaultEntry, q: string): boolean {
   return [e.title, e.username, e.email ?? '', ...e.urls, ...e.tags].some((f) => f.toLocaleLowerCase(lang).includes(q));
 }
 
-function relTime(iso: string): string {
-  const diff = (Date.parse(iso) - Date.now()) / 1000;
-  const lang = getUILanguage();
-  const rtf = new Intl.RelativeTimeFormat(lang, { numeric: 'auto' });
-  const abs = Math.abs(diff);
-  if (abs < 60) return t('relJustNow');
-  if (abs < 3600) return rtf.format(Math.round(diff / 60), 'minute');
-  if (abs < 86400) return rtf.format(Math.round(diff / 3600), 'hour');
-  if (abs < 86400 * 30) return rtf.format(Math.round(diff / 86400), 'day');
-  return new Date(iso).toLocaleDateString(lang, { day: 'numeric', month: 'long', year: 'numeric' });
-}
-
 let clipboardTimer: ReturnType<typeof setTimeout> | undefined;
 
-async function copy(text: string, clearAfterSec = 0): Promise<void> {
+/** @param used the entry whose password or 2FA code this is: counts as its last use */
+async function copy(text: string, clearAfterSec = 0, used?: UUID): Promise<void> {
   await navigator.clipboard.writeText(text);
+  if (used) void send('entryUsed', { id: used }).catch(() => undefined);
   if (clipboardTimer) clearTimeout(clipboardTimer);
   if (clearAfterSec > 0) {
     clipboardTimer = setTimeout(() => {
@@ -446,7 +436,7 @@ function Detail({
               )}
               <button
                 type="button"
-                onClick={() => void copy(entry.password, clipboardClearSeconds)}
+                onClick={() => void copy(entry.password, clipboardClearSeconds, entry.id)}
                 className="flex h-8 w-full items-center gap-2.5 px-3 transition-colors hover:bg-line/[0.07]"
               >
                 <IconCopy size={14} /> {t('detailCopyPassword')}
@@ -478,7 +468,7 @@ function Detail({
           <Row
             icon={<IconKey size={18} />}
             label={t('storagePasswordLabel')}
-            onClick={() => void copy(entry.password, clipboardClearSeconds)}
+            onClick={() => void copy(entry.password, clipboardClearSeconds, entry.id)}
             actions={
               <IconButton
                 label={reveal ? t('hide') : t('show')}
@@ -508,7 +498,7 @@ function Detail({
         {entry.totp && (
           <Row icon={<IconClock size={18} />} label={t('detailTotp')}>
             <div className="mt-0.5">
-              <TotpBadge config={entry.totp} />
+              <TotpBadge config={entry.totp} onCopied={() => void send('entryUsed', { id: entry.id }).catch(() => undefined)} />
             </div>
           </Row>
         )}
@@ -780,7 +770,7 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
       } else if (e.key === 'Enter' && selected) {
         e.preventDefault();
         if (suggestedSet.has(selected.id)) void fill(selected);
-        else void copy(selected.password, data.state.clipboardClearSeconds);
+        else void copy(selected.password, data.state.clipboardClearSeconds, selected.id);
       } else if (e.key === 'Escape' && query) {
         e.preventDefault();
         setQuery('');
@@ -811,10 +801,10 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
     const quick: MenuAction[] = [];
     if (suggestedSet.has(e.id)) quick.push({ label: t('ctxFillPage'), icon: <IconLogin size={14} />, run: () => fill(e) });
     if (e.username) quick.push({ label: t('ctxCopyUsername'), icon: <IconUser size={14} />, run: () => copy(e.username), hint: e.username });
-    if (e.password) quick.push({ label: t('detailCopyPassword'), icon: <IconCopy size={14} />, run: () => copy(e.password, data.state.clipboardClearSeconds), hint: '••••' });
+    if (e.password) quick.push({ label: t('detailCopyPassword'), icon: <IconCopy size={14} />, run: () => copy(e.password, data.state.clipboardClearSeconds, e.id), hint: '••••' });
     if (e.totp) {
       const cfg = e.totp;
-      quick.push({ label: t('ctxCopyTotp'), icon: <IconClock size={14} />, run: () => copy(generateTotp(cfg).code), hint: generateTotp(cfg).code });
+      quick.push({ label: t('ctxCopyTotp'), icon: <IconClock size={14} />, run: () => copy(generateTotp(cfg).code, 0, e.id), hint: generateTotp(cfg).code });
     }
     const url = e.urls[0];
     const more: MenuAction[] = [];
@@ -835,6 +825,7 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
         <MergeDialog
           entry={merging}
           others={mergeable(merging)}
+          lastUsed={data.lastUsed}
           onClose={() => setMerging(null)}
           onMerged={(id) => {
             setMerging(null);
@@ -1115,6 +1106,7 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
               <HealthScreen
                 entries={data.entries}
                 entryVault={data.entryVault}
+                lastUsed={data.lastUsed}
                 onSelect={(id) => setPane({ kind: 'view', id })}
                 onMerged={() => void refresh()}
                 onClose={() => setPane({ kind: 'empty' })}

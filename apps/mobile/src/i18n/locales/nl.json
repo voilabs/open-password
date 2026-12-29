@@ -130,5 +130,13 @@
   "dupConfirmTitle": "{{p1}} items samenvoegen?",
   "dupConfirmMessage": "Alles komt in “{{p1}}”. De andere items gaan naar de prullenbak, waar je ze kunt herstellen.",
   "inlineNoUsername": "(geen gebruikersnaam)",
-  "inlinePasskeyCount": "Passkeys: {{p1}}"
+  "inlinePasskeyCount": "Passkeys: {{p1}}",
+  "dupNone": "Geen dubbele aanmeldingen.",
+  "dupSuggestions": "Suggesties om samen te voegen",
+  "dupMergeAll": "Alles samenvoegen ({{p1}})",
+  "dupMergeAllMessage": "De andere items gaan naar de prullenbak, waar je ze kunt herstellen.",
+  "dupKeepBy": "Welk item blijft",
+  "dupByUsed": "Laatst gebruikt",
+  "dupByChanged": "Laatst gewijzigd",
+  "dupNoUse": "niets vastgelegd op dit apparaat"
 }

@@ -130,5 +130,13 @@
   "dupConfirmTitle": "{{p1}} एंट्री मर्ज करें?",
   "dupConfirmMessage": "सब कुछ “{{p1}}” में आ जाएगा। बाकी एंट्री ट्रैश में जाएँगी, जहाँ से आप उन्हें वापस ला सकते हैं।",
   "inlineNoUsername": "(कोई उपयोगकर्ता नाम नहीं)",
-  "inlinePasskeyCount": "पासकी: {{p1}}"
+  "inlinePasskeyCount": "पासकी: {{p1}}",
+  "dupNone": "कोई डुप्लिकेट लॉगिन नहीं।",
+  "dupSuggestions": "मर्ज करने के सुझाव",
+  "dupMergeAll": "सभी मर्ज करें ({{p1}})",
+  "dupMergeAllMessage": "बाकी एंट्री ट्रैश में जाएँगी, जहाँ से आप उन्हें वापस ला सकते हैं।",
+  "dupKeepBy": "कौन-सी एंट्री रहे",
+  "dupByUsed": "पिछला उपयोग",
+  "dupByChanged": "पिछला बदलाव",
+  "dupNoUse": "इस डिवाइस पर कोई रिकॉर्ड नहीं"
 }

@@ -130,5 +130,13 @@
   "dupConfirmTitle": "รวม {{p1}} รายการไหม",
   "dupConfirmMessage": "ทุกอย่างจะรวมอยู่ใน “{{p1}}” รายการอื่นจะย้ายไปถังขยะ ซึ่งกู้คืนได้",
   "inlineNoUsername": "(ไม่มีชื่อผู้ใช้)",
-  "inlinePasskeyCount": "พาสคีย์: {{p1}}"
+  "inlinePasskeyCount": "พาสคีย์: {{p1}}",
+  "dupNone": "ไม่มีการเข้าสู่ระบบที่ซ้ำกัน",
+  "dupSuggestions": "คำแนะนำในการรวม",
+  "dupMergeAll": "รวมทั้งหมด ({{p1}})",
+  "dupMergeAllMessage": "รายการอื่นจะย้ายไปถังขยะ ซึ่งกู้คืนได้",
+  "dupKeepBy": "รายการที่จะเก็บไว้",
+  "dupByUsed": "ใช้ล่าสุด",
+  "dupByChanged": "เปลี่ยนล่าสุด",
+  "dupNoUse": "ไม่มีบันทึกในอุปกรณ์นี้"
 }

@@ -130,5 +130,13 @@
   "dupConfirmTitle": "Juntar {{p1}} entradas?",
   "dupConfirmMessage": "Tudo fica em “{{p1}}”. As outras entradas vão para o lixo, de onde as pode restaurar.",
   "inlineNoUsername": "(sem usuário)",
-  "inlinePasskeyCount": "Chaves de acesso: {{p1}}"
+  "inlinePasskeyCount": "Chaves de acesso: {{p1}}",
+  "dupNone": "Sem inícios de sessão duplicados.",
+  "dupSuggestions": "Sugestões para juntar",
+  "dupMergeAll": "Juntar tudo ({{p1}})",
+  "dupMergeAllMessage": "As outras entradas vão para o lixo, de onde as pode restaurar.",
+  "dupKeepBy": "Que entrada manter",
+  "dupByUsed": "Última utilização",
+  "dupByChanged": "Última alteração",
+  "dupNoUse": "sem registo neste dispositivo"
 }

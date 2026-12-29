@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "Αυτός ο ιστότοπος απλώς μοιάζει με το $1. Μην εισαγάγετε τον κωδικό σας εδώ."
+  },
+  "dupSuggestions": {
+    "message": "Προτάσεις συγχώνευσης"
+  },
+  "dupMergeAll": {
+    "message": "Συγχώνευση όλων ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Ποια εγγραφή θα μείνει"
+  },
+  "dupByUsed": {
+    "message": "Τελευταία χρήση"
+  },
+  "dupByChanged": {
+    "message": "Τελευταία αλλαγή"
+  },
+  "dupNoUse": {
+    "message": "χωρίς καταγραφή σε αυτή τη συσκευή"
+  },
+  "dupMergeAllMessage": {
+    "message": "Οι άλλες εγγραφές πάνε στον κάδο, από όπου μπορείτε να τις επαναφέρετε."
   }
 }

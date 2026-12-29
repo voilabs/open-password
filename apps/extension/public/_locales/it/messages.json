@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "Questo sito somiglia soltanto a $1. Non inserire qui la tua password."
+  },
+  "dupSuggestions": {
+    "message": "Suggerimenti di unione"
+  },
+  "dupMergeAll": {
+    "message": "Unisci tutto ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Voce da mantenere"
+  },
+  "dupByUsed": {
+    "message": "Ultimo utilizzo"
+  },
+  "dupByChanged": {
+    "message": "Ultima modifica"
+  },
+  "dupNoUse": {
+    "message": "nessun dato su questo dispositivo"
+  },
+  "dupMergeAllMessage": {
+    "message": "Le altre voci vanno nel cestino, da cui puoi ripristinarle."
   }
 }

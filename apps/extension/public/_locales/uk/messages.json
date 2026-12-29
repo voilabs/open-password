@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "Цей сайт лише схожий на $1. Не вводьте тут свій пароль."
+  },
+  "dupSuggestions": {
+    "message": "Пропозиції об’єднання"
+  },
+  "dupMergeAll": {
+    "message": "Об’єднати все ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Який запис залишити"
+  },
+  "dupByUsed": {
+    "message": "Останнє використання"
+  },
+  "dupByChanged": {
+    "message": "Остання зміна"
+  },
+  "dupNoUse": {
+    "message": "на цьому пристрої немає даних"
+  },
+  "dupMergeAllMessage": {
+    "message": "Інші записи потраплять у кошик, звідки їх можна відновити."
   }
 }

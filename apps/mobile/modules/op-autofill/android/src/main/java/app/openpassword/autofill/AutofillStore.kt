@@ -62,6 +62,16 @@ object AutofillStore {
   fun lockFallback(ctx: Context): Boolean =
     ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getBoolean(PREF_LOCK_FALLBACK, false)
 
+  private const val PREF_USED = "used"
+
+  /** JSON: entry id → time of the last fill on this device (epoch ms). No names or sites. */
+  fun usage(ctx: Context): String = ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getString(PREF_USED, null) ?: "{}"
+
+  fun markUsed(ctx: Context, id: String) {
+    val all = runCatching { JSONObject(usage(ctx)) }.getOrDefault(JSONObject()).put(id, System.currentTimeMillis())
+    ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putString(PREF_USED, all.toString()).commit()
+  }
+
   fun hasKey(): Boolean = supported && keyStore().containsAlias(KEY_ALIAS)
 
   /** Yoksa üretir; açık anahtarı sıkıştırılmamış nokta (65 bayt) olarak döndürür. */
@@ -118,6 +128,7 @@ object AutofillStore {
   fun reset(ctx: Context) {
     dir(ctx).deleteRecursively()
     deleteKey()
+    ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().remove(PREF_USED).apply()
     ctx.getSharedPreferences(LINKS_PREFS, Context.MODE_PRIVATE).edit().clear().apply()
   }
 

@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "ಈ ಸೈಟ್ $1 ನಂತೆ ಕಾಣುತ್ತದೆ ಅಷ್ಟೇ. ಇಲ್ಲಿ ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ನಮೂದಿಸಬೇಡಿ."
+  },
+  "dupSuggestions": {
+    "message": "ವಿಲೀನ ಸಲಹೆಗಳು"
+  },
+  "dupMergeAll": {
+    "message": "ಎಲ್ಲವನ್ನೂ ವಿಲೀನಗೊಳಿಸಿ ($1)"
+  },
+  "dupKeepBy": {
+    "message": "ಯಾವ ನಮೂದು ಉಳಿಯಬೇಕು"
+  },
+  "dupByUsed": {
+    "message": "ಕೊನೆಯ ಬಳಕೆ"
+  },
+  "dupByChanged": {
+    "message": "ಕೊನೆಯ ಬದಲಾವಣೆ"
+  },
+  "dupNoUse": {
+    "message": "ಈ ಸಾಧನದಲ್ಲಿ ದಾಖಲೆ ಇಲ್ಲ"
+  },
+  "dupMergeAllMessage": {
+    "message": "ಉಳಿದ ನಮೂದುಗಳು ಕಸದ ಬುಟ್ಟಿಗೆ ಹೋಗುತ್ತವೆ, ಅಲ್ಲಿಂದ ಮರುಸ್ಥಾಪಿಸಬಹುದು."
   }
 }

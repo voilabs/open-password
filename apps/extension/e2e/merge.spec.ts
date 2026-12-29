@@ -14,6 +14,8 @@ async function openPopup(ext: Extension, page: Page): Promise<void> {
   });
   await page.goto(new URL('/src/popup/index.html', ext.console.url()).href);
 }
+/** The suggestion that holds an entry with this title */
+const cardOf = (page: Page, title: string) => page.locator('div.rounded-xl', { has: page.getByRole('checkbox', { name: new RegExp(title) }) }).last();
 const shot = (page: Page, name: string) => (process.env.SHOTS ? page.waitForTimeout(500).then(() => page.screenshot({ path: `${process.env.SHOTS}/${name}.png` })) : null);
 
 test('merging from the security pane: same passkey account, unnamed passkeys, exact copies', async ({ ext, page }) => {
@@ -33,7 +35,7 @@ test('merging from the security pane: same passkey account, unnamed passkeys, ex
   await expect(page.getByText('Possibly the same account (1)')).toBeVisible();
   await shot(page, 'merge-1');
 
-  const maybe = page.locator('div.rounded-xl', { has: page.getByRole('checkbox', { name: /Maybe key 1/ }) }).last();
+  const maybe = cardOf(page, 'Maybe key 1');
   await expect(maybe.getByRole('checkbox', { checked: true })).toHaveCount(3);
   await maybe.getByRole('checkbox', { name: /Maybe key 2/ }).click();
   await maybe.scrollIntoViewIfNeeded();
@@ -43,12 +45,57 @@ test('merging from the security pane: same passkey account, unnamed passkeys, ex
   await expect.poll(async () => (await ext.of('maybe.example')).map((e) => `${e.title}:${e.username}:${e.passkeys?.map((p) => p.credentialId) ?? ''}`).sort()).toEqual(['Maybe key 2::m2', 'Maybe:maybe-user:m1']);
 
   for (const title of ['Home Wi-Fi', 'Sure']) {
-    const group = page.getByRole('radiogroup').filter({ hasText: title }).locator('..');
+    const group = cardOf(page, title);
+    await expect(group.getByRole('checkbox', { checked: true })).toHaveCount(title === 'Sure' ? 2 : 3);
     await group.getByRole('button', { name: 'Merge', exact: true }).click();
     await page.getByRole('alertdialog').getByRole('button', { name: 'Merge' }).click();
     await expect.poll(async () => (await ext.entries()).filter((e) => e.title.startsWith(title)).length).toBe(1);
   }
   expect((await ext.of('sure.example'))[0]?.passkeys).toHaveLength(1);
+});
+
+test('merge suggestions in the settings: prepared, by last use or last change, all at once', async ({ ext, page }) => {
+  // Tests of one worker share a vault, and this one counts every suggestion
+  for (const e of await ext.entries()) await ext.send('deleteEntry', { id: e.id });
+  const pair = async (name: string) => {
+    const first = await ext.add(`https://${name}.example`, `${name}@test.example`, 'Fake-Old-1!', { title: `${name} old` });
+    await new Promise((r) => setTimeout(r, 5));
+    const second = await ext.add(`https://${name}.example`, `${name}@test.example`, 'Fake-New-1!', { title: `${name} new` });
+    return { first, second };
+  };
+  const [usedOne, byHand, left] = [await pair('used'), await pair('hand'), await pair('left')];
+  // As when the popup copies the password
+  await ext.send('entryUsed', { id: usedOne.first.id });
+  await ext.send('entryUsed', { id: 'not-an-entry' });
+  const { lastUsed } = await ext.send<{ lastUsed: Record<string, number> }>('bootstrap');
+  expect(lastUsed[usedOne.first.id]).toEqual(expect.any(Number));
+  expect(lastUsed).not.toHaveProperty('not-an-entry');
+
+  await page.setViewportSize({ width: 1100, height: 900 });
+  await page.goto(ext.console.url());
+  await page.getByRole('tab', { name: /^Security/ }).click();
+  const kept = (name: string) => cardOf(page, `${name} old`).getByRole('button', { pressed: true }).locator('..');
+  await expect(cardOf(page, 'used old').getByText('no record on this device')).toHaveCount(1);
+  await expect(kept('used')).toContainText('used old');
+  await expect(kept('hand')).toContainText('hand new');
+  await page.getByRole('radio', { name: 'Last changed' }).click();
+  await expect(kept('used')).toContainText('used new');
+  await page.getByRole('radio', { name: 'Last used' }).click();
+
+  await cardOf(page, 'hand old').getByRole('button', { name: 'Keep this entry' }).first().click();
+  await cardOf(page, 'hand old').getByRole('button', { name: 'Keep this entry' }).last().click();
+  const picked = (await kept('hand').textContent())!.includes('hand old') ? byHand.first : byHand.second;
+  await shot(page, 'merge-settings');
+  // An unticked group stays out of "merge all"
+  await cardOf(page, 'left old').getByRole('checkbox', { name: /left old/ }).click();
+  await page.getByRole('button', { name: 'Merge all (2)' }).click();
+  await shot(page, 'merge-settings-confirm');
+  await page.getByRole('alertdialog').getByRole('button', { name: 'Merge' }).click();
+  await expect.poll(async () => (await ext.of('used.example')).map((e) => e.id)).toEqual([usedOne.first.id]);
+  await expect.poll(async () => (await ext.of('hand.example')).map((e) => e.id)).toEqual([picked.id]);
+  expect((await ext.of('used.example'))[0]).toMatchObject({ password: 'Fake-Old-1!', passwordHistory: [{ password: 'Fake-New-1!' }] });
+  expect(await ext.of('left.example')).toHaveLength(2);
+  for (const e of [left.first, left.second]) await ext.send('deleteEntry', { id: e.id });
 });
 
 test('merging from an entry\'s menu: choose among the entries of the site', async ({ ext, page }) => {

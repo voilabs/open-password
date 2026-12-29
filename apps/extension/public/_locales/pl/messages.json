@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "Ta strona tylko wygląda jak $1. Nie wpisuj tutaj swojego hasła."
+  },
+  "dupSuggestions": {
+    "message": "Propozycje scalenia"
+  },
+  "dupMergeAll": {
+    "message": "Scal wszystko ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Który wpis zostaje"
+  },
+  "dupByUsed": {
+    "message": "Ostatnie użycie"
+  },
+  "dupByChanged": {
+    "message": "Ostatnia zmiana"
+  },
+  "dupNoUse": {
+    "message": "brak danych na tym urządzeniu"
+  },
+  "dupMergeAllMessage": {
+    "message": "Pozostałe wpisy przejdą do kosza, skąd można je przywrócić."
   }
 }

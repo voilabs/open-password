@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "Dette nettstedet ligner bare på $1. Ikke skriv inn passordet ditt her."
+  },
+  "dupSuggestions": {
+    "message": "Forslag til sammenslåing"
+  },
+  "dupMergeAll": {
+    "message": "Slå sammen alle ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Oppføring som beholdes"
+  },
+  "dupByUsed": {
+    "message": "Sist brukt"
+  },
+  "dupByChanged": {
+    "message": "Sist endret"
+  },
+  "dupNoUse": {
+    "message": "ikke registrert på denne enheten"
+  },
+  "dupMergeAllMessage": {
+    "message": "De andre oppføringene flyttes til papirkurven, der du kan gjenopprette dem."
   }
 }

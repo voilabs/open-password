@@ -130,5 +130,13 @@
   "dupConfirmTitle": "{{p1}} Einträge zusammenführen?",
   "dupConfirmMessage": "Alles wird in „{{p1}}“ zusammengeführt. Die anderen Einträge kommen in den Papierkorb und lassen sich dort wiederherstellen.",
   "inlineNoUsername": "(kein Benutzername)",
-  "inlinePasskeyCount": "Passkeys: {{p1}}"
+  "inlinePasskeyCount": "Passkeys: {{p1}}",
+  "dupNone": "Keine doppelten Anmeldungen.",
+  "dupSuggestions": "Vorschläge zum Zusammenführen",
+  "dupMergeAll": "Alle zusammenführen ({{p1}})",
+  "dupMergeAllMessage": "Die anderen Einträge kommen in den Papierkorb und lassen sich dort wiederherstellen.",
+  "dupKeepBy": "Welcher Eintrag bleibt",
+  "dupByUsed": "Zuletzt verwendet",
+  "dupByChanged": "Zuletzt geändert",
+  "dupNoUse": "auf diesem Gerät nicht erfasst"
 }

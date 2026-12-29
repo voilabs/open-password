@@ -35,7 +35,7 @@ Detection runs locally in the page. No page content or credential is sent to an 
 
 ## Merging duplicate entries
 
-**Security → Duplicate logins** groups entries of one vault that hold the same account: the same user name or e-mail on one site, the same account name in a passkey, or an exact copy. Entries without any account name are listed separately, and you tick the ones that belong together. **Merge** in an entry's menu does the same for any entries of one site. The kept entry gets every password, passkey, 2FA code and note; the others go to the trash.
+**Settings → Security → Merge suggestions** (also in the popup's **Security** pane) groups entries of one vault that hold the same account: the same user name or e-mail on one site, the same account name in a passkey, or an exact copy. Entries without any account name are listed separately. Everything is ticked in advance: untick what does not belong, and choose which entry stays by last use, by last change or by hand. **Merge all** covers only the certain groups. The last use (a fill, a passkey sign-in, or a copied password or 2FA code) is remembered on this device only, as an entry id and a time. **Merge** in an entry's menu does the same for any entries of one site. The kept entry gets every password, passkey, 2FA code and note; the others go to the trash.
 
 ## Tests
 

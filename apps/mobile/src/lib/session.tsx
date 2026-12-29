@@ -19,6 +19,7 @@ import { createLinkCode as makeLinkCode } from '@core/link';
 import i18n from '../i18n';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { OpAutofill } from '../../modules/op-autofill';
+import { forgetUsed, moveUsed } from './usage';
 import { AsyncKvStore, vaultPrefix } from './kv';
 import { disableBioKeys, enableBioKeys, forgetVaultKey, hasBioKeys, unwrapAll, wrapVaultKey } from './bioKeys';
 import {
@@ -492,6 +493,7 @@ export function SessionProvider({ children }: { children: React.ReactNode }) {
   const resetApp = useCallback(async () => {
     lock();
     await AsyncStorage.removeItem('op-af-pub');
+    await forgetUsed();
     await OpAutofill?.reset().catch(() => undefined);
     for (const id of slots.current.keys()) {
       await saveStorageConfig(null, id);
@@ -537,7 +539,11 @@ export function SessionProvider({ children }: { children: React.ReactNode }) {
         return created;
       },
       trashEntry: (id) => mutate(ownerOf(id), (v) => v.trash(id)).then(() => undefined),
-      merge: (keepId, otherIds) => mutate(ownerOf(keepId), (v) => v.merge(keepId, otherIds)),
+      merge: (keepId, otherIds) => mutate(ownerOf(keepId), async (v) => {
+        const kept = await v.merge(keepId, otherIds);
+        await moveUsed(keepId, otherIds);
+        return kept;
+      }),
       restore: (id) => mutate(ownerOf(id), (v) => v.restore(id)).then(() => undefined),
       removeForever: (id) => mutate(ownerOf(id), (v) => v.remove(id)),
       sync: doSync,

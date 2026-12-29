@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "Acest site doar seamănă cu $1. Nu introduceți parola aici."
+  },
+  "dupSuggestions": {
+    "message": "Sugestii de îmbinare"
+  },
+  "dupMergeAll": {
+    "message": "Îmbină tot ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Ce intrare rămâne"
+  },
+  "dupByUsed": {
+    "message": "Ultima utilizare"
+  },
+  "dupByChanged": {
+    "message": "Ultima modificare"
+  },
+  "dupNoUse": {
+    "message": "nicio înregistrare pe acest dispozitiv"
+  },
+  "dupMergeAllMessage": {
+    "message": "Celelalte intrări ajung în coșul de gunoi, de unde le poți restaura."
   }
 }

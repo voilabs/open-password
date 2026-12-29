@@ -130,5 +130,13 @@
   "dupConfirmTitle": "Unire {{p1}} voci?",
   "dupConfirmMessage": "Tutto confluisce in “{{p1}}”. Le altre voci vanno nel cestino, da cui puoi ripristinarle.",
   "inlineNoUsername": "(nessun nome utente)",
-  "inlinePasskeyCount": "Passkey: {{p1}}"
+  "inlinePasskeyCount": "Passkey: {{p1}}",
+  "dupNone": "Nessun accesso duplicato.",
+  "dupSuggestions": "Suggerimenti di unione",
+  "dupMergeAll": "Unisci tutto ({{p1}})",
+  "dupMergeAllMessage": "Le altre voci vanno nel cestino, da cui puoi ripristinarle.",
+  "dupKeepBy": "Voce da mantenere",
+  "dupByUsed": "Ultimo utilizzo",
+  "dupByChanged": "Ultima modifica",
+  "dupNoUse": "nessun dato su questo dispositivo"
 }

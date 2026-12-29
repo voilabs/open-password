@@ -1,5 +1,7 @@
 /** Webview tarafı: kalıcı anahtar-değer deposu ve CORS'a takılmayan fetch. */
 import type { KeyValueStore } from '../../../src/core/storage/adapter';
+import type { UUID } from '../../../src/core/types';
+import { moveUse, parseUse, rememberUse, type LastUsed } from '../../../src/core/usage';
 import type { FetchLike } from '../../../src/core/storage/backend';
 
 const PREFIX = 'op:';
@@ -66,6 +68,12 @@ export async function autostart(on?: boolean): Promise<boolean> {
   if (on === false) await a.disable();
   return a.isEnabled();
 }
+
+/* When each login was last used on this computer: ids and times only, no names or sites. */
+const USED_KEY = 'op:pref:lastUsed';
+export const lastUsed = (): LastUsed => parseUse(localStorage.getItem(USED_KEY));
+export const markUsed = (id: UUID): void => localStorage.setItem(USED_KEY, JSON.stringify(rememberUse(lastUsed(), id, Date.now())));
+export const moveUsed = (keep: UUID, others: readonly UUID[]): void => localStorage.setItem(USED_KEY, JSON.stringify(moveUse(lastUsed(), keep, others)));
 
 const LOCK_KEY = 'op:pref:autolock';
 export const autoLockMinutes = (): number => Number(localStorage.getItem(LOCK_KEY) ?? 5);

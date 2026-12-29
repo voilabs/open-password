@@ -3,16 +3,13 @@
  * form asked for. Pure functions over decrypted entries; they never leave the background.
  */
 
-import type { UUID, VaultEntry } from '@core/types';
+import type { VaultEntry } from '@core/types';
 import { parseHost, type UrlMatchMode } from '@core/url';
+import type { LastUsed } from '@core/usage';
 import type { MatchedEntry } from '@core/vault';
 import type { FillPlan } from '../shared/messages';
 import { lookalikeOf, originOf } from '../shared/security-policy';
 import { normalize } from '../shared/text';
-
-/** When each entry was last filled: entry id → epoch ms. */
-export type LastUsed = Readonly<Record<string, number>>;
-const MAX_REMEMBERED = 500;
 
 /** How closely an entry's best URL fits the page: same address, same origin, same host, same domain. */
 function closeness(entry: Pick<VaultEntry, 'urls'>, pageUrl: string): number {
@@ -43,11 +40,6 @@ export function rankMatches<T extends { readonly match: MatchedEntry }>(list: re
     }))
     .sort((a, b) => b.exact - a.exact || b.close - a.close || b.used - a.used || a.i - b.i)
     .map((x) => x.item);
-}
-
-export function rememberUse(lastUsed: LastUsed, id: UUID, now: number): LastUsed {
-  const list = Object.entries({ ...lastUsed, [id]: now }).sort((a, b) => b[1] - a[1]);
-  return Object.fromEntries(list.slice(0, MAX_REMEMBERED));
 }
 
 /** The saved domain this page imitates, when no entry belongs to the page itself. */

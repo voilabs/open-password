@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "To spletno mesto je le podobno $1. Tukaj ne vnašajte svojega gesla."
+  },
+  "dupSuggestions": {
+    "message": "Predlogi za združitev"
+  },
+  "dupMergeAll": {
+    "message": "Združi vse ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Kateri vnos ostane"
+  },
+  "dupByUsed": {
+    "message": "Zadnja uporaba"
+  },
+  "dupByChanged": {
+    "message": "Zadnja sprememba"
+  },
+  "dupNoUse": {
+    "message": "v tej napravi ni zapisa"
+  },
+  "dupMergeAllMessage": {
+    "message": "Ostali vnosi gredo v koš, od koder jih lahko obnovite."
   }
 }

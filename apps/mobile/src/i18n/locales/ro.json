@@ -130,5 +130,13 @@
   "dupConfirmTitle": "Îmbini {{p1}} intrări?",
   "dupConfirmMessage": "Totul se adună în „{{p1}}”. Celelalte intrări ajung în coșul de gunoi, de unde le poți restaura.",
   "inlineNoUsername": "(fără nume de utilizator)",
-  "inlinePasskeyCount": "Chei de acces: {{p1}}"
+  "inlinePasskeyCount": "Chei de acces: {{p1}}",
+  "dupNone": "Nicio autentificare duplicată.",
+  "dupSuggestions": "Sugestii de îmbinare",
+  "dupMergeAll": "Îmbină tot ({{p1}})",
+  "dupMergeAllMessage": "Celelalte intrări ajung în coșul de gunoi, de unde le poți restaura.",
+  "dupKeepBy": "Ce intrare rămâne",
+  "dupByUsed": "Ultima utilizare",
+  "dupByChanged": "Ultima modificare",
+  "dupNoUse": "nicio înregistrare pe acest dispozitiv"
 }

@@ -16,6 +16,8 @@ interface NativeAutofill {
   writeVault(vaultId: string, json: string): Promise<void>;
   removeVault(vaultId: string): Promise<void>;
   reset(): Promise<void>;
+  /** JSON: entry id → when the system autofill last filled it (epoch ms). */
+  getUsage?(): Promise<string>;
   openSettings(): Promise<boolean>;
   /** Android: "biyometri yoksa ekran kilidi" tercihini servisin okuyacağı yere yazar (iOS'ta etkisiz). */
   setLockFallback(on: boolean): Promise<void>;

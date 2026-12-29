@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "این سایت فقط شبیه $1 است. گذرواژهٔ خود را اینجا وارد نکنید."
+  },
+  "dupSuggestions": {
+    "message": "پیشنهادهای ادغام"
+  },
+  "dupMergeAll": {
+    "message": "ادغام همه ($1)"
+  },
+  "dupKeepBy": {
+    "message": "کدام مورد بماند"
+  },
+  "dupByUsed": {
+    "message": "آخرین استفاده"
+  },
+  "dupByChanged": {
+    "message": "آخرین تغییر"
+  },
+  "dupNoUse": {
+    "message": "در این دستگاه ثبت نشده"
+  },
+  "dupMergeAllMessage": {
+    "message": "موارد دیگر به سطل زباله می‌روند و می‌توانید از آنجا بازیابی‌شان کنید."
   }
 }

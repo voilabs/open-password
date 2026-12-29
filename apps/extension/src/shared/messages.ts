@@ -4,6 +4,7 @@
 
 import type { SyncReport } from '@core/storage/github';
 import type { StorageConfig, StorageKind, TotpConfig, UUID, VaultEntry, VaultEntryInput } from '@core/types';
+import type { LastUsed } from '@core/usage';
 import type { MatchedEntry } from '@core/vault';
 
 export type VaultStatus = 'uninitialized' | 'locked' | 'unlocked';
@@ -136,6 +137,8 @@ export interface MessageMap {
   restoreEntry: { req: { id: UUID }; res: VaultEntry };
   /** Merges duplicate entries of one vault into `keepId`; the others go to the trash. */
   mergeEntries: { req: { keepId: UUID; mergeIds: UUID[] }; res: VaultEntry };
+  /** The popup copied this entry's password or 2FA code: remembered as its last use, on this device only. */
+  entryUsed: { req: { id: UUID }; res: null };
   sync: { req: Record<string, never>; res: SyncReport };
   setAutoLock: { req: { minutes: number }; res: StateInfo };
   setClipboardClear: { req: { seconds: number }; res: StateInfo };
@@ -318,6 +321,8 @@ export interface Bootstrap {
   readonly tab: { readonly id: number; readonly url: string } | null;
   /** Birden fazla kasa açıkken kayıt id → kasa id. */
   readonly entryVault?: Readonly<Record<string, string>>;
+  /** Entry id → when it was last used on this device (epoch ms). */
+  readonly lastUsed: LastUsed;
 }
 
 export interface InlineItem {

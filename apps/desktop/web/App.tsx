@@ -1,5 +1,5 @@
 import { TotpQr } from './TotpQr';
-import { Duplicates, MergeWith, type Merge } from './Duplicates';
+import { Duplicates, MergeWith, countSuggestions, type Merge } from './Duplicates';
 import { ScreenQrCapture } from './ScreenQrCapture';
 import { QuickSave } from './QuickSave';
 import { LinkCodeFields, LinkDevice } from './DeviceLink';
@@ -18,7 +18,7 @@ import { emptyEntryInput } from '../../../src/core/vault';
 import { parseImportFile } from '../../../src/core/transfer';
 import type { StorageConfig, VaultEntry, VaultEntryInput } from '../../../src/core/types';
 import {
-  LocalStore, autoLockMinutes, autostart, copyText, inTauri, native, nativeFetch, onViewMode, onLockRequested, pickVaultFolder,
+  LocalStore, autoLockMinutes, autostart, copyText, inTauri, markUsed, moveUsed, native, nativeFetch, onViewMode, onLockRequested, pickVaultFolder,
   appVersion, serverStatus, setServerEnabled, setServerToken, setAutoLockMinutes, setDesktopSession, windowAction, type ServerStatus, type ViewMode,
 } from './platform';
 import { useT, useI18n, tNow, LANGS, I18nProvider, type Lang, type LangPref, type T } from './i18n';
@@ -418,7 +418,7 @@ function Workspace({ engine, session, records, onLock, onRecords, onShare, syncR
   }, [session]);
 
   const after = (msg: string, next: Pane) => { bump(); setPane(next); say(msg); };
-  const merge: Merge = async (keep, others) => { await v.merge(keep.id, others.map((e) => e.id)); after(tNow('merged'), pane.kind === 'view' ? { kind: 'view', id: keep.id } : pane); };
+  const merge: Merge = async (keep, others) => { await v.merge(keep.id, others.map((e) => e.id)); moveUsed(keep.id, others.map((e) => e.id)); after(tNow('merged'), pane.kind === 'view' ? { kind: 'view', id: keep.id } : pane); };
   const currentId = pane.kind === 'view' ? pane.id : pane.kind === 'edit' ? pane.id : null;
   const current = currentId ? v.get(currentId as never) : undefined;
   const idx = records.findIndex((r) => r.id === session.record.id);
@@ -503,6 +503,8 @@ function Workspace({ engine, session, records, onLock, onRecords, onShare, syncR
         {pane.kind === 'health' && <Health entries={v.list()} onMerge={merge} onOpen={(id) => setPane({ kind: 'view', id })} />}
         {pane.kind === 'settings' && (
           <Settings
+            entries={v.list()}
+            onMerge={merge}
             onCopy={async (t) => { await copyText(t, 120_000); say('Copied'); }}
             onRemoveVault={async () => { if (confirm(`Remove "${session.record.name}" from this app? Its files in storage stay.`)) { await engine.remove(session.record.id); onLock(); await onRecords(); } }}
             onShare={onShare}
@@ -557,12 +559,12 @@ function Detail({ entry, trashed, siblings, onMerge, onEdit, onCopy, onFav, onTr
         {entry.username && <Row k={t('username')} v={entry.username} onCopy={() => onCopy(entry.username, t('username'))} />}
         {entry.email && <Row k={t('email')} v={entry.email} onCopy={() => onCopy(entry.email!, t('email'))} />}
         {entry.password && (
-          <Row k={t('password')} v={show ? entry.password : '••••••••••••'} mono onCopy={() => onCopy(entry.password, t('password'))}>
+          <Row k={t('password')} v={show ? entry.password : '••••••••••••'} mono onCopy={() => { markUsed(entry.id); onCopy(entry.password, t('password')); }}>
             <span className={`dotstr s${strength.score}`} title={strength.label} />
             <button className="iconbtn sm" onClick={() => setShow((s) => !s)} title={show ? t('hide') : t('show')}><IEye size={16} off={show} /></button>
           </Row>
         )}
-        {entry.totp && <Totp entry={entry} onCopy={(c) => onCopy(c, t('twoFaCode'))} />}
+        {entry.totp && <Totp entry={entry} onCopy={(c) => { markUsed(entry.id); onCopy(c, t('twoFaCode')); }} />}
       </div>
       {entry.totp && <TotpQr key={entry.id} config={entry.totp} />}
       {entry.urls.length > 0 && <div className="group">{entry.urls.map((u) => <Row key={u} k={t('website')} v={u} onCopy={() => onCopy(u, t('address'))} />)}</div>}
@@ -603,7 +605,7 @@ function TotpChip({ entry, onCopy }: { entry: VaultEntry; onCopy: (code: string)
   const period = entry.totp!.period ?? 30;
   const C = 2 * Math.PI * 7;
   const half = Math.ceil(c.code.length / 2);
-  const copyCode = (e: { stopPropagation: () => void; preventDefault: () => void }) => { e.stopPropagation(); e.preventDefault(); onCopy(c.code); };
+  const copyCode = (e: { stopPropagation: () => void; preventDefault: () => void }) => { e.stopPropagation(); e.preventDefault(); markUsed(entry.id); onCopy(c.code); };
   return (
     <span role="button" tabIndex={0} className={`totpchip ${c.remaining <= 5 ? 'urgent' : ''}`} title={t('copyTotp')} aria-label={t('copyTotpFor', { title: entry.title })}
       onClick={copyCode} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') copyCode(e); }}>
@@ -759,7 +761,7 @@ function Health({ entries, onMerge, onOpen }: { entries: VaultEntry[]; onMerge: 
 
 type Vaults = { records: VaultRecord[]; onAdd: () => void; onSwitch: (id: string) => void };
 
-function Settings({ onCopy, onRemoveVault, current, vaults, onShare, onImport, linkCode }: { linkCode?: (password: string) => Promise<string>; onShare?: () => Promise<void>; onCopy: (t: string) => void; onRemoveVault: () => void; current: VaultRecord; vaults: Vaults; onImport: (items: VaultEntryInput[]) => Promise<void> }) {
+function Settings({ entries, onMerge, onCopy, onRemoveVault, current, vaults, onShare, onImport, linkCode }: { entries: VaultEntry[]; onMerge: Merge; linkCode?: (password: string) => Promise<string>; onShare?: () => Promise<void>; onCopy: (t: string) => void; onRemoveVault: () => void; current: VaultRecord; vaults: Vaults; onImport: (items: VaultEntryInput[]) => Promise<void> }) {
   const { t, pref, setPref } = useI18n();
   const [st, setSt] = useState<ServerStatus | null>(null);
   const [showKey, setShowKey] = useState(false);
@@ -772,6 +774,8 @@ function Settings({ onCopy, onRemoveVault, current, vaults, onShare, onImport, l
   const [version, setVersion] = useState('');
   const [importMsg, setImportMsg] = useState('');
   const [importing, setImporting] = useState(false);
+  const [reviewing, setReviewing] = useState(false);
+  const suggestions = countSuggestions(entries);
   const fileRef = useRef<HTMLInputElement>(null);
   const importFile = (file: File | undefined) => void run(async () => {
     if (!file) return;
@@ -802,6 +806,13 @@ function Settings({ onCopy, onRemoveVault, current, vaults, onShare, onImport, l
       <div className="quick-save-help"><b>{t('quickSaveTitle')}</b><p className="muted small">{before}{keys}{after}</p>{st?.quick_save_shortcut === false && <p className="err small">{t('shortcutUnavailable')}</p>}<button className="btn ghost sm" onClick={() => void native('open_quick_save')}>{t('openQuickSave')}</button></div>
 
       <UpdateCard version={version} />
+
+      <div className="group">
+        <SetRow tile={['t-violet', <IKey />]} title={t('dupSuggestions')} sub={suggestions ? t('dupFound', { n: suggestions }) : t('dupNone')}>
+          {suggestions > 0 && <button className="btn ghost sm" aria-expanded={reviewing} onClick={() => setReviewing((r) => !r)}>{reviewing ? t('hide') : t('dupReview')}</button>}
+        </SetRow>
+      </div>
+      {reviewing && <Duplicates entries={entries} icon={entryIcon} onMerge={onMerge} />}
 
       <div className="ghead2">{t('app')}</div>
       <div className="group">
@@ -995,7 +1006,7 @@ function Mini({ session, vaults, onLock, onShare, onRemoveVault, syncState, link
   const detailEntry = sub?.kind === 'detail' ? vault.get(sub.id as never) : undefined;
   const editEntry = sub?.kind === 'edit' && sub.id ? vault.get(sub.id as never) : undefined;
   const copy = async (text: string, label: string) => { try { await copyText(text); say(t('copied', { what: label })); } catch (error) { say(errText(error)); } };
-  const merge: Merge = async (keep, others) => { await vault.merge(keep.id, others.map((e) => e.id)); setRev((n) => n + 1); if (sub) setSub({ kind: 'detail', id: keep.id }); say(t('merged')); };
+  const merge: Merge = async (keep, others) => { await vault.merge(keep.id, others.map((e) => e.id)); moveUsed(keep.id, others.map((e) => e.id)); setRev((n) => n + 1); if (sub) setSub({ kind: 'detail', id: keep.id }); say(t('merged')); };
   const tabs = [['vault', t('vault'), <IKey size={21} />], ['generator', t('generate'), <IWand size={21} />], ['security', t('security'), <IShield size={21} />], ['settings', t('settings'), <IGear size={21} />]] as const;
   const switchTab = (next: typeof tab) => {
     const order = ['vault', 'generator', 'security', 'settings'];
@@ -1048,11 +1059,11 @@ function Mini({ session, vaults, onLock, onShare, onRemoveVault, syncState, link
           </div>
         </>
       ) : (
-        <div className="rows" data-rev={rev}>{entries.map(e => <div className="quick-item" key={e.id}><button className="quick-item-open" onClick={() => openDetail(e.id)}><Avatar title={e.title} url={e.urls[0]} icon={e.icon}/><span><b>{e.title}</b><small>{e.username || e.email || e.urls[0] || t('login')}</small></span></button>{e.totp && filter !== 'trash' && <TotpChip entry={e} onCopy={(c) => void copy(c, t('twoFaCode'))} />}{e.password && filter !== 'trash' && !(filter === 'totp' && e.totp) && <button className="iconbtn" aria-label={t('copyPasswordFor', { title: e.title })} onClick={() => void copy(e.password, t('password'))}><ICopy size={17}/></button>}</div>)}{!entries.length && <p className="center-text muted">{query ? t('noMatches') : filter === 'trash' ? t('trashEmpty') : t('noItems')}</p>}</div>
+        <div className="rows" data-rev={rev}>{entries.map(e => <div className="quick-item" key={e.id}><button className="quick-item-open" onClick={() => openDetail(e.id)}><Avatar title={e.title} url={e.urls[0]} icon={e.icon}/><span><b>{e.title}</b><small>{e.username || e.email || e.urls[0] || t('login')}</small></span></button>{e.totp && filter !== 'trash' && <TotpChip entry={e} onCopy={(c) => void copy(c, t('twoFaCode'))} />}{e.password && filter !== 'trash' && !(filter === 'totp' && e.totp) && <button className="iconbtn" aria-label={t('copyPasswordFor', { title: e.title })} onClick={() => { markUsed(e.id); void copy(e.password, t('password')); }}><ICopy size={17}/></button>}</div>)}{!entries.length && <p className="center-text muted">{query ? t('noMatches') : filter === 'trash' ? t('trashEmpty') : t('noItems')}</p>}</div>
       ))}
       {tab === 'generator' && <Generator onCopy={text => void copy(text, t('password'))}/>}
       {tab === 'security' && <Health entries={all} onMerge={merge} onOpen={id => { setTab('vault'); openDetail(id); }}/>}
-      {tab === 'settings' && <Settings onImport={async (items) => { for (const it of items) await vault.add(it); setRev((r) => r + 1); }} onShare={onShare} onCopy={(text) => void copy(text, t('value'))} onRemoveVault={() => void onRemoveVault()} current={session.record} vaults={vaults} {...(linkCode ? { linkCode } : {})}/>}
+      {tab === 'settings' && <Settings entries={all} onMerge={merge} onImport={async (items) => { for (const it of items) await vault.add(it); setRev((r) => r + 1); }} onShare={onShare} onCopy={(text) => void copy(text, t('value'))} onRemoveVault={() => void onRemoveVault()} current={session.record} vaults={vaults} {...(linkCode ? { linkCode } : {})}/>}
     </div>
     <nav className="tabbar" aria-label={t('quickNav')}>{tabs.map(([id,label,icon]) => <button key={id} className={'tab ' + (tab === id ? 'on' : '')} aria-current={tab === id ? 'page' : undefined} onClick={() => switchTab(id)}>{icon}<span>{label}</span></button>)}</nav>
     {toast && <div className="toast" role="status">{toast}</div>}

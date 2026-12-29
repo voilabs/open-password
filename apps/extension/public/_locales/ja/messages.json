@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "このサイトは $1 に似せているだけです。ここにパスワードを入力しないでください。"
+  },
+  "dupSuggestions": {
+    "message": "結合の候補"
+  },
+  "dupMergeAll": {
+    "message": "すべて結合 ($1)"
+  },
+  "dupKeepBy": {
+    "message": "残す項目"
+  },
+  "dupByUsed": {
+    "message": "最終使用"
+  },
+  "dupByChanged": {
+    "message": "最終変更"
+  },
+  "dupNoUse": {
+    "message": "この端末に記録なし"
+  },
+  "dupMergeAllMessage": {
+    "message": "ほかの項目はゴミ箱に移動し、そこから復元できます。"
   }
 }

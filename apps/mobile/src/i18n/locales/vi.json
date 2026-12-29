@@ -130,5 +130,13 @@
   "dupConfirmTitle": "Gộp {{p1}} mục?",
   "dupConfirmMessage": "Mọi thứ được gộp vào “{{p1}}”. Các mục khác chuyển vào thùng rác, nơi bạn có thể khôi phục.",
   "inlineNoUsername": "(không có tên người dùng)",
-  "inlinePasskeyCount": "Khóa truy cập: {{p1}}"
+  "inlinePasskeyCount": "Khóa truy cập: {{p1}}",
+  "dupNone": "Không có thông tin đăng nhập trùng lặp.",
+  "dupSuggestions": "Gợi ý gộp",
+  "dupMergeAll": "Gộp tất cả ({{p1}})",
+  "dupMergeAllMessage": "Các mục khác chuyển vào thùng rác, nơi bạn có thể khôi phục.",
+  "dupKeepBy": "Mục được giữ lại",
+  "dupByUsed": "Dùng lần cuối",
+  "dupByChanged": "Thay đổi lần cuối",
+  "dupNoUse": "không có dữ liệu trên thiết bị này"
 }

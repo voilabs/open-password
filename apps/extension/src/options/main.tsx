@@ -61,6 +61,9 @@ function OptionsApp(): JSX.Element {
       <SettingsScreen
         state={boot.state}
         entries={boot.entries}
+        entryVault={boot.entryVault}
+        lastUsed={boot.lastUsed}
+        onMerged={load}
         onState={(st) => setBoot((b) => (b ? { ...b, state: st } : b))}
         onImported={load}
         onReset={load}

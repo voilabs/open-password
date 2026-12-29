@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "Situs ini hanya mirip $1. Jangan masukkan kata sandi Anda di sini."
+  },
+  "dupSuggestions": {
+    "message": "Saran penggabungan"
+  },
+  "dupMergeAll": {
+    "message": "Gabungkan semua ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Entri yang dipertahankan"
+  },
+  "dupByUsed": {
+    "message": "Terakhir digunakan"
+  },
+  "dupByChanged": {
+    "message": "Terakhir diubah"
+  },
+  "dupNoUse": {
+    "message": "tidak ada catatan di perangkat ini"
+  },
+  "dupMergeAllMessage": {
+    "message": "Entri lainnya dipindahkan ke sampah, tempat Anda dapat memulihkannya."
   }
 }

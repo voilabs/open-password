@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "此网站只是看起来像 $1。请勿在此输入您的密码。"
+  },
+  "dupSuggestions": {
+    "message": "合并建议"
+  },
+  "dupMergeAll": {
+    "message": "全部合并 ($1)"
+  },
+  "dupKeepBy": {
+    "message": "保留哪个条目"
+  },
+  "dupByUsed": {
+    "message": "上次使用"
+  },
+  "dupByChanged": {
+    "message": "上次更改"
+  },
+  "dupNoUse": {
+    "message": "此设备上无记录"
+  },
+  "dupMergeAllMessage": {
+    "message": "其他条目会移到回收站，可从那里恢复。"
   }
 }

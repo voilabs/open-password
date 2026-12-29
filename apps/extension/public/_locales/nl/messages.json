@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "Deze site lijkt alleen op $1. Voer hier je wachtwoord niet in."
+  },
+  "dupSuggestions": {
+    "message": "Suggesties om samen te voegen"
+  },
+  "dupMergeAll": {
+    "message": "Alles samenvoegen ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Welk item blijft"
+  },
+  "dupByUsed": {
+    "message": "Laatst gebruikt"
+  },
+  "dupByChanged": {
+    "message": "Laatst gewijzigd"
+  },
+  "dupNoUse": {
+    "message": "niets vastgelegd op dit apparaat"
+  },
+  "dupMergeAllMessage": {
+    "message": "De andere items gaan naar de prullenbak, waar je ze kunt herstellen."
   }
 }

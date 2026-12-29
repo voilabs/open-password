@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "Kamukha lang ng $1 ang site na ito. Huwag ilagay ang iyong password dito."
+  },
+  "dupSuggestions": {
+    "message": "Mga mungkahing pagsamahin"
+  },
+  "dupMergeAll": {
+    "message": "Pagsamahin lahat ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Aling entry ang mananatili"
+  },
+  "dupByUsed": {
+    "message": "Huling ginamit"
+  },
+  "dupByChanged": {
+    "message": "Huling binago"
+  },
+  "dupNoUse": {
+    "message": "walang tala sa device na ito"
+  },
+  "dupMergeAllMessage": {
+    "message": "Mapupunta sa trash ang ibang entry, kung saan maibabalik mo ang mga ito."
   }
 }

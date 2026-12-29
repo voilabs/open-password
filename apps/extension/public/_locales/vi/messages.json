@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "Trang web này chỉ trông giống $1. Đừng nhập mật khẩu của bạn ở đây."
+  },
+  "dupSuggestions": {
+    "message": "Gợi ý gộp"
+  },
+  "dupMergeAll": {
+    "message": "Gộp tất cả ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Mục được giữ lại"
+  },
+  "dupByUsed": {
+    "message": "Dùng lần cuối"
+  },
+  "dupByChanged": {
+    "message": "Thay đổi lần cuối"
+  },
+  "dupNoUse": {
+    "message": "không có dữ liệu trên thiết bị này"
+  },
+  "dupMergeAllMessage": {
+    "message": "Các mục khác chuyển vào thùng rác, nơi bạn có thể khôi phục."
   }
 }

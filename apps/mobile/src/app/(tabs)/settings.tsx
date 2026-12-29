@@ -13,6 +13,7 @@ import type { VaultEntryInput } from '@core/types';
 import { OpAutofill } from '../../../modules/op-autofill';
 import { IconChevronDown, IconClock, IconCopy, IconExternal, IconGlobe, IconInbox, IconKey, IconLock, IconNote, IconRefresh, IconSearch, IconSparkles, IconTrash, IconUser } from '../../ui/icons';
 import { NavItem, PickItem, SwitchItem } from '../../ui/SettingsRow';
+import { useMergeSuggestions } from '../../ui/MergeSuggestions';
 import { LargeTitle, Group, Label, Logo, Muted, Screen, VaultDot } from '../../ui/kit';
 import { useSession } from '../../lib/session';
 import { LANGUAGES, useT } from '../../lib/i18n';
@@ -23,6 +24,7 @@ export default function Settings() {
   const { c } = useTheme();
   const s = useSession();
   const { settings, updateSettings } = s;
+  const { sure, maybe } = useMergeSuggestions();
   const [bioAvailable, setBioAvailable] = useState(false);
   const [lockFb, setLockFb] = useState(false);
 
@@ -135,6 +137,7 @@ export default function Settings() {
       <Label>{t('security')}</Label>
       <Group>
         <NavItem Icon={IconKey} tint={P.blue} label={t('autofillTitle')} value={settings.autofill ? '✓' : undefined} onPress={() => router.push('/autofill')} />
+        <NavItem Icon={IconInbox} tint={P.indigo} label={t('dupSuggestions')} value={String(sure.length + maybe.length)} onPress={() => router.push('/duplicates')} />
         <SwitchItem Icon={IconUser} tint={P.green} label={t('biometricUnlock')} hint={bioAvailable ? undefined : t('biometricUnavailable')} value={settings.biometric} onChange={toggleBio} />
         {Platform.OS === 'android' ? (
           <SwitchItem Icon={IconLock} tint={P.gray} label={t('lockFallbackTitle')} hint={t('lockFallbackDesc')} value={lockFb} onChange={(v) => void toggleLockFb(v)} />

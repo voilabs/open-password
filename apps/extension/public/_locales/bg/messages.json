@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "Този сайт само прилича на $1. Не въвеждайте паролата си тук."
+  },
+  "dupSuggestions": {
+    "message": "Предложения за обединяване"
+  },
+  "dupMergeAll": {
+    "message": "Обединяване на всички ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Кой запис да остане"
+  },
+  "dupByUsed": {
+    "message": "Последно използване"
+  },
+  "dupByChanged": {
+    "message": "Последна промяна"
+  },
+  "dupNoUse": {
+    "message": "няма данни на това устройство"
+  },
+  "dupMergeAllMessage": {
+    "message": "Останалите записи отиват в кошчето, откъдето можете да ги възстановите."
   }
 }

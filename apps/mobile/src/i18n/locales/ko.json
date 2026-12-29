@@ -130,5 +130,13 @@
   "dupConfirmTitle": "항목 {{p1}}개를 병합할까요?",
   "dupConfirmMessage": "모든 내용이 “{{p1}}”에 모입니다. 다른 항목은 휴지통으로 이동하며 거기서 복원할 수 있습니다.",
   "inlineNoUsername": "(사용자 이름 없음)",
-  "inlinePasskeyCount": "패스키: {{p1}}"
+  "inlinePasskeyCount": "패스키: {{p1}}",
+  "dupNone": "중복 로그인이 없습니다.",
+  "dupSuggestions": "병합 제안",
+  "dupMergeAll": "모두 병합 ({{p1}})",
+  "dupMergeAllMessage": "다른 항목은 휴지통으로 이동하며 거기서 복원할 수 있습니다.",
+  "dupKeepBy": "유지할 항목",
+  "dupByUsed": "마지막 사용",
+  "dupByChanged": "마지막 변경",
+  "dupNoUse": "이 기기에 기록 없음"
 }

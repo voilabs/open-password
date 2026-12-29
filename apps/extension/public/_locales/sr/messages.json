@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "Овај сајт само личи на $1. Не уносите своју лозинку овде."
+  },
+  "dupSuggestions": {
+    "message": "Предлози за спајање"
+  },
+  "dupMergeAll": {
+    "message": "Споји све ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Која ставка остаје"
+  },
+  "dupByUsed": {
+    "message": "Последња употреба"
+  },
+  "dupByChanged": {
+    "message": "Последња промена"
+  },
+  "dupNoUse": {
+    "message": "нема записа на овом уређају"
+  },
+  "dupMergeAllMessage": {
+    "message": "Остале ставке иду у отпад, одакле их можете вратити."
   }
 }

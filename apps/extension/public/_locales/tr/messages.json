@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "Bu site yalnızca $1 sitesine benziyor. Şifrenizi buraya girmeyin."
+  },
+  "dupSuggestions": {
+    "message": "Birleştirme önerileri"
+  },
+  "dupMergeAll": {
+    "message": "Tümünü birleştir ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Hangi kayıt kalsın"
+  },
+  "dupByUsed": {
+    "message": "Son kullanılma"
+  },
+  "dupByChanged": {
+    "message": "Son değişiklik"
+  },
+  "dupNoUse": {
+    "message": "bu cihazda kaydı yok"
+  },
+  "dupMergeAllMessage": {
+    "message": "Diğer kayıtlar çöp kutusuna taşınır; oradan geri yükleyebilirsiniz."
   }
 }

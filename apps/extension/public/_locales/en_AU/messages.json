@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "This site only looks like $1. Do not enter your password here."
+  },
+  "dupSuggestions": {
+    "message": "Merge suggestions"
+  },
+  "dupMergeAll": {
+    "message": "Merge all ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Which entry to keep"
+  },
+  "dupByUsed": {
+    "message": "Last used"
+  },
+  "dupByChanged": {
+    "message": "Last changed"
+  },
+  "dupNoUse": {
+    "message": "no record on this device"
+  },
+  "dupMergeAllMessage": {
+    "message": "The other entries move to the trash, where you can restore them."
   }
 }

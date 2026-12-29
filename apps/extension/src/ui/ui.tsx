@@ -120,7 +120,7 @@ export function ErrorText({ children }: { children: ReactNode }): JSX.Element | 
 }
 
 /** Panoya kopyalar; kısa süre onay işareti gösterir. */
-export function CopyButton({ value, label, children }: { value: string; label: string; children: ReactNode }): JSX.Element {
+export function CopyButton({ value, label, onCopied, children }: { value: string; label: string; onCopied?: (() => void) | undefined; children: ReactNode }): JSX.Element {
   const [done, setDone] = useState(false);
   return (
     <IconButton
@@ -130,6 +130,7 @@ export function CopyButton({ value, label, children }: { value: string; label: s
       onClick={(e) => {
         e.stopPropagation();
         void navigator.clipboard.writeText(value).then(() => {
+          onCopied?.();
           setDone(true);
           setTimeout(() => setDone(false), 1200);
         });

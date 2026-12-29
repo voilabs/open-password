@@ -104,6 +104,7 @@ final class CredentialProviderViewController: ASCredentialProviderViewController
     unlock(item.title) { key in
       guard let sec = try? OPStore.decrypt(snap, item, key: key) else { return self.fail(.failed) }
       let user = sec.username.isEmpty ? sec.email : sec.username
+      OPUsage.mark(item.id)
       self.extensionContext.completeRequest(withSelectedCredential: ASPasswordCredential(user: user, password: sec.password))
     }
   }
@@ -121,6 +122,7 @@ final class CredentialProviderViewController: ASCredentialProviderViewController
       auth.append(contentsOf: [0, 0, 0, 0])
       guard let sig = try? signer.signature(for: auth + clientDataHash).derRepresentation else { return self.fail(.failed) }
       let cred = ASPasskeyAssertionCredential(userHandle: uh, relyingParty: rpId, signature: sig, clientDataHash: clientDataHash, authenticatorData: auth, credentialID: cid)
+      OPUsage.mark(item.id)
       self.extensionContext.completeAssertionRequest(using: cred)
     }
   }

@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "Dette websted ligner kun $1. Indtast ikke din adgangskode her."
+  },
+  "dupSuggestions": {
+    "message": "Forslag til fletning"
+  },
+  "dupMergeAll": {
+    "message": "Flet alle ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Element der beholdes"
+  },
+  "dupByUsed": {
+    "message": "Sidst brugt"
+  },
+  "dupByChanged": {
+    "message": "Sidst ændret"
+  },
+  "dupNoUse": {
+    "message": "ingen registrering på denne enhed"
+  },
+  "dupMergeAllMessage": {
+    "message": "De øvrige elementer flyttes til papirkurven, hvor du kan gendanne dem."
   }
 }

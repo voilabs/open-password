@@ -8,7 +8,7 @@ const R = 7;
 const C = 2 * Math.PI * R;
 
 /** Canlı 2FA kodu + dairesel geri sayım. */
-export function TotpBadge({ config }: { config: TotpConfig }): JSX.Element | null {
+export function TotpBadge({ config, onCopied }: { config: TotpConfig; onCopied?: () => void }): JSX.Element | null {
   const t = useTotp(config);
   if (!t) return null;
   const urgent = t.remaining <= 5;
@@ -33,7 +33,7 @@ export function TotpBadge({ config }: { config: TotpConfig }): JSX.Element | nul
         {t.code.slice(0, half)}&thinsp;{t.code.slice(half)}
       </span>
       <span className="w-5 text-[10px] tabular-nums text-muted">{tr('totpSecondsShort', t.remaining)}</span>
-      <CopyButton value={t.code} label={tr('totpCopyCode')}>
+      <CopyButton value={t.code} label={tr('totpCopyCode')} onCopied={onCopied}>
         <IconCopy size={14} />
       </CopyButton>
     </div>

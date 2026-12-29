@@ -130,5 +130,13 @@
   "dupConfirmTitle": "{{p1}} એન્ટ્રીઓ મર્જ કરીએ?",
   "dupConfirmMessage": "બધું “{{p1}}” માં ભેગું થશે. બાકીની એન્ટ્રીઓ ટ્રેશમાં જશે, જ્યાંથી તમે તેમને પાછી લાવી શકો છો.",
   "inlineNoUsername": "(વપરાશકર્તા નામ નથી)",
-  "inlinePasskeyCount": "પાસકી: {{p1}}"
+  "inlinePasskeyCount": "પાસકી: {{p1}}",
+  "dupNone": "કોઈ ડુપ્લિકેટ લૉગિન નથી.",
+  "dupSuggestions": "મર્જ કરવાના સૂચનો",
+  "dupMergeAll": "બધું મર્જ કરો ({{p1}})",
+  "dupMergeAllMessage": "બાકીની એન્ટ્રીઓ ટ્રેશમાં જશે, જ્યાંથી તમે તેમને પાછી લાવી શકો છો.",
+  "dupKeepBy": "કઈ એન્ટ્રી રાખવી",
+  "dupByUsed": "છેલ્લો ઉપયોગ",
+  "dupByChanged": "છેલ્લો ફેરફાર",
+  "dupNoUse": "આ ઉપકરણ પર કોઈ રેકોર્ડ નથી"
 }

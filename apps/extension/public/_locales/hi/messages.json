@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "यह साइट सिर्फ़ $1 जैसी दिखती है। यहाँ अपना पासवर्ड न डालें।"
+  },
+  "dupSuggestions": {
+    "message": "मर्ज करने के सुझाव"
+  },
+  "dupMergeAll": {
+    "message": "सभी मर्ज करें ($1)"
+  },
+  "dupKeepBy": {
+    "message": "कौन-सी एंट्री रहे"
+  },
+  "dupByUsed": {
+    "message": "पिछला उपयोग"
+  },
+  "dupByChanged": {
+    "message": "पिछला बदलाव"
+  },
+  "dupNoUse": {
+    "message": "इस डिवाइस पर कोई रिकॉर्ड नहीं"
+  },
+  "dupMergeAllMessage": {
+    "message": "बाकी एंट्री ट्रैश में जाएँगी, जहाँ से आप उन्हें वापस ला सकते हैं।"
   }
 }

@@ -56,6 +56,7 @@ function Themed() {
           <Stack.Screen name="master" options={{ title: t('changeMaster') }} />
           <Stack.Screen name="link-device" options={{ title: t('linkTitle') }} />
           <Stack.Screen name="trash" options={{ title: t('trash') }} />
+          <Stack.Screen name="duplicates" options={{ title: t('dupSuggestions') }} />
           <Stack.Screen name="vaults" options={{ title: t('vaultsTitle') }} />
           <Stack.Screen name="empty" options={{ presentation: 'modal', title: t('emptyVaultTitle') }} />
           <Stack.Screen name="language" options={{ title: t('language') }} />

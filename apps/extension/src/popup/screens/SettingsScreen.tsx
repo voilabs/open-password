@@ -1,11 +1,13 @@
 import { LinkDeviceCard } from '../components/DeviceLink';
 import { VaultsPanel } from '../components/VaultsPanel';
+import { DuplicatesPanel, mergeSuggestions } from '../components/DuplicatesPanel';
 import { EmptyVaultWizard } from '../components/EmptyVaultWizard';
 /** Proton Pass tarzı tam ekran, üstten sekmeli Ayarlar görünümü. */
 
-import { useEffect, useRef, useState, type FormEvent } from 'react';
+import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { exportVaultCsv, exportVaultJson, parseImportFile } from '@core/transfer';
 import type { VaultEntry } from '@core/types';
+import type { LastUsed } from '@core/usage';
 import { chosenLanguage, getUILanguage, setLanguage, t as tr } from '../../shared/i18n';
 import { send, type ExtensionPrefs, type StateInfo, type ThemePreference } from '../../shared/messages';
 import { Logo, refreshFavicons } from '../../ui/brand';
@@ -16,10 +18,22 @@ import { Button, ErrorText, Field, Input, PasswordInput, Select, type SelectOpti
 
 type SettingsTab = 'general' | 'security' | 'import' | 'export' | 'storage' | 'device';
 
-function getTabs(): ReadonlyArray<{ id: SettingsTab; label: string }> {
+function getTabs(suggested: number): ReadonlyArray<{ id: SettingsTab; label: ReactNode }> {
   return [
     { id: 'general', label: tr('settingsTabGeneral') },
-    { id: 'security', label: tr('settingsTabSecurity') },
+    {
+      id: 'security',
+      label: suggested ? (
+        <>
+          {tr('settingsTabSecurity')}
+          <span title={tr('dupSuggestions')} className="ml-1.5 rounded-full bg-line/10 px-1.5 text-[11px] tabular-nums">
+            {suggested}
+          </span>
+        </>
+      ) : (
+        tr('settingsTabSecurity')
+      ),
+    },
     { id: 'import', label: tr('settingsTabImport') },
     { id: 'export', label: tr('settingsTabExport') },
     { id: 'storage', label: tr('vaultsTitle') },
@@ -153,6 +167,9 @@ function CheckRow({
 export function SettingsScreen({
   state,
   entries,
+  entryVault,
+  lastUsed,
+  onMerged,
   onState,
   onImported,
   onReset,
@@ -161,6 +178,10 @@ export function SettingsScreen({
 }: {
   state: StateInfo;
   entries: readonly VaultEntry[];
+  /** With several vaults open: entry id → vault id. */
+  entryVault?: Readonly<Record<string, string>> | undefined;
+  lastUsed: LastUsed;
+  onMerged: () => void;
   onState: (s: StateInfo) => void;
   onImported: () => void;
   onReset: (s: StateInfo) => void;
@@ -173,6 +194,9 @@ export function SettingsScreen({
   const [info, setInfo] = useState('');
   const [busy, setBusy] = useState(false);
   const [emptyOpen, setEmptyOpen] = useState(false);
+  const suggestions = useMemo(() => mergeSuggestions(entries, entryVault), [entries, entryVault]);
+  const suggested = suggestions.sure.length + suggestions.maybe.length;
+  const tabs = useMemo(() => getTabs(suggested), [suggested]);
   const [pauseInput, setPauseInput] = useState('');
   const [commands, setCommands] = useState<chrome.commands.Command[]>([]);
   const [curPw, setCurPw] = useState('');
@@ -304,7 +328,7 @@ export function SettingsScreen({
         <Tabs<SettingsTab>
           className="mx-auto w-full max-w-[720px] gap-7 px-6 [&>button]:px-0 [&>button]:pb-3 [&>button]:text-[15px]"
           value={tab}
-          tabs={getTabs()}
+          tabs={tabs}
           onChange={(id) => {
             setTab(id);
             setErr('');
@@ -556,6 +580,9 @@ export function SettingsScreen({
 
           {tab === 'security' && (
             <>
+              <Card title={tr('dupSuggestions')} {...(suggestions.sure.length > 0 ? { subtitle: tr('dupDescription') } : {})}>
+                <DuplicatesPanel suggestions={suggestions} lastUsed={lastUsed} onMerged={onMerged} />
+              </Card>
               <Card title={tr('settingsAutoLock')}>
                 <div className="space-y-2">
                   <p className="text-[12px] text-muted">

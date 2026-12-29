@@ -130,5 +130,13 @@
   "dupConfirmTitle": "Fusionner {{p1}} entrées ?",
   "dupConfirmMessage": "Tout est regroupé dans « {{p1}} ». Les autres entrées vont dans la corbeille, d’où vous pouvez les restaurer.",
   "inlineNoUsername": "(aucun identifiant)",
-  "inlinePasskeyCount": "Clés d’accès : {{p1}}"
+  "inlinePasskeyCount": "Clés d’accès : {{p1}}",
+  "dupNone": "Aucun identifiant en double.",
+  "dupSuggestions": "Suggestions de fusion",
+  "dupMergeAll": "Tout fusionner ({{p1}})",
+  "dupMergeAllMessage": "Les autres entrées vont dans la corbeille, d’où vous pouvez les restaurer.",
+  "dupKeepBy": "Entrée à garder",
+  "dupByUsed": "Dernière utilisation",
+  "dupByChanged": "Dernière modification",
+  "dupNoUse": "aucune trace sur cet appareil"
 }

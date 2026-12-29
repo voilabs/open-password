@@ -130,5 +130,13 @@
   "dupConfirmTitle": "Sloučit položky ({{p1}})?",
   "dupConfirmMessage": "Vše se spojí do „{{p1}}“. Ostatní položky půjdou do koše, odkud je lze obnovit.",
   "inlineNoUsername": "(bez uživatelského jména)",
-  "inlinePasskeyCount": "Přístupové klíče: {{p1}}"
+  "inlinePasskeyCount": "Přístupové klíče: {{p1}}",
+  "dupNone": "Žádná duplicitní přihlášení.",
+  "dupSuggestions": "Návrhy na sloučení",
+  "dupMergeAll": "Sloučit vše ({{p1}})",
+  "dupMergeAllMessage": "Ostatní položky půjdou do koše, odkud je lze obnovit.",
+  "dupKeepBy": "Která položka zůstane",
+  "dupByUsed": "Naposledy použito",
+  "dupByChanged": "Naposledy změněno",
+  "dupNoUse": "na tomto zařízení bez záznamu"
 }

@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "এই সাইটটি শুধু দেখতে $1-এর মতো। এখানে আপনার পাসওয়ার্ড লিখবেন না।"
+  },
+  "dupSuggestions": {
+    "message": "একত্র করার পরামর্শ"
+  },
+  "dupMergeAll": {
+    "message": "সব একত্র করুন ($1)"
+  },
+  "dupKeepBy": {
+    "message": "যে এন্ট্রি থাকবে"
+  },
+  "dupByUsed": {
+    "message": "সর্বশেষ ব্যবহার"
+  },
+  "dupByChanged": {
+    "message": "সর্বশেষ পরিবর্তন"
+  },
+  "dupNoUse": {
+    "message": "এই ডিভাইসে কোনো রেকর্ড নেই"
+  },
+  "dupMergeAllMessage": {
+    "message": "অন্য এন্ট্রিগুলো ট্র্যাশে যাবে, সেখান থেকে ফিরিয়ে আনতে পারবেন।"
   }
 }

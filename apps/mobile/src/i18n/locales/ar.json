@@ -130,5 +130,13 @@
   "dupConfirmTitle": "دمج {{p1}} عناصر؟",
   "dupConfirmMessage": "سيُجمع كل شيء في «{{p1}}». تنتقل العناصر الأخرى إلى المهملات ويمكنك استعادتها من هناك.",
   "inlineNoUsername": "(بلا اسم مستخدم)",
-  "inlinePasskeyCount": "مفاتيح المرور: {{p1}}"
+  "inlinePasskeyCount": "مفاتيح المرور: {{p1}}",
+  "dupNone": "لا توجد تسجيلات دخول مكررة.",
+  "dupSuggestions": "اقتراحات الدمج",
+  "dupMergeAll": "دمج الكل ({{p1}})",
+  "dupMergeAllMessage": "تنتقل العناصر الأخرى إلى المهملات ويمكنك استعادتها من هناك.",
+  "dupKeepBy": "العنصر الذي يبقى",
+  "dupByUsed": "آخر استخدام",
+  "dupByChanged": "آخر تغيير",
+  "dupNoUse": "لا يوجد سجل على هذا الجهاز"
 }

@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "આ સાઇટ ફક્ત $1 જેવી દેખાય છે. અહીં તમારો પાસવર્ડ દાખલ કરશો નહીં."
+  },
+  "dupSuggestions": {
+    "message": "મર્જ કરવાના સૂચનો"
+  },
+  "dupMergeAll": {
+    "message": "બધું મર્જ કરો ($1)"
+  },
+  "dupKeepBy": {
+    "message": "કઈ એન્ટ્રી રાખવી"
+  },
+  "dupByUsed": {
+    "message": "છેલ્લો ઉપયોગ"
+  },
+  "dupByChanged": {
+    "message": "છેલ્લો ફેરફાર"
+  },
+  "dupNoUse": {
+    "message": "આ ઉપકરણ પર કોઈ રેકોર્ડ નથી"
+  },
+  "dupMergeAllMessage": {
+    "message": "બાકીની એન્ટ્રીઓ ટ્રેશમાં જશે, જ્યાંથી તમે તેમને પાછી લાવી શકો છો."
   }
 }

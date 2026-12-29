@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "Laman ini hanya kelihatan seperti $1. Jangan masukkan kata laluan anda di sini."
+  },
+  "dupSuggestions": {
+    "message": "Cadangan penggabungan"
+  },
+  "dupMergeAll": {
+    "message": "Gabung semua ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Entri yang dikekalkan"
+  },
+  "dupByUsed": {
+    "message": "Kali terakhir digunakan"
+  },
+  "dupByChanged": {
+    "message": "Kali terakhir diubah"
+  },
+  "dupNoUse": {
+    "message": "tiada rekod pada peranti ini"
+  },
+  "dupMergeAllMessage": {
+    "message": "Entri lain dipindahkan ke tong sampah, dan boleh dipulihkan dari situ."
   }
 }

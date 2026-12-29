@@ -130,5 +130,13 @@
   "dupConfirmTitle": "Gabungkan {{p1}} entri?",
   "dupConfirmMessage": "Semuanya masuk ke “{{p1}}”. Entri lainnya dipindahkan ke sampah, tempat Anda dapat memulihkannya.",
   "inlineNoUsername": "(tanpa nama pengguna)",
-  "inlinePasskeyCount": "Kunci sandi: {{p1}}"
+  "inlinePasskeyCount": "Kunci sandi: {{p1}}",
+  "dupNone": "Tidak ada login duplikat.",
+  "dupSuggestions": "Saran penggabungan",
+  "dupMergeAll": "Gabungkan semua ({{p1}})",
+  "dupMergeAllMessage": "Entri lainnya dipindahkan ke sampah, tempat Anda dapat memulihkannya.",
+  "dupKeepBy": "Entri yang dipertahankan",
+  "dupByUsed": "Terakhir digunakan",
+  "dupByChanged": "Terakhir diubah",
+  "dupNoUse": "tidak ada catatan di perangkat ini"
 }

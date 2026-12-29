@@ -98,3 +98,16 @@ const STRENGTH_KEYS: readonly MessageKey[] = [
 export function strengthLabel(score: 0 | 1 | 2 | 3 | 4): string {
   return t(STRENGTH_KEYS[score]!);
 }
+
+/** "3 hours ago"; a plain date after a month. */
+export function relTime(at: string | number): string {
+  const diff = (new Date(at).getTime() - Date.now()) / 1000;
+  const lang = getUILanguage();
+  const rtf = new Intl.RelativeTimeFormat(lang, { numeric: 'auto' });
+  const abs = Math.abs(diff);
+  if (abs < 60) return t('relJustNow');
+  if (abs < 3600) return rtf.format(Math.round(diff / 60), 'minute');
+  if (abs < 86400) return rtf.format(Math.round(diff / 3600), 'hour');
+  if (abs < 86400 * 30) return rtf.format(Math.round(diff / 86400), 'day');
+  return new Date(at).toLocaleDateString(lang, { day: 'numeric', month: 'long', year: 'numeric' });
+}

@@ -151,6 +151,26 @@ enum OPStore {
   }
 }
 
+// MARK: - Son kullanım
+
+/// When each entry was last filled on this device: entry id → epoch ms. No names or sites.
+enum OPUsage {
+  private static var file: URL? { OPAutofill.directory?.appendingPathComponent("used.json") }
+
+  static func json() -> String {
+    guard let file, let data = try? Data(contentsOf: file) else { return "{}" }
+    return String(decoding: data, as: UTF8.self)
+  }
+
+  static func mark(_ id: String) {
+    guard let file else { return }
+    var all = (try? JSONDecoder().decode([String: Double].self, from: Data(json().utf8))) ?? [:]
+    all[id] = (Date().timeIntervalSince1970 * 1000).rounded()
+    guard let data = try? JSONEncoder().encode(all) else { return }
+    try? data.write(to: file, options: [.atomic, .completeFileProtectionUntilFirstUserAuthentication])
+  }
+}
+
 // MARK: - Eşleştirme (src/core/url.ts ile aynı kurallar)
 
 enum OPMatch {

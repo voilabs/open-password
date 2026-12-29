@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "Den här webbplatsen ser bara ut som $1. Ange inte ditt lösenord här."
+  },
+  "dupSuggestions": {
+    "message": "Förslag på sammanslagning"
+  },
+  "dupMergeAll": {
+    "message": "Slå ihop alla ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Vilken post som behålls"
+  },
+  "dupByUsed": {
+    "message": "Senast använd"
+  },
+  "dupByChanged": {
+    "message": "Senast ändrad"
+  },
+  "dupNoUse": {
+    "message": "inget registrerat på den här enheten"
+  },
+  "dupMergeAllMessage": {
+    "message": "Övriga poster flyttas till papperskorgen, där du kan återställa dem."
   }
 }

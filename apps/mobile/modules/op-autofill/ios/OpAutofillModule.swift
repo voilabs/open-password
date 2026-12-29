@@ -71,6 +71,11 @@ public class OpAutofillModule: Module {
     // iOS'ta ekran kilidi yedeği yok (yalnızca Face ID / Touch ID); Android ile aynı API için boş.
     AsyncFunction("setLockFallback") { (_: Bool) in }
 
+    /// Entry id → time of the last fill by the extension (epoch ms), as JSON.
+    AsyncFunction("getUsage") { () -> String in
+      OPUsage.json()
+    }
+
     AsyncFunction("openSettings") { () async -> Bool in
       if #available(iOS 17.0, *) {
         do { try await ASSettingsHelper.openCredentialProviderAppSettings(); return true } catch { return false }

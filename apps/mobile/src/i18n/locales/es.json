@@ -130,5 +130,13 @@
   "dupConfirmTitle": "¿Combinar {{p1}} entradas?",
   "dupConfirmMessage": "Todo se reúne en «{{p1}}». Las demás entradas pasan a la papelera, desde donde puedes restaurarlas.",
   "inlineNoUsername": "(sin usuario)",
-  "inlinePasskeyCount": "Llaves de acceso: {{p1}}"
+  "inlinePasskeyCount": "Llaves de acceso: {{p1}}",
+  "dupNone": "No hay inicios de sesión duplicados.",
+  "dupSuggestions": "Sugerencias para combinar",
+  "dupMergeAll": "Combinar todo ({{p1}})",
+  "dupMergeAllMessage": "Las demás entradas pasan a la papelera, desde donde puedes restaurarlas.",
+  "dupKeepBy": "Qué entrada conservar",
+  "dupByUsed": "Último uso",
+  "dupByChanged": "Último cambio",
+  "dupNoUse": "sin registro en este dispositivo"
 }

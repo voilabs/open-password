@@ -3,15 +3,16 @@ import { Linking, Platform, Pressable, Text, View } from 'react-native';
 import { appAlert } from '../../ui/AppAlert';
 import { router, useLocalSearchParams, useNavigation } from 'expo-router';
 import type { UUID } from '@core/types';
-import { findDuplicateGroups, sameSiteEntries } from '@core/duplicates';
+import { findDuplicateGroups, sameSiteEntries, type KeepBy, type MergeChoice } from '@core/duplicates';
 import { Avatar, Button, FormRow, Group, H, IconButton, Label, Muted, Screen, VaultDot } from '../../ui/kit';
 import { IconCopy, IconExternal, IconEye, IconEyeOff, IconStar, IconTrash } from '../../ui/icons';
-import { MergePicker } from '../../ui/MergePicker';
+import { KeepByChips, MergePicker } from '../../ui/MergePicker';
 import { TotpView } from '../../ui/Totp';
 import { HeaderButton } from '../../ui/AppHeader';
 import { useSession } from '../../lib/session';
 import { useT } from '../../lib/i18n';
 import { useTheme } from '../../lib/theme';
+import { markUsed, useLastUsed } from '../../lib/usage';
 import { copySecret } from '../../lib/clipboard';
 
 /** Salt-okunur form satırı: etiket sütunu + değer + göster/aç/kopyala. */
@@ -47,6 +48,9 @@ export default function EntryDetail() {
   const inTrash = !!e?.deletedAt;
   const others = e && !inTrash ? sameSiteEntries(e, entries.filter((x) => vaultOf(x.id) === vaultOf(e.id))) : [];
   const [merging, setMerging] = useState(false);
+  const [by, setBy] = useState<KeepBy>('used');
+  const [choice, setChoice] = useState<MergeChoice | null>(null);
+  const lastUsed = useLastUsed(merging);
   const vault = e ? vaults.find((v) => v.id === vaultOf(e.id)) : undefined;
 
   useLayoutEffect(() => {
@@ -60,6 +64,8 @@ export default function EntryDetail() {
   }, [nav, e, inTrash, t, c]);
 
   if (!e) return <Screen><Muted>—</Muted></Screen>;
+  /** Copying the password or the 2FA code counts as using the entry. */
+  const use = (v: string) => { void markUsed(e.id); return copy(v); };
   const copy = (v: string) => copySecret(v, settings.clipboardClearSeconds, t('copied'));
 
   return (
@@ -83,7 +89,7 @@ export default function EntryDetail() {
         <Group>
           {e.username ? <ValueRow label={t('username')} value={e.username} onCopy={() => copy(e.username)} /> : null}
           {e.email ? <ValueRow label={t('detailEmail')} value={e.email} onCopy={() => copy(e.email!)} /> : null}
-          {e.password ? <ValueRow label={t('password')} value={e.password} secret onCopy={() => copy(e.password)} /> : null}
+          {e.password ? <ValueRow label={t('password')} value={e.password} secret onCopy={() => use(e.password)} /> : null}
           {e.urls.map((u) => (
             <ValueRow key={u} label={t('website')} value={u} onCopy={() => copy(u)} onOpen={() => Linking.openURL(/^https?:/i.test(u) ? u : `https://${u}`)} />
           ))}
@@ -93,7 +99,7 @@ export default function EntryDetail() {
       {e.totp ? (
         <>
           <Label>2FA</Label>
-          <TotpView cfg={e.totp} account={e.username || e.email} onCopy={copy} />
+          <TotpView cfg={e.totp} account={e.username || e.email} onCopy={use} />
         </>
       ) : null}
 
@@ -148,11 +154,15 @@ export default function EntryDetail() {
           <>
             <Label>{t('dupMerge')}</Label>
             <Muted style={{ marginHorizontal: 18, marginTop: 6 }}>{t('dupMaybeDescription')}</Muted>
+            <KeepByChips value={by} onChange={setBy} />
             <MergePicker
               key={[e, ...others].map((x) => x.id).join()}
               entries={[e, ...others]}
-              ticked={findDuplicateGroups([e, ...others]).find((g) => g.includes(e)) ?? (others.length === 1 ? [e, ...others] : [e])}
-              onMerged={(kept) => { setMerging(false); router.setParams({ id: kept }); }}
+              choice={choice ?? { ids: (findDuplicateGroups([e, ...others]).find((g) => g.includes(e)) ?? (others.length === 1 ? [e, ...others] : [e])).map((x) => x.id) }}
+              onChoice={setChoice}
+              by={by}
+              lastUsed={lastUsed}
+              onMerged={(kept) => { setMerging(false); setChoice(null); router.setParams({ id: kept }); }}
             />
           </>
         ) : (

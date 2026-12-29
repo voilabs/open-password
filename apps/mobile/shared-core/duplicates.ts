@@ -12,6 +12,7 @@
 
 import type { CustomField, ISODateString, PasskeyCredential, PasswordHistoryItem, VaultEntry, UUID } from './types';
 import { parseHost, registrableDomain, stripWww } from './url';
+import type { LastUsed } from './usage';
 
 /** Registrable domains of an entry's URLs ("login.example.co.uk" → "example.co.uk"). */
 export function entrySites(entry: Pick<VaultEntry, 'urls'>): string[] {
@@ -132,10 +133,37 @@ export function findInEachVault(
   return [...byVault.values()].flatMap((list) => find(list));
 }
 
-/** Which entry to keep unless the user says otherwise: one with an account name, then a password, then the newest. */
-export function suggestedKeep(entries: readonly VaultEntry[]): VaultEntry | undefined {
+/** What decides which entry of a group stays: the one used last, or the one changed last. */
+export type KeepBy = 'used' | 'changed';
+
+/** Entries in the order they are suggested to stay. Without any known use, one with an account name, then a password, then the newest. */
+function keepOrder(entries: readonly VaultEntry[], by: KeepBy, lastUsed: LastUsed): VaultEntry[] {
   const rank = (e: VaultEntry): number => (accountNames(e).length > 0 ? 2 : 0) + (e.password ? 1 : 0);
-  return [...entries].sort((a, b) => rank(b) - rank(a) || byNewest(a, b))[0];
+  const used = (e: VaultEntry): number => lastUsed[e.id] ?? 0;
+  return [...entries].sort((a, b) => (by === 'changed' ? byNewest(a, b) : used(b) - used(a) || rank(b) - rank(a) || byNewest(a, b)));
+}
+
+/** Which entry to keep unless the user says otherwise. */
+export function suggestedKeep(entries: readonly VaultEntry[], by: KeepBy = 'used', lastUsed: LastUsed = {}): VaultEntry | undefined {
+  return keepOrder(entries, by, lastUsed)[0];
+}
+
+/** What the user picked in a group: the entries to merge and, if they chose one, the entry to keep. */
+export interface MergeChoice {
+  readonly ids: readonly UUID[];
+  readonly keep?: UUID | undefined;
+}
+
+/** The merge a choice stands for, or undefined while fewer than two entries are picked. */
+export function mergePlan(
+  group: readonly VaultEntry[],
+  choice: MergeChoice,
+  by: KeepBy = 'used',
+  lastUsed: LastUsed = {},
+): { keep: VaultEntry; others: VaultEntry[] } | undefined {
+  const order = keepOrder(group.filter((e) => choice.ids.includes(e.id)), by, lastUsed);
+  const keep = order.find((e) => e.id === choice.keep) ?? order[0];
+  return keep && order.length > 1 ? { keep, others: order.filter((e) => e !== keep) } : undefined;
 }
 
 /**

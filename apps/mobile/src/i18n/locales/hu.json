@@ -130,5 +130,13 @@
   "dupConfirmTitle": "Összevon {{p1}} elemet?",
   "dupConfirmMessage": "Minden a(z) „{{p1}}” elembe kerül. A többi elem a kukába kerül, ahonnan visszaállítható.",
   "inlineNoUsername": "(nincs felhasználónév)",
-  "inlinePasskeyCount": "Azonosítókulcsok: {{p1}}"
+  "inlinePasskeyCount": "Azonosítókulcsok: {{p1}}",
+  "dupNone": "Nincsenek ismétlődő bejelentkezések.",
+  "dupSuggestions": "Összevonási javaslatok",
+  "dupMergeAll": "Összes összevonása ({{p1}})",
+  "dupMergeAllMessage": "A többi elem a kukába kerül, ahonnan visszaállítható.",
+  "dupKeepBy": "Melyik elem maradjon",
+  "dupByUsed": "Utolsó használat",
+  "dupByChanged": "Utolsó módosítás",
+  "dupNoUse": "nincs adat ezen az eszközön"
 }

@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "האתר הזה רק נראה כמו $1. אין להזין כאן את הסיסמה."
+  },
+  "dupSuggestions": {
+    "message": "הצעות למיזוג"
+  },
+  "dupMergeAll": {
+    "message": "מיזוג הכול ($1)"
+  },
+  "dupKeepBy": {
+    "message": "איזה פריט יישאר"
+  },
+  "dupByUsed": {
+    "message": "שימוש אחרון"
+  },
+  "dupByChanged": {
+    "message": "שינוי אחרון"
+  },
+  "dupNoUse": {
+    "message": "אין תיעוד במכשיר הזה"
+  },
+  "dupMergeAllMessage": {
+    "message": "שאר הפריטים יעברו לאשפה, ומשם אפשר לשחזר אותם."
   }
 }

@@ -130,5 +130,13 @@
   "dupConfirmTitle": "למזג {{p1}} פריטים?",
   "dupConfirmMessage": "הכול יאוחד ב-„{{p1}}”. שאר הפריטים יעברו לאשפה, ומשם אפשר לשחזר אותם.",
   "inlineNoUsername": "(ללא שם משתמש)",
-  "inlinePasskeyCount": "מפתחות גישה: {{p1}}"
+  "inlinePasskeyCount": "מפתחות גישה: {{p1}}",
+  "dupNone": "אין כניסות כפולות.",
+  "dupSuggestions": "הצעות למיזוג",
+  "dupMergeAll": "מיזוג הכול ({{p1}})",
+  "dupMergeAllMessage": "שאר הפריטים יעברו לאשפה, ומשם אפשר לשחזר אותם.",
+  "dupKeepBy": "איזה פריט יישאר",
+  "dupByUsed": "שימוש אחרון",
+  "dupByChanged": "שינוי אחרון",
+  "dupNoUse": "אין תיעוד במכשיר הזה"
 }

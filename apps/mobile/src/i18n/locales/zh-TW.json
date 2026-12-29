@@ -130,5 +130,13 @@
   "dupConfirmTitle": "要合併 {{p1}} 個項目嗎？",
   "dupConfirmMessage": "所有內容會合併到「{{p1}}」。其他項目會移到垃圾桶，可從那裡還原。",
   "inlineNoUsername": "(无用户名)",
-  "inlinePasskeyCount": "密碼金鑰：{{p1}}"
+  "inlinePasskeyCount": "密碼金鑰：{{p1}}",
+  "dupNone": "沒有重複的登入資訊。",
+  "dupSuggestions": "合併建議",
+  "dupMergeAll": "全部合併 ({{p1}})",
+  "dupMergeAllMessage": "其他項目會移到垃圾桶，可從那裡還原。",
+  "dupKeepBy": "保留哪個項目",
+  "dupByUsed": "上次使用",
+  "dupByChanged": "上次變更",
+  "dupNoUse": "此裝置上沒有記錄"
 }

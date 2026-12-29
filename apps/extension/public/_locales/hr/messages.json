@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "Ova stranica samo izgleda kao $1. Ne unosite svoju lozinku ovdje."
+  },
+  "dupSuggestions": {
+    "message": "Prijedlozi za spajanje"
+  },
+  "dupMergeAll": {
+    "message": "Spoji sve ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Koja stavka ostaje"
+  },
+  "dupByUsed": {
+    "message": "Zadnja upotreba"
+  },
+  "dupByChanged": {
+    "message": "Zadnja promjena"
+  },
+  "dupNoUse": {
+    "message": "nema zapisa na ovom uređaju"
+  },
+  "dupMergeAllMessage": {
+    "message": "Ostale stavke idu u otpad, odakle ih možete vratiti."
   }
 }

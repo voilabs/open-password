@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "Aquest lloc només s'assembla a $1. No hi introduïu la contrasenya."
+  },
+  "dupSuggestions": {
+    "message": "Suggeriments per combinar"
+  },
+  "dupMergeAll": {
+    "message": "Combina-ho tot ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Entrada que es conserva"
+  },
+  "dupByUsed": {
+    "message": "Darrer ús"
+  },
+  "dupByChanged": {
+    "message": "Darrer canvi"
+  },
+  "dupNoUse": {
+    "message": "sense registre en aquest dispositiu"
+  },
+  "dupMergeAllMessage": {
+    "message": "Les altres entrades van a la paperera, des d’on les pots restaurar."
   }
 }

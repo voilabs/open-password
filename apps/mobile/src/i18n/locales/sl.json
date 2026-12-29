@@ -130,5 +130,13 @@
   "dupConfirmTitle": "Združim vnose ({{p1}})?",
   "dupConfirmMessage": "Vse se združi v »{{p1}}«. Ostali vnosi gredo v koš, od koder jih lahko obnovite.",
   "inlineNoUsername": "(brez uporabniškega imena)",
-  "inlinePasskeyCount": "Ključi za dostop: {{p1}}"
+  "inlinePasskeyCount": "Ključi za dostop: {{p1}}",
+  "dupNone": "Ni podvojenih prijav.",
+  "dupSuggestions": "Predlogi za združitev",
+  "dupMergeAll": "Združi vse ({{p1}})",
+  "dupMergeAllMessage": "Ostali vnosi gredo v koš, od koder jih lahko obnovite.",
+  "dupKeepBy": "Kateri vnos ostane",
+  "dupByUsed": "Zadnja uporaba",
+  "dupByChanged": "Zadnja sprememba",
+  "dupNoUse": "v tej napravi ni zapisa"
 }

@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "Táto stránka len vyzerá ako $1. Nezadávajte tu svoje heslo."
+  },
+  "dupSuggestions": {
+    "message": "Návrhy na zlúčenie"
+  },
+  "dupMergeAll": {
+    "message": "Zlúčiť všetko ($1)"
+  },
+  "dupKeepBy": {
+    "message": "Ktorá položka zostane"
+  },
+  "dupByUsed": {
+    "message": "Naposledy použité"
+  },
+  "dupByChanged": {
+    "message": "Naposledy zmenené"
+  },
+  "dupNoUse": {
+    "message": "na tomto zariadení bez záznamu"
+  },
+  "dupMergeAllMessage": {
+    "message": "Ostatné položky pôjdu do koša, odkiaľ ich možno obnoviť."
   }
 }

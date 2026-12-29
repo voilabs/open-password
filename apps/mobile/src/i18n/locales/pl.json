@@ -130,5 +130,13 @@
   "dupConfirmTitle": "Scalić wpisy ({{p1}})?",
   "dupConfirmMessage": "Wszystko trafi do „{{p1}}”. Pozostałe wpisy przejdą do kosza, skąd można je przywrócić.",
   "inlineNoUsername": "(brak nazwy użytkownika)",
-  "inlinePasskeyCount": "Klucze dostępu: {{p1}}"
+  "inlinePasskeyCount": "Klucze dostępu: {{p1}}",
+  "dupNone": "Brak zduplikowanych logowań.",
+  "dupSuggestions": "Propozycje scalenia",
+  "dupMergeAll": "Scal wszystko ({{p1}})",
+  "dupMergeAllMessage": "Pozostałe wpisy przejdą do kosza, skąd można je przywrócić.",
+  "dupKeepBy": "Który wpis zostaje",
+  "dupByUsed": "Ostatnie użycie",
+  "dupByChanged": "Ostatnia zmiana",
+  "dupNoUse": "brak danych na tym urządzeniu"
 }

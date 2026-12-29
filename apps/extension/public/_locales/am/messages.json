@@ -1315,5 +1315,26 @@
   },
   "inlineLookalikeWarning": {
     "message": "ይህ ጣቢያ $1ን ብቻ ይመስላል። የይለፍ ቃልዎን እዚህ አያስገቡ።"
+  },
+  "dupSuggestions": {
+    "message": "የማዋሃድ ጥቆማዎች"
+  },
+  "dupMergeAll": {
+    "message": "ሁሉንም አዋህድ ($1)"
+  },
+  "dupKeepBy": {
+    "message": "የሚቆየው ግቤት"
+  },
+  "dupByUsed": {
+    "message": "መጨረሻ ጥቅም ላይ የዋለ"
+  },
+  "dupByChanged": {
+    "message": "መጨረሻ የተቀየረ"
+  },
+  "dupNoUse": {
+    "message": "በዚህ መሣሪያ ላይ መዝገብ የለም"
+  },
+  "dupMergeAllMessage": {
+    "message": "ሌሎቹ ግቤቶች ወደ መጣያ ይሄዳሉ፤ ከዚያ ወደነበሩበት መመለስ ይችላሉ።"
   }
 }

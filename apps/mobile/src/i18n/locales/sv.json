@@ -130,5 +130,13 @@
   "dupConfirmTitle": "Slå ihop {{p1}} poster?",
   "dupConfirmMessage": "Allt samlas i ”{{p1}}”. Övriga poster flyttas till papperskorgen, där du kan återställa dem.",
   "inlineNoUsername": "(inget användarnamn)",
-  "inlinePasskeyCount": "Nycklar: {{p1}}"
+  "inlinePasskeyCount": "Nycklar: {{p1}}",
+  "dupNone": "Inga dubbla inloggningar.",
+  "dupSuggestions": "Förslag på sammanslagning",
+  "dupMergeAll": "Slå ihop alla ({{p1}})",
+  "dupMergeAllMessage": "Övriga poster flyttas till papperskorgen, där du kan återställa dem.",
+  "dupKeepBy": "Vilken post som behålls",
+  "dupByUsed": "Senast använd",
+  "dupByChanged": "Senast ändrad",
+  "dupNoUse": "inget registrerat på den här enheten"
 }

@@ -130,5 +130,13 @@
   "dupConfirmTitle": "Unganisha maingizo {{p1}}?",
   "dupConfirmMessage": "Kila kitu kinaenda kwenye “{{p1}}”. Maingizo mengine yanaenda kwenye tupio, unapoweza kuyarejesha.",
   "inlineNoUsername": "(hakuna jina la mtumiaji)",
-  "inlinePasskeyCount": "Funguo za siri: {{p1}}"
+  "inlinePasskeyCount": "Funguo za siri: {{p1}}",
+  "dupNone": "Hakuna kuingia kunakojirudia.",
+  "dupSuggestions": "Mapendekezo ya kuunganisha",
+  "dupMergeAll": "Unganisha yote ({{p1}})",
+  "dupMergeAllMessage": "Maingizo mengine yanaenda kwenye tupio, unapoweza kuyarejesha.",
+  "dupKeepBy": "Ingizo litakalobaki",
+  "dupByUsed": "Ilitumika mwisho",
+  "dupByChanged": "Ilibadilishwa mwisho",
+  "dupNoUse": "hakuna rekodi kwenye kifaa hiki"
 }

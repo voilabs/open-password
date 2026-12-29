@@ -130,5 +130,13 @@
   "dupConfirmTitle": "Kas ühendada {{p1}} kirjet?",
   "dupConfirmMessage": "Kõik koondatakse kirjesse „{{p1}}”. Teised kirjed liiguvad prügikasti, kust saate need taastada.",
   "inlineNoUsername": "(kasutajanimeta)",
-  "inlinePasskeyCount": "Pääsuvõtmed: {{p1}}"
+  "inlinePasskeyCount": "Pääsuvõtmed: {{p1}}",
+  "dupNone": "Korduvaid sisselogimisi pole.",
+  "dupSuggestions": "Ühendamise soovitused",
+  "dupMergeAll": "Ühenda kõik ({{p1}})",
+  "dupMergeAllMessage": "Teised kirjed liiguvad prügikasti, kust saate need taastada.",
+  "dupKeepBy": "Milline kirje jääb",
+  "dupByUsed": "Viimati kasutatud",
+  "dupByChanged": "Viimati muudetud",
+  "dupNoUse": "selles seadmes kirjet pole"
 }
