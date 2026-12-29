@@ -7,6 +7,27 @@ export type Release = {
 /* Newest first. The site takes its version from the first entry until GitHub answers (see downloads.ts). */
 export const RELEASES: Release[] = [
   {
+    version: "0.4.3",
+    en: {
+      title: "A new logo",
+      summary: "Open Password has a new logo on the website, in the browser extension and in the desktop and mobile apps.",
+      changes: [
+        "Extension: the toolbar icon and the small icon in login fields use the new logo in a white ring, so it stays visible on dark toolbars.",
+        "Desktop and mobile 1.2.3: a new app icon, and the same logo inside the app as on the website.",
+        "Android: with themed icons turned on, the app icon follows the colors of your phone.",
+      ],
+    },
+    tr: {
+      title: "Yeni logo",
+      summary: "Open Password'ün sitede, tarayıcı eklentisinde, masaüstünde ve mobilde yeni bir logosu var.",
+      changes: [
+        "Eklenti: Araç çubuğundaki ikon ve giriş alanlarındaki küçük ikon, koyu zeminde de görünsün diye beyaz halkalı yeni logoyu kullanıyor.",
+        "Masaüstü ve mobil 1.2.3: Yeni uygulama ikonu var; uygulamanın içinde de sitedeki logonun aynısı görünüyor.",
+        "Android: Temalı ikonlar açıksa uygulama ikonu telefonunuzun renklerine uyuyor.",
+      ],
+    },
+  },
+  {
     version: "0.4.2",
     en: {
       title: "A larger window and bulk delete",

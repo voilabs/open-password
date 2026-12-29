@@ -27,7 +27,7 @@ git tag v0.2.10 && git push origin v0.2.10
 **Mobile** (its own version line, `1.x`): set `expo.version` in `apps/mobile/app.json` and `version` in `apps/mobile/package.json`, commit, then push the tag.
 
 ```sh
-git tag mobile-v1.2.2 && git push origin mobile-v1.2.2
+git tag mobile-v1.2.3 && git push origin mobile-v1.2.3
 ```
 
 EAS increments the Android version code and the iOS build number itself (`appVersionSource: remote`, `autoIncrement`).
