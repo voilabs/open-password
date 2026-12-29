@@ -106,9 +106,10 @@ jobs:
             args: ''
           - os: ubuntu-24.04
             args: ''
-          - os: macos-latest
+          # both on Intel machines: GitHub often has no free Apple silicon one and then cancels the job
+          - os: macos-26-intel
             args: --target aarch64-apple-darwin
-          - os: macos-latest
+          - os: macos-26-intel
             args: --target x86_64-apple-darwin
     runs-on: ${{ matrix.os }}
     steps:
