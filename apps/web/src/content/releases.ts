@@ -18,6 +18,7 @@ export const RELEASES: Release[] = [
         "Extension: the list always starts at the top and no longer jumps while you browse.",
         "Extension and desktop: a vault you have just connected shows that it is syncing instead of looking empty.",
         "Extension and desktop: the settings list ready-made merge suggestions, with the last use of each entry.",
+        "Mobile 1.2.2: a vault you have just connected shows that it is syncing, and the settings list merge suggestions with the last use of each entry.",
       ],
     },
     tr: {
@@ -30,6 +31,7 @@ export const RELEASES: Release[] = [
         "Eklenti: Liste her zaman en üstten başlıyor ve gezinirken yerinden oynamıyor.",
         "Eklenti ve masaüstü: Yeni bağladığınız kasa boş görünmek yerine senkronize edildiğini gösteriyor.",
         "Eklenti ve masaüstü: Ayarlarda, her kaydın son kullanımıyla birlikte hazır birleştirme önerileri var.",
+        "Mobil 1.2.2: Yeni bağladığınız kasa senkronize edildiğini gösteriyor; ayarlarda, her kaydın son kullanımıyla birlikte birleştirme önerileri var.",
       ],
     },
   },
