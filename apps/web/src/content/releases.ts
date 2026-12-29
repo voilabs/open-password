@@ -7,6 +7,27 @@ export type Release = {
 /* Newest first. The site takes its version from the first entry until GitHub answers (see downloads.ts). */
 export const RELEASES: Release[] = [
   {
+    version: "0.4.4",
+    en: {
+      title: "Maintenance release",
+      summary: "The apps work the same as in 0.4.3. This release improves how the desktop installers are built and published.",
+      changes: [
+        "Desktop: the Mac installers are built on different machines, so releases no longer wait for a free one.",
+        "Website: the icon in the browser tab has a white ring, so it stays visible on dark tabs.",
+        "Mobile 1.2.4: no changes to the app itself.",
+      ],
+    },
+    tr: {
+      title: "Bakım sürümü",
+      summary: "Uygulamalar 0.4.3 ile aynı çalışıyor. Bu sürüm, masaüstü kurulum dosyalarının hazırlanma ve yayınlanma şeklini iyileştiriyor.",
+      changes: [
+        "Masaüstü: Mac kurulum dosyaları artık başka makinelerde hazırlanıyor, sürümler boş makine beklemiyor.",
+        "Site: Tarayıcı sekmesindeki ikon beyaz halkalı, koyu sekmelerde de görünüyor.",
+        "Mobil 1.2.4: Uygulamanın kendisinde değişiklik yok.",
+      ],
+    },
+  },
+  {
     version: "0.4.3",
     en: {
       title: "A new logo",

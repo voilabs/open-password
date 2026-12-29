@@ -82,10 +82,10 @@ jobs:
         # the id comes straight from the API answer: drafts do not show up reliably when looked up by tag
         run: |
           pre=false; case "$TAG" in *-*) pre=true;; esac
-          id=$(gh api "repos/$GH_REPO/releases?per_page=100" --jq "map(select(.tag_name == \"$TAG\"))[0].id // empty")
+          id=$(gh api "repos/$GH_REPO/releases?per_page=100" --jq "map(select(.tag_name == \"$TAG\" or .name == \"Open Password $TAG\"))[0].id // empty")
           if [ -n "$id" ]; then
             # rebuilding a release (draft or published): back to an empty draft so only the new installers are attached
-            gh api -X PATCH "repos/$GH_REPO/releases/$id" -F draft=true -f name="Open Password $TAG" -F body=@notes.md --jq .id
+            gh api -X PATCH "repos/$GH_REPO/releases/$id" -F draft=true -f tag_name="$TAG" -f name="Open Password $TAG" -F body=@notes.md --jq .id
             for a in $(gh api "repos/$GH_REPO/releases/$id/assets" --jq '.[].id'); do gh api -X DELETE "repos/$GH_REPO/releases/assets/$a"; done
           else
             id=$(gh api -X POST "repos/$GH_REPO/releases" -f tag_name="$TAG" -f name="Open Password $TAG" -F body=@notes.md -F draft=true -F prerelease=$pre --jq .id)
@@ -186,7 +186,8 @@ jobs:
           echo "Release $id:"; gh api "repos/$GH_REPO/releases/$id" --jq '{draft, tag_name, assets: [.assets[].name]}'
           count=$(gh api "repos/$GH_REPO/releases/$id/assets" --jq 'length')
           [ "$count" -gt 0 ] || { echo "::error::No assets attached to release $id"; exit 1; }
-          gh api -X PATCH "repos/$GH_REPO/releases/$id" -F draft=false -f make_latest=true --jq .html_url
+          # the tag is sent again: a draft published by hand on GitHub can end up on an "untagged-..." tag
+          gh api -X PATCH "repos/$GH_REPO/releases/$id" -F draft=false -f tag_name="$TAG" -f make_latest=true --jq .html_url
 
   # the command line goes to npm as @voilabs/open-password; skipped until an NPM_TOKEN secret exists
   npm:
