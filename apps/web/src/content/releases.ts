@@ -7,6 +7,31 @@ export type Release = {
 /* Newest first. The site takes its version from the first entry until GitHub answers (see downloads.ts). */
 export const RELEASES: Release[] = [
   {
+    version: "0.4.1",
+    en: {
+      title: "Merge duplicate entries",
+      summary: "Several entries of the same site can become one, in the browser extension, the desktop app and the mobile app.",
+      changes: [
+        "Entries of the same site can be merged even when they have no email or username, passkeys included.",
+        "Several copies of the same entry are found and merged together. The merged entries go to the trash, so you can still restore them.",
+        "If passkeys belong to different accounts, the app warns you before merging.",
+        "Mobile 1.2.1: the QR scan screen now opens while you set up the app, and it leads to the system settings if camera access is off.",
+        "Mobile 1.2.1: the password suggestion screen on iPhone has a clearer list, dark mode, site icons and search over all entries.",
+      ],
+    },
+    tr: {
+      title: "Yinelenen kayıtları birleştirme",
+      summary: "Aynı siteye ait birden fazla kayıt tarayıcı eklentisinde, masaüstünde ve mobilde tek kayıtta birleştirilebiliyor.",
+      changes: [
+        "Aynı siteye ait kayıtlar, e-postası ya da kullanıcı adı olmasa da birleştirilebiliyor; geçiş anahtarları da buna dahil.",
+        "Aynı kaydın birden fazla kopyası bulunup birlikte birleştiriliyor. Birleştirilen kayıtlar çöp kutusuna gidiyor, oradan geri alabilirsiniz.",
+        "Geçiş anahtarları farklı hesaplara aitse uygulama birleştirmeden önce uyarıyor.",
+        "Mobil 1.2.1: QR okutma ekranı kurulum sırasında da açılıyor; kamera izni kapalıysa sizi sistem ayarlarına götürüyor.",
+        "Mobil 1.2.1: iPhone'daki şifre önerme ekranında daha okunaklı bir liste, koyu tema, site simgeleri ve tüm kayıtlarda arama var.",
+      ],
+    },
+  },
+  {
     version: "0.4.0",
     en: {
       title: "A new autofill engine",
