@@ -8,7 +8,7 @@ Three workflows build and publish Open Password. [RELEASING.md](../RELEASING.md)
 | `chrome-web-store.yml` | tag `v*` (same tag) | Builds `apps/extension`, attaches the ZIP to the run, uploads it to the Chrome Web Store item and submits it for review |
 | `mobile-release.yml` | tag `mobile-v*` | Builds and signs the Android AAB and the iOS IPA with EAS, then uploads them to Google Play (rolled out on the internal track by default) and App Store Connect (TestFlight) |
 
-Each store step checks its secrets first. If one is missing, the step is skipped with a warning and the rest of the run continues. Until the App Store secrets exist, iOS is simply skipped.
+Each store step checks its secrets first. If one is missing, the step is skipped with a warning and the rest of the run continues. iOS needs only `EXPO_TOKEN` to be built: until the App Store secrets exist, the build stays on Expo and is not uploaded.
 
 Google Play releases are rolled out automatically. The repository variables (Settings, Secrets and variables, Actions, Variables) choose where: `PLAY_TRACK` (`internal` by default; `alpha`, `beta` or `production`) and `PLAY_RELEASE_STATUS` (`completed` by default; `draft` keeps the release waiting in Play Console). Until the app has been published once, Google Play accepts only drafts, so the upload falls back to a draft with a warning. Production needs Play Console's production access first.
 
@@ -92,7 +92,7 @@ Releases go out as **drafts** on the internal track (`releaseStatus: draft` in `
 
 ### App Store Connect (API key)
 
-This needs a paid Apple Developer Program membership. RELEASING.md keeps iOS on "Coming soon": until these secrets exist, the iOS job is skipped.
+This needs a paid Apple Developer Program membership. RELEASING.md keeps iOS on "Coming soon": until these secrets exist, iOS is built on Expo but not uploaded to App Store Connect.
 
 1. In [App Store Connect](https://appstoreconnect.apple.com/), create the app (**Apps, +, New App**) with bundle ID `app.openpassword.mobile`. Open **App Information** and copy the **Apple ID** (a number) into `ASC_APP_ID`.
 2. Under **Users and Access, Integrations, App Store Connect API, Team Keys**, click **+**. Give the key a name and the **App Manager** access role. Download `AuthKey_XXXXXXXXXX.p8`. You can download it only once.

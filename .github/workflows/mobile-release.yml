@@ -5,8 +5,9 @@ name: Mobile release
 # on the track right away (repository variables PLAY_TRACK, default internal, and
 # PLAY_RELEASE_STATUS, default completed). A Play app that has never been published only accepts
 # drafts; the upload then falls back to a draft with a warning. iOS: EAS builds and signs the IPA,
-# `eas submit` uploads it to App Store Connect / TestFlight. Each platform is skipped with a
-# warning until its secrets exist. Submitting an iOS build for App Store review stays manual.
+# `eas submit` uploads it to App Store Connect / TestFlight. Android is skipped with a warning until
+# its secrets exist. iOS is always built (EXPO_TOKEN is enough) and stays on Expo until the App Store
+# secrets exist. Submitting an iOS build for App Store review stays manual.
 on:
   push:
     tags: ['mobile-v*']
@@ -54,6 +55,7 @@ jobs:
     outputs:
       android: ${{ steps.secrets.outputs.android }}
       ios: ${{ steps.secrets.outputs.ios }}
+      ios_submit: ${{ steps.secrets.outputs.ios_submit }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -92,20 +94,25 @@ jobs:
             if [ "$PLATFORMS" = all ] || [ "$PLATFORMS" = "$platform" ]; then
               need=(EXPO_TOKEN)
               if [ "$SUBMIT" = true ]; then
-                if [ "$platform" = android ]; then
-                  need+=(PLAY_SERVICE_ACCOUNT_JSON)
-                else
-                  # the app ID may be committed in eas.json; without an API key here, EAS uses the one it stores
-                  [ -n "$ASC_APP_ID" ] || ASC_APP_ID=$(node -p "require('./eas.json').submit?.production?.ios?.ascAppId ?? ''")
-                  need+=(ASC_APP_ID)
-                  if [ -n "$ASC_API_KEY_P8$ASC_KEY_ID$ASC_ISSUER_ID" ]; then need+=(ASC_API_KEY_P8 ASC_KEY_ID ASC_ISSUER_ID); fi
-                fi
+                if [ "$platform" = android ]; then need+=(PLAY_SERVICE_ACCOUNT_JSON); fi
               fi
               m=$(missing "${need[@]}")
               if [ -n "$m" ]; then echo "::warning::$m is not set; skipping $platform"; else ok=true; fi
             fi
             echo "$platform=$ok" >> "$GITHUB_OUTPUT"
+            if [ "$platform" = ios ]; then ios=$ok; fi
           done
+          # iOS is built either way; only the upload needs the App Store secrets
+          ios_submit=false
+          if [ "$ios" = true ] && [ "$SUBMIT" = true ]; then
+            # the app ID may be committed in eas.json; without an API key here, EAS uses the one it stores
+            [ -n "$ASC_APP_ID" ] || ASC_APP_ID=$(node -p "require('./eas.json').submit?.production?.ios?.ascAppId ?? ''")
+            need=(ASC_APP_ID)
+            if [ -n "$ASC_API_KEY_P8$ASC_KEY_ID$ASC_ISSUER_ID" ]; then need+=(ASC_API_KEY_P8 ASC_KEY_ID ASC_ISSUER_ID); fi
+            m=$(missing "${need[@]}")
+            if [ -n "$m" ]; then echo "::warning::$m is not set; the iOS build stays on Expo and is not uploaded to App Store Connect"; else ios_submit=true; fi
+          fi
+          echo "ios_submit=$ios_submit" >> "$GITHUB_OUTPUT"
 
   android:
     needs: check
@@ -233,7 +240,7 @@ jobs:
           EXPO_ASC_ISSUER_ID: ${{ env.ASC_ISSUER_ID }}
           EXPO_APPLE_TEAM_ID: ${{ env.APPLE_TEAM_ID }}
         run: |
-          if [ ! -s "$ASC_KEY_PATH" ]; then unset EXPO_ASC_API_KEY_PATH EXPO_ASC_KEY_ID EXPO_ASC_ISSUER_ID; fi
+          if [ ! -s "$ASC_KEY_PATH" ] || [ -z "$ASC_KEY_ID" ] || [ -z "$ASC_ISSUER_ID" ]; then unset EXPO_ASC_API_KEY_PATH EXPO_ASC_KEY_ID EXPO_ASC_ISSUER_ID; fi
           if [ -z "$EXPO_APPLE_TEAM_ID" ]; then unset EXPO_APPLE_TEAM_ID; fi
           if [ "$BUILDER" = runner ]; then
             out="$RUNNER_TEMP/open-password-${TAG#mobile-v}.ipa"
@@ -254,7 +261,7 @@ jobs:
           retention-days: 14
       # lands in TestFlight; submitting it for App Store review stays a manual step
       - name: Upload to App Store Connect
-        if: env.SUBMIT == 'true'
+        if: needs.check.outputs.ios_submit == 'true'
         env:
           BUILD_ID: ${{ steps.build.outputs.id }}
           BUILD_PATH: ${{ steps.build.outputs.path }}
