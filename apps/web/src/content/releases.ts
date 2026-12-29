@@ -7,6 +7,33 @@ export type Release = {
 /* Newest first. The site takes its version from the first entry until GitHub answers (see downloads.ts). */
 export const RELEASES: Release[] = [
   {
+    version: "0.4.2",
+    en: {
+      title: "A larger window and bulk delete",
+      summary: "The browser extension opens in a full tab, deletes several entries at once and shows when a new vault is still syncing.",
+      changes: [
+        "Extension: the vault opens in a larger window, with your vaults, the trash and the tools in a sidebar.",
+        "Extension: a new vault menu shows all entries, each vault and the trash with their number of items.",
+        "Extension: select several entries and move them to the trash, restore them or delete them for good together.",
+        "Extension: the list always starts at the top and no longer jumps while you browse.",
+        "Extension and desktop: a vault you have just connected shows that it is syncing instead of looking empty.",
+        "Extension and desktop: the settings list ready-made merge suggestions, with the last use of each entry.",
+      ],
+    },
+    tr: {
+      title: "Büyük pencere ve toplu silme",
+      summary: "Tarayıcı eklentisi tam sekmede açılıyor, birden fazla kaydı birlikte silebiliyor ve yeni bağlanan kasanın senkronize edildiğini gösteriyor.",
+      changes: [
+        "Eklenti: Kasa büyük pencerede açılabiliyor; kasalarınız, çöp kutusu ve araçlar kenar çubuğunda duruyor.",
+        "Eklenti: Yeni kasa menüsü tüm kayıtları, kasalarınızı ve çöp kutusunu kayıt sayılarıyla gösteriyor.",
+        "Eklenti: Birden fazla kaydı seçip birlikte çöp kutusuna taşıyabilir, geri yükleyebilir ya da kalıcı olarak silebilirsiniz.",
+        "Eklenti: Liste her zaman en üstten başlıyor ve gezinirken yerinden oynamıyor.",
+        "Eklenti ve masaüstü: Yeni bağladığınız kasa boş görünmek yerine senkronize edildiğini gösteriyor.",
+        "Eklenti ve masaüstü: Ayarlarda, her kaydın son kullanımıyla birlikte hazır birleştirme önerileri var.",
+      ],
+    },
+  },
+  {
     version: "0.4.1",
     en: {
       title: "Merge duplicate entries",
