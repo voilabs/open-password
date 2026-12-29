@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Останалите записи отиват в кошчето, откъдето можете да ги възстановите."
+  },
+  "vaultLargeWindow": {
+    "message": "Отваряне в по-голям прозорец"
+  },
+  "vaultSelectMany": {
+    "message": "Избиране на записи"
+  },
+  "vaultSelectedCount": {
+    "message": "Избрани: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Избери всички"
+  },
+  "vaultSelectNone": {
+    "message": "Изчисти избора"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Можете да ги възстановите от кошчето."
+  },
+  "firstSyncTitle": {
+    "message": "Трезорът се синхронизира"
+  },
+  "firstSyncDesc": {
+    "message": "Записите ви се изтеглят на това устройство. Първия път може да отнеме малко време."
+  },
+  "firstSyncFailed": {
+    "message": "Синхронизирането не завърши"
+  },
+  "firstSyncSkip": {
+    "message": "Отваряне въпреки това"
   }
 }

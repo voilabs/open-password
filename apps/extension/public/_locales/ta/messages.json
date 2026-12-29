@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "மற்ற பதிவுகள் குப்பைக்குச் செல்லும்; அங்கிருந்து மீட்டெடுக்கலாம்."
+  },
+  "vaultLargeWindow": {
+    "message": "பெரிய சாளரத்தில் திற"
+  },
+  "vaultSelectMany": {
+    "message": "உள்ளீடுகளைத் தேர்ந்தெடு"
+  },
+  "vaultSelectedCount": {
+    "message": "தேர்ந்தெடுத்தவை: $1"
+  },
+  "vaultSelectAll": {
+    "message": "அனைத்தையும் தேர்ந்தெடு"
+  },
+  "vaultSelectNone": {
+    "message": "தேர்வை நீக்கு"
+  },
+  "vaultTrashManyMsg": {
+    "message": "குப்பையிலிருந்து அவற்றை மீட்டெடுக்கலாம்."
+  },
+  "firstSyncTitle": {
+    "message": "உங்கள் பெட்டகம் ஒத்திசைக்கப்படுகிறது"
+  },
+  "firstSyncDesc": {
+    "message": "உங்கள் உள்ளீடுகள் இந்தச் சாதனத்திற்குப் பதிவிறக்கப்படுகின்றன. முதல் முறை சிறிது நேரம் ஆகலாம்."
+  },
+  "firstSyncFailed": {
+    "message": "ஒத்திசைவு முடியவில்லை"
+  },
+  "firstSyncSkip": {
+    "message": "இருந்தாலும் பெட்டகத்தைத் திற"
   }
 }

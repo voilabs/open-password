@@ -138,5 +138,9 @@
   "dupKeepBy": "Ce intrare rămâne",
   "dupByUsed": "Ultima utilizare",
   "dupByChanged": "Ultima modificare",
-  "dupNoUse": "nicio înregistrare pe acest dispozitiv"
+  "dupNoUse": "nicio înregistrare pe acest dispozitiv",
+  "firstSyncTitle": "Seiful se sincronizează",
+  "firstSyncDesc": "Intrările tale se descarcă pe acest dispozitiv. Prima dată poate dura puțin.",
+  "firstSyncFailed": "Sincronizarea nu s-a încheiat",
+  "firstSyncSkip": "Deschide seiful oricum"
 }

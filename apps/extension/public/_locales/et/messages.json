@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Teised kirjed liiguvad prügikasti, kust saate need taastada."
+  },
+  "vaultLargeWindow": {
+    "message": "Ava suuremas aknas"
+  },
+  "vaultSelectMany": {
+    "message": "Vali kirjed"
+  },
+  "vaultSelectedCount": {
+    "message": "Valitud: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Vali kõik"
+  },
+  "vaultSelectNone": {
+    "message": "Tühista valik"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Saad need prügikastist taastada."
+  },
+  "firstSyncTitle": {
+    "message": "Hoidlat sünkroonitakse"
+  },
+  "firstSyncDesc": {
+    "message": "Sinu kirjeid laaditakse sellesse seadmesse. Esimesel korral võib see veidi aega võtta."
+  },
+  "firstSyncFailed": {
+    "message": "Sünkroonimine ei jõudnud lõpule"
+  },
+  "firstSyncSkip": {
+    "message": "Ava hoidla ikkagi"
   }
 }

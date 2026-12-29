@@ -1,22 +1,12 @@
 import type { Page } from '@playwright/test';
 import type { PasskeyCredential } from '../../../src/core/types';
-import { expect, test, type Extension } from './fixtures';
+import { expect, openPopup, shot, test } from './fixtures';
 
 const passkey = (id: string, rpId: string, userName: string, userHandle = 'dXNlcg'): PasskeyCredential => ({
   credentialId: id, rpId, rpName: rpId, userHandle, userName, userDisplayName: userName, privateKey: 'ZmFrZQ', alg: -7, createdAt: '2026-01-01T00:00:00.000Z',
 });
-async function openPopup(ext: Extension, page: Page): Promise<void> {
-  await page.setViewportSize({ width: 780, height: 580 });
-  // The background answers the popup only outside a tab, so here its requests go through the options page
-  await page.exposeFunction('viaOptions', (m: unknown) => ext.console.evaluate((x) => chrome.runtime.sendMessage(x), m));
-  await page.addInitScript(() => {
-    chrome.runtime.sendMessage = (window as unknown as { viaOptions: typeof chrome.runtime.sendMessage }).viaOptions;
-  });
-  await page.goto(new URL('/src/popup/index.html', ext.console.url()).href);
-}
 /** The suggestion that holds an entry with this title */
 const cardOf = (page: Page, title: string) => page.locator('div.rounded-xl', { has: page.getByRole('checkbox', { name: new RegExp(title) }) }).last();
-const shot = (page: Page, name: string) => (process.env.SHOTS ? page.waitForTimeout(500).then(() => page.screenshot({ path: `${process.env.SHOTS}/${name}.png` })) : null);
 
 test('merging from the security pane: same passkey account, unnamed passkeys, exact copies', async ({ ext, page }) => {
   // The same account: the login's e-mail is the passkey's account name

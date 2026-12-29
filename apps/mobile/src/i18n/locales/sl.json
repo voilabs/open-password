@@ -138,5 +138,9 @@
   "dupKeepBy": "Kateri vnos ostane",
   "dupByUsed": "Zadnja uporaba",
   "dupByChanged": "Zadnja sprememba",
-  "dupNoUse": "v tej napravi ni zapisa"
+  "dupNoUse": "v tej napravi ni zapisa",
+  "firstSyncTitle": "Trezor se sinhronizira",
+  "firstSyncDesc": "Vaši vnosi se prenašajo v to napravo. Prvič lahko traja nekaj časa.",
+  "firstSyncFailed": "Sinhronizacija ni bila dokončana",
+  "firstSyncSkip": "Vseeno odpri trezor"
 }

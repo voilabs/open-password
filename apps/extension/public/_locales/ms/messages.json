@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Entri lain dipindahkan ke tong sampah, dan boleh dipulihkan dari situ."
+  },
+  "vaultLargeWindow": {
+    "message": "Buka dalam tetingkap lebih besar"
+  },
+  "vaultSelectMany": {
+    "message": "Pilih entri"
+  },
+  "vaultSelectedCount": {
+    "message": "Dipilih: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Pilih semua"
+  },
+  "vaultSelectNone": {
+    "message": "Kosongkan pilihan"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Anda boleh memulihkannya daripada sampah."
+  },
+  "firstSyncTitle": {
+    "message": "Menyegerakkan peti simpanan anda"
+  },
+  "firstSyncDesc": {
+    "message": "Entri anda sedang dimuat turun ke peranti ini. Kali pertama mungkin mengambil sedikit masa."
+  },
+  "firstSyncFailed": {
+    "message": "Penyegerakan tidak selesai"
+  },
+  "firstSyncSkip": {
+    "message": "Buka juga peti simpanan"
   }
 }

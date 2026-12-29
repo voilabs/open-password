@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Diğer kayıtlar çöp kutusuna taşınır; oradan geri yükleyebilirsiniz."
+  },
+  "vaultLargeWindow": {
+    "message": "Büyük pencerede aç"
+  },
+  "vaultSelectMany": {
+    "message": "Kayıt seç"
+  },
+  "vaultSelectedCount": {
+    "message": "Seçilen: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Tümünü seç"
+  },
+  "vaultSelectNone": {
+    "message": "Seçimi temizle"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Bunları çöp kutusundan geri yükleyebilirsiniz."
+  },
+  "firstSyncTitle": {
+    "message": "Kasan senkronize ediliyor"
+  },
+  "firstSyncDesc": {
+    "message": "Kayıtların bu cihaza indiriliyor. İlk seferinde biraz sürebilir."
+  },
+  "firstSyncFailed": {
+    "message": "Senkronizasyon tamamlanamadı"
+  },
+  "firstSyncSkip": {
+    "message": "Kasayı yine de aç"
   }
 }

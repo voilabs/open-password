@@ -138,5 +138,9 @@
   "dupKeepBy": "Säilytettävä kohde",
   "dupByUsed": "Viimeksi käytetty",
   "dupByChanged": "Viimeksi muutettu",
-  "dupNoUse": "ei tietoa tällä laitteella"
+  "dupNoUse": "ei tietoa tällä laitteella",
+  "firstSyncTitle": "Holvia synkronoidaan",
+  "firstSyncDesc": "Kohteitasi ladataan tälle laitteelle. Ensimmäisellä kerralla se voi kestää hetken.",
+  "firstSyncFailed": "Synkronointi ei valmistunut",
+  "firstSyncSkip": "Avaa holvi silti"
 }

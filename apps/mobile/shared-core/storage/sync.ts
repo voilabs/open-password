@@ -31,6 +31,9 @@ export interface SyncReport {
   readonly errors: Array<{ id: UUID; message: string }>;
 }
 
+/** False when every download was refused (a rate limit, say): a newly connected vault is then still empty. */
+export const cameDown = (r: SyncReport): boolean => r.errors.length === 0 || r.pulled.length > 0;
+
 const nowIso = (): string => new Date().toISOString();
 
 export class SyncEngine {

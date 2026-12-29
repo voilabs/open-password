@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Οι άλλες εγγραφές πάνε στον κάδο, από όπου μπορείτε να τις επαναφέρετε."
+  },
+  "vaultLargeWindow": {
+    "message": "Άνοιγμα σε μεγαλύτερο παράθυρο"
+  },
+  "vaultSelectMany": {
+    "message": "Επιλογή καταχωρίσεων"
+  },
+  "vaultSelectedCount": {
+    "message": "Επιλεγμένα: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Επιλογή όλων"
+  },
+  "vaultSelectNone": {
+    "message": "Εκκαθάριση επιλογής"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Μπορείτε να τις επαναφέρετε από τον κάδο."
+  },
+  "firstSyncTitle": {
+    "message": "Γίνεται συγχρονισμός"
+  },
+  "firstSyncDesc": {
+    "message": "Οι καταχωρίσεις σας κατεβαίνουν σε αυτή τη συσκευή. Την πρώτη φορά μπορεί να πάρει λίγο χρόνο."
+  },
+  "firstSyncFailed": {
+    "message": "Ο συγχρονισμός δεν ολοκληρώθηκε"
+  },
+  "firstSyncSkip": {
+    "message": "Άνοιγμα ούτως ή άλλως"
   }
 }

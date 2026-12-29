@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "बाकी एंट्री ट्रैश में जाएँगी, जहाँ से आप उन्हें वापस ला सकते हैं।"
+  },
+  "vaultLargeWindow": {
+    "message": "बड़ी विंडो में खोलें"
+  },
+  "vaultSelectMany": {
+    "message": "प्रविष्टियाँ चुनें"
+  },
+  "vaultSelectedCount": {
+    "message": "चयनित: $1"
+  },
+  "vaultSelectAll": {
+    "message": "सभी चुनें"
+  },
+  "vaultSelectNone": {
+    "message": "चयन हटाएँ"
+  },
+  "vaultTrashManyMsg": {
+    "message": "आप इन्हें ट्रैश से पुनर्स्थापित कर सकते हैं।"
+  },
+  "firstSyncTitle": {
+    "message": "आपकी वॉल्ट सिंक हो रही है"
+  },
+  "firstSyncDesc": {
+    "message": "आपकी प्रविष्टियाँ इस डिवाइस पर डाउनलोड हो रही हैं। पहली बार थोड़ा समय लग सकता है।"
+  },
+  "firstSyncFailed": {
+    "message": "सिंक पूरा नहीं हुआ"
+  },
+  "firstSyncSkip": {
+    "message": "फिर भी वॉल्ट खोलें"
   }
 }

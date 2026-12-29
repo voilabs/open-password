@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "മറ്റ് എൻട്രികൾ ട്രാഷിലേക്ക് പോകും, അവിടെ നിന്ന് പുനഃസ്ഥാപിക്കാം."
+  },
+  "vaultLargeWindow": {
+    "message": "വലിയ വിൻഡോയിൽ തുറക്കുക"
+  },
+  "vaultSelectMany": {
+    "message": "എൻട്രികൾ തിരഞ്ഞെടുക്കുക"
+  },
+  "vaultSelectedCount": {
+    "message": "തിരഞ്ഞെടുത്തവ: $1"
+  },
+  "vaultSelectAll": {
+    "message": "എല്ലാം തിരഞ്ഞെടുക്കുക"
+  },
+  "vaultSelectNone": {
+    "message": "തിരഞ്ഞെടുപ്പ് മായ്ക്കുക"
+  },
+  "vaultTrashManyMsg": {
+    "message": "ട്രാഷിൽ നിന്ന് അവ പുനഃസ്ഥാപിക്കാം."
+  },
+  "firstSyncTitle": {
+    "message": "നിങ്ങളുടെ വോൾട്ട് സമന്വയിപ്പിക്കുന്നു"
+  },
+  "firstSyncDesc": {
+    "message": "നിങ്ങളുടെ എൻട്രികൾ ഈ ഉപകരണത്തിലേക്ക് ഡൗൺലോഡ് ചെയ്യുന്നു. ആദ്യ തവണ അൽപ്പം സമയമെടുത്തേക്കാം."
+  },
+  "firstSyncFailed": {
+    "message": "സമന്വയം പൂർത്തിയായില്ല"
+  },
+  "firstSyncSkip": {
+    "message": "എന്തായാലും വോൾട്ട് തുറക്കുക"
   }
 }

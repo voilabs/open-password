@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Os outros itens vão para a lixeira, de onde você pode restaurá-los."
+  },
+  "vaultLargeWindow": {
+    "message": "Abrir em uma janela maior"
+  },
+  "vaultSelectMany": {
+    "message": "Selecionar entradas"
+  },
+  "vaultSelectedCount": {
+    "message": "Selecionadas: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Selecionar tudo"
+  },
+  "vaultSelectNone": {
+    "message": "Limpar seleção"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Você pode restaurá-las da lixeira."
+  },
+  "firstSyncTitle": {
+    "message": "Sincronizando seu cofre"
+  },
+  "firstSyncDesc": {
+    "message": "Suas entradas estão sendo baixadas para este dispositivo. A primeira vez pode demorar um pouco."
+  },
+  "firstSyncFailed": {
+    "message": "A sincronização não terminou"
+  },
+  "firstSyncSkip": {
+    "message": "Abrir o cofre mesmo assim"
   }
 }

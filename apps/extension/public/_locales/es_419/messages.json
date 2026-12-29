@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Las demás entradas pasan a la papelera, desde donde puedes restaurarlas."
+  },
+  "vaultLargeWindow": {
+    "message": "Abrir en una ventana más grande"
+  },
+  "vaultSelectMany": {
+    "message": "Seleccionar entradas"
+  },
+  "vaultSelectedCount": {
+    "message": "Seleccionadas: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Seleccionar todo"
+  },
+  "vaultSelectNone": {
+    "message": "Borrar selección"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Puedes restaurarlas desde la papelera."
+  },
+  "firstSyncTitle": {
+    "message": "Sincronizando tu bóveda"
+  },
+  "firstSyncDesc": {
+    "message": "Tus entradas se están descargando en este dispositivo. La primera vez puede tardar un momento."
+  },
+  "firstSyncFailed": {
+    "message": "La sincronización no terminó"
+  },
+  "firstSyncSkip": {
+    "message": "Abrir la bóveda de todos modos"
   }
 }

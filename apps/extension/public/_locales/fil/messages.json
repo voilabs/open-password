@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Mapupunta sa trash ang ibang entry, kung saan maibabalik mo ang mga ito."
+  },
+  "vaultLargeWindow": {
+    "message": "Buksan sa mas malaking window"
+  },
+  "vaultSelectMany": {
+    "message": "Pumili ng mga entry"
+  },
+  "vaultSelectedCount": {
+    "message": "Napili: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Piliin lahat"
+  },
+  "vaultSelectNone": {
+    "message": "I-clear ang pinili"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Maibabalik mo ang mga ito mula sa basurahan."
+  },
+  "firstSyncTitle": {
+    "message": "Sini-sync ang vault mo"
+  },
+  "firstSyncDesc": {
+    "message": "Dina-download ang mga entry mo sa device na ito. Maaaring matagalan nang kaunti sa unang beses."
+  },
+  "firstSyncFailed": {
+    "message": "Hindi natapos ang pag-sync"
+  },
+  "firstSyncSkip": {
+    "message": "Buksan pa rin ang vault"
   }
 }

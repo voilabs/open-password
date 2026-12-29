@@ -138,5 +138,9 @@
   "dupKeepBy": "የሚቆየው ግቤት",
   "dupByUsed": "መጨረሻ ጥቅም ላይ የዋለ",
   "dupByChanged": "መጨረሻ የተቀየረ",
-  "dupNoUse": "በዚህ መሣሪያ ላይ መዝገብ የለም"
+  "dupNoUse": "በዚህ መሣሪያ ላይ መዝገብ የለም",
+  "firstSyncTitle": "ካዝናዎ በመመሳሰል ላይ ነው",
+  "firstSyncDesc": "ግቤቶችዎ ወደዚህ መሣሪያ እየወረዱ ነው። የመጀመሪያው ጊዜ ትንሽ ሊቆይ ይችላል።",
+  "firstSyncFailed": "ማመሳሰሉ አልተጠናቀቀም",
+  "firstSyncSkip": "ቢሆንም ካዝናውን ክፈት"
 }

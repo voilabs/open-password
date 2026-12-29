@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "其他条目会移到回收站，可从那里恢复。"
+  },
+  "vaultLargeWindow": {
+    "message": "在更大的窗口中打开"
+  },
+  "vaultSelectMany": {
+    "message": "选择条目"
+  },
+  "vaultSelectedCount": {
+    "message": "已选择：$1"
+  },
+  "vaultSelectAll": {
+    "message": "全选"
+  },
+  "vaultSelectNone": {
+    "message": "清除选择"
+  },
+  "vaultTrashManyMsg": {
+    "message": "您可以从回收站恢复它们。"
+  },
+  "firstSyncTitle": {
+    "message": "正在同步您的保险库"
+  },
+  "firstSyncDesc": {
+    "message": "正在将您的条目下载到此设备。首次可能需要一点时间。"
+  },
+  "firstSyncFailed": {
+    "message": "同步未完成"
+  },
+  "firstSyncSkip": {
+    "message": "仍然打开保险库"
   }
 }

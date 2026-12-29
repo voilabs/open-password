@@ -138,5 +138,9 @@
   "dupKeepBy": "Element der beholdes",
   "dupByUsed": "Sidst brugt",
   "dupByChanged": "Sidst ændret",
-  "dupNoUse": "ingen registrering på denne enhed"
+  "dupNoUse": "ingen registrering på denne enhed",
+  "firstSyncTitle": "Din boks synkroniseres",
+  "firstSyncDesc": "Dine poster hentes til denne enhed. Første gang kan det tage lidt tid.",
+  "firstSyncFailed": "Synkroniseringen blev ikke færdig",
+  "firstSyncSkip": "Åbn boksen alligevel"
 }

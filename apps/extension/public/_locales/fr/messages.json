@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Les autres entrées vont dans la corbeille, d’où vous pouvez les restaurer."
+  },
+  "vaultLargeWindow": {
+    "message": "Ouvrir dans une fenêtre plus grande"
+  },
+  "vaultSelectMany": {
+    "message": "Sélectionner des entrées"
+  },
+  "vaultSelectedCount": {
+    "message": "Sélection : $1"
+  },
+  "vaultSelectAll": {
+    "message": "Tout sélectionner"
+  },
+  "vaultSelectNone": {
+    "message": "Effacer la sélection"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Vous pouvez les restaurer depuis la corbeille."
+  },
+  "firstSyncTitle": {
+    "message": "Synchronisation du coffre"
+  },
+  "firstSyncDesc": {
+    "message": "Vos entrées sont en cours de téléchargement sur cet appareil. La première fois peut prendre un moment."
+  },
+  "firstSyncFailed": {
+    "message": "La synchronisation n’a pas abouti"
+  },
+  "firstSyncSkip": {
+    "message": "Ouvrir le coffre quand même"
   }
 }

@@ -33,6 +33,14 @@ Detection runs locally in the page. No page content or credential is sent to an 
 - **Addresses:** each login can match by domain, host, origin, address prefix or exact address. Sites that imitate a saved domain show a warning instead of an account.
 - **Messages** (`src/background/sender.ts`, `src/shared/message-schema.ts`): every message from a page is checked for sender, tab, frame, origin and shape. Captured credentials stay in memory, expire after a few minutes and are dropped when the vault locks.
 
+## Larger window
+
+The arrows button in the popup opens the vault in a browser tab, with the vaults, the trash and the tools in a sidebar. The tab empties itself when the vault locks. In the popup the same places are in the menu at the top left.
+
+## Selecting several entries
+
+The button beside the sort order ticks entries (Shift for a range, Ctrl + click to start). They move to the trash together; in the trash they are restored or deleted for good.
+
 ## Merging duplicate entries
 
 **Settings → Security → Merge suggestions** (also in the popup's **Security** pane) groups entries of one vault that hold the same account: the same user name or e-mail on one site, the same account name in a passkey, or an exact copy. Entries without any account name are listed separately. Everything is ticked in advance: untick what does not belong, and choose which entry stays by last use, by last change or by hand. **Merge all** covers only the certain groups. The last use (a fill, a passkey sign-in, or a copied password or 2FA code) is remembered on this device only, as an entry id and a time. **Merge** in an entry's menu does the same for any entries of one site. The kept entry gets every password, passkey, 2FA code and note; the others go to the trash.

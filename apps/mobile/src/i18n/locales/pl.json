@@ -138,5 +138,9 @@
   "dupKeepBy": "Który wpis zostaje",
   "dupByUsed": "Ostatnie użycie",
   "dupByChanged": "Ostatnia zmiana",
-  "dupNoUse": "brak danych na tym urządzeniu"
+  "dupNoUse": "brak danych na tym urządzeniu",
+  "firstSyncTitle": "Synchronizowanie sejfu",
+  "firstSyncDesc": "Twoje wpisy są pobierane na to urządzenie. Za pierwszym razem może to chwilę potrwać.",
+  "firstSyncFailed": "Synchronizacja nie została ukończona",
+  "firstSyncSkip": "Otwórz sejf mimo to"
 }

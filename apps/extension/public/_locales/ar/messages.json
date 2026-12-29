@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "تنتقل العناصر الأخرى إلى المهملات ويمكنك استعادتها من هناك."
+  },
+  "vaultLargeWindow": {
+    "message": "فتح في نافذة أكبر"
+  },
+  "vaultSelectMany": {
+    "message": "تحديد إدخالات"
+  },
+  "vaultSelectedCount": {
+    "message": "المحدد: $1"
+  },
+  "vaultSelectAll": {
+    "message": "تحديد الكل"
+  },
+  "vaultSelectNone": {
+    "message": "إلغاء التحديد"
+  },
+  "vaultTrashManyMsg": {
+    "message": "يمكنك استعادتها من سلة المهملات."
+  },
+  "firstSyncTitle": {
+    "message": "جارٍ مزامنة خزنتك"
+  },
+  "firstSyncDesc": {
+    "message": "يتم تنزيل إدخالاتك إلى هذا الجهاز. قد يستغرق ذلك بعض الوقت في المرة الأولى."
+  },
+  "firstSyncFailed": {
+    "message": "لم تكتمل المزامنة"
+  },
+  "firstSyncSkip": {
+    "message": "فتح الخزنة على أي حال"
   }
 }

@@ -138,5 +138,9 @@
   "dupKeepBy": "Melyik elem maradjon",
   "dupByUsed": "Utolsó használat",
   "dupByChanged": "Utolsó módosítás",
-  "dupNoUse": "nincs adat ezen az eszközön"
+  "dupNoUse": "nincs adat ezen az eszközön",
+  "firstSyncTitle": "A széf szinkronizálása folyamatban",
+  "firstSyncDesc": "A bejegyzéseid letöltődnek erre az eszközre. Első alkalommal ez eltarthat egy ideig.",
+  "firstSyncFailed": "A szinkronizálás nem fejeződött be",
+  "firstSyncSkip": "Széf megnyitása így is"
 }

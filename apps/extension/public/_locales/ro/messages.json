@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Celelalte intrări ajung în coșul de gunoi, de unde le poți restaura."
+  },
+  "vaultLargeWindow": {
+    "message": "Deschide într-o fereastră mai mare"
+  },
+  "vaultSelectMany": {
+    "message": "Selectează intrări"
+  },
+  "vaultSelectedCount": {
+    "message": "Selectate: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Selectează tot"
+  },
+  "vaultSelectNone": {
+    "message": "Golește selecția"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Le poți restaura din coșul de gunoi."
+  },
+  "firstSyncTitle": {
+    "message": "Seiful se sincronizează"
+  },
+  "firstSyncDesc": {
+    "message": "Intrările tale se descarcă pe acest dispozitiv. Prima dată poate dura puțin."
+  },
+  "firstSyncFailed": {
+    "message": "Sincronizarea nu s-a încheiat"
+  },
+  "firstSyncSkip": {
+    "message": "Deschide seiful oricum"
   }
 }

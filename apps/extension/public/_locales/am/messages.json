@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "ሌሎቹ ግቤቶች ወደ መጣያ ይሄዳሉ፤ ከዚያ ወደነበሩበት መመለስ ይችላሉ።"
+  },
+  "vaultLargeWindow": {
+    "message": "በትልቅ መስኮት ክፈት"
+  },
+  "vaultSelectMany": {
+    "message": "ግቤቶችን ምረጥ"
+  },
+  "vaultSelectedCount": {
+    "message": "የተመረጡ፦ $1"
+  },
+  "vaultSelectAll": {
+    "message": "ሁሉንም ምረጥ"
+  },
+  "vaultSelectNone": {
+    "message": "ምርጫን አጽዳ"
+  },
+  "vaultTrashManyMsg": {
+    "message": "ከመጣያው ወደነበሩበት መመለስ ይችላሉ።"
+  },
+  "firstSyncTitle": {
+    "message": "ካዝናዎ በመመሳሰል ላይ ነው"
+  },
+  "firstSyncDesc": {
+    "message": "ግቤቶችዎ ወደዚህ መሣሪያ እየወረዱ ነው። የመጀመሪያው ጊዜ ትንሽ ሊቆይ ይችላል።"
+  },
+  "firstSyncFailed": {
+    "message": "ማመሳሰሉ አልተጠናቀቀም"
+  },
+  "firstSyncSkip": {
+    "message": "ቢሆንም ካዝናውን ክፈት"
   }
 }

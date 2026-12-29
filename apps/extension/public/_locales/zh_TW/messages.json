@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "其他項目會移到垃圾桶，可從那裡還原。"
+  },
+  "vaultLargeWindow": {
+    "message": "在較大的視窗中開啟"
+  },
+  "vaultSelectMany": {
+    "message": "選取項目"
+  },
+  "vaultSelectedCount": {
+    "message": "已選取：$1"
+  },
+  "vaultSelectAll": {
+    "message": "全選"
+  },
+  "vaultSelectNone": {
+    "message": "清除選取"
+  },
+  "vaultTrashManyMsg": {
+    "message": "您可以從垃圾桶還原這些項目。"
+  },
+  "firstSyncTitle": {
+    "message": "正在同步您的保險庫"
+  },
+  "firstSyncDesc": {
+    "message": "正在將您的項目下載到此裝置。首次可能需要一點時間。"
+  },
+  "firstSyncFailed": {
+    "message": "同步未完成"
+  },
+  "firstSyncSkip": {
+    "message": "仍要開啟保險庫"
   }
 }

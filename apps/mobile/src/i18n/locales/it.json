@@ -138,5 +138,9 @@
   "dupKeepBy": "Voce da mantenere",
   "dupByUsed": "Ultimo utilizzo",
   "dupByChanged": "Ultima modifica",
-  "dupNoUse": "nessun dato su questo dispositivo"
+  "dupNoUse": "nessun dato su questo dispositivo",
+  "firstSyncTitle": "Sincronizzazione della cassaforte",
+  "firstSyncDesc": "Le tue voci vengono scaricate su questo dispositivo. La prima volta può richiedere un momento.",
+  "firstSyncFailed": "La sincronizzazione non è terminata",
+  "firstSyncSkip": "Apri comunque la cassaforte"
 }

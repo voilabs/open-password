@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "De andre oppføringene flyttes til papirkurven, der du kan gjenopprette dem."
+  },
+  "vaultLargeWindow": {
+    "message": "Åpne i et større vindu"
+  },
+  "vaultSelectMany": {
+    "message": "Velg oppføringer"
+  },
+  "vaultSelectedCount": {
+    "message": "Valgt: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Velg alle"
+  },
+  "vaultSelectNone": {
+    "message": "Fjern valg"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Du kan gjenopprette dem fra papirkurven."
+  },
+  "firstSyncTitle": {
+    "message": "Hvelvet synkroniseres"
+  },
+  "firstSyncDesc": {
+    "message": "Oppføringene dine lastes ned til denne enheten. Første gang kan det ta litt tid."
+  },
+  "firstSyncFailed": {
+    "message": "Synkroniseringen ble ikke fullført"
+  },
+  "firstSyncSkip": {
+    "message": "Åpne hvelvet likevel"
   }
 }

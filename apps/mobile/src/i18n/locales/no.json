@@ -138,5 +138,9 @@
   "dupKeepBy": "Oppføring som beholdes",
   "dupByUsed": "Sist brukt",
   "dupByChanged": "Sist endret",
-  "dupNoUse": "ikke registrert på denne enheten"
+  "dupNoUse": "ikke registrert på denne enheten",
+  "firstSyncTitle": "Hvelvet synkroniseres",
+  "firstSyncDesc": "Oppføringene dine lastes ned til denne enheten. Første gang kan det ta litt tid.",
+  "firstSyncFailed": "Synkroniseringen ble ikke fullført",
+  "firstSyncSkip": "Åpne hvelvet likevel"
 }

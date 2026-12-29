@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "שאר הפריטים יעברו לאשפה, ומשם אפשר לשחזר אותם."
+  },
+  "vaultLargeWindow": {
+    "message": "פתיחה בחלון גדול יותר"
+  },
+  "vaultSelectMany": {
+    "message": "בחירת רשומות"
+  },
+  "vaultSelectedCount": {
+    "message": "נבחרו: $1"
+  },
+  "vaultSelectAll": {
+    "message": "בחירת הכול"
+  },
+  "vaultSelectNone": {
+    "message": "ניקוי הבחירה"
+  },
+  "vaultTrashManyMsg": {
+    "message": "אפשר לשחזר אותן מהאשפה."
+  },
+  "firstSyncTitle": {
+    "message": "הכספת מסתנכרנת"
+  },
+  "firstSyncDesc": {
+    "message": "הרשומות שלך יורדות למכשיר הזה. בפעם הראשונה זה עשוי לקחת רגע."
+  },
+  "firstSyncFailed": {
+    "message": "הסנכרון לא הושלם"
+  },
+  "firstSyncSkip": {
+    "message": "פתיחת הכספת בכל זאת"
   }
 }

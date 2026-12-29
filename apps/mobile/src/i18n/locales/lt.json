@@ -138,5 +138,9 @@
   "dupKeepBy": "Kurį įrašą palikti",
   "dupByUsed": "Paskutinį kartą naudota",
   "dupByChanged": "Paskutinį kartą keista",
-  "dupNoUse": "šiame įrenginyje duomenų nėra"
+  "dupNoUse": "šiame įrenginyje duomenų nėra",
+  "firstSyncTitle": "Saugykla sinchronizuojama",
+  "firstSyncDesc": "Jūsų įrašai atsisiunčiami į šį įrenginį. Pirmą kartą tai gali šiek tiek užtrukti.",
+  "firstSyncFailed": "Sinchronizavimas nebaigtas",
+  "firstSyncSkip": "Vis tiek atidaryti saugyklą"
 }

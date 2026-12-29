@@ -157,6 +157,9 @@ textarea.field { height: auto; padding: 12px 14px; resize: vertical; line-height
 .lock { width: min(420px, 100%); display: grid; gap: 18px; text-align: left; }
 .lock-mark { justify-self: start; }
 .lock h1 { font-size: 56px; letter-spacing: -0.05em; }
+.first-sync { display: flex; align-items: flex-start; gap: 10px; }
+.first-sync .spin { flex: none; margin-top: 3px; border-color: var(--paper-3); border-top-color: var(--accent); }
+.lock > p.err { color: var(--danger); }
 .lock > p { color: var(--muted); }
 .lock .chips { justify-content: flex-start; }
 .pwfield { display: flex; align-items: center; gap: 10px; height: 54px; padding: 0 5px 0 16px; color: var(--muted); }

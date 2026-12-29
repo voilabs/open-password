@@ -138,5 +138,9 @@
   "dupKeepBy": "Qual item manter",
   "dupByUsed": "Último uso",
   "dupByChanged": "Última alteração",
-  "dupNoUse": "sem registro neste dispositivo"
+  "dupNoUse": "sem registro neste dispositivo",
+  "firstSyncTitle": "Sincronizando seu cofre",
+  "firstSyncDesc": "Suas entradas estão sendo baixadas para este dispositivo. A primeira vez pode demorar um pouco.",
+  "firstSyncFailed": "A sincronização não terminou",
+  "firstSyncSkip": "Abrir o cofre mesmo assim"
 }

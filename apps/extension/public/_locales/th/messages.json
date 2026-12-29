@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "รายการอื่นจะย้ายไปถังขยะ ซึ่งกู้คืนได้"
+  },
+  "vaultLargeWindow": {
+    "message": "เปิดในหน้าต่างที่ใหญ่ขึ้น"
+  },
+  "vaultSelectMany": {
+    "message": "เลือกรายการ"
+  },
+  "vaultSelectedCount": {
+    "message": "เลือกแล้ว: $1"
+  },
+  "vaultSelectAll": {
+    "message": "เลือกทั้งหมด"
+  },
+  "vaultSelectNone": {
+    "message": "ล้างการเลือก"
+  },
+  "vaultTrashManyMsg": {
+    "message": "คุณกู้คืนรายการเหล่านี้จากถังขยะได้"
+  },
+  "firstSyncTitle": {
+    "message": "กำลังซิงค์ตู้นิรภัยของคุณ"
+  },
+  "firstSyncDesc": {
+    "message": "กำลังดาวน์โหลดรายการของคุณลงในอุปกรณ์นี้ ครั้งแรกอาจใช้เวลาสักครู่"
+  },
+  "firstSyncFailed": {
+    "message": "ซิงค์ไม่เสร็จสมบูรณ์"
+  },
+  "firstSyncSkip": {
+    "message": "เปิดตู้นิรภัยต่อไป"
   }
 }

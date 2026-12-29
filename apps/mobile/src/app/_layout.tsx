@@ -14,13 +14,14 @@ import { CredentialExchangeImport } from '../lib/autofill/exchange';
 import { AppHeader } from '../ui/AppHeader';
 
 function Themed() {
-  const { settings, status } = useSession();
+  const { settings, status, firstSync } = useSession();
   const sys = useColorScheme();
   const t = useT();
   const dark = settings.theme === 'dark' || (settings.theme === 'auto' && sys === 'dark');
   const theme = useMemo(() => ({ c: dark ? DARK : LIGHT, dark }), [dark]);
   const c = theme.c;
-  const unlocked = status === 'unlocked';
+  const connecting = status === 'unlocked' && firstSync;
+  const unlocked = status === 'unlocked' && !firstSync;
   // Uygulama teması yerel bileşenlere de uygulanır (sekme çubuğu, başlıklar, uyarılar, klavye):
   // aksi halde sistem koyuyken açık temada sekme çubuğu koyu kalıyordu.
   useEffect(() => {
@@ -48,6 +49,9 @@ function Themed() {
         </Stack.Protected>
         <Stack.Protected guard={status === 'locked'}>
           <Stack.Screen name="lock" options={{ headerShown: false }} />
+        </Stack.Protected>
+        <Stack.Protected guard={connecting}>
+          <Stack.Screen name="first-sync" options={{ headerShown: false }} />
         </Stack.Protected>
         <Stack.Protected guard={unlocked}>
           <Stack.Screen name="(tabs)" options={{ headerShown: false }} />

@@ -227,5 +227,9 @@
   "dupKeepBy": "Hangi kayıt kalsın",
   "dupByUsed": "Son kullanılma",
   "dupByChanged": "Son değişiklik",
-  "dupNoUse": "bu cihazda kaydı yok"
+  "dupNoUse": "bu cihazda kaydı yok",
+  "firstSyncTitle": "Kasan senkronize ediliyor",
+  "firstSyncDesc": "Kayıtların bu cihaza indiriliyor. İlk seferinde biraz sürebilir.",
+  "firstSyncFailed": "Senkronizasyon tamamlanamadı",
+  "firstSyncSkip": "Kasayı yine de aç"
 }

@@ -138,5 +138,9 @@
   "dupKeepBy": "Entrée à garder",
   "dupByUsed": "Dernière utilisation",
   "dupByChanged": "Dernière modification",
-  "dupNoUse": "aucune trace sur cet appareil"
+  "dupNoUse": "aucune trace sur cet appareil",
+  "firstSyncTitle": "Synchronisation du coffre",
+  "firstSyncDesc": "Vos entrées sont en cours de téléchargement sur cet appareil. La première fois peut prendre un moment.",
+  "firstSyncFailed": "La synchronisation n’a pas abouti",
+  "firstSyncSkip": "Ouvrir le coffre quand même"
 }

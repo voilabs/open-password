@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "બાકીની એન્ટ્રીઓ ટ્રેશમાં જશે, જ્યાંથી તમે તેમને પાછી લાવી શકો છો."
+  },
+  "vaultLargeWindow": {
+    "message": "મોટી વિન્ડોમાં ખોલો"
+  },
+  "vaultSelectMany": {
+    "message": "એન્ટ્રીઓ પસંદ કરો"
+  },
+  "vaultSelectedCount": {
+    "message": "પસંદ કરેલ: $1"
+  },
+  "vaultSelectAll": {
+    "message": "બધી પસંદ કરો"
+  },
+  "vaultSelectNone": {
+    "message": "પસંદગી સાફ કરો"
+  },
+  "vaultTrashManyMsg": {
+    "message": "તમે તેમને ટ્રેશમાંથી પુનઃસ્થાપિત કરી શકો છો."
+  },
+  "firstSyncTitle": {
+    "message": "તમારી વૉલ્ટ સિંક થઈ રહી છે"
+  },
+  "firstSyncDesc": {
+    "message": "તમારી એન્ટ્રીઓ આ ઉપકરણ પર ડાઉનલોડ થઈ રહી છે. પહેલી વાર થોડો સમય લાગી શકે છે."
+  },
+  "firstSyncFailed": {
+    "message": "સિંક પૂર્ણ થયું નહીં"
+  },
+  "firstSyncSkip": {
+    "message": "તેમ છતાં વૉલ્ટ ખોલો"
   }
 }

@@ -138,5 +138,9 @@
   "dupKeepBy": "Milline kirje jääb",
   "dupByUsed": "Viimati kasutatud",
   "dupByChanged": "Viimati muudetud",
-  "dupNoUse": "selles seadmes kirjet pole"
+  "dupNoUse": "selles seadmes kirjet pole",
+  "firstSyncTitle": "Hoidlat sünkroonitakse",
+  "firstSyncDesc": "Sinu kirjeid laaditakse sellesse seadmesse. Esimesel korral võib see veidi aega võtta.",
+  "firstSyncFailed": "Sünkroonimine ei jõudnud lõpule",
+  "firstSyncSkip": "Ava hoidla ikkagi"
 }

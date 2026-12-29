@@ -138,5 +138,9 @@
   "dupKeepBy": "残す項目",
   "dupByUsed": "最終使用",
   "dupByChanged": "最終変更",
-  "dupNoUse": "この端末に記録なし"
+  "dupNoUse": "この端末に記録なし",
+  "firstSyncTitle": "保管庫を同期しています",
+  "firstSyncDesc": "項目をこのデバイスにダウンロードしています。初回は少し時間がかかることがあります。",
+  "firstSyncFailed": "同期が完了しませんでした",
+  "firstSyncSkip": "このまま保管庫を開く"
 }

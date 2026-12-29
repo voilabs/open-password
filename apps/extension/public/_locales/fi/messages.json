@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Muut kohteet siirtyvät roskakoriin, josta voit palauttaa ne."
+  },
+  "vaultLargeWindow": {
+    "message": "Avaa suuremmassa ikkunassa"
+  },
+  "vaultSelectMany": {
+    "message": "Valitse kohteita"
+  },
+  "vaultSelectedCount": {
+    "message": "Valittu: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Valitse kaikki"
+  },
+  "vaultSelectNone": {
+    "message": "Tyhjennä valinta"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Voit palauttaa ne roskakorista."
+  },
+  "firstSyncTitle": {
+    "message": "Holvia synkronoidaan"
+  },
+  "firstSyncDesc": {
+    "message": "Kohteitasi ladataan tälle laitteelle. Ensimmäisellä kerralla se voi kestää hetken."
+  },
+  "firstSyncFailed": {
+    "message": "Synkronointi ei valmistunut"
+  },
+  "firstSyncSkip": {
+    "message": "Avaa holvi silti"
   }
 }

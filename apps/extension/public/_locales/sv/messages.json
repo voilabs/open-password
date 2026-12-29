@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Övriga poster flyttas till papperskorgen, där du kan återställa dem."
+  },
+  "vaultLargeWindow": {
+    "message": "Öppna i ett större fönster"
+  },
+  "vaultSelectMany": {
+    "message": "Välj poster"
+  },
+  "vaultSelectedCount": {
+    "message": "Valda: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Välj alla"
+  },
+  "vaultSelectNone": {
+    "message": "Rensa markering"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Du kan återställa dem från papperskorgen."
+  },
+  "firstSyncTitle": {
+    "message": "Ditt valv synkroniseras"
+  },
+  "firstSyncDesc": {
+    "message": "Dina poster laddas ned till den här enheten. Första gången kan det ta en stund."
+  },
+  "firstSyncFailed": {
+    "message": "Synkroniseringen blev inte klar"
+  },
+  "firstSyncSkip": {
+    "message": "Öppna valvet ändå"
   }
 }

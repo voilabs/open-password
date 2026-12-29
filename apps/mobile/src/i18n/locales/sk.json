@@ -138,5 +138,9 @@
   "dupKeepBy": "Ktorá položka zostane",
   "dupByUsed": "Naposledy použité",
   "dupByChanged": "Naposledy zmenené",
-  "dupNoUse": "na tomto zariadení bez záznamu"
+  "dupNoUse": "na tomto zariadení bez záznamu",
+  "firstSyncTitle": "Trezor sa synchronizuje",
+  "firstSyncDesc": "Vaše záznamy sa sťahujú do tohto zariadenia. Prvýkrát to môže chvíľu trvať.",
+  "firstSyncFailed": "Synchronizácia sa nedokončila",
+  "firstSyncSkip": "Napriek tomu otvoriť trezor"
 }

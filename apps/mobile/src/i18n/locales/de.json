@@ -138,5 +138,9 @@
   "dupKeepBy": "Welcher Eintrag bleibt",
   "dupByUsed": "Zuletzt verwendet",
   "dupByChanged": "Zuletzt geändert",
-  "dupNoUse": "auf diesem Gerät nicht erfasst"
+  "dupNoUse": "auf diesem Gerät nicht erfasst",
+  "firstSyncTitle": "Dein Tresor wird synchronisiert",
+  "firstSyncDesc": "Deine Einträge werden auf dieses Gerät geladen. Beim ersten Mal kann das einen Moment dauern.",
+  "firstSyncFailed": "Synchronisierung nicht abgeschlossen",
+  "firstSyncSkip": "Tresor trotzdem öffnen"
 }

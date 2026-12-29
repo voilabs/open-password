@@ -20,6 +20,7 @@ import { GitHubError } from '@core/storage/github';
 import { StorageError, createBackend, normalizeStorageConfig, storageLabel, storageOrigin } from '@core/storage';
 import type { Base64, EncryptedFile, GitHubConfig, PasskeyCredential, StorageConfig, StorageKind, UUID, VaultEntry, VaultMeta } from '@core/types';
 import { parseHost, registrableDomain, stripWww, type UrlMatchMode } from '@core/url';
+import { cameDown, type SyncReport } from '@core/storage/sync';
 import { Vault, VaultNotFoundError, WrongPasswordError, emptyEntryInput, entryMatch } from '@core/vault';
 import { attachPasskey, attachPassword, passkeyCandidates, passwordCandidates, signsInAs, type OwnedEntry } from '../shared/accounts';
 import { moveUse, rememberUse, type LastUsed } from '@core/usage';
@@ -202,6 +203,22 @@ async function ownerOf(id: UUID): Promise<Vault> {
   return requireVault();
 }
 
+/** Runs one change on several entries, each in its own vault; syncs once, also when one of them fails. */
+async function changeEntries(ids: readonly UUID[], change: (v: Vault, id: UUID) => Promise<unknown>): Promise<void> {
+  await requireVault();
+  const touched = new Set<Vault>();
+  try {
+    for (const id of new Set(ids)) {
+      const v = await ownerOf(id);
+      await change(v, id);
+      touched.add(v);
+    }
+  } finally {
+    for (const v of touched) void refreshPasskeyIndex(v);
+    if (touched.size > 0) void backgroundSync();
+  }
+}
+
 interface ReadView {
   matchForUrl: Vault['matchForUrl'];
   get: Vault['get'];
@@ -261,6 +278,7 @@ const K = {
   clipboardClear: 'cfg:clipboardClearSeconds',
   theme: 'cfg:theme',
   lastSync: 'cfg:lastSync',
+  firstSync: 'cfg:firstSync', // true until an existing vault has come down for the first time
   autoSubmit: 'cfg:autoSubmit',
   lastUsed: 'cfg:lastUsed', // entry id → time of the last use (no names, no sites)
   prefs: 'cfg:prefs',
@@ -525,6 +543,8 @@ async function setup(p: MessageMap['setup']['req']): Promise<StateInfo> {
   await vlocal.remove(K.githubCfg);
   await vlocal.set(K.repo, storageLabel(cfg));
   await vlocal.set(K.storageKind, cfg.kind);
+  if (p.createNew) await vlocal.remove(K.firstSync);
+  else await vlocal.set(K.firstSync, true);
   if (cfg.kind === 'desktop') {
     await vlocal.set(K.desktopUrl, cfg.url);
     await vlocal.set(K.desktopToken, cfg.token ?? '');
@@ -620,6 +640,15 @@ async function touch(): Promise<void> {
   await chrome.alarms.create(ALARM_LOCK, { delayInMinutes: Math.max(0.5, minutes) });
 }
 
+/** Syncs the active vault and notes that it did. */
+async function syncActive(v: Vault): Promise<SyncReport> {
+  const store = vlocal; // another vault may be active by the time it is done
+  const r = await v.sync();
+  await store.set(K.lastSync, new Date().toISOString());
+  if (cameDown(r)) await store.remove(K.firstSync);
+  return r;
+}
+
 async function backgroundSync(): Promise<void> {
   const icons = (await getPrefs()).showFavicons;
   for (const o of others.values()) void (icons ? captureSiteIcons(o) : Promise.resolve()).then(() => o.sync()).catch(() => undefined);
@@ -627,10 +656,9 @@ async function backgroundSync(): Promise<void> {
   if (!v) return;
   try {
     if (icons) await captureSiteIcons(v); // goes up with this sync
-    await v.sync();
+    await syncActive(v);
     void refreshPasskeyIndex(v); // başka cihazdan gelen kayıtlar
     scheduleBadgeRefresh();
-    await vlocal.set(K.lastSync, new Date().toISOString());
   } catch (e) {
     // Çevrimdışı: önbellekle çalışmaya devam; sonraki alarmda tekrar denenir.
     const isNetwork = (e instanceof GitHubError || e instanceof StorageError) && e.code === 'NETWORK';
@@ -1374,8 +1402,9 @@ const handlers: Handlers = {
   getState: () => state(),
   bootstrap: async () => {
     const [st, [t]] = await Promise.all([state(), chrome.tabs.query({ active: true, lastFocusedWindow: true })]);
-    const tab = t?.id !== undefined && t.url ? { id: t.id, url: t.url } : null;
-    if (st.status !== 'unlocked') return { resume: null, state: st, entries: [], trash: [], suggested: [], tab, lastUsed: {} };
+    // The vault's own tab is no site to fill
+    const tab = t?.id !== undefined && t.url && !t.url.startsWith(chrome.runtime.getURL('')) ? { id: t.id, url: t.url } : null;
+    if (st.status !== 'unlocked') return { firstSync: false, resume: null, state: st, entries: [], trash: [], suggested: [], tab, lastUsed: {} };
     const resume = await takeQrResume();
     await requireVault();
     // Tercih açıksa açık tüm kasaların kayıtları tek listede; her kaydın kasası ayrıca bildirilir.
@@ -1384,6 +1413,7 @@ const handlers: Handlers = {
     const entryVault: Record<string, string> = {};
     if (pairs.length > 1) for (const p of pairs) for (const e of [...p.v.list(), ...p.v.listTrash()]) entryVault[e.id] = p.id;
     return {
+      firstSync: (await vlocal.get<boolean>(K.firstSync)) === true,
       resume,
       state: st,
       entries: pairs.flatMap((p) => p.v.list()),
@@ -1446,6 +1476,18 @@ const handlers: Handlers = {
     void backgroundSync();
     return e;
   },
+  deleteEntries: async (p) => {
+    await changeEntries(p.ids, async (v, id) => {
+      if (!p.permanent) return v.trash(id);
+      // For good only from the trash
+      if (v.listTrash().some((e) => e.id === id)) await v.remove(id);
+    });
+    return null;
+  },
+  restoreEntries: async (p) => {
+    await changeEntries(p.ids, (v, id) => v.restore(id));
+    return null;
+  },
   mergeEntries: async (p) => {
     await requireVault();
     const v = await ownerOf(p.keepId);
@@ -1461,11 +1503,7 @@ const handlers: Handlers = {
     if ((await readView())?.get(p.id)) await markUsed(p.id);
     return null;
   },
-  sync: async () => {
-    const r = await (await requireVault()).sync();
-    await vlocal.set(K.lastSync, new Date().toISOString());
-    return r;
-  },
+  sync: async () => syncActive(await requireVault()),
   setAutoLock: async (p) => {
     if (!Number.isFinite(p.minutes) || (p.minutes !== 0 && (p.minutes < 1 || p.minutes > 240))) {
       throw new Error(t('errAutoLockRange'));

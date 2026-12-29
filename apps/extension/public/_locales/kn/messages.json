@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "ಉಳಿದ ನಮೂದುಗಳು ಕಸದ ಬುಟ್ಟಿಗೆ ಹೋಗುತ್ತವೆ, ಅಲ್ಲಿಂದ ಮರುಸ್ಥಾಪಿಸಬಹುದು."
+  },
+  "vaultLargeWindow": {
+    "message": "ದೊಡ್ಡ ವಿಂಡೋದಲ್ಲಿ ತೆರೆಯಿರಿ"
+  },
+  "vaultSelectMany": {
+    "message": "ನಮೂದುಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ"
+  },
+  "vaultSelectedCount": {
+    "message": "ಆಯ್ಕೆಯಾದವು: $1"
+  },
+  "vaultSelectAll": {
+    "message": "ಎಲ್ಲವನ್ನೂ ಆಯ್ಕೆಮಾಡಿ"
+  },
+  "vaultSelectNone": {
+    "message": "ಆಯ್ಕೆ ತೆರವುಗೊಳಿಸಿ"
+  },
+  "vaultTrashManyMsg": {
+    "message": "ನೀವು ಅವುಗಳನ್ನು ಅನುಪಯುಕ್ತದಿಂದ ಮರುಸ್ಥಾಪಿಸಬಹುದು."
+  },
+  "firstSyncTitle": {
+    "message": "ನಿಮ್ಮ ವಾಲ್ಟ್ ಸಿಂಕ್ ಆಗುತ್ತಿದೆ"
+  },
+  "firstSyncDesc": {
+    "message": "ನಿಮ್ಮ ನಮೂದುಗಳು ಈ ಸಾಧನಕ್ಕೆ ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತಿವೆ. ಮೊದಲ ಬಾರಿ ಸ್ವಲ್ಪ ಸಮಯ ಬೇಕಾಗಬಹುದು."
+  },
+  "firstSyncFailed": {
+    "message": "ಸಿಂಕ್ ಪೂರ್ಣಗೊಂಡಿಲ್ಲ"
+  },
+  "firstSyncSkip": {
+    "message": "ಆದರೂ ವಾಲ್ಟ್ ತೆರೆಯಿರಿ"
   }
 }

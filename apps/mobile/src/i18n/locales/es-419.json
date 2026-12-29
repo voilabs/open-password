@@ -138,5 +138,9 @@
   "dupKeepBy": "Qué entrada conservar",
   "dupByUsed": "Último uso",
   "dupByChanged": "Último cambio",
-  "dupNoUse": "sin registro en este dispositivo"
+  "dupNoUse": "sin registro en este dispositivo",
+  "firstSyncTitle": "Sincronizando tu bóveda",
+  "firstSyncDesc": "Tus entradas se están descargando en este dispositivo. La primera vez puede tardar un momento.",
+  "firstSyncFailed": "La sincronización no terminó",
+  "firstSyncSkip": "Abrir la bóveda de todos modos"
 }

@@ -2,6 +2,7 @@ import { TotpQr } from './TotpQr';
 import { Duplicates, MergeWith, countSuggestions, type Merge } from './Duplicates';
 import { ScreenQrCapture } from './ScreenQrCapture';
 import { QuickSave } from './QuickSave';
+import { FirstSync } from './FirstSync';
 import { LinkCodeFields, LinkDevice } from './DeviceLink';
 import { brandIcon, inkOn, isEntryIcon, siteHost } from '../../../src/core/site-icon';
 import { fillSiteIcons, forgetIconMisses, setSiteIconsEnabled, siteIconsEnabled } from './site-icons';
@@ -124,6 +125,8 @@ function Screens({ mode }: { mode: ViewMode }) {
     window.addEventListener('focus', task.request);
     return () => { task.stop(); window.removeEventListener('online', task.request); window.removeEventListener('focus', task.request); };
   }, [session]);
+  /** The newly connected vault that has come down, or was opened without */
+  const [settled, setSettled] = useState<OpenVault | null>(null);
   const [adding, setAdding] = useState(false);
   const [pick, setPick] = useState<string | undefined>();
 
@@ -168,6 +171,7 @@ function Screens({ mode }: { mode: ViewMode }) {
     return <AddVault engine={engine} canCancel={records.length > 0} onCancel={() => setAdding(false)} onDone={async (s) => { setRecords(await engine.list()); setAdding(false); setSession(s); }} />;
   }
   if (!session) return <Unlock key={pick} engine={engine} records={records} initialId={pick} mini onOpen={setSession} onAdd={() => setAdding(true)} />;
+  if (session.firstSync && settled !== session) return <FirstSync key={session.record.id} engine={engine} session={session} onDone={() => setSettled(session)} />;
   if (mode === 'save') return <QuickSave syncState={session.config.kind === 'local' ? undefined : syncState} vault={session.vault} name={session.record.name} />;
   const onShare = session.config.kind === 'local' && inTauri ? async () => {
     const status = await serverStatus();
@@ -203,7 +207,7 @@ function Unlock({ engine, records, initialId, mini, onOpen, onAdd }: { engine: E
   const submit = async (e: FormEvent) => {
     e.preventDefault();
     setBusy(true); setErr('');
-    try { onOpen(await engine.open(rec, pw)); }
+    try { onOpen(await engine.open(rec, pw, { leaveFirstSync: true })); }
     catch (x) { setErr(errText(x)); setPw(''); }
     finally { setBusy(false); }
   };
@@ -283,7 +287,7 @@ function AddVault({ engine, canCancel, onCancel, onDone }: { engine: Engine; can
       const config: StorageConfig = kind === 'desktop'
         ? { kind: 'desktop', url: currentFolder?.url ?? 'http://127.0.0.1:43110', token: currentFolder?.token ?? '' }
         : cfg();
-      onDone(await engine.add(f.name ?? '', pw, config, mode));
+      onDone(await engine.add(f.name ?? '', pw, config, mode, { leaveFirstSync: true }));
     }
     catch (x) { setErr(errText(x)); }
     finally { setBusy(false); }
@@ -311,7 +315,7 @@ function AddVault({ engine, canCancel, onCancel, onDone }: { engine: Engine; can
           <LinkCodeFields onReady={async (p, password) => {
             const taken = new Set((await engine.list()).map((r) => r.name.toLowerCase()));
             const name = p.name && !taken.has(p.name.toLowerCase()) ? p.name : (f.name ?? '');
-            onDone(await engine.add(name, password, p.storage, 'connect'));
+            onDone(await engine.add(name, password, p.storage, 'connect', { leaveFirstSync: true }));
           }} />
         </form>
       ) : (
@@ -1096,6 +1100,6 @@ function Avatar({ title, url, icon, big }: { title: string; url?: string | undef
 }
 
 // Canonical brand artwork, copied from apps/web/public/logo.png for offline packaging.
-function Logo({ size }: { size: number }) {
+export function Logo({ size }: { size: number }) {
   return <img className="brand-logo" src={brandLogo} width={size} height={size} alt="" aria-hidden="true" draggable={false} />;
 }

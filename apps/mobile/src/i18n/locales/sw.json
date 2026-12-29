@@ -138,5 +138,9 @@
   "dupKeepBy": "Ingizo litakalobaki",
   "dupByUsed": "Ilitumika mwisho",
   "dupByChanged": "Ilibadilishwa mwisho",
-  "dupNoUse": "hakuna rekodi kwenye kifaa hiki"
+  "dupNoUse": "hakuna rekodi kwenye kifaa hiki",
+  "firstSyncTitle": "Kuba yako inasawazishwa",
+  "firstSyncDesc": "Maingizo yako yanapakuliwa kwenye kifaa hiki. Mara ya kwanza inaweza kuchukua muda kidogo.",
+  "firstSyncFailed": "Usawazishaji haukukamilika",
+  "firstSyncSkip": "Fungua kuba hata hivyo"
 }

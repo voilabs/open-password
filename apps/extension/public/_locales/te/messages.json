@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "మిగతా ఎంట్రీలు ట్రాష్‌కు వెళ్తాయి, అక్కడి నుండి పునరుద్ధరించవచ్చు."
+  },
+  "vaultLargeWindow": {
+    "message": "పెద్ద విండోలో తెరవండి"
+  },
+  "vaultSelectMany": {
+    "message": "ఎంట్రీలను ఎంచుకోండి"
+  },
+  "vaultSelectedCount": {
+    "message": "ఎంచుకున్నవి: $1"
+  },
+  "vaultSelectAll": {
+    "message": "అన్నీ ఎంచుకోండి"
+  },
+  "vaultSelectNone": {
+    "message": "ఎంపికను తీసివేయండి"
+  },
+  "vaultTrashManyMsg": {
+    "message": "మీరు వాటిని ట్రాష్ నుండి పునరుద్ధరించవచ్చు."
+  },
+  "firstSyncTitle": {
+    "message": "మీ వాల్ట్ సింక్ అవుతోంది"
+  },
+  "firstSyncDesc": {
+    "message": "మీ ఎంట్రీలు ఈ పరికరానికి డౌన్‌లోడ్ అవుతున్నాయి. మొదటిసారి కొంత సమయం పట్టవచ్చు."
+  },
+  "firstSyncFailed": {
+    "message": "సింక్ పూర్తి కాలేదు"
+  },
+  "firstSyncSkip": {
+    "message": "అయినా వాల్ట్ తెరవండి"
   }
 }

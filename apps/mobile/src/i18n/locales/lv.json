@@ -138,5 +138,9 @@
   "dupKeepBy": "Kuru ierakstu paturēt",
   "dupByUsed": "Pēdējoreiz lietots",
   "dupByChanged": "Pēdējoreiz mainīts",
-  "dupNoUse": "šajā ierīcē nav datu"
+  "dupNoUse": "šajā ierīcē nav datu",
+  "firstSyncTitle": "Glabātava tiek sinhronizēta",
+  "firstSyncDesc": "Jūsu ieraksti tiek lejupielādēti šajā ierīcē. Pirmajā reizē tas var aizņemt brīdi.",
+  "firstSyncFailed": "Sinhronizācija netika pabeigta",
+  "firstSyncSkip": "Tomēr atvērt glabātavu"
 }

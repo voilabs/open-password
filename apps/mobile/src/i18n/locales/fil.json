@@ -138,5 +138,9 @@
   "dupKeepBy": "Aling entry ang mananatili",
   "dupByUsed": "Huling ginamit",
   "dupByChanged": "Huling binago",
-  "dupNoUse": "walang tala sa device na ito"
+  "dupNoUse": "walang tala sa device na ito",
+  "firstSyncTitle": "Sini-sync ang vault mo",
+  "firstSyncDesc": "Dina-download ang mga entry mo sa device na ito. Maaaring matagalan nang kaunti sa unang beses.",
+  "firstSyncFailed": "Hindi natapos ang pag-sync",
+  "firstSyncSkip": "Buksan pa rin ang vault"
 }

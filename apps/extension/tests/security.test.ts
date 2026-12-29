@@ -48,6 +48,8 @@ describe('message senders', () => {
     expect(verify('inline:fill', page({ ...inline, frameId: 0 }))).toBeNull();
     expect(verify('listEntries', { id: 'self', url: `${BASE}src/popup/index.html` })?.kind).toBe('popup');
     expect(verify('inline:fill', { id: 'self', url: `${BASE}src/popup/index.html` })).toBeNull();
+    // The larger window: a page of its own, allowed in a tab
+    expect(verify('listEntries', { id: 'self', url: `${BASE}src/options/vault.html#id`, tab: tab(`${BASE}src/options/vault.html`) })?.kind).toBe('popup');
   });
 });
 

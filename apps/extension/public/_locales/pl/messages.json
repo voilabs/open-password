@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Pozostałe wpisy przejdą do kosza, skąd można je przywrócić."
+  },
+  "vaultLargeWindow": {
+    "message": "Otwórz w większym oknie"
+  },
+  "vaultSelectMany": {
+    "message": "Wybierz wpisy"
+  },
+  "vaultSelectedCount": {
+    "message": "Wybrano: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Zaznacz wszystko"
+  },
+  "vaultSelectNone": {
+    "message": "Wyczyść wybór"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Możesz je przywrócić z kosza."
+  },
+  "firstSyncTitle": {
+    "message": "Synchronizowanie sejfu"
+  },
+  "firstSyncDesc": {
+    "message": "Twoje wpisy są pobierane na to urządzenie. Za pierwszym razem może to chwilę potrwać."
+  },
+  "firstSyncFailed": {
+    "message": "Synchronizacja nie została ukończona"
+  },
+  "firstSyncSkip": {
+    "message": "Otwórz sejf mimo to"
   }
 }

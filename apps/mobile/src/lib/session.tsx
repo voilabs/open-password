@@ -10,6 +10,7 @@ import React, { createContext, useCallback, useContext, useEffect, useMemo, useR
 import { AppState } from 'react-native';
 import { Vault, WrongPasswordError } from '@core/vault';
 import { EncryptedCache } from '@core/storage/adapter';
+import { cameDown } from '@core/storage/sync';
 import { fillMissingIcons, type IconMisses } from '@core/site-icon-fetch';
 import { shrinkSiteIcon } from './siteIconShrink';
 import { createBackend, type RemoteBackend } from '@core/storage';
@@ -58,6 +59,10 @@ interface Session {
   vaultOf(entryId: UUID): string;
   syncing: boolean;
   lastSyncError: string | null;
+  /** The active vault was just connected and its entries have not come down yet. */
+  firstSync: boolean;
+  /** Opens it anyway after a failed sync; the next start asks again. */
+  skipFirstSync(): void;
   updateSettings(patch: Partial<AppSettings>): Promise<void>;
   /** Etkin kasayı kurar: yeni kasa oluşturur veya seçilen depodaki kasaya bağlanır. */
   setup(password: string, storage: StorageConfig): Promise<'created' | 'joined'>;
@@ -106,6 +111,7 @@ const iconMisses: IconMisses = {
   set: async (host, at) => { await root.set(ICON_MISSES_KEY, { ...((await root.get<Record<string, number>>(ICON_MISSES_KEY)) ?? {}), [host]: at }); },
 };
 const ACTIVE_VAULT_KEY = 'vaults:active';
+const FIRST_SYNC_KEY = 'cfg:firstSync';
 
 interface Slot {
   id: string;
@@ -115,6 +121,7 @@ interface Slot {
   client: RemoteBackend | null;
   meta: VaultMeta | null;
   vault: Vault | null;
+  firstSync: boolean;
 }
 
 async function loadSlot(id: string): Promise<Slot> {
@@ -122,7 +129,8 @@ async function loadSlot(id: string): Promise<Slot> {
   const cache = new EncryptedCache(kv);
   const storage = (await loadStorageConfig(id)) ?? LOCAL;
   const meta = (await cache.getMeta().catch(() => undefined)) ?? null;
-  return { id, kv, cache, storage, client: createBackend(storage), meta, vault: null };
+  const firstSync = (await kv.get<boolean>(FIRST_SYNC_KEY)) === true;
+  return { id, kv, cache, storage, client: createBackend(storage), meta, vault: null, firstSync };
 }
 
 async function readRefs(): Promise<VaultRef[]> {
@@ -208,6 +216,10 @@ export function SessionProvider({ children }: { children: React.ReactNode }) {
         try {
           const r = await s.vault!.sync();
           errs.push(...r.errors.map((e) => e.message));
+          if (cameDown(r)) {
+            s.firstSync = false;
+            await s.kv.remove(FIRST_SYNC_KEY);
+          }
         } catch (e) {
           errs.push((e as Error).message);
         }
@@ -219,6 +231,12 @@ export function SessionProvider({ children }: { children: React.ReactNode }) {
     },
     [bump, fillIcons],
   );
+
+  const skipFirstSync = useCallback(() => {
+    const s = slots.current.get(activeRef.current);
+    if (s) s.firstSync = false;
+    bump();
+  }, [bump]);
 
   const doSync = useCallback(() => syncSlots(visibleSlots()), [syncSlots, visibleSlots]);
 
@@ -278,7 +296,9 @@ export function SessionProvider({ children }: { children: React.ReactNode }) {
         const v = await Vault.unlock(password, meta, client, new EncryptedCache(s.kv), { extractable: true });
         await s.cache.putMeta(meta, remoteMeta.sha);
         await saveStorageConfig(cfg, s.id);
-        Object.assign(s, { storage: cfg, client, meta });
+        await s.kv.set(FIRST_SYNC_KEY, true);
+        setLastSyncError(null);
+        Object.assign(s, { storage: cfg, client, meta, firstSync: true });
         opened(s, v);
         return 'joined' as const;
       }
@@ -529,6 +549,7 @@ export function SessionProvider({ children }: { children: React.ReactNode }) {
       status, settings, storage: active?.storage ?? LOCAL, vaults, activeVaultId: activeId, entries, trash,
       vaultOf: (id) => owner.get(id) ?? activeId,
       syncing, lastSyncError, updateSettings, setup, unlock, unlockBiometric, lock,
+      firstSync: !!active?.vault && active.firstSync, skipFirstSync,
       add: (i, vaultId) => mutate(slot(vaultId ?? activeId), (v) => v.add(i)),
       update: (id, i) => mutate(ownerOf(id), (v) => v.update(id, i)),
       move: async (id, i, to) => {
@@ -552,7 +573,7 @@ export function SessionProvider({ children }: { children: React.ReactNode }) {
     };
     // rev: slot içerikleri değişince yeniden hesapla
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [rev, loading, activeId, refs, settings, syncing, lastSyncError, updateSettings, setup, unlock, unlockBiometric, lock,
+  }, [rev, loading, activeId, refs, settings, syncing, lastSyncError, skipFirstSync, updateSettings, setup, unlock, unlockBiometric, lock,
     mutate, slot, ownerOf, visibleSlots, doSync, changeMasterPassword, setBiometric, switchVault, addVault,
     renameVault, removeVault, emptyVault, createLinkCode, resetApp]);
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;

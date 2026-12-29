@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Các mục khác chuyển vào thùng rác, nơi bạn có thể khôi phục."
+  },
+  "vaultLargeWindow": {
+    "message": "Mở trong cửa sổ lớn hơn"
+  },
+  "vaultSelectMany": {
+    "message": "Chọn mục"
+  },
+  "vaultSelectedCount": {
+    "message": "Đã chọn: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Chọn tất cả"
+  },
+  "vaultSelectNone": {
+    "message": "Bỏ chọn"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Bạn có thể khôi phục chúng từ thùng rác."
+  },
+  "firstSyncTitle": {
+    "message": "Đang đồng bộ kho của bạn"
+  },
+  "firstSyncDesc": {
+    "message": "Các mục của bạn đang được tải xuống thiết bị này. Lần đầu có thể mất một chút thời gian."
+  },
+  "firstSyncFailed": {
+    "message": "Đồng bộ chưa hoàn tất"
+  },
+  "firstSyncSkip": {
+    "message": "Vẫn mở kho"
   }
 }

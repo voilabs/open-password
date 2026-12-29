@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Die anderen Einträge kommen in den Papierkorb und lassen sich dort wiederherstellen."
+  },
+  "vaultLargeWindow": {
+    "message": "In größerem Fenster öffnen"
+  },
+  "vaultSelectMany": {
+    "message": "Einträge auswählen"
+  },
+  "vaultSelectedCount": {
+    "message": "Ausgewählt: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Alle auswählen"
+  },
+  "vaultSelectNone": {
+    "message": "Auswahl aufheben"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Du kannst sie aus dem Papierkorb wiederherstellen."
+  },
+  "firstSyncTitle": {
+    "message": "Dein Tresor wird synchronisiert"
+  },
+  "firstSyncDesc": {
+    "message": "Deine Einträge werden auf dieses Gerät geladen. Beim ersten Mal kann das einen Moment dauern."
+  },
+  "firstSyncFailed": {
+    "message": "Synchronisierung nicht abgeschlossen"
+  },
+  "firstSyncSkip": {
+    "message": "Tresor trotzdem öffnen"
   }
 }

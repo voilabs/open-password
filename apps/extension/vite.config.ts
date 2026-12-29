@@ -24,6 +24,7 @@ export default defineConfig({
       input: {
         inline: here('./src/inline/index.html'),
         options: here('./src/options/index.html'),
+        vault: here('./src/options/vault.html'),
       },
     },
   },

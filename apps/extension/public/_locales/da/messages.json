@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "De øvrige elementer flyttes til papirkurven, hvor du kan gendanne dem."
+  },
+  "vaultLargeWindow": {
+    "message": "Åbn i et større vindue"
+  },
+  "vaultSelectMany": {
+    "message": "Vælg poster"
+  },
+  "vaultSelectedCount": {
+    "message": "Valgt: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Vælg alle"
+  },
+  "vaultSelectNone": {
+    "message": "Ryd markering"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Du kan gendanne dem fra papirkurven."
+  },
+  "firstSyncTitle": {
+    "message": "Din boks synkroniseres"
+  },
+  "firstSyncDesc": {
+    "message": "Dine poster hentes til denne enhed. Første gang kan det tage lidt tid."
+  },
+  "firstSyncFailed": {
+    "message": "Synkroniseringen blev ikke færdig"
+  },
+  "firstSyncSkip": {
+    "message": "Åbn boksen alligevel"
   }
 }

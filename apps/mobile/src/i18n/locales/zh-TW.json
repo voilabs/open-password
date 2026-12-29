@@ -138,5 +138,9 @@
   "dupKeepBy": "保留哪個項目",
   "dupByUsed": "上次使用",
   "dupByChanged": "上次變更",
-  "dupNoUse": "此裝置上沒有記錄"
+  "dupNoUse": "此裝置上沒有記錄",
+  "firstSyncTitle": "正在同步您的保險庫",
+  "firstSyncDesc": "正在將您的項目下載到此裝置。首次可能需要一點時間。",
+  "firstSyncFailed": "同步未完成",
+  "firstSyncSkip": "仍要開啟保險庫"
 }

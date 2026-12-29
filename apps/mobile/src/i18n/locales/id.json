@@ -138,5 +138,9 @@
   "dupKeepBy": "Entri yang dipertahankan",
   "dupByUsed": "Terakhir digunakan",
   "dupByChanged": "Terakhir diubah",
-  "dupNoUse": "tidak ada catatan di perangkat ini"
+  "dupNoUse": "tidak ada catatan di perangkat ini",
+  "firstSyncTitle": "Menyinkronkan brankas Anda",
+  "firstSyncDesc": "Entri Anda sedang diunduh ke perangkat ini. Pertama kali mungkin perlu waktu sebentar.",
+  "firstSyncFailed": "Sinkronisasi tidak selesai",
+  "firstSyncSkip": "Tetap buka brankas"
 }

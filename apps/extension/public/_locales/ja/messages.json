@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "ほかの項目はゴミ箱に移動し、そこから復元できます。"
+  },
+  "vaultLargeWindow": {
+    "message": "大きいウィンドウで開く"
+  },
+  "vaultSelectMany": {
+    "message": "項目を選択"
+  },
+  "vaultSelectedCount": {
+    "message": "選択中: $1"
+  },
+  "vaultSelectAll": {
+    "message": "すべて選択"
+  },
+  "vaultSelectNone": {
+    "message": "選択を解除"
+  },
+  "vaultTrashManyMsg": {
+    "message": "ゴミ箱から復元できます。"
+  },
+  "firstSyncTitle": {
+    "message": "保管庫を同期しています"
+  },
+  "firstSyncDesc": {
+    "message": "項目をこのデバイスにダウンロードしています。初回は少し時間がかかることがあります。"
+  },
+  "firstSyncFailed": {
+    "message": "同期が完了しませんでした"
+  },
+  "firstSyncSkip": {
+    "message": "このまま保管庫を開く"
   }
 }

@@ -138,5 +138,9 @@
   "dupKeepBy": "保留哪个条目",
   "dupByUsed": "上次使用",
   "dupByChanged": "上次更改",
-  "dupNoUse": "此设备上无记录"
+  "dupNoUse": "此设备上无记录",
+  "firstSyncTitle": "正在同步您的保险库",
+  "firstSyncDesc": "正在将您的条目下载到此设备。首次可能需要一点时间。",
+  "firstSyncFailed": "同步未完成",
+  "firstSyncSkip": "仍然打开保险库"
 }

@@ -138,5 +138,9 @@
   "dupKeepBy": "Entrada que es conserva",
   "dupByUsed": "Darrer ús",
   "dupByChanged": "Darrer canvi",
-  "dupNoUse": "sense registre en aquest dispositiu"
+  "dupNoUse": "sense registre en aquest dispositiu",
+  "firstSyncTitle": "S'està sincronitzant la caixa forta",
+  "firstSyncDesc": "Les teves entrades s'estan baixant en aquest dispositiu. La primera vegada pot trigar una mica.",
+  "firstSyncFailed": "La sincronització no ha acabat",
+  "firstSyncSkip": "Obre-la igualment"
 }

@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Kiti įrašai perkeliami į šiukšlinę, iš kurios juos galima atkurti."
+  },
+  "vaultLargeWindow": {
+    "message": "Atidaryti didesniame lange"
+  },
+  "vaultSelectMany": {
+    "message": "Pasirinkti įrašus"
+  },
+  "vaultSelectedCount": {
+    "message": "Pasirinkta: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Pasirinkti viską"
+  },
+  "vaultSelectNone": {
+    "message": "Išvalyti pasirinkimą"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Galite juos atkurti iš šiukšlinės."
+  },
+  "firstSyncTitle": {
+    "message": "Saugykla sinchronizuojama"
+  },
+  "firstSyncDesc": {
+    "message": "Jūsų įrašai atsisiunčiami į šį įrenginį. Pirmą kartą tai gali šiek tiek užtrukti."
+  },
+  "firstSyncFailed": {
+    "message": "Sinchronizavimas nebaigtas"
+  },
+  "firstSyncSkip": {
+    "message": "Vis tiek atidaryti saugyklą"
   }
 }

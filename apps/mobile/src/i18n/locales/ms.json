@@ -138,5 +138,9 @@
   "dupKeepBy": "Entri yang dikekalkan",
   "dupByUsed": "Kali terakhir digunakan",
   "dupByChanged": "Kali terakhir diubah",
-  "dupNoUse": "tiada rekod pada peranti ini"
+  "dupNoUse": "tiada rekod pada peranti ini",
+  "firstSyncTitle": "Menyegerakkan peti simpanan anda",
+  "firstSyncDesc": "Entri anda sedang dimuat turun ke peranti ini. Kali pertama mungkin mengambil sedikit masa.",
+  "firstSyncFailed": "Penyegerakan tidak selesai",
+  "firstSyncSkip": "Buka juga peti simpanan"
 }

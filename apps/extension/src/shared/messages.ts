@@ -135,6 +135,9 @@ export interface MessageMap {
   importEntries: { req: { entries: VaultEntryInput[] }; res: { added: number } };
   deleteEntry: { req: { id: UUID; permanent?: boolean }; res: null };
   restoreEntry: { req: { id: UUID }; res: VaultEntry };
+  /** Several at once: to the trash, or for good when they are in the trash already. */
+  deleteEntries: { req: { ids: UUID[]; permanent?: boolean }; res: null };
+  restoreEntries: { req: { ids: UUID[] }; res: null };
   /** Merges duplicate entries of one vault into `keepId`; the others go to the trash. */
   mergeEntries: { req: { keepId: UUID; mergeIds: UUID[] }; res: VaultEntry };
   /** The popup copied this entry's password or 2FA code: remembered as its last use, on this device only. */
@@ -311,6 +314,8 @@ export interface QrResume {
 }
 
 export interface Bootstrap {
+  /** Connected to an existing vault whose entries have not come down yet. */
+  readonly firstSync: boolean;
   /** Sayfada QR seçiminden dönülüyorsa düzenleyici bu taslakla açılır. */
   readonly resume: QrResume | null;
   readonly state: StateInfo;

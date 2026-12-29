@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "موارد دیگر به سطل زباله می‌روند و می‌توانید از آنجا بازیابی‌شان کنید."
+  },
+  "vaultLargeWindow": {
+    "message": "باز کردن در پنجرهٔ بزرگ‌تر"
+  },
+  "vaultSelectMany": {
+    "message": "انتخاب موارد"
+  },
+  "vaultSelectedCount": {
+    "message": "انتخاب‌شده: $1"
+  },
+  "vaultSelectAll": {
+    "message": "انتخاب همه"
+  },
+  "vaultSelectNone": {
+    "message": "پاک کردن انتخاب"
+  },
+  "vaultTrashManyMsg": {
+    "message": "می‌توانید آن‌ها را از سطل زباله بازیابی کنید."
+  },
+  "firstSyncTitle": {
+    "message": "گاوصندوق در حال همگام‌سازی است"
+  },
+  "firstSyncDesc": {
+    "message": "موارد شما در حال بارگیری روی این دستگاه است. بار اول ممکن است کمی طول بکشد."
+  },
+  "firstSyncFailed": {
+    "message": "همگام‌سازی کامل نشد"
+  },
+  "firstSyncSkip": {
+    "message": "به هر حال باز شود"
   }
 }

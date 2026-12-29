@@ -89,6 +89,18 @@ export const test = base.extend<{ page: Page }, { ext: Extension }>({
 });
 export { expect };
 
+/** The popup, in a tab */
+export async function openPopup(ext: Extension, page: Page): Promise<void> {
+  await page.setViewportSize({ width: 780, height: 580 });
+  // The background answers the popup only outside a tab, so here its requests go through the options page
+  await page.exposeFunction('viaOptions', (m: unknown) => ext.console.evaluate((x) => chrome.runtime.sendMessage(x), m));
+  await page.addInitScript(() => {
+    chrome.runtime.sendMessage = (window as unknown as { viaOptions: typeof chrome.runtime.sendMessage }).viaOptions;
+  });
+  await page.goto(new URL('/src/popup/index.html', ext.console.url()).href);
+}
+export const shot = (page: Page, name: string) => (process.env.SHOTS ? page.waitForTimeout(500).then(() => page.screenshot({ path: `${process.env.SHOTS}/${name}.png` })) : null);
+
 // --- The in-page card ---------------------------------------------------------------
 
 export function findCard(page: Page, mode: string): Frame | undefined {

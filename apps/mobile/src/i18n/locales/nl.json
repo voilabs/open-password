@@ -138,5 +138,9 @@
   "dupKeepBy": "Welk item blijft",
   "dupByUsed": "Laatst gebruikt",
   "dupByChanged": "Laatst gewijzigd",
-  "dupNoUse": "niets vastgelegd op dit apparaat"
+  "dupNoUse": "niets vastgelegd op dit apparaat",
+  "firstSyncTitle": "Je kluis wordt gesynchroniseerd",
+  "firstSyncDesc": "Je items worden naar dit apparaat gedownload. De eerste keer kan dit even duren.",
+  "firstSyncFailed": "Synchronisatie niet voltooid",
+  "firstSyncSkip": "Kluis toch openen"
 }

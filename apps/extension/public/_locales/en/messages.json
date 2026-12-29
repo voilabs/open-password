@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "The other entries move to the trash, where you can restore them."
+  },
+  "vaultLargeWindow": {
+    "message": "Open larger window"
+  },
+  "vaultSelectMany": {
+    "message": "Select entries"
+  },
+  "vaultSelectedCount": {
+    "message": "Selected: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Select all"
+  },
+  "vaultSelectNone": {
+    "message": "Clear selection"
+  },
+  "vaultTrashManyMsg": {
+    "message": "You can restore them from the trash."
+  },
+  "firstSyncTitle": {
+    "message": "Syncing your vault"
+  },
+  "firstSyncDesc": {
+    "message": "Your entries are being downloaded to this device. The first time can take a moment."
+  },
+  "firstSyncFailed": {
+    "message": "Sync did not finish"
+  },
+  "firstSyncSkip": {
+    "message": "Open the vault anyway"
   }
 }

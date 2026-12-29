@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Le altre voci vanno nel cestino, da cui puoi ripristinarle."
+  },
+  "vaultLargeWindow": {
+    "message": "Apri in una finestra più grande"
+  },
+  "vaultSelectMany": {
+    "message": "Seleziona voci"
+  },
+  "vaultSelectedCount": {
+    "message": "Selezionate: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Seleziona tutto"
+  },
+  "vaultSelectNone": {
+    "message": "Annulla selezione"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Puoi ripristinarle dal cestino."
+  },
+  "firstSyncTitle": {
+    "message": "Sincronizzazione della cassaforte"
+  },
+  "firstSyncDesc": {
+    "message": "Le tue voci vengono scaricate su questo dispositivo. La prima volta può richiedere un momento."
+  },
+  "firstSyncFailed": {
+    "message": "La sincronizzazione non è terminata"
+  },
+  "firstSyncSkip": {
+    "message": "Apri comunque la cassaforte"
   }
 }

@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "De andere items gaan naar de prullenbak, waar je ze kunt herstellen."
+  },
+  "vaultLargeWindow": {
+    "message": "Openen in groter venster"
+  },
+  "vaultSelectMany": {
+    "message": "Items selecteren"
+  },
+  "vaultSelectedCount": {
+    "message": "Geselecteerd: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Alles selecteren"
+  },
+  "vaultSelectNone": {
+    "message": "Selectie wissen"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Je kunt ze herstellen uit de prullenbak."
+  },
+  "firstSyncTitle": {
+    "message": "Je kluis wordt gesynchroniseerd"
+  },
+  "firstSyncDesc": {
+    "message": "Je items worden naar dit apparaat gedownload. De eerste keer kan dit even duren."
+  },
+  "firstSyncFailed": {
+    "message": "Synchronisatie niet voltooid"
+  },
+  "firstSyncSkip": {
+    "message": "Kluis toch openen"
   }
 }

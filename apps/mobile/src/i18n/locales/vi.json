@@ -138,5 +138,9 @@
   "dupKeepBy": "Mục được giữ lại",
   "dupByUsed": "Dùng lần cuối",
   "dupByChanged": "Thay đổi lần cuối",
-  "dupNoUse": "không có dữ liệu trên thiết bị này"
+  "dupNoUse": "không có dữ liệu trên thiết bị này",
+  "firstSyncTitle": "Đang đồng bộ kho của bạn",
+  "firstSyncDesc": "Các mục của bạn đang được tải xuống thiết bị này. Lần đầu có thể mất một chút thời gian.",
+  "firstSyncFailed": "Đồng bộ chưa hoàn tất",
+  "firstSyncSkip": "Vẫn mở kho"
 }

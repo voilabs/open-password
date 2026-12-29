@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Інші записи потраплять у кошик, звідки їх можна відновити."
+  },
+  "vaultLargeWindow": {
+    "message": "Відкрити у більшому вікні"
+  },
+  "vaultSelectMany": {
+    "message": "Вибрати записи"
+  },
+  "vaultSelectedCount": {
+    "message": "Вибрано: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Вибрати всі"
+  },
+  "vaultSelectNone": {
+    "message": "Скасувати вибір"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Їх можна відновити з кошика."
+  },
+  "firstSyncTitle": {
+    "message": "Сховище синхронізується"
+  },
+  "firstSyncDesc": {
+    "message": "Ваші записи завантажуються на цей пристрій. Першого разу це може зайняти трохи часу."
+  },
+  "firstSyncFailed": {
+    "message": "Синхронізацію не завершено"
+  },
+  "firstSyncSkip": {
+    "message": "Усе одно відкрити сховище"
   }
 }

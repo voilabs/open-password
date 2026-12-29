@@ -4,7 +4,7 @@ import { useSession } from '../lib/session';
 import { useTheme } from '../lib/theme';
 
 export default function Gate() {
-  const { status } = useSession();
+  const { status, firstSync } = useSession();
   const { c } = useTheme();
   if (status === 'loading') {
     return (
@@ -15,5 +15,6 @@ export default function Gate() {
   }
   if (status === 'setup') return <Redirect href="/setup" />;
   if (status === 'locked') return <Redirect href="/lock" />;
+  if (firstSync) return <Redirect href="/first-sync" />;
   return <Redirect href="/(tabs)" />;
 }

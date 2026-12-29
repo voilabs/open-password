@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "इतर नोंदी कचरापेटीत जातील, तिथून तुम्ही त्या परत आणू शकता."
+  },
+  "vaultLargeWindow": {
+    "message": "मोठ्या विंडोमध्ये उघडा"
+  },
+  "vaultSelectMany": {
+    "message": "नोंदी निवडा"
+  },
+  "vaultSelectedCount": {
+    "message": "निवडलेल्या: $1"
+  },
+  "vaultSelectAll": {
+    "message": "सर्व निवडा"
+  },
+  "vaultSelectNone": {
+    "message": "निवड साफ करा"
+  },
+  "vaultTrashManyMsg": {
+    "message": "तुम्ही त्या ट्रॅशमधून पुनर्संचयित करू शकता."
+  },
+  "firstSyncTitle": {
+    "message": "तुमची व्हॉल्ट सिंक होत आहे"
+  },
+  "firstSyncDesc": {
+    "message": "तुमच्या नोंदी या डिव्हाइसवर डाउनलोड होत आहेत. पहिल्यांदा थोडा वेळ लागू शकतो."
+  },
+  "firstSyncFailed": {
+    "message": "सिंक पूर्ण झाले नाही"
+  },
+  "firstSyncSkip": {
+    "message": "तरीही व्हॉल्ट उघडा"
   }
 }

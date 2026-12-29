@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Ostale stavke idu u otpad, odakle ih možete vratiti."
+  },
+  "vaultLargeWindow": {
+    "message": "Otvori u većem prozoru"
+  },
+  "vaultSelectMany": {
+    "message": "Odaberi unose"
+  },
+  "vaultSelectedCount": {
+    "message": "Odabrano: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Odaberi sve"
+  },
+  "vaultSelectNone": {
+    "message": "Poništi odabir"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Možete ih vratiti iz smeća."
+  },
+  "firstSyncTitle": {
+    "message": "Trezor se sinkronizira"
+  },
+  "firstSyncDesc": {
+    "message": "Vaši se unosi preuzimaju na ovaj uređaj. Prvi put može potrajati."
+  },
+  "firstSyncFailed": {
+    "message": "Sinkronizacija nije dovršena"
+  },
+  "firstSyncSkip": {
+    "message": "Ipak otvori trezor"
   }
 }

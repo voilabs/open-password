@@ -1,4 +1,3 @@
-import { vaultDot } from '../components/VaultSwitcher';
 /**
  * Ana kasa ekranı — iki panelli düzen.
  *
@@ -14,7 +13,7 @@ import { generateTotp } from '@core/totp';
 import type { UUID, VaultEntry } from '@core/types';
 import { getUILanguage, relTime, strengthLabel, t } from '../../shared/i18n';
 import { send, type Bootstrap } from '../../shared/messages';
-import { Avatar } from '../../ui/brand';
+import { Avatar, Logo, vaultDot } from '../../ui/brand';
 import { useConfirm } from '../../ui/confirm';
 import {
   IconCheck,
@@ -41,10 +40,14 @@ import {
   IconTrash,
   IconUpDown,
   IconUser,
+  IconExpand,
+  IconSelect,
+  IconX,
 } from '../../ui/icons';
 import { Button, ErrorText, IconButton, Select, Spinner, type SelectOption, PaneHeader, useTransientError } from '../../ui/ui';
 import { MergeDialog } from '../components/DuplicatesPanel';
 import { PasswordGenerator } from '../components/PasswordGenerator';
+import { VaultMenu, VaultNav, type Place } from '../components/VaultNav';
 import { TotpBadge } from '../components/TotpBadge';
 import { EntryEditor } from './EntryEditor';
 import { HealthScreen } from './HealthScreen';
@@ -221,6 +224,7 @@ function ListItem({
   entry,
   active,
   menuOpen,
+  checked,
   onClick,
   onMenu,
   index = 0,
@@ -233,13 +237,14 @@ function ListItem({
   index?: number;
   active: boolean;
   menuOpen: boolean;
-  onClick: () => void;
+  /** Set while selecting several */
+  checked?: boolean | undefined;
+  onClick: (e: React.MouseEvent) => void;
   onMenu: (x: number, y: number) => void;
 }): JSX.Element {
   const ref = useRef<HTMLButtonElement>(null);
   useEffect(() => {
     if (!active) return;
-    ref.current?.scrollIntoView({ block: 'nearest' });
     // Klavyeyle gezinirken odak eski öğede kalıyordu (odak çerçevesi orada görünüyordu)
     if (document.activeElement instanceof HTMLElement && document.activeElement.dataset.opItem !== undefined) {
       ref.current?.focus({ preventScroll: true });
@@ -249,6 +254,8 @@ function ListItem({
     <button
       ref={ref}
       type="button"
+      role={checked === undefined ? undefined : 'checkbox'}
+      aria-checked={checked}
       onClick={onClick}
       onContextMenu={(e) => {
         e.preventDefault();
@@ -262,12 +269,12 @@ function ListItem({
           onMenu(r.left + 40, r.bottom - 4);
         }
       }}
-      data-op-item=""
+      data-op-item={entry.id}
       style={{ '--i': index } as React.CSSProperties}
       // Kenarlık her öğede sabit (1px); yalnızca rengi değişir. Sınıf değişince tarayıcının varsayılan
       // açık gri kenar rengi görünmesin. Odak çerçevesi yok: seçim, klavye odağıyla birlikte hareket eder.
       className={`group relative flex h-12 w-full items-center gap-3 overflow-hidden rounded-full border border-transparent pl-2 pr-4 text-left outline-none focus-visible:!outline-none transition-[background-color] duration-200 ease-spring ${
-        active
+        (checked ?? active)
           ? 'bg-accentMuted/60 text-fg'
           : menuOpen
             ? 'bg-line/[0.05]'
@@ -276,11 +283,17 @@ function ListItem({
     >
       <span
         className={`absolute right-4 top-1/2 h-1.5 w-1.5 -translate-y-1/2 rounded-full bg-accent transition-[transform,opacity] duration-300 ease-spring ${
-          active && !vault ? 'scale-100 opacity-100' : 'scale-0 opacity-0'
+          active && !vault && checked === undefined ? 'scale-100 opacity-100' : 'scale-0 opacity-0'
         }`}
       />
       <span className="transition-transform duration-200 ease-spring">
-        <Avatar name={entry.title} url={entry.urls[0]} icon={entry.icon} size={32} />
+        {checked === undefined ? (
+          <Avatar name={entry.title} url={entry.urls[0]} icon={entry.icon} size={32} />
+        ) : (
+          <span className={`grid h-8 w-8 place-items-center rounded-full border ${checked ? 'border-accent bg-accent text-accentInk' : 'border-line/30'}`}>
+            {checked && <IconCheck size={16} />}
+          </span>
+        )}
       </span>
       <div className="min-w-0 flex-1">
         {grouped ? (
@@ -581,7 +594,7 @@ function Detail({
 // Ekran
 // ---------------------------------------------------------------------------
 
-export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocked: () => void }): JSX.Element {
+export function VaultScreen({ initial, large, onLocked }: { initial: Bootstrap; /** In a browser tab instead of the popup */ large: boolean; onLocked: () => void }): JSX.Element {
   const [data, setData] = useState<Bootstrap>(initial);
   const [query, setQuery] = useState('');
   const lang = getUILanguage();
@@ -599,8 +612,10 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
   const inVault = (e: VaultEntry): boolean => vaultFilter === 'all' || (data.entryVault?.[e.id] ?? data.state.activeVault) === vaultFilter;
   const [sort, setSort] = useState<SortKey>('updated');
   const [pane, setPane] = useState<Pane>(() =>
+    // Otherwise the top of the list, picked below once it is sorted
+    large && initial.entries.some((e) => e.id === location.hash.slice(1)) ? { kind: 'view', id: location.hash.slice(1) as UUID } :
     initial.resume ? { kind: 'edit', id: initial.resume.draft.entryId } :
-    initial.suggested[0] ? { kind: 'view', id: initial.suggested[0] } : initial.entries[0] ? { kind: 'view', id: initial.entries[0].id } : { kind: 'empty' },
+    { kind: 'empty' },
   );
   // QR seçiminden dönüş taslağı yalnızca bir kez kullanılır
   const [resume, setResume] = useState(initial.resume);
@@ -615,6 +630,13 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
   const [syncing, setSyncing] = useState(false);
   const [err, setErr] = useTransientError();
   const searchRef = useRef<HTMLInputElement>(null);
+  const listRef = useRef<HTMLDivElement>(null);
+  /** The entry to scroll to once it is selected */
+  const reveal = useRef<UUID | null>(null);
+  /** The ticked entries; null while not selecting */
+  const [checked, setChecked] = useState<ReadonlySet<UUID> | null>(null);
+  const lastChecked = useRef<UUID | null>(null);
+  const [changing, setChanging] = useState(false);
   const confirm = useConfirm();
 
   const byId = useMemo(() => new Map([...data.entries, ...(data.trash ?? [])].map((e) => [e.id, e])), [data.entries, data.trash]);
@@ -682,6 +704,16 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
       handleError(e);
     }
   }, [handleError, onLocked]);
+
+  // The popup reads the vault every time it opens; a tab does so when the user comes back to it
+  useEffect(() => {
+    if (!large) return;
+    const onVisible = (): void => {
+      if (document.visibilityState === 'visible') void refresh();
+    };
+    document.addEventListener('visibilitychange', onVisible);
+    return () => document.removeEventListener('visibilitychange', onVisible);
+  }, [large, refresh]);
 
   const sync = async (): Promise<void> => {
     setMenu(false);
@@ -757,7 +789,14 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
         setPane({ kind: 'empty' });
         return;
       }
+      if (checked && e.key === 'Escape' && !e.defaultPrevented) {
+        e.preventDefault();
+        stopSelecting();
+        return;
+      }
       if (pane.kind === 'edit' || pane.kind === 'generator' || pane.kind === 'health') return;
+      // While selecting, Enter ticks the focused row instead of copying its password
+      if (checked && e.key === 'Enter') return;
       const inSearch = document.activeElement === searchRef.current;
       if (e.key === '/' && !inSearch) {
         e.preventDefault();
@@ -766,7 +805,10 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
         e.preventDefault();
         const i = visible.findIndex((v) => v.id === selectedId);
         const next = visible[Math.min(Math.max(i + (e.key === 'ArrowDown' ? 1 : -1), 0), visible.length - 1)];
-        if (next) setPane({ kind: 'view', id: next.id });
+        if (next) {
+          if (next.id !== selectedId) reveal.current = next.id;
+          setPane({ kind: 'view', id: next.id });
+        }
       } else if (e.key === 'Enter' && selected) {
         e.preventDefault();
         if (suggestedSet.has(selected.id)) void fill(selected);
@@ -781,11 +823,75 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
   });
 
   // Arama sonucunda seçim görünmüyorsa ilk sonuca geç
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (pane.kind !== 'view' && pane.kind !== 'empty') return;
     if (selectedId && visible.some((v) => v.id === selectedId)) return;
     setPane(visible[0] ? { kind: 'view', id: visible[0].id } : { kind: 'empty' });
   }, [visible]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // Another list starts at its top. Otherwise the list scrolls only for the arrow keys and a new entry.
+  useLayoutEffect(() => {
+    listRef.current?.scrollTo(0, 0);
+  }, [q, filter, sort, vaultFilter]);
+  useLayoutEffect(() => {
+    if (reveal.current === null || reveal.current !== selectedId) return;
+    const row = listRef.current?.querySelector(`[data-op-item="${reveal.current}"]`);
+    if (!row) return;
+    reveal.current = null;
+    if (visible[0]?.id === selectedId) listRef.current?.scrollTo(0, 0);
+    else row.scrollIntoView({ block: 'nearest' });
+  }, [selectedId, visible]);
+
+  const stopSelecting = useCallback(() => {
+    setChecked(null);
+    lastChecked.current = null;
+  }, []);
+  // A selection belongs to the place it was made in; searching keeps it
+  useEffect(stopSelecting, [filter, vaultFilter, stopSelecting]);
+
+  const toggleChecked = (id: UUID, range: boolean): void => {
+    const next = new Set(checked);
+    const from = range ? visible.findIndex((v) => v.id === lastChecked.current) : -1;
+    if (from >= 0) {
+      const to = visible.findIndex((v) => v.id === id);
+      for (const v of visible.slice(Math.min(from, to), Math.max(from, to) + 1)) next.add(v.id);
+    } else if (!next.delete(id)) next.add(id);
+    lastChecked.current = id;
+    setChecked(next);
+  };
+  const openItem = (e: VaultEntry, ev: React.MouseEvent): void => {
+    if (checked || ev.ctrlKey || ev.metaKey) toggleChecked(e.id, ev.shiftKey);
+    else setPane({ kind: 'view', id: e.id });
+  };
+
+  const allChecked = !!checked && visible.length > 0 && visible.every((v) => checked.has(v.id));
+  const changeChecked = async (action: 'delete' | 'restore'): Promise<void> => {
+    const ids = [...(checked ?? [])].filter((id) => byId.has(id));
+    if (ids.length === 0 || changing) return;
+    const permanent = filter === 'trash';
+    if (action === 'delete') {
+      const label = permanent ? t('detailPermanentDelete') : t('vaultMoveToTrashAction');
+      const ok = await confirm({
+        title: label,
+        message: `${t('vaultSelectedCount', ids.length)}. ${permanent ? t('emptyWarn3') : t('vaultTrashManyMsg')}`,
+        confirmLabel: label,
+        danger: true,
+      });
+      if (!ok) return;
+    }
+    setChanging(true);
+    try {
+      if (action === 'restore') await send('restoreEntries', { ids });
+      else await send('deleteEntries', { ids, permanent });
+      stopSelecting();
+      if (selectedId && ids.includes(selectedId)) setPane({ kind: 'empty' });
+    } catch (e) {
+      handleError(e);
+    } finally {
+      setChanging(false);
+      await refresh();
+    }
+  };
 
   const toggleFavorite = async (entry: VaultEntry): Promise<void> => {
     const { id, createdAt: _c, updatedAt: _u, ...rest } = entry;
@@ -815,6 +921,42 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
     return [quick, more, [{ label: t('delete'), icon: <IconTrash size={14} />, run: () => remove(e), danger: true }]].filter((g) => g.length > 0);
   };
 
+  const place: Place = filter === 'trash' ? 'trash' : vaultFilter;
+  const nav = {
+    vaults: vaultList,
+    place,
+    total: data.entries.length,
+    trashed: data.trash.length,
+    onPlace: (p: Place) => {
+      setVaultFilter(p === 'trash' ? 'all' : p);
+      if (p === 'trash') setFilter('trash');
+      else if (filter === 'trash') setFilter('all');
+      // From a tool or an open form back to the list
+      if (pane.kind === 'health' || pane.kind === 'generator') setPane({ kind: 'empty' });
+    },
+    onSwitched: onLocked,
+  };
+  const tools = (className: string): JSX.Element[] =>
+    (
+      [
+        ['generator', <IconKey key="k" size={15} />, t('vaultTabGenerator')],
+        ['health', <IconShield key="s" size={15} />, t('vaultTabSecurity')],
+      ] as const
+    ).map(([kind, icon, label]) => (
+      <button
+        key={kind}
+        type="button"
+        aria-pressed={pane.kind === kind}
+        onClick={() => setPane({ kind })}
+        className={`flex h-9 items-center gap-2 text-[13px] font-medium transition-colors duration-200 ${className} ${
+          pane.kind === kind ? 'bg-accentMuted/60 text-fg' : 'bg-line/[0.06] text-muted hover:bg-line/[0.1] hover:text-fg'
+        }`}
+      >
+        {icon}
+        {label}
+      </button>
+    ));
+
   const filters = getFilters();
   const sorts = getSorts();
 
@@ -835,16 +977,13 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
       )}
       {/* Üst çubuk */}
       <header className="flex items-center gap-3 px-4 pb-2 pt-3">
-        <button
-          type="button"
-          onClick={() => setPane({ kind: 'edit', id: null })}
-          aria-label={t('vaultNewEntry')}
-          title={t('vaultNewEntry')}
-          className="btn-primary group grid h-9 w-9 shrink-0 place-items-center rounded-xl transition-[color,background-color,border-color,box-shadow,transform,opacity] duration-200 ease-spring active:scale-90"
-        >
-          <IconPlus size={20} className="transition-transform duration-300 ease-spring" />
-        </button>
-        <div className="relative mx-auto w-full max-w-[340px]">
+        <div className="hidden w-[220px] shrink-0 items-center gap-2.5 font-display text-[19px] tracking-[-0.03em] lg:flex">
+          <Logo size={28} /> Open Password
+        </div>
+        <div className="lg:hidden">
+          <VaultMenu {...nav} />
+        </div>
+        <div className="relative min-w-0 flex-1">
           <input
             ref={searchRef}
             value={query}
@@ -859,6 +998,17 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
             Ctrl K
           </kbd>
         </div>
+        {!large && (
+          <IconButton
+            label={t('vaultLargeWindow')}
+            onClick={() => {
+              const id = pane.kind === 'view' ? `#${pane.id}` : '';
+              void chrome.tabs.create({ url: chrome.runtime.getURL(`src/options/vault.html${id}`) }).then(() => window.close());
+            }}
+          >
+            <IconExpand size={17} />
+          </IconButton>
+        )}
         <div className="relative">
           <IconButton label={t('vaultMenu')} onClick={() => setMenu((m) => !m)}>
             {syncing ? <Spinner /> : <IconMore size={20} />}
@@ -878,7 +1028,7 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
                 onClick={() => {
                   setMenu(false);
                   void chrome.runtime.openOptionsPage();
-                  window.close();
+                  if (!large) window.close();
                 }}
                 className="flex h-8 w-full items-center gap-2.5 px-3 transition-colors hover:bg-line/[0.07]"
               >
@@ -890,6 +1040,15 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
             </div>
           )}
         </div>
+        <button
+          type="button"
+          onClick={() => setPane({ kind: 'edit', id: null })}
+          aria-label={t('vaultNewEntry')}
+          title={t('vaultNewEntry')}
+          className="btn-primary group grid h-9 w-9 shrink-0 place-items-center rounded-xl transition-[color,background-color,border-color,box-shadow,transform,opacity] duration-200 ease-spring active:scale-90"
+        >
+          <IconPlus size={20} className="transition-transform duration-300 ease-spring" />
+        </button>
       </header>
 
       {/* Favoriler şeridi */}
@@ -919,38 +1078,16 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
       )}
 
       <div className="flex min-h-0 flex-1 gap-1 pb-3 pr-3">
+        {/* Kasalar: geniş ekranda kenar çubuğu, dar ekranda üstteki menü */}
+        <aside className="hidden w-[252px] shrink-0 flex-col px-3 pt-1 lg:flex">
+          <div className="scrollbar-thin -mx-1 flex-1 overflow-y-auto px-1">
+            <VaultNav {...nav} />
+          </div>
+          <div className="space-y-1 border-t hairline pt-3">{tools('w-full justify-start px-4')}</div>
+        </aside>
+
         {/* Sol panel */}
-        <aside className="flex w-[288px] shrink-0 flex-col overflow-hidden">
-          {vaultList.length > 1 && (
-            // Kasalar: süzgeç sekmeleri. Kilitli kasaya tıklamak ona geçip kilit ekranını açar.
-            <div className="flex flex-wrap items-center gap-1 px-3 pb-2 pt-1" role="tablist" aria-label={t('vaultsTitle')}>
-              {[{ id: 'all', name: t('vaultsAll'), open: true, count: data.entries.length } as const, ...vaultList].map((v) => {
-                const i = vaultList.findIndex((x) => x.id === v.id);
-                const sel = vaultFilter === v.id;
-                const locked = v.id !== 'all' && !v.open;
-                return (
-                  <button
-                    key={v.id}
-                    type="button"
-                    role="tab"
-                    aria-selected={sel}
-                    title={locked ? t('vaultsLocked') : v.name}
-                    onClick={() => {
-                      if (locked) void send('vaults:switch', { id: v.id }).then(onLocked);
-                      else setVaultFilter(v.id);
-                    }}
-                    className={`flex h-8 shrink-0 items-center gap-1.5 px-3 text-[12px] font-medium transition-colors ${
-                      sel ? 'bg-fg text-bg' : 'bg-line/[0.06] text-fg hover:bg-line/[0.1]'
-                    } ${locked ? 'opacity-60' : ''}`}
-                  >
-                    {v.id !== 'all' && <span className={`h-2 w-2 shrink-0 rounded-full ${vaultDot(i)}`} aria-hidden />}
-                    <span className="max-w-[96px] truncate">{v.name}</span>
-                    {locked ? <IconLock size={11} className="shrink-0" /> : v.count !== null && <span className={`font-mono tabular-nums ${sel ? 'opacity-70' : 'text-muted'}`}>{v.count}</span>}
-                  </button>
-                );
-              })}
-            </div>
-          )}
+        <aside className="flex w-[288px] shrink-0 flex-col overflow-hidden lg:w-[380px]">
           <div className="flex items-center gap-1.5 px-3 pb-1 pt-1">
             <Select<Filter>
               ariaLabel={t('vaultFilterAria')}
@@ -959,13 +1096,13 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
               value={filter}
               onChange={setFilter}
               options={[
-                ...(Object.keys(filters) as BaseFilter[]).map((f) => ({ value: f as Filter, label: filters[f] })),
+                ...(Object.keys(filters) as BaseFilter[]).filter((f) => f !== 'trash').map((f) => ({ value: f as Filter, label: filters[f] })),
                 ...allTags.map((tg) => ({ value: `tag:${tg}` as Filter, label: `# ${tg}`, group: t('vaultTagsGroup') })),
               ]}
               renderTrigger={() => (
                 <div className="flex h-9 w-full items-center gap-2 rounded-full bg-line/[0.06] px-3.5 text-[13px] transition-colors hover:bg-line/[0.1]">
                   <IconInbox size={15} className="shrink-0 text-muted" />
-                  <span className="truncate">{filterLabel(filter)}</span>
+                  <span className="truncate">{filter === 'all' || filter === 'trash' ? t('vaultFilterAria') : filterLabel(filter)}</span>
                   <IconUpDown size={14} className="ml-auto shrink-0 text-muted" />
                 </div>
               )}
@@ -985,9 +1122,18 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
                 </div>
               )}
             />
+            <button
+              type="button"
+              aria-label={checked ? t('cancel') : t('vaultSelectMany')}
+              title={checked ? t('cancel') : t('vaultSelectMany')}
+              onClick={() => (checked ? stopSelecting() : setChecked(new Set()))}
+              className={`grid h-9 w-9 shrink-0 place-items-center transition-colors ${checked ? 'bg-fg text-bg' : 'bg-line/[0.06] text-muted hover:bg-line/[0.1] hover:text-fg'}`}
+            >
+              {checked ? <IconX size={14} /> : <IconSelect size={16} />}
+            </button>
           </div>
 
-          <div className="scrollbar-thin flex-1 space-y-0.5 overflow-y-auto px-3 pb-2">
+          <div ref={listRef} className="scrollbar-thin flex-1 space-y-0.5 overflow-y-auto px-3 pb-2">
             {suggestions.length > 0 && (
               <>
                 <div className="flex items-center gap-1.5 px-2.5 pb-1 pt-3 text-[12px] font-medium text-muted">
@@ -1001,13 +1147,14 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
                     vault={vaultFilter === 'all' ? vaultInfo(data.entryVault?.[e.id]) : undefined}
                     active={e.id === selectedId}
                     menuOpen={ctxMenu?.entry.id === e.id}
-                    onClick={() => setPane({ kind: 'view', id: e.id })}
+                    checked={checked?.has(e.id)}
+                    onClick={(ev) => openItem(e, ev)}
                     onMenu={(x, y) => setCtxMenu({ entry: e, x, y })}
                   />
                 ))}
               </>
             )}
-            <div className="px-2.5 pb-1 pt-3 text-[12px] font-medium text-muted">{q ? t('vaultResultsCount', rest.length) : filterLabel(filter)}</div>
+            <div className="px-2.5 pb-1 pt-3 text-[12px] font-medium text-muted">{q ? t('vaultResultsCount', rest.length) : filter === 'all' && place !== 'all' ? vaultList.find((v) => v.id === place)?.name : filterLabel(filter)}</div>
             {groups.map((g, gi) => {
               const offset = suggestions.length + groups.slice(0, gi).reduce((n, x) => n + x.items.length, 0);
               const head = g.items[0]!;
@@ -1029,7 +1176,8 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
                       grouped={!!g.domain}
                       active={e.id === selectedId}
                       menuOpen={ctxMenu?.entry.id === e.id}
-                      onClick={() => setPane({ kind: 'view', id: e.id })}
+                    checked={checked?.has(e.id)}
+                      onClick={(ev) => openItem(e, ev)}
                       onMenu={(x, y) => setCtxMenu({ entry: e, x, y })}
                     />
                   ))}
@@ -1041,27 +1189,45 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
             )}
           </div>
 
+          {checked && (
+            <div className="animate-in space-y-2 px-3 pt-2">
+              <div className="flex items-center justify-between gap-2 pl-2 text-[13px]">
+                <span role="status" className="font-medium tabular-nums">{t('vaultSelectedCount', checked.size)}</span>
+                <button
+                  type="button"
+                  disabled={visible.length === 0}
+                  onClick={() => setChecked(allChecked ? new Set() : new Set([...checked, ...visible.map((v) => v.id)]))}
+                  className="h-8 px-3 text-muted transition-colors hover:bg-line/[0.06] hover:text-fg"
+                >
+                  {allChecked ? t('vaultSelectNone') : t('vaultSelectAll')}
+                </button>
+              </div>
+              <div className="flex gap-1.5">
+                {filter === 'trash' && (
+                  <button
+                    type="button"
+                    disabled={checked.size === 0 || changing}
+                    onClick={() => void changeChecked('restore')}
+                    className="flex h-9 min-w-0 flex-1 items-center justify-center gap-2 bg-line/[0.06] px-3 text-[13px] font-medium transition-colors hover:bg-line/[0.1] disabled:opacity-40"
+                  >
+                    <IconRefresh size={14} className="shrink-0" /> <span className="truncate">{t('detailRestore')}</span>
+                  </button>
+                )}
+                <button
+                  type="button"
+                  disabled={checked.size === 0 || changing}
+                  onClick={() => void changeChecked('delete')}
+                  className="flex h-9 min-w-0 flex-1 items-center justify-center gap-2 bg-danger/10 px-3 text-[13px] font-medium text-danger transition-colors hover:bg-danger/20 disabled:opacity-40"
+                >
+                  {changing ? <Spinner /> : <IconTrash size={14} className="shrink-0" />} <span className="truncate">{t('delete')}</span>
+                </button>
+              </div>
+            </div>
+          )}
+
           {/* Araçlar: hap düğmeler */}
-          <div className="flex gap-1.5 px-3 pt-2">
-            {(
-              [
-                ['generator', <IconKey key="k" size={15} />, t('vaultTabGenerator')],
-                ['health', <IconShield key="s" size={15} />, t('vaultTabSecurity')],
-              ] as const
-            ).map(([kind, icon, label]) => (
-              <button
-                key={kind}
-                type="button"
-                aria-pressed={pane.kind === kind}
-                onClick={() => setPane({ kind })}
-                className={`flex h-9 flex-1 items-center justify-center gap-2 text-[13px] font-medium transition-colors duration-200 ${
-                  pane.kind === kind ? 'bg-accentMuted/60 text-fg' : 'bg-line/[0.06] text-muted hover:bg-line/[0.1] hover:text-fg'
-                }`}
-              >
-                {icon}
-                {label}
-              </button>
-            ))}
+          <div className={`gap-1.5 px-3 pt-2 lg:hidden ${checked ? 'hidden' : 'flex'}`}>
+            {tools('flex-1 justify-center whitespace-nowrap px-2 !text-[12px]')}
           </div>
         </aside>
 
@@ -1093,6 +1259,7 @@ export function VaultScreen({ initial, onLocked }: { initial: Bootstrap; onLocke
                 onClose={(changedId) => {
                   setResume(null);
                   if (changedId) {
+                    if (!pane.id) reveal.current = changedId;
                     void refresh().then(() => setPane({ kind: 'view', id: changedId }));
                   } else {
                     setPane(pane.id ? { kind: 'view', id: pane.id } : { kind: 'empty' });

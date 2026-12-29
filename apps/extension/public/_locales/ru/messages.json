@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Остальные записи попадут в корзину, откуда их можно восстановить."
+  },
+  "vaultLargeWindow": {
+    "message": "Открыть в большом окне"
+  },
+  "vaultSelectMany": {
+    "message": "Выбрать записи"
+  },
+  "vaultSelectedCount": {
+    "message": "Выбрано: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Выбрать все"
+  },
+  "vaultSelectNone": {
+    "message": "Снять выделение"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Их можно восстановить из корзины."
+  },
+  "firstSyncTitle": {
+    "message": "Хранилище синхронизируется"
+  },
+  "firstSyncDesc": {
+    "message": "Ваши записи загружаются на это устройство. В первый раз это может занять некоторое время."
+  },
+  "firstSyncFailed": {
+    "message": "Синхронизация не завершена"
+  },
+  "firstSyncSkip": {
+    "message": "Всё равно открыть хранилище"
   }
 }

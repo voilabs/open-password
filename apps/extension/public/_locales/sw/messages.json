@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Maingizo mengine yanaenda kwenye tupio, unapoweza kuyarejesha."
+  },
+  "vaultLargeWindow": {
+    "message": "Fungua katika dirisha kubwa"
+  },
+  "vaultSelectMany": {
+    "message": "Chagua maingizo"
+  },
+  "vaultSelectedCount": {
+    "message": "Yaliyochaguliwa: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Chagua yote"
+  },
+  "vaultSelectNone": {
+    "message": "Futa uteuzi"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Unaweza kuyarejesha kutoka kwenye tupio."
+  },
+  "firstSyncTitle": {
+    "message": "Kuba yako inasawazishwa"
+  },
+  "firstSyncDesc": {
+    "message": "Maingizo yako yanapakuliwa kwenye kifaa hiki. Mara ya kwanza inaweza kuchukua muda kidogo."
+  },
+  "firstSyncFailed": {
+    "message": "Usawazishaji haukukamilika"
+  },
+  "firstSyncSkip": {
+    "message": "Fungua kuba hata hivyo"
   }
 }

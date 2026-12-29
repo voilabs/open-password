@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Les altres entrades van a la paperera, des d’on les pots restaurar."
+  },
+  "vaultLargeWindow": {
+    "message": "Obre en una finestra més gran"
+  },
+  "vaultSelectMany": {
+    "message": "Selecciona entrades"
+  },
+  "vaultSelectedCount": {
+    "message": "Seleccionades: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Selecciona-ho tot"
+  },
+  "vaultSelectNone": {
+    "message": "Neteja la selecció"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Les pots restaurar des de la paperera."
+  },
+  "firstSyncTitle": {
+    "message": "S'està sincronitzant la caixa forta"
+  },
+  "firstSyncDesc": {
+    "message": "Les teves entrades s'estan baixant en aquest dispositiu. La primera vegada pot trigar una mica."
+  },
+  "firstSyncFailed": {
+    "message": "La sincronització no ha acabat"
+  },
+  "firstSyncSkip": {
+    "message": "Obre-la igualment"
   }
 }

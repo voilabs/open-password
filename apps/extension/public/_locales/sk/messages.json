@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Ostatné položky pôjdu do koša, odkiaľ ich možno obnoviť."
+  },
+  "vaultLargeWindow": {
+    "message": "Otvoriť vo väčšom okne"
+  },
+  "vaultSelectMany": {
+    "message": "Vybrať záznamy"
+  },
+  "vaultSelectedCount": {
+    "message": "Vybrané: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Vybrať všetko"
+  },
+  "vaultSelectNone": {
+    "message": "Zrušiť výber"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Môžete ich obnoviť z koša."
+  },
+  "firstSyncTitle": {
+    "message": "Trezor sa synchronizuje"
+  },
+  "firstSyncDesc": {
+    "message": "Vaše záznamy sa sťahujú do tohto zariadenia. Prvýkrát to môže chvíľu trvať."
+  },
+  "firstSyncFailed": {
+    "message": "Synchronizácia sa nedokončila"
+  },
+  "firstSyncSkip": {
+    "message": "Napriek tomu otvoriť trezor"
   }
 }

@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "A többi elem a kukába kerül, ahonnan visszaállítható."
+  },
+  "vaultLargeWindow": {
+    "message": "Megnyitás nagyobb ablakban"
+  },
+  "vaultSelectMany": {
+    "message": "Bejegyzések kijelölése"
+  },
+  "vaultSelectedCount": {
+    "message": "Kijelölve: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Összes kijelölése"
+  },
+  "vaultSelectNone": {
+    "message": "Kijelölés törlése"
+  },
+  "vaultTrashManyMsg": {
+    "message": "A kukából visszaállíthatod őket."
+  },
+  "firstSyncTitle": {
+    "message": "A széf szinkronizálása folyamatban"
+  },
+  "firstSyncDesc": {
+    "message": "A bejegyzéseid letöltődnek erre az eszközre. Első alkalommal ez eltarthat egy ideig."
+  },
+  "firstSyncFailed": {
+    "message": "A szinkronizálás nem fejeződött be"
+  },
+  "firstSyncSkip": {
+    "message": "Széf megnyitása így is"
   }
 }

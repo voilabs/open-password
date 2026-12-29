@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "অন্য এন্ট্রিগুলো ট্র্যাশে যাবে, সেখান থেকে ফিরিয়ে আনতে পারবেন।"
+  },
+  "vaultLargeWindow": {
+    "message": "বড় উইন্ডোতে খুলুন"
+  },
+  "vaultSelectMany": {
+    "message": "এন্ট্রি নির্বাচন করুন"
+  },
+  "vaultSelectedCount": {
+    "message": "নির্বাচিত: $1"
+  },
+  "vaultSelectAll": {
+    "message": "সব নির্বাচন করুন"
+  },
+  "vaultSelectNone": {
+    "message": "নির্বাচন মুছুন"
+  },
+  "vaultTrashManyMsg": {
+    "message": "আপনি এগুলো ট্র্যাশ থেকে ফিরিয়ে আনতে পারবেন।"
+  },
+  "firstSyncTitle": {
+    "message": "আপনার ভল্ট সিঙ্ক হচ্ছে"
+  },
+  "firstSyncDesc": {
+    "message": "আপনার এন্ট্রিগুলো এই ডিভাইসে ডাউনলোড হচ্ছে। প্রথমবার একটু সময় লাগতে পারে।"
+  },
+  "firstSyncFailed": {
+    "message": "সিঙ্ক সম্পূর্ণ হয়নি"
+  },
+  "firstSyncSkip": {
+    "message": "তবুও ভল্ট খুলুন"
   }
 }

@@ -138,5 +138,9 @@
   "dupKeepBy": "Vilken post som behålls",
   "dupByUsed": "Senast använd",
   "dupByChanged": "Senast ändrad",
-  "dupNoUse": "inget registrerat på den här enheten"
+  "dupNoUse": "inget registrerat på den här enheten",
+  "firstSyncTitle": "Ditt valv synkroniseras",
+  "firstSyncDesc": "Dina poster laddas ned till den här enheten. Första gången kan det ta en stund.",
+  "firstSyncFailed": "Synkroniseringen blev inte klar",
+  "firstSyncSkip": "Öppna valvet ändå"
 }

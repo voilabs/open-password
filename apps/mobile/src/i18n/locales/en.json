@@ -227,5 +227,9 @@
   "dupKeepBy": "Which entry to keep",
   "dupByUsed": "Last used",
   "dupByChanged": "Last changed",
-  "dupNoUse": "no record on this device"
+  "dupNoUse": "no record on this device",
+  "firstSyncTitle": "Syncing your vault",
+  "firstSyncDesc": "Your entries are being downloaded to this device. The first time can take a moment.",
+  "firstSyncFailed": "Sync did not finish",
+  "firstSyncSkip": "Open the vault anyway"
 }

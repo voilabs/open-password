@@ -5,6 +5,7 @@
  */
 import { EncryptedCache, MemoryStore, type KeyValueStore } from '../../../src/core/storage/adapter';
 import { createBackend, normalizeStorageConfig } from '../../../src/core/storage';
+import { cameDown } from '../../../src/core/storage/sync';
 import type { FetchLike } from '../../../src/core/storage/backend';
 import { CryptoError, decryptJson, deriveKeyFromParams, encryptJson } from '../../../src/core/crypto';
 import { Vault, WrongPasswordError } from '../../../src/core/vault';
@@ -32,6 +33,8 @@ export function describeStorage(cfg: StorageConfig): string {
   }
 }
 const CFG = 'cfg:storage';
+/** Set until a connected vault has come down for the first time. */
+const FIRST_SYNC = 'cfg:firstSync';
 
 /** Bir anahtar-değer deposunu tek bir kasanın önekiyle sınırlar. */
 export class PrefixedStore implements KeyValueStore {
@@ -48,6 +51,8 @@ export interface OpenVault {
   readonly record: VaultRecord;
   readonly vault: Vault;
   readonly config: StorageConfig;
+  /** Its entries have not come down yet: call `firstSync` and show that, not an empty vault. */
+  readonly firstSync?: boolean;
 }
 
 export class Engine {
@@ -72,8 +77,9 @@ export class Engine {
   /**
    * Yeni bir kasa oluşturur (`mode: 'create'`) ya da depolamada zaten duran bir kasaya bağlanır
    * (`mode: 'connect'`). Bağlanırken meta uzaktan okunur ve ana parola doğrulanır.
+   * `leaveFirstSync`: the caller downloads the entries itself, with `firstSync`.
    */
-  async add(name: string, password: string, raw: StorageConfig, mode: 'create' | 'connect'): Promise<OpenVault> {
+  async add(name: string, password: string, raw: StorageConfig, mode: 'create' | 'connect', opts: { leaveFirstSync?: boolean } = {}): Promise<OpenVault> {
     const cfg = normalizeStorageConfig(raw);
     const clean = name.trim() || 'Vault';
     const all = await this.list();
@@ -95,17 +101,31 @@ export class Engine {
       meta = await Vault.loadMeta(backend, cache);
       if (!meta) throw new Error('No vault was found in that storage.');
       vault = await Vault.unlock(password, meta, backend, cache, { extractable: true });
-      await vault.sync().catch(() => undefined);
+      await scope.set(FIRST_SYNC, true);
     }
     if (!meta) throw new Error('Vault metadata is missing.');
     await scope.set(CFG, await encryptJson(vault.key, meta.kdf.salt, cfg));
     const record: VaultRecord = { id, name: clean, kind: cfg.kind, label: describeStorage(cfg) };
     await this.#save([...all, record]);
-    return { record, vault, config: cfg };
+    return this.#opened({ record, vault, config: cfg }, opts);
+  }
+
+  /** Downloads a newly connected vault. @returns why nothing came down, or null when it did */
+  async firstSync(open: OpenVault): Promise<string | null> {
+    const report = await open.vault.sync();
+    if (!cameDown(report)) return report.errors[0]!.message;
+    await this.#scope(open.record.id).remove(FIRST_SYNC);
+    return null;
+  }
+
+  async #opened(open: OpenVault, opts: { leaveFirstSync?: boolean }): Promise<OpenVault> {
+    if (!(await this.#scope(open.record.id).get<boolean>(FIRST_SYNC))) return open;
+    if (!opts.leaveFirstSync) await this.firstSync(open).catch(() => undefined);
+    return { ...open, firstSync: opts.leaveFirstSync === true };
   }
 
   /** Ana parolayla kasayı açar, ayarı çözer ve (varsa) uzak depolamayla eşitler. */
-  async open(record: VaultRecord, password: string, opts: { sync?: boolean } = {}): Promise<OpenVault> {
+  async open(record: VaultRecord, password: string, opts: { sync?: boolean; leaveFirstSync?: boolean } = {}): Promise<OpenVault> {
     const scope = this.#scope(record.id);
     const cache = new EncryptedCache(scope);
     const meta = await cache.getMeta();
@@ -121,8 +141,11 @@ export class Engine {
       throw e;
     }
     const vault = await Vault.fromKey(key, meta, createBackend(cfg, this.fetchImpl), cache);
-    if (opts.sync !== false && cfg.kind !== 'local') await vault.sync().catch(() => undefined);
-    return { record, vault, config: cfg };
+    const open: OpenVault = { record, vault, config: cfg };
+    if (opts.sync === false || cfg.kind === 'local') return open;
+    if (await scope.get<boolean>(FIRST_SYNC)) return this.#opened(open, opts);
+    await vault.sync().catch(() => undefined);
+    return open;
   }
 
   async rename(id: string, name: string): Promise<void> {

@@ -151,6 +151,22 @@ export const IconInbox = (p: P) => (
     <path d="M3 13h5l1.5 3h5L16 13h5M5.5 5h13L21 13v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5l2.5-8Z" />
   </Base>
 );
+export const IconVault = (p: P) => (
+  <Base {...p}>
+    <path d="M6 4h12a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2ZM7 19v2M17 19v2" />
+    <circle cx="12" cy="11.5" r="3" />
+  </Base>
+);
+export const IconSelect = (p: P) => (
+  <Base {...p}>
+    <path d="m3 6.5 1.5 1.5L7.5 5M3 16.5 4.5 18l3-3M12 7h9M12 17h9" />
+  </Base>
+);
+export const IconExpand = (p: P) => (
+  <Base {...p}>
+    <path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7" />
+  </Base>
+);
 export const IconUpDown = (p: P) => (
   <Base {...p}>
     <path d="m8 9 4-4 4 4M8 15l4 4 4-4" />

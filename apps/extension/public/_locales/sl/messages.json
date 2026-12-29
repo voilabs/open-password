@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Ostali vnosi gredo v koš, od koder jih lahko obnovite."
+  },
+  "vaultLargeWindow": {
+    "message": "Odpri v večjem oknu"
+  },
+  "vaultSelectMany": {
+    "message": "Izberi vnose"
+  },
+  "vaultSelectedCount": {
+    "message": "Izbrano: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Izberi vse"
+  },
+  "vaultSelectNone": {
+    "message": "Počisti izbor"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Obnovite jih lahko iz koša."
+  },
+  "firstSyncTitle": {
+    "message": "Trezor se sinhronizira"
+  },
+  "firstSyncDesc": {
+    "message": "Vaši vnosi se prenašajo v to napravo. Prvič lahko traja nekaj časa."
+  },
+  "firstSyncFailed": {
+    "message": "Sinhronizacija ni bila dokončana"
+  },
+  "firstSyncSkip": {
+    "message": "Vseeno odpri trezor"
   }
 }

@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Pārējie ieraksti nonāks atkritnē, no kurienes tos var atjaunot."
+  },
+  "vaultLargeWindow": {
+    "message": "Atvērt lielākā logā"
+  },
+  "vaultSelectMany": {
+    "message": "Atlasīt ierakstus"
+  },
+  "vaultSelectedCount": {
+    "message": "Atlasīti: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Atlasīt visu"
+  },
+  "vaultSelectNone": {
+    "message": "Notīrīt atlasi"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Tos var atjaunot no atkritnes."
+  },
+  "firstSyncTitle": {
+    "message": "Glabātava tiek sinhronizēta"
+  },
+  "firstSyncDesc": {
+    "message": "Jūsu ieraksti tiek lejupielādēti šajā ierīcē. Pirmajā reizē tas var aizņemt brīdi."
+  },
+  "firstSyncFailed": {
+    "message": "Sinhronizācija netika pabeigta"
+  },
+  "firstSyncSkip": {
+    "message": "Tomēr atvērt glabātavu"
   }
 }

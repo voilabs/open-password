@@ -1336,5 +1336,35 @@
   },
   "dupMergeAllMessage": {
     "message": "Entri lainnya dipindahkan ke sampah, tempat Anda dapat memulihkannya."
+  },
+  "vaultLargeWindow": {
+    "message": "Buka di jendela lebih besar"
+  },
+  "vaultSelectMany": {
+    "message": "Pilih entri"
+  },
+  "vaultSelectedCount": {
+    "message": "Dipilih: $1"
+  },
+  "vaultSelectAll": {
+    "message": "Pilih semua"
+  },
+  "vaultSelectNone": {
+    "message": "Hapus pilihan"
+  },
+  "vaultTrashManyMsg": {
+    "message": "Anda dapat memulihkannya dari sampah."
+  },
+  "firstSyncTitle": {
+    "message": "Menyinkronkan brankas Anda"
+  },
+  "firstSyncDesc": {
+    "message": "Entri Anda sedang diunduh ke perangkat ini. Pertama kali mungkin perlu waktu sebentar."
+  },
+  "firstSyncFailed": {
+    "message": "Sinkronisasi tidak selesai"
+  },
+  "firstSyncSkip": {
+    "message": "Tetap buka brankas"
   }
 }
