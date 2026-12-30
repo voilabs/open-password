@@ -56,6 +56,13 @@ function classifyForm(scope: HTMLElement, inputs: HTMLInputElement[], cached: bo
   let reset = says(RESET);
   let change = says(CHANGE);
   let register = says(SIGNUP);
+  // "Next" with "Create account" beside it is a sign-in step that links to registration, unless the title says otherwise
+  const proceeds = actions.some((text) => (NEXT.test(text) || LOGIN.test(text)) && !SIGNUP.test(text) && !IGNORE_ACTION.test(text));
+  if (register && !login && proceeds && !SIGNUP.test(meta)) {
+    const title = normalize(headings(scope));
+    login = LOGIN.test(title);
+    register = !login && (SIGNUP.test(title) || inputs.some(isPassword));
+  }
   // A button that only says "Continue" leaves the purpose to the title above it
   if (!login && !reset && !change && !register) {
     const title = normalize(headings(scope));
@@ -66,7 +73,8 @@ function classifyForm(scope: HTMLElement, inputs: HTMLInputElement[], cached: bo
   }
   const signup = register || change || reset;
   const passwordless = actions.some((text) => PASSWORDLESS.test(text));
-  const other = says(OTHER) && !passwordless;
+  // "Forgot e-mail?" next to the button that goes on is only a helper
+  const other = !passwordless && (OTHER.test(meta) || actions.some((text) => OTHER.test(text) && !(proceeds && IGNORE_ACTION.test(text))));
   const verify = actions.some((text) => VERIFY.test(text));
   const payment = PAYMENT.test(meta) || inputs.some((el) => tokens(el).some((token) => token.startsWith('cc-')));
   const context: FormContext = { login, signup, challenge: OTP.test(meta) || verify, payment };
@@ -119,7 +127,9 @@ function classifyForm(scope: HTMLElement, inputs: HTMLInputElement[], cached: bo
   if (!first) {
     const user = result.username;
     const type = user && byEl.get(user)!.type;
-    const explicit = !!user && (user.type === 'email' || tokens(user).some((t) => t === 'username' || t === 'email'));
+    // A lone "username" is enough on a page whose title, maybe outside the form, speaks of signing in
+    const explicit = !!user && (user.type === 'email' || tokens(user).some((t) => t === 'username' || t === 'email')
+      || (type === 'username' && inputs.length === 1 && LOGIN.test(normalize(headings(document.body)))));
     const nextStep = explicit && type !== 'phone' && actions.some((text) => NEXT.test(text));
     if (signup || (other && !login) || foreign || result.otpGroups.length || inputs.length > 2 || !(login || nextStep || passwordless)) {
       result.username = null;

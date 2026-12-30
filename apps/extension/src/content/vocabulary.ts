@@ -92,7 +92,7 @@ export const HONEYPOT = /honey ?pot|\bhp (?:field|name|email|input)\b|bot ?trap|
 // --- What a button or a form is for -------------------------------------------
 
 const LOGIN_WORDS = `
-  log ?in | sign ?in | log ?on | sign ?on | log me in | giriş | giriş yap | oturum aç | anmelden | einloggen | connexion | se connecter | connectez vous | iniciar sesión | inicia sesión | acceder | ingresar
+  log ?in | sign ?in | log ?on | sign ?on | log me in | giriş | giriş yap | giriş yapın | oturum aç | oturum açın | anmelden | einloggen | connexion | se connecter | connectez vous | iniciar sesión | inicia sesión | acceder | ingresar
   | entrar | iniciar sessão | fazer login | accedi | inloggen | aanmelden | zaloguj | zaloguj się | войти | вход | увійти | вхід | влизане | logga in | log ind | logg inn | logg på | kirjaudu | kirjaudu sisään
   | přihlásit | přihlásit se | prihlásiť sa | prijava | prijavi se | conectare | autentificare | intră în cont | bejelentkezés | belépés | logi sisse | ieiet | prisijungti
   | σύνδεση | είσοδος | تسجيل الدخول | دخول | התחברות | התחבר | כניסה | ورود | लॉग इन | लॉगिन | साइन इन | masuk | log masuk | đăng nhập | ingia
@@ -110,7 +110,7 @@ export const SUBMIT_TEXT = whole(`${LOGIN_WORDS} | ${NEXT_WORDS} | submit | gön
 
 export const SIGNUP = words(`
   sign ?up | register | registration | join | join now | get started | create an account | create account | create your account | create new account | open an account
-  | kaydol | kayıt ol | üye ol | hesap oluştur | hesabı oluştur | hesabını oluştur | başla | yeni hesap | registrieren | konto erstellen | neues konto | s['’ ]inscrire | inscription | créer un compte | créer mon compte
+  | kaydol | kaydolun | kayıt ol | kayıt olun | üye ol | üye olun | hesap oluştur | hesap oluşturun | hesabı oluştur | hesabını oluştur | başla | yeni hesap | registrieren | konto erstellen | neues konto | s['’ ]inscrire | inscription | créer un compte | créer mon compte
   | registrarse | regístrate | registro | crear cuenta | crear una cuenta | cadastrar | cadastre se | criar conta | criar uma conta | registar | registrati | iscriviti | crea account | crea un account
   | registreren | account aanmaken | zarejestruj | zarejestruj się | załóż konto | rejestracja | зарегистрироваться | регистрация | создать аккаунт | зареєструватися | реєстрація | skapa konto | registrera
   | opret konto | opprett konto | registrer | rekisteröidy | luo tili | registrovat | vytvořit účet | zaregistrovať | vytvoriť účet | înregistrare | creează cont | regisztráció | εγγραφή
@@ -142,7 +142,7 @@ export const PAYMENT = /checkout|payment|credit card|ödeme|kredi kart|kreditkar
 export const VERIFY = /verify|doğrula|dogrula|confirm code|bestätigen|verifizieren|vérifier|verificar|verifica|verifiëren|zweryfikuj|подтвердить|підтвердити|verifiera|bekræft|vahvista|ověřit|تحقق|אמת|認証|验证|驗證|인증|xác minh|verifikasi/u;
 
 /** Buttons that never send the credentials: helpers, other sign-in providers, destructive actions. */
-export const IGNORE_ACTION = /forgot|unut|google|apple|facebook|microsoft|github|passkey|geçiş anahtarı|show|göster|hide|gizle|back|geri|cancel|iptal|delete|sil\b|clear|temizle|close|kapat|vergessen|oublié|olvid|esquec|dimenticat|vergeten|zapomnia|забыли|забули|anzeigen|afficher|mostrar|zurück|retour|volver|voltar|abbrechen|annuler|cancelar|忘れ|忘记|忘記|잊/u;
+export const IGNORE_ACTION = /forgot|unut|google|apple|facebook|microsoft|github|passkey|geçiş anahtarı|show|göster|hide|gizle|back|geri|cancel|iptal|delete|sil\b|clear|temizle|close|kapat|vergessen|oublié|olvid|esquec|dimenticat|vergeten|zapomnia|забыли|забули|anzeigen|afficher|mostrar|zurück|retour|volver|voltar|abbrechen|annuler|cancelar|glömt|glemt|unohd|zapomn|zabudli|elfelejt|uitat|ξεχάσ|نسيت|שכח|فراموش|भूल|\blupa\b|quên|ลืม|忘れ|忘记|忘記|잊/u;
 /** Submit buttons that create or change something: never pressed after a fill. */
 export const NOT_SUBMIT = /create|save|kaydet|update|güncelle/i;
 

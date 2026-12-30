@@ -7,6 +7,29 @@ export type Release = {
 /* Newest first. The site takes its version from the first entry until GitHub answers (see downloads.ts). */
 export const RELEASES: Release[] = [
   {
+    version: "0.4.5",
+    en: {
+      title: "Google and other step-by-step sign-ins",
+      summary: "The browser extension recognizes sign-ins that ask for the email first and the password on the next step again, Google and Yahoo included.",
+      changes: [
+        "Extension: the email step of Google's sign-in page is recognized again, whatever language the page is in.",
+        "Extension: a \"Create account\" or \"Forgot email?\" button next to \"Next\" no longer hides a sign-in, for example on Yahoo.",
+        "Extension: the icon now slides into the login field you are in, and leaves when you move on.",
+        "Desktop and command line: no changes in this version.",
+      ],
+    },
+    tr: {
+      title: "Google ve diğer adım adım girişler",
+      summary: "Tarayıcı eklentisi, önce e-postayı sonra şifreyi soran girişleri yeniden tanıyor; Google ve Yahoo da buna dahil.",
+      changes: [
+        "Eklenti: Google giriş sayfasındaki e-posta adımı, sayfanın dili ne olursa olsun yeniden tanınıyor.",
+        "Eklenti: \"Sonraki\" düğmesinin yanındaki \"Hesap oluştur\" ya da \"E-postanızı mı unuttunuz?\" düğmesi artık girişin tanınmasını engellemiyor; Yahoo'da olduğu gibi.",
+        "Eklenti: İkon, içinde olduğunuz giriş alanına kayarak geliyor, alandan çıkınca gidiyor.",
+        "Masaüstü ve komut satırı: Bu sürümde değişiklik yok.",
+      ],
+    },
+  },
+  {
     version: "0.4.4",
     en: {
       title: "Maintenance release",

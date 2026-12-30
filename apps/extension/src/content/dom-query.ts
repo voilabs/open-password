@@ -113,16 +113,22 @@ export function scopeOf(el: HTMLElement): HTMLElement {
     }
   }
   if (scope.matches('form, [role="form"]')) return scope;
-  for (let parent = composedParent(el); parent && parent !== scope; parent = composedParent(parent)) {
-    if (queryDeep(parent, 'input').length && queryDeep<HTMLElement>(parent, BUTTON).some(isOwnAction)) return parent;
-  }
+  const complete = (node: HTMLElement): boolean => queryDeep(node, 'input').length > 0 && queryDeep<HTMLElement>(node, BUTTON).some(isOwnAction);
+  let parent = composedParent(el);
+  for (; parent && parent !== scope; parent = composedParent(parent)) if (complete(parent)) return parent;
+  // A section can hold just the field, with "Next" elsewhere in the main part of the page (Google)
+  const main = scope.matches('section, article') ? scope.closest<HTMLElement>('main, [role="main"]') : null;
+  if (main) for (; parent && main.contains(parent); parent = composedParent(parent)) if (complete(parent)) return parent;
   return scope;
 }
 
-/** A "show password" or "clear" button inside a field's wrapper does not make that wrapper a form. */
+/**
+ * A "show password" or "clear" button inside a field's wrapper does not make that wrapper a form,
+ * and neither does one nobody can see (Google keeps a hidden captcha next to the e-mail field).
+ */
 function isOwnAction(button: HTMLElement): boolean {
   const text = buttonText(button);
-  return text !== '' && !IGNORE_ACTION.test(text);
+  return text !== '' && !IGNORE_ACTION.test(text) && visible(button);
 }
 
 export function buttons(scope: HTMLElement): HTMLElement[] {

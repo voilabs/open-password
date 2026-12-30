@@ -123,15 +123,16 @@ export async function noCard(page: Page, mode: string, ms = 3500): Promise<void>
   }
 }
 
-/** Clicks the icon at the end of a field. It sits in a closed shadow root, so only a real click reaches it. */
+/** Clicks the icon at the end of a field, which slides in once the field has the focus. It sits in a closed shadow root, so only a real click reaches it. */
 export async function clickIcon(page: Page, selector: string): Promise<void> {
   const field = page.locator(selector);
-  await field.waitFor();
+  await field.focus();
   const at = async () => {
     const box = (await field.boundingBox())!;
     return { x: box.x + box.width - 18, y: box.y + box.height / 2 };
   };
   await expect.poll(async () => page.evaluate(({ x, y }) => document.elementFromPoint(x, y)?.tagName, await at()), { message: 'icon is in the field' }).toBe('DIV');
+  await page.waitForTimeout(300); // the slide
   const { x, y } = await at();
   await page.mouse.click(x, y);
 }

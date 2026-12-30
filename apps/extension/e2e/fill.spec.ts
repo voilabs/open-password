@@ -139,6 +139,48 @@ test('custom fields fill the extra field with the same name', async ({ ext, page
   await expect(page.locator('#pass')).toHaveValue(PASSWORD);
 });
 
+test('Google-like sign-in: no form tag, a hidden captcha button, "Next" outside the section', async ({ ext, page }) => {
+  const step = (field: string, helper: string) => `<main><h1>Sign in</h1><div><section><div>${field}<button type="button">${helper}</button></div>
+    <div style="display:none"><button type="button">Listen and type the numbers you hear</button><input name="ca" aria-label="Type the text you hear or see"></div></section></div>
+    <div><button type="button" id="next">Next</button><button type="button">Create account</button></div></main>`;
+  const first = step('<input id="user" name="identifier" autocomplete="username webauthn" aria-label="Email or phone"><input type="password" name="hiddenPassword" tabindex="-1" aria-hidden="true">', 'Forgot email?');
+  const second = step('<input id="pass" type="password" name="Passwd" autocomplete="current-password" aria-label="Enter your password">', 'Forgot password?');
+  await ext.site('https://goog.example', { '/': `${STYLE}<div id="app">${first}</div><template id="t">${second}</template><script>next.onclick=()=>setTimeout(()=>{app.innerHTML=t.innerHTML},400)</script>`, '/pw': `${STYLE}${second}` });
+  await ext.add('https://goog.example', 'goog@test.example', PASSWORD);
+  await page.goto('https://goog.example/');
+  await (await card(page, 'fill')).getByRole('button', { name: 'Fill' }).click();
+  await expect(page.locator('#user')).toHaveValue('goog@test.example');
+  await page.click('#next');
+  await expect(page.locator('#pass')).toHaveValue(PASSWORD);
+  // The password step on its own, without a first step to follow
+  await page.goto('https://goog.example/pw');
+  await (await card(page, 'fill')).getByRole('button', { name: 'Fill' }).click();
+  await expect(page.locator('#pass')).toHaveValue(PASSWORD);
+});
+
+test('the icon is only in the focused field, and stays while its menu is open', async ({ ext, page }) => {
+  await ext.site('https://icon.example', { '/': LOGIN });
+  await page.goto('https://icon.example/');
+  const hit = (id: string) => page.evaluate((sel) => {
+    const r = document.querySelector(sel)!.getBoundingClientRect();
+    return document.elementFromPoint(r.right - 18, r.top + r.height / 2)?.tagName;
+  }, id);
+  await page.waitForTimeout(800);
+  expect([await hit('#user'), await hit('#pass')]).toEqual(['INPUT', 'INPUT']);
+  await page.focus('#user');
+  await expect.poll(() => hit('#user')).toBe('DIV');
+  await page.focus('#pass');
+  await expect.poll(async () => [await hit('#user'), await hit('#pass')]).toEqual(['INPUT', 'DIV']);
+  await clickIcon(page, '#pass');
+  const menu = await card(page, 'menu');
+  await menu.getByRole('button', { name: 'New entry' }).click();
+  await menu.locator('input[name=username]').focus();
+  await page.waitForTimeout(500);
+  expect(await hit('#pass')).toBe('DIV');
+  await page.mouse.click(5, 5);
+  await expect.poll(() => hit('#pass')).toBe('INPUT');
+});
+
 test('menu: a new entry is saved once and filled, also under a strict CSP', async ({ ext, page }) => {
   await ext.site('https://new.example', { '/': { body: LOGIN.replace(STYLE, ''), headers: { 'content-security-policy': "default-src 'none'; form-action 'self'" } } });
   await page.goto('https://new.example/');

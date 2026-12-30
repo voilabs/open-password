@@ -10,7 +10,7 @@
 
 import type { CardMode, MenuField } from '../shared/messages';
 import iconUrl from '../ui/field-icon.png?inline';
-import { composedContains, composedParent } from './dom-query';
+import { composedContains, composedParent, deepActiveElement } from './dom-query';
 
 const RIGHT_POS = 'top:0;right:0;';
 const CENTER_POS = 'top:0;left:50%;transform:translateX(-50%);';
@@ -34,6 +34,19 @@ const ICON_GAP = 8;
 /** Narrower fields (split code boxes) have no room for an icon. */
 const MIN_FIELD_WIDTH = 96;
 const MAX_ICONS = 8;
+/** The icon waits just outside the field's edge and is clipped there, so it seems to come out of it. */
+const ICON_TRAVEL = ICON_SIZE + ICON_GAP;
+const ICON_SLIDE_MS = 240;
+const ICON_CLIP = `inset(-4px -${ICON_GAP}px)`;
+
+interface Icon {
+  readonly host: HTMLElement;
+  readonly button: HTMLButtonElement;
+  shown: boolean;
+  hovered: boolean;
+  rtl: boolean;
+  timer?: ReturnType<typeof setTimeout>;
+}
 
 export interface ShowOptions {
   readonly side?: 'right';
@@ -65,12 +78,14 @@ export class AutofillOverlay {
   readonly #extOrigin = new URL(chrome.runtime.getURL('')).origin;
   /** Everything we put into the page, so that our own changes can be told apart. */
   readonly #hosts = new WeakSet<Node>();
-  readonly #icons = new Map<HTMLInputElement, HTMLElement>();
+  readonly #icons = new Map<HTMLInputElement, Icon>();
   readonly #guard: MutationObserver;
   readonly #resize: ResizeObserver | null;
   #host: HTMLDivElement | null = null;
   #frame: HTMLIFrameElement | null = null;
   #anchor: HTMLInputElement | null = null;
+  /** The field that had the focus last; still "the user's field" while the focus is in our card. */
+  #current: Element | null = null;
   #width = 0;
   /** Height the card asked for. */
   #height = 96;
@@ -92,6 +107,8 @@ export class AutofillOverlay {
       this.#fit();
       this.reposition();
     });
+    // Read after the event: while focus moves, no element is focused
+    for (const type of ['focusin', 'focusout']) document.addEventListener(type, () => setTimeout(() => this.reposition()), true);
     // İframe yalnızca kendi yüksekliğini bildirir; kaynak ve köken doğrulanır.
     window.addEventListener('message', (e: MessageEvent) => {
       if (!this.#frame || e.source !== this.#frame.contentWindow || e.origin !== this.#extOrigin) return;
@@ -177,6 +194,7 @@ export class AutofillOverlay {
     this.#host?.remove();
     this.#host = null;
     this.#frame = null;
+    this.reposition();
   }
 
   /** The page dropped the element our card was in (a dialog that closed). */
@@ -224,7 +242,7 @@ export class AutofillOverlay {
   #tampered(records: MutationRecord[]): void {
     for (const { target } of records) {
       if (target === this.#host) this.remove();
-      else for (const [field, icon] of this.#icons) if (icon === target) this.#removeIcon(field);
+      else for (const [field, icon] of this.#icons) if (icon.host === target) this.#removeIcon(field);
     }
   }
 
@@ -268,7 +286,7 @@ export class AutofillOverlay {
   /** Puts the icon into exactly these fields. */
   setIcons(fields: readonly HTMLInputElement[]): void {
     const wanted = new Set(fields.slice(0, MAX_ICONS));
-    for (const [field, icon] of [...this.#icons]) if (!wanted.has(field) || !icon.isConnected) this.#removeIcon(field);
+    for (const [field, icon] of [...this.#icons]) if (!wanted.has(field) || !icon.host.isConnected) this.#removeIcon(field);
     for (const field of wanted) if (!this.#icons.has(field)) this.#addIcon(field);
     this.reposition();
   }
@@ -276,7 +294,7 @@ export class AutofillOverlay {
   #addIcon(field: HTMLInputElement): void {
     const host = document.createElement('div');
     const root = host.attachShadow({ mode: 'closed' });
-    host.style.cssText = `all:initial;position:fixed;z-index:2147483646;width:${ICON_SIZE}px;height:${ICON_SIZE}px;visibility:hidden;`;
+    host.style.cssText = `all:initial;position:fixed;z-index:2147483646;width:${ICON_SIZE}px;height:${ICON_SIZE}px;visibility:hidden;clip-path:${ICON_CLIP};`;
     const button = document.createElement('button');
     button.type = 'button';
     // Out of the tab order: the page's own order stays, and Ctrl+Shift+L does the same by keyboard
@@ -285,7 +303,7 @@ export class AutofillOverlay {
     button.setAttribute('aria-label', 'Open Password');
     button.style.cssText =
       `all:initial;display:block;box-sizing:border-box;width:${ICON_SIZE}px;height:${ICON_SIZE}px;padding:0;border:0;border-radius:999px;cursor:pointer;` +
-      'opacity:.75;transition:opacity .18s ease,transform .18s cubic-bezier(0.23,1,0.32,1);';
+      `opacity:0;transform:translateX(${ICON_TRAVEL}px);`;
     const img = document.createElement('img');
     img.src = iconUrl;
     img.alt = '';
@@ -293,8 +311,13 @@ export class AutofillOverlay {
     img.style.cssText = `all:initial;display:block;width:${ICON_SIZE}px;height:${ICON_SIZE}px;border-radius:999px;pointer-events:none;`;
     button.appendChild(img);
     root.appendChild(button);
-    button.addEventListener('pointerenter', () => Object.assign(button.style, { opacity: '1', transform: 'scale(1.08)' }));
-    button.addEventListener('pointerleave', () => Object.assign(button.style, { opacity: '.75', transform: 'none' }));
+    const icon: Icon = { host, button, shown: false, hovered: false, rtl: false };
+    for (const [type, hovered] of [['pointerenter', true], ['pointerleave', false]] as const) {
+      button.addEventListener(type, () => {
+        icon.hovered = hovered;
+        this.#pose(icon);
+      });
+    }
     // Keep the focus in the field: it tells which form the menu is for
     button.addEventListener('mousedown', (e) => e.preventDefault());
     button.addEventListener('click', (e) => {
@@ -303,7 +326,7 @@ export class AutofillOverlay {
       e.stopPropagation();
       this.#owner.onIcon(field);
     });
-    this.#icons.set(field, host);
+    this.#icons.set(field, icon);
     const modal = modalOf(field);
     this.#hosts.add(host);
     (modal ?? document.documentElement).appendChild(host);
@@ -312,14 +335,60 @@ export class AutofillOverlay {
   }
 
   #removeIcon(field: HTMLInputElement): void {
-    this.#icons.get(field)?.remove();
+    const icon = this.#icons.get(field);
+    clearTimeout(icon?.timer);
+    icon?.host.remove();
     this.#icons.delete(field);
     this.#resize?.unobserve(field);
   }
 
-  #placeIcon(field: HTMLInputElement, icon: HTMLElement): void {
+  /** The icon keeps the user company in the field they are in, and while its menu is open. */
+  #active(field: HTMLInputElement): boolean {
+    const focus = deepActiveElement();
+    if (!this.holdsFocus(focus)) this.#current = focus;
+    return this.#current === field || (this.mode === 'menu' && this.field === field);
+  }
+
+  #pose({ button, shown, hovered, rtl }: Icon): void {
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    Object.assign(button.style, {
+      transition: `opacity ${ICON_SLIDE_MS}ms ease${still ? '' : `,transform ${ICON_SLIDE_MS}ms cubic-bezier(0.23,1,0.32,1)`}`,
+      opacity: shown ? (hovered ? '1' : '.75') : '0',
+      transform: shown ? (hovered && !still ? 'scale(1.08)' : 'none') : still ? 'none' : `translateX(${rtl ? -ICON_TRAVEL : ICON_TRAVEL}px)`,
+    });
+  }
+
+  /** Slides the icon back to the edge, then takes it out of the way of the page. */
+  #slideOut(icon: Icon): void {
+    if (!icon.shown) return;
+    icon.shown = icon.hovered = false;
+    this.#pose(icon);
+    icon.timer = setTimeout(() => this.#restyle(icon.host, { visibility: 'hidden' }), ICON_SLIDE_MS);
+  }
+
+  #slideIn(icon: Icon, rtl: boolean): void {
+    if (icon.shown) return;
+    clearTimeout(icon.timer);
+    if (icon.rtl !== rtl) {
+      // Start from the other edge, without travelling across the field
+      icon.rtl = rtl;
+      icon.button.style.transition = 'none';
+      icon.button.style.transform = `translateX(${rtl ? -ICON_TRAVEL : ICON_TRAVEL}px)`;
+    }
+    void icon.button.offsetWidth; // the starting point has to be known before it can move
+    icon.shown = true;
+    this.#pose(icon);
+  }
+
+  #placeIcon(field: HTMLInputElement, icon: Icon): void {
     if (!field.isConnected) return this.#removeIcon(field);
-    const hide = (): void => this.#restyle(icon, { visibility: 'hidden' });
+    if (!this.#active(field)) return this.#slideOut(icon);
+    const hide = (): void => {
+      clearTimeout(icon.timer);
+      icon.shown = icon.hovered = false;
+      this.#pose(icon);
+      this.#restyle(icon.host, { visibility: 'hidden' });
+    };
     const r = field.getBoundingClientRect();
     if (r.width < MIN_FIELD_WIDTH || r.height < ICON_SIZE || r.bottom < 0 || r.top > window.innerHeight) return hide();
     const rtl = getComputedStyle(field).direction === 'rtl';
@@ -334,7 +403,8 @@ export class AutofillOverlay {
       if (!box || box.width > 72) return hide(); // covered by something unrelated, such as a sticky header
       x = rtl ? box.right + 4 : box.left - 4 - ICON_SIZE;
     }
-    this.#restyle(icon, { left: `${Math.round(x)}px`, top: `${Math.round(y - ICON_SIZE / 2)}px`, visibility: 'visible' });
+    this.#restyle(icon.host, { left: `${Math.round(x)}px`, top: `${Math.round(y - ICON_SIZE / 2)}px`, visibility: 'visible' });
+    if (this.#icons.has(field)) this.#slideIn(icon, rtl);
   }
 
   /** The page's topmost element at a point; undefined when that cannot be told. */
