@@ -8,7 +8,7 @@ permissions:
 jobs:
   capture:
     runs-on: macos-latest
-    timeout-minutes: 45
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v7
         with:
@@ -31,26 +31,30 @@ jobs:
           npx expo prebuild --platform ios --no-install
           cd ios
           pod install
-      - name: Build release app for simulator (no signing or store upload)
+      - name: Build release for simulator with local ad-hoc entitlements only
         working-directory: apps/mobile
         run: |
           set -o pipefail
           WORKSPACE=$(find ios -maxdepth 1 -name '*.xcworkspace' -print -quit)
           PROJECT=$(find ios -maxdepth 1 -name '*.xcodeproj' -print -quit)
           SCHEME=$(basename "$PROJECT" .xcodeproj)
-          xcodebuild -workspace "$WORKSPACE" -scheme "$SCHEME" -configuration Release -sdk iphonesimulator -destination "id=$UDID" -derivedDataPath "$RUNNER_TEMP/ipad-build" CODE_SIGNING_ALLOWED=NO -quiet build
+          xcodebuild -workspace "$WORKSPACE" -scheme "$SCHEME" -configuration Release -sdk iphonesimulator -destination "id=$UDID" -derivedDataPath "$RUNNER_TEMP/ipad-build" CODE_SIGNING_ALLOWED=YES CODE_SIGN_IDENTITY=- AD_HOC_CODE_SIGNING_ALLOWED=YES -quiet build
       - name: Capture actual running app
         run: |
           xcrun simctl bootstatus "$UDID" -b
           APP=$(find "$RUNNER_TEMP/ipad-build/Build/Products/Release-iphonesimulator" -maxdepth 1 -name '*.app' -print -quit)
           test -n "$APP"
+          codesign -d --entitlements :- "$APP" || true
           xcrun simctl install "$UDID" "$APP"
           xcrun simctl status_bar "$UDID" override --time '9:41' --dataNetwork wifi --wifiMode active --wifiBars 3 --batteryState unplugged --batteryLevel 100 || true
           xcrun simctl launch "$UDID" app.openpassword.mobile
-          sleep 25
           mkdir -p "$RUNNER_TEMP/ipad-captures"
+          sleep 30
+          xcrun simctl io "$UDID" screenshot "$RUNNER_TEMP/ipad-captures/open-password-ipad-30s.png"
+          sleep 60
           xcrun simctl io "$UDID" screenshot "$RUNNER_TEMP/ipad-captures/open-password-ipad.png"
           sips -g pixelWidth -g pixelHeight "$RUNNER_TEMP/ipad-captures/open-password-ipad.png"
+          xcrun simctl spawn "$UDID" log show --last 3m --style compact --predicate '(process == "securityd" AND eventMessage CONTAINS[c] "entitlement") OR (process == "OpenPassword" AND (eventMessage CONTAINS[c] "SecureStore" OR eventMessage CONTAINS[c] "error"))' | tail -100 || true
       - uses: actions/upload-artifact@v7
         with:
           name: open-password-ipad-screenshot
