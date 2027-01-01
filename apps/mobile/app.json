@@ -2,7 +2,7 @@
   "expo": {
     "name": "Open Password",
     "slug": "open-password",
-    "version": "1.2.4",
+    "version": "1.2.5",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
@@ -69,10 +69,11 @@
         "expo-build-properties",
         {
           "android": {
-            "usesCleartextTraffic": true
+            "usesCleartextTraffic": false
           }
         }
       ],
+      "./plugins/withNetworkSecurity.cjs",
       "expo-image",
       "@bacons/apple-targets",
       "expo-font"
