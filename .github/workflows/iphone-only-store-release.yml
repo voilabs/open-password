@@ -1,0 +1,103 @@
+name: iPhone-only App Store release
+on:
+  push:
+    branches: [iphone-only-store-release]
+    paths: ['.github/workflows/iphone-only-store-release.yml']
+permissions:
+  contents: read
+concurrency:
+  group: iphone-only-store-release
+
+defaults:
+  run:
+    working-directory: apps/mobile
+
+env:
+  EXPO_NO_TELEMETRY: '1'
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: apps/mobile/package-lock.json
+      - name: Verify iPhone-only release config
+        run: node -e "const a=require('./app.json').expo; if(a.ios.supportsTablet !== false || a.ios.bundleIdentifier !== 'app.openpassword.mobile' || a.version !== '1.2.5' || require('./package.json').version !== '1.2.5') process.exit(1)"
+      - run: npm ci
+      - run: npm run sync-core
+      - run: npm run typecheck
+      - run: npm run test:autofill
+      - run: npm run i18n:check
+  ios:
+    needs: check
+    runs-on: macos-latest
+    timeout-minutes: 100
+    env:
+      ASC_KEY_PATH: ${{ github.workspace }}/../AuthKey_ci.p8
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_APP_ID: ${{ secrets.ASC_APP_ID }}
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: apps/mobile/package-lock.json
+      - uses: expo/expo-github-action@v8
+        with:
+          eas-version: latest
+          token: ${{ secrets.EXPO_TOKEN }}
+      - run: npm ci
+      - run: npm run sync-core
+      - name: Verify App Store destination and prepare existing credentials
+        env:
+          ASC_API_KEY_P8: ${{ secrets.ASC_API_KEY_P8 }}
+        run: |
+          [ "$ASC_APP_ID" = 6850302406 ] || { echo "::error::App Store destination does not match Open Password"; exit 1; }
+          [ -n "$ASC_API_KEY_P8" ] || exit 0
+          [ -n "$ASC_KEY_ID" ] && [ -n "$ASC_ISSUER_ID" ] || { echo "::error::Incomplete App Store Connect credentials"; exit 1; }
+          (umask 077; printf '%s\n' "$ASC_API_KEY_P8" > "$ASC_KEY_PATH")
+          grep -q 'BEGIN PRIVATE KEY' "$ASC_KEY_PATH"
+      - name: Build signed iPhone IPA on GitHub runner
+        env:
+          EXPO_ASC_API_KEY_PATH: ${{ env.ASC_KEY_PATH }}
+          EXPO_ASC_KEY_ID: ${{ env.ASC_KEY_ID }}
+          EXPO_ASC_ISSUER_ID: ${{ env.ASC_ISSUER_ID }}
+          EXPO_APPLE_TEAM_ID: ${{ env.APPLE_TEAM_ID }}
+        run: |
+          if [ ! -s "$ASC_KEY_PATH" ] || [ -z "$ASC_KEY_ID" ] || [ -z "$ASC_ISSUER_ID" ]; then unset EXPO_ASC_API_KEY_PATH EXPO_ASC_KEY_ID EXPO_ASC_ISSUER_ID; fi
+          if [ -z "$EXPO_APPLE_TEAM_ID" ]; then unset EXPO_APPLE_TEAM_ID; fi
+          eas build --platform ios --profile production --local --non-interactive --output "$RUNNER_TEMP/open-password-iphone.ipa"
+      - name: Verify IPA device family and build number
+        run: |
+          python3 - <<'PY'
+          import os, plistlib, re, zipfile
+          with zipfile.ZipFile(os.path.join(os.environ['RUNNER_TEMP'], 'open-password-iphone.ipa')) as z:
+              paths = [n for n in z.namelist() if re.fullmatch(r'Payload/[^/]+\.app/Info\.plist', n)]
+              assert len(paths) == 1, paths
+              info = plistlib.loads(z.read(paths[0]))
+              assert info['UIDeviceFamily'] == [1], info['UIDeviceFamily']
+              assert info['CFBundleIdentifier'] == 'app.openpassword.mobile'
+              assert info['CFBundleShortVersionString'] == '1.2.5'
+              assert int(info['CFBundleVersion']) > 7, info['CFBundleVersion']
+              print('Verified iPhone-only build', info['CFBundleVersion'])
+          PY
+      - name: Upload to App Store Connect
+        run: |
+          node scripts/ci-submit-profile.cjs ios
+          eas submit --platform ios --profile production --path "$RUNNER_TEMP/open-password-iphone.ipa" --non-interactive --wait
+      - name: Remove the key file
+        if: always()
+        run: rm -f "$ASC_KEY_PATH"
