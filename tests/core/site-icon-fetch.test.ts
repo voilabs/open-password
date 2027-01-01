@@ -52,6 +52,27 @@ describe('site icon download', () => {
     expect(await downloadSiteIcon('http://10.0.0.1/', web.fetch)).toBeNull();
   });
 
+  it('does not request local or cleartext icon links advertised by a public page', async () => {
+    const web = fakeWeb({
+      'https://site.com/': { type: 'text/html', body: '<link rel="icon" href="https://127.0.0.1/fav.png"><link rel="icon" href="http://cdn.site.com/fav.png">' },
+      'https://site.com/favicon.ico': { type: 'image/png', body: PNG },
+    });
+    expect(await downloadSiteIcon('https://site.com', web.fetch)).toMatch(/^data:image\/png;base64,/);
+    expect(web.seen.map((s) => s.url)).toEqual(['https://site.com/', 'https://site.com/favicon.ico']);
+  });
+
+  it('rejects a response after an insecure final redirect', async () => {
+    const fetch: IconFetch = async (url) => {
+      if (url.endsWith('/favicon.ico')) {
+        const response = new Response(PNG as BodyInit, { headers: { 'content-type': 'image/png' } });
+        Object.defineProperty(response, 'url', { value: 'http://redirected.example.org/favicon.ico' });
+        return response;
+      }
+      return new Response('not found', { status: 404 });
+    };
+    expect(await downloadSiteIcon('https://site.com', fetch)).toBeNull();
+  });
+
   it('fills entries once per site and remembers sites without an icon', async () => {
     const v = await Vault.create('correct horse battery', null, new EncryptedCache(new MemoryStore()));
     const a = await v.add({ ...emptyEntryInput(), title: 'A', urls: ['https://site.com/a'] });
