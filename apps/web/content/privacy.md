@@ -1,22 +1,22 @@
 # Open Password Privacy Policy
 
-Last updated: December 5, 2026
+Last updated: January 1, 2027
 
-Open Password is a client-side, zero-knowledge password manager. This policy explains what the browser extension (and its companion apps) does with your data. It is published at https://www.open-password.com/privacy.
+Open Password is a client-side, zero-knowledge password manager. This policy explains how the Open Password browser extension, desktop app, mobile apps and CLI handle your data. It is published at https://www.open-password.com/privacy.
 
 ## Summary
 
-- The developer does not collect, receive, sell or share any of your data.
+- Voi Labs does not receive your vault contents, storage credentials, autofill activity or site-icon requests. The apps do not sell data or send it to a Voi Labs analytics or advertising service.
 - There is no developer-operated server, account system, analytics or tracking.
-- Your vault is encrypted on your device before it is stored or synced anywhere.
+- Your vault is encrypted on your device before it is stored or synced. Some optional features communicate directly with the storage provider or websites you choose, as described below.
 
-## Data the extension handles
+## Data the apps handle
 
-**Vault data.** Passwords, usernames, email addresses, notes, passkeys and two-factor (TOTP) secrets that you save. This data is encrypted on your device with AES-GCM, using a key derived from your master password with PBKDF2 (600,000 rounds). Your master password and encryption keys never leave your device and cannot be recovered by anyone, including the developer.
+**Vault data.** Passwords, usernames, email addresses, notes, passkeys and two-factor (TOTP) secrets that you save. This data is encrypted on your device using AES-256-GCM. New vaults use Argon2id to derive the key from your master password. Older vaults may still use PBKDF2-HMAC-SHA256 (at least 600,000 rounds) for compatibility until their master password is changed. Your master password and encryption keys never leave your device and cannot be recovered by anyone, including the developer.
 
-**Website content.** To offer autofill and to save logins, the extension reads the address of the page you are on and detects sign-in, sign-up and two-factor fields on it. This happens only on your device. Page content, browsing history and form data are never sent to the developer or to any third party.
+**Website content.** To offer autofill and to save logins, the extension reads the address of the page you are on and detects sign-in, sign-up and two-factor fields on it. The extension detects fields locally and only fills the selected login into the destination you choose. The developer does not receive page content, browsing history or form data. Optional site-icon requests and Android app-to-website verification are separate features described below.
 
-**Preferences.** Settings such as language, theme and auto-lock time are stored locally in your browser.
+**Preferences.** Settings such as language, theme and auto-lock time are stored locally on your device.
 
 ## Where your data is stored
 
@@ -28,7 +28,7 @@ You choose the storage for each vault. Only encrypted files are written to it:
 - your own WebDAV server (for example Nextcloud or Synology),
 - the Open Password desktop app on your computer.
 
-When you connect GitHub, GitLab or WebDAV, the extension talks directly to that service using the access token you provide. The token is stored encrypted on your device. Those services are operated by third parties under their own privacy policies; they only ever receive encrypted vault files.
+When you connect GitHub, GitLab or WebDAV, the app communicates directly with the storage service you configure using the repository or project details, access token, or WebDAV username and password you provide. These details are used to authenticate and sync, not to create an Open Password account. Vault files contain encrypted records and the metadata needed for synchronization. The provider may receive the connection metadata and authentication information necessary for its service, and its own privacy and retention policies apply. Voi Labs is not an intermediary. External storage is optional; you can use a local vault instead.
 
 ## Screen capture and QR codes
 
@@ -38,7 +38,13 @@ Showing a saved 2FA QR code reveals its authentication secret to anyone who can 
 
 ## Site icons
 
-Site icons are read from your browser's own favicon cache. No third-party icon service is contacted.
+The browser extension uses the browser's local favicon cache. The desktop and mobile apps can download missing icons directly from the public website associated with a saved vault entry. These requests use the site's hostname rather than sending the saved login or vault contents, omit cookies and referrers, and do not use a separate icon service. The destination website (or its icon CDN) can receive ordinary connection information such as your IP address and may keep its own request logs. The downloaded icon is stored in the encrypted vault. You can turn this feature off in Settings.
+
+## Android autofill and network security
+
+If you enable Android's optional Open Password autofill provider, it matches website domains and app identifiers against your vault locally. For a native app without a matching explicit app ID, it can request that app's candidate website's `/.well-known/assetlinks.json` over HTTPS, to verify the association with the Android package and signing certificate locally. The website receives a normal connection request, but not your vault entries, passwords or signing fingerprint. You can disable the autofill provider in Android Settings.
+
+Starting with mobile version 1.2.5, Android's release network security configuration rejects unencrypted HTTP connections to external destinations, including HTTP redirects. The only cleartext exceptions are on-device loopback addresses (localhost and 127.0.0.1); these connections do not leave your device. The vault itself remains encrypted regardless of storage location.
 
 ## Permissions
 
@@ -46,13 +52,13 @@ The extension asks only for the permissions it needs to store your encrypted vau
 
 ## Deleting your data
 
-- Remove all local data from **Settings → Device → Reset this device**, or by uninstalling the extension.
-- Empty a vault, including its remote storage, from **Settings → Device → Empty vault**.
+- Remove local data using the reset option in the app settings, or uninstall the app. Be aware that operating-system backup and restore behavior may differ by platform.
+- Use **Empty vault** in the app settings to delete the vault contents, including synced contents where the app has write access.
 - Data in your own GitHub, GitLab or WebDAV storage can also be deleted directly there.
 
 ## Children
 
-Open Password is not directed at children and does not knowingly collect any data from anyone.
+Open Password is a general-purpose utility and is not directed at children under 13. The developer has no user account system. Optional external connections and the privacy practices of user-selected providers are described above.
 
 ## Changes
 
