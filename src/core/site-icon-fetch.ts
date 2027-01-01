@@ -31,7 +31,20 @@ export function isPublicHost(host: string): boolean {
   return !/(^|\.)(localhost|local|lan|home|internal|intranet|corp|test|invalid|example|onion)$/i.test(host);
 }
 
+function isPublicHttpsUrl(url: string): boolean {
+  try {
+    const parsed = new URL(url);
+    return parsed.protocol === 'https:' && !parsed.username && !parsed.password && isPublicHost(parsed.hostname);
+  } catch {
+    return false;
+  }
+}
+
 async function get(fetchFn: IconFetch, url: string, accept: string): Promise<Response | null> {
+  // An icon link inside a web page can point anywhere. Never initiate a non-HTTPS
+  // or obvious local/private request. Mobile's native transport policy additionally
+  // blocks off-device cleartext redirects before they are made.
+  if (!isPublicHttpsUrl(url)) return null;
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), TIMEOUT_MS);
   try {
@@ -44,6 +57,8 @@ async function get(fetchFn: IconFetch, url: string, accept: string): Promise<Res
       headers: { Accept: accept },
       signal: ctrl.signal,
     });
+    // Do not use a response that ended on an insecure or private URL after a redirect.
+    if (res.url && !isPublicHttpsUrl(res.url)) return null;
     return res.ok ? res : null;
   } catch {
     return null;
